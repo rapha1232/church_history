@@ -16,7 +16,7 @@ s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 assert 'fonts.googleapis' not in s
 open(A + 'index.html', 'w', encoding='utf-8').write(s)
 skip = {d for ds in PACKS.values() for d in ds}
-for d in ('img', 'bible'):
+for d in ('img', 'bible', 'l10n'):
     shutil.rmtree(A + d, ignore_errors=True)
     shutil.copytree(R + 'site/' + d, A + d, ignore=lambda src, names: [n for n in names if os.path.relpath(os.path.join(src, n), R + 'site').replace(os.sep, '/') in skip])
 for f in ('quotes.json', 'onthisday.json', 'verses.json'):

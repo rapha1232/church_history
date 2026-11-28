@@ -121,7 +121,7 @@ document.addEventListener("click", function(e){
     if(popFor === g){ hidePop(); return; }
     if(g.classList.contains("gl")){
       var t = g.dataset.term, def = D.glossary[t];
-      if(def) showPop(g, '<h5>'+esc(t.charAt(0).toUpperCase()+t.slice(1))+'</h5><div>'+def[0]+'</div>' + (def[1]?'<p style="margin:.5em 0 0"><a href="#'+def[1]+'">Read more →</a> · <a href="#ref-glossary">Glossary</a></p>':''));
+      if(def) showPop(g, '<h5>'+esc(t.charAt(0).toUpperCase()+t.slice(1))+'</h5><div>'+def[0]+'</div>' + (window.HCCL10N ? HCCL10N.gloss(t) : "") + (def[1]?'<p style="margin:.5em 0 0"><a href="#'+def[1]+'">Read more →</a> · <a href="#ref-glossary">Glossary</a></p>':''));
     } else if(g.classList.contains("ev")){
       var k = g.dataset.ev; showPop(g, '<h5>'+esc(D.ev[k][0])+'</h5><div>'+esc(D.ev[k][1])+'</div><p style="margin:.5em 0 0"><a href="#home">About the labels →</a></p>');
     } else {
