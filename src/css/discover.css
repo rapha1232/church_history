@@ -81,3 +81,18 @@ article.wide>.dv-further{max-width:none}
 @media print{ .tr-nav{position:static} .tr-chips{display:none} }
 .tr-q footer .txtbtn,.tr-note .txtbtn{min-height:0;padding:2px 0;border:0;background:none;box-shadow:none;color:var(--lapis);font:600 13px/1.4 var(--font-ui);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;border-radius:0}
 .tr-q footer .txtbtn:hover,.tr-note .txtbtn:hover{color:var(--accent)}
+/* One rite, many names (tools/rites.py) */
+.rt-g{scroll-margin-top:110px;margin:26px 0 0}
+.rt-g h3{margin:0 0 6px}
+.rt-head{display:none}
+.rt-row{padding:12px 0;border-top:1px solid var(--rule)}
+.rt-c{margin:0 0 6px;font:600 1rem/1.35 var(--font-display)}
+.rt-v{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:8px;margin:0 0 6px;font:15px/1.5 var(--font-body);max-width:66ch}
+.rt-r{padding-top:4px}
+.rt-r{display:inline-block;min-width:6.5em;font:600 11.5px/1 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:1000px){
+  .rt-head{display:grid;grid-template-columns:170px repeat(4,minmax(0,1fr));gap:18px;position:sticky;top:96px;z-index:1;padding:8px 0;background:var(--paper);border-bottom:1px solid var(--rule-strong);font:600 12px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  .rt-row{display:grid;grid-template-columns:170px repeat(4,minmax(0,1fr));gap:18px}
+  .rt-r{display:none}
+  .rt-v{display:block;margin:0;font-size:14.5px}
+}
