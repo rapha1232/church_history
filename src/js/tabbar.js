@@ -70,7 +70,7 @@ function today(){
     sh.appendChild(h);
     var j = document.createElement("nav"); j.className = "today-jump"; j.setAttribute("aria-label", "Shortcuts");
     var last = get("hcc.bible.last", null);
-    j.innerHTML = '<a href="#bible"><b>'+(last ? "Continue "+esc(last.l) : "Open the Bible")+'</b><small>'+(last ? esc(last.ed) : "Nine editions")+'</small></a><a href="#ref-otd"><b>On this day</b><small>Church calendar</small></a><a href="#bible-maps"><b>Maps</b><small>Journeys of Scripture</small></a><a href="#ref-tree"><b>Family tree</b><small>How the churches divide</small></a><a href="#ref-people"><b>People</b><small>148 lives</small></a>';
+    j.innerHTML = '<a href="#bible"><b>'+(last ? "Continue "+esc(last.l) : "Open the Bible")+'</b><small>'+(last ? esc(last.ed) : "Nine editions")+'</small></a><a href="#ref-otd"><b>On this day</b><small>Church calendar</small></a><a href="#bible-maps"><b>Maps</b><small>Journeys of Scripture</small></a><a href="#ref-tree"><b>Family tree</b><small>How the churches divide</small></a><a href="#ref-people"><b>People</b><small>'+Object.keys((window.__X__||{}).people||{}).length+' lives</small></a>';
     sh.appendChild(j);
   }
   $$(".qotd, .votd", sh).forEach(function(card){

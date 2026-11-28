@@ -50,3 +50,12 @@ article.wide>.dv-further{max-width:none}
 .pl-lab{display:none}
 .pl-pin.on .pl-lab,.pl-map.few .pl-lab{display:inline}
 .pl-pin.on{isolation:isolate}
+/* people: cards without a portrait, and relations (tools/people.py) */
+.pp-mono{display:flex;align-items:center;justify-content:center;background:var(--elev);border:1px solid var(--rule)}
+.pp-mono span{font:600 1.6rem/1 var(--font-display);color:var(--muted);letter-spacing:.02em}
+.prels{display:grid;gap:3px;margin-top:8px;font:13px/1.45 var(--font-ui);color:var(--muted)}
+.prels i,.bio-rel i{font-style:normal;font-weight:600;color:var(--muted);margin-right:2px}
+.prel{padding:0;border:0;background:none;font:inherit;color:var(--lapis);cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.prel:hover{color:var(--accent)}
+.bio-rel{margin:12px 0 4px;padding-top:10px;border-top:1px solid var(--rule);font:14px/1.5 var(--font-ui)}
+.bio-rel p{margin:0 0 4px}
