@@ -1546,6 +1546,7 @@ window.HCCBibleX = {M: M, ED: ED, st: st, view: view, art: art, sheet: sheet, XM
   shortName: shortName, bname: bname, edFor: edFor, qEd: qEd, srcOf: srcOf, xchap: xchap, engCh: engCh, equiv: equiv, origBook: origBook, grpOf: grpOf, pick: pick,
   script: script, parseRef: parseRef, findRefs: findRefs, refIndex: refIndex, linkRefs: linkRefs, go: go, goEng: goEng, openAt: openAt, openWord: openWord,
   lexEntry: lexEntry, normT: normT, allTags: allTags, closeSheet: closeSheet, hRefs: hRefs, saveNotes: saveNotes, markUI: markUI, curKey: curKey,
+  openName: openName, NAMES: function(){ return NAMES; }, namesIndex: function(){ return NAMES ? namesIndex() : null; }, geoXY: geoXY, refParts: refParts, refLabel: refLabel,
   cur: function(){ return cur; }, mode: function(m){ if(m != null) mode = m; return mode; },
   /* open a Bible tool page (search, notes, lexicon…) from anywhere */
   tool: function(m){ mode = m; pickHide(); if(location.hash !== "#bible"){ location.hash = "bible"; setTimeout(function(){ render(); toolsMark(); window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70}); }, 80); } else { render(); toolsMark(); window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70}); } }

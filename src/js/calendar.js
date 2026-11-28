@@ -91,18 +91,46 @@ var drawn = false;
 function route(){ if(location.hash.indexOf("#ref-calendar") === 0 && !drawn){ drawn = true; render(); } }
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 
-/* ---------- home: saint of the day ---------- */
-function mountHome(){
-  var sh = $(".shelves"); if(!sh || $(".cal-home", sh)) return;
-  var now = new Date(), list = on(now), mine = list.filter(function(r){ return pass(r.t); });
-  if(mine.length) list = mine;
-  var box = document.createElement("section"); box.className = "cal-home"; box.setAttribute("aria-label", "Saints and feasts today");
-  box.innerHTML = '<p class="shelf-h">Today in the Church’s year</p>' + (list.length ? '<ul>' + list.slice(0, 4).map(function(r){ var h = href(r.link);
-    return '<li><b>'+(h ? '<a href="'+h+'">'+esc(r.n)+'</a>' : esc(r.n))+'</b> '+tags(r.t)+'</li>'; }).join("") + '</ul>' : '<p class="cal-empty">'+nextLabel(now)+'</p>') +
-    '<a class="more" href="#ref-calendar">Saints and feasts →</a>';
-  var o = $(".otd", sh); sh.insertBefore(box, o ? o.nextSibling : sh.firstChild);
+/* ---------- home: today in the Church's year ----------
+   Each commemoration links to the episode or person it belongs to, and to the passage of Scripture read for it
+   (SAINTS.json "bib"); the first passage is quoted in the reader's default edition. */
+var EP = window.__EP__ || {}, IMGS = window.__IMG__ || {}, BIB = S.bib || {};
+function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
+function bibRef(r){ var s = BIB[r.n]; if(!s || !window.HCCBible) return null; var m = s.match(/^([1-3A-Z]{3}) (\d+):(\d+)(?:-(\d+))?$/); return m ? {b: m[1], c: +m[2], v: +m[3], v2: m[4] ? +m[4] : +m[3]} : null; }
+function epTitle(link){ if(!link) return ""; if(EP[link]) return EP[link].g + " · " + EP[link].t; var a = document.getElementById(link); return a && a.dataset ? (a.dataset.title || "") : ""; }
+function homeItem(r, first){
+  var p = r.link && r.link.indexOf("p-") === 0 ? X[r.link] : null, h = href(r.link), ref = bibRef(r);
+  var ep = p ? p.link : r.link, et = epTitle(ep), im = p && IMGS[p.img];
+  return '<li class="ch-it">' + (im ? '<button type="button" class="ch-ph" data-person="'+esc(r.link)+'" aria-label="'+esc(p.name)+'"><img src="'+esc(im.src)+'" alt="" loading="lazy" decoding="async"></button>' : "") +
+    '<div><p class="ch-n">'+(h ? '<a href="'+h+'">'+esc(r.n)+'</a>' : esc(r.n))+' '+tags(r.t)+'</p>' +
+    ((p && p.sum) || r.note ? '<p class="ch-note">'+esc(p && p.sum ? p.sum : r.note)+'</p>' : "") +
+    '<p class="ch-go">' + (et ? '<a href="#'+esc(ep)+'">'+esc(tr("Read"))+': '+esc(et)+'</a>' : "") +
+      (ref ? '<button type="button" class="ch-ref" data-chref="'+ref.b+'~'+ref.c+'~'+ref.v+'">'+esc(HCCBible.label(ref.b, ref.c, ref.v, ref.v2))+'</button>' : "") + '</p>' +
+    (first && ref ? '<blockquote class="ch-q" data-chq="1" hidden></blockquote>' : "") + '</div></li>';
 }
+function mountHome(){
+  var sh = $(".shelves"); if(!sh) return;
+  var old = $(".cal-home", sh), now = new Date(), key = now.toDateString() + "|" + st.t;
+  if(old && old.dataset.k === key) return;
+  var list = on(now), mine = list.filter(function(r){ return pass(r.t); });
+  if(mine.length) list = mine;
+  list.sort(function(a, b){ return (BIB[b.n] ? 1 : 0) + (b.link ? 1 : 0) - (BIB[a.n] ? 1 : 0) - (a.link ? 1 : 0); });
+  var box = old || document.createElement("section"); box.className = "cal-home"; box.dataset.k = key; box.setAttribute("aria-label", tr("Today in the Church’s year"));
+  box.innerHTML = '<p class="shelf-h">'+esc(tr("Today in the Church’s year"))+' · '+esc(fmt(now, true))+'</p>' +
+    (list.length ? '<ul class="ch-list">' + list.slice(0, 3).map(function(r, i){ return homeItem(r, i === 0); }).join("") + '</ul>' : '<p class="cal-empty">'+nextLabel(now)+'</p>') +
+    '<div class="ch-acts"><button type="button" class="btn-sm" data-chtoday="1">'+esc(tr("Today’s readings"))+'</button><a class="btn-sm" href="#ref-calendar">'+esc(tr("Saints and feasts"))+'</a></div>';
+  if(!old){ var o = $(".otd", sh); sh.insertBefore(box, o ? o.nextSibling : sh.firstChild); }
+  var q = $("[data-chq]", box), first = list[0] && bibRef(list[0]);
+  if(q && first) HCCBible.text(first, function(t){ if(!t) return; var tx = t.text.replace(/\[([^\]]{1,80})\]/g, "$1"); q.textContent = "“" + (tx.length > 320 ? tx.slice(0, 320).replace(/\s\S*$/, "") + "…" : tx) + "” " + t.label + " (" + t.ed + ")"; q.hidden = false; });
+}
+document.addEventListener("click", function(e){
+  var b = e.target.closest("[data-chref]"); if(b){ var p = b.dataset.chref.split("~"); HCCBible.go(null, p[0], +p[1], +p[2]); return; }
+  if(e.target.closest("[data-chtoday]") && window.HCCBibleX) HCCBibleX.tool("today");
+});
 mountHome(); setTimeout(mountHome, 700);
 addEventListener("hashchange", function(){ setTimeout(mountHome, 90); });
+/* #ref-calendar~m3 opens at March */
+function toMonth(){ var m = location.hash.match(/^#ref-calendar~m(\d+)/); if(m) setTimeout(function(){ var s = $("#calM" + m[1]); if(s){ s.scrollIntoView({block: "start"}); scrollBy(0, -70); } }, 120); }
+addEventListener("hashchange", function(){ setTimeout(toMonth, 60); }); setTimeout(toMonth, 200);
 window.HCCCalendar = {easter: westernEaster, pascha: orthodoxEaster, on: on};
 })();

@@ -1,0 +1,52 @@
+/* Finding things (js/discover.js): the "Everything in the app" page, the home cards, "Go further" and recent pages */
+.dv-form{margin:4px 0 8px;max-width:520px}
+.dv-count{font:14px/1.5 var(--font-ui);color:var(--muted);margin:10px 0 6px}
+.dv-empty{font:15px/1.5 var(--font-ui);color:var(--muted)}
+.dv-sec{margin:22px 0 0}
+.dv-new,.dv-un{font:600 11px/1 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.dv-new{color:var(--accent)}
+.dv-un{color:var(--muted)}
+#home .dv-card{margin:0 var(--gut,20px) 14px;padding:20px 22px 16px;background:var(--panel);border:1px solid var(--rule);border-radius:var(--r-md)}
+#home .dv-whatsnew{order:1}
+#home .dv-try{order:6}
+.dv-t{margin:6px 0 4px;font:600 1.3rem/1.25 var(--font-display);text-wrap:balance}
+.dv-d{margin:0 0 12px;font:15px/1.5 var(--font-ui);color:var(--muted);max-width:62ch}
+.dv-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.dv-list{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--rule)}
+.dv-list li{border-bottom:1px solid var(--rule)}
+.dv-list a{display:grid;gap:2px;padding:10px 2px;text-decoration:none;color:var(--ink)}
+.dv-list a:hover b{color:var(--accent)}
+.dv-list b{font:600 1rem/1.3 var(--font-display)}
+.dv-list span{font:14px/1.45 var(--font-ui);color:var(--muted)}
+.dv-further{margin:36px 0 8px;padding-top:18px;border-top:1px solid var(--rule);max-width:var(--measure,66ch)}
+article.wide>.dv-further{max-width:none}
+.dv-h{margin:0 0 10px;font:600 1.3rem/1.25 var(--font-display)}
+.dv-further::before{content:"";display:block;width:24px;height:2px;background:var(--accent);margin:0 0 12px}
+.dv-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.dv-chips .btn-sm{min-height:36px}
+.dv-further .ed21-rows{margin-top:4px}
+#home .dv-card{margin-left:0;margin-right:0}
+@media (min-width:1000px){ #home .shelves>.dv-card{grid-column:1/-1} }
+@media print{ .dv-further,.dv-card{display:none!important} }
+.fa-t mark,.sx mark{background:color-mix(in srgb,var(--gold) 28%,transparent);color:inherit;border-radius:2px}
+/* the Bible: map of this chapter (js/bible-places.js) */
+.pl-map svg{max-height:min(62vh,460px)}
+.pl-map text{font-family:var(--font-ui);font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:.35;pointer-events:none}
+.pl-pin{cursor:pointer;outline:none}
+.pl-pin.on .nm-pin,.pl-pin:focus-visible .nm-pin{fill:var(--ink)}
+.pl-pin.on .nm-halo{opacity:.45}
+.pl-pin.on text{fill:var(--accent)}
+.pl-list{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--rule)}
+.pl-row{padding:10px 4px;border-bottom:1px solid var(--rule);scroll-margin-top:120px}
+.pl-row.on{background:var(--wash,color-mix(in srgb,var(--accent) 7%,transparent))}
+.pl-h{margin:0;font:15px/1.4 var(--font-ui)}
+.pl-h b{display:inline-block;min-width:1.6em;color:var(--accent);font-variant-numeric:tabular-nums}
+.pl-h small{color:var(--muted)}
+.pl-name{padding:0;border:0;background:none;color:var(--ink);font:600 1.05rem/1.3 var(--font-display);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
+.pl-name:hover{color:var(--accent)}
+.pl-d{margin:2px 0 6px 1.6em;font:14px/1.45 var(--font-ui);color:var(--muted)}
+.pl-refs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0 1.6em}
+.pl-refs .chip{min-height:32px;padding:0 10px;font-size:13px}
+.pl-lab{display:none}
+.pl-pin.on .pl-lab,.pl-map.few .pl-lab{display:inline}
+.pl-pin.on{isolation:isolate}

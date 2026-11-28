@@ -83,14 +83,15 @@ function fyear(e){
 function cent(y){ if(y >= 9999) return "Date uncertain"; var c = Math.floor(y / 100) + 1; return c + (c % 10 === 1 && c !== 11 ? "st" : c % 10 === 2 && c !== 12 ? "nd" : c % 10 === 3 && c !== 13 ? "rd" : "th") + " century"; }
 XMODE.fathers = function(){
   var def = st.fq || (sname(st.b) + " " + X.engCh(st.ed, st.b, st.c));
-  view.innerHTML = '<h3 class="bib-h">The Fathers on a passage</h3><p class="cmp-note">Every excerpt from the Church Fathers on a chapter or a passage, oldest first, so you can watch how its reading grew over the centuries.</p>'+
-    '<form class="bs-form fp-form" role="search"><label class="vh" for="fpQ">Chapter or passage</label><input id="fpQ" type="search" value="'+esc(def)+'" placeholder="John 1, Romans 8:28-39" autocomplete="off" enterkeyhint="search"><button type="submit" class="btn-sm">Show</button></form><div id="fpOut" aria-live="polite"></div>';
+  view.innerHTML = '<h3 class="bib-h">The Fathers on a passage</h3><p class="cmp-note">Every excerpt from the Church Fathers on a chapter or a passage, oldest first, so you can watch how its reading grew over the centuries. Or type words to find them in everything the Fathers wrote on the Bible.</p>'+
+    '<form class="bs-form fp-form" role="search"><label class="vh" for="fpQ">Chapter or passage</label><input id="fpQ" type="search" value="'+esc(def)+'" placeholder="John 1, Romans 8:28-39, or words" autocomplete="off" enterkeyhint="search"><button type="submit" class="btn-sm">Show</button></form><div id="fpOut" aria-live="polite"></div>';
   $("form", view).addEventListener("submit", function(ev){ ev.preventDefault(); st.fq = $("#fpQ", view).value.trim(); st.fa = ""; X.save(); runFathers(); });
   runFathers();
 };
 function runFathers(){
   var out = $("#fpOut", view), q = st.fq || $("#fpQ", view).value, r = passage(q);
-  if(!r){ out.innerHTML = '<p class="vs-none">Type a chapter (“John 1”) or a passage (“Romans 8:28-39”).</p>'; return; }
+  if(!r && /\p{L}{3}/u.test(q || "")) return fatherWords(q, out);
+  if(!r){ out.innerHTML = '<p class="vs-none">Type a chapter (“John 1”), a passage (“Romans 8:28-39”) or words to find (“image of God”).</p>'; return; }
   var ob = X.origBook(r.b) || r.b, g = X.grpOf(ob), v1 = r.v || 1, v2 = r.v ? (r.v2 || r.v) : 999;
   out.innerHTML = loader();
   X.script("bible/fath/" + g + ".js", function(){ return !!X.FATH[ob] || X.FATH["__" + g]; }, function(){
@@ -119,6 +120,41 @@ view.addEventListener("click", function(e){
   if((t = e.target.closest("[data-fpc]"))){ var s = $("#fpc" + t.dataset.fpc, view); if(s) s.scrollIntoView({block: "start", behavior: "smooth"}); return; }
   if((t = e.target.closest("[data-fpgo]"))){ var p = t.dataset.fpgo.split("~"); X.goEng(p[0], +p[1], +p[2]); }
 });
+/* words in everything the Fathers wrote on the Bible: loads each group of books in turn (about 17 MB in all, once) */
+var FGROUPS = ["law", "hist", "wis", "proph", "gosp", "epis", "dc"];
+function fatherWords(q, out){
+  var phrase = /^".*"$|^“.*”$/.test(q.trim()), nq = X.normT(q.trim().replace(/^["“]|["”]$/g, "")), words = nq.split(/[^\p{L}\p{N}]+/u).filter(function(w){ return w.length > 1; });
+  if(!words.length) return;
+  var G = X.M.grp || {}, my = q, done = 0, hits = [], total = 0, who = {};
+  var res = words.map(function(w){ return new RegExp("(^|[^\\p{L}])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "u"); });
+  out.innerHTML = '<p class="cmp-note">'+esc("Searching the Fathers…")+' <span id="fwP">0</span>/'+FGROUPS.length+'</p>';
+  FGROUPS.forEach(function(g){
+    var books = Object.keys(G).filter(function(b){ return G[b] === g; });
+    X.script("bible/fath/" + g + ".js", function(){ return !!X.FATH["__" + g] || books.some(function(b){ return !!X.FATH[b]; }); }, function(){
+      X.FATH["__" + g] = 1; done++;
+      if(st.fq !== my || !$("#fpOut", view)) return;
+      var p = $("#fwP", view); if(p) p.textContent = done;
+      if(done === FGROUPS.length) finish();
+    });
+  });
+  function finish(){
+    X.BOOKORDER.concat(Object.keys(G).filter(function(b){ return X.BOOKORDER.indexOf(b) < 0; })).forEach(function(b){
+      (X.FATH[b] || []).forEach(function(ch){ (ch[1] || []).forEach(function(e){
+        var n = X.normT(e[2] + " " + e[4]), ok = phrase ? n.indexOf(nq) >= 0 : res.every(function(r){ return r.test(n); });
+        if(!ok) return; total++; who[e[2]] = (who[e[2]] || 0) + 1;
+        if((!st.fa || st.fa === e[2]) && hits.length < 300) hits.push([b, ch[0], e]);
+      }); });
+    });
+    if(!total){ out.innerHTML = '<p class="vs-none">No excerpt from the Fathers contains these words. Try fewer words or another spelling.</p>'; return; }
+    var names = Object.keys(who).sort(function(a, b){ return who[b] - who[a]; });
+    function snip(txt){ var n = X.normT(txt), i = -1; words.some(function(w){ i = n.indexOf(w); return i >= 0; }); var a0 = Math.max(0, i - 90); if(a0 > 0){ var sp = txt.indexOf(" ", a0); if(sp > 0 && sp < i) a0 = sp + 1; } var s = i < 0 ? txt.slice(0, 260) : (a0 > 0 ? "…" : "") + txt.slice(a0, i + 200) + (i + 200 < txt.length ? "…" : ""); s = esc(s);
+      words.forEach(function(w){ if(w.length > 2) s = s.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return s; }
+    out.innerHTML = '<p class="bs-sum"><b>'+total+'</b> excerpt'+(total > 1 ? "s" : "")+' by <b>'+names.length+'</b> writer'+(names.length > 1 ? "s" : "")+(total > hits.length ? " · first " + hits.length + " shown" : "")+'</p>'+
+      '<div class="fp-tools"><label for="fpWho">Writer</label><select id="fpWho"><option value="">Everyone</option>'+names.map(function(n){ return '<option value="'+esc(n)+'"'+(n === st.fa ? " selected" : "")+'>'+esc(n)+' ('+who[n]+')</option>'; }).join("")+'</select></div>'+
+      hits.map(function(h){ var e = h[2]; return '<div class="fa"><p class="fa-h"><b>'+esc(e[2])+'</b>'+(e[5] ? ' <span class="fa-d">'+esc(e[5])+'</span>' : "")+' <small>'+esc(e[3])+'</small></p><p class="fp-v"><button type="button" class="lc-ref" data-fpgo="'+h[0]+'~'+h[1]+'~'+e[0]+'">'+esc(sname(h[0]))+' '+h[1]+':'+e[0]+(e[1] !== e[0] ? "–" + e[1] : "")+'</button></p><div class="fa-t"><p>'+snip(e[4])+'</p></div></div>'; }).join("")+
+      '<p class="vs-cite">Excerpts from public-domain translations via the HistoricalChristianFaith Commentaries Database.</p>';
+  }
+}
 view.addEventListener("change", function(e){ if(e.target.id === "fpWho"){ st.fa = e.target.value; X.save(); runFathers(); } });
 X.sheet.addEventListener("click", function(e){ var t = e.target.closest("[data-fall]"); if(!t) return; st.fq = t.dataset.fall; st.fa = ""; X.save(); X.closeSheet(); X.tool("fathers"); });
 
