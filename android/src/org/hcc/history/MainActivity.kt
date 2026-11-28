@@ -20,6 +20,7 @@ class MainActivity : Activity() {
     companion object {
         const val REQ_SAVE = 41
         const val REQ_OPEN = 42
+        const val REQ_SYNC = 43
         const val REQ_NOTIFY = 7
         private val HASH = Regex("[A-Za-z0-9~_-]{1,80}")
         fun hashOf(i: Intent?): String? = i?.getStringExtra("hash")?.takeIf { HASH.matches(it) }
@@ -161,6 +162,10 @@ class MainActivity : Activity() {
         if (req == REQ_OPEN) {
             fileCallback?.onReceiveValue(if (res == RESULT_OK && data?.data != null) arrayOf(data.data!!) else null)
             fileCallback = null
+            return
+        }
+        if (req == REQ_SYNC) {
+            if (res == RESULT_OK && data?.data != null) { Sync.chosen(this, data.data!!); js("HCCSyncPicked", "null") }
             return
         }
         if (req == REQ_SAVE && res == RESULT_OK && data?.data != null && (pendingText != null || pendingBytes != null)) {

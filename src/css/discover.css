@@ -96,3 +96,10 @@ article.wide>.dv-further{max-width:none}
   .rt-r{display:none}
   .rt-v{display:block;margin:0;font-size:14.5px}
 }
+/* Back up and sync (js/sync.js) */
+.sync-h{margin:16px 0 6px;font:600 14px/1.4 var(--font-ui);color:var(--ink)}
+.sync-small{font-size:13px!important;color:var(--muted)}
+.sync-qr{width:min(260px,70vw);margin:12px 0;padding:10px;background:#fff;border-radius:var(--r-md);border:1px solid var(--rule)}
+.sync-qr svg{display:block;width:100%;height:auto}
+.sync-paste{margin-top:12px}
+#syncSt{display:block}
