@@ -15,7 +15,9 @@ var MOUNT = $(".ft-mount", A);
 
 /* ---------- data (loaded on demand) ---------- */
 var CAT = null, WORK = {}, ORIG = {}, wait = {};
-var LANG = {grc: "Greek", la: "Latin"};
+var LANG = {grc: "Greek", la: "Latin", syr: "Syriac"};
+/* Syriac needs a font many phones and computers lack: load Noto Sans Syriac the first time it is shown (online only) */
+function syrFont(){ if(document.getElementById("syrFont")) return; var l = document.createElement("link"); l.id = "syrFont"; l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=Noto+Sans+Syriac&display=swap"; document.head.appendChild(l); }
 function showOrig(){ try{ return localStorage.getItem("hcc.ft.orig") === "1"; }catch(e){ return false; } }
 function setOrig(v){ try{ localStorage.setItem("hcc.ft.orig", v ? "1" : "0"); }catch(e){} }
 window.__FTO = function(o){ ORIG[o.id] = o; (wait[o.id + ".orig"] || []).forEach(function(f){ f(o); }); delete wait[o.id + ".orig"]; };
@@ -107,12 +109,12 @@ function addOrig(m, done){
   orig(m.id, function(o){
     if(!o){ toast("The " + LANG[m.orig] + " text could not be loaded"); return; }
     if(hash()[1] !== m.id) return;
-    A.classList.add("ft-par");
+    A.classList.add("ft-par"); if(o.lang === "syr") syrFont();
     var src = $(".ft-osrc", MOUNT); if(src) src.textContent = LANG[o.lang] + ": " + o.ed + ". " + o.lic + ". " + o.note;
     $$(".ft-ch", MOUNT).forEach(function(el){
       var c = o.ch[el.dataset.n]; if(!c || $(".ft-o", el)) return;
       var tr = $(".ft-tr", el);
-      tr.insertAdjacentHTML("afterend", '<div class="ft-o" lang="'+(o.lang === "grc" ? "grc" : "la")+'"><p class="ft-ol">'+esc(LANG[o.lang])+'</p>' +
+      tr.insertAdjacentHTML("afterend", '<div class="ft-o" lang="'+(o.lang === "grc" ? "grc" : o.lang === "syr" ? "syr" : "la")+'"'+(o.lang === "syr" ? ' dir="rtl"' : "")+'><p class="ft-ol">'+esc(LANG[o.lang])+'</p>' +
         c.map(function(x){ return '<p>'+(x[0] && c.length > 1 ? '<sup>'+esc(x[0])+'</sup> ' : "")+esc(x[1])+'</p>'; }).join("") +
         (o.chnote && o.chnote[el.dataset.n] ? '<p class="ft-onote">'+esc(o.chnote[el.dataset.n])+'</p>' : "") + '</div>');
     });
