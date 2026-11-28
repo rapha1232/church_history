@@ -20,6 +20,8 @@ const ROUTES = [
   ['home-desktop', DESK, '#home'], ['episode-desktop', DESK, '#iv-6'], ['bible-desktop', DESK, '#bible~web~ROM~8~28'],
   ['bible-arabic', PHONE, '#bible~arb~JOH~3~16'], ['calendar', PHONE, '#ref-calendar'], ['succession', PHONE, '#ref-succession'],
   ['heresies', PHONE, '#ref-heresies'], ['buildings', PHONE, '#ref-buildings'], ['icons', PHONE, '#ref-icons'], ['spread', PHONE, '#ref-spread'],
+  ['tools', PHONE, '#ref-tools'], ['traditions', PHONE, '#ref-traditions'], ['rites', PHONE, '#ref-rites'], ['rites-desktop', DESK, '#ref-rites'],
+  ['fathers-syriac', PHONE, '#ref-fathers~aphrahat~1'], ['spread-year', PHONE, '#ref-spread~451'],
 ];
 
 const failures = [];
@@ -150,7 +152,7 @@ async function finish(browser) {
     await p.goto(URL + '#ref-fathers');
     await p.waitForTimeout(1500);
     const n = await p.$$eval('#ref-fathers .ed21-rows li', x => x.length);
-    if (n !== 14) fail('fathers', 'expected 14 works in the catalogue, found ' + n);
+    if (n !== 18) fail('fathers', 'expected 18 works in the catalogue, found ' + n);
     await p.evaluate(() => { location.hash = 'ref-fathers~iren-ah3~3~2'; });
     await p.waitForTimeout(1500);
     const here = await p.$eval('.ft-here', x => x.textContent).catch(() => '');

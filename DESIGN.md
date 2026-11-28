@@ -326,6 +326,13 @@ never a background fill larger than a button.
   bookmarks) first, then the reference tools grouped by kind (Time, People and places, Councils and
   doctrine, Texts and sources, Pictures, Bible companions). Each row is a title and the page's own
   first sentence.
+- **Finding things** (`js/discover.js`): one list of every page and tool feeds the search ("Pages and tools" comes first),
+  the **Everything in the app** page (`#ref-tools`, grouped like the Library, with "New" and "Not opened yet" marked in
+  small caps, never pills), the Home cards "New in this version" (once per version) and "Something to try" (one feature
+  a day the reader has not opened), the **Go further** block at the end of episodes and reference pages (people,
+  the map of the spread at that date, the councils of the period and the tools that belong to its topics) and the
+  Library's **Find anything** section with recently opened pages. Nothing is a modal or a tour: every hint sits in the
+  page and can be ignored.
 - **Studies:** a list of studies, then one study per page (`#studies~<id>`): editable title, an
   overview/conclusion field, and two positions (default **For** and **Against**, renamable) side by side,
   as tabs on phones. Position headers carry a 2 px rule (lapis and porphyry: two neutral pigments, so

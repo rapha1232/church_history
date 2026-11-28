@@ -399,5 +399,7 @@ document.head.appendChild(css);
 function route(){ if(location.hash === "#ref-settings") render(); link(); if(LANG !== "en") translate(); }
 addEventListener("hashchange", function(){ setTimeout(route, 120); });
 [300, 1300, 2600].forEach(function(ms){ setTimeout(route, ms); });
-window.HCCSettings = {render: render, lang: function(){ return LANG; }, t: t};
+window.HCCSettings = {render: render, lang: function(){ return LANG; }, t: t,
+  /* more interface strings from later features (js/strings-more.js); existing ones are kept */
+  add: function(o){ Object.keys(o).forEach(function(k){ if(!T[k]) T[k] = o[k]; }); if(LANG !== "en") soon(); }};
 })();

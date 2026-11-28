@@ -6,6 +6,11 @@ timeline, daily readings for Catholic, Orthodox and Anglican traditions, a book 
 from across the Church, sorted by theme, a calendar of saints and feasts (Roman, Byzantine, Maronite
 and Anglican), the lists of apostolic succession, the heresies and the councils that answered them,
 guides to church buildings, the liturgy and icons, and an animated map of how Christianity spread.
+It also compares what seven traditions teach in their own confessions, names the parts of worship in four rites,
+maps every place in a Bible chapter, searches everything the Fathers wrote on the Bible, and has Ephrem's hymns and
+Aphrahat's Demonstrations (with the Syriac). The glossary, misconceptions and episode summaries are also in Spanish,
+Portuguese, French and Arabic. Notes and progress can be synced through a file on Google Drive, Dropbox or OneDrive,
+or moved with a link. **Everything in the app** (`#ref-tools`) lists every page and tool.
 Every page can be printed or saved as PDF. It runs as a web page,
 an Android app and an installable iPhone/iPad web app, and works fully offline.
 
@@ -26,10 +31,10 @@ an Android app and an installable iPhone/iPad web app, and works fully offline.
 | `android/` | The Android project (Gradle, Kotlin and Java): WebView shell, bridge, widgets, notifications, study packs, backup, updater, resources in five languages, bundled fonts, unit tests in `android/test/`. |
 | `DESIGN.md` | The design contract: audit of the app, design direction and research, tokens, components, banned patterns and a checklist. Read it before changing the look. The design layer itself is `src/css/design.css` and `src/js/design.js`. |
 | `docs/` | `DISTRIBUTION.md`: signing key, releases, self-updates and free ways to distribute the app. |
-| `tools/` | Generators for the data in `site/bible/`: Bible texts (`bible.py`, `orig.py`, `bib2.py`, `tipnr.py`, `topics.py`, `wj.py`, `lect2.py`), the Fathers' commentary (`fathers.py`), the early Christian texts (`fathers_texts.py`, from public-domain CCEL editions, and `originals.py`, the Greek and Latin originals from Open Greek and Latin, CC BY-SA 4.0), the deuterocanon parallels (`dc_allusions.py`), the doctrine timeline (`doctrines.py`, which checks every quotation against its source), the ready-made studies (`studies.py`) and the Arabic Bible (`arabic.py`, from eBible.org's public-domain Van Dyck text). Also the Android resources (`widget_res.py`, `strings_res.py`, `icon.py`), fonts (`fonts.js`) and the widget data (`quotes.json`, `verses.json`, `onthisday.json`). |
-| `content/` | `docs.json`: the creeds and confessions library that `tools/doctrines.py` checks quotations against. |
+| `tools/` | Generators for the data in `site/bible/`: Bible texts (`bible.py`, `orig.py`, `bib2.py`, `tipnr.py`, `topics.py`, `wj.py`, `lect2.py`), the Fathers' commentary (`fathers.py`), the early Christian texts (`fathers_texts.py`, from public-domain CCEL editions, and `originals.py`, the Greek and Latin originals from Open Greek and Latin, CC BY-SA 4.0), the deuterocanon parallels (`dc_allusions.py`), the doctrine timeline (`doctrines.py`, which checks every quotation against its source), what the churches teach (`traditions.py`, the same check; it also added the Orthodox Longer Catechism, Luther's Small Catechism and the Baptist Confession of 1688 to the library), the people directory (`people.py`), one rite, many names (`rites.py`), the Syriac Fathers (`syriac_texts.py`, from NPNF and the Digital Syriac Corpus, CC BY 4.0), the translations (`l10n.py`), the ready-made studies (`studies.py`) and the Arabic Bible (`arabic.py`, from eBible.org's public-domain Van Dyck text). Also the Android resources (`widget_res.py`, `strings_res.py`, `icon.py`), fonts (`fonts.js`) and the widget data (`quotes.json`, `verses.json`, `onthisday.json`). |
+| `content/` | `docs.json`: the creeds and confessions library that `tools/doctrines.py` and `tools/traditions.py` check quotations against. `l10n/<lang>.txt`: the glossary, misconceptions and episode summaries in Spanish, Portuguese, French and Arabic (built by `tools/l10n.py` into `site/l10n/`). |
 | `scripts/` | `build_site.py` (builds `site/index.html` from `src/`), `build_apk.sh` (Android build, APK and AAB), `prepare_assets.py` (copies the site into the app, leaving out the study packs) and `build_pwa.py` (iPhone/iPad web app). Both packaging scripts build the page themselves. |
-| `tests/` | `build_check.sh` (the page builds; generated data is current), `smoke.js` (the app runs in Chromium) and `a11y.js` (axe-core finds no serious WCAG 2.1 AA problem on the main pages, in every theme). |
+| `tests/` | `build_check.sh` (the page builds; generated data is current; quotations and translations checked), `smoke.js` (the app runs in Chromium) and `a11y.js` (axe-core finds no serious WCAG 2.1 AA problem on the main pages, in every theme). |
 | `.github/workflows/` | Checks on every pull request, automatic releases and the web app (below). |
 
 The generators in `tools/` were written for a working tree that also holds the downloaded source
@@ -109,6 +114,8 @@ and Clementine Vulgate (eBible.org, public domain); Greek and Hebrew word data, 
 people and places index (STEPBible.org, CC BY 4.0); cross-references and topics (OpenBible.info,
 CC BY); the Fathers’ commentary (public-domain translations via the HistoricalChristianFaith
 Commentaries Database); BCP daily office (public domain; JSON by reubenlillie/daily-office, MIT);
-Orthodox lectionary (orthocal, MIT); Catholic reading references (catholic-readings-api, MIT).
+Orthodox lectionary (orthocal, MIT); Catholic reading references (catholic-readings-api, MIT); Aphrahat's Syriac text
+(Parisot, public domain; TEI edition by James E. Walters, Digital Syriac Corpus, CC BY 4.0); QR codes drawn with
+qrcode-generator by Kazuhiko Arase (MIT).
 Images are public domain or Creative Commons; each picture’s author, licence and source are shown
 in the app.

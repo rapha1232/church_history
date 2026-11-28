@@ -221,8 +221,10 @@ addEventListener("hcc:lang", function(){ route(); });
 
 /* ====================================================================== 3. home: something to try, and what is new */
 /* features added in this version: shown once on the home page, and marked "New" in the list */
-var NEW_V = "26", NEW = ["ref-traditions", "ref-rites", "bible:places", "ref-tools", "do:sync", "ref-people", "ref-fathers"];
-var NEW_TEXT = {"ref-people": "More people, and who taught, succeeded and opposed whom", "ref-fathers": "Ephrem and Aphrahat, the great Syriac Fathers, with the Syriac originals"};
+var NEW_V = "26", NEW = ["ref-tools", "ref-traditions", "ref-rites", "bible:places", "bible:fathers", "do:sync", "ref-people", "ref-fathers", "ref-calendar", "ref-glossary", "do:widgets"];
+var NEW_TEXT = {"ref-people": "More people, and who taught, succeeded and opposed whom", "ref-fathers": "Ephrem and Aphrahat, the great Syriac Fathers, with the Syriac originals",
+  "bible:fathers": "Now also searches everything the Fathers wrote on the Bible, by word", "ref-calendar": "Today’s saints on the home page, with their Gospel reading",
+  "ref-glossary": "The glossary, misconceptions and episode summaries in Spanish, Portuguese, French and Arabic", "do:widgets": "New widgets: Saint of the day and Word of the day"};
 function day(){ var d = new Date(); return Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5) + d.getFullYear() * 400; }
 var shift = 0;
 function pickTry(){
@@ -239,8 +241,9 @@ function homeCards(){
       nw = document.createElement("section"); nw.className = "dv-card dv-whatsnew"; nw.setAttribute("aria-label", t("New in this version"));
       sh.insertBefore(nw, sh.firstChild);
     }
+    var more = items.length - 6; items = items.slice(0, 6);
     if(nw) nw.innerHTML = '<p class="shelf-h">'+esc(t("New in this version"))+'</p><ul class="dv-list">' + items.map(function(f){ return '<li><a href="'+href(f)+'" data-dv="'+esc(f[0])+'"><b>'+esc(t(f[2]))+'</b><span>'+esc(t(NEW_TEXT[f[0]] || f[3]))+'</span></a></li>'; }).join("") +
-      '</ul><div class="dv-acts"><a class="btn-sm" href="#ref-tools">'+esc(t("Everything in the app"))+'</a><button type="button" class="btn-sm" data-dvx="new">'+esc(t("Got it"))+'</button></div>';
+      '</ul>'+(more > 0 ? '<p class="dv-d">'+esc(t("And more: the Everything page marks what is new."))+'</p>' : "")+'<div class="dv-acts"><a class="btn-sm" href="#ref-tools">'+esc(t("Everything in the app"))+'</a><button type="button" class="btn-sm" data-dvx="new">'+esc(t("Got it"))+'</button></div>';
   } else if(nw) nw.remove();
   var tr = $(".dv-try", sh), f = pickTry(); if(!f) return;
   if(!tr){ tr = document.createElement("section"); tr.className = "dv-card dv-try"; tr.setAttribute("aria-label", t("Something to try")); sh.appendChild(tr); }
@@ -277,7 +280,7 @@ function goFurther(a){
   if(!isEp) (RELATED[id] || []).forEach(add);
   if(!html && !links.length) return;
   var box = document.createElement("aside"); box.className = "dv-further"; box.setAttribute("aria-label", t("Go further"));
-  box.innerHTML = '<h3 class="dv-h">'+esc(t("Go further"))+'</h3>' + html + (links.length ? '<ul class="ed21-rows">' + links.slice(0, 5).map(function(f){ return '<li><a href="'+href(f)+'" data-dv="'+esc(f[0])+'"><b>'+esc(t(f[2]))+'</b><span>'+esc(t(f[3]))+'</span></a></li>'; }).join("") + '</ul>' : "");
+  box.innerHTML = '<h3 class="dv-h">'+esc(t("Go further"))+'</h3>' + html + (links.length ? '<ul class="dv-rows">' + links.slice(0, 5).map(function(f){ return '<li><a href="'+href(f)+'" data-dv="'+esc(f[0])+'"><b>'+esc(t(f[2]))+'</b><span>'+esc(t(f[3]))+'</span></a></li>'; }).join("") + '</ul>' : "");
   var before = a.querySelector(":scope > .upnext") || a.querySelector(":scope > .pager");
   if(before) a.insertBefore(box, before); else a.appendChild(box);
 }
