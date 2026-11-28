@@ -175,6 +175,7 @@ bible/bible-maps.html
 bible/bible-canon.html
 bible/bible-arcs.html
 reference/ref-zoom.html
+reference/ref-traditions.html
 reference/ref-tools.html
 reference/ref-settings.html
 reference/ref-atlas.html
