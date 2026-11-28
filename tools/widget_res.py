@@ -175,6 +175,8 @@ PREVIEWS = {
     'continue': main('CONTINUE READING', '', 'The Council of Nicaea', by='Episode 4 · Season 2', lines=3),
     'plan': main('TODAY’S READING', '', 'Councils in 14 days · day 3', by='Reading plan', lines=4),
     'today': today(True),
+    'saint': main('SAINTS TODAY', '30 NOVEMBER', 'Andrew the Apostle', by='Brother of Peter; patron of the Ecumenical Patriarchate and of Scotland.', buttons=True),
+    'word': main('WORD OF THE DAY', '', 'Theotokos: “God-bearer”, the title of Mary upheld at Ephesus in 431.', by='Glossary', buttons=True),
 }
 for k, s in PREVIEWS.items():
     w('layout/wp_%s.xml' % k, s)
@@ -188,6 +190,8 @@ INFO = {  # name: (minW, minH, cellsW, cellsH, initial, preview, description)
     'plan_widget_info': (250, 50, 4, 1, 'w_main', 'wp_plan', 'w_plan_desc'),
     'verse_large_widget_info': (250, 180, 4, 3, 'w_main', 'wp_verse_large', 'w_vbig_desc'),
     'today_widget_info': (250, 250, 4, 4, 'w_today', 'wp_today', 'w_today_desc'),
+    'saint_widget_info': (250, 110, 4, 2, 'w_main', 'wp_saint', 'w_saint_desc'),
+    'word_widget_info': (250, 110, 4, 2, 'w_main', 'wp_word', 'w_word_desc'),
 }
 for name, (mw, mh, cw, ch, init, prev, desc) in INFO.items():
     base = '''android:minWidth="%ddp" android:minHeight="%ddp" android:minResizeWidth="110dp" android:minResizeHeight="40dp"

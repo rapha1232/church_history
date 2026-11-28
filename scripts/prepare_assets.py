@@ -21,6 +21,24 @@ for d in ('img', 'bible'):
     shutil.copytree(R + 'site/' + d, A + d, ignore=lambda src, names: [n for n in names if os.path.relpath(os.path.join(src, n), R + 'site').replace(os.sep, '/') in skip])
 for f in ('quotes.json', 'onthisday.json', 'verses.json'):
     shutil.copy(R + 'tools/' + f, A + f)
+# the Saint of the day and Word of the day widgets: the calendar and the glossary, from the page's own data
+X = json.load(open(R + 'src/data/X.json', encoding='utf-8'))['people']
+S = json.load(open(R + 'src/data/SAINTS.json', encoding='utf-8'))
+def link(l):
+    if l.startswith('p-'): return X.get(l, {}).get('link', '') or 'ref-calendar'
+    return l or ''
+json.dump({'fixed': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['fixed']],
+           'movable': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['movable']]}, open(A + 'saints.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+G = json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))['glossary']
+def plain(h): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', h)).strip()
+json.dump([[t[:1].upper() + t[1:], plain(d[0]), d[1] if len(d) > 1 else ''] for t, d in sorted(G.items())], open(A + 'glossary.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+for f in sorted(os.listdir(R + 'site/l10n')) if os.path.isdir(R + 'site/l10n') else []:
+    m = re.match(r'(\w\w)\.js$', f)
+    if not m: continue
+    t = open(R + 'site/l10n/' + f, encoding='utf-8').read(); d = json.loads(t[t.index('(') + 1:t.rindex(')')])
+    gl = d.get('glossary') or {}
+    if gl: json.dump([[v[0], plain(v[1]), (G.get(k) or ['', ''])[1] if len(G.get(k) or []) > 1 else ''] for k, v in sorted(gl.items(), key=lambda kv: kv[1][0])],
+                     open(A + 'glossary_%s.json' % m.group(1), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 packs = {}
 for name, dirs in PACKS.items():
     files = []

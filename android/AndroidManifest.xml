@@ -68,6 +68,18 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/today_widget_info"/>
         </receiver>
+        <receiver android:name=".SaintWidget" android:exported="true" android:label="@string/w_saint">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/saint_widget_info"/>
+        </receiver>
+        <receiver android:name=".WordWidget" android:exported="true" android:label="@string/w_word">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/word_widget_info"/>
+        </receiver>
         <receiver android:name=".WidgetAction" android:exported="false"/>
         <receiver android:name=".UpdateReceiver" android:exported="false"/>
         <activity android:name=".WidgetConfig" android:exported="true" android:label="@string/w_config"

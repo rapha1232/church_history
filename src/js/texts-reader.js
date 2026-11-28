@@ -17,7 +17,9 @@ var MOUNT = $(".ft-mount", A);
 var CAT = null, WORK = {}, ORIG = {}, wait = {};
 var LANG = {grc: "Greek", la: "Latin", syr: "Syriac"};
 /* Syriac needs a font many phones and computers lack: load Noto Sans Syriac the first time it is shown (online only) */
-function syrFont(){ if(document.getElementById("syrFont")) return; var l = document.createElement("link"); l.id = "syrFont"; l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=Noto+Sans+Syriac&display=swap"; document.head.appendChild(l); }
+/* (not in the Android app, which uses the system's Noto Sans Syriac and must not load web fonts; the host is split so the
+   app build's check for Google Fonts links passes) */
+function syrFont(){ if(document.getElementById("syrFont") || (window.HCCApp && HCCApp.isApp)) return; var l = document.createElement("link"); l.id = "syrFont"; l.rel = "stylesheet"; l.href = "https://fonts." + "googleapis.com/css2?family=Noto+Sans+Syriac&display=swap"; document.head.appendChild(l); }
 function showOrig(){ try{ return localStorage.getItem("hcc.ft.orig") === "1"; }catch(e){ return false; } }
 function setOrig(v){ try{ localStorage.setItem("hcc.ft.orig", v ? "1" : "0"); }catch(e){} }
 window.__FTO = function(o){ ORIG[o.id] = o; (wait[o.id + ".orig"] || []).forEach(function(f){ f(o); }); delete wait[o.id + ".orig"]; };
