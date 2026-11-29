@@ -177,6 +177,7 @@ bible/bible-arcs.html
 reference/ref-zoom.html
 reference/ref-traditions.html
 reference/ref-rites.html
+reference/ref-maronite.html
 reference/ref-tools.html
 reference/ref-settings.html
 reference/ref-atlas.html

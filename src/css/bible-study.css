@@ -185,3 +185,11 @@ span.lc-ref{cursor:default;color:var(--muted)}
 .ba-info .chip,.bp-cur .chip{border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 12px;font:500 12.5px var(--font-ui);cursor:pointer}
 @media (max-width:760px){.vs-head{gap:6px}.vs-acts{justify-content:flex-start}.vs-acts .vs-x{top:10px;right:12px}.vs-tabs button{font-size:13px;padding:0 4px}.hcb{width:28px;height:28px}}
 
+/* coming Sundays under the day's readings */
+.lc-suns{margin-top:14px}
+.lc-sl{list-style:none;margin:6px 0 0;padding:0}
+.lc-sl li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px dashed var(--rule)}
+.lc-sl .lc-sd{flex:0 0 auto;min-width:64px}
+.lc-sl b{display:block;font:600 14.5px var(--font-ui);margin:2px 0 4px}
+.lc-sr{display:flex;flex-wrap:wrap}
+.lc-sr .lc-ref{font-size:12.5px;padding:2px 9px}

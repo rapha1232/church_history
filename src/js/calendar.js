@@ -12,7 +12,7 @@ function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} 
 if(!S) return;
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 var TR = {R:["Roman","Roman Catholic"], B:["Byzantine","Orthodox and Byzantine Catholic"], M:["Maronite","Maronite"], A:["Anglican","Church of England"]};
-var DEF = {catholic:"R", orthodox:"B", anglican:"A"}[get("hcc.trad","")] || "";
+var DEF = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M"}[get("hcc.trad","")] || "";
 var st = get("hcc.cal", {t: DEF, y: 0});
 
 /* ---------- dates ---------- */
@@ -66,6 +66,7 @@ function render(){
   h += '<section class="cal-mv"><div class="cal-mvh"><h3>Movable feasts</h3><label class="cal-y">Year <input type="number" id="calY" min="1583" max="4099" value="'+y+'" inputmode="numeric"></label></div>' +
     '<p class="cal-sum">Easter '+esc(fmt(westernEaster(y)))+' · Orthodox Pascha '+esc(fmt(orthodoxEaster(y)))+(same(westernEaster(y), orthodoxEaster(y)) ? " (the same day this year)" : "")+'</p>' +
     '<ul class="cal-list">' + mv.map(function(r){ return row(fmt(r.d, true), r); }).join("") + '</ul></section>';
+  if(st.t === "M") h += '<section class="cal-mv cal-maro" id="calMaro" aria-busy="true"><div class="cal-mvh"><h3>'+esc(tr("The Maronite year"))+' '+y+'</h3></div><p class="cal-empty">…</p></section>';
   h += '<nav class="cal-months" aria-label="Months">' + MON.map(function(m, i){ return '<a href="#ref-calendar~m'+(i+1)+'" data-cm="'+(i+1)+'">'+m.slice(0,3)+'</a>'; }).join("") + '</nav>';
   MON.forEach(function(m, i){
     var rows = S.fixed.filter(function(r){ return r[0] === i+1 && pass(r[3]); });
@@ -75,6 +76,24 @@ function render(){
   });
   h += '<p class="cal-cite">'+esc(S.note)+'</p>';
   mount.innerHTML = h;
+  if(st.t === "M") maroYear(y);
+}
+/* the Maronite seasons and Sundays of the year (bible/maro.js, through HCCReadings) */
+function maroYear(y){
+  var box = $("#calMaro"); if(!box || !window.HCCReadings || !HCCReadings.maroYear) return;
+  HCCReadings.maroYear(y, function(days, src){
+    box = $("#calMaro"); if(!box) return; box.removeAttribute("aria-busy");
+    if(!days){ $(".cal-empty", box).textContent = tr("The Maronite calendar data covers 2023 to 2040."); return; }
+    var now = new Date(), seasons = [], suns = [];
+    var BIG = {"1-1":1, "1-6":1, "2-2":1, "2-9":1, "3-19":1, "3-25":1, "6-29":1, "8-6":1, "8-15":1, "9-14":1, "11-1":1, "12-25":1};
+    days.forEach(function(x, i){ if(!i || x.season !== days[i - 1].season) seasons.push(x); if(x.d.getDay() === 0 || BIG[(x.d.getMonth() + 1) + "-" + x.d.getDate()] || /^(The )?Ascension/.test(x.t)) suns.push(x); });
+    function refs(x){ return x.r.length ? '<p class="cal-note cal-mr">' + x.r.map(function(r){ var m = r.replace(/^or /, "").match(/^((?:[1-4] )?[A-Za-z]+\.? ?\d+)(?:[:.](\d+))?/), p = m && window.HCCBible && HCCBible.ref(m[1] + (m[2] ? ":" + m[2] : "")); return p ? '<button type="button" class="ch-ref" data-chref="'+p.b+'~'+p.c+'~'+(p.v || 1)+'">'+esc(r)+'</button>' : esc(r); }).join(" · ") + '</p>' : ""; }
+    box.innerHTML = '<div class="cal-mvh"><h3>'+esc(tr("The Maronite year"))+' '+y+'</h3></div>' +
+      '<p class="cal-sum">'+esc(tr("Seasons"))+': '+seasons.map(function(x){ return esc(x.season.replace(/^Season of (the )?/, "").replace(/^Week of the /, "")) + ' ' + esc(fmt(x.d)); }).join(" · ")+'</p>' +
+      '<ul class="cal-list cal-msun">' + suns.map(function(x){ var td = same(x.d, now) && y === now.getFullYear();
+        return '<li class="cal-row'+(td ? " today" : "")+'"><b class="cal-d">'+esc(fmt(x.d, true))+'</b><div><p class="cal-n"><button type="button" class="ch-sunb" data-msun="'+x.d.getTime()+'">'+esc(x.t || "—")+'</button></p>'+refs(x)+'</div></li>'; }).join("") + '</ul>' +
+      '<p class="cal-cite">'+esc(src)+' <a href="#ref-maronite">'+esc(tr("The Maronite liturgy"))+'</a></p>';
+  });
 }
 function nextLabel(now){
   for(var i = 1; i < 30; i++){ var d = addDays(now, i), r = on(d).filter(function(x){ return pass(x.t); }); if(r.length) return 'Next: <b>'+esc(r[0].n)+'</b>, '+esc(fmt(d, true))+'.'; }
@@ -83,12 +102,19 @@ function nextLabel(now){
 if(mount){
   mount.addEventListener("click", function(e){
     var b = e.target.closest("[data-ct]"); if(b){ st.t = b.dataset.ct; put("hcc.cal", st); render(); return; }
+    var ms = e.target.closest("[data-msun]"); if(ms && window.HCCReadings){ HCCReadings.open(new Date(+ms.dataset.msun), "maro"); return; }
     var m = e.target.closest("[data-cm]"); if(m){ e.preventDefault(); var s = $("#calM"+m.dataset.cm); if(s) s.scrollIntoView({block: "start"}); }
   });
   mount.addEventListener("change", function(e){ if(e.target.id === "calY"){ var v = +e.target.value; if(v >= 1583 && v <= 4099){ st.y = v === new Date().getFullYear() ? 0 : v; put("hcc.cal", st); render(); } } });
 }
 var drawn = false;
-function route(){ if(location.hash.indexOf("#ref-calendar") === 0 && !drawn){ drawn = true; render(); } }
+function route(){
+  if(location.hash.indexOf("#ref-calendar") !== 0) return;
+  var m = location.hash.match(/~(roman|byzantine|maronite|anglican)$/), t = m ? {roman: "R", byzantine: "B", maronite: "M", anglican: "A"}[m[1]] : null;
+  if(t && t !== st.t){ st.t = t; put("hcc.cal", st); drawn = false; }
+  if(!drawn){ drawn = true; render(); }
+  if(t === "M") setTimeout(function(){ var b = $("#calMaro"); if(b){ b.scrollIntoView({block: "start"}); scrollBy(0, -70); } }, 400);
+}
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 
 /* ---------- home: today in the Church's year ----------
@@ -110,7 +136,7 @@ function homeItem(r, first){
 }
 function mountHome(){
   var sh = $(".shelves"); if(!sh) return;
-  var old = $(".cal-home", sh), now = new Date(), key = now.toDateString() + "|" + st.t;
+  var old = $(".cal-home", sh), now = new Date(), key = now.toDateString() + "|" + st.t + "|" + (window.HCCReadings ? HCCReadings.trad() : "");
   if(old && old.dataset.k === key) return;
   var list = on(now), mine = list.filter(function(r){ return pass(r.t); });
   if(mine.length) list = mine;
@@ -118,14 +144,23 @@ function mountHome(){
   var box = old || document.createElement("section"); box.className = "cal-home"; box.dataset.k = key; box.setAttribute("aria-label", tr("Today in the Church’s year"));
   box.innerHTML = '<p class="shelf-h">'+esc(tr("Today in the Church’s year"))+' · '+esc(fmt(now, true))+'</p>' +
     (list.length ? '<ul class="ch-list">' + list.slice(0, 3).map(function(r, i){ return homeItem(r, i === 0); }).join("") + '</ul>' : '<p class="cal-empty">'+nextLabel(now)+'</p>') +
-    '<div class="ch-acts"><button type="button" class="btn-sm" data-chtoday="1">'+esc(tr("Today’s readings"))+'</button><a class="btn-sm" href="#ref-calendar">'+esc(tr("Saints and feasts"))+'</a></div>';
+    '<div class="ch-sun" hidden></div><div class="ch-acts"><button type="button" class="btn-sm" data-chtoday="1">'+esc(tr("Today’s readings"))+'</button><a class="btn-sm" href="#ref-calendar">'+esc(tr("Saints and feasts"))+'</a></div>';
   if(!old){ var o = $(".otd", sh); sh.insertBefore(box, o ? o.nextSibling : sh.firstChild); }
+  var sun = $(".ch-sun", box);
+  if(sun && window.HCCReadings) HCCReadings.sunday(function(x, d, t){
+    if(!x || !x.t) return;
+    var lab = d.toDateString() === now.toDateString() ? tr("Today") : fmt(d, true);
+    sun.innerHTML = '<p class="ch-sh">'+esc(tr("This Sunday’s readings"))+' · '+esc(lab)+' · <span>'+esc(HCCReadings.name(t))+'</span></p><p class="ch-n"><button type="button" class="ch-sunb" data-chsun="'+d.getTime()+'">'+esc(x.t)+'</button></p>'+
+      (x.r.length ? '<p class="ch-go">'+x.r.map(function(r){ var m = r.match(/^((?:[1-4] )?[A-Za-z]+\.? ?\d+)(?:[:.](\d+))?/), p = m && HCCBible.ref(m[1] + (m[2] ? ":" + m[2] : "")); return p ? '<button type="button" class="ch-ref" data-chref="'+p.b+'~'+p.c+'~'+(p.v || 1)+'">'+esc(r)+'</button>' : '<span class="ch-ref">'+esc(r)+'</span>'; }).join("")+'</p>' : "");
+    sun.hidden = false;
+  });
   var q = $("[data-chq]", box), first = list[0] && bibRef(list[0]);
   if(q && first) HCCBible.text(first, function(t){ if(!t) return; var tx = t.text.replace(/\[([^\]]{1,80})\]/g, "$1"); q.textContent = "“" + (tx.length > 320 ? tx.slice(0, 320).replace(/\s\S*$/, "") + "…" : tx) + "” " + t.label + " (" + t.ed + ")"; q.hidden = false; });
 }
 document.addEventListener("click", function(e){
   var b = e.target.closest("[data-chref]"); if(b){ var p = b.dataset.chref.split("~"); HCCBible.go(null, p[0], +p[1], +p[2]); return; }
-  if(e.target.closest("[data-chtoday]") && window.HCCBibleX) HCCBibleX.tool("today");
+  if(e.target.closest("[data-chtoday]") && window.HCCBibleX){ if(window.HCCReadings) HCCReadings.open(null); else HCCBibleX.tool("today"); }
+  var sb = e.target.closest("[data-chsun]"); if(sb && window.HCCReadings) HCCReadings.open(new Date(+sb.dataset.chsun));
 });
 mountHome(); setTimeout(mountHome, 700);
 addEventListener("hashchange", function(){ setTimeout(mountHome, 90); });

@@ -156,6 +156,17 @@ HCCSettings.add({
 "places on the map": ["lugares en el mapa", "lugares no mapa", "lieux sur la carte", "أماكن على الخريطة"],
 "without a known location": ["sin ubicación conocida", "sem localização conhecida", "sans emplacement connu", "بلا موقع معروف"],
 "Today in the Church’s year": ["Hoy en el año de la Iglesia", "Hoje no ano da Igreja", "Aujourd’hui dans l’année de l’Église", "اليوم في السنة الكنسية"],
-"Show": ["Mostrar", "Mostrar", "Afficher", "اعرض"]
+"Show": ["Mostrar", "Mostrar", "Afficher", "اعرض"],
+/* Edition 27: the Maronite liturgy, calendar and readings; the coming Sundays */
+"The Maronite liturgy": ["La liturgia maronita", "A liturgia maronita", "La liturgie maronite", "الليتورجيا المارونية"],
+"The Maronite year": ["El año maronita", "O ano maronita", "L’année maronite", "السنة المارونية"],
+"Seasons": ["Tiempos", "Tempos", "Temps", "الأزمنة"],
+"This Sunday’s readings": ["Lecturas de este domingo", "Leituras deste domingo", "Lectures de ce dimanche", "قراءات هذا الأحد"],
+"The Maronite calendar data covers 2023 to 2040.": ["Los datos del calendario maronita abarcan de 2023 a 2040.", "Os dados do calendário maronita abrangem de 2023 a 2040.", "Les données du calendrier maronite couvrent 2023 à 2040.", "تغطي بيانات التقويم الماروني الأعوام من 2023 إلى 2040."],
+"The Holy Qurbono step by step, daily prayer, the eight seasons and today’s Maronite readings.": ["El santo Qurbono paso a paso, la oración diaria, los ocho tiempos y las lecturas maronitas de hoy.", "O santo Qurbono passo a passo, a oração diária, os oito tempos e as leituras maronitas de hoje.", "La sainte Qurbono pas à pas, la prière quotidienne, les huit temps et les lectures maronites du jour.", "القدّاس (القربان) خطوةً خطوة، والصلاة اليومية، والأزمنة الثمانية، وقراءات اليوم المارونية."],
+"The Maronite liturgy, calendar and readings, every day from 2023 to 2040": ["La liturgia, el calendario y las lecturas maronitas, cada día de 2023 a 2040", "A liturgia, o calendário e as leituras maronitas, todos os dias de 2023 a 2040", "La liturgie, le calendrier et les lectures maronites, chaque jour de 2023 à 2040", "الليتورجيا والتقويم والقراءات المارونية، لكل يوم من 2023 إلى 2040"],
+"Maronite readings, and the coming Sundays for every tradition": ["Lecturas maronitas y los próximos domingos de cada tradición", "Leituras maronitas e os próximos domingos de cada tradição", "Les lectures maronites, et les prochains dimanches de chaque tradition", "القراءات المارونية، والآحاد القادمة لكل تقليد"],
+"The Maronite year: its seasons and every Sunday with its readings": ["El año maronita: sus tiempos y cada domingo con sus lecturas", "O ano maronita: os seus tempos e cada domingo com as suas leituras", "L’année maronite : ses temps et chaque dimanche avec ses lectures", "السنة المارونية: أزمنتها وكل أحد مع قراءاته"],
+"The day’s lectionary for Catholic, Maronite, Orthodox and Anglican traditions, with the coming Sundays.": ["El leccionario del día para las tradiciones católica, maronita, ortodoxa y anglicana, con los próximos domingos.", "O lecionário do dia para as tradições católica, maronita, ortodoxa e anglicana, com os próximos domingos.", "Le lectionnaire du jour pour les traditions catholique, maronite, orthodoxe et anglicane, avec les prochains dimanches.", "قراءات اليوم في التقاليد الكاثوليكية والمارونية والأرثوذكسية والأنغليكانية، مع الآحاد القادمة."]
 });
 })();
