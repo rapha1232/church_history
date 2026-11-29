@@ -161,9 +161,9 @@ var LIB = [
   ["Prayer", ["prayers"]],
   ["Timelines and calendars", ["ref-zoom", "ref-timeline", "ref-otd", "ref-calendar", "ref-tree"]],
   ["People and places", ["ref-people", "ref-succession", "ref-spread", "ref-atlas", "ref-councilmap", "ref-churches"]],
-  ["Councils and doctrine", ["ref-doctrines", "ref-councils", "ref-heresies", "ref-debates", "ref-controversies", "ref-compare", "ref-myths", "ref-glossary"]],
+  ["Councils and doctrine", ["ref-traditions", "ref-doctrines", "ref-councils", "ref-heresies", "ref-debates", "ref-controversies", "ref-compare", "ref-myths", "ref-glossary"]],
   ["Texts and sources", ["ref-fathers", "ref-texts", "ref-docs", "ref-originals", "ref-bib", "ref-register", "ref-report"]],
-  ["Worship and art", ["ref-buildings", "ref-icons"]],
+  ["Worship and art", ["ref-rites", "ref-buildings", "ref-icons"]],
   ["Pictures", ["ref-gallery", "ref-images"]],
   ["Bible companions", ["bible-dcnt", "bible-maps", "bible-canon", "bible-arcs"]]
 ];

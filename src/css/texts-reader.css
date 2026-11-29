@@ -42,3 +42,6 @@
   #ref-fathers.ft-par .ft-o{margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){.ft-here{transition:none}}
+.ft-o[lang="syr"]{border-left:0;border-right:2px solid var(--rule-strong);border-radius:var(--r-md) 0 0 var(--r-md);text-align:right}
+.ft-o[lang="syr"] p{font:19px/1.9 "Noto Sans Syriac","Estrangelo Edessa","Serto Jerusalem",var(--font-body)}
+.ft-o[lang="syr"] .ft-ol{direction:ltr;text-align:left}

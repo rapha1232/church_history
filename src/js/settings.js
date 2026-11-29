@@ -185,7 +185,7 @@ function setLang(l){
 
 /* ====================== backup of everything the reader has made ====================== */
 var SKIP = {"hcc.useds": 1};
-function mine(k){ return (k.indexOf("hcc.") === 0 || k === "theme") && !SKIP[k]; }
+function mine(k){ return (k.indexOf("hcc.") === 0 || k === "theme" || k === "marks" || k === "hcc-rscale") && k.indexOf("hcc.sync") !== 0 && !SKIP[k]; }
 function snapshot(){
   var o = {};
   try{ for(var i = 0; i < localStorage.length; i++){ var k = localStorage.key(i); if(mine(k)) o[k] = localStorage.getItem(k); } }catch(e){}
@@ -325,6 +325,7 @@ function render(){
   h += section("Your reading and notes", '<p class="set-p">' + esc(t("Bookmarks, notes, highlights, reading plans, chapters read and settings. Save them to a file to move them to another phone or browser.")) + '</p>' +
     (APP ? '<p class="set-p">' + esc(t("Also kept by your phone’s backup, so a new phone or a reinstall gets it back.")) + (when ? ' ' + esc(t("Last copy")) + ': ' + esc(when) + '.' : '') + '</p>' : '') +
     '<div class="set-b"><button type="button" class="btn-sm pri" data-do="bk-save">' + esc(t("Save to a file")) + '</button><label class="btn-sm">' + esc(t("Restore from a file")) + '<input type="file" accept="application/json,.json" hidden id="setBk"></label></div>');
+  if(window.HCCSync) h += HCCSync.section();
   var ue = window.HCCUserEd ? HCCUserEd.list() : [];
   h += section("Bible editions from a file", '<p class="set-p">' + esc(t("Add a translation you have the right to use, as a JSON file. It is kept only on this device and appears with the other editions.")) + '</p>' +
     ue.map(function(e){ return '<div class="set-row"><span><b>' + esc(e.name) + ' (' + esc(e.short) + ')</b><small>' + e.books.length + ' ' + esc(t("books")) + '</small></span><span class="set-b"><button type="button" class="btn-sm" data-do="ed-rm" data-id="' + esc(e.id) + '">' + esc(t("Remove")) + '</button></span></div>'; }).join("") +
@@ -340,6 +341,7 @@ function render(){
       (self ? '<label class="set-row"><span><small>' + esc(t("Offer new versions when the app opens")) + '</small></span><input type="checkbox" class="switch" id="setAuto"' + (APP.autoUpdate() ? " checked" : "") + '></label>' : ''));
   }
   host.innerHTML = h;
+  if(window.HCCSync) HCCSync.render();
   Object.keys(packProg).forEach(function(k){ window.HCCPackProgress(packProg[k]); });
   translate();
 }
@@ -397,5 +399,7 @@ document.head.appendChild(css);
 function route(){ if(location.hash === "#ref-settings") render(); link(); if(LANG !== "en") translate(); }
 addEventListener("hashchange", function(){ setTimeout(route, 120); });
 [300, 1300, 2600].forEach(function(ms){ setTimeout(route, ms); });
-window.HCCSettings = {render: render, lang: function(){ return LANG; }, t: t};
+window.HCCSettings = {render: render, lang: function(){ return LANG; }, t: t,
+  /* more interface strings from later features (js/strings-more.js); existing ones are kept */
+  add: function(o){ Object.keys(o).forEach(function(k){ if(!T[k]) T[k] = o[k]; }); if(LANG !== "en") soon(); }};
 })();

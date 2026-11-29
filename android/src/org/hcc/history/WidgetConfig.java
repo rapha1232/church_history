@@ -261,8 +261,8 @@ public class WidgetConfig extends Activity {
             col.addView(how);
         }
         int[] what = {R.string.cfg_what_quote, R.string.cfg_what_verse, R.string.cfg_what_otd, R.string.cfg_what_continue,
-                R.string.cfg_what_plan, R.string.cfg_what_vbig, R.string.cfg_what_today};
-        int[] order = {Widgets.TODAY, Widgets.VERSE, Widgets.VBIG, Widgets.QUOTE, Widgets.OTD, Widgets.CONT, Widgets.PLAN};
+                R.string.cfg_what_plan, R.string.cfg_what_vbig, R.string.cfg_what_today, R.string.cfg_what_saint, R.string.cfg_what_word};
+        int[] order = {Widgets.TODAY, Widgets.VERSE, Widgets.VBIG, Widgets.QUOTE, Widgets.SAINT, Widgets.WORD, Widgets.OTD, Widgets.CONT, Widgets.PLAN};
         for (int k : order) {
             final int kk = k;
             col.addView(card(getString(Widgets.NAMES[k]), getString(what[k]), pin ? getString(R.string.cfg_add) : null, v -> Widgets.pin(this, kk)));

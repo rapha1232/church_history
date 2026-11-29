@@ -12,7 +12,7 @@ s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 assert 'fonts.googleapis' not in s
-for d in ('img', 'bible'): shutil.copytree(R + 'site/' + d, OUT + d)
+for d in ('img', 'bible', 'l10n'): shutil.copytree(R + 'site/' + d, OUT + d)
 shutil.copytree(R + 'android/assets/fonts', OUT + 'fonts'); shutil.copy(R + 'android/assets/fonts.css', OUT + 'fonts.css')
 # icons
 src = Image.open(R + 'android/icon512.png').convert('RGBA')
@@ -32,7 +32,7 @@ files, total = [], 0
 for root, _, fs in os.walk(OUT):
     for f in fs:
         p = os.path.relpath(os.path.join(root, f), OUT).replace(os.sep, '/')
-        if p.startswith(('img/', 'bible/', 'fonts/')): files.append(p); total += os.path.getsize(os.path.join(root, f))
+        if p.startswith(('img/', 'bible/', 'fonts/', 'l10n/')): files.append(p); total += os.path.getsize(os.path.join(root, f))
 files.sort()
 ver = hashlib.sha1((s + ''.join(files)).encode()).hexdigest()[:10]
 shell = ['./', 'index.html', 'fonts.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'] + [f for f in files if f.startswith('fonts/')]
@@ -49,7 +49,7 @@ self.addEventListener("fetch", e => {
     return;
   }
   e.respondWith(caches.match(req, {ignoreSearch: true}).then(hit => hit || fetch(req).then(r => {
-    if (r.ok && /\/(img|bible|fonts|icons)\//.test(url.pathname)) { const cp = r.clone(); caches.open(DATA).then(c => c.put(req, cp)); }
+    if (r.ok && /\/(img|bible|fonts|icons|l10n)\//.test(url.pathname)) { const cp = r.clone(); caches.open(DATA).then(c => c.put(req, cp)); }
     return r;
   })));
 });

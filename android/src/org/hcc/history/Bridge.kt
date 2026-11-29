@@ -34,6 +34,19 @@ class Bridge(private val act: MainActivity) {
         create(name, if (mime.isNullOrEmpty()) "application/octet-stream" else mime)
     }
 
+    /* ---------- the sync file (js/sync.js) ---------- */
+
+    @JavascriptInterface fun syncPick(existing: Boolean) {
+        val i = if (existing) Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
+                else Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json").putExtra(Intent.EXTRA_TITLE, "church-history-sync.json")
+        i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION or Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION)
+        try { @Suppress("DEPRECATION") act.startActivityForResult(i, MainActivity.REQ_SYNC) } catch (_: Exception) { }
+    }
+    @JavascriptInterface fun syncName(): String = Sync.name(act)
+    @JavascriptInterface fun syncRead(): String? = Sync.read(act)
+    @JavascriptInterface fun syncWrite(json: String?): Boolean = json != null && Sync.write(act, json)
+    @JavascriptInterface fun syncForget() = Sync.forget(act)
+
     /* ---------- daily notifications ---------- */
 
     @JavascriptInterface fun setDaily(on: Boolean, h: Int, m: Int) {

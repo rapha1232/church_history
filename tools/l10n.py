@@ -1,0 +1,66 @@
+"""Content in other languages: the glossary, the common misconceptions and the episode titles and summaries.
+
+    python3 tools/l10n.py            # build site/l10n/<lang>.js from content/l10n/<lang>.txt
+    python3 tools/l10n.py --check    # fail if a translation is incomplete, has lost a link, or a built file is out of date
+
+The interface itself is translated in js/settings.js; the episodes and Bible texts stay in English. These files give
+the reader in Spanish, Portuguese, French or Arabic the glossary (also in the pop-ups and the Word of the day widget),
+the myths page and a summary at the top of every episode. js/l10n.js loads the reader's language on demand.
+
+content/l10n/<lang>.txt has three sections, fields separated by " | ":
+  ## glossary   english key | term | definition (may use <em>)
+  ## myths      number | claim | verdict | text (HTML; must keep the English version's links)
+  ## episodes   id | title | summary
+"""
+import json, os, re, sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+SRC = os.path.join(ROOT, 'content', 'l10n')
+OUT = os.path.join(ROOT, 'site', 'l10n')
+LANGS = ['es', 'pt', 'fr', 'ar']
+
+def english():
+    D = json.load(open(os.path.join(ROOT, 'src', 'data', 'DATA.json'), encoding='utf-8'))
+    EP = json.load(open(os.path.join(ROOT, 'src', 'data', 'EP.json'), encoding='utf-8'))
+    s = open(os.path.join(ROOT, 'src', 'pages', 'reference', 'ref-myths.html'), encoding='utf-8').read()
+    myths = re.findall(r'<div class="myth">(.*?)</div>\n', s, re.S)
+    return D['glossary'], EP, myths
+
+def parse(lang):
+    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}}
+    for n, line in enumerate(open(os.path.join(SRC, lang + '.txt'), encoding='utf-8'), 1):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('# '): continue
+        if line.startswith('## '): sec = line[3:].strip(); continue
+        f = [x.strip() for x in line.split(' | ')]
+        want = {'glossary': 3, 'myths': 4, 'episodes': 3}[sec]
+        if len(f) != want: sys.exit('l10n: %s.txt line %d: %d fields, expected %d' % (lang, n, len(f), want))
+        out[sec][f[0]] = f[1:]
+    return out
+
+def build(lang):
+    G, EP, M = english()
+    t = parse(lang)
+    miss = [k for k in G if k not in t['glossary']] + [k for k in EP if k not in t['episodes']] + [str(i + 1) for i in range(len(M)) if str(i + 1) not in t['myths']]
+    extra = [k for k in t['glossary'] if k not in G] + [k for k in t['episodes'] if k not in EP]
+    if miss or extra: sys.exit('l10n: %s: missing %s; unknown %s' % (lang, miss, extra))
+    for i, m in enumerate(M):
+        a = sorted(re.findall(r'href="(#(?!fn-)[^"]+)"', m)); b = sorted(re.findall(r'href="(#[^"]+)"', t['myths'][str(i + 1)][2]))
+        if a != b: sys.exit('l10n: %s: myth %d links %s, the English has %s' % (lang, i + 1, b, a))
+    data = {'lang': lang, 'glossary': {k: t['glossary'][k] for k in G}, 'myths': [t['myths'][str(i + 1)] for i in range(len(M))],
+            'ep': {k: t['episodes'][k] for k in EP}}
+    return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
+
+def main():
+    check = '--check' in sys.argv
+    os.makedirs(OUT, exist_ok=True)
+    for lang in LANGS:
+        if not os.path.exists(os.path.join(SRC, lang + '.txt')): continue
+        js = build(lang); p = os.path.join(OUT, lang + '.js')
+        if check:
+            if not os.path.exists(p) or open(p, encoding='utf-8').read() != js: sys.exit('l10n: site/l10n/%s.js is out of date; run python3 tools/l10n.py' % lang)
+        else:
+            open(p, 'w', encoding='utf-8').write(js); print('site/l10n/%s.js' % lang)
+
+if __name__ == '__main__':
+    main()

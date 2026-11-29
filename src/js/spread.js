@@ -68,7 +68,13 @@ mount.addEventListener("click", function(e){
   var g = e.target.closest(".sp-pt.on"); if(g){ var p = P[+g.dataset.i], h = href(p.link); if(h) location.hash = h.slice(1); }
 });
 var drawn = false;
-function route(){ if(location.hash === "#ref-spread"){ if(!drawn){ drawn = true; build(); } } else stop(); }
+/* #ref-spread~451 opens the map at that year (the episodes' "Go further" links use it) */
+function route(){
+  var m = location.hash.match(/^#ref-spread(?:~(\d{1,4}))?$/);
+  if(!m){ stop(); return; }
+  if(m[1]){ stop(); year = Math.max(MIN, Math.min(MAX, +m[1])); }
+  if(!drawn){ drawn = true; build(); } else if(m[1]){ var r = $("#spR"); if(r) r.value = year; draw(); }
+}
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 if(reduce) mount.classList.add("still");
 })();

@@ -8,7 +8,8 @@ function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){retur
 function norm(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,""); }
 window.__SX__ = true;
 var GROUPS = [["ep","Episodes"],["season","Seasons"],["people","People"],["council","Councils"],["doc","Documents"],["quote","Quotes"],["gloss","Glossary"],["ref","Reference"]];
-var IDX = null, VOCAB = null, JUMP = [], FILT = "";
+var IDX = null, VOCAB = null, JUMP = [], FILT = "", nmLoading = false;
+function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 
 /* ---------- index (built on first use) ---------- */
 function build(){
@@ -120,6 +121,39 @@ function render(){
   if(word && B.lexicon) bx += '<a href="#bible" data-sxlx="1"><span class="rt">Find “'+esc(str)+'” in the Greek and Hebrew lexicon</span><span class="rs">Words that mean, or are spelled, '+esc(str)+'</span></a>';
   if(!bref && !sid && !script && str.length >= 3 && B.search) bx += '<a href="#bible" data-sxbs="1"><span class="rt">Search the Bible for “'+esc(str)+'”</span><span class="rs">Every verse with these words, in the edition you are reading</span></a>';
   if(bx){ counts.push(["bible", "Bible", 0]); bx = '<div class="sx-g" data-sxg="bible"><p class="sx-h">Bible</p>' + bx + '</div>'; if(sid || script) html = bx + html; else html += bx; any = true; }
+  /* the Church Fathers: everything they wrote on the Bible (searched on the Bible page, loaded on demand) */
+  if(!bref && !sid && !script && str.length >= 3 && B.search && window.HCCBibleX && HCCBibleX.XMODE.fathers){ counts.push(["fath", "Church Fathers", 0]); any = true;
+    html += '<div class="sx-g" data-sxg="fath"><p class="sx-h">Church Fathers</p><a href="#bible" data-sxfa="1"><span class="rt">What the Fathers wrote: “'+esc(str)+'”</span><span class="rs">Every excerpt of their commentary on the Bible with these words</span></a></div>'; }
+  /* people and places of the Bible (the directory is loaded the first time it is needed) */
+  var BX = window.HCCBibleX, NM = BX && BX.NAMES ? BX.NAMES() : null, mine = "";
+  if(!bref && toks.length && str.length >= 3){
+    if(!NM && BX && !nmLoading){ nmLoading = true; BX.script("bible/names.js", function(){ return !!BX.NAMES(); }, function(){ if(q.value.trim() && !res.hidden) render(); }); }
+    if(NM){
+      var nh = [];
+      ["p", "l"].forEach(function(k){ Object.keys(NM[k]).forEach(function(id){ var x = NM[k][id], nn = norm(x.n), al = (x.al || []).map(norm), sc = 0;
+        var full = norm(str).trim(); if(nn === full) sc = 100; else if(nn.indexOf(full) === 0) sc = 60; else if(al.some(function(a){ return a === full; })) sc = 50; else if(toks.length === 1 && toks[0].length >= 5 && lev(toks[0], nn, 1) <= 1) sc = 30;
+        if(sc) nh.push([sc + Math.min(30, Math.log(1 + (x.rc || 0)) * 4), k, id, x]); }); });
+      nh.sort(function(a, b){ return b[0] - a[0]; });
+      if(nh.length){ any = true; counts.push(["bnames", "In the Bible", nh.length]);
+        mine += '<div class="sx-g" data-sxg="bnames"><p class="sx-h">People and places in the Bible <span>'+nh.length+'</span></p>' + nh.slice(0, FILT === "bnames" ? 40 : 4).map(function(h){ var x = h[3];
+          return '<a href="#bible" data-sxnm="'+esc(h[2])+'"><span class="rt">'+esc(x.n)+' <small>'+(h[1] === "l" ? esc(x.area || "Place") : "Person")+'</small></span><span class="rs">'+esc(x.b || x.bb || x.d || x.area || "")+' · '+(x.rc || 0)+' mention'+(x.rc === 1 ? "" : "s")+'</span></a>'; }).join("") + '</div>'; }
+    }
+  }
+  /* saints and feasts */
+  var SA = window.__SAINTS__;
+  if(SA && !bref && toks.length){
+    var MO = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], TRN = {R:"Roman", B:"Byzantine", M:"Maronite", A:"Anglican"};
+    var sh = SA.fixed.map(function(r){ var hay = norm(r[2] + " " + r[4]), tt = norm(r[2]), sc = 0; for(var i = 0; i < toks.length; i++){ if(hay.indexOf(toks[i]) < 0) return null; sc += tt.indexOf(toks[i]) >= 0 ? 10 : 1; } return [sc, r]; }).filter(Boolean).sort(function(a, b){ return b[0] - a[0]; });
+    if(sh.length){ any = true; counts.push(["saints", "Saints and feasts", sh.length]);
+      mine += '<div class="sx-g" data-sxg="saints"><p class="sx-h">Saints and feasts <span>'+sh.length+'</span></p>' + sh.slice(0, FILT === "saints" ? 40 : 4).map(function(x){ var r = x[1];
+        return '<a href="#ref-calendar~m'+r[0]+'" data-sxcal="'+r[0]+'"><span class="rt">'+esc(r[2])+' <small>'+r[1]+' '+MO[r[0]-1]+'</small></span><span class="rs">'+esc(r[3].split("").map(function(c){ return TRN[c]; }).join(", "))+(r[4] ? ' · '+esc(r[4]) : "")+'</span></a>'; }).join("") + '</div>'; }
+  }
+  if(mine){ var bi = html.indexOf('<div class="sx-g" data-sxg="bible">'); if(bi > 0) html = html.slice(0, bi) + mine + html.slice(bi); else html += mine; }
+  /* pages and tools of the app come first, so a tool is found by what it does */
+  var FT = window.HCCFeatures ? HCCFeatures.search(str) : [];
+  if(FT.length && !bref){ any = true; counts.unshift(["tools", "Pages and tools", FT.length]);
+    html = '<div class="sx-g" data-sxg="tools"><p class="sx-h">Pages and tools <span>'+FT.length+'</span></p>' + FT.slice(0, FILT === "tools" ? 40 : 3).map(function(f){
+      return '<a href="'+HCCFeatures.href(f)+'" data-sxft="'+esc(f[0])+'"><span class="rt">'+esc(tr(f[2]))+'</span><span class="rs">'+esc(tr(f[3]))+'</span></a>'; }).join("") + '</div>' + html; }
   if(!any && !bref) html += '<div style="padding:12px;color:var(--muted)">No matches. Try fewer words, or another spelling.</div>';
   if(FILT && !counts.some(function(c){ return c[0] === FILT; })) FILT = "";
   if(counts.length > 1) html = '<div class="sx-f" role="group" aria-label="Show results from"><button type="button" class="chip" data-sxf="" aria-pressed="'+(!FILT)+'">All</button>' +
@@ -145,6 +179,10 @@ res.addEventListener("mousedown", function(e){ if(e.target.closest("[data-sxf]")
 res.addEventListener("click", function(e){
   var fb = e.target.closest("[data-sxf]"); if(fb){ e.preventDefault(); e.stopPropagation(); FILT = fb.dataset.sxf; render(); var on = $('[data-sxf="'+FILT+'"]', res); if(on) on.focus(); res.scrollTop = 0; return; }
   if(e.target.closest("[data-sxbib]")){ e.preventDefault(); bibleOpen(); return; }
+  var ft = e.target.closest("[data-sxft]"); if(ft){ res.hidden = true; q.blur(); document.body.classList.remove("search-on"); if(window.HCCFeatures && HCCFeatures.act(ft.dataset.sxft)) e.preventDefault(); return; }
+  var nmb = e.target.closest("[data-sxnm]"); if(nmb){ e.preventDefault(); res.hidden = true; q.blur(); if(window.HCCBibleX) HCCBibleX.openName(nmb.dataset.sxnm); return; }
+  var fab = e.target.closest("[data-sxfa]"); if(fab){ e.preventDefault(); var fv = q.value.trim(); res.hidden = true; q.blur(); var X2 = window.HCCBibleX; X2.st.fq = fv; X2.st.fa = ""; X2.save(); X2.tool("fathers"); return; }
+  var ca = e.target.closest("[data-sxcal]"); if(ca){ res.hidden = true; q.blur(); return; }
   var pr = e.target.closest("[data-sxpr]"); if(pr){ e.preventDefault(); res.hidden = true; q.blur(); if(window.HCCPrayers) HCCPrayers.open(pr.dataset.sxpr); return; }
   var bb = e.target.closest("[data-sxlex],[data-sxlx],[data-sxbs]");
   if(bb){ e.preventDefault(); var v = q.value.trim(); res.hidden = true; q.blur();

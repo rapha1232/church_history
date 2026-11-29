@@ -128,7 +128,12 @@
    "roles": [
     "other"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-alexander-of-alexandria"
+    ]
+   }
   },
   "p-athanasius": {
    "name": "Athanasius",
@@ -160,7 +165,19 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-alexander-of-alexandria"
+    ],
+    "s": [
+     "p-alexander-of-alexandria"
+    ],
+    "o": [
+     "p-arius",
+     "p-eusebius-of-nicomedia"
+    ]
+   }
   },
   "p-athenagoras-i": {
    "name": "Athenagoras I",
@@ -205,7 +222,12 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-ambrose-of-milan"
+    ]
+   }
   },
   "p-babai-the-great": {
    "name": "Babai the Great",
@@ -214,27 +236,7 @@
    "img": "",
    "link": "v-1",
    "ep": [
-    "i-2",
-    "i-3",
-    "i-5",
-    "iii-2",
-    "iv-1",
-    "v-1",
-    "v-3",
-    "vii-3",
-    "vii-4",
-    "viii-1",
-    "viii-6",
-    "x-6",
-    "x-8",
-    "xi-5",
-    "xiii-1",
-    "xiii-2",
-    "xiv-3",
-    "xiv-5",
-    "xv-2",
-    "xv-6",
-    "p4-i"
+    "v-1"
    ],
    "b": null,
    "dd": 628,
@@ -255,7 +257,12 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "o": [
+     "p-kirill-of-moscow"
+    ]
+   }
   },
   "p-bartolom-de-las-casas": {
    "name": "Bartolomé de las Casas",
@@ -296,7 +303,12 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-macrina-the-younger"
+    ]
+   }
   },
   "p-bernard-of-clairvaux": {
    "name": "Bernard of Clairvaux",
@@ -317,7 +329,12 @@
     "reformer",
     "monk"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "o": [
+     "p-peter-abelard"
+    ]
+   }
   },
   "p-bessarion": {
    "name": "Bessarion",
@@ -405,7 +422,12 @@
     "bishop",
     "heretic"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-nestorius"
+    ]
+   }
   },
   "p-charlemagne": {
    "name": "Charlemagne",
@@ -499,7 +521,12 @@
    "roles": [
     "ruler"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-licinius"
+    ]
+   }
   },
   "p-cyprian-of-carthage": {
    "name": "Cyprian of Carthage",
@@ -523,7 +550,15 @@
     "bishop",
     "martyr"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-tertullian"
+    ],
+    "o": [
+     "p-novatian"
+    ]
+   }
   },
   "p-cyril-constantine-and-methodius": {
    "name": "Cyril (Constantine) and Methodius",
@@ -560,7 +595,14 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-nestorius",
+     "p-john-of-antioch",
+     "p-theodoret-of-cyrrhus"
+    ]
+   }
   },
   "p-cyrus-the-great": {
    "name": "Cyrus the Great",
@@ -652,7 +694,15 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "s": [
+     "p-cyril-of-alexandria"
+    ],
+    "o": [
+     "p-flavian"
+    ]
+   }
   },
   "p-dominic": {
    "name": "Dominic",
@@ -800,7 +850,12 @@
     "bishop",
     "heretic"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-eutyches"
+    ]
+   }
   },
   "p-francis": {
    "name": "Francis",
@@ -831,7 +886,12 @@
     "pope",
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "s": [
+     "p-benedict-xvi"
+    ]
+   }
   },
   "p-francis-of-assisi": {
    "name": "Francis of Assisi",
@@ -882,7 +942,12 @@
    "roles": [
     "ruler"
    ],
-   "trad": "Jewish & Roman world"
+   "trad": "Jewish & Roman world",
+   "rel": {
+    "s": [
+     "p-diocletian"
+    ]
+   }
   },
   "p-galileo-galilei": {
    "name": "Galileo Galilei",
@@ -960,7 +1025,12 @@
     "bishop",
     "reformer"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "o": [
+     "p-henry-iv-emperor"
+    ]
+   }
   },
   "p-gregory-of-nazianzus": {
    "name": "Gregory of Nazianzus",
@@ -997,7 +1067,13 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-basil-of-caesarea",
+     "p-macrina-the-younger"
+    ]
+   }
   },
   "p-gustavo-guti-rrez": {
    "name": "Gustavo Gutiérrez",
@@ -1077,7 +1153,13 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-callistus-i",
+     "p-sabellius"
+    ]
+   }
   },
   "p-honorius-i": {
    "name": "Honorius I",
@@ -1112,7 +1194,15 @@
    "roles": [
     "reformer"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "t": [
+     "p-erasmus-of-rotterdam"
+    ],
+    "o": [
+     "p-martin-luther"
+    ]
+   }
   },
   "p-humbert-of-silva-candida": {
    "name": "Humbert of Silva Candida",
@@ -1132,7 +1222,12 @@
    "roles": [
     "other"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "t": [
+     "p-leo-ix"
+    ]
+   }
   },
   "p-ignatius-of-antioch": {
    "name": "Ignatius of Antioch",
@@ -1215,7 +1310,16 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-polycarp-of-smyrna"
+    ],
+    "o": [
+     "p-valentinus",
+     "p-marcion"
+    ]
+   }
   },
   "p-irene": {
    "name": "Irene",
@@ -1262,7 +1366,12 @@
    "roles": [
     "ruler"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-jesus-of-nazareth"
+    ]
+   }
   },
   "p-jan-hus": {
    "name": "Jan Hus",
@@ -1279,7 +1388,12 @@
    "roles": [
     "reformer"
    ],
-   "trad": "Pre-Reformation"
+   "trad": "Pre-Reformation",
+   "rel": {
+    "t": [
+     "p-john-wycliffe"
+    ]
+   }
   },
   "p-jesus-of-nazareth": {
    "name": "Jesus of Nazareth",
@@ -1423,7 +1537,12 @@
    "roles": [
     "monk"
    ],
-   "trad": "Protestant"
+   "trad": "Protestant",
+   "rel": {
+    "t": [
+     "p-nicolaus-zinzendorf"
+    ]
+   }
   },
   "p-john-wycliffe": {
    "name": "John Wycliffe",
@@ -1458,7 +1577,12 @@
     "pope",
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "s": [
+     "p-pius-xii"
+    ]
+   }
   },
   "p-john-of-antioch": {
    "name": "John of Antioch",
@@ -1495,7 +1619,12 @@
     "theologian",
     "monk"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-constantine-v"
+    ]
+   }
   },
   "p-john-of-the-cross": {
    "name": "John of the Cross",
@@ -1567,7 +1696,15 @@
    "roles": [
     "other"
    ],
-   "trad": "Jewish & Roman world"
+   "trad": "Jewish & Roman world",
+   "rel": {
+    "t": [
+     "p-mattathias"
+    ],
+    "o": [
+     "p-antiochus-iv-epiphanes"
+    ]
+   }
   },
   "p-justin-martyr": {
    "name": "Justin Martyr",
@@ -1588,7 +1725,12 @@
    "roles": [
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-marcion"
+    ]
+   }
   },
   "p-justinian-i": {
    "name": "Justinian I",
@@ -1665,7 +1807,13 @@
     "pope",
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-eutyches",
+     "p-dioscorus"
+    ]
+   }
   },
   "p-leo-iii": {
    "name": "Leo III",
@@ -1724,7 +1872,12 @@
     "pope",
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "s": [
+     "p-francis"
+    ]
+   }
   },
   "p-licinius": {
    "name": "Licinius",
@@ -1795,7 +1948,12 @@
    "roles": [
     "ruler"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "s": [
+     "p-theodosius-ii"
+    ]
+   }
   },
   "p-marcion": {
    "name": "Marcion",
@@ -1836,7 +1994,12 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "o": [
+     "p-bessarion"
+    ]
+   }
   },
   "p-maron": {
    "name": "Maron",
@@ -1875,7 +2038,12 @@
     "pope",
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-maximus-the-confessor"
+    ]
+   }
   },
   "p-martin-luther": {
    "name": "Martin Luther",
@@ -1903,7 +2071,19 @@
    "roles": [
     "reformer"
    ],
-   "trad": "Protestant"
+   "trad": "Protestant",
+   "rel": {
+    "t": [
+     "p-augustine-of-hippo"
+    ],
+    "o": [
+     "p-johann-tetzel",
+     "p-leo-x",
+     "p-charles-v",
+     "p-erasmus-of-rotterdam",
+     "p-thomas-muntzer"
+    ]
+   }
   },
   "p-matteo-ricci": {
    "name": "Matteo Ricci",
@@ -1937,7 +2117,12 @@
     "theologian",
     "monk"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-sergius-i-of-constantinople"
+    ]
+   }
   },
   "p-menno-simons": {
    "name": "Menno Simons",
@@ -1971,7 +2156,13 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "o": [
+     "p-humbert-of-silva-candida",
+     "p-leo-ix"
+    ]
+   }
   },
   "p-montanus": {
    "name": "Montanus",
@@ -2031,7 +2222,12 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-theodore-of-mopsuestia"
+    ]
+   }
   },
   "p-nicholas-i": {
    "name": "Nicholas I",
@@ -2102,7 +2298,15 @@
    "roles": [
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-clement-of-alexandria"
+    ],
+    "o": [
+     "p-celsus"
+    ]
+   }
   },
   "p-ossius-hosius-of-c-rdoba": {
    "name": "Ossius (Hosius) of Córdoba",
@@ -2158,7 +2362,12 @@
     "pope",
     "bishop"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "s": [
+     "p-john-xxiii"
+    ]
+   }
   },
   "p-paul-of-samosata": {
    "name": "Paul of Samosata",
@@ -2210,7 +2419,12 @@
    "roles": [
     "missionary"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-peter-simon-cephas"
+    ]
+   }
   },
   "p-perpetua": {
    "name": "Perpetua",
@@ -2266,7 +2480,12 @@
    "roles": [
     "missionary"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-jesus-of-nazareth"
+    ]
+   }
   },
   "p-peter-iii-of-antioch": {
    "name": "Peter III of Antioch",
@@ -2299,7 +2518,13 @@
    "roles": [
     "reformer"
    ],
-   "trad": "Protestant"
+   "trad": "Protestant",
+   "rel": {
+    "t": [
+     "p-martin-luther",
+     "p-erasmus-of-rotterdam"
+    ]
+   }
   },
   "p-philo-of-alexandria": {
    "name": "Philo of Alexandria",
@@ -2338,7 +2563,12 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-nicholas-i"
+    ]
+   }
   },
   "p-pius-ix": {
    "name": "Pius IX",
@@ -2520,7 +2750,12 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "t": [
+     "p-cyril-of-alexandria"
+    ]
+   }
   },
   "p-shenouda-iii": {
    "name": "Shenouda III",
@@ -2592,7 +2827,13 @@
    "roles": [
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "o": [
+     "p-praxeas",
+     "p-marcion"
+    ]
+   }
   },
   "p-theodora": {
    "name": "Theodora",
@@ -2671,7 +2912,12 @@
    "roles": [
     "ruler"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "rel": {
+    "s": [
+     "p-valens"
+    ]
+   }
   },
   "p-thomas-aquinas": {
    "name": "Thomas Aquinas",
@@ -2691,7 +2937,12 @@
    "roles": [
     "theologian"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "t": [
+     "p-augustine-of-hippo"
+    ]
+   }
   },
   "p-thomas-cranmer": {
    "name": "Thomas Cranmer",
@@ -2755,7 +3006,8 @@
    "b": 140,
    "dd": 160,
    "roles": [
-    "monk"
+    "theologian",
+    "heretic"
    ],
    "trad": "Early Church"
   },
@@ -2807,7 +3059,12 @@
    "roles": [
     "other"
    ],
-   "trad": "Catholic"
+   "trad": "Catholic",
+   "rel": {
+    "t": [
+     "p-charles-parham"
+    ]
+   }
   },
   "p-william-wilberforce": {
    "name": "William Wilberforce",
@@ -2857,6 +3114,2105 @@
     "bishop"
    ],
    "trad": "Catholic"
+  },
+  "p-alexander-the-great": {
+   "name": "Alexander the Great",
+   "d": "356–323 BC · King of Macedon",
+   "sum": "His conquests spread the Greek language and culture across the East, the world in which the New Testament was written.",
+   "img": "",
+   "link": "i-3",
+   "b": -356,
+   "dd": -323,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-3"
+   ]
+  },
+  "p-pompey": {
+   "name": "Pompey",
+   "d": "106–48 BC · Roman general",
+   "sum": "Took Jerusalem in 63 BC and brought Judea under Roman power.",
+   "img": "",
+   "link": "i-3",
+   "b": -106,
+   "dd": -48,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-3",
+    "vii-1"
+   ]
+  },
+  "p-augustus": {
+   "name": "Augustus",
+   "d": "63 BC – AD 14 · First Roman emperor",
+   "sum": "Ruled the empire into which Jesus was born; Luke sets the birth of Jesus in his census.",
+   "img": "",
+   "link": "i-5",
+   "b": -63,
+   "dd": 14,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-5",
+    "i-6"
+   ]
+  },
+  "p-quirinius": {
+   "name": "Quirinius",
+   "d": "d. AD 21 · Roman governor of Syria",
+   "sum": "His census of AD 6 is the best-known problem in dating the birth of Jesus.",
+   "img": "",
+   "link": "i-6",
+   "b": null,
+   "dd": 21,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-6"
+   ]
+  },
+  "p-mattathias": {
+   "name": "Mattathias",
+   "d": "d. 166 BC · Priest of Modein",
+   "sum": "Began the Maccabean revolt against Antiochus IV; father of Judas Maccabeus.",
+   "img": "",
+   "link": "i-3",
+   "b": null,
+   "dd": -166,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-3"
+   ],
+   "rel": {
+    "o": [
+     "p-antiochus-iv-epiphanes"
+    ]
+   }
+  },
+  "p-david": {
+   "name": "David",
+   "d": "c. 1000 BC · King of Israel",
+   "sum": "The shepherd-king of Israel’s memory; the Messiah was expected as his son.",
+   "img": "",
+   "link": "i-1",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-1"
+   ]
+  },
+  "p-solomon": {
+   "name": "Solomon",
+   "d": "10th century BC · King of Israel",
+   "sum": "Built the First Temple in Jerusalem, according to the biblical account.",
+   "img": "",
+   "link": "i-1",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-1",
+    "i-4"
+   ]
+  },
+  "p-ezra": {
+   "name": "Ezra",
+   "d": "5th century BC · Priest and scribe",
+   "sum": "Remembered for renewing the Law in Jerusalem after the exile.",
+   "img": "",
+   "link": "i-2",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "i-2",
+    "i-4"
+   ]
+  },
+  "p-mary-mother-of-jesus": {
+   "name": "Mary, mother of Jesus",
+   "d": "1st century · Mother of Jesus",
+   "sum": "Honoured as Theotokos, “God-bearer”, a title upheld at Ephesus in 431; the doctrines about her divide and unite the churches.",
+   "img": "i37ce4c8f8",
+   "link": "p4-f",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "other"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-11",
+    "vi-3",
+    "ix-6",
+    "p4-e",
+    "p4-f",
+    "p4-g"
+   ]
+  },
+  "p-stephen-protomartyr": {
+   "name": "Stephen",
+   "d": "d. c. 34 · Deacon, first martyr",
+   "sum": "Stoned in Jerusalem; the persecution after his death carried the gospel beyond Judea.",
+   "img": "",
+   "link": "ii-4",
+   "b": null,
+   "dd": 34,
+   "roles": [
+    "martyr"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-4"
+   ]
+  },
+  "p-barnabas": {
+   "name": "Barnabas",
+   "d": "1st century · Apostle",
+   "sum": "Brought Paul to Antioch and travelled with him on the first mission journey.",
+   "img": "",
+   "link": "ii-4",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-4",
+    "ii-7",
+    "iii-1",
+    "p4-h"
+   ]
+  },
+  "p-luke-the-evangelist": {
+   "name": "Luke the Evangelist",
+   "d": "1st century · Evangelist",
+   "sum": "Traditional author of the Gospel of Luke and the Acts of the Apostles.",
+   "img": "",
+   "link": "ii-9",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "i-6",
+    "ii-1",
+    "ii-4",
+    "ii-9"
+   ]
+  },
+  "p-mark-the-evangelist": {
+   "name": "Mark the Evangelist",
+   "d": "1st century · Evangelist",
+   "sum": "Traditional author of the earliest Gospel; claimed by the church of Alexandria as its founder.",
+   "img": "i5fc7c1b9f",
+   "link": "ii-1",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-1",
+    "ii-2",
+    "ix-4"
+   ]
+  },
+  "p-titus-emperor": {
+   "name": "Titus",
+   "d": "39–81 · Roman general, emperor 79–81",
+   "sum": "Captured Jerusalem and destroyed its Temple in AD 70.",
+   "img": "ib9160e494",
+   "link": "ii-7",
+   "b": 39,
+   "dd": 81,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "ii-7",
+    "ii-8"
+   ]
+  },
+  "p-herod-agrippa-i": {
+   "name": "Herod Agrippa I",
+   "d": "c. 11 BC – AD 44 · King of Judea 41–44",
+   "sum": "Executed James son of Zebedee and imprisoned Peter (Acts 12).",
+   "img": "",
+   "link": "ii-6",
+   "b": -11,
+   "dd": 44,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "ii-6"
+   ]
+  },
+  "p-simon-bar-kokhba": {
+   "name": "Simon bar Kokhba",
+   "d": "d. 135 · Leader of the second Jewish revolt",
+   "sum": "His revolt (132–135) ended with Jerusalem refounded as a pagan colony, closed to Jews.",
+   "img": "ia3dfb328f",
+   "link": "ii-7",
+   "b": null,
+   "dd": 135,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "ii-7"
+   ]
+  },
+  "p-tacitus": {
+   "name": "Tacitus",
+   "d": "c. 56 – c. 120 · Roman historian",
+   "sum": "His Annals describe Nero’s persecution and name “Christus”, executed under Pilate.",
+   "img": "id3ef5208e",
+   "link": "ii-1",
+   "b": 56,
+   "dd": 120,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "ii-1",
+    "ii-2",
+    "ii-3",
+    "ii-6"
+   ]
+  },
+  "p-papias": {
+   "name": "Papias of Hierapolis",
+   "d": "c. 60 – c. 130 · Bishop of Hierapolis",
+   "sum": "The earliest witness to traditions about how Mark and Matthew wrote their Gospels.",
+   "img": "",
+   "link": "ii-1",
+   "b": 60,
+   "dd": 130,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-1",
+    "ii-6",
+    "iii-1"
+   ]
+  },
+  "p-melito-of-sardis": {
+   "name": "Melito of Sardis",
+   "d": "d. c. 180 · Bishop of Sardis",
+   "sum": "His Easter homily, On the Pascha, is one of the oldest Christian sermons.",
+   "img": "",
+   "link": "ii-7",
+   "b": null,
+   "dd": 180,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-7",
+    "p4-h"
+   ]
+  },
+  "p-thomas-the-apostle": {
+   "name": "Thomas the Apostle",
+   "d": "1st century · Apostle",
+   "sum": "Honoured by the St Thomas Christians of India as the founder of their church.",
+   "img": "",
+   "link": "xiii-7",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "v-1",
+    "v-2",
+    "xii-4",
+    "xiii-7"
+   ]
+  },
+  "p-tatian": {
+   "name": "Tatian",
+   "d": "c. 120 – c. 180 · Apologist",
+   "sum": "Pupil of Justin; made the Diatessaron, a single harmony of the four Gospels read in Syriac churches for centuries.",
+   "img": "",
+   "link": "iii-3",
+   "b": 120,
+   "dd": 180,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-3",
+    "iii-9",
+    "iii-10"
+   ],
+   "rel": {
+    "t": [
+     "p-justin-martyr"
+    ]
+   }
+  },
+  "p-bardaisan": {
+   "name": "Bardaisan",
+   "d": "154–222 · Philosopher of Edessa",
+   "sum": "A Christian thinker at the court of Edessa who wrote in Syriac; later counted a heretic.",
+   "img": "",
+   "link": "iii-10",
+   "b": 154,
+   "dd": 222,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-10"
+   ]
+  },
+  "p-abgar-v": {
+   "name": "Abgar V of Edessa",
+   "d": "1st century · King of Edessa",
+   "sum": "Legend says he wrote to Jesus; the story was told to explain how early Edessa became Christian.",
+   "img": "i15ec50986",
+   "link": "iii-10",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-10"
+   ]
+  },
+  "p-ephrem-the-syrian": {
+   "name": "Ephrem the Syrian",
+   "d": "c. 306–373 · Deacon, poet and theologian",
+   "sum": "The greatest poet of Syriac Christianity: hymns, homilies and commentaries from Nisibis and Edessa.",
+   "img": "",
+   "link": "iii-10",
+   "b": 306,
+   "dd": 373,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-10",
+    "iv-10",
+    "p4-e"
+   ]
+  },
+  "p-aphrahat": {
+   "name": "Aphrahat",
+   "d": "c. 270 – c. 345 · “The Persian Sage”",
+   "sum": "The earliest Syriac Father whose works survive: twenty-three Demonstrations, written inside the Persian Empire.",
+   "img": "",
+   "link": "iii-9",
+   "b": 270,
+   "dd": 345,
+   "roles": [
+    "theologian",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-9"
+   ]
+  },
+  "p-sabellius": {
+   "name": "Sabellius",
+   "d": "fl. c. 215 · Teacher in Rome",
+   "sum": "Taught that Father, Son and Spirit are three modes of one God; condemned as a modalist.",
+   "img": "",
+   "link": "iii-7",
+   "b": 215,
+   "dd": null,
+   "roles": [
+    "theologian",
+    "heretic"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-7"
+   ]
+  },
+  "p-praxeas": {
+   "name": "Praxeas",
+   "d": "fl. c. 200 · Teacher in Rome",
+   "sum": "Known only from Tertullian’s reply: “he put to flight the Paraclete and crucified the Father.”",
+   "img": "",
+   "link": "iii-7",
+   "b": 200,
+   "dd": null,
+   "roles": [
+    "theologian",
+    "heretic"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-6",
+    "iii-7"
+   ]
+  },
+  "p-callistus-i": {
+   "name": "Callistus I",
+   "d": "d. 222 · Bishop of Rome c. 217–222",
+   "sum": "A former slave; Hippolytus attacked his leniency and his theology.",
+   "img": "",
+   "link": "iii-7",
+   "b": null,
+   "dd": 222,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-7"
+   ]
+  },
+  "p-celsus": {
+   "name": "Celsus",
+   "d": "fl. c. 175 · Philosopher",
+   "sum": "Wrote the first known full attack on Christianity, preserved in Origen’s reply.",
+   "img": "",
+   "link": "iii-6",
+   "b": 175,
+   "dd": null,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iii-6"
+   ]
+  },
+  "p-mani": {
+   "name": "Mani",
+   "d": "216–274 · Founder of Manichaeism",
+   "sum": "Prophet of a dualist religion born in Persia; Augustine followed it for nine years.",
+   "img": "",
+   "link": "iii-10",
+   "b": 216,
+   "dd": 274,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iii-10"
+   ]
+  },
+  "p-diocletian": {
+   "name": "Diocletian",
+   "d": "c. 244–311 · Emperor 284–305",
+   "sum": "Reorganised the empire under four rulers and began the Great Persecution in 303.",
+   "img": "ib55df67f1",
+   "link": "iv-1",
+   "b": 244,
+   "dd": 311,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iii-2",
+    "iv-1",
+    "p4-i"
+   ]
+  },
+  "p-constantius-ii": {
+   "name": "Constantius II",
+   "d": "317–361 · Emperor 337–361",
+   "sum": "Son of Constantine; pressed the bishops toward a non-Nicene creed and exiled Athanasius.",
+   "img": "",
+   "link": "iv-7",
+   "b": 317,
+   "dd": 361,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iv-1",
+    "iv-7",
+    "vi-other"
+   ],
+   "rel": {
+    "s": [
+     "p-constantine-i"
+    ],
+    "o": [
+     "p-athanasius"
+    ]
+   }
+  },
+  "p-julian-the-apostate": {
+   "name": "Julian “the Apostate”",
+   "d": "331–363 · Emperor 361–363",
+   "sum": "The last pagan emperor; tried to restore the old cults and to weaken the Church.",
+   "img": "",
+   "link": "iv-8",
+   "b": 331,
+   "dd": 363,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iv-8"
+   ]
+  },
+  "p-valens": {
+   "name": "Valens",
+   "d": "328–378 · Eastern emperor 364–378",
+   "sum": "Backed the anti-Nicene party; killed by the Goths at Adrianople.",
+   "img": "",
+   "link": "iv-9",
+   "b": 328,
+   "dd": 378,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iv-7",
+    "iv-9",
+    "vi-2"
+   ]
+  },
+  "p-gratian-emperor": {
+   "name": "Gratian",
+   "d": "359–383 · Western emperor 367–383",
+   "sum": "Gave up the pagan title of pontifex maximus and joined Theodosius in favouring the Nicene faith.",
+   "img": "ia53119c65",
+   "link": "iv-9",
+   "b": 359,
+   "dd": 383,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iv-9"
+   ]
+  },
+  "p-ambrose-of-milan": {
+   "name": "Ambrose of Milan",
+   "d": "c. 339–397 · Bishop of Milan",
+   "sum": "Baptised Augustine and made the emperor Theodosius do public penance.",
+   "img": "",
+   "link": "iv-9",
+   "b": 339,
+   "dd": 397,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-9",
+    "viii-5"
+   ],
+   "rel": {
+    "o": [
+     "p-theodosius-i"
+    ]
+   }
+  },
+  "p-jerome": {
+   "name": "Jerome",
+   "d": "c. 347–420 · Scholar and translator",
+   "sum": "Translated the Old Testament into Latin from the Hebrew; his work became the core of the Vulgate.",
+   "img": "",
+   "link": "p4-k",
+   "b": 347,
+   "dd": 420,
+   "roles": [
+    "theologian",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-9",
+    "iii-6",
+    "iv-7",
+    "p4-f",
+    "p4-k"
+   ],
+   "rel": {
+    "t": [
+     "p-gregory-of-nazianzus"
+    ]
+   }
+  },
+  "p-john-chrysostom": {
+   "name": "John Chrysostom",
+   "d": "c. 347–407 · Archbishop of Constantinople",
+   "sum": "The greatest preacher of the Greek Church; exiled after clashing with the court.",
+   "img": "",
+   "link": "vii-3",
+   "b": 347,
+   "dd": 407,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "ii-7",
+    "vii-3",
+    "vii-6",
+    "p4-e",
+    "p4-h"
+   ]
+  },
+  "p-hilary-of-poitiers": {
+   "name": "Hilary of Poitiers",
+   "d": "c. 310 – c. 367 · Bishop of Poitiers",
+   "sum": "Defended the Nicene faith in Gaul and wrote On the Trinity in exile.",
+   "img": "",
+   "link": "iv-7",
+   "b": 310,
+   "dd": 367,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-6",
+    "iv-7",
+    "viii-5"
+   ],
+   "rel": {
+    "o": [
+     "p-constantius-ii"
+    ]
+   }
+  },
+  "p-martin-of-tours": {
+   "name": "Martin of Tours",
+   "d": "c. 316–397 · Bishop of Tours",
+   "sum": "A soldier who became a monk and bishop; founded the first monasteries in Gaul.",
+   "img": "",
+   "link": "iv-10",
+   "b": 316,
+   "dd": 397,
+   "roles": [
+    "bishop",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-donatus": {
+   "name": "Donatus",
+   "d": "d. c. 355 · Bishop of Carthage",
+   "sum": "Led the North African church that would not accept bishops who had handed over the Scriptures in persecution.",
+   "img": "",
+   "link": "iv-4",
+   "b": null,
+   "dd": 355,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-4"
+   ]
+  },
+  "p-macrina-the-younger": {
+   "name": "Macrina the Younger",
+   "d": "c. 327–379 · Ascetic",
+   "sum": "Sister of Basil and Gregory of Nyssa; led a community of women and shaped her brothers’ monastic ideals.",
+   "img": "",
+   "link": "iv-8",
+   "b": 327,
+   "dd": 379,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-8"
+   ]
+  },
+  "p-theodosius-ii": {
+   "name": "Theodosius II",
+   "d": "401–450 · Eastern emperor 408–450",
+   "sum": "Called the Council of Ephesus (431) and upheld the council of 449 that Leo called a “robbery”.",
+   "img": "",
+   "link": "iv-12",
+   "b": 401,
+   "dd": 450,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "iv-11",
+    "iv-12",
+    "vi-3",
+    "vi-4"
+   ]
+  },
+  "p-john-cassian": {
+   "name": "John Cassian",
+   "d": "c. 360 – c. 435 · Monk",
+   "sum": "Brought the teaching of the Egyptian desert to Gaul; Benedict told his monks to read him.",
+   "img": "",
+   "link": "iv-10",
+   "b": 360,
+   "dd": 435,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ],
+   "rel": {
+    "t": [
+     "p-evagrius-ponticus"
+    ]
+   }
+  },
+  "p-evagrius-ponticus": {
+   "name": "Evagrius Ponticus",
+   "d": "345–399 · Monk and writer",
+   "sum": "Desert teacher of prayer and of the eight evil thoughts, the source of the seven deadly sins.",
+   "img": "",
+   "link": "iv-10",
+   "b": 345,
+   "dd": 399,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10",
+    "v-2"
+   ]
+  },
+  "p-gregory-the-illuminator": {
+   "name": "Gregory the Illuminator",
+   "d": "c. 257 – c. 331 · Apostle of Armenia",
+   "sum": "Baptised King Tiridates III, making Armenia the first kingdom to adopt Christianity.",
+   "img": "",
+   "link": "iii-10",
+   "b": 257,
+   "dd": 331,
+   "roles": [
+    "missionary",
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-10",
+    "v-2"
+   ]
+  },
+  "p-frumentius": {
+   "name": "Frumentius",
+   "d": "d. c. 383 · First bishop of Aksum",
+   "sum": "A Syrian captive who brought Christianity to the Ethiopian court; Athanasius consecrated him.",
+   "img": "",
+   "link": "xiii-4",
+   "b": null,
+   "dd": 383,
+   "roles": [
+    "missionary",
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "v-2",
+    "xiii-4"
+   ],
+   "rel": {
+    "t": [
+     "p-athanasius"
+    ]
+   }
+  },
+  "p-ezana": {
+   "name": "Ezana",
+   "d": "4th century · King of Aksum",
+   "sum": "The first Christian king of Ethiopia: on his coins the cross replaces the crescent.",
+   "img": "",
+   "link": "xiii-4",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "v-2",
+    "xiii-4"
+   ]
+  },
+  "p-mesrop-mashtots": {
+   "name": "Mesrop Mashtots",
+   "d": "c. 362–440 · Monk and scholar",
+   "sum": "Invented the Armenian alphabet and began the translation of the Bible into Armenian.",
+   "img": "",
+   "link": "xiii-4",
+   "b": 362,
+   "dd": 440,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "xiii-4"
+   ]
+  },
+  "p-nino-of-georgia": {
+   "name": "Nino of Georgia",
+   "d": "4th century · “Equal to the apostles”",
+   "sum": "A woman whose witness converted the royal house of Kartli, in Georgia.",
+   "img": "",
+   "link": "xiii-4",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "xiii-4"
+   ]
+  },
+  "p-olga-of-kiev": {
+   "name": "Olga of Kiev",
+   "d": "c. 890–969 · Princess of Kiev",
+   "sum": "Baptised in Constantinople; grandmother of Vladimir, who made Rus’ Christian.",
+   "img": "",
+   "link": "xiii-2",
+   "b": 890,
+   "dd": 969,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "xiii-2"
+   ]
+  },
+  "p-sergius-of-radonezh": {
+   "name": "Sergius of Radonezh",
+   "d": "c. 1314–1392 · Monk",
+   "sum": "Founded the Trinity Lavra near Moscow; the father of Russian monastic life.",
+   "img": "i8ae62eaaa",
+   "link": "xiii-2",
+   "b": 1314,
+   "dd": 1392,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "xiii-2"
+   ]
+  },
+  "p-cyril-lucaris": {
+   "name": "Cyril Lucaris",
+   "d": "1572–1638 · Patriarch of Constantinople",
+   "sum": "His confession leaning toward Calvinism was condemned by Orthodox synods after his death.",
+   "img": "",
+   "link": "xiii-3",
+   "b": 1572,
+   "dd": 1638,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "xiii-3"
+   ]
+  },
+  "p-sharbel-makhlouf": {
+   "name": "Sharbel Makhlouf",
+   "d": "1828–1898 · Maronite monk",
+   "sum": "Hermit of Annaya in Lebanon, canonised in 1977.",
+   "img": "",
+   "link": "xiii-5",
+   "b": 1828,
+   "dd": 1898,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xiii-5"
+   ]
+  },
+  "p-rafqa": {
+   "name": "Rafqa (Rebecca) al-Rayes",
+   "d": "1832–1914 · Maronite nun",
+   "sum": "Lebanese nun who bore years of blindness and pain; canonised in 2001.",
+   "img": "",
+   "link": "xiii-5",
+   "b": 1832,
+   "dd": 1914,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xiii-5"
+   ]
+  },
+  "p-gelasius-i": {
+   "name": "Gelasius I",
+   "d": "d. 496 · Bishop of Rome 492–496",
+   "sum": "His letter on the “two powers”, priestly and royal, framed medieval thought on Church and state.",
+   "img": "ic753eca5e",
+   "link": "vii-4",
+   "b": null,
+   "dd": 496,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "vii-4",
+    "p4-j"
+   ]
+  },
+  "p-hormisdas": {
+   "name": "Hormisdas",
+   "d": "d. 523 · Bishop of Rome 514–523",
+   "sum": "His formula ended the Acacian schism with Constantinople in 519.",
+   "img": "",
+   "link": "vii-4",
+   "b": null,
+   "dd": 523,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "v-2",
+    "vii-4",
+    "vii-6",
+    "xiii-5"
+   ]
+  },
+  "p-agatho": {
+   "name": "Agatho",
+   "d": "d. 681 · Bishop of Rome 678–681",
+   "sum": "His letter to the Sixth Council (680–681) shaped its teaching on the two wills of Christ.",
+   "img": "",
+   "link": "vi-6",
+   "b": null,
+   "dd": 681,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "vi-6",
+    "vii-6"
+   ]
+  },
+  "p-constantine-v": {
+   "name": "Constantine V",
+   "d": "718–775 · Emperor 741–775",
+   "sum": "The most determined of the iconoclast emperors; called the Council of Hieria in 754.",
+   "img": "",
+   "link": "viii-3",
+   "b": 718,
+   "dd": 775,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "vi-7",
+    "vi-other",
+    "viii-3"
+   ]
+  },
+  "p-tarasius": {
+   "name": "Tarasius",
+   "d": "d. 806 · Patriarch of Constantinople 784–806",
+   "sum": "Presided at the Second Council of Nicaea (787), which restored the icons.",
+   "img": "",
+   "link": "vi-7",
+   "b": null,
+   "dd": 806,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "vi-7"
+   ]
+  },
+  "p-theodore-the-studite": {
+   "name": "Theodore the Studite",
+   "d": "759–826 · Abbot of Stoudios",
+   "sum": "Defender of the icons and reformer of Byzantine monastic life.",
+   "img": "",
+   "link": "viii-3",
+   "b": 759,
+   "dd": 826,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "vi-7",
+    "vii-5",
+    "viii-3"
+   ],
+   "rel": {
+    "o": [
+     "p-constantine-v"
+    ]
+   }
+  },
+  "p-pepin-the-short": {
+   "name": "Pepin the Short",
+   "d": "c. 714–768 · King of the Franks",
+   "sum": "His gift of lands in Italy to the pope began the Papal States.",
+   "img": "",
+   "link": "viii-2",
+   "b": 714,
+   "dd": 768,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "viii-1",
+    "viii-2"
+   ]
+  },
+  "p-henry-iv-emperor": {
+   "name": "Henry IV",
+   "d": "1050–1106 · King of Germany and emperor",
+   "sum": "Stood barefoot in the snow at Canossa (1077) in his struggle with Gregory VII.",
+   "img": "i7b68de777",
+   "link": "x-1",
+   "b": 1050,
+   "dd": 1106,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-1"
+   ]
+  },
+  "p-urban-ii": {
+   "name": "Urban II",
+   "d": "c. 1035–1099 · Pope 1088–1099",
+   "sum": "Preached the First Crusade at Clermont in 1095.",
+   "img": "",
+   "link": "ix-3",
+   "b": 1035,
+   "dd": 1099,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "ix-3",
+    "x-4"
+   ]
+  },
+  "p-alexios-i-komnenos": {
+   "name": "Alexios I Komnenos",
+   "d": "1057–1118 · Byzantine emperor 1081–1118",
+   "sum": "His appeal for help against the Turks set off the First Crusade.",
+   "img": "",
+   "link": "ix-3",
+   "b": 1057,
+   "dd": 1118,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "ix-3"
+   ]
+  },
+  "p-michael-viii-palaiologos": {
+   "name": "Michael VIII Palaiologos",
+   "d": "1224–1282 · Byzantine emperor 1259–1282",
+   "sum": "Retook Constantinople in 1261 and accepted union with Rome at Lyon in 1274.",
+   "img": "",
+   "link": "ix-4",
+   "b": 1224,
+   "dd": 1282,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "ix-3",
+    "ix-4"
+   ]
+  },
+  "p-gennadios-scholarios": {
+   "name": "Gennadios Scholarios",
+   "d": "c. 1400 – c. 1473 · Patriarch of Constantinople",
+   "sum": "Opposed the union of Florence and became the first patriarch under the Ottomans.",
+   "img": "i1b3a08af4",
+   "link": "xiii-3",
+   "b": 1400,
+   "dd": 1473,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "ix-4",
+    "xiii-3"
+   ],
+   "rel": {
+    "t": [
+     "p-mark-of-ephesus"
+    ],
+    "o": [
+     "p-bessarion"
+    ]
+   }
+  },
+  "p-benedict-of-nursia": {
+   "name": "Benedict of Nursia",
+   "d": "c. 480 – c. 547 · Monk",
+   "sum": "His Rule became the pattern of monastic life in the West.",
+   "img": "ic9bdfaaf4",
+   "link": "x-2",
+   "b": 480,
+   "dd": 547,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "iv-10",
+    "x-2"
+   ]
+  },
+  "p-peter-abelard": {
+   "name": "Peter Abelard",
+   "d": "1079–1142 · Philosopher and theologian",
+   "sum": "Master of the Paris schools; his Sic et non set conflicting authorities side by side.",
+   "img": "",
+   "link": "x-3",
+   "b": 1079,
+   "dd": 1142,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-3"
+   ]
+  },
+  "p-peter-lombard": {
+   "name": "Peter Lombard",
+   "d": "c. 1096–1160 · Bishop of Paris",
+   "sum": "His Sentences was the standard textbook of theology for three centuries.",
+   "img": "",
+   "link": "x-3",
+   "b": 1096,
+   "dd": 1160,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "viii-1",
+    "ix-1",
+    "x-3"
+   ],
+   "rel": {
+    "t": [
+     "p-peter-abelard"
+    ]
+   }
+  },
+  "p-gratian-canonist": {
+   "name": "Gratian",
+   "d": "fl. c. 1140 · Canon lawyer",
+   "sum": "His Decretum brought the Church’s law into one book for the schools of Bologna.",
+   "img": "",
+   "link": "x-5",
+   "b": 1140,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-5"
+   ]
+  },
+  "p-hildegard-of-bingen": {
+   "name": "Hildegard of Bingen",
+   "d": "1098–1179 · Abbess and visionary",
+   "sum": "Abbess, composer and writer of visions, letters and works on nature.",
+   "img": "iba4c1d0df",
+   "link": "x-2",
+   "b": 1098,
+   "dd": 1179,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-2"
+   ]
+  },
+  "p-clare-of-assisi": {
+   "name": "Clare of Assisi",
+   "d": "1194–1253 · Founder of the Poor Clares",
+   "sum": "Follower of Francis; wrote the first rule for women by a woman.",
+   "img": "",
+   "link": "x-2",
+   "b": 1194,
+   "dd": 1253,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-2"
+   ],
+   "rel": {
+    "t": [
+     "p-francis-of-assisi"
+    ]
+   }
+  },
+  "p-bonaventure": {
+   "name": "Bonaventure",
+   "d": "1221–1274 · Franciscan theologian",
+   "sum": "Minister general of the Franciscans and master of theology at Paris.",
+   "img": "",
+   "link": "x-3",
+   "b": 1221,
+   "dd": 1274,
+   "roles": [
+    "theologian",
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-2",
+    "x-3"
+   ]
+  },
+  "p-william-of-ockham": {
+   "name": "William of Ockham",
+   "d": "c. 1287–1347 · Franciscan philosopher",
+   "sum": "Logician of the “razor” who attacked the claims of the Avignon popes.",
+   "img": "",
+   "link": "x-3",
+   "b": 1287,
+   "dd": 1347,
+   "roles": [
+    "theologian",
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-3"
+   ]
+  },
+  "p-catherine-of-siena": {
+   "name": "Catherine of Siena",
+   "d": "1347–1380 · Mystic",
+   "sum": "Urged the pope to return from Avignon to Rome.",
+   "img": "",
+   "link": "x-6",
+   "b": 1347,
+   "dd": 1380,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-2",
+    "x-6"
+   ]
+  },
+  "p-julian-of-norwich": {
+   "name": "Julian of Norwich",
+   "d": "c. 1343 – after 1416 · Anchoress",
+   "sum": "Her Revelations of Divine Love is the earliest surviving book in English known to be by a woman.",
+   "img": "",
+   "link": "x-2",
+   "b": 1343,
+   "dd": 1416,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-2"
+   ]
+  },
+  "p-urban-vi": {
+   "name": "Urban VI",
+   "d": "c. 1318–1389 · Pope 1378–1389",
+   "sum": "His election, and the rival election that followed it, began the Great Western Schism.",
+   "img": "",
+   "link": "x-6",
+   "b": 1318,
+   "dd": 1389,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-6"
+   ]
+  },
+  "p-johann-tetzel": {
+   "name": "Johann Tetzel",
+   "d": "c. 1465–1519 · Dominican preacher",
+   "sum": "His preaching of the indulgence provoked Luther’s Ninety-five Theses.",
+   "img": "i2c0e97750",
+   "link": "xi-1",
+   "b": 1465,
+   "dd": 1519,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xi-1"
+   ]
+  },
+  "p-leo-x": {
+   "name": "Leo X",
+   "d": "1475–1521 · Pope 1513–1521",
+   "sum": "Condemned Luther in 1520 and excommunicated him in 1521.",
+   "img": "",
+   "link": "xi-1",
+   "b": 1475,
+   "dd": 1521,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xi-1",
+    "xi-2"
+   ]
+  },
+  "p-charles-v": {
+   "name": "Charles V",
+   "d": "1500–1558 · Holy Roman Emperor 1519–1556",
+   "sum": "Heard Luther at Worms and fought the Protestant princes.",
+   "img": "",
+   "link": "xi-1",
+   "b": 1500,
+   "dd": 1558,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xi-1",
+    "xi-2",
+    "xi-5",
+    "xii-1"
+   ]
+  },
+  "p-heinrich-bullinger": {
+   "name": "Heinrich Bullinger",
+   "d": "1504–1575 · Reformer of Zurich",
+   "sum": "Zwingli’s successor and author of the Second Helvetic Confession.",
+   "img": "",
+   "link": "xi-3",
+   "b": 1504,
+   "dd": 1575,
+   "roles": [
+    "reformer"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-3"
+   ],
+   "rel": {
+    "s": [
+     "p-huldrych-zwingli"
+    ],
+    "t": [
+     "p-huldrych-zwingli"
+    ]
+   }
+  },
+  "p-conrad-grebel": {
+   "name": "Conrad Grebel",
+   "d": "c. 1498–1526 · Anabaptist leader",
+   "sum": "Performed the first adult rebaptism at Zurich in January 1525.",
+   "img": "",
+   "link": "xi-4",
+   "b": 1498,
+   "dd": 1526,
+   "roles": [
+    "reformer"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-4"
+   ],
+   "rel": {
+    "t": [
+     "p-huldrych-zwingli"
+    ],
+    "o": [
+     "p-huldrych-zwingli"
+    ]
+   }
+  },
+  "p-thomas-muntzer": {
+   "name": "Thomas Müntzer",
+   "d": "c. 1489–1525 · Radical reformer",
+   "sum": "Preacher of the Peasants’ War, executed in 1525.",
+   "img": "",
+   "link": "xi-4",
+   "b": 1489,
+   "dd": 1525,
+   "roles": [
+    "reformer"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-4"
+   ]
+  },
+  "p-john-knox": {
+   "name": "John Knox",
+   "d": "c. 1514–1572 · Scottish reformer",
+   "sum": "Led the Reformed church of Scotland after years with Calvin in Geneva.",
+   "img": "",
+   "link": "xi-3",
+   "b": 1514,
+   "dd": 1572,
+   "roles": [
+    "reformer"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-3"
+   ],
+   "rel": {
+    "t": [
+     "p-john-calvin"
+    ]
+   }
+  },
+  "p-jacobus-arminius": {
+   "name": "Jacobus Arminius",
+   "d": "1560–1609 · Dutch theologian",
+   "sum": "His challenge to the Reformed doctrine of predestination led to the Synod of Dort.",
+   "img": "",
+   "link": "xi-3",
+   "b": 1560,
+   "dd": 1609,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-3"
+   ],
+   "rel": {
+    "t": [
+     "p-john-calvin"
+    ]
+   }
+  },
+  "p-william-tyndale": {
+   "name": "William Tyndale",
+   "d": "c. 1494–1536 · Translator",
+   "sum": "Translated the New Testament from Greek into English; burned near Brussels.",
+   "img": "",
+   "link": "xi-5",
+   "b": 1494,
+   "dd": 1536,
+   "roles": [
+    "reformer",
+    "martyr"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-5"
+   ]
+  },
+  "p-thomas-more": {
+   "name": "Thomas More",
+   "d": "1478–1535 · Lord Chancellor of England",
+   "sum": "Executed for refusing to accept Henry VIII as head of the Church.",
+   "img": "",
+   "link": "xi-5",
+   "b": 1478,
+   "dd": 1535,
+   "roles": [
+    "martyr"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xi-5"
+   ],
+   "rel": {
+    "o": [
+     "p-henry-viii"
+    ]
+   }
+  },
+  "p-elizabeth-i": {
+   "name": "Elizabeth I",
+   "d": "1533–1603 · Queen of England 1558–1603",
+   "sum": "Her settlement of 1559 fixed the shape of the Church of England.",
+   "img": "iafcb5542d",
+   "link": "xi-5",
+   "b": 1533,
+   "dd": 1603,
+   "roles": [
+    "ruler"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xi-5"
+   ],
+   "rel": {
+    "s": [
+     "p-henry-viii"
+    ]
+   }
+  },
+  "p-paul-iii": {
+   "name": "Paul III",
+   "d": "1468–1549 · Pope 1534–1549",
+   "sum": "Approved the Jesuits and opened the Council of Trent.",
+   "img": "id4916dc53",
+   "link": "xii-1",
+   "b": 1468,
+   "dd": 1549,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xii-1",
+    "xii-2",
+    "xii-3",
+    "xii-4",
+    "xiv-1",
+    "xiv-4"
+   ]
+  },
+  "p-pius-v": {
+   "name": "Pius V",
+   "d": "1504–1572 · Pope 1566–1572",
+   "sum": "Published the reformed Missal, Breviary and Catechism that carried out Trent.",
+   "img": "",
+   "link": "xii-1",
+   "b": 1504,
+   "dd": 1572,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xi-5",
+    "xii-1",
+    "p4-e"
+   ]
+  },
+  "p-charles-borromeo": {
+   "name": "Charles Borromeo",
+   "d": "1538–1584 · Archbishop of Milan",
+   "sum": "The model of the reforming bishop after Trent.",
+   "img": "",
+   "link": "xii-1",
+   "b": 1538,
+   "dd": 1584,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xii-1"
+   ]
+  },
+  "p-francis-xavier": {
+   "name": "Francis Xavier",
+   "d": "1506–1552 · Jesuit missionary",
+   "sum": "Founding companion of the Jesuits; missionary in India, the East Indies and Japan.",
+   "img": "idba0ba6a8",
+   "link": "xii-4",
+   "b": 1506,
+   "dd": 1552,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xii-2",
+    "xii-4"
+   ],
+   "rel": {
+    "t": [
+     "p-ignatius-of-loyola"
+    ]
+   }
+  },
+  "p-philip-neri": {
+   "name": "Philip Neri",
+   "d": "1515–1595 · Founder of the Oratory",
+   "sum": "The cheerful “apostle of Rome”, priest to a city in renewal.",
+   "img": "",
+   "link": "xii-2",
+   "b": 1515,
+   "dd": 1595,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xii-2"
+   ]
+  },
+  "p-francis-de-sales": {
+   "name": "Francis de Sales",
+   "d": "1567–1622 · Bishop of Geneva",
+   "sum": "Spiritual writer of the Introduction to the Devout Life.",
+   "img": "",
+   "link": "xii-2",
+   "b": 1567,
+   "dd": 1622,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xii-2"
+   ]
+  },
+  "p-robert-bellarmine": {
+   "name": "Robert Bellarmine",
+   "d": "1542–1621 · Jesuit cardinal",
+   "sum": "The leading Catholic controversialist; took part in the first Galileo affair.",
+   "img": "",
+   "link": "xii-2",
+   "b": 1542,
+   "dd": 1621,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xii-2",
+    "xiv-1"
+   ]
+  },
+  "p-baruch-spinoza": {
+   "name": "Baruch Spinoza",
+   "d": "1632–1677 · Philosopher",
+   "sum": "Pioneered the critical reading of the Bible as a historical book.",
+   "img": "",
+   "link": "xiv-6",
+   "b": 1632,
+   "dd": 1677,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "xiv-2",
+    "xiv-6"
+   ]
+  },
+  "p-philipp-jakob-spener": {
+   "name": "Philipp Jakob Spener",
+   "d": "1635–1705 · Lutheran pastor",
+   "sum": "Father of Pietism: his Pia desideria (1675) called for a religion of the heart.",
+   "img": "",
+   "link": "xiv-3",
+   "b": 1635,
+   "dd": 1705,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-3"
+   ]
+  },
+  "p-august-hermann-francke": {
+   "name": "August Hermann Francke",
+   "d": "1663–1727 · Pietist leader",
+   "sum": "Built the orphanage, schools and mission centre at Halle.",
+   "img": "",
+   "link": "xiv-3",
+   "b": 1663,
+   "dd": 1727,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-3"
+   ],
+   "rel": {
+    "t": [
+     "p-philipp-jakob-spener"
+    ]
+   }
+  },
+  "p-nicolaus-zinzendorf": {
+   "name": "Nicolaus von Zinzendorf",
+   "d": "1700–1760 · Moravian leader",
+   "sum": "Sheltered the Moravian refugees at Herrnhut and sent missionaries across the world.",
+   "img": "",
+   "link": "xiv-3",
+   "b": 1700,
+   "dd": 1760,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-3"
+   ],
+   "rel": {
+    "t": [
+     "p-august-hermann-francke"
+    ]
+   }
+  },
+  "p-jonathan-edwards": {
+   "name": "Jonathan Edwards",
+   "d": "1703–1758 · Theologian",
+   "sum": "Preacher and theologian of the Great Awakening in New England.",
+   "img": "i4b9c28830",
+   "link": "xiv-3",
+   "b": 1703,
+   "dd": 1758,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-3"
+   ]
+  },
+  "p-george-whitefield": {
+   "name": "George Whitefield",
+   "d": "1714–1770 · Evangelist",
+   "sum": "Open-air preacher of the Awakening on both sides of the Atlantic.",
+   "img": "i8fbab03b5",
+   "link": "xiv-3",
+   "b": 1714,
+   "dd": 1770,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-3"
+   ],
+   "rel": {
+    "t": [
+     "p-john-wesley"
+    ]
+   }
+  },
+  "p-charles-wesley": {
+   "name": "Charles Wesley",
+   "d": "1707–1788 · Hymn writer",
+   "sum": "Brother of John Wesley; wrote some six thousand hymns.",
+   "img": "",
+   "link": "xiv-3",
+   "b": 1707,
+   "dd": 1788,
+   "roles": [
+    "other"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-3"
+   ],
+   "rel": {
+    "t": [
+     "p-john-wesley"
+    ]
+   }
+  },
+  "p-voltaire": {
+   "name": "Voltaire",
+   "d": "1694–1778 · Writer",
+   "sum": "The Enlightenment’s sharpest critic of the churches.",
+   "img": "ibf42571c2",
+   "link": "xiv-2",
+   "b": 1694,
+   "dd": 1778,
+   "roles": [
+    "other"
+   ],
+   "trad": "Jewish & Roman world",
+   "ep": [
+    "xiv-2"
+   ]
+  },
+  "p-immanuel-kant": {
+   "name": "Immanuel Kant",
+   "d": "1724–1804 · Philosopher",
+   "sum": "Set religion “within the bounds of reason alone”.",
+   "img": "",
+   "link": "xiv-2",
+   "b": 1724,
+   "dd": 1804,
+   "roles": [
+    "other"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-2"
+   ]
+  },
+  "p-william-carey": {
+   "name": "William Carey",
+   "d": "1761–1834 · Baptist missionary",
+   "sum": "Pioneer of the modern Protestant mission, in India.",
+   "img": "",
+   "link": "xiv-4",
+   "b": 1761,
+   "dd": 1834,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-4"
+   ]
+  },
+  "p-david-livingstone": {
+   "name": "David Livingstone",
+   "d": "1813–1873 · Missionary and explorer",
+   "sum": "Scottish missionary in Africa and campaigner against the slave trade.",
+   "img": "if271f7563",
+   "link": "xiv-4",
+   "b": 1813,
+   "dd": 1873,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xiv-4"
+   ]
+  },
+  "p-leo-xiii": {
+   "name": "Leo XIII",
+   "d": "1810–1903 · Pope 1878–1903",
+   "sum": "His Rerum novarum (1891) began modern Catholic social teaching.",
+   "img": "",
+   "link": "xiv-7",
+   "b": 1810,
+   "dd": 1903,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "x-3",
+    "xiv-5",
+    "xiv-6",
+    "xiv-7",
+    "xv-5"
+   ]
+  },
+  "p-pius-x": {
+   "name": "Pius X",
+   "d": "1835–1914 · Pope 1903–1914",
+   "sum": "Condemned Modernism in 1907 and encouraged frequent communion.",
+   "img": "",
+   "link": "xiv-6",
+   "b": 1835,
+   "dd": 1914,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xiv-6",
+    "xv-5"
+   ],
+   "rel": {
+    "s": [
+     "p-leo-xiii"
+    ]
+   }
+  },
+  "p-benedict-xv": {
+   "name": "Benedict XV",
+   "d": "1854–1922 · Pope 1914–1922",
+   "sum": "Pleaded for peace through the First World War.",
+   "img": "",
+   "link": "xv-1",
+   "b": 1854,
+   "dd": 1922,
+   "roles": [
+    "pope"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "xv-1"
+   ],
+   "rel": {
+    "s": [
+     "p-pius-x"
+    ]
+   }
+  },
+  "p-tikhon-of-moscow": {
+   "name": "Tikhon of Moscow",
+   "d": "1865–1925 · Patriarch of Moscow 1917–1925",
+   "sum": "The first patriarch since Peter the Great; led the Russian Church into Soviet persecution.",
+   "img": "",
+   "link": "xv-2",
+   "b": 1865,
+   "dd": 1925,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "xv-2"
+   ]
+  },
+  "p-charles-parham": {
+   "name": "Charles Parham",
+   "d": "1873–1929 · Holiness preacher",
+   "sum": "Taught that speaking in tongues is the sign of baptism in the Spirit.",
+   "img": "",
+   "link": "xv-3",
+   "b": 1873,
+   "dd": 1929,
+   "roles": [
+    "other"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xv-3"
+   ]
+  },
+  "p-billy-graham": {
+   "name": "Billy Graham",
+   "d": "1918–2018 · Evangelist",
+   "sum": "American evangelist who preached to more people in person than anyone before him.",
+   "img": "",
+   "link": "xv-3",
+   "b": 1918,
+   "dd": 2018,
+   "roles": [
+    "missionary"
+   ],
+   "trad": "Protestant",
+   "ep": [
+    "xv-3"
+   ]
+  },
+  "p-benedict-xvi": {
+   "name": "Benedict XVI",
+   "d": "1927–2022 · Pope 2005–2013",
+   "sum": "Theologian pope; the first to resign since the Middle Ages.",
+   "img": "",
+   "link": "xv-5",
+   "b": 1927,
+   "dd": 2022,
+   "roles": [
+    "pope",
+    "theologian"
+   ],
+   "trad": "Catholic",
+   "ep": [
+    "ix-5",
+    "xv-5"
+   ],
+   "rel": {
+    "s": [
+     "p-john-paul-ii"
+    ]
+   }
+  },
+  "p-kirill-of-moscow": {
+   "name": "Kirill of Moscow",
+   "d": "b. 1946 · Patriarch of Moscow from 2009",
+   "sum": "His support for the war against Ukraine divided world Orthodoxy.",
+   "img": "",
+   "link": "xv-2",
+   "b": 1946,
+   "dd": null,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Orthodox",
+   "ep": [
+    "xv-2",
+    "xv-6"
+   ]
   }
  },
  "creeds": {

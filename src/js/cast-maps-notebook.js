@@ -43,8 +43,18 @@ function openBio(pid, from){
   $(".bio-card", bio).innerHTML = '<div class="bio-hd" style="--bsc:'+(sc||"#666")+'"><div class="bio-ph">'+(im?'<img src="'+im.src+'" alt="">':'')+'</div><div><h3>'+esc(p.name)+'</h3><p>'+esc(p.d)+'</p></div><button type="button" class="bio-x" aria-label="Close">✕</button></div>'+
     '<p class="bio-sum">'+esc(p.sum)+'</p>'+
     (eps.length?'<div class="bio-eps"><h4>Appears in '+eps.length+' episode'+(eps.length>1?'s':'')+'</h4>'+eps.map(function(e){ return '<a href="#'+e+'" data-bio-close><b>'+esc(EP[e].g)+'</b><span>'+esc(EP[e].t)+'</span></a>'; }).join("")+'</div>':'')+
+    relHTML(pid)+
     (p.link?'<a class="bio-more" href="#'+p.link+'" data-bio-close>Read more →</a>':'')+'<a class="bio-more" href="#ref-people" data-bio-close>All people</a>';
   bio.hidden = false; requestAnimationFrame(function(){ bio.classList.add("on"); }); $(".bio-x", bio).focus(); haptic("tick");
+}
+/* who taught, succeeded and opposed whom (X.json people[].rel; the reverse is worked out here) */
+function relHTML(pid){
+  var P = X.people||{}, me = P[pid]||{}, r = me.rel||{}, back = {t:[], s:[], o:[]};
+  Object.keys(P).forEach(function(k){ var q = P[k].rel; if(!q) return; ["t","s","o"].forEach(function(x){ if((q[x]||[]).indexOf(pid) >= 0) back[x].push(k); }); });
+  var opp = (r.o||[]).concat(back.o.filter(function(k){ return (r.o||[]).indexOf(k) < 0; }));
+  var rows = [["Learned from", r.t], ["Taught", back.t], ["Succeeded", r.s], ["Succeeded by", back.s], ["In conflict with", opp]].filter(function(x){ return x[1] && x[1].length; });
+  if(!rows.length) return "";
+  return '<div class="bio-rel">'+rows.map(function(x){ return '<p><i>'+x[0]+'</i> '+x[1].filter(function(k){ return P[k]; }).map(function(k){ return '<button type="button" class="prel" data-person="'+k+'">'+esc(P[k].name)+'</button>'; }).join(", ")+'</p>'; }).join("")+'</div>';
 }
 function closeBio(){ bio.classList.remove("on"); clearTimeout(bioT); bioT = setTimeout(function(){ bio.hidden = true; }, reduce?0:250); if(bioLast && bioLast.focus) bioLast.focus({preventScroll:true}); }
 document.addEventListener("click", function(e){

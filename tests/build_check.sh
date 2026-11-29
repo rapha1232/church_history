@@ -28,3 +28,12 @@ if ! git diff --quiet -- site/bible/studies.js; then
   exit 1
 fi
 echo "ok   ready-made study quotations verified against their sources"
+
+python3 tools/people.py --check
+echo "ok   people directory matches its data"
+
+python3 tools/traditions.py --check
+echo "ok   what the churches teach: every quotation verified against its source"
+
+python3 tools/l10n.py --check
+echo "ok   translations complete, links kept, built files current"

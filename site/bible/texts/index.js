@@ -1916,5 +1916,312 @@ __FTI([
 ],
 "words": 7776,
 "orig": "la"
+},
+{
+"id": "ephrem-nat",
+"author": "Ephrem the Syrian",
+"title": "Hymns on the Nativity",
+"cite": "Ephrem, Nat.",
+"date": "c. 360–373",
+"ed": "Nicene and Post-Nicene Fathers, second series, vol. 13, ed. Philip Schaff and Henry Wace (1898)",
+"tr": "J. B. Morris",
+"src": "https://www.ccel.org/ccel/schaff/npnf213",
+"brackets": "Square brackets mark words supplied by the translators. Notes are the translators’ and editors’.",
+"chapters": [
+[
+"1",
+"",
+0
+],
+[
+"2",
+"",
+0
+],
+[
+"3",
+"",
+0
+],
+[
+"4",
+"",
+0
+],
+[
+"5",
+"",
+0
+],
+[
+"6",
+"",
+0
+],
+[
+"7",
+"",
+0
+],
+[
+"8",
+"",
+0
+],
+[
+"9",
+"",
+0
+],
+[
+"10",
+"",
+0
+],
+[
+"11",
+"",
+0
+],
+[
+"12",
+"",
+0
+],
+[
+"13",
+"",
+0
+],
+[
+"14",
+"",
+0
+],
+[
+"15",
+"",
+0
+],
+[
+"16",
+"",
+0
+],
+[
+"17",
+"",
+0
+],
+[
+"18",
+"",
+0
+],
+[
+"19",
+"",
+0
+]
+],
+"words": 24533
+},
+{
+"id": "ephrem-epiph",
+"author": "Ephrem the Syrian",
+"title": "Hymns for the Feast of the Epiphany",
+"cite": "Ephrem, Epiph.",
+"date": "4th century (attributed; some hymns may be later)",
+"ed": "Nicene and Post-Nicene Fathers, second series, vol. 13, ed. Philip Schaff and Henry Wace (1898)",
+"tr": "A. Edward Johnston",
+"src": "https://www.ccel.org/ccel/schaff/npnf213",
+"brackets": "Square brackets mark words supplied by the translators. Notes are the translators’ and editors’.",
+"chapters": [
+[
+"1",
+"",
+0
+],
+[
+"2",
+"",
+0
+],
+[
+"3",
+"",
+0
+],
+[
+"4",
+"",
+0
+],
+[
+"5",
+"",
+0
+],
+[
+"6",
+"",
+0
+],
+[
+"7",
+"",
+0
+],
+[
+"8",
+"",
+0
+],
+[
+"9",
+"",
+0
+],
+[
+"10",
+"",
+0
+],
+[
+"11",
+"",
+0
+],
+[
+"12",
+"",
+0
+],
+[
+"13",
+"Hymn of the Baptized",
+0
+],
+[
+"14",
+"Hymn concerning our Lord and John",
+0
+],
+[
+"15",
+"",
+0
+]
+],
+"words": 13749
+},
+{
+"id": "ephrem-pearl",
+"author": "Ephrem the Syrian",
+"title": "The Pearl: Seven Hymns on the Faith",
+"cite": "Ephrem, Pearl",
+"date": "c. 360–373",
+"ed": "Nicene and Post-Nicene Fathers, second series, vol. 13, ed. Philip Schaff and Henry Wace (1898)",
+"tr": "J. B. Morris",
+"src": "https://www.ccel.org/ccel/schaff/npnf213",
+"brackets": "Square brackets mark words supplied by the translators. Notes are the translators’ and editors’.",
+"chapters": [
+[
+"1",
+"",
+0
+],
+[
+"2",
+"",
+0
+],
+[
+"3",
+"",
+0
+],
+[
+"4",
+"",
+0
+],
+[
+"5",
+"",
+0
+],
+[
+"6",
+"",
+0
+],
+[
+"7",
+"",
+0
+]
+],
+"words": 4757
+},
+{
+"id": "aphrahat",
+"author": "Aphrahat, “the Persian Sage”",
+"title": "Select Demonstrations",
+"cite": "Aphrahat, Dem.",
+"date": "336–345 (dated by the author)",
+"ed": "Nicene and Post-Nicene Fathers, second series, vol. 13, ed. Philip Schaff and Henry Wace (1898)",
+"tr": "J. Gwynn",
+"src": "https://www.ccel.org/ccel/schaff/npnf213",
+"brackets": "Square brackets mark words supplied by the translators. Notes are the translators’ and editors’.",
+"chapters": [
+[
+"0",
+"Letter of an inquirer",
+0
+],
+[
+"1",
+"Of Faith",
+0
+],
+[
+"5",
+"Of Wars",
+0
+],
+[
+"6",
+"Of Monks",
+0
+],
+[
+"8",
+"Of the Resurrection of the Dead",
+0
+],
+[
+"10",
+"Of Pastors",
+0
+],
+[
+"17",
+"Of Christ the Son of God",
+0
+],
+[
+"21",
+"Of Persecution",
+0
+],
+[
+"22",
+"Of Death and the Latter Times",
+0
+]
+],
+"words": 48893,
+"orig": "syr"
 }
 ]);

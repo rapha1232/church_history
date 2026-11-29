@@ -27,12 +27,12 @@ import org.json.JSONObject;
 
 /** Everything the home-screen and lock-screen widgets show: content, per-widget style, sizes and actions. */
 class Widgets {
-    static final int QUOTE = 0, VERSE = 1, OTD = 2, CONT = 3, PLAN = 4, VBIG = 5, TODAY = 6;
-    static final String[] KEYS = {"quote", "verse", "otd", "continue", "plan", "verse_large", "today"};
+    static final int QUOTE = 0, VERSE = 1, OTD = 2, CONT = 3, PLAN = 4, VBIG = 5, TODAY = 6, SAINT = 7, WORD = 8;
+    static final String[] KEYS = {"quote", "verse", "otd", "continue", "plan", "verse_large", "today", "saint", "word"};
     static final int[] NAMES = {R.string.widget_name, R.string.w_verse, R.string.w_otd, R.string.w_continue,
-            R.string.w_plan, R.string.w_vbig, R.string.w_today};
+            R.string.w_plan, R.string.w_vbig, R.string.w_today, R.string.w_saint, R.string.w_word};
     static final Class<?>[] PROVIDERS = {QuoteWidget.class, VerseWidget.class, OtdWidget.class, ContinueWidget.class,
-            PlanWidget.class, VerseLargeWidget.class, TodayWidget.class};
+            PlanWidget.class, VerseLargeWidget.class, TodayWidget.class, SaintWidget.class, WordWidget.class};
 
     /* themes: 0 Night (the app), 1 Auto (Material You / follows dark mode), 2 Light, 3 Parchment, 4 Glass */
     static final int[] THEMES = {R.string.th_night, R.string.th_auto, R.string.th_light, R.string.th_parch, R.string.th_glass};
@@ -56,7 +56,8 @@ class Widgets {
     static String up(Context c, int id) { return s(c, id).toUpperCase(loc(c)); }
     static final String WP = "widgets";
 
-    static JSONArray verses, otd;
+    static JSONArray verses, otd, glossary;
+    static JSONObject saints;
 
     /* ---------------- data ---------------- */
 
@@ -128,6 +129,34 @@ class Widgets {
         return ep.matches("[a-z]{1,5}-[0-9]{1,3}") ? ep : "ref-otd";
     }
 
+    /** The saints and feasts of today, or of the first day after it that has any (moved on by off days with the arrow). */
+    static JSONObject saints(Context c) {
+        try { if (saints == null) saints = new JSONObject(asset(c, "saints.json")); } catch (Exception e) { saints = new JSONObject(); }
+        return saints;
+    }
+
+    /** The glossary: [[term, definition, episode], …], in the app's language when a translation is bundled. */
+    static JSONArray glossary(Context c) {
+        try {
+            if (glossary == null) {
+                String l = loc(c).getLanguage(), t = asset(c, "glossary_" + l + ".json");
+                glossary = new JSONArray(t.length() > 0 ? t : asset(c, "glossary.json"));
+            }
+        } catch (Exception e) { glossary = new JSONArray(); }
+        return glossary;
+    }
+
+    static final String[] TRAD = {"R", "B", "M", "A"};
+    static final int[] TRAD_NAMES = {R.string.c_t_roman, R.string.c_t_byz, R.string.c_t_maronite, R.string.c_t_anglican};
+
+    static String trads(Context c, String t) {
+        StringBuilder b = new StringBuilder();
+        for (int i = 0; i < TRAD.length; i++) if (t.contains(TRAD[i])) b.append(b.length() > 0 ? " · " : "").append(s(c, TRAD_NAMES[i]));
+        return b.toString();
+    }
+
+    static String safeHash(String h, String fallback) { return h != null && h.matches("[A-Za-z0-9~_-]{1,80}") ? h : fallback; }
+
     static String verseHash(JSONObject o) {
         return o == null ? "bible" : "bible~web~" + o.optString("b") + "~" + o.optInt("c") + "~" + o.optInt("v");
     }
@@ -140,7 +169,7 @@ class Widgets {
     }
 
     static boolean hasOrig(int kind) { return kind == VERSE || kind == VBIG || kind == TODAY; }
-    static boolean hasButtons(int kind) { return kind == QUOTE || kind == VERSE || kind == VBIG || kind == OTD; }
+    static boolean hasButtons(int kind) { return kind == QUOTE || kind == VERSE || kind == VBIG || kind == OTD || kind == SAINT || kind == WORD; }
     static boolean isPersonal(int kind) { return kind == CONT || kind == PLAN; }
 
     static Opt opt(Context c, int id, int kind) {
@@ -212,6 +241,33 @@ class Widgets {
             k.label = up(c, now ? R.string.c_otd : R.string.c_coming); k.meta = dayMonth(c, r).toUpperCase(loc(c));
             k.text = r.optString(3); k.by = otdBy(c, r); k.hash = otdHash(r);
             k.share = dayMonth(c, r) + (r.isNull(2) ? "" : ", " + r.optInt(2)) + ": " + r.optString(3);
+        } else if (kind == SAINT) {
+            k.nextable = true; k.hash = "ref-calendar";
+            Calendar day = Calendar.getInstance(); day.add(Calendar.DAY_OF_MONTH, off);
+            java.util.List<String[]> list = Feasts.on(saints(c), day);
+            int tries = 0;
+            while (list.isEmpty() && tries++ < 40) { day.add(Calendar.DAY_OF_MONTH, 1); list = Feasts.on(saints(c), day); }
+            boolean now = tries == 0 && off == 0;
+            k.label = up(c, now ? R.string.c_saint : R.string.c_coming);
+            k.meta = new SimpleDateFormat(android.text.format.DateFormat.getBestDateTimePattern(loc(c), "dMMMM"), loc(c)).format(day.getTime()).toUpperCase(loc(c));
+            if (list.isEmpty()) { k.text = s(c, R.string.c_browse_year); return k; }
+            String[] first = list.get(0);
+            for (String[] r : list) if (r[3].length() > 0) { first = r; break; }
+            StringBuilder names = new StringBuilder(first[0]);
+            for (String[] r : list) if (r != first && names.length() < 90) names.append("\n").append(r[0]);
+            k.text = names.toString();
+            k.by = first[2].length() > 0 ? first[2] : trads(c, first[1]);
+            k.hash = safeHash(first[3], "ref-calendar");
+            k.share = first[0] + (first[2].length() > 0 ? " — " + first[2] : "");
+        } else if (kind == WORD) {
+            JSONArray g = glossary(c); int n = g.length(); k.nextable = true; k.hash = "ref-glossary";
+            k.label = up(c, off == 0 ? R.string.c_word : R.string.c_glossary);
+            if (n == 0) { k.text = s(c, R.string.c_browse_year); return k; }
+            JSONArray e = g.optJSONArray(((Daily.dayIndex(n) + off) % n + n) % n);
+            if (e == null) return k;
+            k.text = e.optString(0) + ": " + e.optString(1); k.by = s(c, R.string.c_glossary);
+            k.share = e.optString(0) + ": " + e.optString(1);
+            k.hash = safeHash(e.optString(2), "ref-glossary");
         } else if (kind == CONT) {
             String t = p.getString("pt", ""), sub = p.getString("ps", "");
             k.label = up(c, R.string.w_continue); k.hash = p.getString("ph", "home");
