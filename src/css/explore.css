@@ -161,3 +161,25 @@
 /* the arrow links after a summary: underlined, so they do not depend on colour alone */
 a.go{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .gd-tw:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* the Maronite liturgy page */
+.mr-days{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.mr-day{border:1px solid var(--rule);border-radius:var(--r-md,10px);padding:12px 14px;background:var(--elev,transparent)}
+.mr-day h4{margin:2px 0;font:600 1.1rem/1.3 var(--font-display);text-wrap:balance}
+.mr-season{margin:0 0 6px;font:13px/1.4 var(--font-ui);color:var(--muted)}
+.mr-refs{display:flex;flex-wrap:wrap;margin:4px 0}
+.mr-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mr-order{max-width:var(--measure);padding-left:1.4em}
+.mr-order li{margin:0 0 10px;line-height:1.55}
+.mr-order b,.mr-feasts b{display:block;font:600 14.5px/1.4 var(--font-ui)}
+.mr-feasts{max-width:var(--measure);list-style:none;padding:0}
+.mr-feasts li{padding:8px 0;border-top:1px dashed var(--rule)}
+.mr-dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;max-width:var(--measure);margin:10px 0}
+.mr-dl dt{font:600 14.5px/1.5 var(--font-ui);color:var(--rubric)}
+.mr-dl dd{margin:0;line-height:1.5}
+.mr-year{overflow-x:auto}
+.mr-tab{border-collapse:collapse;font:14px/1.45 var(--font-ui);max-width:860px}
+.mr-tab th,.mr-tab td{padding:9px 10px;border-top:1px solid var(--rule);vertical-align:top;text-align:left}
+.mr-tab thead th{border-top:0;border-bottom:2px solid var(--rule-strong)}
+.mr-tab tbody th{color:var(--rubric);white-space:nowrap}
+.mr-when{color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:560px){.mr-dl{grid-template-columns:1fr}.mr-dl dd{margin-bottom:6px}.mr-tab tbody th{white-space:normal}}

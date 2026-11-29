@@ -26,7 +26,7 @@ function accentRow(){
 setTimeout(accentRow, 400); document.addEventListener("click", function(e){ if(e.target.closest("#rsBtn")) setTimeout(accentRow, 30); });
 
 /* ---------- onboarding ---------- */
-var TRADS = [["catholic","Catholic","Douay–Rheims and the World English Bible (Catholic canon); daily Mass readings","webc","cath"],["orthodox","Orthodox","The Septuagint canon in modern English; the Orthodox lectionary","webo","orth"],
+var TRADS = [["catholic","Catholic","Douay–Rheims and the World English Bible (Catholic canon); daily Mass readings","webc","cath"],["maronite","Maronite","The Catholic canon in modern English; the Maronite calendar and readings of the Qurbono","webc","maro"],["orthodox","Orthodox","The Septuagint canon in modern English; the Orthodox lectionary","webo","orth"],
   ["protestant","Protestant","The 66-book Bible in modern English; the Anglican daily office","web","bcp"],["anglican","Anglican","The King James Version with Apocrypha; the Book of Common Prayer readings","kjva","bcp"],["exploring","Just exploring","Start with the World English Bible; change any time","web","bcp"]];
 function onboard(force){
   if(!force && (get("hcc.onb", 0) || /^#(bible~|ref-|[a-z]+-\d)/.test(location.hash))) return;

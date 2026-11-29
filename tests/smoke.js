@@ -21,6 +21,7 @@ const ROUTES = [
   ['bible-arabic', PHONE, '#bible~arb~JOH~3~16'], ['calendar', PHONE, '#ref-calendar'], ['succession', PHONE, '#ref-succession'],
   ['heresies', PHONE, '#ref-heresies'], ['buildings', PHONE, '#ref-buildings'], ['icons', PHONE, '#ref-icons'], ['spread', PHONE, '#ref-spread'],
   ['tools', PHONE, '#ref-tools'], ['traditions', PHONE, '#ref-traditions'], ['rites', PHONE, '#ref-rites'], ['rites-desktop', DESK, '#ref-rites'],
+  ['maronite', PHONE, '#ref-maronite'], ['calendar-maronite', PHONE, '#ref-calendar~maronite'],
   ['fathers-syriac', PHONE, '#ref-fathers~aphrahat~1'], ['spread-year', PHONE, '#ref-spread~451'],
 ];
 

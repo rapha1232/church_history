@@ -34,7 +34,7 @@ var FEATURES = [
 
   ["bible", 1, "The Bible in ten editions", "KJV, WEB, Douay–Rheims, the Septuagint, the Vulgate, the Arabic Bible and more, with a reader built for long reading.", "scripture read edition kjv web douay vulgate arabic septuagint"],
   ["bible:search", 1, "Search the Bible", "Every verse with your words, in the edition you are reading.", "find verse word concordance"],
-  ["bible:today", 1, "Today’s readings", "The day’s lectionary for Catholic, Orthodox and Anglican traditions.", "lectionary daily readings mass liturgy office"],
+  ["bible:today", 1, "Today’s readings", "The day’s lectionary for Catholic, Maronite, Orthodox and Anglican traditions, with the coming Sundays.", "lectionary daily readings mass liturgy office sunday maronite qurbono"],
   ["bible:plans", 1, "Bible reading plans", "Read the Bible in a year, the New Testament, the Psalms and more, with reminders.", "plan year schedule"],
   ["bible:notes", 1, "Your Bible highlights and notes", "Highlights, bookmarks, tags and notes on verses, searchable and exportable.", "highlight tags bookmarks"],
   ["bible:topics", 1, "Topics", "Verses gathered by subject: grace, prayer, forgiveness and hundreds more.", "subject theme topical"],
@@ -53,6 +53,7 @@ var FEATURES = [
   ["prayers", 2, "Prayers", "Prayers for every hour and need, from the whole Church, sorted by theme.", "prayer pray morning evening psalm"],
   ["ref-calendar", 2, "Saints and feasts", "The Church’s year in the Roman, Byzantine, Maronite and Anglican calendars.", "saint feast calendar easter pascha lent advent"],
   ["ref-otd", 2, "On this day", "Councils, deaths and turning points, day by day.", "anniversary today date"],
+  ["ref-maronite", 2, "The Maronite liturgy", "The Holy Qurbono step by step, daily prayer, the eight seasons and today’s Maronite readings.", "maronite qurbono syriac lebanon antioch maron sharbel liturgy anaphora season readings calendar"],
   ["ref-rites", 2, "One rite, many names", "The same parts of the liturgy and the Church’s life as the Roman, Byzantine, Maronite and Anglican traditions name them.", "liturgy rite mass qurbono anaphora vestments glossary terms names"],
   ["ref-buildings", 7, "Church buildings and the liturgy", "How the shape of a church follows what happens inside it.", "architecture basilica cathedral iconostasis altar"],
   ["ref-icons", 7, "How to read an icon", "Types, colours and gestures: how to read an icon like a text.", "icon art byzantine colours"],
@@ -107,7 +108,7 @@ var BY_TOPIC = {
   controversy: ["ref-controversies", "ref-heresies"], authority: ["ref-doctrines", "ref-succession", "ref-traditions"], papacy: ["ref-succession", "ref-doctrines"],
   "east-west": ["ref-tree", "ref-compare", "ref-rites"], schism: ["ref-tree", "ref-churches"], scripture: ["bible-canon", "bible"], canon: ["bible-canon", "bible-dcnt"],
   liturgy: ["ref-rites", "ref-buildings"], ministry: ["ref-rites", "ref-succession"], icons: ["ref-icons", "ref-gallery"], art: ["ref-icons", "ref-gallery"],
-  fathers: ["ref-fathers", "bible:fathers"], missions: ["ref-spread", "ref-atlas"], east: ["ref-rites", "ref-churches", "ref-spread"], maronite: ["ref-rites", "ref-calendar"],
+  fathers: ["ref-fathers", "bible:fathers"], missions: ["ref-spread", "ref-atlas"], east: ["ref-rites", "ref-churches", "ref-spread"], maronite: ["ref-maronite", "ref-rites", "ref-calendar"],
   "oriental-orthodox": ["ref-churches", "ref-tree"], "church-of-the-east": ["ref-churches", "ref-spread"], reformation: ["ref-traditions", "ref-texts"],
   lutheran: ["ref-traditions", "ref-texts"], reformed: ["ref-traditions", "ref-texts"], anglican: ["ref-traditions", "ref-rites"], anabaptist: ["ref-traditions"],
   "catholic-reform": ["ref-traditions", "ref-texts"], doctrine: ["ref-traditions", "ref-doctrines"], comparison: ["ref-traditions", "ref-compare"],
@@ -221,9 +222,10 @@ addEventListener("hcc:lang", function(){ route(); });
 
 /* ====================================================================== 3. home: something to try, and what is new */
 /* features added in this version: shown once on the home page, and marked "New" in the list */
-var NEW_V = "26", NEW = ["ref-tools", "ref-traditions", "ref-rites", "bible:places", "bible:fathers", "do:sync", "ref-people", "ref-fathers", "ref-calendar", "ref-glossary", "do:widgets"];
-var NEW_TEXT = {"ref-people": "More people, and who taught, succeeded and opposed whom", "ref-fathers": "Ephrem and Aphrahat, the great Syriac Fathers, with the Syriac originals",
-  "bible:fathers": "Now also searches everything the Fathers wrote on the Bible, by word", "ref-calendar": "Today’s saints on the home page, with their Gospel reading",
+var NEW_V = "27", NEW = ["ref-maronite", "bible:today", "ref-calendar", "ref-tools", "ref-traditions", "ref-rites", "bible:places", "bible:fathers", "do:sync", "ref-people", "ref-fathers", "ref-calendar", "ref-glossary", "do:widgets"];
+var NEW_TEXT = {"ref-maronite": "The Maronite liturgy, calendar and readings, every day from 2023 to 2040", "bible:today": "Maronite readings, and the coming Sundays for every tradition",
+  "ref-people": "More people, and who taught, succeeded and opposed whom", "ref-fathers": "Ephrem and Aphrahat, the great Syriac Fathers, with the Syriac originals",
+  "bible:fathers": "Now also searches everything the Fathers wrote on the Bible, by word", "ref-calendar": "The Maronite year: its seasons and every Sunday with its readings",
   "ref-glossary": "The glossary, misconceptions and episode summaries in Spanish, Portuguese, French and Arabic", "do:widgets": "New widgets: Saint of the day and Word of the day"};
 function day(){ var d = new Date(); return Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5) + d.getFullYear() * 400; }
 var shift = 0;
@@ -288,7 +290,7 @@ function goFurther(a){
 var RELATED = {
   "ref-people": ["ref-succession", "ref-zoom", "ref-calendar"], "ref-succession": ["ref-people", "ref-doctrines", "ref-tree"], "ref-councilmap": ["ref-councils", "ref-heresies", "ref-compare"],
   "ref-councils": ["ref-councilmap", "ref-heresies", "ref-traditions"], "ref-heresies": ["ref-councilmap", "ref-compare", "ref-fathers"], "ref-compare": ["ref-originals", "ref-texts", "ref-traditions"],
-  "ref-traditions": ["ref-texts", "ref-doctrines", "ref-tree", "ref-rites"], "ref-rites": ["ref-buildings", "ref-calendar", "prayers", "ref-glossary"], "ref-calendar": ["ref-otd", "ref-rites", "prayers"],
+  "ref-traditions": ["ref-texts", "ref-doctrines", "ref-tree", "ref-rites"], "ref-rites": ["ref-maronite", "ref-buildings", "ref-calendar", "prayers"], "ref-maronite": ["ref-calendar", "bible:today", "ref-rites", "ref-buildings"], "ref-calendar": ["ref-otd", "ref-rites", "prayers"],
   "ref-otd": ["ref-calendar", "ref-zoom"], "ref-tree": ["ref-churches", "ref-traditions", "ref-spread"], "ref-spread": ["ref-atlas", "ref-tree", "ref-churches"],
   "ref-fathers": ["bible:fathers", "ref-doctrines", "ref-people"], "ref-texts": ["ref-traditions", "ref-compare", "ref-doctrines"], "ref-glossary": ["ref-rites", "ref-myths"],
   "ref-buildings": ["ref-rites", "ref-icons"], "ref-icons": ["ref-buildings", "ref-gallery"], "ref-doctrines": ["ref-traditions", "studies", "ref-fathers"],
