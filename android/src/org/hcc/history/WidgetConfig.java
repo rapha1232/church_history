@@ -156,7 +156,7 @@ public class WidgetConfig extends Activity {
         int h = kind == Widgets.TODAY ? 420 : kind == Widgets.VBIG ? 280 : Widgets.isPersonal(kind) ? 120 : 190;
         stage.addView(host, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(h)));
         try {
-            RemoteViews rv = Widgets.build(this, kind, id, opt, lockPreview, false);
+            RemoteViews rv = Widgets.preview(this, kind, id, opt, lockPreview);
             View v = rv.apply(getApplicationContext(), host);
             v.setClickable(false);
             host.addView(v, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
@@ -188,7 +188,42 @@ public class WidgetConfig extends Activity {
         }
         col.addView(row(sizes));
 
+        if (Widgets.hasEdition(kind)) {
+            col.addView(heading(getString(R.string.cfg_tr)));
+            View[] eds = new View[Widgets.EDS.length];
+            for (int i = 0; i < eds.length; i++) {
+                final String e = Widgets.EDS[i];
+                eds[i] = chip(Widgets.ED_SHORT[i], e.equals(opt.ed), v -> { opt.ed = e; render(); });
+            }
+            col.addView(row(eds));
+            TextView eh = text(Widgets.ED_NAME[Widgets.edIndex(opt.ed)] + ". " + getString(R.string.cfg_tr_hint), 13, SUB, false);
+            eh.setPadding(0, dp(8), 0, 0);
+            eh.setLineSpacing(0, 1.3f);
+            col.addView(eh);
+        }
+
+        if (kind == Widgets.TODAY) {
+            col.addView(heading(getString(R.string.cfg_secs)));
+            int[] secs = Widgets.SECS;
+            int[] names = {R.string.w_verse, R.string.c_fathers, R.string.w_otd, R.string.c_saint, R.string.c_word};
+            col.addView(toggle(getString(R.string.cfg_date), getString(R.string.cfg_date_hint), opt.shows(Widgets.H_DATE),
+                    (b, on) -> { opt.hide = on ? opt.hide & ~Widgets.H_DATE : opt.hide | Widgets.H_DATE; render(); }));
+            for (int i = 0; i < secs.length; i++) {
+                final int sec = secs[i];
+                col.addView(toggle(getString(names[i]), null, (opt.secs & sec) != 0,
+                        (b, on) -> { opt.secs = on ? opt.secs | sec : opt.secs & ~sec; render(); }));
+            }
+            TextView sh = text(getString(R.string.cfg_secs_hint), 13, SUB, false);
+            sh.setPadding(0, dp(4), 0, 0);
+            col.addView(sh);
+        }
+
         col.addView(heading(getString(R.string.cfg_8)));
+        col.addView(toggle(getString(R.string.cfg_scroll), getString(R.string.cfg_scroll_hint), opt.scroll, (b, on) -> { opt.scroll = on; render(); }));
+        col.addView(toggle(getString(R.string.cfg_head), getString(R.string.cfg_head_hint), opt.shows(Widgets.H_HEAD),
+                (b, on) -> { opt.hide = on ? opt.hide & ~Widgets.H_HEAD : opt.hide | Widgets.H_HEAD; render(); }));
+        col.addView(toggle(getString(R.string.cfg_by), getString(R.string.cfg_by_hint), opt.shows(Widgets.H_BY),
+                (b, on) -> { opt.hide = on ? opt.hide & ~Widgets.H_BY : opt.hide | Widgets.H_BY; render(); }));
         if (Widgets.hasOrig(kind))
             col.addView(toggle(getString(R.string.cfg_9), getString(R.string.cfg_10), opt.orig, (b, on) -> { opt.orig = on; render(); }));
         if (Widgets.hasButtons(kind))

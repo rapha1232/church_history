@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/ti_root" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <FrameLayout android:id="@+id/ti_line" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp" android:background="@drawable/wline_n"/>
+    <TextView android:id="@+id/ti_lbl" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="@color/wn_acc" android:textSize="10sp" android:letterSpacing="0.16" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"/>
+    <TextView android:id="@+id/ti_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:text="" android:textSize="15sp" android:textColor="@color/wn_text" android:fontFamily="serif" android:lineSpacingMultiplier="1.15" android:ellipsize="end" android:textDirection="anyRtl"/>
+    <TextView android:id="@+id/ti_orig" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:textColor="@color/wn_acc2" android:textSize="14sp" android:fontFamily="serif" android:ellipsize="end"
+        android:textDirection="anyRtl" android:visibility="gone"/>
+    <TextView android:id="@+id/ti_by" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:text="" android:textSize="11sp" android:maxLines="2" android:ellipsize="end" android:textColor="@color/wn_sub"/>
+</LinearLayout>

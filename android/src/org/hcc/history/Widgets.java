@@ -157,18 +157,77 @@ class Widgets {
 
     static String safeHash(String h, String fallback) { return h != null && h.matches("[A-Za-z0-9~_-]{1,80}") ? h : fallback; }
 
-    static String verseHash(JSONObject o) {
-        return o == null ? "bible" : "bible~web~" + o.optString("b") + "~" + o.optInt("c") + "~" + o.optInt("v");
+    /* ---------------- Bible editions ---------------- */
+
+    /* the editions a verse widget can show, by the app's own edition ids (tools/widget_verses.py bundles the text) */
+    static final String[] EDS = {"web", "kjv", "dra", "lxx", "vul", "arb", "lxxg"};
+    static final String[] ED_SHORT = {"WEB", "KJV", "DRA", "LXX", "VUL", "Van Dyck", "LXX-GR"};
+    static final String[] ED_NAME = {"World English Bible", "King James Version", "Douay–Rheims", "Septuagint (Brenton)",
+            "Latin Vulgate", "Arabic (Smith–Van Dyck)", "Greek Bible"};
+
+    static int edIndex(String ed) {
+        for (int i = 0; i < EDS.length; i++) if (EDS[i].equals(ed)) return i;
+        return 0;
+    }
+
+    /** The edition the verse is shown in: the chosen one, or the WEB when that edition lacks the verse. */
+    static String vEd(JSONObject v, String ed) {
+        JSONObject x = v == null ? null : v.optJSONObject("x");
+        return x != null && x.optString(ed, "").length() > 0 ? ed : "web";
+    }
+
+    static String vText(JSONObject v, String ed) {
+        String e = vEd(v, ed);
+        return "web".equals(e) ? v.optString("t") : v.optJSONObject("x").optString(e);
+    }
+
+    /** [chapter, first verse] in the edition's own numbering (the Greek and Latin number most psalms differently). */
+    static int[] vNum(JSONObject v, String ed) {
+        JSONObject xc = v.optJSONObject("xc");
+        JSONArray n = xc == null ? null : xc.optJSONArray(vEd(v, ed));
+        return n != null ? new int[]{n.optInt(0), n.optInt(1)} : new int[]{v.optInt("c"), v.optInt("v")};
+    }
+
+    /** "Psalms 23:1-3" in the edition's numbering. */
+    static String vRef(JSONObject v, String ed) {
+        String r = v.optString("r");
+        int[] n = vNum(v, ed);
+        if (n[0] == v.optInt("c") && n[1] == v.optInt("v")) return r;
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("^(.*) \\d+:(\\d+)(?:-(\\d+))?$").matcher(r);
+        if (!m.matches()) return r;
+        int shift = n[1] - Integer.parseInt(m.group(2));
+        return m.group(1) + " " + n[0] + ":" + n[1] + (m.group(3) == null ? "" : "-" + (Integer.parseInt(m.group(3)) + shift));
+    }
+
+    static String vBy(JSONObject v, String ed) { return vRef(v, ed) + " · " + ED_SHORT[edIndex(vEd(v, ed))]; }
+
+    static String verseHash(JSONObject o) { return verseHash(o, "web"); }
+
+    static String verseHash(JSONObject o, String ed) {
+        if (o == null) return "bible";
+        String e = vEd(o, ed); int[] n = vNum(o, ed);
+        return "bible~" + e + "~" + o.optString("b") + "~" + n[0] + "~" + n[1];
     }
 
     /* ---------------- per-widget options ---------------- */
 
+    /* parts of a widget that can be hidden */
+    static final int H_HEAD = 1, H_BY = 2, H_DATE = 4;
+    /* the sections of the Today widget, in the order shown */
+    static final int S_VERSE = 1, S_QUOTE = 2, S_OTD = 4, S_SAINT = 8, S_WORD = 16, S_DEFAULT = S_VERSE | S_QUOTE | S_OTD;
+    static final int[] SECS = {S_VERSE, S_QUOTE, S_OTD, S_SAINT, S_WORD};
+
     static final class Opt {
-        int theme, size; boolean orig, buttons, priv;
-        Opt copy() { Opt o = new Opt(); o.theme = theme; o.size = size; o.orig = orig; o.buttons = buttons; o.priv = priv; return o; }
+        int theme, size, hide, secs = S_DEFAULT; boolean orig, buttons, priv, scroll = true; String ed = "web";
+        Opt copy() {
+            Opt o = new Opt(); o.theme = theme; o.size = size; o.orig = orig; o.buttons = buttons; o.priv = priv;
+            o.hide = hide; o.secs = secs; o.scroll = scroll; o.ed = ed; return o;
+        }
+        boolean shows(int part) { return (hide & part) == 0; }
     }
 
     static boolean hasOrig(int kind) { return kind == VERSE || kind == VBIG || kind == TODAY; }
+    static boolean hasEdition(int kind) { return kind == VERSE || kind == VBIG || kind == TODAY; }
     static boolean hasButtons(int kind) { return kind == QUOTE || kind == VERSE || kind == VBIG || kind == OTD || kind == SAINT || kind == WORD; }
     static boolean isPersonal(int kind) { return kind == CONT || kind == PLAN; }
 
@@ -180,17 +239,22 @@ class Widgets {
         o.orig = p.getBoolean("o" + id, kind == VBIG || kind == TODAY);
         o.buttons = p.getBoolean("b" + id, true);
         o.priv = p.getBoolean("p" + id, false);
+        o.hide = p.getInt("h" + id, 0);
+        o.secs = p.getInt("ts" + id, S_DEFAULT);
+        o.scroll = p.getBoolean("sc" + id, true);
+        o.ed = EDS[edIndex(p.getString("e" + id, "web"))];
         return o;
     }
 
     static void save(Context c, int id, Opt o) {
         c.getSharedPreferences(WP, Context.MODE_PRIVATE).edit().putInt("t" + id, o.theme).putInt("s" + id, o.size)
-            .putBoolean("o" + id, o.orig).putBoolean("b" + id, o.buttons).putBoolean("p" + id, o.priv).apply();
+            .putBoolean("o" + id, o.orig).putBoolean("b" + id, o.buttons).putBoolean("p" + id, o.priv)
+            .putInt("h" + id, o.hide).putInt("ts" + id, o.secs).putBoolean("sc" + id, o.scroll).putString("e" + id, o.ed).apply();
     }
 
     static void forget(Context c, int[] ids) {
         SharedPreferences.Editor e = c.getSharedPreferences(WP, Context.MODE_PRIVATE).edit();
-        for (int id : ids) for (String k : new String[]{"t", "s", "o", "b", "p", "k", "kd"}) e.remove(k + id);
+        for (int id : ids) for (String k : new String[]{"t", "s", "o", "b", "p", "k", "kd", "h", "ts", "sc", "e"}) e.remove(k + id);
         e.apply();
     }
 
@@ -209,6 +273,11 @@ class Widgets {
         if (i == null || !c.getPackageName().equals(i.provider.getPackageName())) return -1;
         for (int k = 0; k < PROVIDERS.length; k++) if (PROVIDERS[k].getName().equals(i.provider.getClassName())) return k;
         return -1;
+    }
+
+    static boolean locked(AppWidgetManager m, int id) {
+        Bundle b = m.getAppWidgetOptions(id);
+        return b != null && b.getInt(AppWidgetManager.OPTION_APPWIDGET_HOST_CATEGORY, 0) == android.appwidget.AppWidgetProviderInfo.WIDGET_CATEGORY_KEYGUARD;
     }
 
     /* ---------------- content ---------------- */
@@ -231,9 +300,9 @@ class Widgets {
             JSONObject v = verseAt(c, off);
             k.label = up(c, off == 0 ? R.string.c_verse : R.string.c_scripture); k.nextable = true;
             if (v == null) { k.text = s(c, R.string.c_load_verse); k.hash = "bible"; return k; }
-            k.text = v.optString("t"); k.by = v.optString("r") + " · WEB"; k.hash = verseHash(v); k.fathers = k.hash + "~comm";
+            k.text = vText(v, o.ed); k.by = vBy(v, o.ed); k.hash = verseHash(v, o.ed); k.fathers = verseHash(v) + "~comm";
             if (o.orig) { k.orig = v.optString("o"); k.meta = s(c, "hbo".equals(v.optString("ol")) ? R.string.c_hebrew : R.string.c_greek); }
-            k.share = k.text + "\n— " + v.optString("r") + " (World English Bible)";
+            k.share = k.text + "\n— " + vRef(v, o.ed) + " (" + ED_NAME[edIndex(vEd(v, o.ed))] + ")";
         } else if (kind == OTD) {
             JSONArray r = otdAt(c, off); k.nextable = true; k.hash = "ref-otd";
             if (r == null) { k.label = up(c, R.string.c_otd); k.text = s(c, R.string.c_browse_year); return k; }
@@ -254,7 +323,8 @@ class Widgets {
             String[] first = list.get(0);
             for (String[] r : list) if (r[3].length() > 0) { first = r; break; }
             StringBuilder names = new StringBuilder(first[0]);
-            for (String[] r : list) if (r != first && names.length() < 90) names.append("\n").append(r[0]);
+            /* a scrolling widget can list every saint of the day */
+            for (String[] r : list) if (r != first && (o.scroll || names.length() < 90)) names.append("\n").append(r[0]);
             k.text = names.toString();
             k.by = first[2].length() > 0 ? first[2] : trads(c, first[1]);
             k.hash = safeHash(first[3], "ref-calendar");
@@ -285,7 +355,47 @@ class Widgets {
         return k;
     }
 
+    /** One section of the Today widget (the date line is one too, with no label). */
+    static final class Sec {
+        String lbl = "", text = "", orig = "", by = "", hash = "home"; int lines = 3; boolean date;
+    }
+
+    static List<Sec> todaySecs(Context c, Opt o, boolean withAll) {
+        List<Sec> out = new ArrayList<>();
+        if (o.shows(H_DATE)) { Sec d = new Sec(); d.date = true; d.text = longDate(c, new Date()); d.lines = 1; out.add(d); }
+        int n = 0;
+        for (int sec : SECS) {
+            if ((o.secs & sec) == 0) continue;
+            if (!withAll && n >= 2) break;   // the medium size shows the first two sections
+            Sec x = new Sec();
+            if (sec == S_VERSE) {
+                JSONObject vs = verse(c);
+                x.lbl = up(c, R.string.c_verse_short); x.lines = 4; x.hash = verseHash(vs, o.ed);
+                x.text = vs == null ? s(c, R.string.c_load_verse) : vText(vs, o.ed);
+                x.by = vs == null ? "" : vBy(vs, o.ed);
+                if (o.orig && vs != null) x.orig = vs.optString("o");
+            } else if (sec == S_QUOTE) {
+                JSONObject q = quoteAt(c, 0); if (q == null) continue;
+                x.lbl = up(c, R.string.c_fathers); x.text = "“" + q.optString("q") + "”"; x.by = Daily.cite(q); x.hash = "home";
+            } else if (sec == S_OTD) {
+                JSONArray r = otdAt(c, 0); if (r == null) continue;
+                x.lbl = isToday(r) ? up(c, R.string.c_otd) : up(c, R.string.c_coming) + " · " + dayMonth(c, r).toUpperCase(loc(c));
+                x.text = r.optString(3); x.by = otdBy(c, r); x.hash = otdHash(r); x.lines = 2;
+            } else {
+                Content k = content(c, sec == S_SAINT ? SAINT : WORD, 0, o, false);
+                x.lbl = k.label + (sec == S_SAINT && k.meta.length() > 0 && !k.label.equals(up(c, R.string.c_saint)) ? " · " + k.meta : "");
+                x.text = k.text; x.by = sec == S_WORD ? "" : k.by; x.hash = k.hash;
+            }
+            out.add(x); n++;
+        }
+        if (out.isEmpty()) { Sec e = new Sec(); e.text = s(c, R.string.c_all_hidden); e.lines = 3; out.add(e); }
+        return out;
+    }
+
     /* ---------------- rendering ---------------- */
+
+    /* request codes: sixteen per widget */
+    static final int RQ_OPEN = 0, RQ_NEXT = 1, RQ_RESET = 2, RQ_SHARE = 3, RQ_SEC = 4, RQ_LIST = 12, RQ_FATHERS = 15;
 
     static PendingIntent open(Context c, String hash, int req) {
         Intent i = new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
@@ -294,17 +404,25 @@ class Widgets {
         return PendingIntent.getActivity(c, req, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
+    /** Taps on the items of a scrolling widget: each item fills in its own "hash", so this one has to be mutable. */
+    static PendingIntent template(Context c, int id) {
+        Intent i = new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        i.setData(Uri.parse("hcc://list/" + id));
+        return PendingIntent.getActivity(c, id * 16 + RQ_LIST, i,
+                PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 31 ? PendingIntent.FLAG_MUTABLE : 0));
+    }
+
     static PendingIntent action(Context c, String act, int id, int kind) {
         Intent i = new Intent(c, WidgetAction.class).setAction(act).putExtra("id", id).putExtra("kind", kind);
         i.setData(Uri.parse("hcc://widget/" + id + "/" + act));
-        return PendingIntent.getBroadcast(c, id * 8 + (WidgetAction.NEXT.equals(act) ? 1 : 2), i,
+        return PendingIntent.getBroadcast(c, id * 16 + (WidgetAction.NEXT.equals(act) ? RQ_NEXT : RQ_RESET), i,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
     static PendingIntent share(Context c, String text, int id) {
         Intent s = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text);
         Intent ch = Intent.createChooser(s, s(c, R.string.share)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-        return PendingIntent.getActivity(c, id * 8 + 3, ch, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        return PendingIntent.getActivity(c, id * 16 + RQ_SHARE, ch, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
     /** Text colour from a colour resource: from Android 12 the launcher resolves it, so Auto follows dark mode and wallpaper live. */
@@ -318,40 +436,129 @@ class Widgets {
     static void chrome(Context c, RemoteViews v, Opt o, String label, String meta) {
         int t = o.theme;
         v.setInt(android.R.id.background, "setBackgroundResource", BG[t]);
+        v.setViewVisibility(R.id.w_head, o.shows(H_HEAD) ? View.VISIBLE : View.GONE);
         v.setImageViewResource(R.id.w_mark, IC_MARK[t]);
         v.setTextViewText(R.id.w_label, label); color(c, v, R.id.w_label, C_ACC[t]);
         v.setTextViewText(R.id.w_meta, meta); color(c, v, R.id.w_meta, C_SUB[t]);
         v.setViewVisibility(R.id.w_meta, meta.length() > 0 ? View.VISIBLE : View.GONE);
     }
 
+    /** Puts the items in a widget's scrolling list: given directly from Android 12, through WidgetList before that. */
+    static void list(Context c, RemoteViews v, int kind, int id, List<RemoteViews> items) {
+        v.setPendingIntentTemplate(R.id.w_list, template(c, id));
+        if (Build.VERSION.SDK_INT >= 31) {
+            RemoteViews.RemoteCollectionItems.Builder b = new RemoteViews.RemoteCollectionItems.Builder().setViewTypeCount(2);
+            for (int i = 0; i < items.size(); i++) b.addItem(i, items.get(i));
+            v.setRemoteAdapter(R.id.w_list, b.build());
+        } else {
+            Intent i = new Intent(c, WidgetList.class).putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id).putExtra("kind", kind);
+            i.setData(Uri.parse("hcc://list/" + id + "/" + kind));
+            v.setRemoteAdapter(R.id.w_list, i);
+        }
+    }
+
+    /** The items of a scrolling widget's list (WidgetList asks for them on Android 11 and older). */
+    static List<RemoteViews> items(Context c, int kind, int id) {
+        AppWidgetManager m = AppWidgetManager.getInstance(c);
+        Opt o = opt(c, id, kind);
+        boolean locked = locked(m, id);
+        if (kind == TODAY) return secViews(c, o, id, todaySecs(c, o, true), true);
+        List<RemoteViews> out = new ArrayList<>();
+        out.add(textItem(c, o, kind, content(c, kind, offset(c, id), o, locked)));
+        return out;
+    }
+
+    /** The text of a scrolling single widget: the whole of it, with the original language under it. */
+    static RemoteViews textItem(Context c, Opt o, int kind, Content k) {
+        int t = o.theme;
+        RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.w_item);
+        float sz = base(o) + (kind == VBIG ? 2f : 0f) + (isPersonal(kind) ? 1f : 0f);
+        v.setTextViewText(R.id.i_text, k.text); color(c, v, R.id.i_text, C_TEXT[t]);
+        v.setTextViewTextSize(R.id.i_text, TypedValue.COMPLEX_UNIT_SP, sz);
+        v.setTextViewText(R.id.i_orig, k.orig); color(c, v, R.id.i_orig, C_ACC2[t]);
+        v.setTextViewTextSize(R.id.i_orig, TypedValue.COMPLEX_UNIT_SP, sz - 1f);
+        v.setViewVisibility(R.id.i_orig, k.orig.length() > 0 ? View.VISIBLE : View.GONE);
+        v.setOnClickFillInIntent(R.id.i_root, new Intent().putExtra("hash", k.hash));
+        return v;
+    }
+
+    /** Today's sections as views: list items (inList) or views added to a fixed card. */
+    static List<RemoteViews> secViews(Context c, Opt o, int id, List<Sec> secs, boolean inList) {
+        int t = o.theme; float b = base(o) - 1f;
+        List<RemoteViews> out = new ArrayList<>();
+        for (int i = 0; i < secs.size(); i++) {
+            Sec x = secs.get(i);
+            RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.w_titem);
+            v.setViewVisibility(R.id.ti_line, i > 0 ? View.VISIBLE : View.GONE);
+            v.setInt(R.id.ti_line, "setBackgroundResource", LINE[t]);
+            v.setTextViewText(R.id.ti_lbl, x.lbl); color(c, v, R.id.ti_lbl, C_ACC[t]);
+            v.setViewVisibility(R.id.ti_lbl, x.lbl.length() > 0 ? View.VISIBLE : View.GONE);
+            v.setTextViewText(R.id.ti_text, x.text); color(c, v, R.id.ti_text, C_TEXT[t]);
+            v.setTextViewTextSize(R.id.ti_text, TypedValue.COMPLEX_UNIT_SP, x.date ? b + 7f : b);
+            v.setInt(R.id.ti_text, "setMaxLines", x.date ? 1 : inList ? Integer.MAX_VALUE : x.lines);
+            boolean orig = x.orig.length() > 0;
+            v.setViewVisibility(R.id.ti_orig, orig ? View.VISIBLE : View.GONE);
+            if (orig) {
+                v.setTextViewText(R.id.ti_orig, x.orig); color(c, v, R.id.ti_orig, C_ACC2[t]);
+                v.setTextViewTextSize(R.id.ti_orig, TypedValue.COMPLEX_UNIT_SP, b - 1f);
+                v.setInt(R.id.ti_orig, "setMaxLines", inList ? Integer.MAX_VALUE : 2);
+            }
+            boolean by = x.by.length() > 0 && o.shows(H_BY);
+            v.setViewVisibility(R.id.ti_by, by ? View.VISIBLE : View.GONE);
+            if (by) { v.setTextViewText(R.id.ti_by, x.by); color(c, v, R.id.ti_by, C_SUB[t]); }
+            if (inList) v.setOnClickFillInIntent(R.id.ti_root, new Intent().putExtra("hash", x.hash));
+            else v.setOnClickPendingIntent(R.id.ti_root, open(c, x.hash, id * 16 + RQ_SEC + Math.min(i, 7)));
+            out.add(v);
+        }
+        return out;
+    }
+
+    /** The widget for the launcher. */
     static RemoteViews build(Context c, int kind, int id, Opt o, boolean locked, boolean small) {
-        if (kind == TODAY) return small ? buildSmallToday(c, id, o) : buildToday(c, id, o, true);
+        return build(c, kind, id, o, locked, small, o.scroll);
+    }
+
+    /** The style screen's preview: never a scrolling list, which needs a widget host to fill it. */
+    static RemoteViews preview(Context c, int kind, int id, Opt o, boolean locked) {
+        return build(c, kind, id, o, locked, false, false);
+    }
+
+    static RemoteViews build(Context c, int kind, int id, Opt o, boolean locked, boolean small, boolean scroll) {
+        if (kind == TODAY) return small ? buildSmallToday(c, id, o) : buildToday(c, id, o, true, scroll);
         int off = offset(c, id), t = o.theme;
         Content k = content(c, kind, off, o, locked);
-        int req = id * 8;
+        int req = id * 16;
         if (small) {
             RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.w_compact);
             chrome(c, v, o, k.label, "");
             v.setTextViewText(R.id.w_text, k.text); color(c, v, R.id.w_text, C_TEXT[t]);
             v.setTextViewTextSize(R.id.w_text, TypedValue.COMPLEX_UNIT_SP, base(o) - 2f);
-            v.setOnClickPendingIntent(android.R.id.background, open(c, k.hash, req));
+            v.setOnClickPendingIntent(android.R.id.background, open(c, k.hash, req + RQ_OPEN));
             return v;
         }
-        RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.w_main);
+        RemoteViews v = new RemoteViews(c.getPackageName(), scroll ? R.layout.w_list : R.layout.w_main);
         boolean back = k.nextable && off != 0;
         chrome(c, v, o, k.label, back ? "↺ " + s(c, R.string.c_back_today) : k.meta);
         if (back) v.setOnClickPendingIntent(R.id.w_meta, action(c, WidgetAction.RESET, id, kind));
-        v.setTextViewText(R.id.w_text, k.text); color(c, v, R.id.w_text, C_TEXT[t]);
-        float sz = base(o) + (kind == VBIG ? 2f : 0f) + (isPersonal(kind) ? 1f : 0f);
-        v.setTextViewTextSize(R.id.w_text, TypedValue.COMPLEX_UNIT_SP, sz);
-        v.setInt(R.id.w_text, "setMaxLines", kind == VBIG ? 7 : isPersonal(kind) ? 4 : 8);
-        v.setTextViewText(R.id.w_orig, k.orig); color(c, v, R.id.w_orig, C_ACC2[t]);
-        v.setTextViewTextSize(R.id.w_orig, TypedValue.COMPLEX_UNIT_SP, sz - 1f);
-        v.setViewVisibility(R.id.w_orig, k.orig.length() > 0 ? View.VISIBLE : View.GONE);
-        v.setTextViewText(R.id.w_by, k.by); color(c, v, R.id.w_by, C_SUB[t]);
-        v.setViewVisibility(R.id.w_by, k.by.length() > 0 ? View.VISIBLE : View.GONE);
+        if (scroll) {
+            List<RemoteViews> one = new ArrayList<>();
+            one.add(textItem(c, o, kind, k));
+            list(c, v, kind, id, one);
+        } else {
+            v.setTextViewText(R.id.w_text, k.text); color(c, v, R.id.w_text, C_TEXT[t]);
+            float sz = base(o) + (kind == VBIG ? 2f : 0f) + (isPersonal(kind) ? 1f : 0f);
+            v.setTextViewTextSize(R.id.w_text, TypedValue.COMPLEX_UNIT_SP, sz);
+            v.setInt(R.id.w_text, "setMaxLines", kind == VBIG ? 7 : isPersonal(kind) ? 4 : 8);
+            v.setTextViewText(R.id.w_orig, k.orig); color(c, v, R.id.w_orig, C_ACC2[t]);
+            v.setTextViewTextSize(R.id.w_orig, TypedValue.COMPLEX_UNIT_SP, sz - 1f);
+            v.setViewVisibility(R.id.w_orig, k.orig.length() > 0 ? View.VISIBLE : View.GONE);
+        }
+        boolean by = k.by.length() > 0 && o.shows(H_BY);
+        v.setTextViewText(R.id.w_by, by ? k.by : ""); color(c, v, R.id.w_by, C_SUB[t]);
+        v.setViewVisibility(R.id.w_by, by ? View.VISIBLE : View.INVISIBLE);
         boolean btn = o.buttons && hasButtons(kind);
-        v.setViewVisibility(R.id.w_next, btn && k.nextable ? View.VISIBLE : View.GONE);
+        boolean nx = btn && k.nextable;
+        v.setViewVisibility(R.id.w_next, nx ? View.VISIBLE : View.GONE);
         v.setInt(R.id.w_next, "setBackgroundResource", BTN[t]); v.setImageViewResource(R.id.w_next, IC_NEXT[t]);
         v.setOnClickPendingIntent(R.id.w_next, action(c, WidgetAction.NEXT, id, kind));
         /* sharing opens a chooser, which needs the phone unlocked: leave it off the lock screen */
@@ -361,8 +568,10 @@ class Widgets {
         /* what the Fathers said about this verse: opens the verse with its commentary */
         boolean fa = btn && k.fathers.length() > 0;
         v.setViewVisibility(R.id.w_fathers, fa ? View.VISIBLE : View.GONE);
-        if (fa) { v.setInt(R.id.w_fathers, "setBackgroundResource", BTN[t]); v.setImageViewResource(R.id.w_fathers, IC_FATHERS[t]); v.setOnClickPendingIntent(R.id.w_fathers, open(c, k.fathers, req + 7)); }
-        v.setOnClickPendingIntent(android.R.id.background, open(c, k.hash, req));
+        if (fa) { v.setInt(R.id.w_fathers, "setBackgroundResource", BTN[t]); v.setImageViewResource(R.id.w_fathers, IC_FATHERS[t]); v.setOnClickPendingIntent(R.id.w_fathers, open(c, k.fathers, req + RQ_FATHERS)); }
+        /* with the reference hidden and no buttons, the text gets the whole card */
+        v.setViewVisibility(R.id.w_foot, by || nx || sh || fa ? View.VISIBLE : View.GONE);
+        v.setOnClickPendingIntent(android.R.id.background, open(c, k.hash, req + RQ_OPEN));
         if (Build.VERSION.SDK_INT >= 31) v.setContentDescription(android.R.id.background, k.label + ". " + k.text + ". " + k.by);
         return v;
     }
@@ -374,46 +583,22 @@ class Widgets {
         return v;
     }
 
-    static RemoteViews buildToday(Context c, int id, Opt o, boolean withQuote) {
-        int t = o.theme; float b = base(o) - 1f;
-        RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.w_today);
+    static RemoteViews buildToday(Context c, int id, Opt o, boolean full, boolean scroll) {
         Calendar now = Calendar.getInstance(); int hr = now.get(Calendar.HOUR_OF_DAY);
-        chrome(c, v, o, up(c, hr < 5 ? R.string.c_night : hr < 12 ? R.string.c_morning : hr < 18 ? R.string.c_afternoon : R.string.c_evening), "");
-        v.setTextViewText(R.id.t_date, longDate(c, now.getTime()));
-        v.setTextViewText(R.id.t_v_lbl, up(c, R.string.c_verse_short));
-        v.setTextViewText(R.id.t_q_lbl, up(c, R.string.c_fathers));
-        color(c, v, R.id.t_date, C_TEXT[t]);
-        v.setTextViewTextSize(R.id.t_date, TypedValue.COMPLEX_UNIT_SP, b + 7f);
-        int[][] secs = {{R.id.t_v_lbl, R.id.t_v_text, R.id.t_v_by}, {R.id.t_q_lbl, R.id.t_q_text, R.id.t_q_by}, {R.id.t_o_lbl, R.id.t_o_text, R.id.t_o_by}};
-        for (int[] s : secs) {
-            color(c, v, s[0], C_ACC[t]); color(c, v, s[1], C_TEXT[t]); color(c, v, s[2], C_SUB[t]);
-            v.setTextViewTextSize(s[1], TypedValue.COMPLEX_UNIT_SP, b);
+        String greet = up(c, hr < 5 ? R.string.c_night : hr < 12 ? R.string.c_morning : hr < 18 ? R.string.c_afternoon : R.string.c_evening);
+        RemoteViews v;
+        if (scroll) {
+            v = new RemoteViews(c.getPackageName(), R.layout.w_list);
+            chrome(c, v, o, greet, "");
+            v.setViewVisibility(R.id.w_foot, View.GONE);
+            list(c, v, TODAY, id, secViews(c, o, id, todaySecs(c, o, true), true));
+        } else {
+            v = new RemoteViews(c.getPackageName(), R.layout.w_today);
+            chrome(c, v, o, greet, "");
+            v.removeAllViews(R.id.t_body);
+            for (RemoteViews s : secViews(c, o, id, todaySecs(c, o, full), false)) v.addView(R.id.t_body, s);
         }
-        for (int l : new int[]{R.id.t_q_line, R.id.t_o_line}) v.setInt(l, "setBackgroundResource", LINE[t]);
-        JSONObject vs = verse(c);
-        v.setTextViewText(R.id.t_v_text, vs == null ? s(c, R.string.c_load_verse) : vs.optString("t"));
-        v.setTextViewText(R.id.t_v_by, vs == null ? "" : vs.optString("r") + " · WEB");
-        boolean orig = o.orig && vs != null && vs.optString("o").length() > 0;
-        v.setViewVisibility(R.id.t_v_orig, orig ? View.VISIBLE : View.GONE);
-        if (orig) { v.setTextViewText(R.id.t_v_orig, vs.optString("o")); color(c, v, R.id.t_v_orig, C_ACC2[t]); v.setTextViewTextSize(R.id.t_v_orig, TypedValue.COMPLEX_UNIT_SP, b - 1f); }
-        v.setOnClickPendingIntent(R.id.t_v, open(c, verseHash(vs), id * 8 + 4));
-        JSONObject q = quoteAt(c, 0);
-        v.setViewVisibility(R.id.t_q, withQuote && q != null ? View.VISIBLE : View.GONE);
-        v.setViewVisibility(R.id.t_q_line, withQuote && q != null ? View.VISIBLE : View.GONE);
-        if (q != null) {
-            v.setTextViewText(R.id.t_q_text, "“" + q.optString("q") + "”");
-            v.setTextViewText(R.id.t_q_by, Daily.cite(q));
-            v.setOnClickPendingIntent(R.id.t_q, open(c, "home", id * 8 + 5));
-        }
-        JSONArray r = otdAt(c, 0);
-        if (r != null) {
-            boolean today = isToday(r);
-            v.setTextViewText(R.id.t_o_lbl, today ? up(c, R.string.c_otd) : up(c, R.string.c_coming) + " · " + dayMonth(c, r).toUpperCase(loc(c)));
-            v.setTextViewText(R.id.t_o_text, r.optString(3));
-            v.setTextViewText(R.id.t_o_by, otdBy(c, r));
-            v.setOnClickPendingIntent(R.id.t_o, open(c, otdHash(r), id * 8 + 6));
-        }
-        v.setOnClickPendingIntent(android.R.id.background, open(c, "home", id * 8));
+        v.setOnClickPendingIntent(android.R.id.background, open(c, "home", id * 16 + RQ_OPEN));
         return v;
     }
 
@@ -425,26 +610,30 @@ class Widgets {
     static RemoteViews views(Context c, AppWidgetManager m, int kind, int id) {
         Opt o = opt(c, id, kind);
         Bundle b = m.getAppWidgetOptions(id);
-        boolean locked = b != null && b.getInt(AppWidgetManager.OPTION_APPWIDGET_HOST_CATEGORY, 0) == android.appwidget.AppWidgetProviderInfo.WIDGET_CATEGORY_KEYGUARD;
+        boolean locked = locked(m, id);
         if (Build.VERSION.SDK_INT >= 31) {
             Map<SizeF, RemoteViews> map = new HashMap<>();
             map.put(new SizeF(100f, 40f), build(c, kind, id, o, locked, true));
-            if (kind == TODAY) {
-                map.put(new SizeF(200f, 170f), buildToday(c, id, o, false));
-                map.put(new SizeF(200f, 300f), buildToday(c, id, o, true));
+            if (kind == TODAY && !o.scroll) {
+                map.put(new SizeF(200f, 170f), buildToday(c, id, o, false, false));
+                map.put(new SizeF(200f, 300f), buildToday(c, id, o, true, false));
             } else {
-                map.put(new SizeF(170f, 100f), build(c, kind, id, o, locked, false));
+                map.put(new SizeF(kind == TODAY ? 200f : 170f, kind == TODAY ? 170f : 100f), build(c, kind, id, o, locked, false));
             }
             return new RemoteViews(map);
         }
         int w = b == null ? 250 : b.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 250);
         int h = b == null ? 110 : b.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 110);
-        if (kind == TODAY) return h < 170 || w < 200 ? build(c, kind, id, o, locked, true) : buildToday(c, id, o, h >= 300);
+        if (kind == TODAY) return h < 170 || w < 200 ? build(c, kind, id, o, locked, true) : buildToday(c, id, o, o.scroll || h >= 300, o.scroll);
         return build(c, kind, id, o, locked, h < 100 || w < 170);
     }
 
     static void update(Context c, AppWidgetManager m, int kind, int id) {
-        try { m.updateAppWidget(id, views(c, m, kind, id)); } catch (Exception e) { }
+        try {
+            m.updateAppWidget(id, views(c, m, kind, id));
+            /* Android 11 and older: the list asks WidgetList for its items again */
+            if (Build.VERSION.SDK_INT < 31) m.notifyAppWidgetViewDataChanged(id, R.id.w_list);
+        } catch (Exception e) { }
     }
 
     static void update(Context c, int id) {
