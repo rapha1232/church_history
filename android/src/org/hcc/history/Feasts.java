@@ -10,7 +10,9 @@ import org.json.JSONObject;
  * The saints and feasts of a day, for the Saint of the day widget: the same reckoning as the app's calendar
  * (js/calendar.js, data/SAINTS.json, copied to assets/saints.json with links resolved by scripts/prepare_assets.py).
  * Fixed feasts: [month, day, name, traditions, note, link]. Movable: [base, offset, name, traditions, note, link],
- * base W (Western Easter), E (Orthodox Pascha), SUN ("month-nth-weekday") or ADV (first Sunday of Advent).
+ * base W (Western Easter), E (Orthodox Pascha), SUN ("month-nth-weekday"), ADV (first Sunday of Advent) or NEAR
+ * ("month-day": the Sunday nearest that date). Coptic and Ethiopian feasts (alex): [month 1-13, day, name, traditions, note,
+ * link, "J"] in the Alexandrian calendar, whose year begins on 29 August Julian (30 August before a Julian leap year).
  */
 final class Feasts {
     private Feasts() {}
@@ -42,9 +44,22 @@ final class Feasts {
             Calendar k = date(y, 12, 25); int back = k.get(Calendar.DAY_OF_WEEK) - 1; if (back == 0) back = 7;
             k.add(Calendar.DAY_OF_MONTH, -back - 21 + ((Number) off).intValue()); return k;
         }
-        String[] p = String.valueOf(off).split("-");   // "5-1-1": first Sunday of May
+        String[] p = String.valueOf(off).split("-");
+        if ("NEAR".equals(base)) {   // "8-15": the Sunday nearest 15 August
+            Calendar k = date(y, Integer.parseInt(p[0]), Integer.parseInt(p[1])); int w = k.get(Calendar.DAY_OF_WEEK) - 1;
+            k.add(Calendar.DAY_OF_MONTH, w <= 3 ? -w : 7 - w); return k;
+        }
+        // "5-1-1": first Sunday of May
         Calendar k = date(y, Integer.parseInt(p[0]), 1);
         k.add(Calendar.DAY_OF_MONTH, (8 - k.get(Calendar.DAY_OF_WEEK)) % 7 + 7 * (Integer.parseInt(p[1]) - 1));
+        return k;
+    }
+
+    /** The civil date of an Alexandrian (Coptic, Ethiopian) date in the year that begins in August/September of g. */
+    static Calendar alex(int g, int month, int day, boolean julian) {
+        boolean late = (g + 1) % 4 == 0;
+        Calendar k = date(g, 8, (late ? 30 : 29) + g / 100 - g / 400 - 2);
+        k.add(Calendar.DAY_OF_MONTH, (month - 1) * 30 + day - 1 - (julian && late ? 1 : 0));
         return k;
     }
 
@@ -53,7 +68,7 @@ final class Feasts {
         List<String[]> out = new ArrayList<>();
         if (s == null) return out;
         int y = day.get(Calendar.YEAR), m = day.get(Calendar.MONTH) + 1, d = day.get(Calendar.DAY_OF_MONTH);
-        JSONArray f = s.optJSONArray("fixed"), mv = s.optJSONArray("movable");
+        JSONArray f = s.optJSONArray("fixed"), mv = s.optJSONArray("movable"), al = s.optJSONArray("alex");
         for (int i = 0; f != null && i < f.length(); i++) {
             JSONArray r = f.optJSONArray(i);
             if (r != null && r.optInt(0) == m && r.optInt(1) == d) out.add(new String[]{r.optString(2), r.optString(3), r.optString(4), r.optString(5)});
@@ -65,6 +80,15 @@ final class Feasts {
                 Calendar k = movable(y, r.optString(0), r.get(1));
                 if (k.get(Calendar.MONTH) + 1 == m && k.get(Calendar.DAY_OF_MONTH) == d) out.add(new String[]{r.optString(2), r.optString(3), r.optString(4), r.optString(5)});
             } catch (Exception e) { }
+        }
+        for (int i = 0; al != null && i < al.length(); i++) {
+            JSONArray r = al.optJSONArray(i);
+            if (r == null) continue;
+            for (int g = y - 1; g <= y; g++) {
+                Calendar k = alex(g, r.optInt(0), r.optInt(1), "J".equals(r.optString(6)));
+                if (k.get(Calendar.YEAR) == y && k.get(Calendar.MONTH) + 1 == m && k.get(Calendar.DAY_OF_MONTH) == d)
+                    out.add(new String[]{r.optString(2), r.optString(3), r.optString(4), r.optString(5)});
+            }
         }
         return out;
     }

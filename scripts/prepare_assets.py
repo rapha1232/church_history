@@ -28,7 +28,8 @@ def link(l):
     if l.startswith('p-'): return X.get(l, {}).get('link', '') or 'ref-calendar'
     return l or ''
 json.dump({'fixed': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['fixed']],
-           'movable': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['movable']]}, open(A + 'saints.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+           'movable': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['movable']],
+           'alex': [r[:5] + [link(r[5] if len(r) > 5 else '')] + r[6:] for r in S.get('alex', [])]}, open(A + 'saints.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 G = json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))['glossary']
 def plain(h): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', h)).strip()
 json.dump([[t[:1].upper() + t[1:], plain(d[0]), d[1] if len(d) > 1 else ''] for t, d in sorted(G.items())], open(A + 'glossary.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
