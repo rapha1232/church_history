@@ -13,7 +13,8 @@ const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const PHONE = { width: 390, height: 844 }, DESK = { width: 1280, height: 900 };
 
 const ROUTES = ['#home', '#series', '#iv-6', '#library', '#bible~web~JOH~3~16', '#bible~arb~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
-  '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions', '#ref-rites', '#ref-maronite'];
+  '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions', '#ref-rites', '#ref-maronite',
+  '#ref-places~nicaea', '#ref-writers~augustine-of-hippo', '#ref-easter', '#ref-sidebyside', '#ref-fathers~euseb-he3'];
 const THEMES = (process.env.A11Y_THEMES || 'dark,light,sepia').split(',');
 
 // Rules with known, accepted exceptions: [rule id, CSS selector fragment, reason]. Keep this list short and explain each entry.

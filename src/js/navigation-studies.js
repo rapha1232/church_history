@@ -136,6 +136,7 @@ document.addEventListener("click", function(e){
 
 /* ====================================================================== Series page */
 function seasonInfo(s){
+  if(window.HCCPages) HCCPages.ready(s.id);   /* the season page's picture and dates (js/pages-lazy.js) */
   var a = art(s.id), kick = a ? $$(".co-kick span", a) : [], im = a ? a.querySelector("img") : null;
   var mins = (s.e || []).reduce(function(n, id){ return n + ((EP[id] || {}).m || 0); }, 0);
   return {dates: kick.length > 1 ? kick[kick.length - 1].textContent : "", img: im ? im.getAttribute("src") : "", mins: mins};
@@ -159,7 +160,7 @@ function renderSeries(){
   el.innerHTML = html;
 }
 function roman(n){ var r = "", m = [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]; m.forEach(function(p){ while(n >= p[0]){ r += p[1]; n -= p[0]; } }); return r; }
-function lede(id){ var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
+function lede(id){ if(window.HCCPages) HCCPages.ready(id); var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
 
 /* ====================================================================== Library page */
 var LIB = [

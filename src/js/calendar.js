@@ -162,7 +162,7 @@ function homeItem(r, first){
 function mountHome(){
   var sh = $(".shelves"); if(!sh) return;
   var old = $(".cal-home", sh), now = new Date(), key = now.toDateString() + "|" + st.t + "|" + (window.HCCReadings ? HCCReadings.trad() : "");
-  if(old && old.dataset.k === key) return;
+  if(old && old.dataset.k === key){ var o0 = $(".otd", sh); if(o0 && o0.nextSibling !== old) sh.insertBefore(old, o0.nextSibling); return; }
   var list = on(now), mine = list.filter(function(r){ return pass(r.t); });
   if(mine.length) list = mine;
   list.sort(function(a, b){ return (BIB[b.n] ? 1 : 0) + (b.link ? 1 : 0) - (BIB[a.n] ? 1 : 0) - (a.link ? 1 : 0); });
@@ -170,7 +170,9 @@ function mountHome(){
   box.innerHTML = '<p class="shelf-h">'+esc(tr("Today in the Church’s year"))+' · '+esc(fmt(now, true))+'</p>' +
     (list.length ? '<ul class="ch-list">' + list.slice(0, 3).map(function(r, i){ return homeItem(r, i === 0); }).join("") + '</ul>' : '<p class="cal-empty">'+nextLabel(now)+'</p>') +
     '<div class="ch-sun" hidden></div><div class="ch-acts"><button type="button" class="btn-sm" data-chtoday="1">'+esc(tr("Today’s readings"))+'</button><a class="btn-sm" href="#ref-calendar">'+esc(tr("Saints and feasts"))+'</a></div>';
-  if(!old){ var o = $(".otd", sh); sh.insertBefore(box, o ? o.nextSibling : sh.firstChild); }
+  /* just after "On this day"; if that is not drawn yet, first, and moved after it once it is */
+  var o = $(".otd", sh);
+  if(!old) sh.insertBefore(box, o ? o.nextSibling : sh.firstChild); else if(o && o.nextSibling !== box) sh.insertBefore(box, o.nextSibling);
   var sun = $(".ch-sun", box);
   if(sun && window.HCCReadings) HCCReadings.sunday(function(x, d, t){
     if(!x || !x.t) return;
