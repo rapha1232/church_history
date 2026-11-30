@@ -5,13 +5,15 @@
 .rs-seg button[aria-pressed="true"]{border-color:var(--rubric);box-shadow:0 0 0 1px var(--rubric) inset}
 .rs-fonts .rsf-serif b{font:600 14px var(--font-display)}
 .rs-fonts .rsf-sans b,.rs-fonts .rsf-easy b{font:600 13.5px var(--font-ui)}
-.rs-fonts .rsf-easy b{letter-spacing:.04em}
+.rs-fonts .rsf-easy b{font-family:"Atkinson Hyperlegible",var(--font-ui);letter-spacing:.02em}
 
 :root[data-width="narrow"]{--measure:56ch;--bmeasure:29em}
 :root[data-width="wide"]{--measure:82ch;--bmeasure:44em}
 .bib-text{max-width:var(--bmeasure,34em)}
 
-:root[data-font="sans"],:root[data-font="easy"]{--font-body:var(--font-ui)}
+:root[data-font="sans"]{--font-body:var(--font-ui)}
+/* Easy read: Atkinson Hyperlegible (Braille Institute, SIL Open Font License), drawn so that similar letters (I l 1, O 0, b d p q) are easy to tell apart */
+:root[data-font="easy"]{--font-body:"Atkinson Hyperlegible",var(--font-ui)}
 :root[data-font="easy"] main article p,:root[data-font="easy"] main article li,:root[data-font="easy"] .bib-text,:root[data-font="easy"] .pr-text{letter-spacing:.035em;word-spacing:.14em;font-variant-numeric:lining-nums}
 :root[data-font="easy"] main article p,:root[data-font="easy"] main article li{line-height:max(var(--rl,1.78),1.85)}
 :root[data-font="easy"] main article p i,:root[data-font="easy"] main article p em{font-style:normal;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}

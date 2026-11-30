@@ -35,7 +35,7 @@ if(tb){
     '<div class="rs-row"><label for="rsSize">Text size</label><input type="range" id="rsSize" min="0.9" max="1.3" step="0.05"></div>'+
     '<div class="rs-row"><label for="rsLh">Line spacing</label><input type="range" id="rsLh" min="1.5" max="2.1" step="0.1"></div>'+
     '<h4>Text width</h4><div class="rs-seg" role="group" aria-label="Text width">'+[["narrow","Narrow"],["normal","Normal"],["wide","Wide"]].map(function(x){ return '<button type="button" data-rsw="'+x[0]+'">'+x[1]+'</button>'; }).join("")+'</div>'+
-    '<h4>Font</h4><div class="rs-seg rs-fonts" role="group" aria-label="Font">'+[["serif","Book","Literata"],["sans","Plain","Sans-serif"],["easy","Easy read","Wider spacing"]].map(function(x){ return '<button type="button" data-rsf="'+x[0]+'" class="rsf-'+x[0]+'"><b>'+x[1]+'</b><small>'+x[2]+'</small></button>'; }).join("")+'</div>'+
+    '<h4>Font</h4><div class="rs-seg rs-fonts" role="group" aria-label="Font">'+[["serif","Book","Literata"],["sans","Plain","Sans-serif"],["easy","Easy read","Atkinson Hyperlegible"]].map(function(x){ return '<button type="button" data-rsf="'+x[0]+'" class="rsf-'+x[0]+'"><b>'+x[1]+'</b><small>'+x[2]+'</small></button>'; }).join("")+'</div>'+
     '<div class="rs-row"><label for="rsDim">Dim pictures</label><input type="checkbox" class="switch" id="rsDim"></div>';
   document.body.appendChild(p);
   function curTheme(){ return document.documentElement.getAttribute("data-theme") || "auto"; }
