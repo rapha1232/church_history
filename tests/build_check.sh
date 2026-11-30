@@ -35,6 +35,9 @@ echo "ok   people directory matches its data"
 python3 tools/places.py --check
 echo "ok   places: the gazetteer matches the episodes and data"
 
+python3 tools/fathers_index.py --check
+echo "ok   the Church Fathers: the index matches the commentary, people and texts"
+
 python3 tools/traditions.py --check
 echo "ok   what the churches teach: every quotation verified against its source"
 

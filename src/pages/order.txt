@@ -152,6 +152,7 @@ reference/ref-churches.html
 reference/ref-glossary.html
 reference/ref-docs.html
 reference/ref-fathers.html
+reference/ref-writers.html
 bible/bible-dcnt.html
 reference/ref-doctrines.html
 reference/ref-texts.html

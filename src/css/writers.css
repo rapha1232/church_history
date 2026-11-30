@@ -1,0 +1,26 @@
+/* The Church Fathers (#ref-writers) */
+.wr-how{max-width:var(--measure);margin:0 0 22px;font:15px/1.6 var(--font-ui);color:var(--muted)}
+.wr-era{margin:0 0 22px}
+.wr-head{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;margin:0 0 8px}
+.wr-head>div>p{max-width:var(--measure)}
+.wr-ph{padding:0;border:0;background:none;cursor:zoom-in}
+.wr-ph img{display:block;width:120px;height:150px;object-fit:cover;border-radius:var(--radius);background:var(--wash)}
+.wr-title{margin:0;font:600 clamp(1.7rem,4vw,2.3rem)/1.15 var(--font-display);text-wrap:balance}
+.wr-d{margin:4px 0 8px;font:600 14px var(--font-ui);color:var(--muted)}
+.wr-acts{display:flex;flex-wrap:wrap;gap:8px}
+.gd-sec h4{margin:10px 0 8px;font:600 1.15rem var(--font-display)}
+.wr-h5{margin:20px 0 8px;font:600 12px var(--font-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.wr-bars{list-style:none;margin:0;padding:0;max-width:640px}
+.wr-bars button{display:grid;grid-template-columns:9em 1fr 4em;align-items:center;gap:10px;width:100%;min-height:36px;padding:2px 4px;border:0;border-radius:var(--r-sm);background:none;color:var(--ink);font:14px var(--font-ui);text-align:left;cursor:pointer}
+.wr-bars button:hover{background:var(--wash)}
+.wr-bar{height:10px;border-radius:2px;background:var(--wash);overflow:hidden}
+.wr-bar i{display:block;height:100%;background:var(--lapis)}
+.wr-c{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.wr-note{font:13.5px var(--font-ui);color:var(--muted);max-width:var(--measure)}
+.wr-chs{display:flex;flex-wrap:wrap;gap:6px}
+.wr-chs .chip{min-height:36px}
+.wr-chs .chip span{color:var(--muted);margin-left:4px}
+.wr-chs .chip[aria-pressed]{background:none}
+.wr-wk{max-width:var(--measure);padding-left:1.4em;font:15px/1.6 var(--font-ui)}
+.wr-wk span{color:var(--muted);font-size:13px}
+@media (max-width:560px){ .wr-head{grid-template-columns:1fr} .wr-ph img{width:96px;height:120px} .wr-bars button{grid-template-columns:7em 1fr 3.2em} }

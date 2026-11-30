@@ -80,6 +80,7 @@ var FEATURES = [
   ["ref-glossary", 5, "Glossary", "The terms of church history, and how their meaning changed.", "terms words definitions dictionary"],
 
   ["ref-fathers", 6, "Early Christian texts", "The Didache, Ignatius, Justin, Irenaeus, Tertullian, Eusebius, Athanasius, Ephrem, Augustine’s Confessions, Egeria and the Rule of Benedict in full.", "fathers patristic didache ignatius syriac ephrem aphrahat eusebius church history augustine confessions athanasius incarnation antony tertullian benedict rule egeria pilgrimage"],
+  ["ref-writers", 6, "The Church Fathers", "Forty-five writers: who they were, what you can read of theirs, and what they wrote on each book of the Bible.", "fathers writers authors augustine chrysostom origen jerome commentary patristic"],
   ["ref-texts", 6, "Creeds and confessions", "Twenty-five creeds, definitions and confessions in full.", "confession creed catechism westminster augsburg"],
   ["ref-docs", 6, "Historical documents", "The documents behind the story, with links to their full texts.", "documents sources primary"],
   ["ref-originals", 6, "The creeds in Greek and Latin", "Clause by clause in the original languages.", "greek latin original creed"],
