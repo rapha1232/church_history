@@ -19,3 +19,5 @@ local.properties
 site/index.html
 site/_lazy_test.html
 site/_eager_test.html
+# test dependencies (npm install --no-save)
+node_modules/
