@@ -14,6 +14,8 @@ if ! cmp -s "$TMP/a.html" "$TMP/b.html"; then
 fi
 echo "ok   page builds from src/ and the build is deterministic"
 
+python3 tests/links.py "$TMP/a.html"
+
 # the doctrine timeline: every quotation must still be found word for word in its source text
 python3 tools/doctrines.py > /dev/null
 if ! git diff --quiet -- site/bible/doctrines.js; then
