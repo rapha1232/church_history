@@ -827,6 +827,7 @@ function tradFor(b, ch, v){ return (BX.trad || []).filter(function(t){ return t[
 var REFIDX = null;
 function refIndex(){
   if(REFIDX) return REFIDX; REFIDX = {};
+  if(window.HCCPages) HCCPages.all();
   $$("main article").forEach(function(a){
     if(a.id === "bible" || !a.dataset.title) return;
     findRefs(a.textContent).forEach(function(r){ for(var v=r.v; v<=(r.v2||r.v); v++){ var k = r.b+"."+r.c+"."+v; (REFIDX[k] = REFIDX[k] || []); if(REFIDX[k].indexOf(a.id) < 0) REFIDX[k].push(a.id); } });

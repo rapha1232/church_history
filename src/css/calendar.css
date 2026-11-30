@@ -21,6 +21,8 @@
 .cal-tag.t-B{color:var(--lapis)}
 .cal-tag.t-M{color:var(--verdigris)}
 .cal-tag.t-A{color:var(--porphyry)}
+.cal-tag.t-C,.cal-tag.t-T{color:var(--gold)}
+.cal-tag.t-H{color:var(--rubric)}
 .cal-old{font:12px var(--font-ui);color:var(--muted);margin-left:4px}
 .cal-empty{margin:4px 0;font:14px/1.5 var(--font-ui);color:var(--muted)}
 .cal-months{position:sticky;top:56px;z-index:2;display:flex;flex-wrap:wrap;gap:2px 10px;padding:8px 0;margin:0 0 8px;background:var(--paper);border-bottom:1px solid var(--rule);font:600 13px var(--font-ui)}

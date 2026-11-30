@@ -13,6 +13,7 @@ function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : 
 
 /* ---------- index (built on first use) ---------- */
 function build(){
+  if(window.HCCPages) HCCPages.all();   /* every page's text is needed (js/pages-lazy.js) */
   IDX = []; var vf = {};
   function add(g, title, txt, act, sub){ var n = norm(txt); IDX.push({g:g, t:title, nt:norm(title), n:n, raw:txt, act:act, sub:sub||""}); n.split(/[^a-z0-9]+/).forEach(function(w){ if(w.length >= 4) vf[w] = (vf[w]||0) + 1; }); }
   $$("main article").forEach(function(a){

@@ -2,7 +2,9 @@
 "use strict";
 /* Saints and feasts (#ref-calendar) and the saint of the day on the home page. Data: data/SAINTS.json.
    Fixed feasts: [month, day, name, traditions, note, link]. Movable: [base, offset, name, traditions, note, link]
-   where base is W (Western Easter), E (Orthodox Pascha), SUN ("month-nth-weekday": nth Sunday of a month) or ADV (Advent Sunday). */
+   where base is W (Western Easter), E (Orthodox Pascha), SUN ("month-nth-weekday": nth Sunday of a month), ADV (Advent Sunday)
+   or NEAR ("month-day": the Sunday nearest that date). Coptic and Ethiopian feasts (alex): [month 1-13, day, name, traditions, note,
+   link, "J" = kept on its Julian date] in the Alexandrian calendar, turned into civil dates for each year. */
 var S = window.__SAINTS__, X = (window.__X__ || {}).people || {};
 var $ = function(s,r){return (r||document).querySelector(s)};
 var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -11,7 +13,9 @@ function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v
 function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 if(!S) return;
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-var TR = {R:["Roman","Roman Catholic"], B:["Byzantine","Orthodox and Byzantine Catholic"], M:["Maronite","Maronite"], A:["Anglican","Church of England"]};
+var TR = {R:["Roman","Roman Catholic"], B:["Byzantine","Orthodox and Byzantine Catholic"], M:["Maronite","Maronite"], A:["Anglican","Church of England"],
+  C:["Coptic","Coptic Orthodox"], T:["Ethiopian","Ethiopian and Eritrean Orthodox Tewahedo"], H:["Armenian","Armenian Apostolic"]};
+var HASH = {roman: "R", byzantine: "B", maronite: "M", anglican: "A", coptic: "C", ethiopian: "T", armenian: "H"};
 var DEF = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M"}[get("hcc.trad","")] || "";
 var st = get("hcc.cal", {t: DEF, y: 0});
 
@@ -29,11 +33,31 @@ function orthodoxEaster(y){ // Meeus' Julian algorithm, converted to the civil (
 }
 function addDays(dt, n){ return new Date(dt.getFullYear(), dt.getMonth(), dt.getDate()+n); }
 function nthSunday(y, m, n){ var d = new Date(y, m-1, 1); d = addDays(d, (7 - d.getDay()) % 7); return addDays(d, 7*(n-1)); }
+function nearSunday(y, m, d){ var t = new Date(y, m-1, d), w = t.getDay(); return addDays(t, w <= 3 ? -w : 7 - w); }
+/* the Alexandrian (Coptic and Ethiopian) calendar: twelve months of 30 days and a short thirteenth; the year begins on
+   29 August of the Julian calendar (30 August before a Julian leap year) */
+var CMON = ["Thout","Paopi","Hathor","Koiak","Tobi","Meshir","Paremhat","Parmouti","Pashons","Paoni","Epip","Mesori","Nasie"];
+var EMON = ["Meskerem","Tikimt","Hidar","Tahsas","Tir","Yekatit","Megabit","Miyazya","Ginbot","Sene","Hamle","Nehase","Pagume"];
+function alexStart(g){ return new Date(g, 7, ((g + 1) % 4 === 0 ? 30 : 29) + julianShift(g)); }
+function alexOn(y){
+  var out = [];
+  [y - 1, y].forEach(function(g){
+    var st0 = alexStart(g), late = (g + 1) % 4 === 0;
+    (S.alex || []).forEach(function(r){
+      var d = addDays(st0, (r[0] - 1) * 30 + r[1] - 1 - (r[6] === "J" && late ? 1 : 0));
+      if(d.getFullYear() !== y) return;
+      var nat = (r[3].indexOf("C") >= 0 ? CMON[r[0]-1] + " " + r[1] : "") + (r[3] === "CT" ? " / " : "") + (r[3].indexOf("T") >= 0 ? EMON[r[0]-1] + " " + r[1] : "");
+      out.push({d: d, n: r[2], t: r[3], note: (r[4] ? r[4] + " " : "") + "(" + nat + ")", link: r[5] || ""});
+    });
+  });
+  return out;
+}
 function adventSunday(y){ var xmas = new Date(y, 11, 25), back = xmas.getDay() || 7; return addDays(xmas, -back - 21); }
 function movable(y){
   var W = westernEaster(y), E = orthodoxEaster(y), A = adventSunday(y);
   return S.movable.map(function(r){
     var d = r[0] === "W" ? addDays(W, r[1]) : r[0] === "E" ? addDays(E, r[1]) : r[0] === "ADV" ? addDays(A, r[1]) :
+            r[0] === "NEAR" ? (function(p){ p = p.split("-").map(Number); return nearSunday(y, p[0], p[1]); })(r[1]) :
             (function(p){ p = p.split("-").map(Number); return nthSunday(y, p[0], p[1]); })(r[1]);
     return {d: d, n: r[2], t: r[3], note: r[4], link: r[5] || ""};
   }).sort(function(a, b){ return a.d - b.d; });
@@ -51,7 +75,7 @@ function row(dateLabel, r){
 }
 function pass(t){ return !st.t || t.indexOf(st.t) >= 0; }
 function fixedOn(d){ return S.fixed.filter(function(r){ return r[0] === d.getMonth()+1 && r[1] === d.getDate(); }).map(function(r){ return {d: new Date(d.getFullYear(), r[0]-1, r[1]), n: r[2], t: r[3], note: r[4], link: r[5], fixed: 1}; }); }
-function on(d){ var y = d.getFullYear(); return fixedOn(d).concat(movable(y).filter(function(m){ return same(m.d, d); })); }
+function on(d){ var y = d.getFullYear(); return fixedOn(d).concat(alexOn(y).filter(function(m){ return same(m.d, d); }), movable(y).filter(function(m){ return same(m.d, d); })); }
 
 /* ---------- the page ---------- */
 var mount = $("#calMount");
@@ -64,14 +88,15 @@ function render(){
     '<p class="cal-empty">No commemoration from this list today'+(st.t ? ' in the '+esc(TR[st.t][0])+' calendar' : "")+'. ' + nextLabel(now) + '</p>') + '</section>';
   var mv = movable(y).filter(function(r){ return pass(r.t); });
   h += '<section class="cal-mv"><div class="cal-mvh"><h3>Movable feasts</h3><label class="cal-y">Year <input type="number" id="calY" min="1583" max="4099" value="'+y+'" inputmode="numeric"></label></div>' +
-    '<p class="cal-sum">Easter '+esc(fmt(westernEaster(y)))+' · Orthodox Pascha '+esc(fmt(orthodoxEaster(y)))+(same(westernEaster(y), orthodoxEaster(y)) ? " (the same day this year)" : "")+'</p>' +
+    '<p class="cal-sum">Easter '+esc(fmt(westernEaster(y)))+' · Orthodox Pascha '+esc(fmt(orthodoxEaster(y)))+(same(westernEaster(y), orthodoxEaster(y)) ? " (the same day this year)" : "")+' · <a href="#ref-easter~'+y+'">Why the dates differ</a></p>' +
     '<ul class="cal-list">' + mv.map(function(r){ return row(fmt(r.d, true), r); }).join("") + '</ul></section>';
   if(st.t === "M") h += '<section class="cal-mv cal-maro" id="calMaro" aria-busy="true"><div class="cal-mvh"><h3>'+esc(tr("The Maronite year"))+' '+y+'</h3></div><p class="cal-empty">…</p></section>';
   h += '<nav class="cal-months" aria-label="Months">' + MON.map(function(m, i){ return '<a href="#ref-calendar~m'+(i+1)+'" data-cm="'+(i+1)+'">'+m.slice(0,3)+'</a>'; }).join("") + '</nav>';
   MON.forEach(function(m, i){
-    var rows = S.fixed.filter(function(r){ return r[0] === i+1 && pass(r[3]); });
+    var rows = S.fixed.filter(function(r){ return r[0] === i+1 && pass(r[3]); }).map(function(r){ return {d: new Date(y, r[0]-1, r[1]), n: r[2], t: r[3], note: r[4], link: r[5], fixed: 1}; })
+      .concat(alexOn(y).filter(function(r){ return r.d.getMonth() === i && pass(r.t); })).sort(function(a, b){ return a.d - b.d; });
     h += '<section class="cal-m" id="calM'+(i+1)+'"><h3>'+m+'</h3>' + (rows.length ? '<ul class="cal-list">' + rows.map(function(r){
-      var d = new Date(y, r[0]-1, r[1]); return row(fmt(d), {d: d, n: r[2], t: r[3], note: r[4], link: r[5], fixed: 1, today: same(d, now) && y === now.getFullYear()});
+      r.today = same(r.d, now) && y === now.getFullYear(); return row(fmt(r.d), r);
     }).join("") + '</ul>' : '<p class="cal-empty">Nothing listed for this tradition.</p>') + '</section>';
   });
   h += '<p class="cal-cite">'+esc(S.note)+'</p>';
@@ -110,7 +135,7 @@ if(mount){
 var drawn = false;
 function route(){
   if(location.hash.indexOf("#ref-calendar") !== 0) return;
-  var m = location.hash.match(/~(roman|byzantine|maronite|anglican)$/), t = m ? {roman: "R", byzantine: "B", maronite: "M", anglican: "A"}[m[1]] : null;
+  var m = location.hash.match(/~(roman|byzantine|maronite|anglican|coptic|ethiopian|armenian)$/), t = m ? HASH[m[1]] : null;
   if(t && t !== st.t){ st.t = t; put("hcc.cal", st); drawn = false; }
   if(!drawn){ drawn = true; render(); }
   if(t === "M") setTimeout(function(){ var b = $("#calMaro"); if(b){ b.scrollIntoView({block: "start"}); scrollBy(0, -70); } }, 400);
@@ -137,7 +162,7 @@ function homeItem(r, first){
 function mountHome(){
   var sh = $(".shelves"); if(!sh) return;
   var old = $(".cal-home", sh), now = new Date(), key = now.toDateString() + "|" + st.t + "|" + (window.HCCReadings ? HCCReadings.trad() : "");
-  if(old && old.dataset.k === key) return;
+  if(old && old.dataset.k === key){ var o0 = $(".otd", sh); if(o0 && o0.nextSibling !== old) sh.insertBefore(old, o0.nextSibling); return; }
   var list = on(now), mine = list.filter(function(r){ return pass(r.t); });
   if(mine.length) list = mine;
   list.sort(function(a, b){ return (BIB[b.n] ? 1 : 0) + (b.link ? 1 : 0) - (BIB[a.n] ? 1 : 0) - (a.link ? 1 : 0); });
@@ -145,7 +170,9 @@ function mountHome(){
   box.innerHTML = '<p class="shelf-h">'+esc(tr("Today in the Church’s year"))+' · '+esc(fmt(now, true))+'</p>' +
     (list.length ? '<ul class="ch-list">' + list.slice(0, 3).map(function(r, i){ return homeItem(r, i === 0); }).join("") + '</ul>' : '<p class="cal-empty">'+nextLabel(now)+'</p>') +
     '<div class="ch-sun" hidden></div><div class="ch-acts"><button type="button" class="btn-sm" data-chtoday="1">'+esc(tr("Today’s readings"))+'</button><a class="btn-sm" href="#ref-calendar">'+esc(tr("Saints and feasts"))+'</a></div>';
-  if(!old){ var o = $(".otd", sh); sh.insertBefore(box, o ? o.nextSibling : sh.firstChild); }
+  /* just after "On this day"; if that is not drawn yet, first, and moved after it once it is */
+  var o = $(".otd", sh);
+  if(!old) sh.insertBefore(box, o ? o.nextSibling : sh.firstChild); else if(o && o.nextSibling !== box) sh.insertBefore(box, o.nextSibling);
   var sun = $(".ch-sun", box);
   if(sun && window.HCCReadings) HCCReadings.sunday(function(x, d, t){
     if(!x || !x.t) return;

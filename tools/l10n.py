@@ -11,6 +11,7 @@ content/l10n/<lang>.txt has three sections, fields separated by " | ":
   ## glossary   english key | term | definition (may use <em>)
   ## myths      number | claim | verdict | text (HTML; must keep the English version's links)
   ## episodes   id | title | summary
+  ## seasons    id | title | introduction   (every season and part page, vol-i … vol-p4)
 """
 import json, os, re, sys
 
@@ -24,31 +25,32 @@ def english():
     EP = json.load(open(os.path.join(ROOT, 'src', 'data', 'EP.json'), encoding='utf-8'))
     s = open(os.path.join(ROOT, 'src', 'pages', 'reference', 'ref-myths.html'), encoding='utf-8').read()
     myths = re.findall(r'<div class="myth">(.*?)</div>\n', s, re.S)
-    return D['glossary'], EP, myths
+    SE = [x['id'] for x in json.load(open(os.path.join(ROOT, 'src', 'data', 'SEASONS.json'), encoding='utf-8'))]
+    return D['glossary'], EP, myths, SE
 
 def parse(lang):
-    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}}
+    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}, 'seasons': {}}
     for n, line in enumerate(open(os.path.join(SRC, lang + '.txt'), encoding='utf-8'), 1):
         line = line.rstrip('\n')
         if not line.strip() or line.startswith('# '): continue
         if line.startswith('## '): sec = line[3:].strip(); continue
         f = [x.strip() for x in line.split(' | ')]
-        want = {'glossary': 3, 'myths': 4, 'episodes': 3}[sec]
+        want = {'glossary': 3, 'myths': 4, 'episodes': 3, 'seasons': 3}[sec]
         if len(f) != want: sys.exit('l10n: %s.txt line %d: %d fields, expected %d' % (lang, n, len(f), want))
         out[sec][f[0]] = f[1:]
     return out
 
 def build(lang):
-    G, EP, M = english()
+    G, EP, M, SE = english()
     t = parse(lang)
-    miss = [k for k in G if k not in t['glossary']] + [k for k in EP if k not in t['episodes']] + [str(i + 1) for i in range(len(M)) if str(i + 1) not in t['myths']]
-    extra = [k for k in t['glossary'] if k not in G] + [k for k in t['episodes'] if k not in EP]
+    miss = [k for k in G if k not in t['glossary']] + [k for k in EP if k not in t['episodes']] + [str(i + 1) for i in range(len(M)) if str(i + 1) not in t['myths']] + [k for k in SE if k not in t['seasons']]
+    extra = [k for k in t['glossary'] if k not in G] + [k for k in t['episodes'] if k not in EP] + [k for k in t['seasons'] if k not in SE]
     if miss or extra: sys.exit('l10n: %s: missing %s; unknown %s' % (lang, miss, extra))
     for i, m in enumerate(M):
         a = sorted(re.findall(r'href="(#(?!fn-)[^"]+)"', m)); b = sorted(re.findall(r'href="(#[^"]+)"', t['myths'][str(i + 1)][2]))
         if a != b: sys.exit('l10n: %s: myth %d links %s, the English has %s' % (lang, i + 1, b, a))
     data = {'lang': lang, 'glossary': {k: t['glossary'][k] for k in G}, 'myths': [t['myths'][str(i + 1)] for i in range(len(M))],
-            'ep': {k: t['episodes'][k] for k in EP}}
+            'ep': {k: t['episodes'][k] for k in EP}, 'se': {k: t['seasons'][k] for k in SE}}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 
 def main():

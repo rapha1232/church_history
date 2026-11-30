@@ -45,3 +45,11 @@
 .ft-o[lang="syr"]{border-left:0;border-right:2px solid var(--rule-strong);border-radius:var(--r-md) 0 0 var(--r-md);text-align:right}
 .ft-o[lang="syr"] p{font:19px/1.9 "Noto Sans Syriac","Estrangelo Edessa","Serto Jerusalem",var(--font-body)}
 .ft-o[lang="syr"] .ft-ol{direction:ltr;text-align:left}
+/* works in several books: one catalogue row with a link to each book, and previous / next book in the reader */
+.ed21-rows .ft-set>a{padding-bottom:4px}
+.ft-books{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px;padding:0 4px}
+.ed21-rows .ft-books a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 8px;border:1px solid var(--rule);border-radius:var(--r-sm);font:600 14px var(--font-ui);color:var(--ink)}
+.ed21-rows .ft-books a:hover{background:var(--wash);border-color:var(--muted)}
+.ft-bnav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 18px;font:14px var(--font-ui);color:var(--muted)}
+.ft-bnav a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;color:var(--accent);text-decoration:none}
+.ft-bnav a:hover{text-decoration:underline}

@@ -15,7 +15,7 @@
 <title>History of the Christian Church</title>
 <!--@include partials/favicon.html-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&amp;family=Source+Sans+3:ital,wght@0,400..700;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&amp;family=Source+Sans+3:ital,wght@0,400..700;1,400&amp;display=swap" rel="stylesheet">
 
 <!-- The launch screen, drawn before anything else -->
 <!--@style css/launch.css-->
@@ -52,6 +52,11 @@
   css/prayers.css
   css/reading.css
   css/calendar.css
+  css/easter.css
+  css/places.css
+  css/writers.css
+  css/cite.css
+  css/sidebyside.css
   css/explore.css
   css/discover.css
 -->
@@ -71,6 +76,7 @@
 <a class="iconbtn totop" href="#" onclick="window.scrollTo(0,0);return false" aria-label="Back to top">↑</a>
 
 <!-- Core: routing, the full-text reader, images -->
+<!--@script js/pages-lazy.js-->
 <!--@data DATA-->
 <!--@script js/router.js-->
 <!--@include partials/reader.html-->
@@ -110,6 +116,7 @@
 <!--@script js/design.js-->
 
 <!-- Later features. Each adds itself to the pages above. -->
+<!--@script js/docx.js-->
 <!--@script js/navigation-studies.js-->
 <!--@script js/texts-reader.js-->
 <!--@script js/authenticity.js-->
@@ -121,11 +128,18 @@
 <!--@script js/prayers.js-->
 <!--@data SAINTS-->
 <!--@script js/calendar.js-->
+<!--@script js/easter.js-->
 <!--@data WORLD-->
 <!--@script js/explore.js-->
 <!--@data SPREAD-->
 <!--@script js/spread.js-->
+<!--@data PLACES-->
+<!--@script js/places.js-->
+<!--@data FATHERS-->
+<!--@script js/writers.js-->
+<!--@script js/sidebyside.js-->
 <!--@script js/print.js-->
+<!--@script js/cite.js-->
 <!--@script js/qrcode.js js/sync.js-->
 <!--@script js/strings-more.js js/traditions.js js/l10n.js js/maronite.js-->
 <!--@script js/discover.js-->

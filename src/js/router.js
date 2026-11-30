@@ -15,10 +15,11 @@ function articleFor(id){
   var tl = String(id).indexOf("~"); if(tl > 0 && byId[id.slice(0, tl)]) return byId[id.slice(0, tl)];
   var el = document.getElementById(id);
   if(el){ var a = el.closest("article"); if(a) return a; }
-  return null;
+  return window.HCCPages ? HCCPages.owner(id) : null;   /* an element in a page not yet made HTML (js/pages-lazy.js) */
 }
 function show(id, scrollTarget){
   var a = articleFor(id) || byId.home;
+  if(window.HCCPages) HCCPages.ready(a);
   if(current !== a){
     if(current) current.classList.remove("active");
     a.classList.add("active"); current = a;
@@ -81,6 +82,7 @@ $$(".era button").forEach(function(b){ b.addEventListener("click", function(){ v
 /* ---------- Show all / theme ---------- */
 $("#allBtn").addEventListener("click", function(){
   var on = !document.body.classList.contains("showall");
+  if(on && window.HCCPages) HCCPages.all();
   document.body.classList.toggle("showall", on); this.setAttribute("aria-pressed", String(on));
   if(on) articles.forEach(renderLazy);
   show(current.id, current.id);

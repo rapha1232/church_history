@@ -3,7 +3,8 @@
 /* Content in the reader's language (built by tools/l10n.py into site/l10n/<lang>.js, loaded only when needed):
    - the glossary page and the glossary pop-ups in the episodes show the term and definition in that language;
    - the myths page shows each claim, verdict and explanation in that language;
-   - every episode opens with its title and summary in that language, and the season pages' episode cards use them.
+   - every episode opens with its title and summary in that language, and the season pages' episode cards use them;
+   - every season and part page opens with its title and introduction in that language.
    The episodes themselves stay in English: the summary says so. Switching back to English restores everything. */
 var $ = function(s,r){ return (r||document).querySelector(s); };
 var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
@@ -11,10 +12,10 @@ function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c
 var HAS = {es: 1, pt: 1, fr: 1, ar: 1};
 var L = null, want = "", loaded = {};
 var WORDS = {
-  es: ["Resumen", "El episodio sigue en inglés.", "En español"],
-  pt: ["Resumo", "O episódio continua em inglês.", "Em português"],
-  fr: ["Résumé", "L’épisode se poursuit en anglais.", "En français"],
-  ar: ["ملخّص", "تتابع الحلقة باللغة الإنجليزية.", "بالعربية"]
+  es: ["Resumen", "El episodio sigue en inglés.", "En español", "Introducción", "Los episodios están en inglés; cada uno empieza con un resumen en español."],
+  pt: ["Resumo", "O episódio continua em inglês.", "Em português", "Introdução", "Os episódios estão em inglês; cada um começa com um resumo em português."],
+  fr: ["Résumé", "L’épisode se poursuit en anglais.", "En français", "Introduction", "Les épisodes sont en anglais ; chacun commence par un résumé en français."],
+  ar: ["ملخّص", "تتابع الحلقة باللغة الإنجليزية.", "بالعربية", "مقدمة", "الحلقات باللغة الإنجليزية، وتبدأ كل حلقة بملخّص بالعربية."]
 };
 function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
 window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); } };
@@ -68,6 +69,17 @@ function episode(a){
   box.setAttribute("lang", L.lang); if(L.lang === "ar") box.setAttribute("dir", "rtl"); else box.removeAttribute("dir");
   box.innerHTML = '<p class="l10n-k">' + esc(WORDS[L.lang][0]) + '</p><h3>' + esc(t[0]) + '</h3><p>' + esc(t[1]) + '</p><p class="l10n-note">' + esc(WORDS[L.lang][1]) + '</p>';
 }
+/* ---------- season and part pages: their title and introduction ---------- */
+function season(a){
+  var t = L.se && L.se[a.id], box = a.querySelector(":scope > .l10n-sum");
+  if(!t){ if(box) box.remove(); return; }
+  if(!box){
+    box = document.createElement("aside"); box.className = "l10n-sum";
+    var hero = a.querySelector(":scope > .coldopen, :scope > .season, :scope > header"); if(hero) hero.insertAdjacentElement("afterend", box); else a.insertBefore(box, a.firstChild);
+  }
+  box.setAttribute("lang", L.lang); if(L.lang === "ar") box.setAttribute("dir", "rtl"); else box.removeAttribute("dir");
+  box.innerHTML = '<p class="l10n-k">' + esc(WORDS[L.lang][3]) + '</p><h3>' + esc(t[0]) + '</h3><p>' + esc(t[1]) + '</p><p class="l10n-note">' + esc(WORDS[L.lang][4]) + '</p>';
+}
 var ORIG = typeof WeakMap === "function" ? new WeakMap() : null;
 function cards(on){
   $$("a.ep[data-epid]").forEach(function(c){
@@ -84,6 +96,7 @@ function apply(){
   if(a && a.id === "ref-glossary") glossaryPage();
   if(a && a.id === "ref-myths") myths();
   if(a && a.dataset.ep) episode(a);
+  if(a && /^vol-/.test(a.id)) season(a);
   cards(true);
 }
 function clear(){ $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }

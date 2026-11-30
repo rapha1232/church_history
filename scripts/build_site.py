@@ -18,6 +18,10 @@ Directives in the template (each on its own, written as an HTML comment):
   <!--@data DATA IMG-->                <script>window.__DATA__={...};window.__IMG__={...};</script> (minified JSON)
   <!--@pages-->                        every page listed in src/pages/order.txt, in that order
 
+Lazy pages: to make the app start faster, every episode and season page (LAZY_PAGE) is written as its <article> element with
+its contents kept as text in <script type="text/x-page">; js/pages-lazy.js turns a page into HTML the first time it
+is needed (when it is opened, searched or printed). HCC_EAGER=1 builds every page as plain HTML, for comparison.
+
 A directive's file list may span several lines. Other comments in the template are notes for editors and are
 left out of the built page (comments inside partials, pages, CSS and JS are kept).
 
@@ -29,6 +33,22 @@ import json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SRC = os.path.join(ROOT, 'src')
 OUT = os.path.join(ROOT, 'site', 'index.html')
+# Only episodes and season pages are lazy: they are most of the weight, and no script sets them up at start.
+# Reference pages, hubs and the Bible stay plain HTML because their scripts build on them when the app starts.
+LAZY_PAGE = re.compile(r'^(?:vol-[ivx]+|[ivx]+-(?:\d+|other|terms)|vol-p[34]|p[34]-[a-z]+)$')
+LAZY = os.environ.get('HCC_EAGER') != '1'
+
+
+def lazy(html, pid):
+    """An <article> with its contents as text, for js/pages-lazy.js"""
+    if not LAZY or not LAZY_PAGE.match(pid):
+        return html
+    a = html.index('>') + 1
+    b = html.rindex('</article>')
+    inner = html[a:b]
+    if '<!--' in inner or '</script' in inner.lower():
+        raise BuildError('page %s contains "<!--" or "</script", which cannot be kept as text' % pid)
+    return html[:a] + '<script type="text/x-page">' + inner + '</script>' + html[b:]
 
 
 class BuildError(Exception):
@@ -62,7 +82,8 @@ def build(src=SRC):
             pid = os.path.splitext(os.path.basename(line))[0]
             if not html.startswith('<article id="%s"' % pid):
                 raise BuildError('src/pages/%s must start with <article id="%s"' % (line, pid))
-            out.append(html if html.endswith('\n') else html + '\n')
+            html = html if html.endswith('\n') else html + '\n'
+            out.append(lazy(html, pid))
         return ''.join(out)
 
     def directive(m):
@@ -82,7 +103,7 @@ def build(src=SRC):
     tpl = read('index.html')
     tpl = re.sub(r'[ \t]*<!--(?!@).*?-->[ \t]*\n?', '', tpl, flags=re.S)   # template comments are notes for editors
     page = re.sub(r'<!--@(\w+)\s*(.*?)-->', directive, tpl, flags=re.S)
-    for script in re.findall(r'<script>(.*?)</script>', page, re.S):
+    for script in re.findall(r'<script>(.*?)</script>', page, re.S):  # (page scripts are <script type="text/x-page">)
         if '</script' in script:
             raise BuildError('a script contains "</script": escape it as "<\\/script"')
 

@@ -51,7 +51,8 @@ var FEATURES = [
   ["bible-arcs", 1, "Connections chart", "Eight thousand links between the chapters of the Bible in one picture.", "cross references arcs chart"],
 
   ["prayers", 2, "Prayers", "Prayers for every hour and need, from the whole Church, sorted by theme.", "prayer pray morning evening psalm"],
-  ["ref-calendar", 2, "Saints and feasts", "The Church’s year in the Roman, Byzantine, Maronite and Anglican calendars.", "saint feast calendar easter pascha lent advent"],
+  ["ref-calendar", 2, "Saints and feasts", "The Church’s year in the Roman, Byzantine, Maronite, Anglican, Coptic, Ethiopian and Armenian calendars.", "saint feast calendar easter pascha lent advent coptic ethiopian armenian timkat meskel vardavar"],
+  ["ref-easter", 2, "The date of Easter", "Why Easter and Orthodox Pascha usually fall on different days, reckoned step by step for any year.", "easter pascha date computus julian gregorian full moon equinox nicaea quartodeciman"],
   ["ref-otd", 2, "On this day", "Councils, deaths and turning points, day by day.", "anniversary today date"],
   ["ref-maronite", 2, "The Maronite liturgy", "The Holy Qurbono step by step, daily prayer, the eight seasons and today’s Maronite readings.", "maronite qurbono syriac lebanon antioch maron sharbel liturgy anaphora season readings calendar"],
   ["ref-rites", 2, "One rite, many names", "The same parts of the liturgy and the Church’s life as the Roman, Byzantine, Maronite and Anglican traditions name them.", "liturgy rite mass qurbono anaphora vestments glossary terms names"],
@@ -66,6 +67,7 @@ var FEATURES = [
   ["ref-people", 4, "People directory", "Popes, bishops, rulers, theologians and reformers, with who taught, succeeded and opposed whom.", "people biography who saints fathers"],
   ["ref-succession", 4, "Apostolic succession", "The lists of bishops of the great sees, from the apostles to today.", "popes patriarchs bishops list succession"],
   ["ref-atlas", 4, "Atlas", "Maps of the Church’s world, era by era.", "maps atlas geography"],
+  ["ref-places", 4, "Places", "Ninety cities, monasteries and sees: what happened there, the episodes, councils, people and pictures.", "places cities gazetteer where geography sees monasteries rome alexandria antioch"],
   ["ref-councilmap", 4, "Map of the councils", "Thirty-one councils on a map and through time.", "councils map nicaea"],
   ["ref-churches", 4, "Directory of churches", "The churches traced in this edition, by family.", "churches denominations directory"],
 
@@ -75,9 +77,11 @@ var FEATURES = [
   ["ref-heresies", 5, "Heresies and the answers", "What each heresy claimed, who answered it and whether it survives.", "heresy arianism nestorianism gnostic"],
   ["ref-controversies", 5, "Index of controversies", "The disputes of the series in one index.", "controversy dispute"],
   ["ref-compare", 5, "Compare the creeds", "What changed between the great creeds, word by word.", "creed nicene filioque apostles"],
+  ["ref-sidebyside", 5, "Side by side", "Two people, two councils or two traditions next to each other: dates, decisions, and where their stories meet.", "compare versus vs side by side people councils traditions difference"],
   ["ref-glossary", 5, "Glossary", "The terms of church history, and how their meaning changed.", "terms words definitions dictionary"],
 
-  ["ref-fathers", 6, "Early Christian texts", "The Didache, Clement, Ignatius, Justin, Irenaeus, Ephrem and Aphrahat in full, with their originals.", "fathers patristic didache ignatius syriac ephrem aphrahat"],
+  ["ref-fathers", 6, "Early Christian texts", "The Didache, Ignatius, Justin, Irenaeus, Tertullian, Eusebius, Athanasius, Ephrem, Augustine’s Confessions, Egeria and the Rule of Benedict in full.", "fathers patristic didache ignatius syriac ephrem aphrahat eusebius church history augustine confessions athanasius incarnation antony tertullian benedict rule egeria pilgrimage"],
+  ["ref-writers", 6, "The Church Fathers", "Forty-five writers: who they were, what you can read of theirs, and what they wrote on each book of the Bible.", "fathers writers authors augustine chrysostom origen jerome commentary patristic"],
   ["ref-texts", 6, "Creeds and confessions", "Twenty-five creeds, definitions and confessions in full.", "confession creed catechism westminster augsburg"],
   ["ref-docs", 6, "Historical documents", "The documents behind the story, with links to their full texts.", "documents sources primary"],
   ["ref-originals", 6, "The creeds in Greek and Latin", "Clause by clause in the original languages.", "greek latin original creed"],
@@ -96,6 +100,7 @@ var FEATURES = [
   ["do:sync", 10, "Back up and sync", "Keep your notes and progress in a file on Google Drive, Dropbox or OneDrive, or move them to another device with a link.", "backup sync google drive dropbox onedrive transfer restore export import qr"],
   ["do:look", 10, "Reading settings", "Theme (night, light, sepia), accent colour, text size and spacing.", "theme dark mode font size sepia night light"],
   ["do:print", 10, "Print or save as PDF", "Any page, cleanly laid out for paper.", "print pdf paper"],
+  ["do:cite", 10, "Cite this page", "Any page’s citation in Chicago, MLA or APA style, or as BibTeX, with a stable link.", "cite citation reference bibliography chicago mla apa bibtex footnote"],
   ["do:widgets", 10, "Home screen widgets", "Verse, quote, saint and word of the day on your phone’s home screen.", "widget home screen android"],
   ["do:install", 10, "Install on iPhone or iPad", "Add the web app to your home screen; save everything for offline.", "install offline iphone ipad pwa home screen"],
   ["do:keys", 10, "Keyboard shortcuts", "/ to search, [ and ] for the previous and next chapter, Esc to close.", "keyboard shortcuts keys"],
@@ -128,6 +133,7 @@ function exists(f){
     if(a === "widgets") return !!(APP && APP.openWidgets);
     if(a === "install") return !APP && !window.matchMedia("(display-mode: standalone)").matches;
     if(a === "print") return !!window.HCCPrint;
+    if(a === "cite") return !!window.HCCCite;
     if(a === "sync") return !!art("ref-settings");
     if(a === "keys") return !window.matchMedia("(pointer: coarse)").matches;
     return true;
@@ -144,6 +150,7 @@ function act(id){
   if(id === "do:all"){ var ab = $("#allBtn"); if(ab) ab.click(); return true; }
   if(id === "do:look"){ var rs = $("#rsBtn"); if(rs) rs.click(); return true; }
   if(id === "do:print"){ if(window.HCCPrint) HCCPrint.page(); return true; }
+  if(id === "do:cite"){ if(window.HCCCite) HCCCite.open(); return true; }
   if(id === "do:widgets"){ try{ APP.openWidgets(); }catch(e){} return true; }
   if(id === "do:sync"){ location.hash = "ref-settings"; setTimeout(function(){ var s = $("#setSync"); if(s) s.scrollIntoView({block: "start"}); }, 350); return true; }
   if(id === "do:install"){ toast(t("In Safari, tap Share, then Add to Home Screen. In Chrome, open the menu and choose Install app.")); return true; }
@@ -222,11 +229,13 @@ addEventListener("hcc:lang", function(){ route(); });
 
 /* ====================================================================== 3. home: something to try, and what is new */
 /* features added in this version: shown once on the home page, and marked "New" in the list */
-var NEW_V = "27", NEW = ["ref-maronite", "bible:today", "ref-calendar", "ref-tools", "ref-traditions", "ref-rites", "bible:places", "bible:fathers", "do:sync", "ref-people", "ref-fathers", "ref-calendar", "ref-glossary", "do:widgets"];
-var NEW_TEXT = {"ref-maronite": "The Maronite liturgy, calendar and readings, every day from 2023 to 2040", "bible:today": "Maronite readings, and the coming Sundays for every tradition",
-  "ref-people": "More people, and who taught, succeeded and opposed whom", "ref-fathers": "Ephrem and Aphrahat, the great Syriac Fathers, with the Syriac originals",
-  "bible:fathers": "Now also searches everything the Fathers wrote on the Bible, by word", "ref-calendar": "The Maronite year: its seasons and every Sunday with its readings",
-  "ref-glossary": "The glossary, misconceptions and episode summaries in Spanish, Portuguese, French and Arabic", "do:widgets": "New widgets: Saint of the day and Word of the day"};
+var NEW_V = "28", NEW = ["do:cite", "ref-fathers", "ref-writers", "ref-places", "ref-sidebyside", "ref-easter", "ref-calendar", "studies", "do:look", "ref-register"];
+var NEW_TEXT = {"do:cite": "A Cite button on every page: Chicago, MLA, APA and BibTeX", "ref-fathers": "Eusebius’ Church History, Augustine’s Confessions, Athanasius, Tertullian, Egeria and the Rule of Benedict, in full",
+  "ref-writers": "A page for each of 45 Church Fathers: their life, their works and what they wrote on each book of the Bible",
+  "ref-places": "Ninety places, from Jerusalem to Khanbaliq, with their episodes, councils, people and pictures",
+  "ref-sidebyside": "Put two people, two councils or two traditions side by side", "ref-easter": "Why Easter and Pascha usually fall on different days, for any year",
+  "ref-calendar": "The Coptic, Ethiopian and Armenian calendars", "studies": "Save a study as a Word handout",
+  "do:look": "Easy read now uses Atkinson Hyperlegible, a font made for readers with low vision", "ref-register": "Every quotation in the edition is now checked against a source"};
 function day(){ var d = new Date(); return Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5) + d.getFullYear() * 400; }
 var shift = 0;
 function pickTry(){

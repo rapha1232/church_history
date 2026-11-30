@@ -152,15 +152,18 @@ reference/ref-churches.html
 reference/ref-glossary.html
 reference/ref-docs.html
 reference/ref-fathers.html
+reference/ref-writers.html
 bible/bible-dcnt.html
 reference/ref-doctrines.html
 reference/ref-texts.html
 reference/ref-gallery.html
 reference/ref-compare.html
+reference/ref-sidebyside.html
 reference/ref-notebook.html
 reference/ref-tree.html
 reference/ref-otd.html
 reference/ref-calendar.html
+reference/ref-easter.html
 reference/ref-succession.html
 reference/ref-heresies.html
 reference/ref-buildings.html
@@ -181,6 +184,7 @@ reference/ref-maronite.html
 reference/ref-tools.html
 reference/ref-settings.html
 reference/ref-atlas.html
+reference/ref-places.html
 reference/ref-controversies.html
 reference/ref-myths.html
 reference/ref-bib.html

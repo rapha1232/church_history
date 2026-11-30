@@ -105,6 +105,11 @@ function printBtn(cls){
   b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3.5h10V9M7 17.5H4.5v-7A1.5 1.5 0 0 1 6 9h12a1.5 1.5 0 0 1 1.5 1.5v7H17"/><path d="M7 14h10v6.5H7z"/></svg><span>'+t("Print or save as PDF")+'</span>';
   return b;
 }
+function citeBtn(cls){
+  var b = document.createElement("button"); b.type = "button"; b.className = cls + " ed21-cite"; b.setAttribute("aria-haspopup", "dialog");
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h4.5v5H5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h4.5v5H14"/></svg><span>'+t("Cite")+'</span>';
+  return b;
+}
 function pageTools(){
   var a = $("main > article.active"); if(!a || NOMARK[a.id]) return;
   var on = marks().indexOf(a.id) >= 0;
@@ -114,11 +119,11 @@ function pageTools(){
     mk = document.createElement("button"); mk.type = "button"; mk.className = "ed21-mark";
     if(host){ mk.classList.add("btn-ghost"); host.appendChild(mk);
       if(a.dataset.ep){ var as = document.createElement("button"); as.type = "button"; as.className = "btn-ghost ed21-addep"; as.innerHTML = svg("plus") + '<span>'+t("Add to study")+'</span>'; host.appendChild(as); }
-      host.appendChild(printBtn("btn-ghost"));
+      host.appendChild(printBtn("btn-ghost")); host.appendChild(citeBtn("btn-ghost"));
     } else {
       var h = a.querySelector(":scope > h2"); if(!h) return;
       var row = document.createElement("div"); row.className = "ed21-ptools"; row.appendChild(mk);
-      h.insertAdjacentElement("afterend", row); mk.classList.add("btn-sm"); row.appendChild(printBtn("btn-sm"));
+      h.insertAdjacentElement("afterend", row); mk.classList.add("btn-sm"); row.appendChild(printBtn("btn-sm")); row.appendChild(citeBtn("btn-sm"));
     }
   }
   mk.setAttribute("aria-pressed", String(on));
@@ -131,6 +136,7 @@ document.addEventListener("click", function(e){
 
 /* ====================================================================== Series page */
 function seasonInfo(s){
+  if(window.HCCPages) HCCPages.ready(s.id);   /* the season page's picture and dates (js/pages-lazy.js) */
   var a = art(s.id), kick = a ? $$(".co-kick span", a) : [], im = a ? a.querySelector("img") : null;
   var mins = (s.e || []).reduce(function(n, id){ return n + ((EP[id] || {}).m || 0); }, 0);
   return {dates: kick.length > 1 ? kick[kick.length - 1].textContent : "", img: im ? im.getAttribute("src") : "", mins: mins};
@@ -154,7 +160,7 @@ function renderSeries(){
   el.innerHTML = html;
 }
 function roman(n){ var r = "", m = [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]; m.forEach(function(p){ while(n >= p[0]){ r += p[1]; n -= p[0]; } }); return r; }
-function lede(id){ var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
+function lede(id){ if(window.HCCPages) HCCPages.ready(id); var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
 
 /* ====================================================================== Library page */
 var LIB = [
@@ -331,7 +337,7 @@ function renderStudy(s){
   var html = '<a class="st-back" href="#studies">← All studies</a>' +
     '<label class="st-lab vh" for="stTitle">Study title</label><input id="stTitle" class="st-title" value="'+esc(s.title)+'" data-stf="title" autocomplete="off">' +
     '<label class="st-lab" for="stOv">Overview and your conclusion</label><textarea id="stOv" class="st-ov" rows="3" data-stf="overview" placeholder="What is the question? What do you conclude so far?">'+esc(s.overview || "")+'</textarea>' +
-    '<div class="ed21-acts st-tools"><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
+    '<div class="ed21-acts st-tools"><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
     '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
     (VIEW === "threads" ? threadsHTML(s, L) : '<div class="st-seg" role="tablist" aria-label="Positions">' + s.sides.map(function(sd, i){ return '<button type="button" role="tab" data-side="'+i+'" aria-selected="'+(i === showSide)+'">'+esc(sd.label)+' <small>'+sd.items.length+'</small></button>'; }).join("") + '</div>' +
     '<div class="st-cols" data-show="'+showSide+'">' + s.sides.map(function(sd, i){
@@ -393,6 +399,7 @@ if(STV) STV.addEventListener("click", function(e){
   if(!CUR) return;
   if(a === "add"){ openAdd({side: +b.dataset.i, study: CUR.id}); return; }
   if(a === "md"){ download(slug(CUR.title) + ".md", "text/markdown", toMD(CUR)); return; }
+  if(a === "docx"){ if(window.HCCDocx && HCCDocx.save(slug(CUR.title) + ".docx", CUR.title, toDoc(CUR))) toast("Saved " + slug(CUR.title) + ".docx"); return; }
   if(a === "share"){ download(slug(CUR.title) + ".study.json", "application/json", JSON.stringify({app: "church-history", kind: "study", v: 1, study: CUR}, null, 1)); return; }
   if(a === "delstudy"){ confirmDelete(CUR); return; }
   var li = b.closest(".st-it"); if(!li) return;
@@ -472,6 +479,30 @@ function download(name, mime, text){
   if(APP && APP.saveFile){ try{ APP.saveFile(name, mime, text); toast("Saved " + name); return; }catch(e){} }
   var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: mime})); a.download = name;
   document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+/* the same study as Word blocks (js/docx.js): a handout with each position, its evidence and the replies */
+function toDoc(s){
+  var out = [], L = links(s);
+  if(s.overview) out.push({p: s.overview});
+  s.sides.forEach(function(sd){
+    out.push({h: 1, t: sd.label + " (" + sd.items.length + ")"});
+    if(!sd.items.length) out.push({p: {t: "Nothing yet.", i: true}});
+    sd.items.forEach(function(it){
+      var head = [], body = null;
+      if(it.type === "verse"){ head = [{t: vLabel(it), b: true}, it.ed ? " (" + it.ed + ")" : ""]; body = it.text; }
+      else if(it.type === "father"){ head = [{t: it.author || "", b: true}, it.work ? ", " : "", {t: it.work || "", i: true}, it.date ? " (" + it.date + ")" : ""]; body = it.quote; }
+      else if(it.type === "doc"){ var d = docBy(it.doc); head = [{t: d ? d.title : it.title || "Document", b: true}, d && d.date ? " (" + d.date + ")" : ""]; body = it.quote; }
+      else if(it.type === "ep"){ var e = EP[it.ep]; head = [{t: "Episode: ", b: true}, e ? e.t + " (" + e.g + ")" : it.ep]; }
+      else if(it.type === "note"){ head = [{t: it.title || "Note", b: true}]; body = it.text; }
+      else if(it.type === "link"){ head = [{t: it.title || it.url, b: true}, it.title ? " · " + it.url : ""]; }
+      out.push({h: 2, t: head.map(function(r){ return typeof r === "string" ? r : r.t; }).join("")});
+      if(body) out.push({q: body});
+      if(it.note) out.push({p: {t: it.note, i: true}});
+      if(it.answers && L.at[it.answers]) out.push({small: "Answers: " + itemLabel(L.at[it.answers].it) + " (" + s.sides[L.at[it.answers].si].label + ")"});
+    });
+  });
+  out.push({small: "From History of the Christian Church · " + new Date().toLocaleDateString()});
+  return out;
 }
 function toMD(s){
   var out = ["# " + s.title, ""], L = links(s); if(s.overview) out.push(s.overview, "");

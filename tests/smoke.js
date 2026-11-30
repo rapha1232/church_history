@@ -153,7 +153,8 @@ async function finish(browser) {
     await p.goto(URL + '#ref-fathers');
     await p.waitForTimeout(1500);
     const n = await p.$$eval('#ref-fathers .ed21-rows li', x => x.length);
-    if (n !== 18) fail('fathers', 'expected 18 works in the catalogue, found ' + n);
+    // 18 works, plus Eusebius and the Confessions (one row each for their books), Athanasius (2), Tertullian, Benedict, Egeria
+    if (n !== 25) fail('fathers', 'expected 25 rows in the catalogue, found ' + n);
     await p.evaluate(() => { location.hash = 'ref-fathers~iren-ah3~3~2'; });
     await p.waitForTimeout(1500);
     const here = await p.$eval('.ft-here', x => x.textContent).catch(() => '');
