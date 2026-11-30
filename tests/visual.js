@@ -6,6 +6,9 @@
 // (android/assets/fonts), so the pictures do not depend on the day, timers or the network. Pictures are JPEG (quality 85) to keep the repository small. A picture passes when no
 // more than LIMIT of its pixels differ noticeably; on failure the new picture and a map of the differences are written
 // to tests/visual/_out/ (not committed).
+// The reference pictures are made by the Checks workflow on ubuntu-latest: fonts are drawn a little differently on other
+// systems, so compare on the same kind of machine. To accept a deliberate change, download the "visual-differences"
+// artifact of the failed run and copy its .jpg files into tests/visual/ (or run UPDATE=1 on such a machine).
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), DIR = path.join(__dirname, 'visual'), OUT = path.join(DIR, '_out');

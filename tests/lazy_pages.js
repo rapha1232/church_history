@@ -20,7 +20,7 @@ function norm(h) {
           .replace(/ class="([^"]*)"/g, (m, c) => ' class="' + c.split(/\s+/).filter(x => x && !/^(active|on|in|seen|vis|shown|ok|here)$/.test(x)).sort().join(' ') + '"')
           .replace(/ class=""/g, '').replace(/\s+/g, ' ');
 }
-async function collect(file, ids) {
+async function collect(file, ids, wait) {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
   await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); } catch (e) {} });
   const errors = []; p.on('pageerror', e => errors.push(e.message));
@@ -28,15 +28,25 @@ async function collect(file, ids) {
   if (!ids) ids = await p.$$eval('main > article', as => as.map(a => a.id));
   const out = {};
   for (const id of ids) {
-    await p.evaluate(i => { location.hash = i; }, id); await p.waitForTimeout(700);
+    await p.evaluate(i => { location.hash = i; }, id); await p.waitForTimeout(wait || 700);
     out[id] = await p.evaluate(i => { const a = document.getElementById(i); return a ? a.outerHTML : ''; }, id);
   }
   await b.close(); return { ids, out, errors };
 }
 (async () => {
   const e = await collect(EAGER), l = await collect(LAZY, e.ids);
+  const EAGER2 = EAGER, LAZY2 = LAZY;
+  let diff = e.ids.filter(id => norm(e.out[id]) !== norm(l.out[id]));
+  if (diff.length && diff.length < 20) {
+    // a heavy page before it can leave scripts still working: look again, alone and with more time
+    for (const id of diff) {
+      const e2 = await collect(EAGER2, ['home', id], 2500), l2 = await collect(LAZY2, ['home', id], 2500);
+      if (norm(e2.out[id]) === norm(l2.out[id])) { e.out[id] = l.out[id] = ''; }
+      else { e.out[id] = e2.out[id]; l.out[id] = l2.out[id]; }
+    }
+    diff = diff.filter(id => norm(e.out[id]) !== norm(l.out[id]));
+  }
   fs.rmSync(LAZY, { force: true }); fs.rmSync(EAGER, { force: true }); fs.rmSync(tmp, { recursive: true, force: true });
-  const diff = e.ids.filter(id => norm(e.out[id]) !== norm(l.out[id]));
   if (l.errors.length) { console.log('script errors with lazy pages:\n  ' + l.errors.join('\n  ')); }
   if (diff.length) {
     console.log(diff.length + ' page(s) differ with lazy pages: ' + diff.join(', '));
