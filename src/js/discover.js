@@ -77,6 +77,7 @@ var FEATURES = [
   ["ref-heresies", 5, "Heresies and the answers", "What each heresy claimed, who answered it and whether it survives.", "heresy arianism nestorianism gnostic"],
   ["ref-controversies", 5, "Index of controversies", "The disputes of the series in one index.", "controversy dispute"],
   ["ref-compare", 5, "Compare the creeds", "What changed between the great creeds, word by word.", "creed nicene filioque apostles"],
+  ["ref-sidebyside", 5, "Side by side", "Two people, two councils or two traditions next to each other: dates, decisions, and where their stories meet.", "compare versus vs side by side people councils traditions difference"],
   ["ref-glossary", 5, "Glossary", "The terms of church history, and how their meaning changed.", "terms words definitions dictionary"],
 
   ["ref-fathers", 6, "Early Christian texts", "The Didache, Ignatius, Justin, Irenaeus, Tertullian, Eusebius, Athanasius, Ephrem, Augustine’s Confessions, Egeria and the Rule of Benedict in full.", "fathers patristic didache ignatius syriac ephrem aphrahat eusebius church history augustine confessions athanasius incarnation antony tertullian benedict rule egeria pilgrimage"],

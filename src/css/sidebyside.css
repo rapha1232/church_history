@@ -1,0 +1,36 @@
+/* Side by side (#ref-sidebyside) */
+.sx-bar{display:grid;gap:12px;margin:0 0 18px}
+.sx-kinds{display:flex;flex-wrap:wrap;gap:6px}
+.sx-kinds .chip{min-height:40px;padding:4px 16px}
+.sx-pick{display:flex;flex-wrap:wrap;align-items:end;gap:10px}
+.sx-pick label{display:grid;gap:4px;flex:1 1 220px;min-width:0;max-width:340px;font:600 13px var(--font-ui);color:var(--muted)}
+.sx-pick select{width:100%;min-width:0;min-height:44px;padding:0 10px;border:1px solid var(--muted);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:15px var(--font-ui)}
+.sx-pick .btn-sm{min-width:44px;min-height:44px}
+.sx-out{overflow-x:auto}
+.sx-t{width:100%;border-collapse:collapse;font:15px/1.5 var(--font-ui)}
+.sx-t th,.sx-t td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+.sx-t thead th{font:600 1.1rem/1.3 var(--font-display);width:40%}
+.sx-t thead td{width:20%}
+.sx-t tbody th{font:600 12px var(--font-ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.sx-t tbody th a{text-transform:none;letter-spacing:0;font-size:14.5px;color:var(--ink)}
+.sx-t tr.sx-same td{color:var(--muted)}
+.sx-t tr.sx-diff th a{font-weight:600}
+.sx-t small{color:var(--muted);font-weight:400}
+.sx-ph{display:block;padding:0;margin:0 0 8px;border:0;background:none;cursor:pointer}
+.sx-ph img{width:72px;height:90px;object-fit:cover;border-radius:var(--r-sm);background:var(--wash)}
+.sx-t .prel{font:inherit}
+.sx-r{display:inline-block;padding:1px 8px;border-radius:var(--r-sm);border:1px solid var(--rule);font:600 12.5px var(--font-ui)}
+.sx-r.r-E,.sx-r.r-A{color:var(--verdigris);border-color:currentColor}
+.sx-r.r-R{color:var(--rubric);border-color:currentColor}
+.sx-r.r-P{color:var(--gold);border-color:currentColor}
+.sx-r.r-x{color:var(--muted)}
+.sx-meet{margin-top:20px;max-width:var(--measure)}
+.sx-meet h3{font:600 1.2rem var(--font-display)}
+.sx-eps{padding-left:1.2em}
+.sx-sum{max-width:var(--measure);font-size:1.05rem}
+.sx-go{max-width:var(--measure);font:14.5px var(--font-ui);margin-top:14px}
+@media (max-width:600px){
+  .sx-2 thead td{display:none} .sx-2 thead tr{display:grid;grid-template-columns:1fr 1fr} .sx-2 thead th{width:auto}
+  .sx-2 tbody tr{display:grid;grid-template-columns:1fr 1fr} .sx-2 tbody th{grid-column:1/-1;border:0;padding-bottom:0}
+  .sx-t:not(.sx-2){font-size:14px} .sx-t:not(.sx-2) th,.sx-t:not(.sx-2) td{padding:8px 6px} .sx-t:not(.sx-2) thead th{font-size:.95rem;width:auto}
+}
