@@ -105,6 +105,11 @@ function printBtn(cls){
   b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3.5h10V9M7 17.5H4.5v-7A1.5 1.5 0 0 1 6 9h12a1.5 1.5 0 0 1 1.5 1.5v7H17"/><path d="M7 14h10v6.5H7z"/></svg><span>'+t("Print or save as PDF")+'</span>';
   return b;
 }
+function citeBtn(cls){
+  var b = document.createElement("button"); b.type = "button"; b.className = cls + " ed21-cite"; b.setAttribute("aria-haspopup", "dialog");
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h4.5v5H5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h4.5v5H14"/></svg><span>'+t("Cite")+'</span>';
+  return b;
+}
 function pageTools(){
   var a = $("main > article.active"); if(!a || NOMARK[a.id]) return;
   var on = marks().indexOf(a.id) >= 0;
@@ -114,11 +119,11 @@ function pageTools(){
     mk = document.createElement("button"); mk.type = "button"; mk.className = "ed21-mark";
     if(host){ mk.classList.add("btn-ghost"); host.appendChild(mk);
       if(a.dataset.ep){ var as = document.createElement("button"); as.type = "button"; as.className = "btn-ghost ed21-addep"; as.innerHTML = svg("plus") + '<span>'+t("Add to study")+'</span>'; host.appendChild(as); }
-      host.appendChild(printBtn("btn-ghost"));
+      host.appendChild(printBtn("btn-ghost")); host.appendChild(citeBtn("btn-ghost"));
     } else {
       var h = a.querySelector(":scope > h2"); if(!h) return;
       var row = document.createElement("div"); row.className = "ed21-ptools"; row.appendChild(mk);
-      h.insertAdjacentElement("afterend", row); mk.classList.add("btn-sm"); row.appendChild(printBtn("btn-sm"));
+      h.insertAdjacentElement("afterend", row); mk.classList.add("btn-sm"); row.appendChild(printBtn("btn-sm")); row.appendChild(citeBtn("btn-sm"));
     }
   }
   mk.setAttribute("aria-pressed", String(on));

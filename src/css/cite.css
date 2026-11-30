@@ -1,0 +1,19 @@
+/* Cite this page (js/cite.js) */
+.cite-dlg{width:min(640px,calc(100vw - 32px));max-height:calc(100vh - 48px);padding:0;border:1px solid var(--rule);border-radius:var(--radius);background:var(--paper);color:var(--ink);box-shadow:var(--shadow-2)}
+.cite-dlg::backdrop{background:rgba(0,0,0,.55)}
+.cite-in{padding:18px 20px 20px}
+.cite-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cite-top h2{margin:0;font:600 1.4rem var(--font-display)}
+.cite-x{min-width:44px;min-height:44px}
+.cite-t{margin:6px 0 10px;font:600 15px var(--font-ui)}
+.cite-t span{font-weight:400;color:var(--muted)}
+.cite-s{border-top:1px solid var(--rule);padding:12px 0}
+.cite-s h3{margin:0 0 6px;font:600 12px var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cite-f{margin:0 0 8px;font:15px/1.55 var(--font-body);overflow-wrap:anywhere}
+.cite-s pre{margin:0 0 8px;padding:10px;border-radius:var(--r-sm);background:var(--panel);font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.cite-link{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-top:1px solid var(--rule);padding-top:12px;margin:0;font:13.5px var(--font-ui);color:var(--muted);overflow-wrap:anywhere}
+.cite-link span{flex:1 1 240px}
+.cite-note{margin:12px 0 0;font:13px var(--font-ui);color:var(--muted)}
+.cite-s .btn-sm,.cite-link .btn-sm{min-height:40px}
+@media print{ .ed21-cite,.cite-dlg{display:none!important} }
+.cite-dlg h2::before,.cite-dlg h2::after,.cite-dlg h3::before,.cite-dlg h3::after{content:none;display:none}
