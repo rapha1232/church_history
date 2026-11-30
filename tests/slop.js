@@ -128,9 +128,9 @@ function scan() {
   const found = new Map();
   const note = (where, f) => {
     if (KNOWN.some(k => k[0] === f.rule && f.sel.includes(k[1]))) return;
-    const key = f.rule + ' ' + f.sel;
+    const key = f.rule + ' ' + f.sel.replace(/^#[\w~-]+ > /, '').replace(/#dc-[\w-]+/, '.dc-pair');
     if (!found.has(key)) found.set(key, { ...f, where: [] });
-    const e = found.get(key); if (e.where.length < 3) e.where.push(where);
+    const e = found.get(key); e.n = (e.n || 0) + 1; if (e.where.length < 3) e.where.push(where);
   };
   for (const vp of [PHONE, DESK]) for (const hash of routes) {
     const p = await browser.newPage({ viewport: vp });
@@ -159,7 +159,7 @@ function scan() {
   await browser.close();
 
   if (!found.size) { console.log('slop: no banned pattern on ' + routes.length + ' pages, phone and desktop, ' + THEMES.join('/')); return; }
-  for (const f of found.values()) console.log('[' + f.rule + '] ' + f.sel + '  ' + f.detail + '\n    at ' + f.where.join('; '));
+  for (const f of found.values()) console.log('[' + f.rule + '] ' + f.sel + '  ' + f.detail + '\n    at ' + f.where.join('; ') + (f.n > 3 ? ' and ' + (f.n - 3) + ' more' : ''));
   console.log('\nslop: ' + found.size + ' banned pattern(s). See DESIGN.md §2.4.');
   process.exit(1);
 })();
