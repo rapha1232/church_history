@@ -196,7 +196,7 @@ function makeCard(q, by, sub){
   x.strokeStyle = "rgba(226,184,91,.35)"; x.lineWidth = 2; x.strokeRect(48,48,W0-96,H0-96);
   x.fillStyle = "rgba(226,184,91,.18)"; x.font = "600 420px Georgia, serif"; x.fillText("“", 80, 420);
   var size = q.length > 260 ? 46 : q.length > 160 ? 54 : 62, lines;
-  do { x.font = "500 "+size+"px Fraunces, Georgia, serif"; lines = wrap(x, q, W0-220); size -= 2; } while(lines.length * size * 1.32 > 760 && size > 30);
+  do { x.font = "500 "+size+"px Literata, Georgia, serif"; lines = wrap(x, q, W0-220); size -= 2; } while(lines.length * size * 1.32 > 760 && size > 30);
   size += 2; x.fillStyle = "#f3eee4"; var y = Math.max(300, (H0 - lines.length*size*1.32)/2 - 40);
   lines.forEach(function(l){ x.fillText(l, 110, y); y += size*1.32; });
   x.fillStyle = "#e2b85b"; x.font = "600 34px 'Source Sans 3', Arial, sans-serif"; y += 40; wrap(x, "— "+by, W0-220).forEach(function(l){ x.fillText(l, 110, y); y += 44; });

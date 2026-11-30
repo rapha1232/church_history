@@ -1,6 +1,7 @@
 /* Sources & quick links box and source-type labels (Edition 4) */
-.quick{margin-top:2em;border:1px solid var(--rule);border-left:3px solid var(--lapis);border-radius:6px;background:var(--panel);padding:12px 16px;font-family:var(--font-ui);font-size:.86rem}
+.quick{margin-top:2em;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--panel);padding:12px 16px;font-family:var(--font-ui);font-size:.86rem}
 .quick h3{margin:0 0 .4em;padding:0;border:0;font-size:1rem;font-family:var(--font-ui)}
+.quick h3::after{content:"";display:block;width:24px;height:2px;background:var(--lapis);margin:8px 0 0}
 .quick h4{margin:.8em 0 .2em;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .quick ul{margin:0;padding-left:1.1em}
 .quick li{margin:.25em 0}
