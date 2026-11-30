@@ -168,6 +168,15 @@ Do not add any of these. If you find one, remove it.
 - Meaningless link text ("→", "click here"). Arrow-only links need an `aria-label`.
 - Internal codes in user-facing text (edition numbers, section letters such as "C" or "F2").
 - More than one animated flourish per screen. Motion is for state changes, not decoration.
+- Tailwind's default indigo and violet (`#6366f1`, `#4f46e5`, `#4338ca`, `#3730a3`, `#8b5cf6`, `#7c3aed`, `#a855f7`)
+  anywhere, even in a rule a later stylesheet overrides.
+- A sans-serif on `h1`/`h2`. Display headings use `var(--font-display)`.
+- Invented figures ("10× faster", "99.9%"). Every number in the app comes from a source.
+- Filler copy (lorem ipsum, "feature one", "sample content") and placeholder image services
+  (unsplash.com, placehold.co, picsum.photos). An empty section is a layout problem, not a copy problem.
+
+`tests/slop.js` checks the rendered pages for these patterns (computed styles, every theme, phone and
+desktop) on every pull request. An accepted exception goes in its `KNOWN` list with a reason.
 
 ---
 

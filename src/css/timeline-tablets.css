@@ -1,12 +1,5 @@
 /* ================= Edition 15 ================= */
 /* accents */
-:root[data-accent="blue"]{--accent:#2456d3;--rubric:#2456d3}
-:root[data-accent="green"]{--accent:#15803d;--rubric:#15803d}
-:root[data-accent="gold"]{--accent:#a16207;--rubric:#a16207}
-:root[data-accent="rose"]{--accent:#be185d;--rubric:#be185d}
-:root[data-accent="purple"]{--accent:#7c3aed;--rubric:#7c3aed}
-@media (prefers-color-scheme: dark){
-}
 .rs-acc h4{margin:14px 0 8px}
 .acc-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .acc-row button{width:34px;height:34px;border:2px solid transparent;background:linear-gradient(135deg,var(--a1) 50%,var(--a2) 50%);cursor:pointer;padding:0}

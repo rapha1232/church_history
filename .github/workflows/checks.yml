@@ -7,6 +7,7 @@ name: Checks
 #  - a11y: axe-core finds no serious or critical WCAG 2.1 AA problem on the main pages, in every theme
 #  - visual: the home page, an episode and the Bible look as in tests/visual/, in every theme
 #  - lazy: lazy pages (js/pages-lazy.js) leave every page exactly as it is without them
+#  - slop: no pattern from the DESIGN.md ban list in the rendered pages (computed styles), in every theme
 on:
   pull_request:
   workflow_dispatch:
@@ -75,3 +76,15 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright@1.63.0
       - run: npx playwright install --with-deps chromium
       - run: node tests/lazy_pages.js
+
+  slop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.63.0
+      - run: npx playwright install --with-deps chromium
+      - run: python3 scripts/build_site.py
+      - run: node tests/slop.js
