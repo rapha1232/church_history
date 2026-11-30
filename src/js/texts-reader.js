@@ -1,6 +1,6 @@
 
 /* Edition 23: Early Christian texts. A reader for complete public-domain texts of the early Fathers
-   (site/bible/texts/, built by tools/fathers_texts.py), with chapter navigation, scripture links,
+   (site/bible/texts/, built by tools/fathers_texts.py, tools/syriac_texts.py and tools/more_texts.py), with chapter navigation, scripture links,
    the translators' notes, "Add to study" and "Copy citation". Route: #ref-fathers~<work>~<chapter>[~<section>]. */
 (function(){
 "use strict";
@@ -37,9 +37,10 @@ function work(id, cb){ if(WORK[id]) return cb(WORK[id]); script("bible/texts/" +
 function meta(id){ return (CAT || []).filter(function(w){ return w.id === id; })[0] || null; }
 
 /* ---------- citations ---------- */
-function chName(m, n){ return n === "0" ? (m.book ? "Preface" : "Greeting") : /^App/.test(n) ? n.replace("App.", "Appended document") : (m.book ? "Chapter " + n : "Chapter " + n); }
+function aid(n){ return String(n).replace(/\W+/g, "_"); }
+function chName(m, n){ return n === "0" ? (m.zero || (m.book ? "Preface" : "Greeting")) : /^App/.test(n) ? n.replace("App.", "Appended document") : m.unit === "section" ? (/–/.test(n) ? "Sections " : "Section ") + n : "Chapter " + n; }
 function cite(m, n, sec){
-  if(n === "0") return m.cite + (m.book ? " " + m.book + " pref." : " greeting");
+  if(n === "0") return m.cite + (m.zero ? " " + m.zero.toLowerCase().slice(0, 4) + "." : m.book ? " " + m.book + " pref." : " greeting");
   if(/^App/.test(n)) return m.cite + ", " + n.replace("App.", "appendix");
   return m.cite + " " + (m.book ? m.book + "." + n + (sec ? "." + sec : "") : n);
 }
@@ -60,13 +61,33 @@ function route(){
 function showCatalog(){
   var by = [];
   CAT.forEach(function(w){ var g = by.filter(function(x){ return x.a === w.author; })[0]; if(!g){ g = {a: w.author, w: []}; by.push(g); } g.w.push(w); });
-  MOUNT.innerHTML = '<p class="ft-how">Complete texts in public-domain translations: Lightfoot’s <i>Apostolic Fathers</i> (1891) and the <i>Ante-Nicene Fathers</i> (1885–). Each work names its translator and edition. Tap a scripture reference to open it in the Bible; select a passage and use <b>Add to study</b> to keep it with its citation.</p>' +
+  function row(w){
+    var n = w.chapters.filter(function(c){ return c[0] !== "0" && !c[2]; }).length, min = Math.max(1, Math.round(w.words / 230));
+    return '<li><a href="#ref-fathers~'+esc(w.id)+'"><b>'+esc(w.title)+'</b>'+(AU() && AU().work(w.id) ? AU().chip(AU().work(w.id)) : "")+'<span>'+esc(w.date)+' · '+n+' '+(w.id === "cyp-unity" || w.unit === "section" ? "sections" : "chapters")+' · about '+min+' min · trans. '+esc(w.tr)+'</span></a></li>';
+  }
+  /* a work in several books (Eusebius, the Confessions) is one row, with a link to each book */
+  function set(ws){
+    var w = ws[0], words = ws.reduce(function(t, x){ return t + x.words; }, 0), hrs = Math.round(words / 230 / 6) / 10;
+    return '<li class="ft-set"><a href="#ref-fathers~'+esc(w.id)+'"><b>'+esc(w.set)+'</b><span>'+esc(w.date)+' · '+ws.length+' books · about '+hrs+' hours · trans. '+esc(w.tr)+'</span></a>' +
+      '<p class="ft-books" aria-label="Books of '+esc(w.set)+'">' + ws.map(function(x){ return '<a href="#ref-fathers~'+esc(x.id)+'" aria-label="Book '+x.book+'">'+esc(x.title.replace(/^.*, Book /, ""))+'</a>'; }).join("") + '</p></li>';
+  }
+  MOUNT.innerHTML = '<p class="ft-how">Complete texts in public-domain translations: Lightfoot’s <i>Apostolic Fathers</i> (1891), the <i>Ante-Nicene</i> and <i>Nicene and Post-Nicene Fathers</i> (1885–1898) and others. Each work names its translator and edition. Tap a scripture reference to open it in the Bible; select a passage and use <b>Add to study</b> to keep it with its citation.</p>' +
     by.map(function(g){
-      return '<section class="ft-grp"><h3 class="ed21-h">'+esc(g.a)+'</h3><ul class="ed21-rows">' + g.w.map(function(w){
-        var n = w.chapters.filter(function(c){ return c[0] !== "0" && !c[2]; }).length, min = Math.max(1, Math.round(w.words / 230));
-        return '<li><a href="#ref-fathers~'+esc(w.id)+'"><b>'+esc(w.title)+'</b>'+(AU() && AU().work(w.id) ? AU().chip(AU().work(w.id)) : "")+'<span>'+esc(w.date)+' · '+n+' '+(w.id === "cyp-unity" ? "sections" : "chapters")+' · about '+min+' min · trans. '+esc(w.tr)+'</span></a></li>';
-      }).join("") + '</ul></section>';
+      var seen = {}, rows = [];
+      g.w.forEach(function(w){
+        if(!w.set){ rows.push(row(w)); return; }
+        if(seen[w.set]) return; seen[w.set] = 1;
+        rows.push(set(g.w.filter(function(x){ return x.set === w.set; })));
+      });
+      return '<section class="ft-grp"><h3 class="ed21-h">'+esc(g.a)+'</h3><ul class="ed21-rows">' + rows.join("") + '</ul></section>';
     }).join("");
+}
+/* the previous and next book of a work in several books */
+function bookNav(m){
+  if(!m.set) return "";
+  var ws = CAT.filter(function(x){ return x.set === m.set && x.author === m.author; }), i = ws.indexOf(m), p = ws[i - 1], n = ws[i + 1];
+  return '<nav class="ft-bnav" aria-label="Books of '+esc(m.set)+'">' + (p ? '<a href="#ref-fathers~'+esc(p.id)+'">← '+esc(p.title.replace(/^.*, /, ""))+'</a>' : '<span></span>') +
+    '<span>Book '+m.book+' of '+ws.length+'</span>' + (n ? '<a href="#ref-fathers~'+esc(n.id)+'">'+esc(n.title.replace(/^.*, /, ""))+' →</a>' : '<span></span>') + '</nav>';
 }
 function showWork(id, ch, sec){
   var m = meta(id);
@@ -76,29 +97,29 @@ function showWork(id, ch, sec){
     var main = w.ch.filter(function(c){ return !c.app; }), app = w.ch.filter(function(c){ return c.app; });
     var html = '<a class="st-back" href="#ref-fathers">← All texts</a>' +
       '<header class="ft-head"><p class="eyebrow">'+esc(m.author)+'</p><h3 class="ft-title">'+esc(m.title)+'</h3>' +
-      '<p class="ft-meta">'+esc(m.date)+'</p>' +
+      '<p class="ft-meta">'+esc(m.date)+'</p>' + bookNav(m) +
       '<p class="ft-src">Translated by '+esc(m.tr)+'. From '+esc(m.ed)+'. <a href="'+esc(m.src)+'" target="_blank" rel="noopener noreferrer">Source text at CCEL ↗</a></p>' +
       '<p class="ft-src">'+esc(m.brackets)+'</p>' +
       (m.orig ? '<p class="ft-otog"><button type="button" class="btn-sm" data-ft="orig" aria-pressed="'+showOrig()+'">'+(showOrig() ? "Hide the " : "Show the ")+esc(LANG[m.orig])+'</button><span class="ft-osrc"></span></p>' : "") + (AU() && AU().work(m.id) ? AU().box(AU().work(m.id), false) : "") + '</header>' +
       '<div class="ft-jump"><label for="ftJump">Go to</label><select id="ftJump">' + w.ch.map(function(c){ return '<option value="'+esc(c.n)+'">'+esc(chName(m, c.n) + (c.t && c.t !== chName(m, c.n) ? " · " + (c.t.length > 60 ? c.t.slice(0, 58) + "…" : c.t) : ""))+'</option>'; }).join("") + '</select></div>' +
       main.map(function(c){ return chapterHTML(m, c); }).join("") +
       (app.length ? '<h3 class="ft-apph">Appended documents</h3><p class="ft-src">Printed after the Apology in the edition used here. They are imperial letters, not Justin’s own words, and their authenticity is disputed.</p>' + app.map(function(c){ return chapterHTML(m, c); }).join("") : "") +
-      '<p class="ft-end"><a href="#ref-fathers">← All texts</a></p>';
+      bookNav(m) + '<p class="ft-end"><a href="#ref-fathers">← All texts</a></p>';
     MOUNT.innerHTML = html;
     if(m.orig && showOrig()) addOrig(m, function(){ if(ch) goTo(ch, sec); });
     if(ch) setTimeout(function(){ goTo(ch, sec); }, 30); else window.scrollTo(0, 0);
   });
 }
 function chapterHTML(m, c){
-  return '<section class="ft-ch" id="ft-'+esc(c.n.replace(/\W/g, ""))+'" data-n="'+esc(c.n)+'">' +
+  return '<section class="ft-ch" id="ft-'+esc(aid(c.n))+'" data-n="'+esc(c.n)+'">' +
     '<h4 class="ft-h"><span>'+esc(chName(m, c.n))+'</span>'+(c.t && c.t !== chName(m, c.n) ? ' <small>'+esc(c.t)+'</small>' : "")+'</h4>' +
     (AU() && AU().chapter(m.id, c.n) ? AU().box(AU().chapter(m.id, c.n), false) : "") +
     '<div class="ft-tr">' + c.p.map(function(p){ return '<p class="ft-p">'+p+'</p>'; }).join("") + '</div>' +
-    (c.fn && c.fn.length ? '<details class="ft-notes"><summary>Notes ('+c.fn.length+')</summary><ol>' + c.fn.map(function(f, i){ return '<li id="ft-'+esc(c.n.replace(/\W/g, ""))+'-n'+(i + 1)+'">'+f+'</li>'; }).join("") + '</ol></details>' : "") +
+    (c.fn && c.fn.length ? '<details class="ft-notes"><summary>Notes ('+c.fn.length+')</summary><ol>' + c.fn.map(function(f, i){ return '<li id="ft-'+esc(aid(c.n))+'-n'+(i + 1)+'">'+f+'</li>'; }).join("") + '</ol></details>' : "") +
     '<div class="ft-acts"><button type="button" class="btn-sm" data-ft="add">Add to study</button><button type="button" class="btn-sm" data-ft="cite">Copy citation</button><button type="button" class="btn-sm" data-ft="link">Copy link</button>'+(window.HCCCard ? '<button type="button" class="btn-sm" data-ft="card">Share card</button>' : "")+'</div></section>';
 }
 function goTo(n, sec){
-  var el = document.getElementById("ft-" + String(n).replace(/\W/g, "")); if(!el) return;
+  var el = document.getElementById("ft-" + aid(n)); if(!el) return;
   var t = el;
   if(sec){ var s = el.querySelector('.ft-sec[data-sec="'+sec+'"]'); if(s) t = s.closest("p") || s; }
   t.scrollIntoView({block: "start"}); window.scrollBy(0, -80);
