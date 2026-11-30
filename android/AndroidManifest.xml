@@ -81,6 +81,7 @@
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/word_widget_info"/>
         </receiver>
         <receiver android:name=".WidgetAction" android:exported="false"/>
+        <service android:name=".WidgetList" android:exported="false" android:permission="android.permission.BIND_REMOTEVIEWS"/>
         <receiver android:name=".UpdateReceiver" android:exported="false"/>
         <activity android:name=".WidgetConfig" android:exported="true" android:label="@string/w_config"
             android:theme="@style/ConfigTheme" android:excludeFromRecents="true" android:taskAffinity="org.hcc.history.widgets"

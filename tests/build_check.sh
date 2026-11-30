@@ -45,3 +45,6 @@ echo "ok   what the churches teach: every quotation verified against its source"
 
 python3 tools/l10n.py --check
 echo "ok   translations complete, links kept, built files current"
+
+python3 tools/widget_verses.py --check
+echo "ok   widget verses: every edition's text matches site/bible"
