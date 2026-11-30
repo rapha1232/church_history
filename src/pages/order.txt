@@ -161,6 +161,7 @@ reference/ref-notebook.html
 reference/ref-tree.html
 reference/ref-otd.html
 reference/ref-calendar.html
+reference/ref-easter.html
 reference/ref-succession.html
 reference/ref-heresies.html
 reference/ref-buildings.html

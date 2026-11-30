@@ -52,6 +52,7 @@ var FEATURES = [
 
   ["prayers", 2, "Prayers", "Prayers for every hour and need, from the whole Church, sorted by theme.", "prayer pray morning evening psalm"],
   ["ref-calendar", 2, "Saints and feasts", "The Church’s year in the Roman, Byzantine, Maronite, Anglican, Coptic, Ethiopian and Armenian calendars.", "saint feast calendar easter pascha lent advent coptic ethiopian armenian timkat meskel vardavar"],
+  ["ref-easter", 2, "The date of Easter", "Why Easter and Orthodox Pascha usually fall on different days, reckoned step by step for any year.", "easter pascha date computus julian gregorian full moon equinox nicaea quartodeciman"],
   ["ref-otd", 2, "On this day", "Councils, deaths and turning points, day by day.", "anniversary today date"],
   ["ref-maronite", 2, "The Maronite liturgy", "The Holy Qurbono step by step, daily prayer, the eight seasons and today’s Maronite readings.", "maronite qurbono syriac lebanon antioch maron sharbel liturgy anaphora season readings calendar"],
   ["ref-rites", 2, "One rite, many names", "The same parts of the liturgy and the Church’s life as the Roman, Byzantine, Maronite and Anglican traditions name them.", "liturgy rite mass qurbono anaphora vestments glossary terms names"],
