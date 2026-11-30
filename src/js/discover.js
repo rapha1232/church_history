@@ -67,6 +67,7 @@ var FEATURES = [
   ["ref-people", 4, "People directory", "Popes, bishops, rulers, theologians and reformers, with who taught, succeeded and opposed whom.", "people biography who saints fathers"],
   ["ref-succession", 4, "Apostolic succession", "The lists of bishops of the great sees, from the apostles to today.", "popes patriarchs bishops list succession"],
   ["ref-atlas", 4, "Atlas", "Maps of the Church’s world, era by era.", "maps atlas geography"],
+  ["ref-places", 4, "Places", "Ninety cities, monasteries and sees: what happened there, the episodes, councils, people and pictures.", "places cities gazetteer where geography sees monasteries rome alexandria antioch"],
   ["ref-councilmap", 4, "Map of the councils", "Thirty-one councils on a map and through time.", "councils map nicaea"],
   ["ref-churches", 4, "Directory of churches", "The churches traced in this edition, by family.", "churches denominations directory"],
 

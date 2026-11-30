@@ -182,6 +182,7 @@ reference/ref-maronite.html
 reference/ref-tools.html
 reference/ref-settings.html
 reference/ref-atlas.html
+reference/ref-places.html
 reference/ref-controversies.html
 reference/ref-myths.html
 reference/ref-bib.html

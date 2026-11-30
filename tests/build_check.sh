@@ -32,6 +32,9 @@ echo "ok   ready-made study quotations verified against their sources"
 python3 tools/people.py --check
 echo "ok   people directory matches its data"
 
+python3 tools/places.py --check
+echo "ok   places: the gazetteer matches the episodes and data"
+
 python3 tools/traditions.py --check
 echo "ok   what the churches teach: every quotation verified against its source"
 

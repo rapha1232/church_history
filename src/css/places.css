@@ -1,0 +1,36 @@
+/* Places (#ref-places) */
+.pl-bar{display:grid;gap:12px;margin:0 0 18px}
+.pl-q{display:grid;gap:4px;max-width:420px;font:600 13px var(--font-ui);color:var(--muted)}
+.pl-q input{min-height:44px;padding:0 12px;border:1px solid var(--muted);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:16px var(--font-ui)}
+.pl-regs{display:flex;flex-wrap:wrap;gap:6px}
+.pl-regs .chip{min-height:36px}
+.pl-reg{margin:0 0 22px}
+.pl-rows .pl-n{font-size:12.5px}
+.pl-none{font:15px var(--font-ui);color:var(--muted)}
+.pl-head{margin:0 0 12px}
+.pl-title{margin:0;font:600 clamp(1.8rem,4vw,2.4rem)/1.15 var(--font-display);text-wrap:balance}
+.pl-aka{margin:4px 0 0;font:14px var(--font-ui);color:var(--muted)}
+.pl-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.pl-top:not(:has(.pl-map)){grid-template-columns:1fr}
+.pl-notes p{max-width:var(--measure);margin:0 0 .7em}
+.pl-c{font:14px var(--font-ui);color:var(--muted)}
+.pl-map{margin:0}
+.pl-map svg{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:var(--radius)}
+.pl-sea{fill:var(--panel)}
+.pl-land{fill:var(--wash);stroke:var(--rule);stroke-width:1}
+.pl-halo{fill:var(--rubric);opacity:.22}
+.pl-dot{fill:var(--rubric);stroke:var(--paper);stroke-width:2}
+.pl-map figcaption{margin-top:6px;font:13px var(--font-ui);color:var(--muted)}
+.pl-sec h4{margin:10px 0 8px;font:600 1.15rem var(--font-display)}
+.pl-list{list-style:none;margin:0;padding:0;max-width:var(--measure)}
+.pl-list li{padding:7px 0;border-bottom:1px solid var(--rule);font:15px/1.5 var(--font-ui)}
+.pl-list li>b,.pl-list li>a:first-child{font-weight:600;margin-right:4px}
+.pl-list span{color:var(--ink)}
+.pl-go{font:14px var(--font-ui)}
+.pl-people{max-width:var(--measure);font:14.5px/2 var(--font-ui)}
+.pl-people span{color:var(--muted)}
+.pl-more summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font:600 14px var(--font-ui);color:var(--lapis)}
+.pl-ims{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.pl-im{display:grid;gap:4px;padding:0;border:0;background:none;color:var(--muted);font:12.5px/1.35 var(--font-ui);text-align:left;cursor:zoom-in}
+.pl-im img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-sm);background:var(--wash)}
+@media (max-width:760px){ .pl-top{grid-template-columns:1fr} }

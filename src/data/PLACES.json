@@ -1,0 +1,6034 @@
+{
+ "regions": [
+  "Europe",
+  "Constantinople, Asia Minor and the Caucasus",
+  "The Holy Land, Syria and Mesopotamia",
+  "Africa",
+  "Asia",
+  "The Americas"
+ ],
+ "places": {
+  "aachen": {
+   "n": "Aachen",
+   "lat": 50.78,
+   "lon": 6.08,
+   "r": 0,
+   "t": [
+    [
+     "Charlemagne's court. Council of 809 defended the Filioque; Leo III refused to add it to the creed.",
+     "viii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    348.4,
+    170.7
+   ],
+   "ep": [
+    [
+     "viii-5",
+     3
+    ]
+   ],
+   "tl": [
+    [
+     "809",
+     "Council of Aachen; Leo III refuses to add the Filioque.",
+     "viii-5"
+    ]
+   ]
+  },
+  "aksum": {
+   "n": "Aksum",
+   "lat": 14.13,
+   "lon": 38.72,
+   "r": 3,
+   "t": [
+    [
+     "Capital of the Aksumite kingdom. King Ezana's coins and inscriptions show adoption of Christianity in the mid-4th century; Frumentius was consecrated bishop by Athanasius.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "med",
+    693.8,
+    694.2
+   ],
+   "ep": [
+    [
+     "iii-10",
+     3
+    ],
+    [
+     "v-2",
+     3
+    ],
+    [
+     "xiii-4",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     340,
+     "King Ezana converts; Frumentius is consecrated bishop by Athanasius.",
+     "xiii-4"
+    ]
+   ],
+   "pe": [
+    "p-ezana",
+    "p-frumentius"
+   ],
+   "aka": [
+    "Axum"
+   ]
+  },
+  "alexandria": {
+   "n": "Alexandria",
+   "lat": 31.2,
+   "lon": 29.92,
+   "r": 3,
+   "t": [
+    [
+     "Second see of the empire until 381. Home of Arius, Athanasius, Cyril and Dioscorus. After 451 the line of the Coptic popes and a separate Chalcedonian (Melkite) patriarchate both claim its succession.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "med",
+    563.4,
+    461.6
+   ],
+   "ep": [
+    [
+     "iii-6",
+     13
+    ],
+    [
+     "iv-11",
+     10
+    ],
+    [
+     "iv-5",
+     8
+    ],
+    [
+     "vi-1",
+     8
+    ],
+    [
+     "vii-5",
+     8
+    ],
+    [
+     "i-3",
+     7
+    ],
+    [
+     "i-4",
+     7
+    ],
+    [
+     "iv-7",
+     7
+    ],
+    [
+     "v-3",
+     7
+    ],
+    [
+     "v-2",
+     6
+    ],
+    [
+     "vi-3",
+     6
+    ],
+    [
+     "i-5",
+     5
+    ],
+    [
+     "iv-8",
+     5
+    ],
+    [
+     "vii-2",
+     5
+    ],
+    [
+     "vii-4",
+     5
+    ],
+    [
+     "iii-7",
+     4
+    ],
+    [
+     "iv-12",
+     4
+    ],
+    [
+     "iv-terms",
+     4
+    ],
+    [
+     "vi-2",
+     4
+    ],
+    [
+     "vii-3",
+     4
+    ],
+    [
+     "viii-5",
+     4
+    ],
+    [
+     "ix-5",
+     4
+    ],
+    [
+     "p4-f",
+     4
+    ],
+    [
+     "p4-i",
+     4
+    ],
+    [
+     "ii-6",
+     3
+    ],
+    [
+     "iii-8",
+     3
+    ],
+    [
+     "iii-11",
+     3
+    ],
+    [
+     "iv-6",
+     3
+    ],
+    [
+     "iv-9",
+     3
+    ],
+    [
+     "vi-6",
+     3
+    ],
+    [
+     "vii-6",
+     3
+    ],
+    [
+     "viii-1",
+     3
+    ],
+    [
+     "ix-4",
+     3
+    ],
+    [
+     "xiii-4",
+     3
+    ],
+    [
+     "p4-e",
+     3
+    ],
+    [
+     "i-6",
+     1
+    ],
+    [
+     "iv-10",
+     1
+    ],
+    [
+     "v-5",
+     1
+    ],
+    [
+     "vi-5",
+     1
+    ],
+    [
+     "xii-4",
+     1
+    ],
+    [
+     "xiv-5",
+     1
+    ],
+    [
+     "xv-6",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     100,
+     "A church by about 100; tradition names Mark as its founder.",
+     "v-2"
+    ]
+   ],
+   "pe": [
+    "p-mark-the-evangelist",
+    "p-arius",
+    "p-athanasius",
+    "p-alexander-of-alexandria",
+    "p-cyril-of-alexandria",
+    "p-dioscorus"
+   ],
+   "tl": [
+    [
+     "3rd c. BC",
+     "Pentateuch translated into Greek (Septuagint) in Alexandria.",
+     "i-3"
+    ],
+    [
+     "c. 318–321",
+     "Arius condemned by Alexander of Alexandria.",
+     "iv-5"
+    ],
+    [
+     "362",
+     "Council of Alexandria; Tome to the Antiochenes.",
+     "iv-8"
+    ]
+   ],
+   "od": [
+    [
+     5,
+     2,
+     373,
+     "Death of Athanasius of Alexandria.",
+     "iv-7"
+    ],
+    [
+     6,
+     27,
+     444,
+     "Death of Cyril of Alexandria.",
+     "iv-11"
+    ]
+   ],
+   "im": [
+    "i5c7673005",
+    "i9e8ac5944",
+    "i1acc8a938",
+    "i464635bf4",
+    "i7d92b50ac",
+    "i10f38457e",
+    "i70d255eed",
+    "i6c1897d83",
+    "i4be3a640b"
+   ]
+  },
+  "antioch": {
+   "n": "Antioch",
+   "lat": 36.2,
+   "lon": 36.16,
+   "r": 2,
+   "t": [
+    [
+     "Where the disciples were first called \"Christians\" (Acts 11:26); base of Paul's mission; see of Ignatius. Recognised by Nicaea canon 6. Today five Churches claim its patriarchal title.",
+     "v-2"
+    ],
+    [
+     "Where the disciples were first called \"Christians\" (Acts 11:26); base of Paul's mission; see of Ignatius. Recognised by Nicaea canon 6. Today five Churches claim its patriarchal title.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "med",
+    630.5,
+    389.7
+   ],
+   "ep": [
+    [
+     "ii-4",
+     14
+    ],
+    [
+     "iv-11",
+     11
+    ],
+    [
+     "vii-5",
+     11
+    ],
+    [
+     "v-2",
+     10
+    ],
+    [
+     "xiii-5",
+     10
+    ],
+    [
+     "iii-1",
+     6
+    ],
+    [
+     "iii-11",
+     6
+    ],
+    [
+     "vi-3",
+     6
+    ],
+    [
+     "ii-5",
+     5
+    ],
+    [
+     "iii-7",
+     5
+    ],
+    [
+     "iv-6",
+     5
+    ],
+    [
+     "vi-2",
+     5
+    ],
+    [
+     "vi-other",
+     5
+    ],
+    [
+     "i-4",
+     4
+    ],
+    [
+     "ii-6",
+     4
+    ],
+    [
+     "iii-3",
+     4
+    ],
+    [
+     "iv-5",
+     4
+    ],
+    [
+     "v-3",
+     4
+    ],
+    [
+     "vi-1",
+     4
+    ],
+    [
+     "vi-6",
+     4
+    ],
+    [
+     "vii-1",
+     4
+    ],
+    [
+     "vii-2",
+     4
+    ],
+    [
+     "vii-3",
+     4
+    ],
+    [
+     "ix-2",
+     4
+    ],
+    [
+     "ix-3",
+     4
+    ],
+    [
+     "xiii-6",
+     4
+    ],
+    [
+     "xiii-7",
+     4
+    ],
+    [
+     "xv-6",
+     4
+    ],
+    [
+     "iv-7",
+     3
+    ],
+    [
+     "iv-9",
+     3
+    ],
+    [
+     "iv-10",
+     3
+    ],
+    [
+     "iv-12",
+     3
+    ],
+    [
+     "viii-1",
+     3
+    ],
+    [
+     "ix-7",
+     3
+    ],
+    [
+     "v-5",
+     2
+    ],
+    [
+     "ii-7",
+     1
+    ],
+    [
+     "ii-8",
+     1
+    ],
+    [
+     "ii-9",
+     1
+    ],
+    [
+     "iii-8",
+     1
+    ],
+    [
+     "viii-6",
+     1
+    ],
+    [
+     "p4-f",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     40,
+     "Where the disciples were first called Christians (Acts 11:26).",
+     "ii-4"
+    ]
+   ],
+   "pe": [
+    "p-barnabas",
+    "p-ignatius-of-antioch",
+    "p-paul-of-samosata",
+    "p-john-of-antioch",
+    "p-severus-of-antioch",
+    "p-peter-iii-of-antioch"
+   ],
+   "tl": [
+    [
+     "268",
+     "Synod of Antioch deposes Paul of Samosata.",
+     "iii-7"
+    ],
+    [
+     "341",
+     "Dedication Council of Antioch.",
+     "vi-other"
+    ],
+    [
+     "1098–1100",
+     "Latin patriarchs in Antioch and Jerusalem.",
+     "ix-3"
+    ],
+    [
+     "1724",
+     "Melkite division at Antioch.",
+     "xiii-5"
+    ]
+   ],
+   "im": [
+    "i96953bd93",
+    "ibff48a0c2",
+    "id79ec9ce9",
+    "ief5cb4717"
+   ],
+   "aka": [
+    "Antakya"
+   ]
+  },
+  "arles": {
+   "n": "Arles",
+   "lat": 43.68,
+   "lon": 4.63,
+   "r": 0,
+   "t": [
+    [
+     "Council of 314, summoned by Constantine over the Donatist dispute.",
+     "iv-4"
+    ]
+   ],
+   "map": [
+    "med",
+    311.7,
+    262.8
+   ],
+   "ep": [
+    [
+     "iv-4",
+     6
+    ],
+    [
+     "iii-10",
+     4
+    ]
+   ],
+   "co": [
+    "arles314"
+   ],
+   "tl": [
+    [
+     "314",
+     "Council of Arles on the Donatist dispute.",
+     "iv-4"
+    ]
+   ]
+  },
+  "assisi": {
+   "n": "Assisi",
+   "lat": 43.07,
+   "lon": 12.62,
+   "r": 0,
+   "t": [
+    [
+     "Home of Francis and Clare.",
+     "x-2"
+    ]
+   ],
+   "map": [
+    "med",
+    387.8,
+    287.3
+   ],
+   "ep": [
+    [
+     "x-2",
+     8
+    ],
+    [
+     "x-4",
+     4
+    ],
+    [
+     "p4-g",
+     4
+    ]
+   ],
+   "od": [
+    [
+     10,
+     3,
+     1226,
+     "Death of Francis of Assisi.",
+     "x-2"
+    ]
+   ],
+   "im": [
+    "ida36d9491"
+   ]
+  },
+  "augsburg": {
+   "n": "Augsburg",
+   "lat": 48.37,
+   "lon": 10.9,
+   "r": 0,
+   "t": [
+    [
+     "Confession of 1530; Peace of 1555; Joint Declaration on Justification (1999).",
+     "xi-6"
+    ]
+   ],
+   "map": [
+    "med",
+    384.1,
+    212.5
+   ],
+   "ep": [
+    [
+     "xi-6",
+     10
+    ],
+    [
+     "xi-2",
+     6
+    ],
+    [
+     "xii-5",
+     5
+    ],
+    [
+     "xii-3",
+     3
+    ],
+    [
+     "xv-4",
+     3
+    ]
+   ],
+   "pe": [
+    "p-philip-melanchthon"
+   ],
+   "tl": [
+    [
+     "1530",
+     "Augsburg Confession.",
+     "xi-2"
+    ],
+    [
+     "1555",
+     "Peace of Augsburg.",
+     "xi-2"
+    ]
+   ],
+   "od": [
+    [
+     6,
+     25,
+     1530,
+     "The Augsburg Confession is presented to Charles V.",
+     "xi-2"
+    ],
+    [
+     9,
+     25,
+     1555,
+     "The Peace of Augsburg: cuius regio, eius religio.",
+     "xii-3"
+    ]
+   ],
+   "im": [
+    "m0e7882491"
+   ]
+  },
+  "avignon": {
+   "n": "Avignon",
+   "lat": 43.95,
+   "lon": 4.81,
+   "r": 0,
+   "t": [
+    [
+     "Papal residence 1309–1377; Avignon line during the Western Schism.",
+     "x-6"
+    ]
+   ],
+   "map": [
+    "med",
+    314.3,
+    259.7
+   ],
+   "ep": [
+    [
+     "x-6",
+     12
+    ],
+    [
+     "x-7",
+     1
+    ]
+   ],
+   "pe": [
+    "p-william-of-ockham",
+    "p-catherine-of-siena"
+   ],
+   "tl": [
+    [
+     "1309–1377",
+     "Papacy at Avignon.",
+     "x-6"
+    ]
+   ],
+   "im": [
+    "ifcf353472"
+   ]
+  },
+  "babylon": {
+   "n": "Babylon",
+   "lat": 32.54,
+   "lon": 44.42,
+   "r": 2,
+   "t": [
+    [
+     "Capital of Nebuchadnezzar II; place of the Judean exile (597/587–539 BC).",
+     "i-2"
+    ]
+   ],
+   "map": [
+    "med",
+    723.2,
+    435
+   ],
+   "ep": [
+    [
+     "i-2",
+     5
+    ],
+    [
+     "i-1",
+     4
+    ],
+    [
+     "vii-1",
+     3
+    ]
+   ],
+   "pe": [
+    "p-cyrus-the-great"
+   ],
+   "tl": [
+    [
+     "587/586 BC",
+     "Babylon destroys Jerusalem and the First Temple.",
+     "i-1"
+    ],
+    [
+     "539 BC",
+     "Cyrus conquers Babylon; return of exiles.",
+     "i-2"
+    ]
+   ]
+  },
+  "baghdad": {
+   "n": "Baghdad",
+   "lat": 33.31,
+   "lon": 44.36,
+   "r": 2,
+   "t": [
+    [
+     "Seat of the Catholicos-Patriarch of the East from the time of Timothy I (780–823). (Marker offset slightly for legibility.)",
+     "v-1"
+    ],
+    [
+     "Patriarchal seat from Timothy I (780–823), who wrote of metropolitans for Central Asia and China. (Marker offset slightly for legibility.)",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "med",
+    718.7,
+    408.7
+   ],
+   "ep": [
+    [
+     "v-1",
+     4
+    ],
+    [
+     "p3-profiles",
+     4
+    ],
+    [
+     "xiii-3",
+     3
+    ],
+    [
+     "p4-k",
+     3
+    ]
+   ],
+   "pe": [
+    "p-timothy-i"
+   ]
+  },
+  "bari": {
+   "n": "Bari",
+   "lat": 41.12,
+   "lon": 16.87,
+   "r": 0,
+   "t": [
+    [
+     "Council of 1098 at which Anselm of Canterbury defended the Filioque before Greek clergy of southern Italy.",
+     "ix-3"
+    ]
+   ],
+   "map": [
+    "med",
+    426.7,
+    319.7
+   ],
+   "ep": [
+    [
+     "ix-5",
+     2
+    ],
+    [
+     "ix-3",
+     1
+    ],
+    [
+     "x-3",
+     1
+    ]
+   ]
+  },
+  "caesarea": {
+   "n": "Caesarea (Cappadocia)",
+   "lat": 38.72,
+   "lon": 35.49,
+   "r": 1,
+   "t": [
+    [
+     "See of Basil the Great (370–378/9); centre of Cappadocian theology and of Basil's model of monastic life.",
+     "iv-8"
+    ]
+   ],
+   "map": [
+    "med",
+    620.4,
+    356
+   ],
+   "ep": [
+    [
+     "iv-8",
+     7
+    ],
+    [
+     "i-6",
+     6
+    ],
+    [
+     "iv-6",
+     5
+    ],
+    [
+     "i-3",
+     4
+    ],
+    [
+     "iii-6",
+     3
+    ],
+    [
+     "iv-5",
+     3
+    ],
+    [
+     "iv-10",
+     3
+    ],
+    [
+     "ii-5",
+     2
+    ],
+    [
+     "iv-1",
+     2
+    ],
+    [
+     "iv-7",
+     2
+    ],
+    [
+     "vi-1",
+     2
+    ],
+    [
+     "vii-1",
+     2
+    ],
+    [
+     "xiii-4",
+     2
+    ],
+    [
+     "p4-k",
+     2
+    ],
+    [
+     "ii-1",
+     1
+    ],
+    [
+     "ii-6",
+     1
+    ],
+    [
+     "ii-7",
+     1
+    ],
+    [
+     "ii-9",
+     1
+    ],
+    [
+     "iii-2",
+     1
+    ],
+    [
+     "iii-4",
+     1
+    ],
+    [
+     "iii-5",
+     1
+    ],
+    [
+     "iii-8",
+     1
+    ],
+    [
+     "iii-9",
+     1
+    ],
+    [
+     "iii-10",
+     1
+    ],
+    [
+     "iii-11",
+     1
+    ],
+    [
+     "iv-2",
+     1
+    ],
+    [
+     "iv-3",
+     1
+    ],
+    [
+     "vi-7",
+     1
+    ],
+    [
+     "vi-other",
+     1
+    ],
+    [
+     "vii-2",
+     1
+    ],
+    [
+     "viii-6",
+     1
+    ],
+    [
+     "p4-e",
+     1
+    ]
+   ],
+   "pe": [
+    "p-basil-of-caesarea"
+   ],
+   "od": [
+    [
+     1,
+     1,
+     379,
+     "Death of Basil of Caesarea (traditional date).",
+     "iv-8"
+    ]
+   ],
+   "im": [
+    "i0495a02df",
+    "i70d255eed"
+   ],
+   "aka": [
+    "Caesarea in Cappadocia"
+   ]
+  },
+  "caesarea-maritima": {
+   "n": "Caesarea Maritima",
+   "lat": 32.5,
+   "lon": 34.89,
+   "r": 2,
+   "t": [
+    [
+     "Herod's port city and the Roman governors' seat; findspot of the Pilate inscription (1961). Later home of Origen and Eusebius.",
+     "i-6"
+    ],
+    [
+     "Herod's port city and the Roman governors' seat; findspot of the Pilate inscription (1961). Later home of Origen and Eusebius.",
+     "i-6"
+    ]
+   ],
+   "map": [
+    "med",
+    620.3,
+    441.1
+   ],
+   "ep": [
+    [
+     "i-6",
+     5
+    ],
+    [
+     "i-3",
+     4
+    ]
+   ],
+   "aka": []
+  },
+  "capernaum": {
+   "n": "Capernaum",
+   "lat": 32.88,
+   "lon": 35.57,
+   "r": 2,
+   "t": [
+    [
+     "Lakeside town that the Gospels make the centre of Jesus' Galilean ministry.",
+     "ii-2"
+    ],
+    [
+     "Lakeside town that the Gospels make the centre of Jesus' Galilean ministry.",
+     "ii-2"
+    ]
+   ],
+   "map": [
+    "med",
+    627.7,
+    435.4
+   ],
+   "ep": [
+    [
+     "i-6",
+     5
+    ]
+   ],
+   "im": [
+    "ifb8e5cf7f"
+   ]
+  },
+  "carthage": {
+   "n": "Carthage",
+   "lat": 36.85,
+   "lon": 10.32,
+   "r": 3,
+   "t": [
+    [
+     "Centre of the North African Church and of the Donatist schism (from 311/312); Cyprian's see in the 250s.",
+     "iv-4"
+    ]
+   ],
+   "map": [
+    "med",
+    349.3,
+    366.6
+   ],
+   "ep": [
+    [
+     "iv-4",
+     8
+    ],
+    [
+     "iii-11",
+     7
+    ],
+    [
+     "iii-6",
+     6
+    ],
+    [
+     "iii-2",
+     5
+    ],
+    [
+     "iii-8",
+     5
+    ],
+    [
+     "iii-9",
+     4
+    ],
+    [
+     "iii-10",
+     4
+    ],
+    [
+     "vii-1",
+     4
+    ],
+    [
+     "ii-9",
+     3
+    ],
+    [
+     "vi-other",
+     1
+    ],
+    [
+     "vii-6",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     180,
+     "The Scillitan martyrs (180), the first dated Latin Christian text.",
+     "iii-2"
+    ]
+   ],
+   "co": [
+    "carth397"
+   ],
+   "pe": [
+    "p-tertullian",
+    "p-perpetua",
+    "p-cyprian-of-carthage",
+    "p-donatus"
+   ],
+   "tl": [
+    [
+     "411",
+     "Conference of Carthage; Donatists outlawed.",
+     "iv-4"
+    ]
+   ],
+   "od": [
+    [
+     3,
+     7,
+     203,
+     "Martyrdom of Perpetua and Felicity at Carthage (traditional date).",
+     "iii-2"
+    ]
+   ],
+   "im": [
+    "i7396abdec",
+    "iae6c41de9"
+   ]
+  },
+  "chalcedon": {
+   "n": "Chalcedon",
+   "lat": 40.99,
+   "lon": 29.03,
+   "r": 1,
+   "t": [
+    [
+     "Across the Bosporus from Constantinople. Council of 451, whose definition of 'one person in two natures' produced the longest-lasting division of the early Church. (Marker offset slightly for legibility.)",
+     "vi-4"
+    ]
+   ],
+   "map": [
+    "med",
+    560.5,
+    337.2
+   ],
+   "ep": [
+    [
+     "vi-5",
+     17
+    ],
+    [
+     "iv-12",
+     14
+    ],
+    [
+     "v-2",
+     13
+    ],
+    [
+     "iv-terms",
+     10
+    ],
+    [
+     "vi-4",
+     10
+    ],
+    [
+     "v-3",
+     9
+    ],
+    [
+     "xiii-4",
+     8
+    ],
+    [
+     "vi-2",
+     5
+    ],
+    [
+     "vii-3",
+     5
+    ],
+    [
+     "iv-9",
+     4
+    ],
+    [
+     "iv-11",
+     4
+    ],
+    [
+     "vi-3",
+     4
+    ],
+    [
+     "vi-other",
+     4
+    ],
+    [
+     "vii-6",
+     4
+    ],
+    [
+     "xiii-5",
+     4
+    ],
+    [
+     "iv-6",
+     3
+    ],
+    [
+     "iv-10",
+     3
+    ],
+    [
+     "v-4",
+     3
+    ],
+    [
+     "vii-5",
+     3
+    ],
+    [
+     "p3-matrix",
+     3
+    ],
+    [
+     "p4-f",
+     3
+    ]
+   ],
+   "co": [
+    "chalc"
+   ],
+   "pe": [
+    "p-theodoret-of-cyrrhus",
+    "p-pulcheria",
+    "p-leo-i-the-great",
+    "p-dioscorus",
+    "p-marcian"
+   ],
+   "tl": [
+    [
+     "451",
+     "Council of Chalcedon.",
+     "vi-4"
+    ],
+    [
+     "c. 555",
+     "Second Synod of Dvin: Armenian rejection of Chalcedon.",
+     "v-2"
+    ]
+   ],
+   "od": [
+    [
+     10,
+     8,
+     451,
+     "The Council of Chalcedon opens.",
+     "vi-4"
+    ]
+   ],
+   "im": [
+    "i3c6274e96"
+   ]
+  },
+  "chang-an": {
+   "n": "Chang'an (Xi'an)",
+   "lat": 34.34,
+   "lon": 108.94,
+   "r": 4,
+   "t": [
+    [
+     "Tang capital. The monk Aluoben (Alopen) arrived in 635; the bilingual Chinese-Syriac stele was erected in 781 and rediscovered c. 1623–25.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    787.6,
+    258.3
+   ],
+   "ep": [
+    [
+     "v-1",
+     6
+    ]
+   ],
+   "tl": [
+    [
+     "635",
+     "Alopen reaches Chang'an.",
+     "v-1"
+    ],
+    [
+     "781",
+     "Xi'an stele erected.",
+     "v-1"
+    ]
+   ],
+   "im": [
+    "i6d0c57ea9"
+   ],
+   "aka": [
+    "Chang’an",
+    "Xi'an",
+    "Xi’an"
+   ]
+  },
+  "chuy-valley": {
+   "n": "Chüy valley",
+   "lat": 42.8,
+   "lon": 74.7,
+   "r": 4,
+   "t": [
+    [
+     "Hundreds of Syriac-Turkic Christian gravestones, mostly 13th–14th century, from near Tokmok and Bishkek (Kyrgyzstan).",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    525.9,
+    217
+   ],
+   "ep": [
+    [
+     "v-1",
+     1
+    ]
+   ]
+  },
+  "civitate": {
+   "n": "Civitate",
+   "lat": 41.73,
+   "lon": 15.27,
+   "r": 0,
+   "t": [
+    [
+     "Battle of June 1053: the Normans defeated and captured Pope Leo IX, the immediate background to the legation of 1054.",
+     "ix-1"
+    ]
+   ],
+   "map": [
+    "med",
+    411.5,
+    309.4
+   ],
+   "ep": [
+    [
+     "ix-1",
+     2
+    ]
+   ],
+   "tl": [
+    [
+     "1053",
+     "Battle of Civitate; Leo of Ohrid's letter.",
+     "ix-1"
+    ]
+   ]
+  },
+  "clermont": {
+   "n": "Clermont",
+   "lat": 45.78,
+   "lon": 3.08,
+   "r": 0,
+   "t": [
+    [
+     "Where Urban II preached the First Crusade (November 1095).",
+     "ix-3"
+    ]
+   ],
+   "map": [
+    "med",
+    304.4,
+    231.1
+   ],
+   "ep": [
+    [
+     "x-4",
+     4
+    ],
+    [
+     "ix-3",
+     2
+    ]
+   ],
+   "pe": [
+    "p-urban-ii"
+   ],
+   "od": [
+    [
+     11,
+     27,
+     1095,
+     "Urban II preaches the crusade at Clermont.",
+     "x-4"
+    ]
+   ]
+  },
+  "cluny": {
+   "n": "Cluny",
+   "lat": 46.43,
+   "lon": 4.66,
+   "r": 0,
+   "t": [
+    [
+     "Benedictine abbey founded 909/910; centre of monastic reform.",
+     "x-2"
+    ]
+   ],
+   "map": [
+    "med",
+    321.3,
+    226.3
+   ],
+   "ep": [
+    [
+     "x-2",
+     5
+    ],
+    [
+     "x-4",
+     3
+    ],
+    [
+     "p4-g",
+     3
+    ]
+   ],
+   "tl": [
+    [
+     "909/910",
+     "Foundation of Cluny.",
+     "x-2"
+    ]
+   ],
+   "im": [
+    "i68d599f5c"
+   ]
+  },
+  "constance": {
+   "n": "Constance",
+   "lat": 47.66,
+   "lon": 9.18,
+   "r": 0,
+   "t": [
+    [
+     "Council of 1414–1418; end of the Western Schism; Hus burned.",
+     "x-6"
+    ]
+   ],
+   "map": [
+    "med",
+    366.5,
+    219.2
+   ],
+   "ep": [
+    [
+     "x-6",
+     12
+    ],
+    [
+     "x-7",
+     8
+    ]
+   ],
+   "co": [
+    "constance"
+   ],
+   "pe": [
+    "p-jan-hus"
+   ],
+   "od": [
+    [
+     7,
+     6,
+     1415,
+     "Jan Hus is burned at the Council of Constance.",
+     "x-7"
+    ],
+    [
+     11,
+     11,
+     1417,
+     "Martin V is elected at Constance, ending the Western Schism.",
+     "x-6"
+    ]
+   ],
+   "im": [
+    "i763083e60"
+   ]
+  },
+  "constantinople": {
+   "n": "Constantinople",
+   "lat": 41.01,
+   "lon": 28.98,
+   "r": 1,
+   "t": [
+    [
+     "Refounded by Constantine in 324–330 as the new imperial capital. Ranked second by canon 3 of 381 and canon 28 of 451. Councils of 381, 553, 680–81, 691–92, 869–70 and 879–80.",
+     "vii-3"
+    ]
+   ],
+   "map": [
+    "med",
+    551,
+    327.9
+   ],
+   "ep": [
+    [
+     "vii-3",
+     25
+    ],
+    [
+     "ix-3",
+     19
+    ],
+    [
+     "vi-2",
+     18
+    ],
+    [
+     "vi-6",
+     17
+    ],
+    [
+     "ix-4",
+     15
+    ],
+    [
+     "iv-9",
+     14
+    ],
+    [
+     "x-8",
+     14
+    ],
+    [
+     "vii-5",
+     13
+    ],
+    [
+     "vi-5",
+     12
+    ],
+    [
+     "ix-1",
+     12
+    ],
+    [
+     "xv-6",
+     12
+    ],
+    [
+     "viii-2",
+     11
+    ],
+    [
+     "viii-6",
+     11
+    ],
+    [
+     "ix-5",
+     10
+    ],
+    [
+     "xiii-3",
+     10
+    ],
+    [
+     "iv-12",
+     9
+    ],
+    [
+     "v-2",
+     8
+    ],
+    [
+     "vi-7",
+     8
+    ],
+    [
+     "viii-1",
+     8
+    ],
+    [
+     "ix-2",
+     8
+    ],
+    [
+     "xiii-2",
+     8
+    ],
+    [
+     "vi-other",
+     7
+    ],
+    [
+     "vii-4",
+     7
+    ],
+    [
+     "ix-7",
+     6
+    ],
+    [
+     "iv-8",
+     5
+    ],
+    [
+     "vii-6",
+     5
+    ],
+    [
+     "xiii-1",
+     5
+    ],
+    [
+     "p4-k",
+     5
+    ],
+    [
+     "iv-7",
+     4
+    ],
+    [
+     "iv-11",
+     4
+    ],
+    [
+     "v-1",
+     4
+    ],
+    [
+     "v-3",
+     4
+    ],
+    [
+     "vi-3",
+     4
+    ],
+    [
+     "vi-4",
+     4
+    ],
+    [
+     "viii-4",
+     4
+    ],
+    [
+     "viii-7",
+     4
+    ],
+    [
+     "x-4",
+     4
+    ],
+    [
+     "xiii-5",
+     4
+    ],
+    [
+     "p4-e",
+     4
+    ],
+    [
+     "iv-6",
+     3
+    ],
+    [
+     "iv-10",
+     3
+    ],
+    [
+     "vi-1",
+     3
+    ],
+    [
+     "vii-2",
+     3
+    ],
+    [
+     "viii-3",
+     3
+    ],
+    [
+     "ix-6",
+     3
+    ],
+    [
+     "xiii-4",
+     3
+    ],
+    [
+     "xiii-6",
+     3
+    ],
+    [
+     "p4-f",
+     3
+    ],
+    [
+     "iii-2",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     330,
+     "Constantine dedicates his new capital.",
+     "vii-3"
+    ]
+   ],
+   "co": [
+    "con1",
+    "con2",
+    "con3",
+    "trullo",
+    "con4",
+    "con879"
+   ],
+   "pe": [
+    "p-gregory-of-nazianzus",
+    "p-eusebius-of-nicomedia",
+    "p-theodosius-i",
+    "p-john-chrysostom",
+    "p-eutyches",
+    "p-nestorius",
+    "p-flavian",
+    "p-justinian-i",
+    "p-hormisdas",
+    "p-tarasius",
+    "p-boris-i-of-bulgaria",
+    "p-olga-of-kiev",
+    "p-michael-cerularius",
+    "p-michael-viii-palaiologos",
+    "p-gennadios-scholarios",
+    "p-cyril-lucaris"
+   ],
+   "tl": [
+    [
+     "330",
+     "Dedication of Constantinople.",
+     "vii-3"
+    ],
+    [
+     "359–360",
+     "Ariminum, Seleucia, Constantinople: Homoian creed imposed.",
+     "iv-7"
+    ],
+    [
+     "381",
+     "Council of Constantinople.",
+     "vi-2"
+    ],
+    [
+     "428",
+     "Nestorius bishop of Constantinople.",
+     "iv-11"
+    ],
+    [
+     "448",
+     "Eutyches condemned at Constantinople.",
+     "iv-12"
+    ],
+    [
+     "484–519",
+     "Acacian schism between Rome and Constantinople.",
+     "v-2"
+    ],
+    [
+     "553",
+     "Second Council of Constantinople.",
+     "vi-5"
+    ],
+    [
+     "680–681",
+     "Third Council of Constantinople.",
+     "vi-6"
+    ],
+    [
+     "869–870",
+     "Council of Constantinople (Catholic “Eighth Ecumenical”).",
+     "vi-other"
+    ],
+    [
+     "879–880",
+     "Council of Constantinople restores Photius.",
+     "vi-other"
+    ],
+    [
+     "1182",
+     "Massacre of the Latins in Constantinople.",
+     "ix-3"
+    ],
+    [
+     "1204",
+     "Sack of Constantinople (April); Latin Empire.",
+     "ix-3"
+    ],
+    [
+     "1261",
+     "Byzantine recovery of Constantinople.",
+     "ix-3"
+    ],
+    [
+     "1453",
+     "Fall of Constantinople (29 May).",
+     "ix-4"
+    ],
+    [
+     "1484",
+     "Synod of Constantinople repudiates Florence.",
+     "ix-4"
+    ]
+   ],
+   "od": [
+    [
+     1,
+     6,
+     2019,
+     "The Orthodox Church of Ukraine receives its tomos of autocephaly from Constantinople.",
+     "xv-6"
+    ],
+    [
+     3,
+     11,
+     843,
+     "The ‘Triumph of Orthodoxy’: icons restored in Constantinople, ending Iconoclasm.",
+     "viii-3"
+    ],
+    [
+     4,
+     13,
+     1204,
+     "Crusaders sack Constantinople.",
+     "ix-3"
+    ],
+    [
+     5,
+     5,
+     553,
+     "The Second Council of Constantinople opens.",
+     "vi-5"
+    ],
+    [
+     5,
+     11,
+     330,
+     "Constantine dedicates Constantinople, the ‘New Rome’.",
+     "vii-3"
+    ],
+    [
+     5,
+     29,
+     1453,
+     "Constantinople falls to the Ottoman sultan Mehmed II.",
+     "ix-4"
+    ],
+    [
+     7,
+     9,
+     381,
+     "The First Council of Constantinople closes.",
+     "vi-2"
+    ],
+    [
+     11,
+     7,
+     680,
+     "The Third Council of Constantinople opens.",
+     "vi-6"
+    ],
+    [
+     12,
+     7,
+     1965,
+     "Rome and Constantinople lift the excommunications of 1054.",
+     "ix-5"
+    ]
+   ],
+   "im": [
+    "i4a948ea00",
+    "i75a29e50f",
+    "i1acc8a938",
+    "id3cddb64c",
+    "i464635bf4",
+    "i394bf3f88",
+    "ib89b8689e",
+    "i581a128fc",
+    "i479f7ab36",
+    "ibb4f35dc9",
+    "i009dce3b8",
+    "i992925eae"
+   ],
+   "aka": [
+    "Byzantium",
+    "Istanbul"
+   ]
+  },
+  "corinth": {
+   "n": "Corinth",
+   "lat": 37.91,
+   "lon": 22.88,
+   "r": 0,
+   "t": [
+    [
+     "Paul's church (c. 50–52); 1–2 Corinthians; 1 Clement addressed to it (c. 96).",
+     "ii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    485.9,
+    368.8
+   ],
+   "ep": [
+    [
+     "ii-5",
+     6
+    ],
+    [
+     "vii-1",
+     6
+    ],
+    [
+     "iii-1",
+     4
+    ],
+    [
+     "ii-8",
+     3
+    ],
+    [
+     "x-8",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     51,
+     "Paul stays eighteen months (Acts 18).",
+     "ii-5"
+    ]
+   ]
+  },
+  "damascus": {
+   "n": "Damascus",
+   "lat": 33.51,
+   "lon": 36.29,
+   "r": 2,
+   "t": [
+    [
+     "Umayyad capital (661–750). John of Damascus served its administration before becoming a monk at Mar Saba.",
+     "viii-3"
+    ],
+    [
+     "Umayyad capital (661–750). John of Damascus served its administration before becoming a monk at Mar Saba.",
+     "viii-3"
+    ]
+   ],
+   "map": [
+    "med",
+    635.1,
+    426.1
+   ],
+   "ep": [
+    [
+     "viii-3",
+     6
+    ],
+    [
+     "xiii-5",
+     6
+    ],
+    [
+     "p4-g",
+     6
+    ],
+    [
+     "vi-7",
+     4
+    ],
+    [
+     "viii-5",
+     4
+    ],
+    [
+     "ii-4",
+     3
+    ],
+    [
+     "ii-5",
+     3
+    ],
+    [
+     "v-2",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     34,
+     "Disciples already there when Paul is converted (Acts 9).",
+     "ii-5"
+    ]
+   ],
+   "im": [
+    "i42473dbe4"
+   ]
+  },
+  "delphi": {
+   "n": "Delphi",
+   "lat": 38.48,
+   "lon": 22.5,
+   "r": 0,
+   "t": [
+    [
+     "Findspot of the Claudius letter naming Gallio, the key to dating Paul's career.",
+     "ii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    482.2,
+    360.8
+   ],
+   "ep": [
+    [
+     "ii-5",
+     5
+    ]
+   ],
+   "im": [
+    "i1fe7ddb72"
+   ]
+  },
+  "dunhuang": {
+   "n": "Dunhuang",
+   "lat": 40.14,
+   "lon": 94.66,
+   "r": 4,
+   "t": [
+    [
+     "Cave library containing Chinese Jingjiao texts; the authenticity of some items attributed to the Li Shengduo collection is disputed.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    670.5,
+    230.1
+   ]
+  },
+  "dura-europos": {
+   "n": "Dura-Europos",
+   "lat": 34.75,
+   "lon": 40.73,
+   "r": 2,
+   "t": [
+    [
+     "Euphrates fortress with the earliest securely identified Christian building (c. 232/3), next to a painted synagogue.",
+     "iii-8"
+    ],
+    [
+     "Euphrates fortress with the earliest securely identified Christian building (c. 232/3), next to a painted synagogue.",
+     "iii-8"
+    ]
+   ],
+   "map": [
+    "med",
+    683.1,
+    403.7
+   ],
+   "ep": [
+    [
+     "ii-8",
+     2
+    ],
+    [
+     "iii-8",
+     2
+    ],
+    [
+     "iii-10",
+     2
+    ],
+    [
+     "i-4",
+     1
+    ],
+    [
+     "iii-11",
+     1
+    ],
+    [
+     "p4-e",
+     1
+    ],
+    [
+     "p4-h",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     240,
+     "The oldest known house-church, with wall paintings.",
+     "iii-10"
+    ]
+   ],
+   "tl": [
+    [
+     "c. 232/3",
+     "Dura-Europos house-church.",
+     "iii-8"
+    ]
+   ],
+   "im": [
+    "i13b251823",
+    "ib520271d0"
+   ]
+  },
+  "dvin": {
+   "n": "Dvin",
+   "lat": 40,
+   "lon": 44.58,
+   "r": 1,
+   "t": [
+    [
+     "Armenian synods of 506 and c. 555 that defined the Armenian Church's stance towards Chalcedon.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "med",
+    713.1,
+    326.5
+   ],
+   "ep": [
+    [
+     "v-2",
+     2
+    ]
+   ],
+   "tl": [
+    [
+     "c. 555",
+     "Second Synod of Dvin: Armenian rejection of Chalcedon.",
+     "v-2"
+    ]
+   ],
+   "aka": []
+  },
+  "edessa": {
+   "n": "Edessa",
+   "lat": 37.16,
+   "lon": 38.79,
+   "r": 1,
+   "t": [
+    [
+     "Modern Şanlıurfa. Cradle of Syriac Christianity; its 'School of the Persians' was closed by Zeno in 489.",
+     "v-1"
+    ],
+    [
+     "Modern Şanlıurfa. Cradle of Syriac Christianity; its 'School of the Persians' was closed by Zeno in 489.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "med",
+    657.8,
+    373.7
+   ],
+   "ep": [
+    [
+     "iii-10",
+     11
+    ],
+    [
+     "iv-12",
+     3
+    ],
+    [
+     "v-1",
+     3
+    ],
+    [
+     "v-2",
+     3
+    ],
+    [
+     "vi-5",
+     3
+    ],
+    [
+     "x-4",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     200,
+     "A church building is mentioned in the flood of 201; the first Syriac-speaking Christian centre.",
+     "iii-10"
+    ]
+   ],
+   "pe": [
+    "p-abgar-v",
+    "p-bardaisan",
+    "p-ephrem-the-syrian",
+    "p-jacob-baradaeus"
+   ],
+   "tl": [
+    [
+     "489",
+     "Closure of the School of Edessa; move to Nisibis.",
+     "v-1"
+    ]
+   ],
+   "im": [
+    "idc7fb81df",
+    "i15ec50986"
+   ],
+   "aka": [
+    "Urfa"
+   ]
+  },
+  "elephantine": {
+   "n": "Elephantine",
+   "lat": 24.09,
+   "lon": 32.89,
+   "r": 3,
+   "t": [
+    [
+     "Jewish garrison with its own temple (5th c. BC); Aramaic papyri.",
+     "i-2"
+    ]
+   ],
+   "map": [
+    "med",
+    603.3,
+    558.6
+   ],
+   "ep": [
+    [
+     "i-2",
+     4
+    ]
+   ],
+   "im": [
+    "i7fba55aab"
+   ]
+  },
+  "ephesus": {
+   "n": "Ephesus",
+   "lat": 37.94,
+   "lon": 27.34,
+   "r": 1,
+   "t": [
+    [
+     "Council of 431 (Theotokos, deposition of Nestorius) and the contested gathering of 449 that Leo called a 'latrocinium'.",
+     "vi-3"
+    ]
+   ],
+   "map": [
+    "med",
+    533.8,
+    369.8
+   ],
+   "ep": [
+    [
+     "vi-3",
+     13
+    ],
+    [
+     "iv-11",
+     10
+    ],
+    [
+     "iv-12",
+     8
+    ],
+    [
+     "ix-4",
+     7
+    ],
+    [
+     "v-1",
+     5
+    ],
+    [
+     "v-2",
+     5
+    ],
+    [
+     "vi-4",
+     5
+    ],
+    [
+     "p4-f",
+     5
+    ],
+    [
+     "iv-10",
+     4
+    ],
+    [
+     "viii-5",
+     4
+    ],
+    [
+     "ix-6",
+     4
+    ],
+    [
+     "ii-5",
+     3
+    ],
+    [
+     "ii-6",
+     3
+    ],
+    [
+     "iv-6",
+     3
+    ],
+    [
+     "iv-terms",
+     3
+    ],
+    [
+     "v-4",
+     3
+    ],
+    [
+     "vi-2",
+     3
+    ],
+    [
+     "vi-other",
+     3
+    ],
+    [
+     "i-4",
+     1
+    ],
+    [
+     "ii-1",
+     1
+    ],
+    [
+     "ii-2",
+     1
+    ],
+    [
+     "iii-1",
+     1
+    ],
+    [
+     "x-5",
+     1
+    ],
+    [
+     "p4-e",
+     1
+    ],
+    [
+     "p4-j",
+     1
+    ],
+    [
+     "p4-k",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     52,
+     "Paul’s base for two to three years (Acts 19).",
+     "ii-5"
+    ]
+   ],
+   "co": [
+    "eph431",
+    "eph449"
+   ],
+   "pe": [
+    "p-mary-mother-of-jesus",
+    "p-nestorius",
+    "p-theodosius-ii",
+    "p-dioscorus",
+    "p-flavian"
+   ],
+   "tl": [
+    [
+     "431",
+     "Council of Ephesus.",
+     "vi-3"
+    ],
+    [
+     "449",
+     "Leo's Tome (13 June); Second Council of Ephesus (August).",
+     "iv-12"
+    ]
+   ],
+   "od": [
+    [
+     6,
+     22,
+     431,
+     "At Ephesus, Cyril’s council deposes Nestorius.",
+     "vi-3"
+    ],
+    [
+     8,
+     8,
+     449,
+     "The ‘Robber Synod’ (Second Council of Ephesus) opens.",
+     "iv-12"
+    ]
+   ],
+   "im": [
+    "i4a042345a",
+    "i68a0532e7",
+    "i9a8bd4779"
+   ]
+  },
+  "florence": {
+   "n": "Florence",
+   "lat": 43.77,
+   "lon": 11.26,
+   "r": 0,
+   "t": [
+    [
+     "Council of Ferrara-Florence (1438–39): decree of union Laetentur caeli, 6 July 1439. Rejected in the East, formally so by a synod of 1484.",
+     "ix-4"
+    ]
+   ],
+   "map": [
+    "med",
+    376.1,
+    275.5
+   ],
+   "ep": [
+    [
+     "ix-4",
+     11
+    ],
+    [
+     "ix-6",
+     5
+    ],
+    [
+     "viii-5",
+     4
+    ],
+    [
+     "ix-7",
+     4
+    ],
+    [
+     "x-8",
+     4
+    ],
+    [
+     "xiii-2",
+     4
+    ],
+    [
+     "v-4",
+     3
+    ],
+    [
+     "vi-2",
+     3
+    ],
+    [
+     "ix-3",
+     3
+    ],
+    [
+     "p3-matrix",
+     3
+    ],
+    [
+     "vi-other",
+     2
+    ],
+    [
+     "x-6",
+     2
+    ],
+    [
+     "ix-5",
+     1
+    ]
+   ],
+   "co": [
+    "florence"
+   ],
+   "pe": [
+    "p-mark-of-ephesus",
+    "p-gennadios-scholarios",
+    "p-bessarion"
+   ],
+   "tl": [
+    [
+     "1439",
+     "Union of Florence (6 July).",
+     "ix-4"
+    ],
+    [
+     "1484",
+     "Synod of Constantinople repudiates Florence.",
+     "ix-4"
+    ]
+   ],
+   "od": [
+    [
+     7,
+     6,
+     1439,
+     "The Council of Florence proclaims union of the Greek and Latin churches (Laetentur caeli).",
+     "ix-4"
+    ]
+   ],
+   "im": [
+    "i052ce7b95"
+   ]
+  },
+  "frankfurt": {
+   "n": "Frankfurt",
+   "lat": 50.11,
+   "lon": 8.68,
+   "r": 0,
+   "t": [
+    [
+     "Frankish council of 794 that rejected the decisions of Nicaea II on images, working from a faulty Latin translation.",
+     "viii-3"
+    ]
+   ],
+   "map": [
+    "med",
+    368.9,
+    184.9
+   ],
+   "ep": [
+    [
+     "vi-7",
+     1
+    ],
+    [
+     "vi-other",
+     1
+    ],
+    [
+     "viii-2",
+     1
+    ],
+    [
+     "viii-3",
+     1
+    ]
+   ],
+   "co": [
+    "frank794"
+   ],
+   "tl": [
+    [
+     "794",
+     "Council of Frankfurt rejects Nicaea II (as mistranslated).",
+     "viii-3"
+    ]
+   ]
+  },
+  "geneva": {
+   "n": "Geneva",
+   "lat": 46.2,
+   "lon": 6.14,
+   "r": 0,
+   "t": [
+    [
+     "Calvin's city; Academy (1559).",
+     "xi-3"
+    ]
+   ],
+   "map": [
+    "med",
+    334.2,
+    232.7
+   ],
+   "ep": [
+    [
+     "xi-3",
+     6
+    ],
+    [
+     "v-5",
+     5
+    ],
+    [
+     "xv-4",
+     5
+    ],
+    [
+     "p4-e",
+     4
+    ],
+    [
+     "x-5",
+     3
+    ],
+    [
+     "xi-5",
+     3
+    ],
+    [
+     "p3-profiles",
+     3
+    ],
+    [
+     "p4-j",
+     3
+    ]
+   ],
+   "pe": [
+    "p-john-calvin",
+    "p-john-knox",
+    "p-francis-de-sales"
+   ],
+   "od": [
+    [
+     5,
+     27,
+     1564,
+     "Death of John Calvin in Geneva.",
+     "xi-3"
+    ]
+   ],
+   "im": [
+    "i8802ca270",
+    "iba0bc095d"
+   ]
+  },
+  "goa": {
+   "n": "Goa",
+   "lat": 15.5,
+   "lon": 73.83,
+   "r": 4,
+   "t": [
+    [
+     "Portuguese centre; archbishopric (1558); Inquisition (1560); Francis Xavier's tomb.",
+     "xii-4"
+    ]
+   ],
+   "map": [
+    "asia",
+    517.1,
+    475.3
+   ],
+   "ep": [
+    [
+     "xiii-7",
+     4
+    ],
+    [
+     "x-5",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     1510,
+     "Portuguese Goa, a diocese from 1534.",
+     "xii-4"
+    ]
+   ],
+   "aka": []
+  },
+  "gundeshapur": {
+   "n": "Gundeshapur",
+   "lat": 32.28,
+   "lon": 48.52,
+   "r": 2,
+   "t": [
+    [
+     "Metropolitan see of Beth Lapat; synod of 484 under Barsauma.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    319.9,
+    292.3
+   ]
+  },
+  "herat": {
+   "n": "Herat",
+   "lat": 34.35,
+   "lon": 62.2,
+   "r": 4,
+   "t": [
+    [
+     "Metropolitan see in Khorasan.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    428.9,
+    291.6
+   ],
+   "ep": [
+    [
+     "v-1",
+     1
+    ]
+   ]
+  },
+  "hierapolis": {
+   "n": "Hierapolis",
+   "lat": 37.93,
+   "lon": 29.13,
+   "r": 1,
+   "t": [
+    [
+     "See of Papias (early 2nd century).",
+     "ii-1"
+    ]
+   ],
+   "map": [
+    "med",
+    553,
+    369.9
+   ],
+   "pe": [
+    "p-papias"
+   ]
+  },
+  "iona": {
+   "n": "Iona",
+   "lat": 56.33,
+   "lon": -6.39,
+   "r": 0,
+   "sp": [
+    [
+     563,
+     "Columba founds his monastery.",
+     ""
+    ]
+   ],
+   "od": [
+    [
+     6,
+     9,
+     597,
+     "Death of Columba on Iona.",
+     "viii-1"
+    ]
+   ],
+   "aka": []
+  },
+  "jerusalem": {
+   "n": "Jerusalem",
+   "lat": 31.78,
+   "lon": 35.23,
+   "r": 2,
+   "t": [
+    [
+     "Site of the Temple, of Jesus' crucifixion and of the first Christian community; destroyed in 70 and refounded as Aelia Capitolina after 135. Given a precedence of honour by Nicaea canon 7 and raised to a patriarchate at Chalcedon (451).",
+     "vii-3"
+    ],
+    [
+     "Site of the Temple, of Jesus' crucifixion and of the first Christian community; destroyed in 70 and refounded as Aelia Capitolina after 135. Given a precedence of honour by Nicaea canon 7 and raised to a patriarchate at Chalcedon (451).",
+     "vii-3"
+    ]
+   ],
+   "map": [
+    "med",
+    624.9,
+    450.7
+   ],
+   "ep": [
+    [
+     "ii-4",
+     13
+    ],
+    [
+     "x-4",
+     10
+    ],
+    [
+     "ii-7",
+     9
+    ],
+    [
+     "i-1",
+     8
+    ],
+    [
+     "i-2",
+     8
+    ],
+    [
+     "i-3",
+     8
+    ],
+    [
+     "i-6",
+     8
+    ],
+    [
+     "ii-5",
+     8
+    ],
+    [
+     "vii-5",
+     8
+    ],
+    [
+     "i-4",
+     4
+    ],
+    [
+     "ii-2",
+     4
+    ],
+    [
+     "ii-3",
+     4
+    ],
+    [
+     "ix-3",
+     4
+    ],
+    [
+     "ix-5",
+     4
+    ],
+    [
+     "xiii-3",
+     4
+    ],
+    [
+     "ii-6",
+     3
+    ],
+    [
+     "iii-3",
+     3
+    ],
+    [
+     "iii-6",
+     3
+    ],
+    [
+     "iv-2",
+     3
+    ],
+    [
+     "iv-9",
+     3
+    ],
+    [
+     "v-2",
+     3
+    ],
+    [
+     "v-3",
+     3
+    ],
+    [
+     "vi-1",
+     3
+    ],
+    [
+     "vi-4",
+     3
+    ],
+    [
+     "vi-6",
+     3
+    ],
+    [
+     "vii-2",
+     3
+    ],
+    [
+     "vii-3",
+     3
+    ],
+    [
+     "viii-1",
+     3
+    ],
+    [
+     "viii-3",
+     3
+    ],
+    [
+     "viii-5",
+     3
+    ],
+    [
+     "ix-4",
+     3
+    ],
+    [
+     "ix-7",
+     3
+    ],
+    [
+     "xv-6",
+     3
+    ],
+    [
+     "p4-f",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     30,
+     "The first community, after Pentecost (Acts 2).",
+     "ii-4"
+    ]
+   ],
+   "co": [
+    "jer49",
+    "jer1672"
+   ],
+   "pe": [
+    "p-pompey",
+    "p-solomon",
+    "p-ezra",
+    "p-stephen-protomartyr",
+    "p-titus-emperor",
+    "p-james-the-brother-of-jesus",
+    "p-simon-bar-kokhba"
+   ],
+   "tl": [
+    [
+     "587/586 BC",
+     "Babylon destroys Jerusalem and the First Temple.",
+     "i-1"
+    ],
+    [
+     "63 BC",
+     "Pompey takes Jerusalem.",
+     "i-3"
+    ],
+    [
+     "c. 48–49",
+     "Jerusalem meeting on Gentile converts.",
+     "ii-4"
+    ],
+    [
+     "1098–1100",
+     "Latin patriarchs in Antioch and Jerusalem.",
+     "ix-3"
+    ]
+   ],
+   "od": [
+    [
+     1,
+     5,
+     1964,
+     "Pope Paul VI and Patriarch Athenagoras I meet in Jerusalem, the first such meeting in centuries.",
+     "ix-5"
+    ],
+    [
+     7,
+     15,
+     1099,
+     "The First Crusade takes Jerusalem.",
+     "ix-3"
+    ]
+   ],
+   "im": [
+    "i40f15cbc2",
+    "i63ba445a9",
+    "i790a140a7",
+    "i009462fc9",
+    "id241f2471",
+    "i1b979cafb"
+   ]
+  },
+  "khanbaliq": {
+   "n": "Khanbaliq (Beijing)",
+   "lat": 39.9,
+   "lon": 116.4,
+   "r": 4,
+   "t": [
+    [
+     "Mongol Yuan capital. Birthplace of Rabban Sauma and of Markos, who became Catholicos Yahballaha III (1281–1317).",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    823.7,
+    190.4
+   ],
+   "ep": [
+    [
+     "v-1",
+     4
+    ],
+    [
+     "xii-4",
+     4
+    ],
+    [
+     "x-2",
+     1
+    ]
+   ],
+   "aka": [
+    "Beijing",
+    "Peking"
+   ]
+  },
+  "kodungallur": {
+   "n": "Kodungallur (Kerala)",
+   "lat": 10.22,
+   "lon": 76.2,
+   "r": 4,
+   "t": [
+    [
+     "Malabar coast. Saint Thomas Christians trace their origin to the apostle Thomas (tradition). Persian crosses and copper-plate grants (9th c.) document an established community.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "asia",
+    539.8,
+    527.1
+   ],
+   "ep": [
+    [
+     "xiii-7",
+     7
+    ],
+    [
+     "v-2",
+     3
+    ],
+    [
+     "v-1",
+     2
+    ],
+    [
+     "xii-4",
+     2
+    ],
+    [
+     "xiii-6",
+     2
+    ],
+    [
+     "p3-profiles",
+     2
+    ]
+   ],
+   "im": [
+    "i5a69765e1",
+    "ie25ade649"
+   ],
+   "aka": [
+    "Cranganore",
+    "Muziris",
+    "Kerala"
+   ]
+  },
+  "kongo": {
+   "n": "Kongo",
+   "lat": -6.27,
+   "lon": 14.25,
+   "r": 3,
+   "ep": [
+    [
+     "xii-4",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     1491,
+     "King Nzinga a Nkuwu is baptised; his son Afonso I makes Kongo a Catholic kingdom.",
+     "xii-4"
+    ]
+   ]
+  },
+  "kyiv": {
+   "n": "Kyiv",
+   "lat": 50.45,
+   "lon": 30.52,
+   "r": 0,
+   "t": [
+    [
+     "Baptism of Rus' (c. 988); Union of Brest's Ruthenian Church; Orthodox Church of Ukraine (2019).",
+     "xiii-2"
+    ]
+   ],
+   "map": [
+    "med",
+    563.3,
+    197.6
+   ],
+   "ep": [
+    [
+     "xiii-2",
+     12
+    ],
+    [
+     "ix-4",
+     3
+    ],
+    [
+     "iii-1",
+     1
+    ],
+    [
+     "xiii-1",
+     1
+    ],
+    [
+     "xv-6",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     988,
+     "Vladimir of Kiev is baptised (c. 988).",
+     "p-vladimir-of-kiev"
+    ]
+   ],
+   "pe": [
+    "p-olga-of-kiev"
+   ],
+   "im": [
+    "id5ddc1b83",
+    "i0495a02df",
+    "i8ce5ebc18",
+    "ifb2596803"
+   ],
+   "aka": [
+    "Kiev"
+   ]
+  },
+  "london": {
+   "n": "London",
+   "lat": 51.51,
+   "lon": -0.13,
+   "r": 0,
+   "t": [
+    [
+     "Aldersgate (1738); English Reformation; Lambeth (Canterbury's London seat).",
+     "xi-5"
+    ]
+   ],
+   "map": [
+    "med",
+    298.3,
+    146.4
+   ],
+   "ep": [
+    [
+     "xiv-4",
+     4
+    ],
+    [
+     "xi-5",
+     3
+    ],
+    [
+     "xiv-3",
+     3
+    ],
+    [
+     "xi-3",
+     2
+    ],
+    [
+     "xii-5",
+     2
+    ],
+    [
+     "p3-profiles",
+     2
+    ]
+   ],
+   "co": [
+    "westm"
+   ]
+  },
+  "lyon": {
+   "n": "Lyon",
+   "lat": 45.76,
+   "lon": 4.84,
+   "r": 0,
+   "t": [
+    [
+     "Lugdunum: church of the martyrs of 177 and of Irenaeus; later the Second Council of Lyon (1274), where Byzantine envoys accepted union, repudiated in the East after 1282.",
+     "ix-4"
+    ]
+   ],
+   "map": [
+    "med",
+    320.7,
+    235.6
+   ],
+   "ep": [
+    [
+     "ix-4",
+     9
+    ],
+    [
+     "iii-5",
+     7
+    ],
+    [
+     "ix-6",
+     4
+    ],
+    [
+     "iii-2",
+     3
+    ],
+    [
+     "iii-10",
+     3
+    ],
+    [
+     "vi-other",
+     3
+    ],
+    [
+     "viii-5",
+     3
+    ],
+    [
+     "ix-3",
+     3
+    ],
+    [
+     "x-8",
+     3
+    ],
+    [
+     "ii-9",
+     1
+    ],
+    [
+     "iii-1",
+     1
+    ],
+    [
+     "iii-4",
+     1
+    ],
+    [
+     "iii-8",
+     1
+    ],
+    [
+     "iv-11",
+     1
+    ],
+    [
+     "vii-1",
+     1
+    ],
+    [
+     "ix-5",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     177,
+     "The martyrs of Lyon and Vienne; Irenaeus becomes bishop.",
+     "p-irenaeus-of-lyons"
+    ]
+   ],
+   "co": [
+    "lyon2"
+   ],
+   "pe": [
+    "p-irenaeus-of-lyons",
+    "p-michael-viii-palaiologos"
+   ],
+   "tl": [
+    [
+     "177",
+     "Martyrs of Lyons and Vienne.",
+     "iii-2"
+    ],
+    [
+     "1274",
+     "Second Council of Lyon: union proclaimed.",
+     "ix-4"
+    ],
+    [
+     "1285",
+     "Council of Blachernae repudiates Lyon.",
+     "ix-4"
+    ]
+   ],
+   "im": [
+    "i975bf195f",
+    "i68a0532e7"
+   ],
+   "aka": [
+    "Lyons"
+   ]
+  },
+  "maragha": {
+   "n": "Maragha",
+   "lat": 37.39,
+   "lon": 46.24,
+   "r": 1,
+   "t": [
+    [
+     "Residence of Yahballaha III under the Ilkhanate.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    314.4,
+    241.4
+   ]
+  },
+  "merv": {
+   "n": "Merv",
+   "lat": 37.66,
+   "lon": 62.19,
+   "r": 4,
+   "t": [
+    [
+     "Metropolitan see by the 6th century; gateway to Central Asia.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    432.3,
+    260.6
+   ],
+   "ep": [
+    [
+     "v-1",
+     1
+    ]
+   ]
+  },
+  "milan": {
+   "n": "Milan",
+   "lat": 45.46,
+   "lon": 9.19,
+   "r": 0,
+   "t": [
+    [
+     "Where Constantine and Licinius met in early 313 and agreed the policy known as the 'Edict of Milan'.",
+     "iv-3"
+    ]
+   ],
+   "map": [
+    "med",
+    360.6,
+    248.9
+   ],
+   "ep": [
+    [
+     "iv-3",
+     16
+    ],
+    [
+     "xii-1",
+     4
+    ],
+    [
+     "iv-1",
+     3
+    ],
+    [
+     "vi-5",
+     3
+    ],
+    [
+     "iv-4",
+     1
+    ]
+   ],
+   "pe": [
+    "p-ambrose-of-milan",
+    "p-charles-borromeo"
+   ],
+   "tl": [
+    [
+     "313",
+     "Constantine and Licinius at Milan; Licinian letter of toleration (June).",
+     "iv-3"
+    ]
+   ],
+   "im": [
+    "i76ed6be22"
+   ]
+  },
+  "mopsuestia": {
+   "n": "Mopsuestia",
+   "lat": 36.96,
+   "lon": 35.62,
+   "r": 1,
+   "t": [
+    [
+     "See of Theodore (d. 428), the 'Interpreter' of the Church of the East, condemned posthumously in 553.",
+     "v-1"
+    ],
+    [
+     "See of Theodore (d. 428), the 'Interpreter' of the Church of the East, condemned posthumously in 553.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "med",
+    623.7,
+    379.8
+   ],
+   "ep": [
+    [
+     "vi-5",
+     5
+    ],
+    [
+     "v-1",
+     3
+    ],
+    [
+     "iv-11",
+     1
+    ]
+   ]
+  },
+  "moscow": {
+   "n": "Moscow",
+   "lat": 55.76,
+   "lon": 37.62,
+   "r": 0,
+   "t": [
+    [
+     "Metropolitan see from 1325; patriarchate 1589; “Third Rome”.",
+     "xiii-2"
+    ]
+   ],
+   "map": [
+    "med",
+    618.7,
+    118.5
+   ],
+   "ep": [
+    [
+     "xiii-2",
+     14
+    ],
+    [
+     "xv-6",
+     8
+    ],
+    [
+     "xv-2",
+     5
+    ],
+    [
+     "xiii-3",
+     4
+    ],
+    [
+     "vii-5",
+     3
+    ],
+    [
+     "vii-6",
+     3
+    ],
+    [
+     "ix-4",
+     3
+    ],
+    [
+     "ix-5",
+     3
+    ],
+    [
+     "vii-3",
+     1
+    ],
+    [
+     "viii-3",
+     1
+    ]
+   ],
+   "co": [
+    "mos1917"
+   ],
+   "pe": [
+    "p-sergius-of-radonezh",
+    "p-nikon",
+    "p-tikhon-of-moscow",
+    "p-kirill-of-moscow"
+   ],
+   "tl": [
+    [
+     "1448",
+     "De facto autocephaly of Moscow.",
+     "xiii-2"
+    ],
+    [
+     "1589",
+     "Moscow Patriarchate created.",
+     "xiii-2"
+    ],
+    [
+     "1666–67",
+     "Moscow councils; Old Believer schism.",
+     "xiii-2"
+    ]
+   ],
+   "od": [
+    [
+     2,
+     12,
+     2016,
+     "Pope Francis and Patriarch Kirill of Moscow meet in Havana.",
+     "xv-6"
+    ]
+   ],
+   "im": [
+    "i1be427aa1",
+    "i7809460e8",
+    "id6157e9a2"
+   ]
+  },
+  "mount-athos": {
+   "n": "Mount Athos",
+   "lat": 40.16,
+   "lon": 24.33,
+   "r": 0,
+   "t": [
+    [
+     "Monastic republic; Great Lavra (963); hesychasm.",
+     "x-8"
+    ]
+   ],
+   "map": [
+    "med",
+    502.6,
+    338.8
+   ],
+   "ep": [
+    [
+     "ix-4",
+     4
+    ],
+    [
+     "x-8",
+     4
+    ],
+    [
+     "xv-6",
+     4
+    ],
+    [
+     "p4-k",
+     3
+    ],
+    [
+     "xiii-3",
+     1
+    ]
+   ],
+   "im": [
+    "i14c004e71"
+   ],
+   "aka": [
+    "Athos"
+   ]
+  },
+  "mount-sinai": {
+   "n": "Mount Sinai",
+   "lat": 28.56,
+   "lon": 33.98,
+   "r": 3,
+   "t": [
+    [
+     "Monastery of St Catherine, built under Justinian (c. 548–565); one of the oldest continuously inhabited Christian monasteries.",
+     "iv-10"
+    ]
+   ],
+   "map": [
+    "med",
+    613.2,
+    495.8
+   ],
+   "ep": [
+    [
+     "p4-k",
+     5
+    ],
+    [
+     "iv-10",
+     3
+    ],
+    [
+     "v-4",
+     3
+    ],
+    [
+     "vi-7",
+     2
+    ],
+    [
+     "ii-2",
+     1
+    ]
+   ],
+   "im": [
+    "i4a3aaf7ef",
+    "i75a29e50f",
+    "i6b5c73800"
+   ],
+   "aka": [
+    "Sinai",
+    "Saint Catherine",
+    "St Catherine"
+   ]
+  },
+  "mtskheta": {
+   "n": "Mtskheta",
+   "lat": 41.85,
+   "lon": 44.72,
+   "r": 1,
+   "t": [
+    [
+     "Ancient Georgian capital; royal conversion under King Mirian III in the 330s, associated with St Nino.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "med",
+    710.1,
+    301.4
+   ],
+   "ep": [
+    [
+     "xiii-4",
+     2
+    ]
+   ],
+   "aka": []
+  },
+  "mylapore": {
+   "n": "Mylapore (Chennai)",
+   "lat": 13.03,
+   "lon": 80.27,
+   "r": 4,
+   "t": [
+    [
+     "Traditional site of the tomb of the apostle Thomas.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "asia",
+    578.3,
+    498.3
+   ],
+   "aka": [
+    "Chennai",
+    "Madras"
+   ]
+  },
+  "nag-hammadi": {
+   "n": "Nag Hammadi",
+   "lat": 26.05,
+   "lon": 32.24,
+   "r": 3,
+   "t": [
+    [
+     "Where thirteen Coptic codices, including the Gospel of Thomas, were found in 1945.",
+     "iii-4"
+    ]
+   ],
+   "map": [
+    "med",
+    593.8,
+    531.7
+   ],
+   "ep": [
+    [
+     "iii-4",
+     3
+    ],
+    [
+     "p4-k",
+     2
+    ],
+    [
+     "ii-9",
+     1
+    ]
+   ],
+   "im": [
+    "i42416baef"
+   ],
+   "aka": []
+  },
+  "najran": {
+   "n": "Najran",
+   "lat": 17.5,
+   "lon": 44.13,
+   "r": 3,
+   "ep": [
+    [
+     "p4-g",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     520,
+     "A Christian city in Arabia; its martyrs of 523 are remembered across the East.",
+     "p4-g"
+    ]
+   ]
+  },
+  "nazareth": {
+   "n": "Nazareth",
+   "lat": 32.7,
+   "lon": 35.3,
+   "r": 2,
+   "t": [
+    [
+     "Village in Galilee where Jesus grew up. Archaeology shows a small, observant Jewish settlement.",
+     "i-6"
+    ],
+    [
+     "Village in Galilee where Jesus grew up. Archaeology shows a small, observant Jewish settlement.",
+     "i-6"
+    ]
+   ],
+   "map": [
+    "med",
+    624.8,
+    438.1
+   ],
+   "ep": [
+    [
+     "i-6",
+     6
+    ],
+    [
+     "ii-2",
+     6
+    ],
+    [
+     "ii-3",
+     2
+    ],
+    [
+     "i-1",
+     1
+    ],
+    [
+     "i-3",
+     1
+    ],
+    [
+     "i-4",
+     1
+    ],
+    [
+     "ii-1",
+     1
+    ],
+    [
+     "ii-4",
+     1
+    ],
+    [
+     "ii-6",
+     1
+    ],
+    [
+     "ii-7",
+     1
+    ],
+    [
+     "ii-8",
+     1
+    ],
+    [
+     "iii-1",
+     1
+    ],
+    [
+     "iii-3",
+     1
+    ],
+    [
+     "iii-4",
+     1
+    ],
+    [
+     "iii-7",
+     1
+    ],
+    [
+     "iii-8",
+     1
+    ],
+    [
+     "iii-10",
+     1
+    ],
+    [
+     "iv-6",
+     1
+    ],
+    [
+     "iv-11",
+     1
+    ],
+    [
+     "iv-12",
+     1
+    ],
+    [
+     "x-8",
+     1
+    ],
+    [
+     "xi-2",
+     1
+    ],
+    [
+     "xi-5",
+     1
+    ],
+    [
+     "xii-2",
+     1
+    ],
+    [
+     "xiv-5",
+     1
+    ],
+    [
+     "xiv-6",
+     1
+    ],
+    [
+     "xv-1",
+     1
+    ],
+    [
+     "xv-3",
+     1
+    ],
+    [
+     "p3-matrix",
+     1
+    ],
+    [
+     "p4-g",
+     1
+    ],
+    [
+     "p4-h",
+     1
+    ]
+   ],
+   "im": [
+    "iaff1e95df"
+   ]
+  },
+  "nicaea": {
+   "n": "Nicaea",
+   "lat": 40.43,
+   "lon": 29.72,
+   "r": 1,
+   "t": [
+    [
+     "Modern İznik. First ecumenical council (325) and seventh (787). Pope Leo XIV and Patriarch Bartholomew marked the 1700th anniversary here on 28 November 2025.",
+     "vi-1"
+    ]
+   ],
+   "map": [
+    "med",
+    558.7,
+    335.8
+   ],
+   "ep": [
+    [
+     "iv-6",
+     14
+    ],
+    [
+     "vi-1",
+     12
+    ],
+    [
+     "iv-7",
+     11
+    ],
+    [
+     "vi-7",
+     11
+    ],
+    [
+     "vii-2",
+     9
+    ],
+    [
+     "viii-3",
+     7
+    ],
+    [
+     "vi-2",
+     6
+    ],
+    [
+     "iii-7",
+     5
+    ],
+    [
+     "vi-other",
+     5
+    ],
+    [
+     "iii-11",
+     4
+    ],
+    [
+     "iv-8",
+     4
+    ],
+    [
+     "iv-terms",
+     4
+    ],
+    [
+     "v-1",
+     4
+    ],
+    [
+     "v-2",
+     4
+    ],
+    [
+     "vii-5",
+     4
+    ],
+    [
+     "ix-5",
+     4
+    ],
+    [
+     "x-8",
+     4
+    ],
+    [
+     "ii-9",
+     3
+    ],
+    [
+     "iv-1",
+     3
+    ],
+    [
+     "iv-9",
+     3
+    ],
+    [
+     "iv-11",
+     3
+    ],
+    [
+     "vi-3",
+     3
+    ],
+    [
+     "viii-1",
+     3
+    ],
+    [
+     "viii-2",
+     3
+    ],
+    [
+     "ix-3",
+     3
+    ],
+    [
+     "ix-4",
+     3
+    ],
+    [
+     "xv-4",
+     3
+    ],
+    [
+     "p3-matrix",
+     3
+    ],
+    [
+     "p4-e",
+     3
+    ],
+    [
+     "vi-5",
+     1
+    ],
+    [
+     "vii-3",
+     1
+    ]
+   ],
+   "co": [
+    "nic1",
+    "nic2"
+   ],
+   "pe": [
+    "p-eusebius-of-caesarea",
+    "p-constantine-i",
+    "p-athanasius",
+    "p-alexander-of-alexandria",
+    "p-irene",
+    "p-tarasius",
+    "p-bessarion",
+    "p-bartholomew-i",
+    "p-leo-xiv"
+   ],
+   "tl": [
+    [
+     "325",
+     "Council of Nicaea.",
+     "vi-1"
+    ],
+    [
+     "787",
+     "Second Council of Nicaea.",
+     "vi-7"
+    ],
+    [
+     "794",
+     "Council of Frankfurt rejects Nicaea II (as mistranslated).",
+     "viii-3"
+    ],
+    [
+     "2025",
+     "Nicaea 1700: Leo XIV and Bartholomew at İznik (28 November).",
+     "ix-5"
+    ]
+   ],
+   "od": [
+    [
+     5,
+     20,
+     325,
+     "The Council of Nicaea opens (traditional date).",
+     "vi-1"
+    ],
+    [
+     6,
+     19,
+     325,
+     "The Creed of Nicaea is adopted (traditional date).",
+     "iv-6"
+    ],
+    [
+     9,
+     24,
+     787,
+     "The Second Council of Nicaea opens.",
+     "vi-7"
+    ]
+   ],
+   "im": [
+    "i1db3819e1",
+    "idda1271dc",
+    "i318afe211",
+    "i4f6802f2a"
+   ]
+  },
+  "nisibis": {
+   "n": "Nisibis",
+   "lat": 37.07,
+   "lon": 41.22,
+   "r": 1,
+   "t": [
+    [
+     "Modern Nusaybin. Persian frontier city whose School became the intellectual centre of the Church of the East after 489.",
+     "v-1"
+    ],
+    [
+     "School of Nisibis (from 489): theological centre of the Church of the East.",
+     "v-1"
+    ],
+    [
+     "Modern Nusaybin. Persian frontier city whose School became the intellectual centre of the Church of the East after 489.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "med",
+    684.1,
+    371.6
+   ],
+   "ep": [
+    [
+     "v-1",
+     6
+    ]
+   ],
+   "sp": [
+    [
+     325,
+     "Its bishop Jacob attends Nicaea.",
+     "v-1"
+    ]
+   ],
+   "pe": [
+    "p-ephrem-the-syrian"
+   ],
+   "tl": [
+    [
+     "489",
+     "Closure of the School of Edessa; move to Nisibis.",
+     "v-1"
+    ]
+   ],
+   "aka": [
+    "Nusaybin"
+   ]
+  },
+  "ohrid": {
+   "n": "Ohrid",
+   "lat": 41.12,
+   "lon": 20.8,
+   "r": 0,
+   "t": [
+    [
+     "See of Archbishop Leo, whose letter of 1053 attacking Latin use of unleavened bread helped trigger the crisis of 1054.",
+     "ix-1"
+    ]
+   ],
+   "map": [
+    "med",
+    466.9,
+    323.7
+   ],
+   "ep": [
+    [
+     "ix-1",
+     5
+    ],
+    [
+     "viii-4",
+     4
+    ],
+    [
+     "xiii-1",
+     4
+    ],
+    [
+     "ix-2",
+     3
+    ]
+   ],
+   "tl": [
+    [
+     "1053",
+     "Battle of Civitate; Leo of Ohrid's letter.",
+     "ix-1"
+    ]
+   ]
+  },
+  "oxyrhynchus": {
+   "n": "Oxyrhynchus",
+   "lat": 28.53,
+   "lon": 30.66,
+   "r": 3,
+   "t": [
+    [
+     "Rubbish mounds yielded thousands of papyri, including early New Testament and apocryphal fragments.",
+     "ii-9"
+    ]
+   ],
+   "map": [
+    "med",
+    573.1,
+    498.1
+   ],
+   "ep": [
+    [
+     "iii-10",
+     2
+    ]
+   ],
+   "im": [
+    "m81f7cf797"
+   ]
+  },
+  "paris": {
+   "n": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "r": 0,
+   "t": [
+    [
+     "University (theology); Saint-Denis Gothic choir (1144); condemnations of 1277.",
+     "x-3"
+    ]
+   ],
+   "map": [
+    "med",
+    309.1,
+    188.2
+   ],
+   "ep": [
+    [
+     "x-3",
+     7
+    ],
+    [
+     "xii-2",
+     6
+    ],
+    [
+     "xv-6",
+     4
+    ],
+    [
+     "v-1",
+     3
+    ],
+    [
+     "x-4",
+     3
+    ],
+    [
+     "xii-3",
+     3
+    ],
+    [
+     "p4-h",
+     3
+    ],
+    [
+     "x-8",
+     2
+    ]
+   ],
+   "pe": [
+    "p-peter-abelard",
+    "p-peter-lombard",
+    "p-rabban-sauma",
+    "p-bonaventure"
+   ],
+   "tl": [
+    [
+     "1287–88",
+     "Rabban Sauma in Rome and Paris.",
+     "v-1"
+    ]
+   ],
+   "od": [
+    [
+     8,
+     24,
+     1572,
+     "The St Bartholomew’s Day massacre begins in Paris.",
+     "xii-3"
+    ]
+   ],
+   "im": [
+    "icaeea710d",
+    "if7b9ac77f",
+    "iacc20fb58"
+   ]
+  },
+  "philippi": {
+   "n": "Philippi",
+   "lat": 41.01,
+   "lon": 24.29,
+   "r": 0,
+   "t": [
+    [
+     "First church founded by Paul in Europe (Acts 16); Philippians; Polycarp's letter.",
+     "ii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    502.7,
+    327.2
+   ],
+   "ep": [
+    [
+     "ii-5",
+     3
+    ],
+    [
+     "ii-8",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     50,
+     "Lydia baptised: the first church in Europe that Acts describes (Acts 16).",
+     "ii-5"
+    ]
+   ]
+  },
+  "pliska": {
+   "n": "Pliska",
+   "lat": 43.37,
+   "lon": 27.12,
+   "r": 1,
+   "t": [
+    [
+     "Capital of Khan Boris of Bulgaria, baptised c. 864–866; the contest between Rome and Constantinople for his Church shaped the Photian crisis.",
+     "viii-6"
+    ]
+   ],
+   "map": [
+    "med",
+    532.1,
+    295.7
+   ],
+   "ep": [
+    [
+     "xiii-1",
+     2
+    ]
+   ]
+  },
+  "prague": {
+   "n": "Prague",
+   "lat": 50.08,
+   "lon": 14.44,
+   "r": 0,
+   "t": [
+    [
+     "Jan Hus; the Hussite movement; Defenestration of 1618.",
+     "x-7"
+    ]
+   ],
+   "map": [
+    "med",
+    419.7,
+    194.3
+   ],
+   "ep": [
+    [
+     "x-7",
+     4
+    ],
+    [
+     "xii-3",
+     3
+    ]
+   ],
+   "pe": [
+    "p-jan-hus"
+   ]
+  },
+  "puteoli": {
+   "n": "Puteoli",
+   "lat": 40.82,
+   "lon": 14.12,
+   "r": 0,
+   "sp": [
+    [
+     60,
+     "Paul finds believers there on his way to Rome (Acts 28:14).",
+     "ii-6"
+    ]
+   ]
+  },
+  "qadisha-and-bkerke": {
+   "n": "Qadisha and Bkerke",
+   "lat": 34.25,
+   "lon": 35.92,
+   "r": 2,
+   "t": [
+    [
+     "Maronite patriarchate (Bkerke) and the Holy Valley of Qadisha (approximate location for both).",
+     "xiii-5"
+    ],
+    [
+     "Maronite patriarchate (Bkerke) and the Holy Valley of Qadisha (approximate location for both).",
+     "xiii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    622.1,
+    408.4
+   ],
+   "ep": [
+    [
+     "xiii-5",
+     4
+    ]
+   ],
+   "im": [
+    "ie22489eb5",
+    "iff2470bf5"
+   ],
+   "aka": [
+    "Qadisha",
+    "Bkerke"
+   ]
+  },
+  "quanzhou": {
+   "n": "Quanzhou",
+   "lat": 24.87,
+   "lon": 118.68,
+   "r": 4,
+   "t": [
+    [
+     "Port with Christian tombstones of the Yuan period, in Syriac, Turkic and Chinese.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    892.1,
+    315.5
+   ]
+  },
+  "qumran": {
+   "n": "Qumran",
+   "lat": 31.74,
+   "lon": 35.46,
+   "r": 2,
+   "t": [
+    [
+     "Site near the caves where the Dead Sea Scrolls were found (1947–56).",
+     "i-4"
+    ],
+    [
+     "Site near the caves where the Dead Sea Scrolls were found (1947–56).",
+     "i-4"
+    ]
+   ],
+   "map": [
+    "med",
+    627.6,
+    451
+   ],
+   "ep": [
+    [
+     "i-4",
+     6
+    ],
+    [
+     "p4-k",
+     3
+    ]
+   ],
+   "im": [
+    "m85d173641",
+    "mb1da00b1d",
+    "ic1c578aeb"
+   ]
+  },
+  "ravenna": {
+   "n": "Ravenna",
+   "lat": 44.42,
+   "lon": 12.2,
+   "r": 0,
+   "t": [
+    [
+     "Western imperial capital from 402; seat of the Byzantine exarchate of Italy until 751.",
+     "viii-1"
+    ]
+   ],
+   "map": [
+    "med",
+    386.7,
+    268.3
+   ],
+   "ep": [
+    [
+     "viii-1",
+     8
+    ],
+    [
+     "ix-5",
+     7
+    ],
+    [
+     "vii-6",
+     5
+    ],
+    [
+     "viii-2",
+     3
+    ],
+    [
+     "ix-6",
+     3
+    ],
+    [
+     "p3-matrix",
+     3
+    ],
+    [
+     "vi-5",
+     1
+    ],
+    [
+     "vii-5",
+     1
+    ]
+   ],
+   "tl": [
+    [
+     "2007",
+     "Ravenna document on primacy and conciliarity.",
+     "vii-6"
+    ]
+   ],
+   "im": [
+    "i3d99ab295",
+    "i93e1c6ab7",
+    "i5114db7cc"
+   ]
+  },
+  "rev-ardashir": {
+   "n": "Rev-Ardashir (Fars)",
+   "lat": 28.9,
+   "lon": 50.82,
+   "r": 2,
+   "t": [
+    [
+     "Metropolitan see of Fars, linked with the Church in India.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    331,
+    327.3
+   ],
+   "aka": [
+    "Rewardashir"
+   ]
+  },
+  "rome": {
+   "n": "Rome",
+   "lat": 41.9,
+   "lon": 12.5,
+   "r": 0,
+   "t": [
+    [
+     "Apostolic see associated by early tradition with Peter and Paul. First in honour in every first-millennium ranking; seat of the Lateran synods (649) and later Western councils.",
+     "vii-1"
+    ],
+    [
+     "Vatican I (1869–70); Vatican II (1962–65).",
+     "xv-5"
+    ]
+   ],
+   "map": [
+    "med",
+    384,
+    302.9
+   ],
+   "ep": [
+    [
+     "vii-1",
+     31
+    ],
+    [
+     "vii-6",
+     22
+    ],
+    [
+     "xiv-7",
+     22
+    ],
+    [
+     "xv-5",
+     16
+    ],
+    [
+     "vii-2",
+     15
+    ],
+    [
+     "vii-3",
+     14
+    ],
+    [
+     "vii-5",
+     14
+    ],
+    [
+     "ix-6",
+     14
+    ],
+    [
+     "iii-1",
+     13
+    ],
+    [
+     "ii-6",
+     10
+    ],
+    [
+     "iii-7",
+     10
+    ],
+    [
+     "vi-6",
+     10
+    ],
+    [
+     "vii-4",
+     10
+    ],
+    [
+     "p4-h",
+     10
+    ],
+    [
+     "i-5",
+     9
+    ],
+    [
+     "vi-2",
+     9
+    ],
+    [
+     "vi-other",
+     9
+    ],
+    [
+     "viii-6",
+     9
+    ],
+    [
+     "xv-1",
+     9
+    ],
+    [
+     "p3-profiles",
+     9
+    ],
+    [
+     "vi-4",
+     8
+    ],
+    [
+     "viii-1",
+     8
+    ],
+    [
+     "xiii-6",
+     8
+    ],
+    [
+     "p4-e",
+     8
+    ],
+    [
+     "iii-4",
+     7
+    ],
+    [
+     "iii-11",
+     7
+    ],
+    [
+     "iv-2",
+     7
+    ],
+    [
+     "iv-9",
+     7
+    ],
+    [
+     "viii-2",
+     7
+    ],
+    [
+     "x-6",
+     7
+    ],
+    [
+     "xiii-5",
+     7
+    ],
+    [
+     "i-6",
+     6
+    ],
+    [
+     "ii-7",
+     6
+    ],
+    [
+     "ii-9",
+     6
+    ],
+    [
+     "iii-2",
+     6
+    ],
+    [
+     "iii-8",
+     6
+    ],
+    [
+     "v-1",
+     6
+    ],
+    [
+     "v-5",
+     6
+    ],
+    [
+     "vi-1",
+     6
+    ],
+    [
+     "vi-5",
+     6
+    ],
+    [
+     "xi-5",
+     6
+    ],
+    [
+     "p4-j",
+     6
+    ],
+    [
+     "ii-5",
+     5
+    ],
+    [
+     "iv-4",
+     5
+    ],
+    [
+     "viii-3",
+     5
+    ],
+    [
+     "viii-4",
+     5
+    ],
+    [
+     "viii-5",
+     5
+    ],
+    [
+     "ix-1",
+     5
+    ],
+    [
+     "ix-3",
+     5
+    ],
+    [
+     "ix-5",
+     5
+    ],
+    [
+     "xii-2",
+     5
+    ],
+    [
+     "xiii-1",
+     5
+    ],
+    [
+     "xiv-2",
+     5
+    ],
+    [
+     "i-3",
+     4
+    ],
+    [
+     "i-4",
+     4
+    ],
+    [
+     "iii-5",
+     4
+    ],
+    [
+     "iv-11",
+     4
+    ],
+    [
+     "vi-7",
+     4
+    ],
+    [
+     "x-1",
+     4
+    ],
+    [
+     "xii-4",
+     4
+    ],
+    [
+     "xiii-2",
+     4
+    ],
+    [
+     "xiii-7",
+     4
+    ],
+    [
+     "xv-4",
+     4
+    ],
+    [
+     "p3-matrix",
+     4
+    ],
+    [
+     "ii-1",
+     3
+    ],
+    [
+     "iii-3",
+     3
+    ],
+    [
+     "iii-10",
+     3
+    ],
+    [
+     "iv-6",
+     3
+    ],
+    [
+     "iv-7",
+     3
+    ],
+    [
+     "iv-8",
+     3
+    ],
+    [
+     "v-2",
+     3
+    ],
+    [
+     "viii-7",
+     3
+    ],
+    [
+     "ix-2",
+     3
+    ],
+    [
+     "ix-4",
+     3
+    ],
+    [
+     "ix-7",
+     3
+    ],
+    [
+     "xi-1",
+     3
+    ],
+    [
+     "xiii-4",
+     3
+    ],
+    [
+     "xv-2",
+     3
+    ],
+    [
+     "p4-g",
+     3
+    ],
+    [
+     "p4-i",
+     3
+    ],
+    [
+     "p4-k",
+     3
+    ],
+    [
+     "ii-8",
+     1
+    ],
+    [
+     "xii-1",
+     1
+    ],
+    [
+     "xv-6",
+     1
+    ]
+   ],
+   "sp": [
+    [
+     49,
+     "Claudius expels Jews from Rome over “Chrestus” (Suetonius); Paul writes to the Roman church c. 57.",
+     "vii-1"
+    ]
+   ],
+   "co": [
+    "lat4",
+    "vat1",
+    "vat2"
+   ],
+   "pe": [
+    "p-nero",
+    "p-peter-simon-cephas",
+    "p-clement-of-rome",
+    "p-valentinus",
+    "p-praxeas",
+    "p-sabellius",
+    "p-callistus-i",
+    "p-damasus-i",
+    "p-celestine-i",
+    "p-leo-i-the-great",
+    "p-gelasius-i",
+    "p-hormisdas",
+    "p-vigilius",
+    "p-gregory-i-the-great",
+    "p-honorius-i",
+    "p-martin-i",
+    "p-agatho",
+    "p-leo-iii",
+    "p-boris-i-of-bulgaria",
+    "p-nicholas-i",
+    "p-leo-ix",
+    "p-gregory-vii",
+    "p-innocent-iii",
+    "p-rabban-sauma",
+    "p-michael-viii-palaiologos",
+    "p-boniface-viii",
+    "p-catherine-of-siena",
+    "p-philip-neri",
+    "p-pius-ix",
+    "p-pius-xii",
+    "p-john-xxiii",
+    "p-paul-vi",
+    "p-john-paul-ii",
+    "p-francis",
+    "p-leo-xiv"
+   ],
+   "tl": [
+    [
+     "64",
+     "Fire of Rome; Nero's persecution.",
+     "ii-6"
+    ],
+    [
+     "c. 144",
+     "Marcion breaks with the Roman church.",
+     "iii-4"
+    ],
+    [
+     "c. 190",
+     "Easter controversy; Victor of Rome and the Asian churches.",
+     "vii-1"
+    ],
+    [
+     "484–519",
+     "Acacian schism between Rome and Constantinople.",
+     "v-2"
+    ],
+    [
+     "1014",
+     "Filioque sung at Rome (coronation of Henry II).",
+     "viii-5"
+    ],
+    [
+     "1287–88",
+     "Rabban Sauma in Rome and Paris.",
+     "v-1"
+    ],
+    [
+     "1552–53",
+     "Sulaqa's union with Rome; origins of the Chaldean Church.",
+     "v-1"
+    ],
+    [
+     "1870",
+     "Vatican I: Pastor aeternus; fall of Rome.",
+     "xiv-7"
+    ],
+    [
+     "1962–1965",
+     "Second Vatican Council.",
+     "xv-5"
+    ]
+   ],
+   "od": [
+    [
+     1,
+     25,
+     1959,
+     "Pope John XXIII announces his plan for an ecumenical council (Vatican II).",
+     "xv-5"
+    ],
+    [
+     2,
+     14,
+     869,
+     "Death in Rome of Constantine-Cyril, apostle of the Slavs.",
+     "xiii-1"
+    ],
+    [
+     7,
+     18,
+     64,
+     "The Great Fire of Rome begins; Nero blames the Christians.",
+     "ii-6"
+    ],
+    [
+     7,
+     18,
+     1870,
+     "Vatican I defines papal infallibility (Pastor aeternus).",
+     "xiv-7"
+    ],
+    [
+     8,
+     24,
+     410,
+     "The Visigoths sack Rome; Augustine begins to think about The City of God.",
+     "viii-1"
+    ],
+    [
+     9,
+     3,
+     590,
+     "Gregory the Great is consecrated bishop of Rome.",
+     "vii-4"
+    ],
+    [
+     10,
+     11,
+     1962,
+     "The Second Vatican Council opens.",
+     "xv-5"
+    ],
+    [
+     11,
+     21,
+     1964,
+     "Vatican II promulgates Lumen gentium and the Decree on Ecumenism.",
+     "xv-4"
+    ],
+    [
+     12,
+     7,
+     1965,
+     "Rome and Constantinople lift the excommunications of 1054.",
+     "ix-5"
+    ],
+    [
+     12,
+     8,
+     1965,
+     "The Second Vatican Council closes.",
+     "xv-5"
+    ]
+   ],
+   "im": [
+    "if55b3a84e",
+    "i6a3817a27",
+    "i7bb4fcc28",
+    "ic0f62125e",
+    "ib9160e494",
+    "i260121fc2",
+    "ie90c9f4de",
+    "id5ddc1b83",
+    "ide4eac744",
+    "i3df89e3a5",
+    "ia385be4cd",
+    "i1cb6a64c4"
+   ],
+   "aka": [
+    "Roman church",
+    "church of Rome",
+    "Church of Rome",
+    "Vatican"
+   ]
+  },
+  "samarkand": {
+   "n": "Samarkand",
+   "lat": 39.65,
+   "lon": 66.96,
+   "r": 4,
+   "t": [
+    [
+     "Sogdian centre with a Christian community attested from late antiquity; a metropolitan see by the medieval period (date of elevation debated).",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    469.2,
+    245
+   ]
+  },
+  "scetis": {
+   "n": "Scetis (Wadi al-Natrun)",
+   "lat": 30.38,
+   "lon": 30.35,
+   "r": 3,
+   "t": [
+    [
+     "One of the great centres of early Egyptian desert monasticism; Coptic monasteries are still active there.",
+     "iv-10"
+    ]
+   ],
+   "map": [
+    "med",
+    568.7,
+    472.7
+   ],
+   "ep": [
+    [
+     "iv-10",
+     3
+    ]
+   ],
+   "aka": [
+    "Wadi al-Natrun",
+    "Wadi Natrun"
+   ]
+  },
+  "seleucia-ctesiphon": {
+   "n": "Seleucia-Ctesiphon",
+   "lat": 33.09,
+   "lon": 44.58,
+   "r": 2,
+   "t": [
+    [
+     "Sasanian capital; seat of the Catholicos of the East and site of the synods of 410, 424 (at nearby Markabta) and 486.",
+     "v-1"
+    ],
+    [
+     "Seat of the Catholicos; synods of 410, 424, 486.",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "med",
+    729.7,
+    419.3
+   ],
+   "ep": [
+    [
+     "v-1",
+     5
+    ],
+    [
+     "iv-7",
+     4
+    ]
+   ],
+   "tl": [
+    [
+     "359–360",
+     "Ariminum, Seleucia, Constantinople: Homoian creed imposed.",
+     "iv-7"
+    ],
+    [
+     "410",
+     "Synod of Isaac at Seleucia-Ctesiphon organises the Church of the East.",
+     "v-1"
+    ]
+   ],
+   "aka": [
+    "Seleucia",
+    "Ctesiphon"
+   ]
+  },
+  "serdica": {
+   "n": "Serdica",
+   "lat": 42.7,
+   "lon": 23.32,
+   "r": 0,
+   "t": [
+    [
+     "Modern Sofia. Council of c. 343 that split into rival Western and Eastern assemblies; its canons 3–5 on appeals to the bishop of Rome became central to later debates.",
+     "vi-other"
+    ]
+   ],
+   "map": [
+    "med",
+    493.8,
+    303.7
+   ],
+   "ep": [
+    [
+     "vii-2",
+     9
+    ],
+    [
+     "vi-other",
+     8
+    ],
+    [
+     "iv-7",
+     4
+    ],
+    [
+     "vii-6",
+     3
+    ],
+    [
+     "vii-3",
+     1
+    ]
+   ],
+   "co": [
+    "serdica"
+   ],
+   "pe": [
+    "p-ossius-hosius-of-c-rdoba"
+   ],
+   "tl": [
+    [
+     "c. 343",
+     "Council of Serdica splits East and West.",
+     "vi-other"
+    ]
+   ],
+   "im": [
+    "i6089fde12"
+   ]
+  },
+  "sinope": {
+   "n": "Sinope",
+   "lat": 42.03,
+   "lon": 35.15,
+   "r": 1,
+   "t": [
+    [
+     "Home of Marcion.",
+     "iii-4"
+    ]
+   ],
+   "map": [
+    "med",
+    613.4,
+    311.3
+   ],
+   "ep": [
+    [
+     "iii-4",
+     4
+    ],
+    [
+     "ii-9",
+     1
+    ]
+   ],
+   "pe": [
+    "p-marcion"
+   ],
+   "im": [
+    "i7d83f1712"
+   ]
+  },
+  "smyrna": {
+   "n": "Smyrna",
+   "lat": 38.42,
+   "lon": 27.14,
+   "r": 1,
+   "t": [
+    [
+     "See of Polycarp, martyred c. 155–167; recipient of a letter of Ignatius.",
+     "iii-2"
+    ]
+   ],
+   "map": [
+    "med",
+    531.7,
+    363.3
+   ],
+   "ep": [
+    [
+     "iii-1",
+     4
+    ],
+    [
+     "iii-2",
+     4
+    ],
+    [
+     "iii-5",
+     4
+    ],
+    [
+     "iii-7",
+     4
+    ]
+   ],
+   "sp": [
+    [
+     110,
+     "Ignatius writes to its church; Polycarp is its bishop.",
+     "iii-1"
+    ]
+   ],
+   "pe": [
+    "p-polycarp-of-smyrna"
+   ],
+   "od": [
+    [
+     2,
+     23,
+     155,
+     "Martyrdom of Polycarp of Smyrna (traditional date; the year may be 156).",
+     "iii-2"
+    ]
+   ],
+   "aka": [
+    "Izmir"
+   ]
+  },
+  "socotra": {
+   "n": "Socotra",
+   "lat": 12.5,
+   "lon": 53.9,
+   "r": 2,
+   "t": [
+    [
+     "Island bishopric of the Church of the East, mentioned by Cosmas Indicopleustes (6th c.).",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    327,
+    486
+   ]
+  },
+  "tabennese": {
+   "n": "Tabennese",
+   "lat": 26.13,
+   "lon": 32.45,
+   "r": 3,
+   "t": [
+    [
+     "Approximate area of Pachomius' first communal (coenobitic) monasteries in Upper Egypt, from the 320s.",
+     "iv-10"
+    ]
+   ],
+   "map": [
+    "med",
+    596.3,
+    530.4
+   ],
+   "aka": [
+    "Tabennisi"
+   ]
+  },
+  "tarsus": {
+   "n": "Tarsus",
+   "lat": 36.92,
+   "lon": 34.89,
+   "r": 1,
+   "t": [
+    [
+     "Paul's home city in Cilicia.",
+     "ii-5"
+    ],
+    [
+     "Paul's home city in Cilicia.",
+     "ii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    615.8,
+    381
+   ],
+   "ep": [
+    [
+     "ii-4",
+     4
+    ],
+    [
+     "iv-11",
+     3
+    ],
+    [
+     "i-5",
+     1
+    ],
+    [
+     "ii-1",
+     1
+    ],
+    [
+     "ii-2",
+     1
+    ],
+    [
+     "ii-3",
+     1
+    ],
+    [
+     "ii-5",
+     1
+    ],
+    [
+     "ii-6",
+     1
+    ],
+    [
+     "ii-8",
+     1
+    ],
+    [
+     "ii-9",
+     1
+    ],
+    [
+     "iii-1",
+     1
+    ],
+    [
+     "iii-4",
+     1
+    ],
+    [
+     "iii-7",
+     1
+    ],
+    [
+     "iii-9",
+     1
+    ],
+    [
+     "vi-2",
+     1
+    ],
+    [
+     "vi-6",
+     1
+    ],
+    [
+     "vii-1",
+     1
+    ],
+    [
+     "xii-2",
+     1
+    ],
+    [
+     "xiv-4",
+     1
+    ],
+    [
+     "xv-6",
+     1
+    ],
+    [
+     "p4-h",
+     1
+    ]
+   ]
+  },
+  "thessalonica": {
+   "n": "Thessalonica",
+   "lat": 40.64,
+   "lon": 22.94,
+   "r": 0,
+   "t": [
+    [
+     "Where Theodosius I issued the law Cunctos populos (380). Seat of a papal vicariate over Eastern Illyricum.",
+     "iv-9"
+    ]
+   ],
+   "map": [
+    "med",
+    488.5,
+    331.6
+   ],
+   "ep": [
+    [
+     "iv-9",
+     4
+    ],
+    [
+     "vii-4",
+     4
+    ],
+    [
+     "viii-6",
+     4
+    ],
+    [
+     "xiii-1",
+     4
+    ],
+    [
+     "ii-5",
+     3
+    ]
+   ],
+   "sp": [
+    [
+     50,
+     "Paul’s earliest surviving letter, 1 Thessalonians, c. 50.",
+     "ii-5"
+    ]
+   ],
+   "pe": [
+    "p-gregory-palamas"
+   ],
+   "aka": [
+    "Thessaloniki",
+    "Salonica"
+   ]
+  },
+  "toledo": {
+   "n": "Toledo",
+   "lat": 39.86,
+   "lon": -4.03,
+   "r": 0,
+   "t": [
+    [
+     "Third Council of Toledo (589), where Visigothic king Reccared renounced Homoian ('Arian') Christianity; the earliest commonly cited conciliar use of the Filioque.",
+     "viii-5"
+    ]
+   ],
+   "map": [
+    "med",
+    212.1,
+    287
+   ],
+   "ep": [
+    [
+     "viii-5",
+     3
+    ],
+    [
+     "vi-other",
+     1
+    ]
+   ],
+   "co": [
+    "tol589"
+   ],
+   "tl": [
+    [
+     "589",
+     "Third Council of Toledo; Filioque in Spain.",
+     "viii-5"
+    ]
+   ]
+  },
+  "trent": {
+   "n": "Trent",
+   "lat": 46.07,
+   "lon": 11.12,
+   "r": 0,
+   "t": [
+    [
+     "Council of Trent (1545–1563).",
+     "xii-1"
+    ]
+   ],
+   "map": [
+    "med",
+    380.4,
+    244.2
+   ],
+   "ep": [
+    [
+     "xii-1",
+     15
+    ],
+    [
+     "xi-6",
+     13
+    ],
+    [
+     "xii-5",
+     13
+    ],
+    [
+     "ix-6",
+     6
+    ],
+    [
+     "ii-9",
+     4
+    ],
+    [
+     "p3-matrix",
+     4
+    ],
+    [
+     "p4-e",
+     4
+    ],
+    [
+     "xii-3",
+     3
+    ],
+    [
+     "xii-2",
+     1
+    ]
+   ],
+   "co": [
+    "trent"
+   ],
+   "pe": [
+    "p-paul-iii",
+    "p-pius-v",
+    "p-charles-borromeo"
+   ],
+   "tl": [
+    [
+     "1545–1563",
+     "Council of Trent.",
+     "xii-1"
+    ]
+   ],
+   "od": [
+    [
+     12,
+     4,
+     1563,
+     "The Council of Trent closes.",
+     "xii-1"
+    ],
+    [
+     12,
+     13,
+     1545,
+     "The Council of Trent opens.",
+     "xii-1"
+    ]
+   ],
+   "im": [
+    "i7eaec11b0"
+   ]
+  },
+  "trier": {
+   "n": "Trier",
+   "lat": 49.75,
+   "lon": 6.64,
+   "r": 0,
+   "t": [
+    [
+     "Imperial residence; place of Athanasius' first exile (335–337).",
+     "iv-7"
+    ]
+   ],
+   "map": [
+    "med",
+    349.9,
+    185.8
+   ],
+   "ep": [
+    [
+     "iv-7",
+     3
+    ]
+   ],
+   "im": [
+    "ia53119c65"
+   ]
+  },
+  "turfan": {
+   "n": "Turfan (Bulayïq)",
+   "lat": 42.95,
+   "lon": 89.18,
+   "r": 4,
+   "t": [
+    [
+     "Monastic site that yielded Syriac, Sogdian and Old Uyghur Christian manuscripts (9th–14th centuries).",
+     "v-1"
+    ]
+   ],
+   "map": [
+    "asia",
+    627.7,
+    209.3
+   ],
+   "aka": [
+    "Bulayïq"
+   ]
+  },
+  "vagharshapat": {
+   "n": "Vagharshapat (Etchmiadzin)",
+   "lat": 40.16,
+   "lon": 44.29,
+   "r": 1,
+   "t": [
+    [
+     "Traditional seat of the Armenian Catholicos; Armenia's adoption of Christianity is traditionally dated c. 301, with scholarly estimates ranging to c. 314.",
+     "v-2"
+    ]
+   ],
+   "map": [
+    "med",
+    709.8,
+    324.9
+   ],
+   "ep": [
+    [
+     "xiii-4",
+     5
+    ],
+    [
+     "v-2",
+     3
+    ],
+    [
+     "ii-6",
+     2
+    ],
+    [
+     "iii-10",
+     2
+    ],
+    [
+     "vi-1",
+     2
+    ],
+    [
+     "vi-4",
+     2
+    ],
+    [
+     "vii-5",
+     2
+    ],
+    [
+     "v-4",
+     1
+    ]
+   ],
+   "im": [
+    "i34db5b890"
+   ],
+   "aka": [
+    "Etchmiadzin",
+    "Echmiadzin"
+   ]
+  },
+  "venice": {
+   "n": "Venice",
+   "lat": 45.44,
+   "lon": 12.33,
+   "r": 0,
+   "t": [
+    [
+     "Maritime power whose contract with the crusaders and debts diverted the Fourth Crusade to Zara and Constantinople (1202–04).",
+     "ix-3"
+    ]
+   ],
+   "map": [
+    "med",
+    390.3,
+    254.7
+   ],
+   "ep": [
+    [
+     "ix-3",
+     5
+    ],
+    [
+     "x-8",
+     5
+    ],
+    [
+     "p4-h",
+     4
+    ],
+    [
+     "xiii-3",
+     3
+    ]
+   ],
+   "im": [
+    "i6714f3472"
+   ]
+  },
+  "wittenberg": {
+   "n": "Wittenberg",
+   "lat": 51.87,
+   "lon": 12.65,
+   "r": 0,
+   "t": [
+    [
+     "Luther's university town; the Ninety-Five Theses (1517).",
+     "xi-2"
+    ]
+   ],
+   "map": [
+    "med",
+    407.9,
+    167
+   ],
+   "ep": [
+    [
+     "xi-2",
+     6
+    ],
+    [
+     "xi-1",
+     3
+    ],
+    [
+     "p3-profiles",
+     3
+    ]
+   ],
+   "im": [
+    "ifb0888425"
+   ]
+  },
+  "worms": {
+   "n": "Worms",
+   "lat": 49.63,
+   "lon": 8.36,
+   "r": 0,
+   "t": [
+    [
+     "Diet of 1521; Concordat of 1122.",
+     "xi-2"
+    ]
+   ],
+   "map": [
+    "med",
+    364.7,
+    190.8
+   ],
+   "ep": [
+    [
+     "x-1",
+     5
+    ],
+    [
+     "xi-2",
+     4
+    ],
+    [
+     "x-4",
+     3
+    ]
+   ],
+   "pe": [
+    "p-charles-v"
+   ],
+   "tl": [
+    [
+     "1122",
+     "Concordat of Worms.",
+     "x-1"
+    ],
+    [
+     "1521",
+     "Luther excommunicated; Diet of Worms.",
+     "xi-2"
+    ]
+   ],
+   "od": [
+    [
+     4,
+     18,
+     1521,
+     "Luther refuses to recant before the Diet of Worms.",
+     "xi-2"
+    ]
+   ]
+  },
+  "zurich": {
+   "n": "Zurich",
+   "lat": 47.37,
+   "lon": 8.54,
+   "r": 0,
+   "t": [
+    [
+     "Zwingli's reformation; first Anabaptist baptisms (1525).",
+     "xi-3"
+    ]
+   ],
+   "map": [
+    "med",
+    359.9,
+    221.9
+   ],
+   "ep": [
+    [
+     "xi-3",
+     7
+    ],
+    [
+     "xi-4",
+     6
+    ],
+    [
+     "p3-profiles",
+     3
+    ]
+   ],
+   "pe": [
+    "p-huldrych-zwingli",
+    "p-conrad-grebel",
+    "p-heinrich-bullinger"
+   ],
+   "tl": [
+    [
+     "1525",
+     "First Anabaptist baptisms (Zurich).",
+     "xi-4"
+    ]
+   ],
+   "od": [
+    [
+     1,
+     21,
+     1525,
+     "First adult (believer’s) baptisms in Zurich: the birth of the Anabaptist movement.",
+     "xi-4"
+    ]
+   ]
+  }
+ }
+}
