@@ -286,6 +286,10 @@ never a background fill larger than a button.
 | Component | Rules |
 |---|---|
 | **Navigation model** (Edition 21) | Five sections, everywhere the same: **Home · Series · Bible · Studies · Library**. Wide screens show them as a text menu in the top bar; phones and touch tablets show them in the bottom bar. Search stays in the top bar. **Settings** is its own gear button (it is never reached through the Aa reading panel, which holds only reading options). Every section is a real page with its own URL, never a drawer. |
+| **Menu panels** (wide screens, `js/home-nav.js`) | Series, Bible and Library open a full-width panel under the top bar on hover (140 ms delay) or with ↓ on the focused item; Esc closes and returns focus. Opaque `--paper`, hairline bottom rule, one soft shadow. Left: eyebrow, title, one sentence and the main actions as a ruled list; right: every season (rubricated numerals) or every Library group. The menu item itself still opens its page. One rubric underline slides between menu items (to the item under the pointer, back to the current one). |
+| **Search shortcut** | `/` and Ctrl K / ⌘ K focus the search; the field shows the key as a quiet `kbd` hint on wide screens with a mouse. |
+| **Back button** (phones and tablets) | On any page below a section (an episode, a season, a reference page, a study), a 44 px back chevron replaces the mark in the top bar. It goes back in the app's own history, or to the parent (the season of an episode, Series, Library, Studies). |
+| **Section index** (Library) | A sticky row of the page's groups under the top bar, underline style for the current group, following the scroll; scrolls sideways on phones. |
 | **Top bar** | Opaque `--paper`, hairline bottom rule once scrolled. Order: brand · menu · search · Aa · Settings. Brand: mark + "History of the Christian Church" + subtitle "A story in fifteen seasons" (subtitle, then title, drop out as the window narrows). Menu items: UI 15 px, muted; current = ink + 2 px rubric underline. Icon buttons 40 px. No bookmark, theme or "All" buttons in the bar: those live in the page, the Aa panel and the Series page. |
 | **Sidebar** | Only while reading the Series (seasons and episodes); every other section uses the full width. On phones the same tree opens as a drawer from Series → All chapters, or by tapping Series again. Paper background, hairline right rule. Roman numerals rubricated in display face, tabular. Current item: ink text, 2 px rubric bar at the left, no fill pill. Tabs: underline style (text + 2 px rubric underline), not filled pills. |
 | **Tab bar** | Opaque panel, hairline top rule. Items 48 px+ tall. Active: ink label + accent icon + 2 px accent bar at the top edge. No tinted pill. Tapping the current tab scrolls to the top. |
@@ -306,8 +310,13 @@ never a background fill larger than a button.
 
 ## 5. Page guidance
 
-- **Home:** the billboard is the one cinematic moment. Below it, a calm, ruled list layout: verse and
-  quote cards are flat panels with display-face quotations; the "continue" row uses tiles with no lift.
+- **Home:** the billboard is the one cinematic moment. On wide screens its season markers become a numbered index of the
+  seasons on the right (numeral, title, the current one with its dates and a filling rubric line). Below it the page is an
+  editorial grid, 1240 px wide at most, on 12 columns: the greeting in display size, the shortcuts as one even row, the verse
+  (7 columns) beside the quote (5), the church year (7) beside this week and "Something to try" (5), the prayer with its
+  title and actions on the left and the text on the right of a hairline; shelves open with a hairline and a display-face
+  heading. Panels fade in once as they scroll into view (not with reduced motion). Verse and quote cards are flat panels with
+  display-face quotations; the "continue" row uses tiles with no lift.
 - **Season and episode:** keep heroes; let the image do the work. Body column 66ch. Footnotes and
   glossary terms use the dotted underline in `--muted`. The year trail shows only once the hero has
   scrolled away.

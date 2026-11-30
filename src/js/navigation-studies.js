@@ -173,6 +173,7 @@ var LIB = [
   ["Pictures", ["ref-gallery", "ref-images"]],
   ["Bible companions", ["bible-dcnt", "bible-maps", "bible-canon", "bible-arcs"]]
 ];
+window.HCCNav = {lib: LIB, sectionOf: sectionOf, title: titleOf, lede: lede, roman: roman};
 function renderLibrary(){
   var el = art("library"); if(!el) return;
   var used = {}, m = marks().filter(art);

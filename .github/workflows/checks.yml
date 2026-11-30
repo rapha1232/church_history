@@ -1,6 +1,7 @@
 name: Checks
 
-# Runs on every pull request and every push to main:
+# Runs on every pull request (and by hand). Not on pushes to main: a pull request only merges once these pass, so
+# the merge itself only runs the web app (pages.yml) and the release build (release-on-merge.yml -> release.yml).
 #  - build: the page builds from src/ (scripts/build_site.py), deterministically; generated data is up to date
 #  - smoke: the app loads in Chromium with no JavaScript errors and its core features work
 #  - a11y: axe-core finds no serious or critical WCAG 2.1 AA problem on the main pages, in every theme
@@ -8,8 +9,6 @@ name: Checks
 #  - lazy: lazy pages (js/pages-lazy.js) leave every page exactly as it is without them
 on:
   pull_request:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
