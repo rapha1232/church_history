@@ -1,6 +1,6 @@
 # 17 · Research sources
 
-[← 16 Implementation tasks](16-implementation-tasks.md) · [Contents](README.md)
+[← 16 Implementation tasks](16-implementation-tasks.md) · [Contents](README.md) · Next: [18 Decisions →](18-decisions.md)
 
 All web sources were consulted in December 2026 through live searches. **Type**: V = vendor/primary page or official store listing;
 R = press, review site, forum, third-party aggregator; L = licence or data documentation. Where sources disagreed, the documents say so.

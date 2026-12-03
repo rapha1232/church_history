@@ -32,6 +32,7 @@ the market, and where the product could go. It was produced **before** any chang
 15. [Development roadmap](15-development-roadmap.md): P0–P4 with effort, impact and acceptance criteria.
 16. [Implementation tasks](16-implementation-tasks.md): a granular backlog another agent can pick up.
 17. [Research sources](17-research-sources.md): every external source cited, with what it was used for.
+18. [Decisions](18-decisions.md): the owner's answers, which override the plan where they differ.
 
 Supporting material:
 
