@@ -59,7 +59,8 @@ function verses(list, b, hl){
   });
   return out + (open ? "</p>" : "");
 }
-function ltag(ed){ var e = ED[ed]; return e && e.rtl ? ' dir="rtl" lang="'+(e.lang||"ar")+'"' : ""; }
+var ELANG = {lxxg: "grc", vul: "la", arb: "ar"};   /* screen readers and hyphenation need the language of the text */
+function ltag(ed){ var e = ED[ed]; if(!e) return ""; if(e.rtl) return ' dir="rtl" lang="'+(e.lang||"ar")+'"'; var l = e.lang || ELANG[ed]; return l && l !== "en" ? ' lang="'+l+'"' : ""; }
 function bname(ed, b){ var i = ED[ed].idx[b]; return i == null ? b : ED[ed].books[i][2]; }
 function shortName(ed, b){ return bname(ed, b).replace(/\s*\(.*\)$/, ""); }
 
@@ -125,8 +126,33 @@ function pickClose(){ if(PICK[mode] != null) mode = pickPrev || "read"; pickHide
 window.HCCBiblePickOpen = function(){ return !pkr.hidden; }; window.HCCBiblePickClose = pickClose;
 window.HCCVerseBarOpen = function(){ return !act.hidden; }; window.HCCVerseBarClose = function(){ hideAct(); };
 function save(){ put("hcc.bible", st); }
+/* the Bible page is #bible, or #bible~ed~BOOK~chapter: the address always carries the passage being read (audit BUG-04) */
+/* Settings → Your tradition changes the edition and lectionary (js/look.js wrote them to storage) */
+addEventListener("hcc:trad", function(){ var b = get("hcc.bible", {}); if(b.ed && ED[b.ed]) st.ed = b.ed; if(b.lt) st.lt = b.lt; save(); rendered = false; });
+function onBible(){ return /^#bible(~|$)/.test(location.hash); }
+function syncUrl(){
+  if(!onBible() || mode !== "read") return;
+  var h = "#bible~" + st.ed + "~" + st.b + "~" + st.c;
+  if(location.hash !== h) try{ history.replaceState(history.state, "", h); }catch(e){}
+}
+/* clamp the chapter to the edition before anything shows it; say so when a link asked for one that is not there */
+function clampChapter(asked){
+  var e = ED[st.ed]; if(!e) return;
+  if(e.idx[st.b] == null){ st.b = e.books[0][0]; st.c = 1; return; }
+  var bk = e.books[e.idx[st.b]], max = bk[3];
+  if(st.c < 1) st.c = 1;
+  if(st.c > max){
+    st.c = max;
+    if(asked && window.HCCToast){
+      var alt = M.eds.filter(function(x){ var i = x.idx[st.b]; return i != null && x.books[i][3] >= asked; })[0];
+      HCCToast(e.short + " has " + max + " chapter" + (max === 1 ? "" : "s") + " of " + bk[2] + (alt ? "; chapter " + asked + " is in " + alt.short + "." : ". Showing the last one."),
+        alt ? {action: "Open in " + alt.short, run: function(){ go(alt.id, st.b, asked, 1); }} : null);
+    }
+  }
+}
 function render(opts){
   opts = opts || {};
+  if(!XMODE[mode] && PICK[mode] == null) clampChapter(0);
   setBar();
   if(mode === "eds"){ pickShow(edPicker()); return; }
   if(mode === "books"){ pickShow(grid()); return; }
@@ -135,7 +161,7 @@ function render(opts){
   if(XMODE[mode]){ toolsMark(); return XMODE[mode](); }
   var e = ED[st.ed]; if(e.idx[st.b] == null){ st.b = e.books[0][0]; st.c = 1; }
   var bk = e.books[e.idx[st.b]]; if(st.c > bk[3]) st.c = bk[3]; if(st.c < 1) st.c = 1;
-  save();
+  save(); syncUrl();
   var myB = st.b, myC = st.c, myEd = st.ed, cmp = st.cmp && ED[st.cmp] ? st.cmp : "", hl = opts.v || 0;
   view.innerHTML = '<div class="bib-load" aria-busy="true"><span></span><span></span><span></span></div>';
   load(bk[1], st.b, function(data){
@@ -151,7 +177,9 @@ function render(opts){
       view.innerHTML = head + (cmp ? right : '<div class="bib-text'+(POETRY[st.b] ? " poetry" : "")+'"'+ltag(st.ed)+'>'+verses(list, st.b, hl)+'</div>') + nav + '<section class="bib-conn" id="bibConn" aria-label="Connected chapters"></section>' +
         ext() + '<p class="bib-src">'+esc(M.src[bk[1]] || "")+'</p>';
       if(!opts.keep) window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70, behavior: "instant" in window ? "instant" : "auto"});
-      if(hl){ var el = $('.bv[data-v="'+hl+'"]', view); if(el) setTimeout(function(){ el.scrollIntoView({block:"center"}); }, 60); }
+      /* only scroll to the verse when it is not already in view below the toolbar and tool chips: scrolling a verse near
+         the top of the chapter to the centre left the chips half hidden under the bar (audit UX-05) */
+      if(hl){ var el = $('.bv[data-v="'+hl+'"]', view); if(el) setTimeout(function(){ if(el.getBoundingClientRect().bottom > innerHeight - 90) el.scrollIntoView({block:"center"}); }, 60); }
       progress(); conn(); if(studyDock()) setTimeout(function(){ studyAuto(hl); }, 40); else if(sheet.classList.contains("docked")) closeSheet();
     }
     if(!cmp) return done();
@@ -234,9 +262,15 @@ function go(ed, b, c, v){
   if(ed && ED[ed]) st.ed = ed;
   else if(!ed && defEd() && ED[defEd()].idx[b] != null) st.ed = defEd();
   var b2 = equiv(st.ed, b);
-  if(!b2){ var alt = M.eds.filter(function(e){ return e.idx[b] != null; })[0]; if(alt){ st.ed = alt.id; b2 = b; } else return false; }
-  st.b = b2; st.c = c || 1; mode = "read";
-  if(location.hash !== "#bible") { pendingV = v || 0; location.hash = "bible"; } else render({v: v||0});
+  if(!b2){
+    var alt = M.eds.filter(function(e){ return e.idx[b] != null; })[0]; if(!alt) return false;
+    /* never change the edition silently (audit BUG-10, charter: missing books are never filled from another edition unannounced) */
+    var was = ED[st.ed], bn = alt.books[alt.idx[b]][2];
+    if(window.HCCToast && was) setTimeout(function(){ HCCToast(was.short + " does not include " + bn + ". Showing it in " + alt.short + ".", {ms: 6000}); }, 400);
+    st.ed = alt.id; b2 = b;
+  }
+  st.b = b2; st.c = c || 1; mode = "read"; clampChapter(c);
+  if(!onBible()) { pendingV = v || 0; location.hash = "bible"; } else render({v: v||0});
   return true;
 }
 var pendingV = 0;
@@ -253,7 +287,7 @@ window.HCCBible = {go: go,
       cb(t ? {text: t, ed: ED[ed].short, label: shortName(ed, r.b) + " " + r.c + ":" + r.v + (r.v2 && r.v2 !== r.v ? "\u2013" + r.v2 : "")} : null); }); }catch(e){ cb(null); } },
   fathers: function(r, cb){ try{ var ob = origBook(r.b) || r.b, ch = engCh(edFor(r.b), r.b, r.c), g = grpOf(ob);
     script("bible/fath/"+g+".js", function(){ return !!FATH[ob] || FATH["__"+g]; }, function(){ FATH["__"+g] = 1; var L = [];
-      (pick(FATH[ob], ch) || []).forEach(function(e){ if(r.v >= e[0] && r.v <= e[1]) L.push({author: e[2], work: String(e[3]).replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea"), text: e[4], date: e[5] || ""}); });
+      (pick(FATH[ob], ch) || []).forEach(function(e){ if(r.v >= e[0] && r.v <= e[1]) L.push({author: e[2], work: String(e[3]).replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea"), text: e[4], date: e[5] || "", auth: e[7] || "g"}); });
       cb(L); }); }catch(e){ cb([]); } },
   /* Edition 26: how many excerpts in the Fathers' commentary cover each verse of a chapter */
   fcount: function(ed, b, c, cb){ try{ var ob = origBook(b) || b, ch = engCh(ed, b, c), g = grpOf(ob);
@@ -338,7 +372,7 @@ act.addEventListener("click", function(e){
   if(a === "study" || a === "note"){ act.hidden = true; if(el) el.classList.add("sel"); openAt(cur.ed, cur.b, cur.c, cur.v, cur.txt); if(a === "note"){ var w = $(".vs-nt", sheet); if(w){ w.hidden = false; mk.classList.add("tg-on"); var ta = $("#vsNote", sheet); if(ta) ta.focus(); } } }
 });
 /* study mode on wide screens keeps the panel docked beside the text */
-function studyDock(){ return !!st.study && (matchMedia("(min-width: 1100px)").matches || matchMedia("(pointer: coarse) and (orientation: landscape) and (min-width: 900px)").matches) && location.hash === "#bible"; }
+function studyDock(){ return !!st.study && (matchMedia("(min-width: 1100px)").matches || matchMedia("(pointer: coarse) and (orientation: landscape) and (min-width: 900px)").matches) && onBible(); }
 function studyAuto(v){
   if(!studyDock() || mode !== "read") return;
   var el = (v && $('.bv[data-v="'+v+'"]', view)) || $(".bv.sel", view) || $(".bv", view); if(el) openSheet(el);
@@ -363,14 +397,14 @@ function verseMenu(el){
   menu.hidden = false;
 }
 document.addEventListener("keydown", function(e){
-  if(location.hash !== "#bible" || e.target.closest("input,select,textarea") || mode !== "read" || !sheet.hidden) return;
+  if(!onBible() || e.target.closest("input,select,textarea") || mode !== "read" || !sheet.hidden) return;
   if(e.key === "ArrowRight") step(1); if(e.key === "ArrowLeft") step(-1);
 });
 var sx = null, sy = 0;
 view.addEventListener("touchstart", function(e){ if(e.touches.length !== 1 || mode !== "read" || st.cmp){ sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
 view.addEventListener("touchend", function(e){ if(sx == null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null; if(Math.abs(dx) > 80 && Math.abs(dx) > Math.abs(dy)*1.8) step(dx < 0 ? 1 : -1); }, {passive:true});
 /* mark a chapter read once the reader reaches its end */
-var io = "IntersectionObserver" in window ? new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting && mode === "read" && location.hash === "#bible") markRead(); }); }, {threshold:1}) : null;
+var io = "IntersectionObserver" in window ? new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting && mode === "read" && onBible()) markRead(); }); }, {threshold:1}) : null;
 new MutationObserver(function(){ var pn = $(".bib-pn", view); if(io && pn){ io.disconnect(); io.observe(pn); } if(menu) menu.hidden = true; }).observe(view, {childList:true});
 
 /* ---------- original languages, lexicon, cross references ---------- */
@@ -450,7 +484,7 @@ function openAt(ed, b, c, v, txt, quiet){
   $("#vsH", sheet).textContent = shortName(ed, b) + " " + c + ":" + v;
   markUI();
   if(quiet) return;
-  sheet.classList.toggle("in-bible", location.hash === "#bible");
+  sheet.classList.toggle("in-bible", onBible());
   act.hidden = true; sheet.classList.toggle("docked", studyDock()); document.body.classList.toggle("vs-docked", studyDock());
   sheet.hidden = false; document.body.classList.add("vs-open"); haptic("tick");
   var n = sheet.querySelector('[data-tab="links"]'); n.textContent = "Links";
@@ -846,10 +880,11 @@ function commView(c, cb){
   script("bible/fath/"+g+".js", function(){ return !!FATH[ob] || FATH["__"+g]; }, function(){
     FATH["__"+g] = 1;
     var list = []; (pick(FATH[ob], ch) || []).forEach(function(e){ if(c.v >= e[0] && c.v <= e[1]) list.push(e); });
-    list.sort(function(a,b){ return (b[0]===c.v) - (a[0]===c.v) || (a[1]-a[0]) - (b[1]-b[0]); });
+    var rk = function(e){ return window.HCCAuth && HCCAuth.frank ? HCCAuth.frank(e[7]) : 0; };
+    list.sort(function(a,b){ return (b[0]===c.v) - (a[0]===c.v) || rk(a) - rk(b) || (a[1]-a[0]) - (b[1]-b[0]); });
     if(list.length) html += '<p class="vs-lang">The Fathers on this verse</p>' + list.slice(0, 8).map(function(e){
       var long = e[4].length > 420;
-      return '<div class="fa"><p class="fa-h"><b>'+esc(e[2])+'</b>'+(e[5] ? ' <span class="fa-d" title="'+(e[6] === "w" ? "When this work was written" : "The author’s lifetime (this work is not precisely dated)")+'">'+(e[6] === "w" ? "" : "lived ")+esc(e[5])+'</span>' : "")+' <small>'+esc(e[3].replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea (1262–64)"))+(e[1] !== e[0] ? ' · on vv. '+e[0]+'–'+e[1] : "")+'</small></p><div class="fa-t'+(long ? " clip" : "")+'">'+esc(e[4]).replace(/\n+/g, "</p><p>").replace(/^/, "<p>")+'</p></div>'+(long ? '<button type="button" class="fa-more">Read more</button>' : "")+'</div>';
+      return '<div class="fa fa-'+esc(e[7] || "g")+'"><p class="fa-h"><b>'+esc(e[2])+'</b>'+(e[5] ? ' <span class="fa-d" title="'+(e[6] === "w" ? "When this work was written" : "The author’s lifetime (this work is not precisely dated)")+'">'+(e[6] === "w" ? "" : "lived ")+esc(e[5])+'</span>' : "")+(window.HCCAuth && HCCAuth.fchip ? ' '+HCCAuth.fchip(e[7]) : "")+' <small>'+esc(e[3].replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea (1262–64)"))+(e[1] !== e[0] ? ' · on vv. '+e[0]+'–'+e[1] : "")+'</small></p><div class="fa-t'+(long ? " clip" : "")+'">'+esc(e[4]).replace(/\n+/g, "</p><p>").replace(/^/, "<p>")+'</p></div>'+(long ? '<button type="button" class="fa-more">Read more</button>' : "")+'</div>';
     }).join("") + '<p class="vs-cite">Excerpts from public-domain translations (Ante-Nicene and Nicene and Post-Nicene Fathers, Newman’s Catena Aurea, and others), via the HistoricalChristianFaith Commentaries Database.</p>';
     var fall = '<p class="fa-allp"><button type="button" class="btn-sm" data-fall="'+esc(shortName(edFor(ob), ob)+" "+ch)+'">All the Fathers on '+esc(shortName(edFor(ob), ob)+" "+ch)+', in date order</button></p>';
     cb(html ? html + fall : '<p class="vs-none">No commentary is gathered for this verse yet. Try a neighbouring verse, or the Connections tab.</p>' + fall);
@@ -1174,7 +1209,7 @@ function redToggle(on){
   if(on && !WJ) script("bible/wj.js", function(){ return !!WJ; }, function(){ render({keep: true}); });
   else render({keep: true});
 }
-if(st.red) script("bible/wj.js", function(){ return !!WJ; }, function(){ if(location.hash === "#bible" && mode === "read") render({keep: true}); });
+if(st.red) script("bible/wj.js", function(){ return !!WJ; }, function(){ if(onBible() && mode === "read") render({keep: true}); });
 
 /* ---------- topics ---------- */
 var TOPICS = null; window.__TOPICS = function(d){ TOPICS = d; };
@@ -1266,7 +1301,7 @@ function nameProfile(id){
     '<p class="vs-cite">Data: STEPBible.org TIPNR (Tyndale House, Cambridge), CC BY 4.0. Locations follow OpenBible.info and are often approximate or debated.</p>';
   window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70});
 }
-function openName(id){ st.nid = id; save(); if(mode !== "names"){ mode = "names"; if(location.hash !== "#bible") location.hash = "bible"; setTimeout(function(){ render(); toolsMark(); }, 60); } else nameProfile(id); }
+function openName(id){ st.nid = id; save(); if(mode !== "names"){ mode = "names"; if(!onBible()) location.hash = "bible"; setTimeout(function(){ render(); toolsMark(); }, 60); } else nameProfile(id); }
 view.addEventListener("click", function(e){
   var t;
   if((t = e.target.closest("[data-nk]"))){ st.nk = t.dataset.nk; st.nq = ""; save(); XMODE.names(); return; }
@@ -1556,8 +1591,20 @@ function openVerseTab(v, t){ if(["orig","eds","links","comm"].indexOf(t) < 0) re
 var rendered = false;
 function onRoute(){
   var h = location.hash.slice(1);
-  if(h.indexOf("bible~") === 0){ var p = h.split("~"); history.replaceState(null, "", "#home"); go(p[1], p[2], +p[3], +p[4]); if(p[5] && +p[4]) openVerseTab(+p[4], p[5]); return; }
-  if(h === "bible"){ if(!rendered || pendingV){ rendered = true; render({v: pendingV}); pendingV = 0; } }
+  if(h.indexOf("bible~") === 0){
+    var p = h.split("~"), same = p.length === 4 && p[1] === st.ed && p[2] === st.b && +p[3] === st.c && rendered && mode === "read";
+    if(same) return;
+    rendered = true;
+    var b = String(p[2] || "").toUpperCase();
+    if(!go(p[1], b, +p[3] || 1, +p[4] || 0)){
+      if(window.HCCToast) HCCToast("No book called “" + (p[2] || "") + "” in the Bibles here. Showing where you were.");
+      mode = "read"; render();
+      return;
+    }
+    if(p[5] && +p[4]) openVerseTab(+p[4], p[5]);
+    return;
+  }
+  if(h === "bible"){ if(!rendered || pendingV){ rendered = true; render({v: pendingV}); pendingV = 0; } else syncUrl(); }
   else { if(menu) menu.hidden = true; closeSheet(); hideAct(); fab.hidden = true; pickHide(); if(PICK[mode] != null) mode = "read"; }
   if(h === "bible" && mode === "read" && $(".bib-text, .bib-par", view)) fab.hidden = false;
 }
@@ -1594,7 +1641,7 @@ if(tb && !$('[data-tab="bible"]', tb)){
   bt.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19"/><path d="M12 6.5v7M9.5 9h5"/></svg><span>Bible</span>';
   var tx = $('[data-tab="texts"]', tb); tb.insertBefore(bt, tx ? tx.nextSibling : null);
   bt.addEventListener("click", function(e){ e.stopPropagation(); document.body.classList.remove("navopen"); location.hash = "bible"; });
-  function mark(){ bt.setAttribute("aria-current", location.hash === "#bible" ? "true" : "false"); }
+  function mark(){ bt.setAttribute("aria-current", onBible() ? "true" : "false"); }
   addEventListener("hashchange", mark); mark();
 }
 
@@ -1607,7 +1654,7 @@ window.HCCBibleX = {M: M, ED: ED, st: st, view: view, art: art, sheet: sheet, XM
   openName: openName, NAMES: function(){ return NAMES; }, namesIndex: function(){ return NAMES ? namesIndex() : null; }, geoXY: geoXY, refParts: refParts, refLabel: refLabel,
   cur: function(){ return cur; }, mode: function(m){ if(m != null) mode = m; return mode; },
   /* open a Bible tool page (search, notes, lexicon…) from anywhere */
-  tool: function(m){ mode = m; pickHide(); if(location.hash !== "#bible"){ location.hash = "bible"; setTimeout(function(){ render(); toolsMark(); window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70}); }, 80); } else { render(); toolsMark(); window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70}); } }
+  tool: function(m){ mode = m; pickHide(); if(!onBible()){ location.hash = "bible"; setTimeout(function(){ render(); toolsMark(); window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70}); }, 80); } else { render(); toolsMark(); window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70}); } }
 };
 HCCBible.word = openWord;
 HCCBible.search = function(q){ st.sq = String(q || "").trim(); st.ss = "all"; save(); HCCBibleX.tool("search"); };

@@ -27,7 +27,22 @@ setTimeout(accentRow, 400); document.addEventListener("click", function(e){ if(e
 
 /* ---------- onboarding ---------- */
 var TRADS = [["catholic","Catholic","Douay–Rheims and the World English Bible (Catholic canon); daily Mass readings","webc","cath"],["maronite","Maronite","The Catholic canon in modern English; the Maronite calendar and readings of the Qurbono","webc","maro"],["orthodox","Orthodox","The Septuagint canon in modern English; the Orthodox lectionary","webo","orth"],
+  ["coptic","Coptic Orthodox","The Septuagint canon in modern English; the Coptic calendar (no Coptic lectionary yet, so readings stay as you set them)","webo",""],
+  ["ethiopian","Ethiopian or Eritrean Orthodox","The Septuagint canon in modern English (the Tewahedo canon is larger); the Ethiopian calendar","webo",""],
+  ["armenian","Armenian Apostolic","The Septuagint canon in modern English; the Armenian calendar","webo",""],
+  ["syriac","Syriac Orthodox or Church of the East","The Septuagint canon in modern English; every calendar shown","webo",""],
   ["protestant","Protestant","The 66-book Bible in modern English; the Anglican daily office","web","bcp"],["anglican","Anglican","The King James Version with Apocrypha; the Book of Common Prayer readings","kjva","bcp"],["exploring","Just exploring","Start with the World English Bible; change any time","web","bcp"]];
+/* the onboarding shows the five most common; Settings → Your tradition lists them all */
+var ONB_TRADS = ["catholic","maronite","orthodox","protestant","anglican","exploring"];
+function setTrad(id){
+  var t = TRADS.filter(function(x){ return x[0] === id; })[0]; if(!t) return false;
+  put("hcc.trad", id);
+  var bs = get("hcc.bible", {}); bs.ed = t[3]; if(t[4]) bs.lt = t[4]; put("hcc.bible", bs);
+  var cal = get("hcc.cal", null); if(cal){ cal.t = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H"}[id] || ""; put("hcc.cal", cal); }
+  try{ dispatchEvent(new Event("hcc:trad")); }catch(e){}
+  return true;
+}
+window.HCCTradition = {list: function(){ return TRADS.map(function(t){ return {id: t[0], name: t[1], blurb: t[2]}; }); }, get: function(){ return get("hcc.trad", ""); }, set: setTrad};
 function onboard(force){
   if(!force && (get("hcc.onb", 0) || /^#(bible~|ref-|[a-z]+-\d)/.test(location.hash))) return;
   if($(".onb")) return;
@@ -35,8 +50,8 @@ function onboard(force){
   var step = 0, trad = get("hcc.trad", ""), theme = document.documentElement.getAttribute("data-theme") || "dark";
   function draw(){
     var body = "";
-    if(step === 0) body = '<div class="onb-mark" aria-hidden="true"><svg viewBox="0 0 108 108"><use href="#hcc-tile"/></svg></div><h2 id="onbH">Welcome</h2><p>Two thousand years of the Church told in fifteen seasons, with the whole Bible in ten editions, Arabic among them, the Fathers, maps and daily readings.</p><p class="onb-sm">Three quick questions so the app fits you. You can change everything later under Aa.</p>';
-    if(step === 1) body = '<h2 id="onbH">Your tradition</h2><p class="onb-sm">This sets your default Bible and daily readings. Every edition and lectionary stays available.</p><div class="onb-opts">' + TRADS.map(function(t){ return '<button type="button" data-trad="'+t[0]+'" aria-pressed="'+(trad === t[0])+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></button>'; }).join("") + '</div>';
+    if(step === 0) body = '<div class="onb-mark" aria-hidden="true"><svg viewBox="0 0 108 108"><use href="#hcc-tile"/></svg></div><h2 id="onbH">Welcome</h2><p>Two thousand years of the Church told in fifteen seasons, with the whole Bible in ten editions, Arabic among them, the Fathers, maps and daily readings.</p><p class="onb-sm">Three quick questions so the app fits you. You can change all of this later in Settings.</p>';
+    if(step === 1) body = '<h2 id="onbH">Your tradition</h2><p class="onb-sm">This sets your default Bible, calendar and daily readings. Every edition and lectionary stays available. Coptic, Ethiopian, Armenian and Syriac are in Settings → Your tradition.</p><div class="onb-opts">' + TRADS.filter(function(t){ return ONB_TRADS.indexOf(t[0]) >= 0 || t[0] === trad; }).map(function(t){ return '<button type="button" data-trad="'+t[0]+'" aria-pressed="'+(trad === t[0])+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></button>'; }).join("") + '</div>';
     if(step === 2) body = '<h2 id="onbH">Your look</h2><div class="onb-th">' + [["dark","Night","#15130f"],["light","Light","#f5f1e8"],["sepia","Sepia","#f3ead6"]].map(function(t){ return '<button type="button" data-oth="'+t[0]+'" aria-pressed="'+(theme === t[0])+'"><i style="background:'+t[2]+'"></i>'+t[1]+'</button>'; }).join("") + '</div><p class="onb-sm">Accent colour</p><div class="acc-row">' + ACC.map(function(a){ return '<button type="button" data-acc="'+a[0]+'" aria-label="'+a[0]+'" style="--a1:'+a[1]+';--a2:'+a[2]+'" aria-pressed="'+(get("hcc.accent","orange") === a[0])+'"></button>'; }).join("") + '</div>';
     if(step === 3) body = '<h2 id="onbH">Each day</h2>' + (APP ? '<p class="onb-sm">A gentle notification once a day. You can also add home-screen widgets.</p><label class="onb-sw"><span><b>Verse of the day</b><small>7:00, with the Greek or Hebrew</small></span><input type="checkbox" class="switch" id="onbV"></label><label class="onb-sw"><span><b>Quote from the Fathers</b><small>8:00</small></span><input type="checkbox" class="switch" id="onbQ"></label>'
       : '<p>Each morning the home page has a verse of the day, a quote from the Church Fathers, what happened on this day in church history, and today’s readings for your tradition.</p><p class="onb-sm">On a phone, add this page to your home screen to use it like an app, even offline.</p>');
@@ -51,8 +66,7 @@ function onboard(force){
   }
   o.addEventListener("click", function(e){
     var b = e.target.closest("button"); if(!b) return; hap();
-    if(b.dataset.trad){ trad = b.dataset.trad; put("hcc.trad", trad); var t = TRADS.filter(function(x){ return x[0] === trad; })[0];
-      var bs = get("hcc.bible", {}); bs.ed = t[3]; bs.lt = t[4]; put("hcc.bible", bs); $$("[data-trad]", o).forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); return; }
+    if(b.dataset.trad){ trad = b.dataset.trad; setTrad(trad); $$("[data-trad]", o).forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); return; }
     if(b.dataset.oth){ theme = b.dataset.oth; document.documentElement.setAttribute("data-theme", theme); put("theme", theme); $$("[data-oth]", o).forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); return; }
     if(b.dataset.acc){ setAccent(b.dataset.acc); $$("[data-acc]", o).forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); return; }
     if(b.dataset.ob === "skip") return finish();

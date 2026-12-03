@@ -203,13 +203,16 @@ function saveFile(){
   var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([json], {type: "application/json"})); a.download = name;
   document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 }
+function toast(m){ if(window.HCCToast) HCCToast(m); else alert(m); }
 function readFile(f, cb){ var r = new FileReader(); r.onload = function(){ cb(String(r.result || "")); }; r.onerror = function(){ cb(""); }; r.readAsText(f); }
 function loadBackup(f){
   readFile(f, function(txt){
     var b; try{ b = JSON.parse(txt); }catch(e){ b = null; }
-    if(!b || b.app !== "church-history"){ alert(t("This file is not a Church History backup.")); return; }
-    if(!confirm(t("Replace your reading progress on this device with the file’s?"))) return;
-    restore(b); mirror(true); alert(t("Restored your reading progress.")); location.reload();
+    var ck = window.HCCSchema ? HCCSchema.backup(b, mine) : {ok: !!(b && b.app === "church-history"), value: b};
+    if(!ck.ok){ toast(t(ck.error || "This file is not a Church History backup.")); return; }
+    function go(){ restore(ck.value); mirror(true); toast(t("Restored your reading progress.")); setTimeout(function(){ location.reload(); }, 900); }
+    if(!window.HCCAsk){ if(confirm(t("Replace your reading progress on this device with the file’s?"))) go(); return; }
+    HCCAsk({title: t("Replace what is on this device?"), text: t("Your notes, bookmarks, progress and settings on this device are replaced by the file’s. To keep both, use Merge from a file instead."), list: HCCSchema.summary(ck.value.data), ok: t("Replace")}, function(y){ if(y) go(); });
   });
 }
 /* the app keeps a copy outside the WebView (and in Android's backup), refreshed whenever something changed */
@@ -320,6 +323,9 @@ function render(){
   var when = has("backupTime") ? (function(){ try{ var ms = APP.backupTime(); return ms > 0 ? new Date(ms).toLocaleString() : ""; }catch(e){ return ""; } })() : "";
   h += section("Church Fathers in the Bible", '<label class="set-row"><span><small>' + esc(t("Show how many excerpts from the Church Fathers comment on each verse. Tap the number to read them.")) + '</small></span><input type="checkbox" class="switch" id="setFcount"' + (get("hcc.bible.fcount", "1") !== "0" ? " checked" : "") + '></label>');
   var DE = (window.__BIBMAN__ || {eds: []}).eds, de = get("hcc.bible.def", "");
+  var TD = window.HCCTradition, tr = TD ? TD.get() : "";
+  if(TD) h += section("Your tradition", '<div class="set-row"><span><small>' + esc(t("Sets your Bible, the calendar’s feasts and your daily readings. Everything else stays available.")) + '</small></span><span class="set-b"><select id="setTrad" style="width:100%;max-width:100%;min-width:0" aria-label="' + esc(t("Your tradition")) + '"><option value="">' + esc(t("Not chosen")) + '</option>' +
+    TD.list().map(function(x){ return '<option value="' + esc(x.id) + '"' + (x.id === tr ? " selected" : "") + '>' + esc(t(x.name)) + '</option>'; }).join("") + '</select></span></div><p class="set-p" id="setTradB">' + esc(tr ? t((TD.list().filter(function(x){ return x.id === tr; })[0] || {}).blurb || "") : "") + '</p>');
   h += section("Default Bible", '<div class="set-row"><span><small>' + esc(t("Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible. Books it does not have come from another edition.")) + '</small></span><span class="set-b"><select id="setDefEd" style="width:100%;max-width:100%;min-width:0" aria-label="' + esc(t("Default Bible")) + '"><option value="">' + esc(t("The edition I am reading")) + '</option>' +
     DE.map(function(e){ return '<option value="' + esc(e.id) + '"' + (e.id === de ? " selected" : "") + '>' + esc(e.short + " · " + e.name) + '</option>'; }).join("") + '</select></span></div>');
   h += section("Your reading and notes", '<p class="set-p">' + esc(t("Bookmarks, notes, highlights, reading plans, chapters read and settings. Save them to a file to move them to another phone or browser.")) + '</p>' +
@@ -331,6 +337,7 @@ function render(){
     ue.map(function(e){ return '<div class="set-row"><span><b>' + esc(e.name) + ' (' + esc(e.short) + ')</b><small>' + e.books.length + ' ' + esc(t("books")) + '</small></span><span class="set-b"><button type="button" class="btn-sm" data-do="ed-rm" data-id="' + esc(e.id) + '">' + esc(t("Remove")) + '</button></span></div>'; }).join("") +
     '<div class="set-form"><label>' + esc(t("Name")) + '<input id="edName" placeholder="New American Bible, Revised Edition"></label><label>' + esc(t("Short name")) + '<input id="edShort" maxlength="8" placeholder="NABRE"></label>' +
     '<label>' + esc(t("Tradition")) + '<input id="edTrad" placeholder="Catholic"></label><label class="btn-sm">' + esc(t("Choose a file")) + '<input type="file" accept="application/json,.json" hidden id="edFile"></label><p class="set-p" id="edMsg" aria-live="polite"></p></div>');
+  h += section("About", '<div class="set-row"><span><b>' + esc(t("Editorial charter and privacy")) + '</b><small>' + esc(t("How texts are chosen, checked and corrected. The app collects nothing.")) + '</small></span><span class="set-b"><a class="btn-sm" href="#ref-charter">' + esc(t("Read")) + '</a></span></div>');
   if(has("packsStatus")) h += section("Offline study packs", '<p class="set-p">' + esc(t("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline.")) + '</p>' + packRows());
   if(has("openWidgets")) h += section("Widgets", '<div class="set-row"><span><small>' + esc(t("Home screen and lock screen widgets: themes, text size, Greek or Hebrew.")) + '</small></span><span class="set-b"><button type="button" class="btn-sm pri" data-do="widgets">' + esc(t("Customize widgets")) + '</button></span></div>');
   if(has("checkUpdate")){
@@ -349,6 +356,7 @@ document.addEventListener("change", function(e){
   var el = e.target;
   if(el.id === "setLang"){ haptic(); setLang(el.value); }
   else if(el.id === "setFcount"){ put("hcc.bible.fcount", el.checked ? "1" : "0"); if(window.HCCFathersCount) HCCFathersCount.refresh(); }
+  else if(el.id === "setTrad"){ if(el.value && window.HCCTradition && HCCTradition.set(el.value)){ var bl = document.getElementById("setTradB"), x = HCCTradition.list().filter(function(y){ return y.id === el.value; })[0]; if(bl && x) bl.textContent = t(x.blurb); if(window.HCCToast) HCCToast(t("Tradition saved")); } }
   else if(el.id === "setDefEd"){ put("hcc.bible.def", el.value); try{ var b0 = get("hcc.bible", null); if(!b0 && el.value){ put("hcc.bible", {ed: el.value, b: "JOH", c: 1, cmp: "", v: 0}); } }catch(err){} if(window.HCCToast) HCCToast(t("Default Bible saved")); }
   else if(el.id === "setAuto"){ try{ APP.setAutoUpdate(el.checked); }catch(err){} }
   else if(el.id === "setBk" && el.files && el.files[0]){ loadBackup(el.files[0]); el.value = ""; }

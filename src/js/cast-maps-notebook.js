@@ -282,8 +282,8 @@ function renderNotebook(){
   var by = {}, order = [];
   NOTES.slice().sort(function(a,b){return a.t-b.t;}).forEach(function(n){ if(!by[n.art]){ by[n.art] = []; order.push(n.art); } by[n.art].push(n); });
   box.innerHTML = order.map(function(id){
-    return '<section class="nb-ep"><h3><a href="#'+id+'"><small>'+esc(EP[id]?EP[id].g:"")+'</small>'+esc(title(id))+'</a></h3>'+by[id].map(function(n){
-      return '<div class="nb-item" data-c="'+n.c+'"><q>'+esc(n.text)+'</q>'+(n.note?'<p>'+esc(n.note)+'</p>':'')+'<div class="nb-a"><a href="#'+id+'" data-goto="'+n.id+'">Open</a><button type="button" data-nbdel="'+n.id+'">Delete</button></div></div>'; }).join("")+'</section>';
+    return '<section class="nb-ep"><h3><a href="#'+esc(id)+'"><small>'+esc(EP[id]?EP[id].g:"")+'</small>'+esc(title(id))+'</a></h3>'+by[id].map(function(n){
+      return '<div class="nb-item" data-c="'+esc(n.c)+'"><q>'+esc(n.text)+'</q>'+(n.note?'<p>'+esc(n.note)+'</p>':'')+'<div class="nb-a"><a href="#'+esc(id)+'" data-goto="'+esc(n.id)+'">Open</a><button type="button" data-nbdel="'+esc(n.id)+'">Delete</button></div></div>'; }).join("")+'</section>';
   }).join("");
 }
 function toMD(){
@@ -301,7 +301,7 @@ document.addEventListener("click", function(e){
 document.addEventListener("change", function(e){
   if(e.target.id !== "nbImport" || !e.target.files[0]) return;
   var fr = new FileReader(); fr.onload = function(){ try{ var d = JSON.parse(fr.result), have = {}; NOTES.forEach(function(n){ have[n.id] = 1; });
-    (d.notes||[]).forEach(function(n){ if(n && n.id && n.art && n.text && !have[n.id]){ NOTES.push(n); var a = document.getElementById(n.art); if(a && a._hl) wrapRange(a, n); } }); save(NK, NOTES); renderNotebook(); }catch(err){ alert("That file is not a notebook backup."); } };
+    (Array.isArray(d.notes) ? d.notes : []).slice(0, 5000).forEach(function(n){ if(n && n.id && n.art && n.text && !have[n.id]){ n = {id: String(n.id).replace(/[^\w-]/g, "").slice(0, 80), art: String(n.art).replace(/[^\w~.-]/g, "").slice(0, 80), text: String(n.text).slice(0, 20000), note: n.note ? String(n.note).slice(0, 20000) : "", c: String(n.c || "").replace(/[^\w-]/g, "").slice(0, 20), at: +n.at || 0, t: +n.t || Date.now()}; NOTES.push(n); var a = document.getElementById(n.art); if(a && a._hl) wrapRange(a, n); } }); save(NK, NOTES); renderNotebook(); }catch(err){ alert("That file is not a notebook backup."); } };
   fr.readAsText(e.target.files[0]); e.target.value = "";
 });
 document.addEventListener("click", function(e){ var g = e.target.closest("[data-goto]"); if(!g) return; var id = g.dataset.goto; setTimeout(function(){ var m = $('mark.hl[data-nid="'+id+'"]'); if(m) m.scrollIntoView({block:"center"}); }, 450); });

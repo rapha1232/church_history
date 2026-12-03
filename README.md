@@ -113,6 +113,9 @@ in this public app without the publisher's licence.
 
 ## Sources and licences
 
+The full list, file by file, is in [LICENSES.md](LICENSES.md). The editorial charter is in [CHARTER.md](CHARTER.md) and
+the privacy statement in [PRIVACY.md](PRIVACY.md): the app collects nothing.
+
 Texts and data are public domain or openly licensed: KJV, WEB, Douay–Rheims, Brenton’s Septuagint
 and Clementine Vulgate (eBible.org, public domain); Greek and Hebrew word data, lexicons and the
 people and places index (STEPBible.org, CC BY 4.0); cross-references and topics (OpenBible.info,

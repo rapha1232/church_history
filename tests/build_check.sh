@@ -15,6 +15,7 @@ fi
 echo "ok   page builds from src/ and the build is deterministic"
 
 python3 tests/links.py "$TMP/a.html"
+python3 tests/licenses.py
 
 # the doctrine timeline: every quotation must still be found word for word in its source text
 python3 tools/doctrines.py > /dev/null
@@ -36,6 +37,9 @@ echo "ok   people directory matches its data"
 
 python3 tools/places.py --check
 echo "ok   places: the gazetteer matches the episodes and data"
+
+python3 tools/fathers_auth.py --check
+echo "ok   the Fathers' commentary: every excerpt has an authenticity code; no pseudonymous work under a genuine name"
 
 python3 tools/fathers_index.py --check
 echo "ok   the Church Fathers: the index matches the commentary, people and texts"

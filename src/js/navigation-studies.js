@@ -243,8 +243,14 @@ function docs(){ return $$("details.doctext").map(function(d){ return {id: d.dat
 function docBy(id){ return docs().filter(function(d){ return d.id === id; })[0] || null; }
 var TYPES = {verse: "Scripture", father: "Church Father", doc: "Document", ep: "Episode", note: "Note", link: "Link"};
 
+/* imported study files are untrusted: only known item types, and only http(s) links */
+function safeType(t){ return Object.prototype.hasOwnProperty.call(TYPES, t) ? t : "note"; }
+function safeUrl(u){
+  try { var x = new URL(String(u), location.href); return (x.protocol === "http:" || x.protocol === "https:") ? x.href : ""; } catch(e){ return ""; }
+}
 function itemHTML(it, si, ii, n, L){
   var head = "", main = "", go = "";
+  if(safeType(it.type) !== it.type){ it = {id: it.id, type: "note", title: it.title, text: it.text || it.quote, note: it.note}; }
   if(it.type === "verse"){
     head = '<button type="button" class="st-ref" data-goverse="'+esc(it.b+"~"+it.c+"~"+it.v)+'">'+esc(vLabel(it))+'</button>' + (it.ed ? ' <small>'+esc(it.ed)+'</small>' : "");
     main = '<p class="st-q" data-vtext="'+esc(it.id)+'">'+(it.text ? esc(it.text) : '<span class="st-load">Loading the verse…</span>')+'</p>';
@@ -266,12 +272,13 @@ function itemHTML(it, si, ii, n, L){
     head = '<b>'+esc(it.title || "Note")+'</b>';
     if(it.text) main = '<p class="st-q st-pre">'+esc(it.text)+'</p>';
   } else if(it.type === "link"){
-    head = it.url ? '<a href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">'+esc(it.title || it.url)+' ↗</a>' : '<b>'+esc(it.title || "Link")+'</b>';
-    if(it.url) main = '<p class="st-url">'+esc(it.url.replace(/^https?:\/\//, "").slice(0, 70))+'</p>';
+    var su = it.url ? safeUrl(it.url) : "";
+    head = su ? '<a href="'+esc(su)+'" target="_blank" rel="noopener noreferrer">'+esc(it.title || it.url)+' ↗</a>' : '<b>'+esc(it.title || "Link")+'</b>';
+    if(it.url) main = '<p class="st-url">'+esc(String(it.url).replace(/^https?:\/\//, "").slice(0, 70))+'</p>';
   }
   var re = L && it.answers && L.at[it.answers] ? '<p class="st-re">'+svg("reply")+'<span>Answers '+goBtn(L, it.answers)+'</span></p>' : "";
   var rby = L && L.by[it.id] ? '<p class="st-rby"><span>Answered by '+L.by[it.id].map(function(id){ return goBtn(L, id); }).join(", ")+'</span></p>' : "";
-  return '<li class="st-it t-'+it.type+(L && L.by[it.id] ? " is-answered" : "")+'" data-si="'+si+'" data-ii="'+ii+'" data-id="'+esc(it.id || "")+'">'+re+'<p class="st-kind">'+esc(TYPES[it.type] || "")+'</p><div class="st-head">'+head+'</div>'+main+
+  return '<li class="st-it t-'+esc(it.type)+(L && L.by[it.id] ? " is-answered" : "")+'" data-si="'+(+si)+'" data-ii="'+(+ii)+'" data-id="'+esc(it.id || "")+'">'+re+'<p class="st-kind">'+esc(TYPES[it.type] || "")+'</p><div class="st-head">'+head+'</div>'+main+
     (it.note ? '<p class="st-note">'+esc(it.note)+'</p>' : "") + rby +
     '<div class="st-acts"><button type="button" data-st="edit">Edit</button><button type="button" data-st="answer">Answer this</button>'+((it.type === "verse" || (it.type === "father" && it.quote) || (it.type === "doc" && it.quote)) && window.HCCCard ? '<button type="button" data-st="card">Share card</button>' : "")+'<button type="button" data-st="move">Move to '+esc(shortSide(si === 0 ? 1 : 0))+'</button>' +
     (ii > 0 ? '<button type="button" data-st="up" aria-label="Move up">↑</button>' : "") + (ii < n - 1 ? '<button type="button" data-st="down" aria-label="Move down">↓</button>' : "") +
@@ -432,9 +439,11 @@ if(STV) STV.addEventListener("change", function(e){
   var f = e.target.closest('input[type=file][data-st="import"]'); if(!f || !f.files || !f.files[0]) return;
   var r = new FileReader(); r.onload = function(){
     var o; try{ o = JSON.parse(String(r.result || "")); }catch(err){ o = null; }
-    var s = o && o.kind === "study" && o.study && Array.isArray(o.study.sides) ? o.study : null;
-    if(!s){ toast("That file is not a shared study. Choose a file made with “Share as a file”."); return; }
-    addStudy(s, "Study imported");
+    var r2 = window.HCCSchema ? HCCSchema.studyFile(o) : {ok: false, error: "This study could not be checked."};
+    if(!r2.ok){ toast(r2.error); return; }
+    var s = r2.value, n = s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0);
+    if(!window.HCCAsk) return addStudy(s, "Study imported");
+    HCCAsk({title: "Import this study?", text: "“" + s.title + "”", list: s.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }), ok: "Import " + n + (n === 1 ? " item" : " items")}, function(yes){ if(yes) addStudy(s, "Study imported"); });
   };
   r.readAsText(f.files[0]); f.value = "";
 });
@@ -623,7 +632,7 @@ function openAdd(o){
       fl.innerHTML = '<p class="st-load">Looking…</p>';
       B.fathers(r, function(L){
         if(!L || !L.length){ fl.innerHTML = '<p class="ed21-err">No commentary is gathered for that verse. Try a neighbouring verse.</p>'; return; }
-        fl.innerHTML = L.slice(0, 8).map(function(x, i){ return '<button type="button" class="ed21-fo" data-fo="'+i+'"><b>'+esc(x.author)+'</b> <small>'+esc(x.work)+(x.date ? " · "+esc(x.date) : "")+'</small><span>'+esc(x.text.length > 180 ? x.text.slice(0, 177) + "…" : x.text)+'</span></button>'; }).join("");
+        fl.innerHTML = L.slice(0, 8).map(function(x, i){ return '<button type="button" class="ed21-fo" data-fo="'+i+'"><b>'+esc(x.author)+'</b>'+(window.HCCAuth && HCCAuth.fchip ? ' '+HCCAuth.fchip(x.auth) : "")+' <small>'+esc(x.work)+(x.date ? " · "+esc(x.date) : "")+'</small><span>'+esc(x.text.length > 180 ? x.text.slice(0, 177) + "…" : x.text)+'</span></button>'; }).join("");
         fl._list = L;
       });
       return;

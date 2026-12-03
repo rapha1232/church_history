@@ -45,8 +45,9 @@ function combine(a, b){
   }
   return b;
 }
+function check(r){ return window.HCCSchema ? HCCSchema.backup(r, C.mine) : {ok: false, error: t("This file is not a Church History backup.")}; }
 function merge(r){
-  if(!r || r.app !== "church-history" || !r.data || typeof r.data !== "object") throw new Error("not a backup");
+  var ck = check(r); if(!ck.ok) throw new Error(ck.error); r = ck.value;
   var L = snapshot(), rt = r.t || {}, n = 0, keys = {}, fst = first();
   [L.data, r.data, L.t, rt].forEach(function(o){ Object.keys(o).forEach(function(k){ if(C.mine(k)) keys[k] = 1; }); });
   Object.keys(keys).forEach(function(k){
@@ -162,8 +163,8 @@ function share(){
 function mergeFile(f){
   var r = new FileReader();
   r.onload = function(){ var b; try{ b = JSON.parse(String(r.result || "")); }catch(e){ b = null; }
-    if(!b || b.app !== "church-history"){ alert(t("This file is not a Church History backup.")); return; }
-    var n = merge(b); toast(n ? n + " " + t(n === 1 ? "item added or updated" : "items added or updated") : t("Nothing new in this file"), n ? {action: t("Reload"), run: function(){ location.reload(); }} : null); };
+    var ck = check(b); if(!ck.ok){ toast(t(ck.error)); return; }
+    var n = merge(ck.value); toast(n ? n + " " + t(n === 1 ? "item added or updated" : "items added or updated") : t("Nothing new in this file"), n ? {action: t("Reload"), run: function(){ location.reload(); }} : null); };
   r.readAsText(f);
 }
 
@@ -199,10 +200,10 @@ function makeLink(){
 }
 function openLink(s){
   unpack(s, function(b){
-    if(!b || b.app !== "church-history"){ alert(t("This transfer link is damaged or incomplete.")); return; }
-    var n = Object.keys(b.data || {}).length;
-    if(!confirm(t("Add the notes, bookmarks and progress from your other device to this one?") + " (" + n + ")")) return;
-    var c = merge(b); toast(c + " " + t(c === 1 ? "item added or updated" : "items added or updated")); setTimeout(function(){ location.reload(); }, 900);
+    var ck = check(b); if(!ck.ok){ toast(t("This transfer link is damaged or incomplete.")); return; }
+    var go = function(){ var c = merge(ck.value); toast(c + " " + t(c === 1 ? "item added or updated" : "items added or updated")); setTimeout(function(){ location.reload(); }, 900); };
+    if(!window.HCCAsk){ if(confirm(t("Add the notes, bookmarks and progress from your other device to this one?"))) go(); return; }
+    HCCAsk({title: t("Add data from your other device?"), text: t("Nothing on this device is lost. Where both devices changed the same thing, the newer change wins."), list: HCCSchema.summary(ck.value.data), ok: t("Add to this device")}, function(yes){ if(yes) go(); });
   });
 }
 function fromHash(){
@@ -250,7 +251,7 @@ document.addEventListener("click", function(e){
   if(d === "new") pick(false);
   else if(d === "open" || d === "pick") pick(true);
   else if(d === "now") syncNow(true);
-  else if(d === "forget"){ if(confirm(t("Stop syncing with this file? The file and your data stay as they are."))) forget(); }
+  else if(d === "forget"){ if(window.HCCAsk) HCCAsk({title: t("Stop syncing with this file?"), text: t("The file and your data stay as they are."), ok: t("Stop syncing")}, function(y){ if(y) forget(); }); else if(confirm(t("Stop syncing with this file? The file and your data stay as they are."))) forget(); }
   else if(d === "share") share();
   else if(d === "link") makeLink();
   else if(d === "copy"){ var u = ($("#syncLink") || {}).dataset; if(u && u.url) try{ navigator.clipboard.writeText(u.url).then(function(){ toast(t("Link copied")); }, function(){ prompt(t("Copy the link"), u.url); }); }catch(err){ prompt(t("Copy the link"), u.url); } }

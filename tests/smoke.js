@@ -22,7 +22,7 @@ const ROUTES = [
   ['heresies', PHONE, '#ref-heresies'], ['buildings', PHONE, '#ref-buildings'], ['icons', PHONE, '#ref-icons'], ['spread', PHONE, '#ref-spread'],
   ['tools', PHONE, '#ref-tools'], ['traditions', PHONE, '#ref-traditions'], ['rites', PHONE, '#ref-rites'], ['rites-desktop', DESK, '#ref-rites'],
   ['maronite', PHONE, '#ref-maronite'], ['calendar-maronite', PHONE, '#ref-calendar~maronite'],
-  ['fathers-syriac', PHONE, '#ref-fathers~aphrahat~1'], ['spread-year', PHONE, '#ref-spread~451'],
+  ['fathers-syriac', PHONE, '#ref-fathers~aphrahat~1'], ['spread-year', PHONE, '#ref-spread~451'], ['charter', PHONE, '#ref-charter'],
 ];
 
 const failures = [];
@@ -74,6 +74,64 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Bible links: chapter clamped in the bar, the address carries the passage, bad books and missing books are announced
+  {
+    const p = await page(browser, 'bible-links', PHONE);
+    const toast = () => p.evaluate(() => { const t = document.querySelector('.hcc-toast.on'); return t ? t.textContent : ''; });
+    await p.goto(URL + '#series');
+    await p.waitForTimeout(800);
+    await p.evaluate(() => { location.hash = 'bible~kjv~JOH~99~1'; });
+    await p.waitForTimeout(1500);
+    const bar = await p.$eval('#bible .bib-chip.bk', b => b.textContent.trim());
+    if (!/^John 21\b/.test(bar)) fail('bible-links', 'bar shows "' + bar + '" for John 99 (expected John 21)');
+    if (!/21 chapters/.test(await toast())) fail('bible-links', 'no notice that John has 21 chapters');
+    const h = await p.evaluate(() => location.hash);
+    if (h !== '#bible~kjv~JOH~21') fail('bible-links', 'address is ' + h + ' (expected #bible~kjv~JOH~21)');
+    await p.goBack(); await p.waitForTimeout(800);
+    const back = await p.evaluate(() => document.querySelector('main > article.active').id);
+    if (back !== 'series') fail('bible-links', 'Back went to ' + back + ' (expected the page before)');
+    await p.evaluate(() => { location.hash = 'bible~kjv~XYZ~1'; });
+    await p.waitForTimeout(1200);
+    const on = await p.evaluate(() => document.querySelector('main > article.active').id);
+    if (on !== 'bible') fail('bible-links', 'an unknown book left the Bible for ' + on);
+    if (!/No book called/.test(await toast())) fail('bible-links', 'no message for an unknown book');
+    await p.evaluate(() => { location.hash = 'bible~arb~TOB~1~1'; });
+    await p.waitForTimeout(1500);
+    if (!/does not include Tobit/.test(await toast())) fail('bible-links', 'Arabic → Tobit changed edition without saying so');
+    if (!failures.some(f => f.startsWith('bible-links'))) console.log('  ok   bible-links');
+    await p.close();
+  }
+
+  // Settings → Your tradition: can be changed after onboarding, includes the Oriental churches, and the calendar follows
+  {
+    const p = await page(browser, 'tradition', PHONE);
+    await p.goto(URL + '#ref-settings');
+    await p.waitForTimeout(1500);
+    const opts = await p.$$eval('#setTrad option', x => x.map(o => o.value));
+    if (!['coptic', 'ethiopian', 'armenian', 'syriac', 'catholic', 'orthodox'].every(v => opts.includes(v))) fail('tradition', 'Settings lacks traditions: ' + opts.join(','));
+    await p.selectOption('#setTrad', 'coptic');
+    await p.waitForTimeout(500);
+    await p.evaluate(() => { location.hash = 'ref-calendar'; });
+    await p.waitForTimeout(1200);
+    const r = await p.evaluate(() => [JSON.parse(localStorage.getItem('hcc.cal') || '{}').t, JSON.parse(localStorage.getItem('hcc.bible') || '{}').ed]);
+    if (r[0] !== 'C' || r[1] !== 'webo') fail('tradition', 'after choosing Coptic: calendar ' + r[0] + ', Bible ' + r[1]);
+    if (!failures.some(f => f.startsWith('tradition'))) console.log('  ok   tradition');
+    await p.close();
+  }
+
+  // Storage full: the reader is told, with a way to back up (BUG-12)
+  {
+    const p = await page(browser, 'storage-full', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1200);
+    await p.evaluate(() => { try { localStorage.setItem('hcc.test.big', 'x'.repeat(12e6)); } catch (e) {} });
+    await p.waitForTimeout(300);
+    const t = await p.evaluate(() => { const x = document.querySelector('.hcc-toast.on'); return x ? x.textContent : ''; });
+    if (!/storage .* is full/.test(t) || !/Back up now/.test(t)) fail('storage-full', 'no message when storage is full (' + t + ')');
+    else console.log('  ok   storage-full');
+    await p.close();
+  }
+
   // Arabic Bible: right to left, and the text loads
   {
     const p = await page(browser, 'bible-arabic-text', PHONE);
@@ -106,6 +164,22 @@ async function finish(browser) {
     await p.waitForTimeout(1500);
     if (!(await p.$('#iv-6 .ed21-print'))) fail('edition25', 'no Print button on an episode');
     if (!(await p.$('#iv-6 .mw li'))) fail('edition25', 'no "Meanwhile in the world" strip on an episode');
+    for (const term of ['Nicaea', 'Chalcedon', 'Luther']) {   // BUG-06/07: no duplicates, counts are pages, no run-on numbers
+      await p.fill('#q', term);
+      await p.waitForTimeout(800);
+      const r = await p.$$eval('#results .sx-g[data-sxg]', gs => gs.map(g => {
+        const rows = [...g.querySelectorAll('a[data-sx]')].map(a => a.querySelector('.rt').textContent + '|' + a.querySelector('.rs').textContent);
+        const n = +((g.querySelector('.sx-h span') || {}).textContent || 0);
+        return { g: g.dataset.sxg, rows, n };
+      }));
+      for (const g of r) {
+        if (new Set(g.rows).size !== g.rows.length) fail('edition25', term + ': duplicate results in ' + g.g);
+        if (g.n && g.n < g.rows.length) fail('edition25', term + ': count ' + g.n + ' is less than the ' + g.rows.length + ' rows shown in ' + g.g);
+        if (g.rows.some(x => /\d{4}\d+ min/.test(x))) fail('edition25', term + ': run-together numbers in a snippet');
+      }
+      const ep = r.find(g => g.g === 'ep');
+      if (ep && ep.n > 130) fail('edition25', term + ': ' + ep.n + ' episodes (more than exist)');
+    }
     await p.fill('#q', 'Athanasius');
     await p.waitForTimeout(800);
     await p.click('#results [data-sxf="people"]');
@@ -124,6 +198,9 @@ async function finish(browser) {
     const input = await p.$('input[type=file][data-st="import"]');
     if (!input) { fail('studies-import', 'the Import a study file button is missing'); await p.close(); return finish(browser); }
     await input.setInputFiles(fixture);
+    await p.waitForTimeout(400);
+    if (!(await p.$('.hcc-ask [data-ask="1"]'))) fail('studies-import', 'no confirmation sheet before import');
+    else await p.click('.hcc-ask [data-ask="1"]');
     await p.waitForTimeout(2500);
     const n = await p.$$eval('.st-it', x => x.length);
     if (n !== 3) fail('studies-import', 'expected 3 items after import, found ' + n);
@@ -144,6 +221,25 @@ async function finish(browser) {
     const lab = await p.$$eval('.st-it.t-verse .st-head', x => x.map(e => e.textContent));
     if (!lab.length || !/DRA/.test(lab[0])) fail('studies-import', 'Default Bible (DRA) not applied: ' + lab.join(' | '));
     if (!failures.some(f => f.startsWith('studies-import'))) console.log('  ok   studies-import');
+    await p.close();
+  }
+
+  // Studies: a hostile study file runs no script and makes no javascript: link (BUG-01, BUG-02)
+  {
+    const p = await page(browser, 'studies-xss', PHONE);
+    await p.goto(URL + '#studies');
+    await p.waitForTimeout(1200);
+    await (await p.$('input[type=file][data-st="import"]')).setInputFiles(path.join(__dirname, 'fixtures', 'evil.study.json'));
+    await p.waitForTimeout(400);
+    const ask = await p.$('.hcc-ask [data-ask="1"]');
+    if (ask) await ask.click();
+    await p.waitForTimeout(1500);
+    const pwn = await p.evaluate(() => [window.__pwn0, window.__pwn1, window.__pwn2, window.__pwn3].filter(Boolean).length);
+    if (pwn) fail('studies-xss', pwn + ' injected script(s) ran');
+    const js = await p.$$eval('a[href]', x => x.filter(a => /^javascript:/i.test(a.getAttribute('href'))).length);
+    if (js) fail('studies-xss', js + ' javascript: link(s) rendered');
+    if (await p.$$eval('.st-it', x => x.length) !== 3) fail('studies-xss', 'the three items were not kept as safe notes');
+    if (!failures.some(f => f.startsWith('studies-xss'))) console.log('  ok   studies-xss');
     await p.close();
   }
 
@@ -197,7 +293,20 @@ async function finish(browser) {
     await p.waitForTimeout(2500);
     const n = await p.$eval('#bibView .bv[data-v="18"] .fv', x => x.textContent).catch(() => '');
     if (n !== '7') fail('fathers-count', 'expected 7 on Matthew 16:18, found "' + n + '"');
-    else console.log('  ok   fathers-count');
+    const lab = await p.$eval('#bibView .bv[data-v="18"] .fv', x => x.getAttribute('aria-label') || '').catch(() => '');
+    if (!/7/.test(lab)) fail('fathers-count', 'the count badge has no spoken label');
+    // John 1:1: every excerpt carries its authenticity, and the pseudonymous letter is listed last under its own name (INT-01)
+    await p.goto(URL + '#bible~kjv~JOH~1~1~comm');
+    await p.waitForTimeout(3000);
+    const fa = await p.$$eval('.fa', x => x.map(f => [f.querySelector('.fa-h b').textContent, (f.querySelector('.fa-au') || {}).textContent || '']));
+    if (!fa.length) fail('fathers-count', 'no commentary on John 1:1');
+    else {
+      if (fa.some(x => !x[1])) fail('fathers-count', 'an excerpt on John 1:1 has no authenticity label');
+      const last = fa[fa.length - 1];
+      if (last[0] !== 'Pseudo-Ignatius' || !/Pseudonymous/.test(last[1])) fail('fathers-count', 'John 1:1: expected Pseudo-Ignatius, Pseudonymous, last; got ' + JSON.stringify(fa));
+      if (fa.some(x => x[0] === 'Ignatius of Antioch')) fail('fathers-count', 'John 1:1 still shows a pseudonymous letter as Ignatius of Antioch');
+    }
+    if (!failures.some(f => f.startsWith('fathers-count'))) console.log('  ok   fathers-count');
     await p.close();
   }
 
@@ -267,7 +376,7 @@ async function finish(browser) {
     await p.keyboard.press('Enter');
     await p.waitForTimeout(1500);
     const r = await p.evaluate(() => ({ hash: location.hash, st: window.HCCBible && HCCBible.state(), hl: (document.querySelector('#bible .bv.hl') || {}).dataset }));
-    if (r.hash !== '#bible' || !r.st || r.st.b !== 'JOH' || r.st.c !== 3 || !r.hl || r.hl.v !== '36') fail('search-bible-ref', 'expected John 3:36, got ' + JSON.stringify(r));
+    if (!/^#bible(~|$)/.test(r.hash) || !r.st || r.st.b !== 'JOH' || r.st.c !== 3 || !r.hl || r.hl.v !== '36') fail('search-bible-ref', 'expected John 3:36, got ' + JSON.stringify(r));
     else console.log('  ok   search-bible-ref');
     await p.close();
   }

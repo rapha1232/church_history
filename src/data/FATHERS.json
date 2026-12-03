@@ -331,7 +331,7 @@
   {
    "id": "ignatius-of-antioch",
    "n": "Ignatius of Antioch",
-   "c": 208,
+   "c": 146,
    "d": [
     "c. 110",
     "w"
@@ -352,7 +352,7 @@
     ],
     [
      "DAN",
-     3
+     2
     ],
     [
      "MAT",
@@ -360,47 +360,47 @@
     ],
     [
      "MAR",
-     4
+     3
     ],
     [
      "LUK",
-     12
-    ],
-    [
-     "JOH",
-     42
-    ],
-    [
-     "ACT",
-     5
-    ],
-    [
-     "ROM",
      10
     ],
     [
+     "JOH",
+     30
+    ],
+    [
+     "ACT",
+     4
+    ],
+    [
+     "ROM",
+     6
+    ],
+    [
      "1CO",
-     28
+     16
     ],
     [
      "2CO",
-     7
+     5
     ],
     [
      "GAL",
-     9
+     4
     ],
     [
      "EPH",
-     15
-    ],
-    [
-     "PHI",
      9
     ],
     [
-     "COL",
+     "PHI",
      6
+    ],
+    [
+     "COL",
+     3
     ],
     [
      "1TH",
@@ -412,11 +412,11 @@
     ],
     [
      "1TI",
-     13
+     10
     ],
     [
      "2TI",
-     11
+     9
     ],
     [
      "TIT",
@@ -428,7 +428,7 @@
     ],
     [
      "HEB",
-     5
+     4
     ],
     [
      "JAM",
@@ -436,7 +436,7 @@
     ],
     [
      "1PE",
-     9
+     6
     ],
     [
      "2PE",
@@ -444,7 +444,7 @@
     ],
     [
      "1JO",
-     2
+     1
     ],
     [
      "REV",
@@ -465,10 +465,6 @@
      23
     ],
     [
-     "Epistle of Pseudo-Ignatius to the Tarsians",
-     21
-    ],
-    [
      "Epistle of Ignatius to the Smyrnaeans",
      16
     ],
@@ -477,64 +473,68 @@
      16
     ],
     [
-     "Epistle of Pseudo-Ignatius to the Antiochians",
-     16
+     "Epistle of Ignatius to the Romans",
+     9
     ],
     [
-     "Epistle of Pseudo-Ignatius to the Philippians",
-     15
+     "Epistle of Ignatius to Polycarp",
+     6
+    ],
+    [
+     "Syriac Second Epistle of Ignatius to the Ephesians",
+     2
     ]
    ],
    "ch": [
     [
      "JOH",
-     1,
-     5
-    ],
-    [
-     "JOH",
      8,
-     5
-    ],
-    [
-     "JOH",
-     6,
-     4
-    ],
-    [
-     "JOH",
-     17,
-     4
-    ],
-    [
-     "1CO",
-     1,
-     4
-    ],
-    [
-     "1CO",
-     15,
-     4
-    ],
-    [
-     "EPH",
-     4,
-     4
-    ],
-    [
-     "EPH",
-     5,
-     4
-    ],
-    [
-     "EPH",
-     6,
      4
     ],
     [
      "1TI",
      1,
      4
+    ],
+    [
+     "JOH",
+     3,
+     3
+    ],
+    [
+     "1PE",
+     2,
+     3
+    ],
+    [
+     "1CO",
+     1,
+     3
+    ],
+    [
+     "1CO",
+     10,
+     3
+    ],
+    [
+     "EPH",
+     5,
+     3
+    ],
+    [
+     "EPH",
+     6,
+     3
+    ],
+    [
+     "COL",
+     1,
+     3
+    ],
+    [
+     "2TI",
+     1,
+     3
     ]
    ],
    "p": "p-ignatius-of-antioch",
@@ -984,16 +984,16 @@
   {
    "id": "polycarp-of-smyrna",
    "n": "Polycarp of Smyrna",
-   "c": 56,
+   "c": 55,
    "d": [
-    "c. 69–155",
-    "l"
+    "c. 110–140",
+    "w"
    ],
    "y": 167,
    "bk": [
     [
      "MAR",
-     2
+     1
     ],
     [
      "LUK",
@@ -1068,10 +1068,6 @@
     [
      "Epistle to the Philippians",
      55
-    ],
-    [
-     "Martyrdom of Polycarp",
-     1
     ]
    ],
    "ch": [
@@ -1719,7 +1715,7 @@
   {
    "id": "tertullian",
    "n": "Tertullian",
-   "c": 2082,
+   "c": 2065,
    "d": [
     "c. 200",
     "w"
@@ -1852,23 +1848,23 @@
     ],
     [
      "MAT",
-     278
+     277
     ],
     [
      "MAR",
-     85
+     83
     ],
     [
      "LUK",
-     371
+     368
     ],
     [
      "JOH",
-     171
+     170
     ],
     [
      "ACT",
-     98
+     94
     ],
     [
      "ROM",
@@ -1884,7 +1880,7 @@
     ],
     [
      "GAL",
-     67
+     66
     ],
     [
      "EPH",
@@ -1920,7 +1916,7 @@
     ],
     [
      "HEB",
-     46
+     45
     ],
     [
      "JAM",
@@ -1928,7 +1924,7 @@
     ],
     [
      "1PE",
-     26
+     25
     ],
     [
      "2PE",
@@ -1952,7 +1948,7 @@
     ],
     [
      "REV",
-     71
+     68
     ]
    ],
    "wk": [
@@ -2594,7 +2590,7 @@
   {
    "id": "cyprian",
    "n": "Cyprian",
-   "c": 610,
+   "c": 596,
    "d": [
     "c. 210–258",
     "l"
@@ -2666,10 +2662,6 @@
      13
     ],
     [
-     "LAM",
-     1
-    ],
-    [
      "EZE",
      7
     ],
@@ -2727,15 +2719,15 @@
     ],
     [
      "LUK",
-     65
+     64
     ],
     [
      "JOH",
-     67
+     66
     ],
     [
      "ACT",
-     34
+     33
     ],
     [
      "ROM",
@@ -2743,11 +2735,11 @@
     ],
     [
      "1CO",
-     59
+     57
     ],
     [
      "2CO",
-     20
+     18
     ],
     [
      "GAL",
@@ -2755,19 +2747,19 @@
     ],
     [
      "EPH",
-     22
+     21
     ],
     [
      "PHI",
-     12
+     11
     ],
     [
      "COL",
-     7
+     6
     ],
     [
      "1TH",
-     5
+     4
     ],
     [
      "2TH",
@@ -2779,7 +2771,7 @@
     ],
     [
      "2TI",
-     11
+     10
     ],
     [
      "TIT",
@@ -2787,7 +2779,7 @@
     ],
     [
      "HEB",
-     8
+     7
     ],
     [
      "1PE",
@@ -2855,11 +2847,6 @@
      10
     ],
     [
-     "1CO",
-     6,
-     9
-    ],
-    [
      "EPH",
      4,
      9
@@ -2875,13 +2862,13 @@
      8
     ],
     [
-     "MAT",
+     "1CO",
      6,
-     7
+     8
     ],
     [
-     "1CO",
-     7,
+     "MAT",
+     6,
      7
     ],
     [
@@ -2890,14 +2877,19 @@
      7
     ],
     [
-     "EPH",
-     5,
-     7
-    ],
-    [
      "ROM",
      8,
      7
+    ],
+    [
+     "MAR",
+     15,
+     6
+    ],
+    [
+     "LUK",
+     11,
+     6
     ]
    ],
    "p": "p-cyprian-of-carthage",
@@ -4473,6 +4465,164 @@
      "PSA",
      104,
      3
+    ]
+   ]
+  },
+  {
+   "id": "pseudo-ignatius",
+   "n": "Pseudo-Ignatius",
+   "c": 62,
+   "d": [
+    "4th century",
+    "l"
+   ],
+   "y": 350,
+   "bk": [
+    [
+     "DAN",
+     1
+    ],
+    [
+     "MAR",
+     1
+    ],
+    [
+     "LUK",
+     2
+    ],
+    [
+     "JOH",
+     12
+    ],
+    [
+     "ACT",
+     1
+    ],
+    [
+     "ROM",
+     4
+    ],
+    [
+     "1CO",
+     12
+    ],
+    [
+     "2CO",
+     2
+    ],
+    [
+     "GAL",
+     5
+    ],
+    [
+     "EPH",
+     6
+    ],
+    [
+     "PHI",
+     3
+    ],
+    [
+     "COL",
+     3
+    ],
+    [
+     "1TI",
+     3
+    ],
+    [
+     "2TI",
+     2
+    ],
+    [
+     "HEB",
+     1
+    ],
+    [
+     "1PE",
+     3
+    ],
+    [
+     "1JO",
+     1
+    ]
+   ],
+   "wk": [
+    [
+     "Epistle of Pseudo-Ignatius to the Tarsians",
+     21
+    ],
+    [
+     "Epistle of Pseudo-Ignatius to the Antiochians",
+     16
+    ],
+    [
+     "Epistle of Pseudo-Ignatius to the Philippians",
+     15
+    ],
+    [
+     "Epistle of Pseudo-Ignatius to Hero, a Deacon of Antioch",
+     8
+    ],
+    [
+     "Epistle of Pseudo-Ignatius to Hero",
+     1
+    ],
+    [
+     "Epistle of Pseudo-Ignatius to Mary at Neapolis",
+     1
+    ]
+   ],
+   "ch": [
+    [
+     "JOH",
+     1,
+     4
+    ],
+    [
+     "EPH",
+     4,
+     3
+    ],
+    [
+     "GAL",
+     6,
+     3
+    ],
+    [
+     "JOH",
+     6,
+     2
+    ],
+    [
+     "JOH",
+     17,
+     2
+    ],
+    [
+     "1PE",
+     5,
+     2
+    ],
+    [
+     "1CO",
+     8,
+     2
+    ],
+    [
+     "1CO",
+     12,
+     2
+    ],
+    [
+     "1CO",
+     15,
+     2
+    ],
+    [
+     "1CO",
+     16,
+     2
     ]
    ]
   },

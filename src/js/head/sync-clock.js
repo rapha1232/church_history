@@ -7,8 +7,9 @@
   function load(){ if(!T){ try{ T = JSON.parse(localStorage.getItem(K) || "{}") || {}; }catch(e){ T = {}; } } return T; }
   function flush(){ clearTimeout(tm); if(T) try{ set.call(localStorage, K, JSON.stringify(T)); }catch(e){} }
   function mark(st, k){ k = String(k); if(st !== localStorage || !mine(k)) return; load()[k] = Date.now(); clearTimeout(tm); tm = setTimeout(function(){ flush(); try{ dispatchEvent(new Event("hcc:changed")); }catch(e){} }, 400); }
-  S.setItem = function(k, v){ var old = this.getItem(k); set.apply(this, arguments); if(old !== String(v)) mark(this, k); };
+  function full(e){ if(e && (e.name === "QuotaExceededError" || e.name === "NS_ERROR_DOM_QUOTA_REACHED" || e.code === 22 || e.code === 1014)) try{ dispatchEvent(new Event("hcc:storage-full")); }catch(x){} }
+  S.setItem = function(k, v){ var old = this.getItem(k); try{ set.apply(this, arguments); }catch(e){ full(e); throw e; } if(old !== String(v)) mark(this, k); };
   S.removeItem = function(k){ var had = this.getItem(k) != null; rem.apply(this, arguments); if(had) mark(this, k); };
-  window.HCCSyncClock = {times: load, flush: flush, mine: mine, setRaw: function(k, v, t){ set.call(localStorage, k, v); load()[k] = t; }, removeRaw: function(k, t){ rem.call(localStorage, k); load()[k] = t; }};
+  window.HCCSyncClock = {times: load, flush: flush, mine: mine, setRaw: function(k, v, t){ try{ set.call(localStorage, k, v); }catch(e){ full(e); throw e; } load()[k] = t; }, removeRaw: function(k, t){ rem.call(localStorage, k); load()[k] = t; }};
   addEventListener("pagehide", flush);
 }catch(e){} })();

@@ -189,5 +189,6 @@ reference/ref-controversies.html
 reference/ref-myths.html
 reference/ref-bib.html
 reference/ref-register.html
+reference/ref-charter.html
 reference/ref-report.html
 reference/ref-images.html
