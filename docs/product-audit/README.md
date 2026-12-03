@@ -36,7 +36,7 @@ the market, and where the product could go. It was produced **before** any chang
 Supporting material:
 
 - [`screenshots/`](screenshots/): the current app, captured from the built `site/index.html` in Chromium (phone 390×844, desktop 1366×860).
-- [`design-previews/`](design-previews/): self-contained HTML prototypes of each design direction. Open `index.html`
+- [`design-previews/`](design-previews/): self-contained HTML prototypes of each design direction. [`all-directions.html`](design-previews/all-directions.html) bundles all five in one file that opens anywhere. Open `index.html`
   directly from disk; no build, no server, no network needed (fonts fall back to system serif/sans offline).
 
 ## Method
