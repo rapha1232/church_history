@@ -15,6 +15,7 @@ fi
 echo "ok   page builds from src/ and the build is deterministic"
 
 python3 tests/links.py "$TMP/a.html"
+python3 tests/licenses.py
 
 # the doctrine timeline: every quotation must still be found word for word in its source text
 python3 tools/doctrines.py > /dev/null

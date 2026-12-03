@@ -1,0 +1,69 @@
+# Licences of the texts and data
+
+Everything the app ships is in the public domain or under an open licence. This file lists each dataset, where it
+came from, its licence, the attribution it asks for, and the files that hold it. A CI check
+(`python3 tests/licenses.py`) fails if a folder or file in `site/bible/` is not named here.
+
+The app's own code is under the licence in [`LICENSE`](LICENSE). Narrative text written for this app (the seasons and
+episodes, reference pages, study notes) is part of this repository under the same licence.
+
+## Bible texts
+
+| Files | Content | Source | Licence | Attribution |
+|---|---|---|---|---|
+| `site/bible/kjv/` | King James Version, with Apocrypha (KJV, KJV+A) | eBible.org | Public domain (Crown patent applies in the UK only) | "King James Version (eBible.org edition, public domain)" |
+| `site/bible/web/` | World English Bible, with its Catholic and Orthodox canons (WEB, WEB-C, WEB-O) | eBible.org | Public domain | "World English Bible (eBible.org, public domain)" |
+| `site/bible/dra/` | Douay–Rheims, 1899 American edition | eBible.org | Public domain | |
+| `site/bible/lxx/` | Brenton, *The Septuagint Version of the Old Testament* (1851), English | eBible.org | Public domain | |
+| `site/bible/lxxg/` | The Septuagint Greek text as printed by Brenton | eBible.org | Public domain | |
+| `site/bible/vul/` | Vulgata Clementina | eBible.org | Public domain | |
+| `site/bible/arb/` | Arabic Van Dyck Bible | eBible.org | Public domain | |
+| `site/bible/grk/` | Greek New Testament (NA28 text), with word data | STEPBible.org, Tyndale House Cambridge: TAGNT | CC BY 4.0 | "STEPBible.org, Tyndale House Cambridge, CC BY 4.0" (shown in the study panel) |
+| `site/bible/wj.js` | Words of Jesus (red letters), as character ranges | eBible.org USFM `\wj` markers | Public domain | |
+| `site/bible/manifest.js` | List of editions and books, with each edition's source line | Built from the above | As above | |
+
+## Original languages, lexicons and study data
+
+| Files | Content | Source | Licence | Attribution |
+|---|---|---|---|---|
+| `site/bible/orig/` | Greek and Hebrew word data per verse (TAGNT, TAHOT) | STEPBible.org | CC BY 4.0 | "STEPBible.org, CC BY 4.0" |
+| `site/bible/lex/` | Greek and Hebrew lexicons (TBESG, TBESH) and the Greek form index | STEPBible.org | CC BY 4.0 | as above |
+| `site/bible/conc/` | Strong's-number concordance, built from the word data | STEPBible.org | CC BY 4.0 | as above |
+| `site/bible/names.js` | People and places in the Bible | STEPBible.org (TIPNR) | CC BY 4.0 | as above |
+| `site/bible/xref/` | Cross-references | OpenBible.info | CC BY | "Cross-references: OpenBible.info" |
+| `site/bible/arcs.js` | Chapter-level cross-reference arcs, built from the cross-references | OpenBible.info | CC BY | as above |
+| `site/bible/topics.js` | Topical index | OpenBible.info | CC BY | as above |
+| `site/bible/dcnt.js` | Allusions to the deuterocanon in the New Testament | Built by `tools/dc_allusions.py` from the texts above | As its sources | |
+
+## Church Fathers and early Christian texts
+
+| Files | Content | Source | Licence | Attribution |
+|---|---|---|---|---|
+| `site/bible/fath/` | The Fathers' commentary on the Bible: excerpts, each with an authenticity code (`tools/fathers_auth.py`) | HistoricalChristianFaith Commentaries Database; translations from the Ante-Nicene and Nicene and Post-Nicene Fathers and the Oxford *Catena Aurea* (1841–45), filtered to public-domain translations by `tools/fathers.py:public()` | Public domain (translations) | "via the HistoricalChristianFaith Commentaries Database" |
+| `site/bible/texts/*.js` (except `*.orig.js`) | Early Christian texts in English | CCEL editions of the ANF, NPNF, Lightfoot's *Apostolic Fathers* and others; each text names its edition and translator | Public domain (texts) | Edition and translator shown on every text |
+| `site/bible/texts/*.orig.js` (Greek, Latin) | Original-language texts | Open Greek and Latin (First1KGreek, csel-dev), digital editions of public-domain printed texts | **CC BY-SA 4.0** (kept in separate files, as share-alike requires) | Edition named in each file (`ed`, `lic`) |
+| `site/bible/texts/aphrahat.orig.js` (Syriac) | Aphrahat, *Demonstrations* | Parisot's edition (public domain), TEI by James E. Walters, Digital Syriac Corpus | CC BY 4.0 | "Digital Syriac Corpus, CC BY 4.0" |
+| `site/bible/doctrines.js` | Doctrine timelines: quotations, each verified against its source text at build time | Quotations from the public-domain texts above; selection and notes written for this app | As its sources | |
+| `site/bible/studies.js` | Ready-made studies: quotations verified against their sources | as above | As its sources | |
+
+## Calendars and readings
+
+| Files | Content | Source | Licence | Attribution |
+|---|---|---|---|---|
+| `site/bible/lect.js` | Book of Common Prayer (1979) daily office lectionary | reubenlillie/daily-office (JSON) | MIT (data); the 1979 BCP is public domain | |
+| `site/bible/lect2.js` | Catholic Mass reading references; Orthodox (OCA) lectionary | cpbjr/catholic-readings-api; brianglass/orthocal | MIT (references only, no liturgical text) | |
+| `site/bible/maro.js` | Maronite celebrations and reading references | Liturgical calendars of the Eparchy of Saint Maron of Brooklyn and the Eparchy of Saint Maron of Canada | Facts and references only; no liturgical text is copied | Named in the app |
+
+## Images, fonts and code
+
+| Files | Content | Source | Licence |
+|---|---|---|---|
+| `site/img/` | 344 pictures | Wikimedia Commons | Public domain or Creative Commons, per image; author, licence and source shown in the app (`src/data/IMG.json`) |
+| `android/assets/fonts/` | Literata, Source Sans 3, Atkinson Hyperlegible | Google Fonts | SIL Open Font License 1.1 |
+| `src/js/qrcode.js` | QR code generator | Kazuhiko Arase, qrcode-generator | MIT |
+
+## Not included, on purpose
+
+Modern copyrighted translations (NIV, ESV, NABRE, NRSV, NKJV), the text of the *Catechism of the Catholic Church*, and
+current copyrighted liturgical books are not shipped. A reader may add a translation they have the right to use with
+**Settings → Bible editions from a file**; it stays on their device.
