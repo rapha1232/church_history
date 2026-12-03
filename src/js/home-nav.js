@@ -282,12 +282,15 @@ function libIndex(){
 var rio = null;
 function reveal(){
   var h = art("home"); if(!h || !h.classList.contains("active") || reduce.matches || !("IntersectionObserver" in window)) return;
+  /* the stagger is set as panels come into view, by their order in that batch: panels are added to the shelves at
+     different moments by other scripts, so a delay taken from their position here would depend on timing */
   if(!rio) rio = new IntersectionObserver(function(es){
-    es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("hn-in"); en.target.classList.remove("hn-pre"); rio.unobserve(en.target); } });
+    var k = 0;
+    es.forEach(function(en){ if(en.isIntersecting){ en.target.style.setProperty("--hn-d", (k++ % 3) * 60 + "ms"); en.target.classList.add("hn-in"); en.target.classList.remove("hn-pre"); rio.unobserve(en.target); } });
   }, {rootMargin: "0px 0px -6% 0px"});
-  $$(".shelves > *", h).forEach(function(el, i){
+  $$(".shelves > *", h).forEach(function(el){
     if(el.dataset.hnr || el.hidden) return; el.dataset.hnr = "1";
-    if(el.getBoundingClientRect().top > innerHeight){ el.classList.add("hn-pre"); el.style.setProperty("--hn-d", (i % 3) * 60 + "ms"); rio.observe(el); }
+    if(el.getBoundingClientRect().top > innerHeight){ el.classList.add("hn-pre"); rio.observe(el); }
   });
 }
 
