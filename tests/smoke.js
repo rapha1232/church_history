@@ -119,6 +119,29 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
+  {
+    const p = await page(browser, 'looks', PHONE);
+    await p.goto(URL + '#ref-settings');
+    await p.waitForTimeout(1500);
+    const tok = () => p.evaluate(() => [document.documentElement.getAttribute('data-look'), getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(), document.documentElement.getAttribute('data-theme')]);
+    const codex = await tok();
+    if (codex[0] !== null) fail('looks', 'default look is ' + codex[0] + ', not Codex');
+    const picks = await p.$$eval('#ref-settings [data-look-pick]', x => x.map(b => b.dataset.lookPick));
+    if (picks.join() !== 'codex,lumen,stillness') fail('looks', 'Settings offers ' + picks.join());
+    await p.click('#ref-settings [data-look-pick="lumen"]');
+    const lumen = await tok();
+    if (lumen[0] !== 'lumen' || lumen[1] === codex[1] || lumen[2] !== codex[2]) fail('looks', 'Lumen: ' + lumen.join(' '));
+    await p.click('#ref-settings [data-look-pick="stillness"]');
+    await p.reload(); await p.waitForTimeout(1200);
+    const still = await tok();
+    if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness after reload: ' + still.join(' '));
+    await p.click('#ref-settings [data-look-pick="codex"]');
+    if ((await tok())[0] !== null) fail('looks', 'Codex did not come back');
+    if (!failures.some(f => f.startsWith('looks'))) console.log('  ok   looks');
+    await p.close();
+  }
+
   // Storage full: the reader is told, with a way to back up (BUG-12)
   {
     const p = await page(browser, 'storage-full', PHONE);

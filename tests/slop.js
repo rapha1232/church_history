@@ -10,7 +10,8 @@ const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const URL = 'file://' + path.join(ROOT, 'site', 'index.html');
 const PHONE = { width: 390, height: 844 }, DESK = { width: 1280, height: 900 };
-const THEMES = ['dark', 'light', 'sepia'];
+// 'dark:lumen' is the night theme in the Lumen look (src/css/looks.css)
+const THEMES = ['dark', 'light', 'sepia', 'dark:lumen', 'light:lumen', 'dark:stillness', 'light:stillness'];
 const ACCENTS = ['', 'blue', 'green', 'gold', 'rose', 'purple'];
 const MAIN = ['#home', '#series', '#vol-iv', '#iv-6', '#library', '#bible~web~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
   '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions',
@@ -138,7 +139,7 @@ function scan() {
     await p.goto(URL + hash);
     await p.waitForTimeout(1200);
     for (const theme of THEMES) {
-      await p.evaluate(t => document.documentElement.setAttribute('data-theme', t), theme);
+      await p.evaluate(t => { const [th, lk] = t.split(':'), r = document.documentElement; r.setAttribute('data-theme', th); if (lk) r.setAttribute('data-look', lk); else r.removeAttribute('data-look'); }, theme);
       await p.waitForTimeout(400);
       for (const f of await p.evaluate(scan)) note(theme + ' ' + (vp === PHONE ? 'phone' : 'desktop') + ' ' + hash, f);
     }
@@ -149,7 +150,7 @@ function scan() {
   await p.goto(URL + '#home'); await p.waitForTimeout(1200);
   for (const theme of THEMES) for (const a of ACCENTS) {
     const v = await p.evaluate(([t, a]) => {
-      const r = document.documentElement; r.setAttribute('data-theme', t);
+      const r = document.documentElement, [th, lk] = t.split(':'); r.setAttribute('data-theme', th); if (lk) r.setAttribute('data-look', lk); else r.removeAttribute('data-look');
       if (a) r.setAttribute('data-accent', a); else r.removeAttribute('data-accent');
       return getComputedStyle(r).getPropertyValue('--accent').trim().toLowerCase();
     }, [theme, a]);

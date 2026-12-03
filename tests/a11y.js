@@ -15,7 +15,8 @@ const PHONE = { width: 390, height: 844 }, DESK = { width: 1280, height: 900 };
 const ROUTES = ['#home', '#series', '#iv-6', '#library', '#bible~web~JOH~3~16', '#bible~arb~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
   '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions', '#ref-rites', '#ref-maronite',
   '#ref-places~nicaea', '#ref-writers~augustine-of-hippo', '#ref-easter', '#ref-sidebyside', '#ref-fathers~euseb-he3'];
-const THEMES = (process.env.A11Y_THEMES || 'dark,light,sepia').split(',');
+// A theme can name a look too: 'dark:lumen' is the night theme in the Lumen look (src/css/looks.css).
+const THEMES = (process.env.A11Y_THEMES || 'dark,light,sepia,dark:lumen,light:lumen,dark:stillness,light:stillness').split(',');
 
 // Rules with known, accepted exceptions: [rule id, CSS selector fragment, reason]. Keep this list short and explain each entry.
 const KNOWN = [];
@@ -25,10 +26,10 @@ const KNOWN = [];
   const found = [], report = process.env.A11Y_REPORT === '1';
   for (const theme of THEMES) for (const vp of [PHONE, DESK]) for (const hash of ROUTES) {
     const p = await browser.newPage({ viewport: vp });
-    await p.addInitScript(t => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('theme', t); } catch (e) {} }, theme);
+    await p.addInitScript(t => { try { const [th, lk] = t.split(':'); localStorage.setItem('hcc.onb', '1'); localStorage.setItem('theme', th); if (lk) localStorage.setItem('hcc.look', JSON.stringify(lk)); } catch (e) {} }, theme);
     await p.goto(URL + hash);
     await p.waitForTimeout(1500);
-    await p.evaluate(t => document.documentElement.setAttribute('data-theme', t), theme);
+    await p.evaluate(t => { const [th, lk] = t.split(':'); document.documentElement.setAttribute('data-theme', th); if (lk) document.documentElement.setAttribute('data-look', lk); }, theme);
     await p.waitForTimeout(900); // let the theme's colour transitions finish
     await p.addScriptTag({ content: AXE });
     const res = await p.evaluate(async () => {

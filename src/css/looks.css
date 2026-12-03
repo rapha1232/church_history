@@ -1,0 +1,81 @@
+/* ================= Looks: Codex (default), Lumen, Stillness =================
+   A look changes the character of the whole app; the theme (night, light, sepia) still sets day or night.
+   Codex is the design in design.css and has no attribute. <html data-look="lumen|stillness"> switches to:
+     Lumen       clean and modern: neutral surfaces, white cards, gold accent, rounder corners, no drop caps
+     Stillness   quiet and contemplative: one paper colour, no shadows, umber accent, generous reading
+   DESIGN.md §9 describes both. Neither look brings a new font, glass, gradients or pure black.
+   Surface tokens and accent tokens are set separately: the accent a reader chose (data-accent) always wins. */
+
+/* ---------- Lumen ---------- */
+:root:root[data-look="lumen"]{
+  --paper:#f5f4f0; --panel:#ffffff; --elev:#ffffff; --ink:#141414; --muted:#5f5b53;
+  --rule:#e4e1d9; --rule-strong:#8a857a;
+  --wash:#efede7; --wash2:#efede7; --vellum:#fafaf7; --shade:rgba(20,20,20,.06); --img-bg:#e4e1d9;
+  --r-sm:8px; --r-md:14px; --r-lg:20px; --radius:14px;
+  --shadow-1:0 1px 2px rgba(20,20,20,.05),0 4px 14px rgba(20,20,20,.05);
+  --shadow-2:0 2px 6px rgba(20,20,20,.07),0 14px 36px rgba(20,20,20,.10);
+}
+:root:root[data-look="lumen"]:not([data-accent]){ --accent:#7d5f18; --rubric:#7d5f18; --accent-ink:#ffffff; --wj:#9a2a1e; }
+:root:root[data-look="lumen"][data-theme="dark"]{
+  --paper:#141312; --panel:#1b1a19; --elev:#242321; --ink:#f2f0ea; --muted:#a8a49b;
+  --rule:#2e2c29; --rule-strong:#6b675f;
+  --wash:#232220; --wash2:#232220; --vellum:#181716; --shade:rgba(0,0,0,.35); --img-bg:#262422;
+  --shadow-1:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);
+  --shadow-2:0 2px 6px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.4);
+}
+:root:root[data-look="lumen"][data-theme="dark"]:not([data-accent]){ --accent:#d9b866; --rubric:#d9b866; --accent-ink:#1c1503; --wj:#f08f7c; }
+:root:root[data-look="lumen"][data-theme="sepia"]{ --panel:#fbf5e6; --elev:#fdf8ec; }
+:root:root[data-look="lumen"][data-theme="sepia"]:not([data-accent]){ --accent:#7a5512; --rubric:#7a5512; }
+@media (prefers-color-scheme: dark){
+  :root:root[data-look="lumen"]:not([data-theme]){
+    --paper:#141312; --panel:#1b1a19; --elev:#242321; --ink:#f2f0ea; --muted:#a8a49b;
+    --rule:#2e2c29; --rule-strong:#6b675f;
+    --wash:#232220; --wash2:#232220; --vellum:#181716; --shade:rgba(0,0,0,.35); --img-bg:#262422;
+    --shadow-1:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);
+    --shadow-2:0 2px 6px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.4);
+  }
+  :root:root[data-look="lumen"]:not([data-theme]):not([data-accent]){ --accent:#d9b866; --rubric:#d9b866; --accent-ink:#1c1503; --wj:#f08f7c; }
+}
+/* Lumen headings: the same serif, set tighter */
+[data-look="lumen"] h1,[data-look="lumen"] h2,[data-look="lumen"] h3{letter-spacing:-.022em}
+/* drop caps belong to the manuscript look */
+[data-look="lumen"] article[data-ep]>.coldopen+p::first-letter{float:none!important;font-size:inherit!important;line-height:inherit!important;padding:0!important;color:inherit!important;font-family:inherit!important;font-weight:inherit!important}
+
+/* ---------- Stillness ---------- */
+:root:root[data-look="stillness"]{
+  --paper:#f6f3ee; --panel:#f6f3ee; --elev:#fbf9f5; --ink:#2a2723; --muted:#675f55;
+  --rule:#e4ded4; --rule-strong:#8f8576;
+  --wash:#efebe4; --wash2:#efebe4; --vellum:#f6f3ee; --shade:rgba(42,39,35,.05); --img-bg:#e6e0d6;
+  --r-sm:4px; --r-md:6px; --r-lg:10px; --radius:6px;
+  --shadow-1:none; --shadow-2:0 0 0 1px var(--rule);
+  --measure:60ch;
+}
+:root:root[data-look="stillness"]:not([data-accent]){ --accent:#7a5a3a; --rubric:#7a5a3a; --accent-ink:#ffffff; --wj:#8e3b2a; }
+:root:root[data-look="stillness"][data-theme="dark"]{
+  --paper:#12110f; --panel:#12110f; --elev:#1b1a17; --ink:#e6e0d4; --muted:#a0988a;
+  --rule:#2a2722; --rule-strong:#615a4f;
+  --wash:#1c1a17; --wash2:#1c1a17; --vellum:#12110f; --shade:rgba(0,0,0,.3); --img-bg:#211f1b;
+}
+:root:root[data-look="stillness"][data-theme="dark"]:not([data-accent]){ --accent:#c9a77c; --rubric:#c9a77c; --accent-ink:#1a1309; --wj:#e39a86; }
+:root:root[data-look="stillness"][data-theme="sepia"]{ --panel:#f3ead6; --vellum:#f3ead6; }
+:root:root[data-look="stillness"][data-theme="sepia"]:not([data-accent]){ --accent:#76532f; --rubric:#76532f; }
+@media (prefers-color-scheme: dark){
+  :root:root[data-look="stillness"]:not([data-theme]){
+    --paper:#12110f; --panel:#12110f; --elev:#1b1a17; --ink:#e6e0d4; --muted:#a0988a;
+    --rule:#2a2722; --rule-strong:#615a4f;
+    --wash:#1c1a17; --wash2:#1c1a17; --vellum:#12110f; --shade:rgba(0,0,0,.3); --img-bg:#211f1b;
+  }
+  :root:root[data-look="stillness"]:not([data-theme]):not([data-accent]){ --accent:#c9a77c; --rubric:#c9a77c; --accent-ink:#1a1309; --wj:#e39a86; }
+}
+/* quieter type: lighter headings, more air between lines, no drop caps */
+[data-look="stillness"] h1,[data-look="stillness"] h2,[data-look="stillness"] h3{font-weight:500;letter-spacing:-.01em}
+[data-look="stillness"] main p,[data-look="stillness"] .bv{line-height:1.8}
+[data-look="stillness"] article[data-ep]>.coldopen+p::first-letter{float:none!important;font-size:inherit!important;line-height:inherit!important;padding:0!important;color:inherit!important;font-family:inherit!important;font-weight:inherit!important}
+
+/* ---------- the look picker (Settings, reading panel, onboarding) ---------- */
+.look-row{display:flex;gap:8px;flex-wrap:wrap}
+.look-row button{flex:1 1 0;min-width:88px;min-height:44px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:600 .9rem/1.2 var(--font-ui);text-align:left;cursor:pointer}
+.look-row button small{font-weight:400;font-size:.78rem;color:var(--muted)}
+.look-row button[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.look-row button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

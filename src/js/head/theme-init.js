@@ -1,1 +1,1 @@
-try{if(!localStorage.getItem("theme"))document.documentElement.setAttribute("data-theme","dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}
+try{if(!localStorage.getItem("theme"))document.documentElement.setAttribute("data-theme","dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")};try{var L=JSON.parse(localStorage.getItem("hcc.look")||"null");if(L==="lumen"||L==="stillness")document.documentElement.setAttribute("data-look",L)}catch(e){}
