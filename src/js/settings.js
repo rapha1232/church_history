@@ -203,13 +203,16 @@ function saveFile(){
   var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([json], {type: "application/json"})); a.download = name;
   document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 }
+function toast(m){ if(window.HCCToast) HCCToast(m); else alert(m); }
 function readFile(f, cb){ var r = new FileReader(); r.onload = function(){ cb(String(r.result || "")); }; r.onerror = function(){ cb(""); }; r.readAsText(f); }
 function loadBackup(f){
   readFile(f, function(txt){
     var b; try{ b = JSON.parse(txt); }catch(e){ b = null; }
-    if(!b || b.app !== "church-history"){ alert(t("This file is not a Church History backup.")); return; }
-    if(!confirm(t("Replace your reading progress on this device with the file’s?"))) return;
-    restore(b); mirror(true); alert(t("Restored your reading progress.")); location.reload();
+    var ck = window.HCCSchema ? HCCSchema.backup(b, mine) : {ok: !!(b && b.app === "church-history"), value: b};
+    if(!ck.ok){ toast(t(ck.error || "This file is not a Church History backup.")); return; }
+    function go(){ restore(ck.value); mirror(true); toast(t("Restored your reading progress.")); setTimeout(function(){ location.reload(); }, 900); }
+    if(!window.HCCAsk){ if(confirm(t("Replace your reading progress on this device with the file’s?"))) go(); return; }
+    HCCAsk({title: t("Replace what is on this device?"), text: t("Your notes, bookmarks, progress and settings on this device are replaced by the file’s. To keep both, use Merge from a file instead."), list: HCCSchema.summary(ck.value.data), ok: t("Replace")}, function(y){ if(y) go(); });
   });
 }
 /* the app keeps a copy outside the WebView (and in Android's backup), refreshed whenever something changed */

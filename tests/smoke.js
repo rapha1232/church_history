@@ -124,6 +124,9 @@ async function finish(browser) {
     const input = await p.$('input[type=file][data-st="import"]');
     if (!input) { fail('studies-import', 'the Import a study file button is missing'); await p.close(); return finish(browser); }
     await input.setInputFiles(fixture);
+    await p.waitForTimeout(400);
+    if (!(await p.$('.hcc-ask [data-ask="1"]'))) fail('studies-import', 'no confirmation sheet before import');
+    else await p.click('.hcc-ask [data-ask="1"]');
     await p.waitForTimeout(2500);
     const n = await p.$$eval('.st-it', x => x.length);
     if (n !== 3) fail('studies-import', 'expected 3 items after import, found ' + n);
@@ -144,6 +147,25 @@ async function finish(browser) {
     const lab = await p.$$eval('.st-it.t-verse .st-head', x => x.map(e => e.textContent));
     if (!lab.length || !/DRA/.test(lab[0])) fail('studies-import', 'Default Bible (DRA) not applied: ' + lab.join(' | '));
     if (!failures.some(f => f.startsWith('studies-import'))) console.log('  ok   studies-import');
+    await p.close();
+  }
+
+  // Studies: a hostile study file runs no script and makes no javascript: link (BUG-01, BUG-02)
+  {
+    const p = await page(browser, 'studies-xss', PHONE);
+    await p.goto(URL + '#studies');
+    await p.waitForTimeout(1200);
+    await (await p.$('input[type=file][data-st="import"]')).setInputFiles(path.join(__dirname, 'fixtures', 'evil.study.json'));
+    await p.waitForTimeout(400);
+    const ask = await p.$('.hcc-ask [data-ask="1"]');
+    if (ask) await ask.click();
+    await p.waitForTimeout(1500);
+    const pwn = await p.evaluate(() => [window.__pwn0, window.__pwn1, window.__pwn2, window.__pwn3].filter(Boolean).length);
+    if (pwn) fail('studies-xss', pwn + ' injected script(s) ran');
+    const js = await p.$$eval('a[href]', x => x.filter(a => /^javascript:/i.test(a.getAttribute('href'))).length);
+    if (js) fail('studies-xss', js + ' javascript: link(s) rendered');
+    if (await p.$$eval('.st-it', x => x.length) !== 3) fail('studies-xss', 'the three items were not kept as safe notes');
+    if (!failures.some(f => f.startsWith('studies-xss'))) console.log('  ok   studies-xss');
     await p.close();
   }
 
