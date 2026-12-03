@@ -16,7 +16,7 @@ var MON = ["January","February","March","April","May","June","July","August","Se
 var TR = {R:["Roman","Roman Catholic"], B:["Byzantine","Orthodox and Byzantine Catholic"], M:["Maronite","Maronite"], A:["Anglican","Church of England"],
   C:["Coptic","Coptic Orthodox"], T:["Ethiopian","Ethiopian and Eritrean Orthodox Tewahedo"], H:["Armenian","Armenian Apostolic"]};
 var HASH = {roman: "R", byzantine: "B", maronite: "M", anglican: "A", coptic: "C", ethiopian: "T", armenian: "H"};
-var DEF = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M"}[get("hcc.trad","")] || "";
+var DEF = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H"}[get("hcc.trad","")] || "";
 var st = get("hcc.cal", {t: DEF, y: 0});
 
 /* ---------- dates ---------- */
@@ -141,6 +141,8 @@ function route(){
   if(t === "M") setTimeout(function(){ var b = $("#calMaro"); if(b){ b.scrollIntoView({block: "start"}); scrollBy(0, -70); } }, 400);
 }
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
+/* Settings → Your tradition: the calendar follows at once */
+addEventListener("hcc:trad", function(){ st.t = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H"}[get("hcc.trad","")] || ""; put("hcc.cal", st); try{ render(); }catch(e){} });
 
 /* ---------- home: today in the Church's year ----------
    Each commemoration links to the episode or person it belongs to, and to the passage of Scripture read for it

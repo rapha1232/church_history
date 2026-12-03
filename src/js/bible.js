@@ -59,7 +59,8 @@ function verses(list, b, hl){
   });
   return out + (open ? "</p>" : "");
 }
-function ltag(ed){ var e = ED[ed]; return e && e.rtl ? ' dir="rtl" lang="'+(e.lang||"ar")+'"' : ""; }
+var ELANG = {lxxg: "grc", vul: "la", arb: "ar"};   /* screen readers and hyphenation need the language of the text */
+function ltag(ed){ var e = ED[ed]; if(!e) return ""; if(e.rtl) return ' dir="rtl" lang="'+(e.lang||"ar")+'"'; var l = e.lang || ELANG[ed]; return l && l !== "en" ? ' lang="'+l+'"' : ""; }
 function bname(ed, b){ var i = ED[ed].idx[b]; return i == null ? b : ED[ed].books[i][2]; }
 function shortName(ed, b){ return bname(ed, b).replace(/\s*\(.*\)$/, ""); }
 
@@ -126,6 +127,8 @@ window.HCCBiblePickOpen = function(){ return !pkr.hidden; }; window.HCCBiblePick
 window.HCCVerseBarOpen = function(){ return !act.hidden; }; window.HCCVerseBarClose = function(){ hideAct(); };
 function save(){ put("hcc.bible", st); }
 /* the Bible page is #bible, or #bible~ed~BOOK~chapter: the address always carries the passage being read (audit BUG-04) */
+/* Settings → Your tradition changes the edition and lectionary (js/look.js wrote them to storage) */
+addEventListener("hcc:trad", function(){ var b = get("hcc.bible", {}); if(b.ed && ED[b.ed]) st.ed = b.ed; if(b.lt) st.lt = b.lt; save(); rendered = false; });
 function onBible(){ return /^#bible(~|$)/.test(location.hash); }
 function syncUrl(){
   if(!onBible() || mode !== "read") return;

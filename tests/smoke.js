@@ -102,6 +102,23 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Settings → Your tradition: can be changed after onboarding, includes the Oriental churches, and the calendar follows
+  {
+    const p = await page(browser, 'tradition', PHONE);
+    await p.goto(URL + '#ref-settings');
+    await p.waitForTimeout(1500);
+    const opts = await p.$$eval('#setTrad option', x => x.map(o => o.value));
+    if (!['coptic', 'ethiopian', 'armenian', 'syriac', 'catholic', 'orthodox'].every(v => opts.includes(v))) fail('tradition', 'Settings lacks traditions: ' + opts.join(','));
+    await p.selectOption('#setTrad', 'coptic');
+    await p.waitForTimeout(500);
+    await p.evaluate(() => { location.hash = 'ref-calendar'; });
+    await p.waitForTimeout(1200);
+    const r = await p.evaluate(() => [JSON.parse(localStorage.getItem('hcc.cal') || '{}').t, JSON.parse(localStorage.getItem('hcc.bible') || '{}').ed]);
+    if (r[0] !== 'C' || r[1] !== 'webo') fail('tradition', 'after choosing Coptic: calendar ' + r[0] + ', Bible ' + r[1]);
+    if (!failures.some(f => f.startsWith('tradition'))) console.log('  ok   tradition');
+    await p.close();
+  }
+
   // Arabic Bible: right to left, and the text loads
   {
     const p = await page(browser, 'bible-arabic-text', PHONE);
