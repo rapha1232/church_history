@@ -38,6 +38,7 @@ function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h
 function route(){ var h = hashId() || "home"; show(h, h); }
 window.addEventListener("hashchange", route);
 document.addEventListener("click", function(e){
+  if(e.defaultPrevented) return;   /* a page script already handled this link (e.g. the Library's index of sections) */
   var l = e.target.closest('a[href^="#"]');
   if(!l) return;
   var h = l.getAttribute("href").slice(1);
@@ -54,7 +55,10 @@ articles.forEach(function(a){
   a.appendChild(p);
 });
 document.addEventListener("keydown", function(e){
-  if(e.target.matches("input,textarea")) { if(e.key==="Escape"){ e.target.blur(); hideResults(); } return; }
+  if(e.target.matches("input,textarea,select,[contenteditable],[contenteditable] *")) { if(e.key==="Escape" && !e.target.matches("select")){ e.target.blur(); hideResults(); } return; }
+  if(e.ctrlKey || e.metaKey || e.altKey) return;
+  var dlg = $$('[aria-modal="true"]').some(function(d){ return !d.hidden && d.getClientRects().length > 0 && getComputedStyle(d).visibility !== "hidden"; });
+  if(dlg && e.key !== "Escape") return;   /* a full-screen view is open: only its own keys */
   if(e.key==="/"){ e.preventDefault(); $("#q").focus(); }
   else if(e.key==="Escape"){ hidePop(); document.body.classList.remove("navopen"); }
   else if(e.key==="]" || e.key==="["){ var i=order.indexOf(current.id); var t=order[i+(e.key==="]"?1:-1)]; if(t) location.hash=t; }

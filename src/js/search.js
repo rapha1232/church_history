@@ -113,7 +113,7 @@ function render(){
     var TH = {}; PR.themes.forEach(function(t){ TH[t[0]] = t[1]; });
     var ph = PR.list.map(function(p){ var hay = norm([p.t, p.src, p.x || "", p.th.map(function(t){ return TH[t]; }).join(" ")].join(" ")), tt = norm(p.t), sc = 0;
       for(var i = 0; i < toks.length; i++){ if(hay.indexOf(toks[i]) < 0) return null; sc += tt.indexOf(toks[i]) >= 0 ? 10 : 1; } return [sc, p]; }).filter(Boolean).sort(function(a, b){ return b[0] - a[0]; });
-    if(ph.length){ any = true; counts.push(["prayers", "Prayers", ph.length]); html += '<div class="sx-g" data-sxg="prayers"><p class="sx-h">Prayers <span>'+ph.length+'</span></p>' + ph.slice(0, FILT === "prayers" ? 40 : 5).map(function(x){ var p = x[1]; return '<a href="#prayers" data-sxpr="'+esc(p.id)+'"><span class="rt">'+esc(p.t)+'</span><span class="rs">'+esc(p.src)+'</span></a>'; }).join("") + '</div>'; }
+    if(ph.length){ any = true; counts.push(["prayers", "Prayers", ph.length]); html += '<div class="sx-g" data-sxg="prayers"><p class="sx-h">Prayers <span>'+ph.length+'</span></p>' + ph.slice(0, FILT === "prayers" ? 40 : 5).map(function(x){ var p = x[1]; return '<a href="#prayers" data-sxpr="'+esc(p.id)+'"><span class="rt">'+esc(p.t)+'</span><span class="rs">'+esc(p.src || "My prayer")+'</span></a>'; }).join("") + '</div>'; }
   }
   /* the Bible: its text, and the Greek and Hebrew lexicon */
   var B = window.HCCBible || {}, sid = !bref && B.strong ? B.strong(str) : null, script = /[\u0370-\u03ff\u1f00-\u1fff\u0590-\u05ff]/.test(str);
