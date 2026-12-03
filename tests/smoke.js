@@ -74,6 +74,34 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Bible links: chapter clamped in the bar, the address carries the passage, bad books and missing books are announced
+  {
+    const p = await page(browser, 'bible-links', PHONE);
+    const toast = () => p.evaluate(() => { const t = document.querySelector('.hcc-toast.on'); return t ? t.textContent : ''; });
+    await p.goto(URL + '#series');
+    await p.waitForTimeout(800);
+    await p.evaluate(() => { location.hash = 'bible~kjv~JOH~99~1'; });
+    await p.waitForTimeout(1500);
+    const bar = await p.$eval('#bible .bib-chip.bk', b => b.textContent.trim());
+    if (!/^John 21\b/.test(bar)) fail('bible-links', 'bar shows "' + bar + '" for John 99 (expected John 21)');
+    if (!/21 chapters/.test(await toast())) fail('bible-links', 'no notice that John has 21 chapters');
+    const h = await p.evaluate(() => location.hash);
+    if (h !== '#bible~kjv~JOH~21') fail('bible-links', 'address is ' + h + ' (expected #bible~kjv~JOH~21)');
+    await p.goBack(); await p.waitForTimeout(800);
+    const back = await p.evaluate(() => document.querySelector('main > article.active').id);
+    if (back !== 'series') fail('bible-links', 'Back went to ' + back + ' (expected the page before)');
+    await p.evaluate(() => { location.hash = 'bible~kjv~XYZ~1'; });
+    await p.waitForTimeout(1200);
+    const on = await p.evaluate(() => document.querySelector('main > article.active').id);
+    if (on !== 'bible') fail('bible-links', 'an unknown book left the Bible for ' + on);
+    if (!/No book called/.test(await toast())) fail('bible-links', 'no message for an unknown book');
+    await p.evaluate(() => { location.hash = 'bible~arb~TOB~1~1'; });
+    await p.waitForTimeout(1500);
+    if (!/does not include Tobit/.test(await toast())) fail('bible-links', 'Arabic → Tobit changed edition without saying so');
+    if (!failures.some(f => f.startsWith('bible-links'))) console.log('  ok   bible-links');
+    await p.close();
+  }
+
   // Arabic Bible: right to left, and the text loads
   {
     const p = await page(browser, 'bible-arabic-text', PHONE);
@@ -289,7 +317,7 @@ async function finish(browser) {
     await p.keyboard.press('Enter');
     await p.waitForTimeout(1500);
     const r = await p.evaluate(() => ({ hash: location.hash, st: window.HCCBible && HCCBible.state(), hl: (document.querySelector('#bible .bv.hl') || {}).dataset }));
-    if (r.hash !== '#bible' || !r.st || r.st.b !== 'JOH' || r.st.c !== 3 || !r.hl || r.hl.v !== '36') fail('search-bible-ref', 'expected John 3:36, got ' + JSON.stringify(r));
+    if (!/^#bible(~|$)/.test(r.hash) || !r.st || r.st.b !== 'JOH' || r.st.c !== 3 || !r.hl || r.hl.v !== '36') fail('search-bible-ref', 'expected John 3:36, got ' + JSON.stringify(r));
     else console.log('  ok   search-bible-ref');
     await p.close();
   }
