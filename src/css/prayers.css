@@ -77,6 +77,28 @@ body.pr-slow-on{overflow:hidden}
 .pr-snav{position:sticky;bottom:0;display:flex;justify-content:center;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--rule)}
 @keyframes prIn{from{opacity:0}to{opacity:1}}
 
+/* prayers of your own */
+.pr-tabs>.btn-sm{min-height:36px}
+.pr-write{max-width:46rem;margin:0 0 20px;padding:18px 18px 16px;border:1px solid var(--rule-strong);border-radius:var(--r-md);background:var(--panel);scroll-margin-top:80px}
+.pr-write[hidden]{display:none}
+.pr-write h3{margin:0 0 6px;font-size:1.2rem}
+.pr-fld{display:grid;gap:6px;margin:0 0 14px;min-width:0}
+.pr-fld>label,.pr-wth legend{font:600 13px var(--font-ui);color:var(--muted)}
+.pr-fld input[type="text"],.pr-fld textarea{width:100%;box-sizing:border-box;min-height:44px;padding:10px 12px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--elev);color:var(--ink);font:15px/1.5 var(--font-ui)}
+.pr-fld textarea{font:1rem/1.6 var(--font-body);resize:vertical}
+.pr-fld [aria-invalid="true"]{border-color:var(--rubric)}
+.pr-hint{margin:0;font:12.5px/1.45 var(--font-ui);color:var(--muted)}
+.pr-err{margin:0;font:600 13px/1.45 var(--font-ui);color:var(--rubric)}
+.pr-err[hidden]{display:none}
+.pr-wth{border:0;padding:0}
+.pr-wth legend{padding:0;margin:0 0 6px}
+.pr-wth>div{display:flex;flex-wrap:wrap;gap:6px}
+.pr-chk{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 12px 4px 10px;border:1px solid var(--rule);border-radius:999px;font:13.5px var(--font-ui);color:var(--ink);cursor:pointer}
+.pr-chk:has(input:checked){border-color:var(--ink)}
+.pr-chk input{margin:0;accent-color:var(--accent)}
+.pr-empty{max-width:46rem}
+.pr-empty .btn-sm{margin-top:10px}
+
 /* home */
 .pr-home{position:relative;margin:0 0 34px;padding:22px 22px 18px;border-radius:14px;background:var(--panel);border:1px solid var(--rule)}
 .pr-home h3{margin:0 0 10px;font-size:1.25rem}

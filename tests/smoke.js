@@ -289,6 +289,55 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Prayers of your own: the form checks its fields, the prayer is listed under Mine, found by its theme,
+  // edited, kept in storage, and the [ ] page keys do nothing while "Pray slowly" is open
+  {
+    const p = await page(browser, 'prayers-own', PHONE);
+    await p.goto(URL + '#prayers');
+    await p.waitForTimeout(1500);
+    await p.click('#prayers [data-prw="new"]');
+    await p.click('#prWrite button[type="submit"]');
+    const errs = await p.evaluate(() => !document.getElementById('prwTe').hidden && !document.getElementById('prwXe').hidden);
+    await p.fill('#prwT', 'For my <family>');
+    await p.fill('#prwX', 'Lord, keep them safe.\n\nAmen.');
+    await p.check('#prWrite .pr-wth input[value="family"]');
+    await p.click('#prWrite button[type="submit"]');
+    await p.waitForTimeout(400);
+    const mine = await p.evaluate(() => ({ tab: document.querySelector('[data-prtab="mine"]').textContent, title: (document.querySelector('#prResults .pr-t') || {}).textContent }));
+    await p.click('#prResults [data-pra="edit"]');
+    await p.fill('#prwT', 'For my family');
+    await p.click('#prWrite button[type="submit"]');
+    await p.waitForTimeout(300);
+    await p.click('#prayers .pr-th[data-prth="family"]');
+    await p.waitForTimeout(300);
+    const inTheme = await p.$$eval('#prResults .pr-t', t => t.some(x => x.textContent === 'For my family'));
+    const stored = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.prayers.own') || '[]'));
+    const card = '#prResults .pr-card:has(.pr-t:text-is("For my family"))';
+    if (!(await p.$eval(card, d => d.open))) await p.click(card + ' summary');
+    await p.click(card + ' [data-pra="slow"]');
+    await p.keyboard.press(']');
+    await p.waitForTimeout(300);
+    const stayed = await p.evaluate(() => location.hash);
+    if (!errs || mine.tab !== 'Mine · 1' || mine.title !== 'For my <family>' || !inTheme || stored.length !== 1 || stored[0].t !== 'For my family' || stayed !== '#prayers')
+      fail('prayers-own', JSON.stringify({ errs, mine, inTheme, stored: stored.map(s => s.t), stayed }));
+    else console.log('  ok   prayers-own');
+    await p.close();
+  }
+
+  // Library: the index of sections scrolls to the section (the router used to send it back to the top)
+  {
+    const p = await page(browser, 'library-index', PHONE);
+    await p.goto(URL + '#library');
+    await p.waitForTimeout(1500);
+    const n = await p.$$eval('#library .hn-lidx a', a => a.length);
+    await p.click('#library .hn-lidx a >> nth=4');
+    await p.waitForTimeout(1200);
+    const r = await p.evaluate(() => { const a = document.querySelectorAll('#library .hn-lidx a')[4], s = a && document.getElementById(a.dataset.to); return { y: scrollY, top: s ? Math.round(s.getBoundingClientRect().top) : -1, cur: a && a.getAttribute('aria-current') }; });
+    if (n < 5 || r.y < 200 || r.top < 0 || r.top > 300 || r.cur !== 'true') fail('library-index', JSON.stringify(Object.assign({ n }, r)));
+    else console.log('  ok   library-index');
+    await p.close();
+  }
+
   // Bible tools: lexicon, the Fathers on a passage, parallel passages
   {
     const p = await page(browser, 'bible-tools', DESK);
