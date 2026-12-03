@@ -1,9 +1,9 @@
 """Fathers on each verse: public-domain excerpts from the HistoricalChristianFaith Commentaries-Database -> site/bible/fath/<group>.js"""
 import os, re, json, collections, html as H, sys
-sys.path.insert(0, '/home/user/church/tools')
-import fdates
-R = '/home/user/church/'
-SRC = R + 'dl/hccf/'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fdates, fathers_auth
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
+SRC = os.environ.get('HCCF', R + 'dl/hccf/')   # a checkout of HistoricalChristianFaith/Commentaries-Database
 OUT = R + 'site/bible/fath/'
 NAMES = {'Genesis': 'GEN', 'Exodus': 'EXO', 'Leviticus': 'LEV', 'Numbers': 'NUM', 'Deuteronomy': 'DEU', 'Joshua': 'JOS', 'Judges': 'JDG', 'Ruth': 'RUT', '1 Samuel': '1SA', '2 Samuel': '2SA',
  '1 Kings': '1KI', '2 Kings': '2KI', '1 Chronicles': '1CH', '2 Chronicles': '2CH', 'Ezra': 'EZR', 'Nehemiah': 'NEH', 'Esther': 'EST', 'Job': 'JOB', 'Psalms': 'PSA', 'Proverbs': 'PRO', 'Ecclesiastes': 'ECC',
@@ -67,7 +67,10 @@ for d in os.listdir(SRC):
             if 'Catena Aurea' in st:   # the Catena quotes many Fathers: the speaker is usually named at the start
                 mm = re.match(r'^([A-Z][A-Za-z .]{2,40}?)(?:\s*\([^)]*\))?\s*:\s*', q)
                 if mm and len(mm.group(1).split()) <= 4 and not re.match(r'^(It|There|And|But|This|The|He|For|So|Then|Or|What|Hence|Thus|Again|Also|Here|Now|Wherefore|As|According|Ord|Nicodemus)\b', mm.group(1)): au = mm.group(1).strip(); q = q[mm.end():]
-            E[(b, c)].append([v1, v2, au, yrs.get(d, 9999) if au == d else yrs.get(d, 9999), st, q])
+            # rank by the date of the work, not of the name it bears (audit INT-01): a 4th-century letter under
+            # Ignatius' name is Pseudo-Ignatius, dated to the 4th century, and listed after genuine works
+            au, auth = fathers_auth.classify(au, st)
+            E[(b, c)].append([v1, v2, au, (fathers_auth.RANK[auth], fathers_auth.year(fdates.date_for(au, st)[0])), st, q, auth])
 os.makedirs(OUT, exist_ok=True)
 for fn in os.listdir(OUT): os.remove(OUT + fn)
 chunks = collections.defaultdict(list); total = 0; nverses = 0
@@ -83,9 +86,9 @@ for (b, c), lst in E.items():
             if e[2] in seen: continue
             seen.add(e[2]); pick.append(e)
             if len(pick) == 4: break
-        for e in pick: out.append([e[0], e[1], e[2], e[4], clip(e[5])] + list(fdates.date_for(e[2], e[4]))); total += 1
+        for e in pick: out.append(fathers_auth.fix([e[0], e[1], e[2], e[4], clip(e[5])] + list(fdates.date_for(e[2], e[4])))); total += 1
         nverses += 1
-    chunks[GRP.get(b, 'dc')].append((b, c, out))
+    chunks[GRP.get(b, 'dc')].append((b, c, fathers_auth.order(out)))
 for g, items in chunks.items():
     books = collections.defaultdict(list)
     for b, c, out in items: books[b].append([c, out])

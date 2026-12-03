@@ -632,7 +632,7 @@ function openAdd(o){
       fl.innerHTML = '<p class="st-load">Looking…</p>';
       B.fathers(r, function(L){
         if(!L || !L.length){ fl.innerHTML = '<p class="ed21-err">No commentary is gathered for that verse. Try a neighbouring verse.</p>'; return; }
-        fl.innerHTML = L.slice(0, 8).map(function(x, i){ return '<button type="button" class="ed21-fo" data-fo="'+i+'"><b>'+esc(x.author)+'</b> <small>'+esc(x.work)+(x.date ? " · "+esc(x.date) : "")+'</small><span>'+esc(x.text.length > 180 ? x.text.slice(0, 177) + "…" : x.text)+'</span></button>'; }).join("");
+        fl.innerHTML = L.slice(0, 8).map(function(x, i){ return '<button type="button" class="ed21-fo" data-fo="'+i+'"><b>'+esc(x.author)+'</b>'+(window.HCCAuth && HCCAuth.fchip ? ' '+HCCAuth.fchip(x.auth) : "")+' <small>'+esc(x.work)+(x.date ? " · "+esc(x.date) : "")+'</small><span>'+esc(x.text.length > 180 ? x.text.slice(0, 177) + "…" : x.text)+'</span></button>'; }).join("");
         fl._list = L;
       });
       return;

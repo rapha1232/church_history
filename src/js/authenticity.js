@@ -92,5 +92,12 @@ function box(id, open){
   return '<details class="au-box au-'+e.kind+'"'+(open ? " open" : "")+'><summary title="'+esc(KIND[e.kind])+'"><span class="au-k">Authenticity</span> '+esc(e.label)+'</summary>' +
     '<p>'+esc(e.text)+'</p><p class="au-src"><b>Sources</b></p><ul class="au-src">' + e.src.map(function(s){ return '<li>'+(s.u ? '<a href="'+esc(s.u)+'" target="_blank" rel="noopener noreferrer">'+esc(s.t)+' ↗</a>' : esc(s.t))+'</li>'; }).join("") + '</ul></details>';
 }
-window.HCCAuth = {match: match, chip: chip, box: box, work: function(id){ return WORKS[id] || ""; }, chapter: function(id, n){ return CHAPTERS[id + "~" + n] || ""; }, get: function(id){ return A[id] || null; }};
+/* the Fathers' commentary on the Bible carries a code per excerpt (tools/fathers_auth.py) */
+var FCODE = {g: ["genuine", "Genuine work", "The work is by the writer named."],
+  v: ["debated", "Quoted in a later anthology", "These words come to us through a later compilation (such as Aquinas’ Catena Aurea), often abridged, not from the writer’s own work."],
+  d: ["disputed", "Authorship disputed", "Scholars disagree about who wrote this work."],
+  s: ["spurious", "Pseudonymous", "Written later under this name; not evidence for the named writer’s own views."]};
+var FRANK = {g: 0, v: 1, d: 2, s: 3};
+function fchip(c){ var x = FCODE[c] || FCODE.g; return '<span class="au-chip au-'+x[0]+' fa-au" title="'+esc(x[2])+'">'+esc(x[1])+'</span>'; }
+window.HCCAuth = {fchip: fchip, frank: function(c){ return FRANK[c] != null ? FRANK[c] : 0; }, fcode: function(c){ return FCODE[c] || FCODE.g; }, match: match, chip: chip, box: box, work: function(id){ return WORKS[id] || ""; }, chapter: function(id, n){ return CHAPTERS[id + "~" + n] || ""; }, get: function(id){ return A[id] || null; }};
 })();

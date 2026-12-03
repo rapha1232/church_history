@@ -263,7 +263,20 @@ async function finish(browser) {
     await p.waitForTimeout(2500);
     const n = await p.$eval('#bibView .bv[data-v="18"] .fv', x => x.textContent).catch(() => '');
     if (n !== '7') fail('fathers-count', 'expected 7 on Matthew 16:18, found "' + n + '"');
-    else console.log('  ok   fathers-count');
+    const lab = await p.$eval('#bibView .bv[data-v="18"] .fv', x => x.getAttribute('aria-label') || '').catch(() => '');
+    if (!/7/.test(lab)) fail('fathers-count', 'the count badge has no spoken label');
+    // John 1:1: every excerpt carries its authenticity, and the pseudonymous letter is listed last under its own name (INT-01)
+    await p.goto(URL + '#bible~kjv~JOH~1~1~comm');
+    await p.waitForTimeout(3000);
+    const fa = await p.$$eval('.fa', x => x.map(f => [f.querySelector('.fa-h b').textContent, (f.querySelector('.fa-au') || {}).textContent || '']));
+    if (!fa.length) fail('fathers-count', 'no commentary on John 1:1');
+    else {
+      if (fa.some(x => !x[1])) fail('fathers-count', 'an excerpt on John 1:1 has no authenticity label');
+      const last = fa[fa.length - 1];
+      if (last[0] !== 'Pseudo-Ignatius' || !/Pseudonymous/.test(last[1])) fail('fathers-count', 'John 1:1: expected Pseudo-Ignatius, Pseudonymous, last; got ' + JSON.stringify(fa));
+      if (fa.some(x => x[0] === 'Ignatius of Antioch')) fail('fathers-count', 'John 1:1 still shows a pseudonymous letter as Ignatius of Antioch');
+    }
+    if (!failures.some(f => f.startsWith('fathers-count'))) console.log('  ok   fathers-count');
     await p.close();
   }
 

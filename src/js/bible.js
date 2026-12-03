@@ -282,7 +282,7 @@ window.HCCBible = {go: go,
       cb(t ? {text: t, ed: ED[ed].short, label: shortName(ed, r.b) + " " + r.c + ":" + r.v + (r.v2 && r.v2 !== r.v ? "\u2013" + r.v2 : "")} : null); }); }catch(e){ cb(null); } },
   fathers: function(r, cb){ try{ var ob = origBook(r.b) || r.b, ch = engCh(edFor(r.b), r.b, r.c), g = grpOf(ob);
     script("bible/fath/"+g+".js", function(){ return !!FATH[ob] || FATH["__"+g]; }, function(){ FATH["__"+g] = 1; var L = [];
-      (pick(FATH[ob], ch) || []).forEach(function(e){ if(r.v >= e[0] && r.v <= e[1]) L.push({author: e[2], work: String(e[3]).replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea"), text: e[4], date: e[5] || ""}); });
+      (pick(FATH[ob], ch) || []).forEach(function(e){ if(r.v >= e[0] && r.v <= e[1]) L.push({author: e[2], work: String(e[3]).replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea"), text: e[4], date: e[5] || "", auth: e[7] || "g"}); });
       cb(L); }); }catch(e){ cb([]); } },
   /* Edition 26: how many excerpts in the Fathers' commentary cover each verse of a chapter */
   fcount: function(ed, b, c, cb){ try{ var ob = origBook(b) || b, ch = engCh(ed, b, c), g = grpOf(ob);
@@ -875,10 +875,11 @@ function commView(c, cb){
   script("bible/fath/"+g+".js", function(){ return !!FATH[ob] || FATH["__"+g]; }, function(){
     FATH["__"+g] = 1;
     var list = []; (pick(FATH[ob], ch) || []).forEach(function(e){ if(c.v >= e[0] && c.v <= e[1]) list.push(e); });
-    list.sort(function(a,b){ return (b[0]===c.v) - (a[0]===c.v) || (a[1]-a[0]) - (b[1]-b[0]); });
+    var rk = function(e){ return window.HCCAuth && HCCAuth.frank ? HCCAuth.frank(e[7]) : 0; };
+    list.sort(function(a,b){ return (b[0]===c.v) - (a[0]===c.v) || rk(a) - rk(b) || (a[1]-a[0]) - (b[1]-b[0]); });
     if(list.length) html += '<p class="vs-lang">The Fathers on this verse</p>' + list.slice(0, 8).map(function(e){
       var long = e[4].length > 420;
-      return '<div class="fa"><p class="fa-h"><b>'+esc(e[2])+'</b>'+(e[5] ? ' <span class="fa-d" title="'+(e[6] === "w" ? "When this work was written" : "The author’s lifetime (this work is not precisely dated)")+'">'+(e[6] === "w" ? "" : "lived ")+esc(e[5])+'</span>' : "")+' <small>'+esc(e[3].replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea (1262–64)"))+(e[1] !== e[0] ? ' · on vv. '+e[0]+'–'+e[1] : "")+'</small></p><div class="fa-t'+(long ? " clip" : "")+'">'+esc(e[4]).replace(/\n+/g, "</p><p>").replace(/^/, "<p>")+'</p></div>'+(long ? '<button type="button" class="fa-more">Read more</button>' : "")+'</div>';
+      return '<div class="fa fa-'+esc(e[7] || "g")+'"><p class="fa-h"><b>'+esc(e[2])+'</b>'+(e[5] ? ' <span class="fa-d" title="'+(e[6] === "w" ? "When this work was written" : "The author’s lifetime (this work is not precisely dated)")+'">'+(e[6] === "w" ? "" : "lived ")+esc(e[5])+'</span>' : "")+(window.HCCAuth && HCCAuth.fchip ? ' '+HCCAuth.fchip(e[7]) : "")+' <small>'+esc(e[3].replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea (1262–64)"))+(e[1] !== e[0] ? ' · on vv. '+e[0]+'–'+e[1] : "")+'</small></p><div class="fa-t'+(long ? " clip" : "")+'">'+esc(e[4]).replace(/\n+/g, "</p><p>").replace(/^/, "<p>")+'</p></div>'+(long ? '<button type="button" class="fa-more">Read more</button>' : "")+'</div>';
     }).join("") + '<p class="vs-cite">Excerpts from public-domain translations (Ante-Nicene and Nicene and Post-Nicene Fathers, Newman’s Catena Aurea, and others), via the HistoricalChristianFaith Commentaries Database.</p>';
     var fall = '<p class="fa-allp"><button type="button" class="btn-sm" data-fall="'+esc(shortName(edFor(ob), ob)+" "+ch)+'">All the Fathers on '+esc(shortName(edFor(ob), ob)+" "+ch)+', in date order</button></p>';
     cb(html ? html + fall : '<p class="vs-none">No commentary is gathered for this verse yet. Try a neighbouring verse, or the Connections tab.</p>' + fall);
