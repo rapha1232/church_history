@@ -8,6 +8,8 @@ name: Checks
 #  - visual: the home page, an episode and the Bible look as in tests/visual/, in every theme
 #  - lazy: lazy pages (js/pages-lazy.js) leave every page exactly as it is without them
 #  - slop: no pattern from the DESIGN.md ban list in the rendered pages (computed styles), in every theme
+#  - unit: node --test on the pure logic in src/js (import schemas, ...)
+#  - pwa: the offline cache refreshes a changed data file and keeps unchanged ones
 on:
   pull_request:
   workflow_dispatch:
@@ -88,3 +90,28 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: python3 scripts/build_site.py
       - run: node tests/slop.js
+
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/unit/*.test.js
+
+  pwa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install pillow==11.3.0
+      - run: npm install --no-save --no-package-lock playwright@1.63.0
+      - run: npx playwright install --with-deps chromium
+      - run: python3 scripts/build_pwa.py /tmp/pwa
+      - run: node tests/pwa_cache.js /tmp/pwa

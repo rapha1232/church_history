@@ -22,8 +22,11 @@ for n in (180, 192, 512):
 # maskable: full-bleed, glyph inside the 80% safe circle; apple-touch: full-bleed square (iOS rounds the corners itself)
 Image.open(R + 'android/icon-maskable512.png').convert('RGBA').save(OUT + 'icons/maskable-512.png')
 Image.open(R + 'android/icon-full512.png').convert('RGB').resize((180, 180), Image.LANCZOS).save(OUT + 'icons/apple-touch-icon.png')
+_bm = open(R + 'site/bible/manifest.js', encoding='utf-8').read()
+NEDS = len(json.loads(_bm[_bm.index('(') + 1:_bm.rindex(')')])['eds']) + os.path.isdir(R + 'site/bible/arb')  # Arabic is loaded separately
+WORDS = {7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve'}
 manifest = {'name': 'History of the Christian Church', 'short_name': 'Church History', 'id': './', 'start_url': './#home', 'scope': './', 'display': 'standalone',
-            'background_color': '#0b0c10', 'theme_color': '#0b0c10', 'description': 'The story of the Church in seasons and episodes, with the whole Bible in nine editions.',
+            'background_color': '#0b0c10', 'theme_color': '#0b0c10', 'description': 'The story of the Church in seasons and episodes, with the whole Bible in %s editions.' % WORDS.get(NEDS, NEDS),
             'icons': [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
                       {'src': 'icons/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]}
 json.dump(manifest, open(OUT + 'manifest.webmanifest', 'w'), indent=1)
@@ -34,13 +37,24 @@ for root, _, fs in os.walk(OUT):
         p = os.path.relpath(os.path.join(root, f), OUT).replace(os.sep, '/')
         if p.startswith(('img/', 'bible/', 'fonts/', 'l10n/')): files.append(p); total += os.path.getsize(os.path.join(root, f))
 files.sort()
-ver = hashlib.sha1((s + ''.join(files)).encode()).hexdigest()[:10]
+# every data file is cached under its content hash (path?v=hash), so a changed file is fetched again and an unchanged
+# one stays saved for offline across releases (audit SEC-04)
+vers = {f: hashlib.sha1(open(OUT + f, 'rb').read()).hexdigest()[:10] for f in files}
+ver = hashlib.sha1((s + json.dumps(vers, sort_keys=True) + json.dumps(manifest, sort_keys=True)).encode()).hexdigest()[:10]
 shell = ['./', 'index.html', 'fonts.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'] + [f for f in files if f.startswith('fonts/')]
 sw = r'''/* Church History offline support */
-const SHELL = "hcc-shell-%(ver)s", DATA = "hcc-data-v1";
+const SHELL = "hcc-shell-%(ver)s", DATA = "hcc-data-v2";
 const SHELL_FILES = %(shell)s;
+const VERS = %(vers)s;   /* data file -> content hash; the cache key is file?v=hash */
+const BASE = new URL(self.registration.scope).pathname;
+function rel(url){ const p = new URL(url, self.registration.scope).pathname; return p.startsWith(BASE) ? decodeURIComponent(p.slice(BASE.length)) : null; }
+function key(f){ return VERS[f] ? f + "?v=" + VERS[f] : null; }
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting())); });
-self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("hcc-shell-") && k !== SHELL).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener("activate", e => { e.waitUntil(Promise.all([
+  caches.keys().then(ks => Promise.all(ks.filter(k => (k.startsWith("hcc-shell-") && k !== SHELL) || (k.startsWith("hcc-data-") && k !== DATA)).map(k => caches.delete(k)))),
+  /* drop data files whose content changed or that no longer exist; keep the rest */
+  caches.open(DATA).then(c => c.keys().then(rs => Promise.all(rs.map(r => { const u = new URL(r.url), f = rel(r.url); return (f && key(f) === f + u.search) ? null : c.delete(r); }))))
+]).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {
   const req = e.request; if (req.method !== "GET") return;
   const url = new URL(req.url); if (url.origin !== location.origin) return;
@@ -48,10 +62,12 @@ self.addEventListener("fetch", e => {
     e.respondWith(fetch(req).then(r => { const cp = r.clone(); caches.open(SHELL).then(c => c.put("index.html", cp)); return r; }).catch(() => caches.match("index.html")));
     return;
   }
-  e.respondWith(caches.match(req, {ignoreSearch: true}).then(hit => hit || fetch(req).then(r => {
-    if (r.ok && /\/(img|bible|fonts|icons|l10n)\//.test(url.pathname)) { const cp = r.clone(); caches.open(DATA).then(c => c.put(req, cp)); }
-    return r;
-  })));
+  const f = rel(req.url), k = f && key(f);
+  if (k) {   /* a data file: the cached copy of exactly this version, or the network */
+    e.respondWith(caches.open(DATA).then(c => c.match(k).then(hit => hit || fetch(req, {cache: "no-cache"}).then(r => { if (r.ok) c.put(k, r.clone()); return r; }))));
+    return;
+  }
+  e.respondWith(caches.match(req).then(hit => hit || fetch(req)));
 });
 self.addEventListener("message", e => {
   if (!e.data || e.data.type !== "saveAll") return;
@@ -59,7 +75,8 @@ self.addEventListener("message", e => {
   caches.open(DATA).then(async c => {
     for (let i = 0; i < list.length; i += 6) {
       await Promise.all(list.slice(i, i + 6).map(async f => {
-        try { if (!(await c.match(f))) { const r = await fetch(f); if (r.ok) await c.put(f, r); else failed++; } } catch (err) { failed++; }
+        const k = key(f) || f;
+        try { if (!(await c.match(k))) { const r = await fetch(f, {cache: "no-cache"}); if (r.ok) await c.put(k, r); else failed++; } } catch (err) { failed++; }
         done++;
       }));
       port.postMessage({done, total: list.length, failed});
@@ -67,7 +84,7 @@ self.addEventListener("message", e => {
     port.postMessage({done: list.length, total: list.length, failed, end: true});
   });
 });
-''' % {'ver': ver, 'shell': json.dumps(shell)}
+''' % {'ver': ver, 'shell': json.dumps(shell), 'vers': json.dumps(vers, separators=(',', ':'))}
 open(OUT + 'sw.js', 'w').write(sw)
 head = ('<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b0c10">'
         '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">'
@@ -89,7 +106,7 @@ function card(){
   var html = "";
   if(!standalone && ios) html += '<h3>Put this on your home screen</h3><p>It then opens full-screen like an app and works offline.</p><ol><li>Tap the <b>Share</b> button <svg class="pwa-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg> in Safari.</li><li>Choose <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>';
   else if(!standalone) html += '<h3>Install the app</h3><p>Use your browser’s “Install app” or “Add to Home Screen” option to open it full-screen and offline.</p>';
-  html += '<h3>'+(saved ? "Saved for offline" : "Save everything for offline")+'</h3><p>'+(saved ? "All episodes, images and Bible texts are stored on this device. Tap again to check for missing files." : "Pages you open are kept automatically. To have every image and all nine Bibles with the original languages and commentary available without a connection, save everything now (about "+MB+" MB).")+'</p><button type="button" class="btn-sm" id="pwaSave">'+(saved ? "Check offline files" : "Save everything")+'</button><div class="pwa-bar" hidden><i></i></div><p class="pwa-st" aria-live="polite" style="color:var(--muted);font-size:13px"></p>';
+  html += '<h3>'+(saved ? "Saved for offline" : "Save everything for offline")+'</h3><p>'+(saved ? "All episodes, images and Bible texts are stored on this device. Tap again to check for missing files." : "Pages you open are kept automatically. To have every image and all %(neds)s Bibles with the original languages and commentary available without a connection, save everything now (about "+MB+" MB).")+'</p><button type="button" class="btn-sm" id="pwaSave">'+(saved ? "Check offline files" : "Save everything")+'</button><div class="pwa-bar" hidden><i></i></div><p class="pwa-st" aria-live="polite" style="color:var(--muted);font-size:13px"></p>';
   box.innerHTML = html; sh.insertBefore(box, sh.firstChild);
   box.querySelector("#pwaSave").addEventListener("click", function(){
     var b = this, bar = box.querySelector(".pwa-bar"), st = box.querySelector(".pwa-st");
@@ -103,7 +120,7 @@ function card(){
   });
 }
 setTimeout(card, 500); addEventListener("hashchange", function(){ setTimeout(card, 100); });
-})();</script>''' % {'files': json.dumps(files), 'mb': round(total / 1e6)}
+})();</script>''' % {'files': json.dumps(files), 'mb': round(total / 1e6), 'neds': WORDS.get(NEDS, NEDS)}
 k = s.rindex('</body>'); s = s[:k] + css + js + s[k:]
 open(OUT + 'index.html', 'w', encoding='utf-8').write(s)
 open(OUT + '_headers', 'w').write('/sw.js\n  Cache-Control: no-cache\n/index.html\n  Cache-Control: no-cache\n')
