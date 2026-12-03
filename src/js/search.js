@@ -12,18 +12,30 @@ var IDX = null, VOCAB = null, JUMP = [], FILT = "", nmLoading = false;
 function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 
 /* ---------- index (built on first use) ---------- */
+/* text of an element with a space where block elements meet, so "361" + "3 min" does not become "3613 min" (audit BUG-06) */
+var INLINE = {A:1, ABBR:1, B:1, BDI:1, CITE:1, CODE:1, EM:1, I:1, MARK:1, Q:1, S:1, SMALL:1, STRONG:1, SUB:1, SUP:1, U:1, VAR:1, BR:0};
+function spaced(el){
+  var out = "";
+  (function walk(n){
+    for(var c = n.firstChild; c; c = c.nextSibling){
+      if(c.nodeType === 3) out += c.nodeValue;
+      else if(c.nodeType === 1){ var t = c.tagName; if(t === "SCRIPT" || t === "STYLE") continue; if(INLINE[t]) walk(c); else { out += " "; walk(c); out += " "; } }
+    }
+  })(el);
+  return out;
+}
 function build(){
   if(window.HCCPages) HCCPages.all();   /* every page's text is needed (js/pages-lazy.js) */
   IDX = []; var vf = {};
   function add(g, title, txt, act, sub){ var n = norm(txt); IDX.push({g:g, t:title, nt:norm(title), n:n, raw:txt, act:act, sub:sub||""}); n.split(/[^a-z0-9]+/).forEach(function(w){ if(w.length >= 4) vf[w] = (vf[w]||0) + 1; }); }
   $$("main article").forEach(function(a){
     if(a.id === "ref-people"){
-      $$(".person", a).forEach(function(p){ var h = $("h4", p); if(h) add("people", h.textContent, p.textContent.replace(/Life & times →/,""), {el:p, art:a.id}); });
+      $$(".person", a).forEach(function(p){ var h = $("h4", p); if(h) add("people", h.textContent, spaced(p).replace(/Life & times →/,""), {el:p, art:a.id}); });
       return;
     }
     if(a.id === "ref-texts"){
       $$("details.doctext", a).forEach(function(d){ var id = d.dataset.docId || d.id.replace(/^text-/,""), t = d.dataset.title;
-        $$(".docintro p, .docbody p, .docbody li, .docbody h4", d).forEach(function(b, k){ var tx = b.textContent; if(tx.length > 20 || k === 0) add("doc", t, tx, {doc:id}); }); });
+        $$(".docintro p, .docbody p, .docbody li, .docbody h4", d).forEach(function(b, k){ var tx = spaced(b); if(tx.length > 20 || k === 0) add("doc", t, tx, {doc:id}); }); });
       return;
     }
     var g = a.dataset.ep ? "ep" : a.dataset.season ? "season" : "ref";
@@ -31,7 +43,7 @@ function build(){
     $$("h3, p, li, blockquote, td, .co-syn, .deeper p", a).forEach(function(b){
       if(b.closest(".notes, .upnext, .cast, .smap, .emap, .shelves, .bb-slides, nav, .sstrip, .pager, .cmtab, .db-it details")) return;
       if(b.tagName === "LI" && b.closest(".takeaways")) return;
-      var tx = b.textContent.replace(/\s+/g," ").trim(); if(tx.length < 25 && b.tagName !== "H3") return;
+      var tx = spaced(b).replace(/\s+/g," ").trim(); if(tx.length < 25 && b.tagName !== "H3") return;
       add(g, title, tx, {el:b, art:a.id});
     });
   });
@@ -100,9 +112,15 @@ function render(){
   var any = false, counts = [];
   GROUPS.forEach(function(g){
     var list = by[g[0]]; if(!list) return; any = true;
-    var seen = {}, shown = list.filter(function(h){ var key = h.e.t + "|" + (h.e.act.art || "") ; if(g[0] === "ep" || g[0] === "ref" || g[0] === "doc"){ if(seen[key] >= 2) return false; seen[key] = (seen[key]||0) + 1; } return true; }).slice(0, FILT === g[0] ? 40 : g[0] === "ep" ? 8 : 5);
-    counts.push([g[0], g[1], list.length]);
-    html += '<div class="sx-g" data-sxg="'+g[0]+'"><p class="sx-h">'+g[1]+' <span>'+list.length+'</span></p>' + shown.map(function(h){
+    /* one result per page (the best-ranked passage), and never the same title and text twice (audit BUG-06, BUG-07) */
+    var seen = {}, seenTx = {}, pages = list.filter(function(h){
+      var key = h.e.t + "|" + (h.e.act.art || h.e.act.doc || ""), tk = h.e.t + "|" + h.e.raw;
+      if(seenTx[tk]) return false; seenTx[tk] = 1;
+      if(g[0] === "ep" || g[0] === "ref" || g[0] === "doc" || g[0] === "season"){ if(seen[key]) return false; seen[key] = 1; }
+      return true;
+    }), shown = pages.slice(0, FILT === g[0] ? 40 : g[0] === "ep" ? 8 : 5);
+    counts.push([g[0], g[1], pages.length]);
+    html += '<div class="sx-g" data-sxg="'+g[0]+'"><p class="sx-h">'+g[1]+' <span>'+pages.length+'</span></p>' + shown.map(function(h){
       var k = JUMP.push(h.e) - 1, href = h.e.act.art ? "#" + h.e.act.art : "#";
       return '<a href="'+href+'" data-sx="'+k+'"><span class="rt">'+esc(h.e.t)+(h.e.sub?' <small>'+esc(h.e.sub)+'</small>':'')+'</span><span class="rs">'+snippet(h.e.raw, r.terms)+'</span></a>';
     }).join("") + '</div>';

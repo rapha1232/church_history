@@ -134,6 +134,22 @@ async function finish(browser) {
     await p.waitForTimeout(1500);
     if (!(await p.$('#iv-6 .ed21-print'))) fail('edition25', 'no Print button on an episode');
     if (!(await p.$('#iv-6 .mw li'))) fail('edition25', 'no "Meanwhile in the world" strip on an episode');
+    for (const term of ['Nicaea', 'Chalcedon', 'Luther']) {   // BUG-06/07: no duplicates, counts are pages, no run-on numbers
+      await p.fill('#q', term);
+      await p.waitForTimeout(800);
+      const r = await p.$$eval('#results .sx-g[data-sxg]', gs => gs.map(g => {
+        const rows = [...g.querySelectorAll('a[data-sx]')].map(a => a.querySelector('.rt').textContent + '|' + a.querySelector('.rs').textContent);
+        const n = +((g.querySelector('.sx-h span') || {}).textContent || 0);
+        return { g: g.dataset.sxg, rows, n };
+      }));
+      for (const g of r) {
+        if (new Set(g.rows).size !== g.rows.length) fail('edition25', term + ': duplicate results in ' + g.g);
+        if (g.n && g.n < g.rows.length) fail('edition25', term + ': count ' + g.n + ' is less than the ' + g.rows.length + ' rows shown in ' + g.g);
+        if (g.rows.some(x => /\d{4}\d+ min/.test(x))) fail('edition25', term + ': run-together numbers in a snippet');
+      }
+      const ep = r.find(g => g.g === 'ep');
+      if (ep && ep.n > 130) fail('edition25', term + ': ' + ep.n + ' episodes (more than exist)');
+    }
     await p.fill('#q', 'Athanasius');
     await p.waitForTimeout(800);
     await p.click('#results [data-sxf="people"]');
