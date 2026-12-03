@@ -177,7 +177,9 @@ function render(opts){
       view.innerHTML = head + (cmp ? right : '<div class="bib-text'+(POETRY[st.b] ? " poetry" : "")+'"'+ltag(st.ed)+'>'+verses(list, st.b, hl)+'</div>') + nav + '<section class="bib-conn" id="bibConn" aria-label="Connected chapters"></section>' +
         ext() + '<p class="bib-src">'+esc(M.src[bk[1]] || "")+'</p>';
       if(!opts.keep) window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70, behavior: "instant" in window ? "instant" : "auto"});
-      if(hl){ var el = $('.bv[data-v="'+hl+'"]', view); if(el) setTimeout(function(){ el.scrollIntoView({block:"center"}); }, 60); }
+      /* only scroll to the verse when it is not already in view below the toolbar and tool chips: scrolling a verse near
+         the top of the chapter to the centre left the chips half hidden under the bar (audit UX-05) */
+      if(hl){ var el = $('.bv[data-v="'+hl+'"]', view); if(el) setTimeout(function(){ if(el.getBoundingClientRect().bottom > innerHeight - 90) el.scrollIntoView({block:"center"}); }, 60); }
       progress(); conn(); if(studyDock()) setTimeout(function(){ studyAuto(hl); }, 40); else if(sheet.classList.contains("docked")) closeSheet();
     }
     if(!cmp) return done();

@@ -119,6 +119,19 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Storage full: the reader is told, with a way to back up (BUG-12)
+  {
+    const p = await page(browser, 'storage-full', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1200);
+    await p.evaluate(() => { try { localStorage.setItem('hcc.test.big', 'x'.repeat(12e6)); } catch (e) {} });
+    await p.waitForTimeout(300);
+    const t = await p.evaluate(() => { const x = document.querySelector('.hcc-toast.on'); return x ? x.textContent : ''; });
+    if (!/storage .* is full/.test(t) || !/Back up now/.test(t)) fail('storage-full', 'no message when storage is full (' + t + ')');
+    else console.log('  ok   storage-full');
+    await p.close();
+  }
+
   // Arabic Bible: right to left, and the text loads
   {
     const p = await page(browser, 'bible-arabic-text', PHONE);
