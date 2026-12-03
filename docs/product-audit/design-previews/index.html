@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Directions Gallery</title>
+<style>
+:root{--paper:#f5f1e8;--panel:#fbf8f2;--ink:#1e1b16;--muted:#655d52;--rule:#e0d8c8;--rubric:#b3361d;--lapis:#24448f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#15130f;--panel:#1c1a16;--ink:#ede6d8;--muted:#a99f90;--rule:#312c25;--rubric:#ea7d5f;--lapis:#9fb5ec}}
+:root[data-theme="dark"]{--paper:#15130f;--panel:#1c1a16;--ink:#ede6d8;--muted:#a99f90;--rule:#312c25;--rubric:#ea7d5f;--lapis:#9fb5ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:0 auto;padding:40px 16px 80px}
+.eyebrow{font:700 12px/1 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--rubric);margin:0 0 10px}
+h1{font:600 38px/1.15 Literata,Georgia,serif;margin:0 0 12px}
+.lede{font:400 19px/1.55 Literata,Georgia,serif;color:var(--muted);max-width:64ch;margin:0 0 26px}
+.note{border-left:3px solid var(--rubric);padding:6px 0 6px 14px;color:var(--muted);max-width:70ch;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card.rec{border:2px solid var(--rubric)}
+.thumbs{display:grid;grid-template-columns:2.2fr 1fr;gap:4px;background:var(--rule);aspect-ratio:16/8;overflow:hidden}
+.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h2{font:600 22px/1.2 Literata,Georgia,serif;margin:0}
+.tag{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+.body p{margin:4px 0 8px;color:var(--ink)}
+.who{font-size:14px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;border:1px solid var(--rule);border-radius:999px;padding:6px 12px}
+.links a.p{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.links a:focus-visible{outline:2px solid var(--rubric);outline-offset:2px}
+.badge{display:inline-block;font:700 11px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--rubric);margin-bottom:2px}
+table{border-collapse:collapse;width:100%;margin-top:40px;font-size:15px}
+.tw{overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:center}
+tr.tot td{font-weight:700}
+h3{font:600 22px Literata,Georgia,serif;margin:44px 0 6px}
+a{color:var(--lapis)}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Product audit · December 2026 · design exploration</p>
+<h1>Five ways the app could look and feel</h1>
+<p class="lede">Four distinct directions and one recommended hybrid. Each is a clickable prototype with eight screens, phone and desktop widths and light and dark themes. None of them is implemented in the app.</p>
+<p class="note">All text is real and public domain, taken from the app’s own data:
+<br>• John 1 (KJV, WEB, Douay–Rheims), Psalm 51 and Romans 8.
+<br>• The Fathers on John 1:1–3 from the app’s commentary database.
+<br>• Prayers from the Book of Common Prayer and the Eastern churches.
+<br>• Feasts for 3–8 December.
+<br>• The 1979 BCP daily lectionary for today.
+<br>• Timeline entries.
+<br>Authenticity badges show how the fix for BUG-05 would look. The rationale is in <a href="../10-design-directions.md">10 · Design directions</a>.</p>
+
+<div class="grid">
+  <article class="card">
+    <div class="thumbs"><img src="shots/a-lumen-today-desktop-light.jpg" alt="Lumen: Today screen on desktop"><img src="shots/a-lumen-pray-phone-dark.jpg" alt="Lumen: evening prayer session on a phone"></div>
+    <div class="body"><h2>A · Lumen</h2><span class="tag">Modern Premium</span>
+    <p>Editorial cards, one gold accent, prayer as a guided session. Feels like Hallow or Apple Books.</p>
+    <span class="who">For: mainstream and younger Christians; store appeal.</span>
+    <div class="links"><a class="p" href="a-lumen.html">Open prototype</a><a href="a-lumen.html#study/phone/dark">Study · phone</a></div></div>
+  </article>
+  <article class="card">
+    <div class="thumbs"><img src="shots/b-basilica-today-desktop-light.jpg" alt="Basilica: Kalendar page on desktop"><img src="shots/b-basilica-pray-phone-dark.jpg" alt="Basilica: Evening Office with red rubrics on a phone"></div>
+    <div class="body"><h2>B · Basilica</h2><span class="tag">Classical &amp; Ecclesiastical</span>
+    <p>An illuminated codex: red rubrics, versals, a glossed-Bible catena, and the liturgical colour of the season.</p>
+    <span class="who">For: liturgical Christians and lovers of books.</span>
+    <div class="links"><a class="p" href="b-basilica.html">Open prototype</a><a href="b-basilica.html#study/desktop/light">Catena · desktop</a></div></div>
+  </article>
+  <article class="card">
+    <div class="thumbs"><img src="shots/c-apparatus-study-desktop-dark.jpg" alt="Apparatus: table of Fathers on John 1 with authenticity status"><img src="shots/c-apparatus-bible-phone-light.jpg" alt="Apparatus: Bible on a phone"></div>
+    <div class="body"><h2>C · Apparatus</h2><span class="tag">Academic &amp; Research</span>
+    <p>Three linked panes, a passage guide locked to the text, faceted index and search, linked notes.</p>
+    <span class="who">For: seminarians, clergy, teachers, writers.</span>
+    <div class="links"><a class="p" href="c-apparatus.html#bible/desktop/light">Open prototype</a><a href="c-apparatus.html#library/desktop/light">Doctrine index</a></div></div>
+  </article>
+  <article class="card">
+    <div class="thumbs"><img src="shots/d-stillness-today-desktop-light.jpg" alt="Stillness: a single verse on an empty page"><img src="shots/d-stillness-pray-phone-dark.jpg" alt="Stillness: the Jesus Prayer with a breathing circle"></div>
+    <div class="body"><h2>D · Stillness</h2><span class="tag">Minimalist &amp; Contemplative</span>
+    <p>One text, one action, a great deal of silence. Navigation appears only when asked for.</p>
+    <span class="who">For: people who pray; night use; anyone tired of busy apps.</span>
+    <div class="links"><a class="p" href="d-stillness.html">Open prototype</a><a href="d-stillness.html#pray/phone/dark">Jesus Prayer</a></div></div>
+  </article>
+  <article class="card rec">
+    <div class="thumbs"><img src="shots/e-codex-today-desktop-light.jpg" alt="Codex: Today screen on desktop"><img src="shots/e-codex-pray-phone-dark.jpg" alt="Codex: prayer mode on a phone"></div>
+    <div class="body"><span class="badge">Recommended</span><h2>E · Codex</h2><span class="tag">Hybrid: Read like B, Study like C, Pray like D</span>
+    <p>Keeps today’s fonts and tokens. Adds a Today home, a Pray tab, a passage guide that follows the text, and a seasonal accent.</p>
+    <span class="who">For: everyone, by giving each activity the right density.</span>
+    <div class="links"><a class="p" href="e-codex.html">Open prototype</a><a href="e-codex.html#study/desktop/dark">Passage guide</a><a href="e-codex.html#pray/phone/light">Pray mode</a></div></div>
+  </article>
+</div>
+
+<h3>How they compare</h3>
+<p class="who">Scores are my judgement from 1 to 5; higher is better. For build effort, 5 means the least work. The reasoning is in document 10.</p>
+<div class="tw"><table>
+<thead><tr><th>Criterion</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead>
+<tbody>
+<tr><td>First impression</td><td class="n">5</td><td class="n">4</td><td class="n">2</td><td class="n">4</td><td class="n">4</td></tr>
+<tr><td>Distinctiveness</td><td class="n">2</td><td class="n">5</td><td class="n">3</td><td class="n">3</td><td class="n">4</td></tr>
+<tr><td>Reading comfort</td><td class="n">4</td><td class="n">5</td><td class="n">3</td><td class="n">5</td><td class="n">5</td></tr>
+<tr><td>Study depth visible</td><td class="n">2</td><td class="n">2</td><td class="n">5</td><td class="n">1</td><td class="n">4</td></tr>
+<tr><td>Prayer experience</td><td class="n">4</td><td class="n">4</td><td class="n">1</td><td class="n">5</td><td class="n">5</td></tr>
+<tr><td>Discoverability</td><td class="n">3</td><td class="n">3</td><td class="n">5</td><td class="n">1</td><td class="n">4</td></tr>
+<tr><td>Newcomer friendliness</td><td class="n">5</td><td class="n">3</td><td class="n">2</td><td class="n">4</td><td class="n">4</td></tr>
+<tr><td>Fit with DESIGN.md</td><td class="n">2</td><td class="n">4</td><td class="n">3</td><td class="n">4</td><td class="n">5</td></tr>
+<tr><td>Build effort (5 = least)</td><td class="n">3</td><td class="n">4</td><td class="n">2</td><td class="n">4</td><td class="n">3</td></tr>
+<tr class="tot"><td>Total</td><td class="n">30</td><td class="n">34</td><td class="n">26</td><td class="n">31</td><td class="n">38</td></tr>
+</tbody></table></div>
+<p class="who" style="margin-top:30px">Prototype code is throwaway HTML and is not proposed for production. Fonts load from Google Fonts when online and fall back to system serif and sans offline.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C · Apparatus (Academic &amp; Research)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+.app{--bg:#F4F5F6;--pn:#FFFFFF;--pn2:#F8F9FA;--ink:#16191D;--mut:#5C636B;--line:#DDE1E5;--sel:#E8F0FB;
+  --scr:#1F5FAD;--fat:#1E7A4C;--dis:#9A6400;--spu:#B3261E;--acc:#1F5FAD;
+  --sans:"IBM Plex Sans",system-ui,sans-serif;--serif:"IBM Plex Serif",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  background:var(--bg);color:var(--ink);font:13.5px/1.45 var(--sans)}
+.app[data-theme=dark]{--bg:#0F1216;--pn:#161A1F;--pn2:#1B2026;--ink:#E4E7EB;--mut:#99A2AD;--line:#2A3037;--sel:#1C2B3F;--scr:#7FB0F0;--fat:#6CCB98;--dis:#E3B25A;--spu:#F28B82;--acc:#7FB0F0}
+.app *{box-sizing:border-box}
+.c-top{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:10px;height:46px;padding:0 12px;background:var(--pn);border-bottom:1px solid var(--line)}
+.c-brand{font:600 13px var(--sans);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.c-brand i{font-style:normal;width:22px;height:22px;border-radius:5px;background:var(--ink);color:var(--pn);display:grid;place-items:center;font-size:12px}
+.c-cmd{flex:1;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--pn2);border-radius:6px;padding:5px 10px;color:var(--mut);cursor:pointer}
+.c-cmd kbd,.c-k{font:500 11px var(--mono);border:1px solid var(--line);border-radius:4px;padding:1px 5px;background:var(--pn)}
+.c-tabs{display:flex;gap:2px}
+.c-tabs button,.c-icon{all:unset;cursor:pointer;padding:6px 10px;border-radius:5px;color:var(--mut);font-weight:500}
+.c-tabs button[aria-current=page]{background:var(--sel);color:var(--acc)}
+.c-tabs button:focus-visible,.c-cmd:focus-visible,.c-btn:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.is-phone .c-tabs{display:none}
+.c-body{display:grid;grid-template-columns:220px 1fr 380px;min-height:calc(100% - 46px)}
+.c-body.two{grid-template-columns:220px 1fr}
+.is-phone .c-body,.is-phone .c-body.two{display:block}
+.c-pane{background:var(--pn);border-right:1px solid var(--line);min-width:0}
+.c-pane.nav{background:var(--pn2);padding:10px 0}
+.is-phone .c-pane.nav{display:none}
+.c-pane.guide{border-right:0;border-left:1px solid var(--line);background:var(--pn2)}
+.is-phone .c-pane.guide{border-left:0;border-top:1px solid var(--line)}
+.c-ph{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-bottom:1px solid var(--line);font:600 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);position:sticky;top:46px;background:inherit;z-index:3}
+.c-ph .sp{flex:1}
+.c-lock{font:500 11px var(--mono);color:var(--acc);text-transform:none;letter-spacing:0;border:1px solid var(--acc);border-radius:4px;padding:1px 6px}
+.c-tree{list-style:none;margin:0;padding:0 6px}
+.c-tree li{padding:4px 8px;border-radius:4px;color:var(--mut);display:flex;justify-content:space-between}
+.c-tree li.on{background:var(--sel);color:var(--acc);font-weight:500}
+.c-tree .h{font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:12px 8px 4px;background:none}
+.c-tree small{font:11px var(--mono)}
+.c-pad{padding:14px 18px}
+.c-h1{font:600 18px var(--sans);margin:0 0 2px}
+.c-meta{color:var(--mut);font-size:12px}
+.c-par{width:100%;border-collapse:collapse;font:15px/1.6 var(--serif)}
+.c-par th{font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);position:sticky;top:84px;background:var(--pn)}
+.c-par td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.c-par td.n{font:500 12px var(--mono);color:var(--scr);width:46px}
+.c-par tr.on td{background:var(--sel)}
+.c-par tr{cursor:pointer}
+.c-fc{display:inline-block;font:500 10.5px var(--mono);color:var(--fat);border:1px solid currentColor;border-radius:3px;padding:0 4px;margin-left:6px;vertical-align:2px}
+.c-sec{border-bottom:1px solid var(--line);padding:12px 14px}
+.c-sec h3{font:600 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0 0 8px;display:flex;justify-content:space-between}
+.c-il{display:flex;flex-wrap:wrap;gap:4px}
+.c-w{border:1px solid var(--line);background:var(--pn);border-radius:4px;padding:4px 6px;text-align:center;min-width:44px}
+.c-w .g{font:500 16px var(--serif)}.c-w .s{font:10px var(--mono);color:var(--scr)}.c-w .e{font-size:11px;color:var(--mut)}
+.c-fa{padding:8px 0;border-top:1px dashed var(--line)}
+.c-fa:first-of-type{border-top:0}
+.c-fa .hd{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.c-fa b{font-weight:600}
+.c-fa q{display:block;font:13.5px/1.55 var(--serif);margin-top:4px;quotes:none}
+.c-tag{font:600 10px var(--sans);letter-spacing:.04em;text-transform:uppercase;border-radius:3px;padding:1px 5px;border:1px solid currentColor}
+.t-genuine{color:var(--fat)}.t-via{color:var(--dis)}.t-spurious{color:var(--spu)}.t-disputed{color:var(--dis)}.t-debated{color:var(--dis)}.t-affirms{color:var(--fat)}.t-denies{color:var(--spu)}.t-scr{color:var(--scr)}
+.c-grp{font:600 11px var(--sans);color:var(--mut);margin:10px 0 2px;text-transform:uppercase;letter-spacing:.05em}
+.c-tbl{width:100%;border-collapse:collapse}
+.c-tbl th{font:600 11px var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--mut);text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);background:var(--pn2)}
+.c-tbl td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.c-tbl td.mono{font:12px var(--mono);color:var(--mut);white-space:nowrap}
+.is-phone .c-tbl td.mono{white-space:normal;font-size:11px}
+.c-facet{padding:4px 14px 12px}
+.c-facet label{display:flex;gap:8px;align-items:center;padding:3px 0;color:var(--ink)}
+.c-facet label span{margin-left:auto;font:11px var(--mono);color:var(--mut)}
+.c-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.is-phone .c-cards{grid-template-columns:1fr}
+.c-card{background:var(--pn);border:1px solid var(--line);border-radius:6px;padding:12px}
+.c-card h4{margin:0 0 4px;font-size:14px}
+.c-bar{display:flex;height:6px;border-radius:3px;overflow:hidden;margin:8px 0 4px;background:var(--line)}
+.c-bar i{display:block}
+.c-btn{all:unset;cursor:pointer;border:1px solid var(--line);background:var(--pn);border-radius:5px;padding:5px 10px;font-weight:500}
+.c-btn.p{background:var(--acc);border-color:var(--acc);color:var(--pn)}
+.c-seg{display:none}
+.is-phone .c-seg{display:flex;gap:4px;padding:8px 12px;background:var(--pn);border-bottom:1px solid var(--line);position:sticky;top:46px;z-index:4}
+.c-seg button{all:unset;flex:1;text-align:center;padding:6px 0;border-radius:5px;font-weight:500;color:var(--mut);cursor:pointer}
+.c-seg button[aria-current=page]{background:var(--sel);color:var(--acc)}
+.c-res{padding:10px 0;border-bottom:1px solid var(--line)}
+.c-res .ty{font:500 11px var(--mono);color:var(--mut)}
+.c-res b{font-weight:600;color:var(--acc)}
+mark{background:#FFE9A8;color:#16191D;padding:0 1px}
+.app[data-theme=dark] mark{background:#5C4A12;color:#FFF}
+.c-svg text{font:11px var(--mono);fill:var(--mut)}
+.c-note{border:1px solid var(--line);background:var(--pn);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+.c-link{color:var(--acc);border-bottom:1px dotted var(--acc)}
+</style>
+</head>
+<body>
+<div id="pf"></div>
+<script src="shared/content.js"></script>
+<script>
+(function(){
+var NAV=[['today','Workspace'],['bible','Bible'],['study','Passage guide'],['library','Index'],['timeline','Timeline'],['pray','Prayers'],['notes','Notes']];
+function top(st){
+  var s='<header class="c-top"><span class="c-brand"><i>☧</i>'+(st.phone?'':'Church History · Research')+'</span><div class="c-cmd" role="button" tabindex="0" data-go="search">⌕ <span>Go to, search, run…</span><span style="flex:1"></span><kbd>⌘K</kbd></div><nav class="c-tabs" aria-label="Main">';
+  NAV.forEach(function(n){s+='<button data-go="'+n[0]+'"'+(st.screen===n[0]?' aria-current="page"':'')+'>'+n[1]+'</button>'});
+  s+='</nav></header>';
+  if(st.phone){s+='<nav class="c-seg" aria-label="Main">';[['today','Work'],['bible','Bible'],['study','Guide'],['library','Index'],['notes','Notes']].forEach(function(n){s+='<button data-go="'+n[0]+'"'+(st.screen===n[0]?' aria-current="page"':'')+'>'+n[1]+'</button>'});s+='</nav>'}
+  return s;
+}
+function navTree(active){
+  var s='<aside class="c-pane nav" aria-label="Navigator"><ul class="c-tree"><li class="h">Bible</li><li'+(active==='john'?' class="on"':'')+'>John 1 <small>KJV·WEB·DRA</small></li><li>Psalm 23 <small>KJV</small></li><li>Psalm 51 <small>KJV</small></li><li>Romans 8 <small>WEB</small></li><li class="h">Open studies</li><li>The papacy <small>15</small></li><li class="h">Index</li>';
+  C.doctrines.forEach(function(d){s+='<li'+(active===d.id?' class="on"':'')+'>'+esc(d.title)+' <small>'+d.n+'</small></li>'});
+  s+='<li class="h">Saved searches</li><li>“Nicaea” <small>timeline</small></li><li>Fathers on John 1:1 <small>genuine</small></li></ul></aside>';
+  return s;
+}
+var GRK=[['Ἐν','G1722','In'],['ἀρχῇ','G746','beginning'],['ἦν','G1510','was'],['ὁ','G3588','the'],['λόγος','G3056','Word'],['καὶ','G2532','and'],['ὁ','G3588','the'],['λόγος','G3056','Word'],['ἦν','G1510','was'],['πρὸς','G4314','with'],['τὸν','G3588','the'],['θεόν','G2316','God'],['καὶ','G2532','and'],['θεὸς','G2316','God'],['ἦν','G1510','was'],['ὁ','G3588','the'],['λόγος','G3056','Word']];
+var FDATE={'Irenaeus':'c. 180','Clement of Alexandria':'c. 190','Tertullian':'c. 213','Ignatius of Antioch':'4th c. (pseud.)','Hilary of Poitiers':'c. 360','Origen of Alexandria':'c. 230 (via 13th-c. catena)','John Chrysostom':'c. 390 (via catena)','Hippolytus of Rome':'c. 225'};
+var LANG={'Irenaeus':'Greek (Lyon)','Clement of Alexandria':'Greek (Alexandria)','Tertullian':'Latin (Carthage)','Ignatius of Antioch':'Greek','Hilary of Poitiers':'Latin (Gaul)','Origen of Alexandria':'Greek (Alexandria)','John Chrysostom':'Greek (Antioch)','Hippolytus of Rome':'Greek (Rome)'};
+function authTag(a){return '<span class="c-tag t-'+a+'">'+(a==='spurious'?'spurious':a==='via'?'secondary':a==='disputed'?'disputed':'genuine')+'</span>'}
+function guide(v){
+  var f=C.fathers.filter(function(x){return x.v===v});
+  var s='<aside class="c-pane guide" aria-label="Passage guide"><div class="c-ph">Passage guide · John 1:'+v+'<span class="sp"></span><span class="c-lock" title="Follows the verse at the top of the text pane">⇅ locked to text</span></div>';
+  if(v===1){s+='<div class="c-sec"><h3>Interlinear <span class="c-meta" style="text-transform:none;letter-spacing:0">NA28 · STEPBible CC BY 4.0</span></h3><div class="c-il" lang="grc">'+GRK.map(function(w){return '<div class="c-w"><div class="g">'+w[0]+'</div><div class="s">'+w[1]+'</div><div class="e">'+w[2]+'</div></div>'}).join('')+'</div></div>'}
+  s+='<div class="c-sec"><h3>Fathers <span>'+f.length+'</span></h3>';
+  var g={genuine:[],via:[],disputed:[],spurious:[]};f.forEach(function(x){g[x.auth].push(x)});
+  [['genuine','Genuine works'],['via','Secondary quotation'],['disputed','Disputed or off-topic'],['spurious','Pseudonymous']].forEach(function(k){if(!g[k[0]].length)return;s+='<div class="c-grp">'+k[1]+'</div>';g[k[0]].forEach(function(x){s+='<div class="c-fa"><div class="hd"><b>'+esc(x.who)+'</b>'+authTag(x.auth)+'<span class="c-meta">'+esc(FDATE[x.who]||'')+' · '+esc(LANG[x.who]||'')+'</span></div><div class="c-meta">'+esc(x.work)+'</div><q>'+esc(x.text.slice(0,230))+'…</q></div>'})});
+  s+='</div><div class="c-sec"><h3>Cross-references <span>12</span></h3><div class="c-meta">Gen 1:1 · John 17:5 · Rev 19:13 · Col 1:17 · John 1:14 · 1 John 1:1–2 · Rev 22:13 · Prov 8:22–31 … (OpenBible.info, CC BY, ranked by votes)</div></div></aside>';
+  return s;
+}
+var R={};
+R.today=function(C,st){
+  var ep=C.episode,d=C.studies[0],t=C.today;
+  var s=top(st)+'<div class="c-body two">'+navTree('')+'<main class="c-pane"><div class="c-ph">Workspace<span class="sp"></span><span class="c-meta" style="text-transform:none;letter-spacing:0">'+t.civil+' · '+t.week+'</span></div><div class="c-pad">'+
+  '<div class="c-cards"><div class="c-card"><div class="c-meta">Resume · episode</div><h4>'+esc(ep.title)+'</h4><div class="c-meta">'+ep.season+' · '+ep.n+' · 40%</div><div class="c-bar"><i style="width:40%;background:var(--acc)"></i></div></div>'+
+  '<div class="c-card"><div class="c-meta">Resume · Bible</div><h4>John 1:1 in three editions</h4><div class="c-meta">KJV · WEB · Douay–Rheims · guide locked</div></div>'+
+  '<div class="c-card"><div class="c-meta">Study</div><h4>'+d.t+'</h4><div class="c-bar"><i style="width:47%;background:var(--fat)"></i><i style="width:53%;background:var(--spu)"></i></div><div class="c-meta">'+d.for+' '+d.fn+' · '+d.ag+' '+d.an+'</div></div></div>'+
+  '<h3 class="c-grp" style="margin-top:20px">Today’s lessons · '+esc(t.lect.src)+'</h3><table class="c-tbl"><tr><th>Slot</th><th>Reference</th><th>Fathers</th><th></th></tr>'+
+  [['Psalm (AM)',t.lect.morning,'—'],['Psalm (PM)',t.lect.evening,'—'],['First',t.lect.first,'—'],['Second',t.lect.second,'—'],['Gospel',t.lect.gospel,'—']].map(function(r){return '<tr><td>'+r[0]+'</td><td class="mono" style="color:var(--scr)">'+r[1]+'</td><td class="mono">open to count</td><td><button class="c-btn">Open</button></td></tr>'}).join('')+'</table>'+
+  '<h3 class="c-grp" style="margin-top:20px">Doctrines you follow</h3><table class="c-tbl"><tr><th>Doctrine</th><th>Statement</th><th>Sources</th></tr>'+C.doctrines.map(function(x){return '<tr><td><b>'+esc(x.title)+'</b></td><td>'+esc(x.statement)+'</td><td class="mono">'+x.n+'</td></tr>'}).join('')+'</table>'+
+  '<h3 class="c-grp" style="margin-top:20px">Integrity</h3><div class="c-meta">Quotations verified at build time · 0 failures · Last data update 03928d2. Pseudonymous works labelled in every view.</div>'+
+  '</div></main></div>';
+  return s;
+};
+function parallel(C,st,on){
+  var rows='';for(var i=0;i<(st.phone?6:9);i++){var k=C.john1.kjv[i],w=C.john1.web[i],d=C.john1.dra[i];
+    rows+='<tr class="'+(k[0]===on?'on':'')+'" data-go="study"><td class="n">1:'+k[0]+(C.fcount[k[0]]?'<br><span class="c-fc" aria-label="'+C.fcount[k[0]]+' Fathers">F'+C.fcount[k[0]]+'</span>':'')+'</td><td>'+vt(k[1])+'</td>'+(st.phone?'':'<td>'+esc(w[1])+'</td><td>'+esc(d[1])+'</td>')+'</tr>'}
+  return '<table class="c-par"><tr><th></th><th>KJV 1611</th>'+(st.phone?'':'<th>WEB 2000</th><th>Douay–Rheims 1899</th>')+'</tr>'+rows+'</table>';
+}
+R.bible=function(C,st){
+  return top(st)+'<div class="c-body">'+navTree('john')+'<main class="c-pane"><div class="c-ph">John 1 · parallel<span class="sp"></span><span class="c-k">P</span> parallel <span class="c-k">I</span> interlinear</div>'+parallel(C,st,1)+'</main>'+guide(1)+'</div>';
+};
+R.study=function(C,st){
+  var f=C.fathers.filter(function(x){return x.v<=3});
+  var s=top(st)+'<div class="c-body two">'+navTree('john')+'<main class="c-pane"><div class="c-ph">Fathers on John 1:1–3<span class="sp"></span><button class="c-btn">Export citations</button></div><div class="c-pad">'+
+  '<div class="c-meta" style="margin-bottom:10px">'+f.length+' excerpts · grouped by verse · authenticity from the app’s register (HCCAuth). Proposed fix for BUG-05.</div>'+
+  '<table class="c-tbl"><tr><th>v.</th><th>Author</th><th>Work</th><th>Date</th><th>Status</th>'+(st.phone?'':'<th>Excerpt</th>')+'</tr>'+
+  f.map(function(x){return '<tr><td class="mono">1:'+x.v+'</td><td><b>'+esc(x.who)+'</b><div class="c-meta">'+esc(LANG[x.who]||'')+'</div></td><td>'+esc(x.work)+'</td><td class="mono">'+esc(FDATE[x.who]||'')+'</td><td>'+authTag(x.auth)+'</td>'+(st.phone?'':'<td style="font:13px/1.5 var(--serif)">'+esc(x.text.slice(0,150))+'…</td>')+'</tr>'}).join('')+'</table>'+
+  '<div class="c-meta" style="margin-top:10px">Sources: HistoricalChristianFaith commentaries database; translations ANF/NPNF (1885–1900), public domain.</div></div></main></div>';
+  return s;
+};
+R.pray=function(C,st){
+  var ids=['trisagion','jesus-prayer','heavenly-king','ephrem','phos-hilaron','collect-for-peace-evening','lighten-our-darkness','anima-christi','our-father'];
+  var s=top(st)+'<div class="c-body two">'+navTree('')+'<main class="c-pane"><div class="c-ph">Prayers · '+C.totalPrayers+'<span class="sp"></span>filter: evening</div><div class="c-pad"><table class="c-tbl"><tr><th>Prayer</th><th>Tradition</th>'+(st.phone?'':'<th>Source and date</th>')+'<th></th></tr>'+
+  ids.map(function(id){var p=prayer(id);return '<tr><td><b>'+esc(p.t)+'</b><div style="font:13.5px/1.5 var(--serif);margin-top:3px">'+esc(p.x.split('\n')[0])+'…</div></td><td><span class="c-tag t-scr">'+esc(p.tr)+'</span></td>'+(st.phone?'':'<td class="c-meta">'+esc(p.src)+'</td>')+'<td><button class="c-btn">Pray</button></td></tr>'}).join('')+'</table>'+
+  '<p class="c-meta" style="margin-top:12px">This direction is weakest for prayer: it presents prayers as records. See D or E for a prayer mode.</p></div></main></div>';
+  return s;
+};
+R.library=function(C,st){
+  var d=C.doctrines[1];
+  var s=top(st)+'<div class="c-body">'+navTree('eucharist')+'<main class="c-pane"><div class="c-ph">Index › Doctrines › '+esc(d.title)+'<span class="sp"></span>'+d.n+' sources</div><div class="c-pad"><h1 class="c-h1">'+esc(d.title)+'</h1><p class="c-meta" style="font-size:13.5px">Statement tested: “'+esc(d.statement)+'”</p>'+
+  '<table class="c-tbl"><tr><th>Date</th><th>Source</th><th>Stance</th>'+(st.phone?'':'<th>Evidence</th>')+'</tr>'+
+  d.items.map(function(i){return '<tr><td class="mono">'+esc(i.date)+'</td><td><b>'+esc(i.type==='bible'?i.ref[0]+' '+i.ref[1]+':'+i.ref[2]+'–'+i.ref[3]:i.who)+'</b><div class="c-meta">'+i.type+'</div></td><td><span class="c-tag t-'+i.stance+'">'+i.stance+'</span></td>'+(st.phone?'':'<td>'+esc(i.note)+(i.q?'<div style="font:13px/1.5 var(--serif);margin-top:3px">“'+esc(i.q)+'”</div>':'')+'</td>')+'</tr>'}).join('')+'</table><p class="c-meta">Showing 5 of '+d.n+'. Data: app doctrine timeline (doctrines.js).</p></div></main>'+
+  '<aside class="c-pane guide" aria-label="Facets"><div class="c-ph">Facets</div><div class="c-grp" style="padding:8px 14px 0">Source type</div><div class="c-facet"><label><input type="checkbox" checked> Scripture<span>3</span></label><label><input type="checkbox" checked> Fathers<span>4</span></label><label><input type="checkbox" checked> Councils<span>2</span></label><label><input type="checkbox" checked> Confessions<span>1</span></label></div><div class="c-grp" style="padding:0 14px">Stance</div><div class="c-facet"><label><input type="checkbox" checked> affirms<span>–</span></label><label><input type="checkbox" checked> debated<span>–</span></label><label><input type="checkbox" checked> denies<span>–</span></label></div><div class="c-grp" style="padding:0 14px">Tradition</div><div class="c-facet">'+[['Catholic'],['Eastern Orthodox'],['Oriental Orthodox'],['Assyrian Church of the East'],['Lutheran / Reformed / Anglican']].map(function(t){return '<label><input type="checkbox" checked> '+t[0]+'</label>'}).join('')+'</div><div class="c-grp" style="padding:0 14px">Authenticity</div><div class="c-facet"><label><input type="checkbox" checked> genuine</label><label><input type="checkbox"> disputed</label><label><input type="checkbox"> spurious</label></div></aside></div>';
+  return s;
+};
+R.timeline=function(C,st){
+  var ev=C.timeline.filter(function(t){return t[0]>=300&&t[0]<=460}),W=st.phone?340:880,x0=40,x1=W-20,tracks=['council','division','empire'],col={council:'var(--scr)',division:'var(--dis)',empire:'var(--mut)'};
+  function X(y){return x0+(y-300)/160*(x1-x0)}
+  var svg='<svg class="c-svg" viewBox="0 0 '+W+' 190" width="100%" role="img" aria-label="Events 300 to 460 by track">';
+  [300,325,350,375,400,425,450].forEach(function(y){svg+='<line x1="'+X(y)+'" x2="'+X(y)+'" y1="20" y2="170" stroke="var(--line)"/><text x="'+X(y)+'" y="186" text-anchor="middle">'+y+'</text>'});
+  tracks.forEach(function(t,i){svg+='<text x="0" y="'+(52+i*45)+'">'+t.slice(0,4)+'</text>'});
+  ev.forEach(function(e){var i=tracks.indexOf(e[3]);if(i<0)i=1;svg+='<circle cx="'+X(e[0])+'" cy="'+(48+i*45)+'" r="5" fill="'+col[tracks[i]]+'"><title>'+esc(e[1]+' '+e[2])+'</title></circle>'});
+  svg+='</svg>';
+  return top(st)+'<div class="c-body two">'+navTree('')+'<main class="c-pane"><div class="c-ph">Timeline · 300–460 · '+ev.length+' events<span class="sp"></span>tracks: council · division · empire</div><div class="c-pad">'+svg+
+  '<table class="c-tbl" style="margin-top:12px"><tr><th>Date</th><th>Event</th><th>Track</th></tr>'+ev.map(function(e){return '<tr><td class="mono">'+esc(e[1])+'</td><td>'+esc(e[2])+'</td><td><span class="c-tag" style="color:'+(col[e[3]]||'var(--mut)')+'">'+e[3]+'</span></td></tr>'}).join('')+'</table></div></main></div>';
+};
+R.search=function(C,st){
+  var tl=C.timeline.filter(function(t){return /Nica/.test(t[2])});
+  function hl(x){return esc(x).replace(/(Nicaea|Nicene)/g,'<mark>$1</mark>')}
+  var s=top(st)+'<div class="c-body">'+navTree('')+'<main class="c-pane"><div class="c-ph">Search · “Nicaea” · '+(4+tl.length)+' results<span class="sp"></span>sort: relevance</div><div class="c-pad">'+
+  '<div class="c-res"><div class="ty">episode · S4 E6</div><b>The road to Nicaea and the Creed of 325</b><div>'+hl(C.episode.p[0])+'</div></div>'+
+  '<div class="c-res"><div class="ty">episode · S4 E7</div><b>After Nicaea: Athanasius and the parties (325–361)</b><div class="c-meta">c. 325–361</div></div>'+
+  '<div class="c-res"><div class="ty">text · creed</div><b>The Creed of Nicaea (325)</b><div class="c-meta">'+esc(C.creed325.src)+'</div></div>'+
+  '<div class="c-res"><div class="ty">tool</div><b>Map of the councils</b><div class="c-meta">Thirty-one councils on a map and through time.</div></div>'+
+  tl.map(function(t){return '<div class="c-res"><div class="ty">timeline · '+esc(t[1])+'</div><div>'+hl(t[2])+'</div></div>'}).join('')+
+  '</div></main><aside class="c-pane guide" aria-label="Facets"><div class="c-ph">Refine</div><div class="c-facet" style="padding-top:10px"><label><input type="checkbox" checked> Episodes<span>2</span></label><label><input type="checkbox" checked> Texts<span>1</span></label><label><input type="checkbox" checked> Tools<span>1</span></label><label><input type="checkbox" checked> Timeline<span>'+tl.length+'</span></label><label><input type="checkbox"> Bible<span>0</span></label><label><input type="checkbox"> Fathers<span>–</span></label></div><div class="c-grp" style="padding:0 14px">Century</div><div class="c-facet"><label><input type="checkbox" checked> 4th<span>'+(4+tl.length)+'</span></label></div><div class="c-pad c-meta">Save this search · Copy link</div></aside></div>';
+  return s;
+};
+R.notes=function(C,st){
+  var s=top(st)+'<div class="c-body">'+navTree('')+'<main class="c-pane"><div class="c-ph">Notes · '+C.notes.length+'<span class="sp"></span><button class="c-btn p">New note</button></div><div class="c-pad">'+
+  C.notes.map(function(n){return '<div class="c-note"><div class="c-meta"><span style="color:var(--scr);font-family:var(--mono)">'+esc(n.ref)+'</span> · '+n.d+' · '+n.tags.map(function(t){return '#'+esc(t)}).join(' ')+'</div><div style="font-weight:600;margin:3px 0">'+esc(n.t)+'</div><div style="font:14px/1.55 var(--serif)">'+esc(n.body)+'</div><div class="c-meta" style="margin-top:6px">Links: '+n.links.map(function(l){return '<span class="c-link">'+esc(l)+'</span>'}).join(' · ')+'</div></div>'}).join('')+
+  '</div></main><aside class="c-pane guide" aria-label="Backlinks"><div class="c-ph">Backlinks · Irenaeus</div><div class="c-pad"><div class="c-res"><div class="ty">note</div>Logos in John and Philo</div><div class="c-res"><div class="ty">verse</div>John 1:1, 1:3 (Against Heresies 3)</div><div class="c-res"><div class="ty">study</div>The papacy · Against Heresies 3 (debated)</div></div></aside></div>';
+  return s;
+};
+window.PROTO={name:'C · Apparatus',tag:'Academic & Research',render:R};
+})();
+</script>
+<script src="shared/frame.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D · Stillness (Minimalist &amp; Contemplative)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap">
+<style>
+.app{--bg:#F6F3EE;--ink:#2A2723;--mut:#8C857B;--faint:#C9C2B6;--line:#E4DED4;
+  --serif:Newsreader,Literata,"Iowan Old Style",Georgia,serif;
+  background:var(--bg);color:var(--ink);font:300 20px/1.7 var(--serif)}
+.app[data-theme=dark]{--bg:#000;--ink:#CFC7BA;--mut:#7D766C;--faint:#3A3631;--line:#1C1A18}
+.app *{box-sizing:border-box}
+.d-top{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;padding:18px 24px;background:var(--bg);font-size:14px;color:var(--mut);letter-spacing:.04em}
+.d-top button{all:unset;cursor:pointer;font-size:22px;line-height:1;color:var(--mut);padding:4px 6px;border-radius:6px}
+.d-top button:focus-visible,.d-link:focus-visible,.d-menu button:focus-visible{outline:1px solid var(--mut);outline-offset:4px}
+.d-col{max-width:600px;margin:0 auto;padding:6vh 28px 18vh}
+.is-phone .d-col{padding:4vh 26px 14vh}
+.d-center{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 32px 8vh}
+.d-small{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.d-big{font:300 34px/1.45 var(--serif);max-width:640px;margin:28px 0}
+.is-phone .d-big{font-size:27px}
+.d-ref{font-style:italic;color:var(--mut);font-size:16px}
+.d-acts{display:flex;gap:34px;margin-top:46px;flex-wrap:wrap;justify-content:center}
+.d-link{all:unset;cursor:pointer;font:400 17px var(--serif);color:var(--ink);border-bottom:1px solid var(--faint);padding-bottom:3px}
+.d-foot{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:13.5px;color:var(--mut);padding:0 20px}
+.d-text p{margin:0 0 1.1em}
+.d-v{cursor:pointer;position:relative}
+.d-v.on{background:linear-gradient(transparent 60%,color-mix(in srgb,var(--faint) 55%,transparent) 60%)}
+.d-n{position:absolute;left:-30px;font-size:12px;color:var(--mut);top:.35em}
+.is-phone .d-n{left:-20px}
+h1.d-h{font:300 15px var(--serif);letter-spacing:.18em;text-transform:uppercase;color:var(--mut);text-align:center;margin:0 0 48px}
+.d-menu{position:absolute;inset:0;background:var(--bg);z-index:10;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px}
+.d-menu button{all:unset;cursor:pointer;font:300 30px var(--serif);color:var(--ink)}
+.d-menu .x{position:absolute;top:18px;left:24px;font-size:22px;color:var(--mut)}
+.d-breath{width:150px;height:150px;border-radius:50%;border:1px solid var(--faint);display:grid;place-items:center;margin:0 auto 40px;position:relative}
+.d-breath i{position:absolute;inset:0;border-radius:50%;background:color-mix(in srgb,var(--faint) 45%,transparent);animation:d-b 10s ease-in-out infinite}
+@keyframes d-b{0%,100%{transform:scale(.45)}50%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.d-breath i{animation:none;transform:scale(.8)}}
+.d-count{font-size:13px;color:var(--mut);letter-spacing:.1em;z-index:1}
+.d-line{font:300 30px/1.5 var(--serif);text-align:center;margin:0 0 6px}
+.is-phone .d-line{font-size:25px}
+.d-line.dim{color:var(--mut)}
+.d-search{display:block;width:100%;border:0;border-bottom:1px solid var(--faint);background:transparent;color:var(--ink);font:300 30px var(--serif);padding:8px 0;outline:none;text-align:center}
+.d-words{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;margin-top:34px;font-size:18px;color:var(--mut)}
+.d-ev{display:grid;grid-template-columns:120px 1fr;gap:18px;margin-bottom:34px}
+.is-phone .d-ev{grid-template-columns:1fr;gap:2px}
+.d-ev .y{color:var(--mut);font-size:15px;text-align:right;padding-top:4px}
+.is-phone .d-ev .y{text-align:left}
+.d-res{margin-bottom:30px}
+.d-res .k{font-size:13px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.d-entry{margin-bottom:46px}
+.d-entry .k{font-size:13px;color:var(--mut);letter-spacing:.08em}
+mark{background:none;color:inherit;border-bottom:1px solid var(--mut)}
+.d-q{font-style:italic}
+.d-auth{font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div id="pf"></div>
+<script src="shared/content.js"></script>
+<script>
+(function(){
+var LBL={today:'',bible:'John 1',study:'Lectio',pray:'The Jesus Prayer',library:'Library',timeline:'Time',search:'Seek',notes:'Journal'};
+function top(st){return '<div class="d-top"><button data-act="menu" aria-label="Open navigation" aria-expanded="'+(!!st.menu)+'">≡</button><span>'+LBL[st.screen]+'</span><span style="width:34px"></span></div>'}
+function menu(st){if(!st.menu)return '';return '<div class="d-menu" role="dialog" aria-label="Navigation"><button class="x" data-act="menu" aria-label="Close">✕</button>'+[['today','Today'],['bible','Read'],['pray','Pray'],['library','Library'],['notes','Journal']].map(function(n){return '<button data-go="'+n[0]+'">'+n[1]+'</button>'}).join('')+'</div>'}
+function wrap(st,inner){return '<div style="position:relative;min-height:100%;display:flex;flex-direction:column">'+top(st)+inner+menu(st)+'</div>'}
+var R={};
+R.today=function(C,st){
+  return wrap(st,'<div class="d-center"><div class="d-small">Advent · Thursday</div><p class="d-big">'+esc(C.votd.text)+'</p><div class="d-ref">'+C.votd.ref+'</div><div class="d-acts"><button class="d-link" data-go="pray">Begin to pray</button><button class="d-link" data-go="bible">Continue reading</button></div></div><div class="d-foot">'+esc(C.calendar[0][2])+' · '+esc(C.today.eastern)+'</div>');
+};
+R.bible=function(C,st){
+  var s='<div class="d-col"><h1 class="d-h">The Gospel of John · i</h1><div class="d-text"><p>';
+  C.john1.kjv.forEach(function(v){s+='<span class="d-v'+(v[0]===5?' on':'')+'" data-go="study">'+(v[0]===5?'<span class="d-n">5</span>':'')+vt(v[1])+'</span> ';if(v[0]===5||v[0]===8||v[0]===13)s+='</p><p>'});
+  s+='</p></div><p class="d-ref" style="text-align:center;margin-top:40px">King James Version. Verse numbers appear when you touch a verse.</p></div>';
+  return wrap(st,s);
+};
+R.study=function(C,st){
+  var f=C.fathers.filter(function(x){return x.v===1&&x.auth==='genuine'})[0];
+  return wrap(st,'<div class="d-col" style="text-align:center"><div class="d-small">Read slowly, twice</div><p class="d-big" style="margin:30px auto">'+esc(C.john1.kjv[0][1])+'</p><div class="d-ref">John 1:1</div><div style="height:60px"></div><div class="d-small">Another reader of this verse</div><p class="d-q" style="font-size:19px;margin:22px 0 10px;text-align:left">“'+esc(f.text)+'”</p><div class="d-auth">'+esc(f.who)+', '+esc(f.work)+' · genuine work</div><div class="d-acts" style="margin-top:34px"><button class="d-link">Another voice</button><button class="d-link">Write a line</button></div></div>');
+};
+R.pray=function(C,st){
+  return wrap(st,'<div class="d-center"><div class="d-breath" aria-hidden="true"><i></i><span class="d-count">37 / 100</span></div><p class="d-line">Lord Jesus Christ, Son of God,</p><p class="d-line dim">have mercy on me, a sinner.</p><div class="d-acts"><button class="d-link">Pause</button><button class="d-link">End</button></div></div><div class="d-foot">The prayer of the Desert Fathers and the hesychasts, from Luke 18:13 and Mark 10:47. The circle is a pace, not a timer.</div>');
+};
+R.library=function(C,st){
+  return wrap(st,'<div class="d-col" style="text-align:center;padding-top:14vh"><input class="d-search" placeholder="What are you looking for?" aria-label="Search the library"><div class="d-words"><span>The Creed of Nicaea</span><span>The Eucharist</span><span>Francis Xavier</span><span>The fifteen seasons</span><span>Prayers at evening</span><span>The councils</span></div><p class="d-ref" style="margin-top:70px">Everything is here. Nothing is shown until you ask.</p></div>');
+};
+R.timeline=function(C,st){
+  var ev=C.timeline.filter(function(t){return t[0]>=300&&t[0]<=460}).slice(0,10);
+  return wrap(st,'<div class="d-col">'+ev.map(function(e){return '<div class="d-ev"><span class="y">'+esc(e[1])+'</span><span>'+esc(e[2])+'</span></div>'}).join('')+'</div>');
+};
+R.search=function(C,st){
+  var tl=C.timeline.filter(function(t){return /Nica/.test(t[2])});
+  function hl(x){return esc(x).replace(/(Nicaea|Nicene)/g,'<mark>$1</mark>')}
+  return wrap(st,'<div class="d-col"><input class="d-search" value="Nicaea" aria-label="Search" style="margin-bottom:50px"><div class="d-res"><div class="k">From the history</div><div>'+esc(C.episode.title)+'</div></div><div class="d-res"><div class="k">A text</div><div>'+hl(C.creed325.text.slice(0,140))+'…</div></div>'+tl.map(function(t){return '<div class="d-res"><div class="k">'+esc(t[1])+'</div><div>'+hl(t[2])+'</div></div>'}).join('')+'</div>');
+};
+R.notes=function(C,st){
+  return wrap(st,'<div class="d-col">'+C.notes.map(function(n){return '<div class="d-entry"><div class="k">'+n.d+' · '+esc(n.ref)+'</div><div style="font-size:23px;margin:4px 0 6px">'+esc(n.t)+'</div><div>'+esc(n.body)+'</div></div>'}).join('')+'<button class="d-link">Write</button></div>');
+};
+window.PROTO={name:'D · Stillness',tag:'Minimalist & Contemplative',render:R};
+document.addEventListener('click',function(e){var b=e.target.closest('[data-act=menu]');if(!b)return;PST.menu=!PST.menu;redraw()});
+document.addEventListener('click',function(e){if(e.target.closest('[data-go],[data-scr]'))PST.menu=false},true);
+})();
+</script>
+<script src="shared/frame.js"></script>
+</body>
+</html>

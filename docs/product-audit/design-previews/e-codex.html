@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E · Codex (Recommended hybrid)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<style>
+/* Tokens are the existing DESIGN.md tokens; the only additions are --season and the badge colours. */
+.app{--paper:#f5f1e8;--panel:#fbf8f2;--elev:#fffdf8;--ink:#1e1b16;--muted:#655d52;--rule:#e0d8c8;--rule-strong:#8c8272;--rubric:#b3361d;--lapis:#24448f;--gold:#835e10;--verd:#2c6a59;--season:#6c2f72;
+  --read:Literata,Georgia,serif;--ui:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;
+  background:var(--paper);color:var(--ink);font:16px/1.5 var(--ui)}
+.app[data-theme=dark]{--paper:#15130f;--panel:#1c1a16;--elev:#24211c;--ink:#ede6d8;--muted:#a99f90;--rule:#312c25;--rule-strong:#6e6557;--rubric:#ea7d5f;--lapis:#9fb5ec;--gold:#d8b068;--verd:#7dc0ac;--season:#cfa3d4}
+.app *{box-sizing:border-box}
+.e-bar{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:20px;height:58px;padding:0 24px;background:var(--panel);border-bottom:1px solid var(--rule)}
+.is-phone .e-bar{padding:0 14px;gap:10px;height:54px}
+.e-logo{display:flex;align-items:center;gap:10px;font:600 17px var(--read);white-space:nowrap}
+.e-logo i{font-style:normal;width:30px;height:30px;border-radius:8px;background:#1d2340;color:#d8b068;display:grid;place-items:center;font-size:15px}
+.is-phone .e-logo span{display:none}
+.e-tabs{display:flex;gap:4px;height:100%}
+.is-phone .e-tabs{display:none}
+.e-tabs button{all:unset;cursor:pointer;padding:0 12px;font-weight:600;font-size:15px;color:var(--muted);display:flex;align-items:center;border-bottom:2px solid transparent}
+.e-tabs button[aria-current=page]{color:var(--ink);border-bottom-color:var(--rubric)}
+.e-search{flex:1;max-width:340px;margin-left:auto;display:flex;align-items:center;gap:8px;border:1px solid var(--rule-strong);border-radius:10px;padding:7px 12px;color:var(--muted);background:var(--elev);cursor:pointer;font-size:14.5px}
+.is-phone .e-search{max-width:none}
+.e-tabs button:focus-visible,.e-search:focus-visible,.e-btn:focus-visible,.e-tb button:focus-visible{outline:2px solid var(--rubric);outline-offset:2px}
+.e-season{height:3px;background:var(--season)}
+.e-main{max-width:1080px;margin:0 auto;padding:30px 32px 120px}
+.is-phone .e-main{padding:20px 18px 110px}
+.e-eyebrow{font:700 12px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--rubric);margin:0 0 6px}
+.e-h1{font:600 36px/1.15 var(--read);margin:0 0 6px;letter-spacing:-.01em}
+.is-phone .e-h1{font-size:29px}
+.e-lede{font:400 18px/1.55 var(--read);color:var(--muted);margin:0 0 22px;max-width:62ch}
+.e-today{display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
+.is-phone .e-today{grid-template-columns:1fr;gap:6px}
+.e-sec{border-top:1px solid var(--rule);padding:16px 0 18px}
+.e-sec h2{font:700 12px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between}
+.e-row{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+.e-row:last-child{border-bottom:0}
+.e-row .t{font:500 17.5px/1.3 var(--read)}
+.e-row .m{font-size:13.5px;color:var(--muted)}
+.e-row .go{margin-left:auto;color:var(--muted)}
+.e-prog{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 11px var(--ui);color:var(--rubric);background:conic-gradient(var(--rubric) 40%,var(--rule) 0)}
+.e-prog span{width:34px;height:34px;border-radius:50%;background:var(--paper);display:grid;place-items:center}
+.e-dl{display:grid;grid-template-columns:96px 1fr;gap:6px 12px;font-size:15px}
+.e-dl dt{color:var(--muted);font-size:13px;padding-top:2px}
+.e-dl dd{margin:0}
+.e-ref{color:var(--lapis);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.e-chip{display:inline-flex;align-items:center;gap:6px;font:600 12.5px var(--ui);padding:4px 10px;border-radius:999px;border:1px solid var(--rule-strong);color:var(--ink);background:var(--elev)}
+.e-chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.e-sw{width:9px;height:9px;border-radius:50%;background:var(--season)}
+.e-prayer{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px 20px}
+.e-prayer p{font:400 18px/1.6 var(--read);margin:6px 0 14px}
+.e-btn{all:unset;cursor:pointer;display:inline-flex;gap:8px;align-items:center;background:var(--ink);color:var(--paper);font-weight:600;font-size:15px;padding:10px 16px;border-radius:10px}
+.e-btn.q{background:transparent;color:var(--ink);border:1px solid var(--rule-strong)}
+/* Read posture */
+.e-split{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:calc(100% - 61px)}
+.is-phone .e-split{display:block}
+.e-reader{padding:26px 40px 120px;min-width:0}
+.is-phone .e-reader{padding:16px 20px 120px}
+.e-tb{position:sticky;top:58px;z-index:4;display:flex;align-items:center;gap:6px;max-width:66ch;margin:0 auto 18px;padding:6px;background:var(--panel);border:1px solid var(--rule);border-radius:12px}
+.is-phone .e-tb{top:54px}
+.e-tb button{all:unset;cursor:pointer;padding:6px 12px;border-radius:8px;font-weight:600;font-size:14.5px}
+.e-tb button.on{background:var(--ink);color:var(--paper)}
+.e-tb .sp{flex:1}
+.e-run{max-width:66ch;margin:0 auto;display:flex;justify-content:space-between;font:700 11.5px var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:6px;margin-bottom:22px}
+.e-run b{color:var(--rubric)}
+.e-text{max-width:66ch;margin:0 auto;font:400 20px/1.75 var(--read)}
+.is-phone .e-text{font-size:18.5px}
+.e-text .first:first-letter{float:left;font:600 70px/.82 var(--read);color:var(--rubric);margin:7px 10px 0 0}
+.e-text sup{font:700 11.5px var(--ui);color:var(--rubric);margin-right:2px}
+.e-v{cursor:pointer;border-radius:3px}
+.e-v.sel{background:color-mix(in srgb,var(--gold) 16%,transparent);box-shadow:-6px 0 0 color-mix(in srgb,var(--gold) 16%,transparent),6px 0 0 color-mix(in srgb,var(--gold) 16%,transparent)}
+.e-fc{font:700 10.5px var(--ui);color:var(--gold);vertical-align:super;margin-left:1px;padding:0 2px}
+.e-rail{border-left:1px solid var(--rule);background:var(--panel);padding:0;position:sticky;top:61px;height:calc(800px - 61px);overflow:auto}
+.is-phone .e-rail{position:fixed;display:none}
+.e-guide-h{position:sticky;top:0;background:var(--panel);padding:16px 20px 10px;border-bottom:1px solid var(--rule);z-index:2}
+.e-guide-h .ref{font:600 20px var(--read)}
+.e-lock{font:600 12px var(--ui);color:var(--verd)}
+.e-seg{display:flex;gap:4px;margin-top:10px}
+.e-seg button{all:unset;cursor:pointer;font:600 13px var(--ui);padding:5px 10px;border-radius:999px;color:var(--muted);border:1px solid var(--rule)}
+.e-seg button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.e-gs{padding:12px 20px}
+.e-gs h3{font:700 11.5px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
+.e-fa{padding:10px 0;border-bottom:1px solid var(--rule)}
+.e-fa .who{font-weight:600}
+.e-fa .w{font-size:13px;color:var(--muted)}
+.e-fa p{font:400 15.5px/1.6 var(--read);margin:6px 0 0}
+.e-badge{font:700 10.5px var(--ui);letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 7px;margin-left:6px;border:1px solid currentColor;vertical-align:1px}
+.bd-genuine{color:var(--verd)}.bd-via{color:var(--gold)}.bd-spurious{color:var(--rubric)}
+.e-drawer{position:absolute;left:0;right:0;bottom:0;height:62%;background:var(--panel);border-top:1px solid var(--rule);border-radius:16px 16px 0 0;box-shadow:0 -12px 30px rgba(0,0,0,.18);overflow:auto;z-index:8}
+.e-grab{width:40px;height:5px;border-radius:5px;background:var(--rule-strong);margin:8px auto 0;opacity:.6}
+/* Tab bar (phone) */
+.e-tabbar{display:none}
+.is-phone .e-tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:sticky;bottom:0;background:var(--panel);border-top:1px solid var(--rule);padding:6px 4px 18px;z-index:7}
+.e-tabbar button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font:600 11.5px var(--ui);color:var(--muted);padding:4px 0;position:relative}
+.e-tabbar button[aria-current=page]{color:var(--rubric)}
+.e-tabbar button[aria-current=page]:before{content:"";position:absolute;top:-7px;width:26px;height:2px;background:var(--rubric)}
+.e-tabbar svg{width:22px;height:22px}
+/* Pray posture */
+.e-pray{min-height:100%;display:flex;flex-direction:column;background:var(--paper)}
+.e-pray .hd{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;color:var(--muted);font-size:14px}
+.e-pray .hd button{all:unset;cursor:pointer;font-size:14px;color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:5px 12px}
+.e-pray .bd{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:34em;margin:0 auto;padding:10px 28px 40px;width:100%}
+.e-pray .rub{font:italic 400 16px var(--read);color:var(--rubric);margin-bottom:14px}
+.e-pray .tt{font:600 14px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.e-pray .tx{font:400 25px/1.6 var(--read)}
+.is-phone .e-pray .tx{font-size:21.5px}
+.e-pray .src{font-size:13px;color:var(--muted);margin-top:18px}
+.e-pray .ft{display:flex;align-items:center;justify-content:space-between;padding:16px 22px 26px;gap:12px}
+.e-dots{display:flex;gap:7px}.e-dots i{width:7px;height:7px;border-radius:50%;background:var(--rule-strong);opacity:.45}.e-dots i.on{opacity:1;background:var(--rubric)}
+/* Library */
+.e-qs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.is-phone .e-qs{grid-template-columns:1fr}
+.e-q{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.e-q h3{font:600 19px var(--read);margin:0 0 8px}
+.e-q ul{list-style:none;margin:0;padding:0}
+.e-q li{padding:6px 0;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.e-q li span{color:var(--muted);font-size:13px;text-align:right}
+.e-shelf{display:flex;gap:12px;overflow:auto;padding-bottom:6px}
+.e-ep{flex:none;width:200px;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.e-ep b{font:600 15.5px/1.3 var(--read);display:block;margin-top:4px}
+.e-ep span{font-size:12.5px;color:var(--muted)}
+/* Timeline / search / notes */
+.e-axis{position:relative;height:56px;margin:8px 0 18px;border-bottom:1px solid var(--rule-strong)}
+.e-axis i{position:absolute;bottom:-5px;width:10px;height:10px;border-radius:50%;transform:translateX(-50%);border:2px solid var(--paper)}
+.e-axis span{position:absolute;bottom:-26px;font-size:12px;color:var(--muted);transform:translateX(-50%)}
+.e-tl{display:grid;grid-template-columns:120px 1fr auto;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.is-phone .e-tl{grid-template-columns:1fr auto}
+.is-phone .e-tl .y{grid-column:1/-1}
+.e-tl .y{font:600 14px var(--ui);color:var(--rubric)}
+.e-tl .x{font:400 17px/1.45 var(--read)}
+.e-trk{font:700 10.5px var(--ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.e-res{padding:12px 0;border-bottom:1px solid var(--rule)}
+.e-res .k{font-size:12.5px;color:var(--muted)}
+.e-res b{font:600 17px var(--read)}
+.e-res p{margin:4px 0 0;color:var(--muted);font-size:15px}
+mark{background:color-mix(in srgb,var(--gold) 28%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.e-note{padding:14px 0;border-bottom:1px solid var(--rule)}
+.e-note b{font:600 18px var(--read)}
+.e-note p{margin:4px 0;font:400 16px/1.6 var(--read)}
+.e-tag{font-size:12.5px;color:var(--lapis);margin-right:8px}
+.e-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+</style>
+</head>
+<body>
+<div id="pf"></div>
+<script src="shared/content.js"></script>
+<script>
+(function(){
+var ICON={today:'<path d="M4 6h16M4 12h10M4 18h7"/>',bible:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M12 8v6M9.5 10.5h5"/>',pray:'<path d="M12 3c-1 3-4 4-4 8a4 4 0 0 0 8 0c0-4-3-5-4-8z"/><path d="M6 21h12"/>',library:'<path d="M4 4h4v16H4zM10 4h4v16h-4zM16 5l3.5-1 2.5 15.5-3.5 1z"/>',notes:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'};
+var NAV=[['today','Today'],['bible','Bible'],['pray','Pray'],['library','Library'],['notes','You']];
+function cur(s){return s==='study'?'bible':(s==='timeline'||s==='search')?'library':s}
+function bar(st){
+  var c=cur(st.screen),s='<header class="e-bar"><span class="e-logo"><i>☧</i><span>History of the Christian Church</span></span><nav class="e-tabs" aria-label="Main">';
+  NAV.forEach(function(n){s+='<button data-go="'+n[0]+'"'+(c===n[0]?' aria-current="page"':'')+'>'+n[1]+'</button>'});
+  var ph={bible:'Search the Bible',pray:'Search prayers',library:'Search people, councils, doctrines',notes:'Search your notes'}[c]||'Search everything';
+  s+='</nav><div class="e-search" role="button" tabindex="0" data-go="search">⌕ <span>'+ph+'</span></div></header><div class="e-season" title="Advent · liturgical colour violet"></div>';
+  return s;
+}
+function tabbar(st){var c=cur(st.screen),s='<nav class="e-tabbar" aria-label="Main">';NAV.forEach(function(n){s+='<button data-go="'+n[0]+'"'+(c===n[0]?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">'+ICON[n[0]]+'</svg>'+n[1]+'</button>'});return s+'</nav>'}
+function page(st,inner){return bar(st)+'<main class="e-main">'+inner+'</main>'+tabbar(st)}
+var R={};
+R.today=function(C,st){
+  var t=C.today,cal=C.calendar,ep=C.episode,ph=prayer('phos-hilaron');
+  var L='<section class="e-sec"><h2>Continue</h2><div class="e-row"><span class="e-prog"><span>40%</span></span><div><div class="t">'+esc(ep.title)+'</div><div class="m">'+ep.season+' · '+ep.n+' · '+ep.min+' min left</div></div><span class="go">›</span></div><div class="e-row" data-go="bible"><span class="e-prog" style="background:conic-gradient(var(--rubric) 9%,var(--rule) 0)"><span>v.5</span></span><div><div class="t">John 1</div><div class="m">King James Version · with the Fathers</div></div><span class="go">›</span></div></section>'+
+  '<section class="e-sec"><h2>Pray now <span>Evening</span></h2><div class="e-prayer"><div class="e-eyebrow" style="color:var(--muted)">'+esc(ph.t)+'</div><p>'+lines(ph.x.split('\n').slice(0,3).join('\n'))+'</p><button class="e-btn" data-go="pray">Begin evening prayer</button> <button class="e-btn q">Another time</button></div></section>'+
+  '<section class="e-sec"><h2>From the history</h2><div class="e-row"><div><div class="t">'+esc(cal[1][2])+' · 4 December</div><div class="m">'+esc(cal[1][4])+' Kept by Roman and Byzantine calendars.</div></div><span class="go">›</span></div><div class="e-row"><div><div class="t">'+esc(cal[3][2])+' · 7 December</div><div class="m">'+esc(cal[3][4])+'</div></div><span class="go">›</span></div></section>';
+  var Rt='<section class="e-sec"><h2>Today in the Church</h2><div class="e-chips"><span class="e-chip"><i class="e-sw"></i>Advent · week 1</span><span class="e-chip">My tradition: all ▾</span></div><dl class="e-dl"><dt>Roman</dt><dd><b>'+esc(cal[0][2])+'</b> · '+esc(cal[0][4])+'</dd><dt>Byzantine</dt><dd>'+esc(t.eastern)+'</dd></dl></section>'+
+  '<section class="e-sec"><h2>Readings <span>Year One</span></h2><dl class="e-dl"><dt>Psalms</dt><dd><span class="e-ref">18:1–20</span> · <span class="e-ref">18:21–50</span></dd><dt>First</dt><dd><span class="e-ref">'+t.lect.first+'</span></dd><dt>Second</dt><dd><span class="e-ref">'+t.lect.second+'</span></dd><dt>Gospel</dt><dd><span class="e-ref">'+t.lect.gospel+'</span></dd></dl><p class="m" style="font-size:12.5px;color:var(--muted);margin:10px 0 0">'+esc(t.lect.src)+'. Other lectionaries: Catholic, Orthodox, Maronite.</p></section>'+
+  '<section class="e-sec"><h2>Verse of the day</h2><p style="font:400 19px/1.55 var(--read);margin:0">'+esc(C.votd.text)+'</p><p style="margin:6px 0 0;font-size:14px"><span class="e-ref" data-go="study">'+C.votd.ref+'</span> · 4 Fathers comment</p></section>';
+  return page(st,'<p class="e-eyebrow">'+t.civil+'</p><h1 class="e-h1">'+t.week+'</h1><div class="e-today"><div>'+L+'</div><div>'+Rt+'</div></div>');
+};
+function reader(C,st,sel){
+  var s='<div class="e-tb" role="toolbar" aria-label="Bible"><button class="on">John 1 ▾</button><button>KJV ▾</button><span class="sp"></span><button'+(sel?'':' class="on"')+' data-go="bible">Read</button><button'+(sel?' class="on"':'')+' data-go="study">Guide</button><button aria-label="Listen">▶︎</button></div>'+
+  '<div class="e-run"><span>The Gospel of John</span><b>Chapter 1</b><span>KJV 1611</span></div><div class="e-text"><p class="first">';
+  C.john1.kjv.forEach(function(v,i){s+='<span class="e-v'+(sel&&v[0]===1?' sel':'')+'" data-go="study">'+(i?'<sup>'+v[0]+'</sup>':'')+vt(v[1])+(C.fcount[v[0]]?'<span class="e-fc" aria-label="'+C.fcount[v[0]]+' Church Fathers">'+C.fcount[v[0]]+'</span>':'')+'</span> ';if(v[0]===5||v[0]===13)s+='</p><p>'});
+  return s+'</p></div>';
+}
+function guide(C){
+  var ord={genuine:0,via:1,spurious:2},f=C.fathers.filter(function(x){return x.v===1}).sort(function(a,b){return ord[a.auth]-ord[b.auth]});
+  var east=f.filter(function(x){return /Irenaeus|Clement|Ignatius/.test(x.who)}),west=f.filter(function(x){return /Tertullian/.test(x.who)});
+  function fa(x){return '<div class="e-fa"><span class="who">'+esc(x.who)+'</span><span class="e-badge bd-'+x.auth+'">'+(x.auth==='spurious'?'Pseudonymous':x.auth==='via'?'Secondary':'Genuine')+'</span><div class="w">'+esc(x.work)+(x.auth==='spurious'?' · '+esc(x.authNote):'')+'</div><p>'+esc(x.text.slice(0,260))+'…</p></div>'}
+  return '<div class="e-guide-h"><div class="ref">John 1:1</div><span class="e-lock">● Following the text as you scroll</span><div class="e-seg"><button class="on">Fathers 4</button><button>Greek</button><button>Links 12</button><button>Editions</button><button>Notes</button></div></div><div class="e-gs"><h3>Greek writers</h3>'+east.map(fa).join('')+'<h3>Latin writers</h3>'+west.map(fa).join('')+'<p style="font-size:12.5px;color:var(--muted)">Translations: Ante-Nicene Fathers (1885–96). Badges come from the app’s authenticity register; this is the fix for BUG-05.</p></div>';
+}
+R.bible=function(C,st){return bar(st)+'<div class="e-split" style="grid-template-columns:1fr"><div class="e-reader">'+reader(C,st,false)+'</div></div>'+tabbar(st)};
+R.study=function(C,st){
+  if(st.phone)return '<div style="position:relative;height:100%;overflow:hidden">'+bar(st)+'<div class="e-reader">'+reader(C,st,true)+'</div><aside class="e-drawer" aria-label="Passage guide"><div class="e-grab"></div>'+guide(C)+'</aside></div>';
+  return bar(st)+'<div class="e-split"><div class="e-reader">'+reader(C,st,true)+'</div><aside class="e-rail" aria-label="Passage guide">'+guide(C)+'</aside></div>';
+};
+R.pray=function(C,st){
+  var steps=[['heavenly-king','Begin with the prayer to the Holy Spirit.'],['phos-hilaron','The lamp-lighting hymn.'],['collect-for-peace-evening','The collect.'],['lighten-our-darkness','For the night.'],['our-father','The Lord’s Prayer.']],i=2,p=prayer(steps[i][0]);
+  return '<div class="e-pray"><div class="hd"><button data-go="today">Done</button><span>Evening prayer · Advent</span><button aria-label="Text size">Aa</button></div><div class="bd"><div class="rub">'+steps[i][1]+'</div><div class="tt">'+esc(p.t)+'</div><div class="tx">'+lines(p.x)+'</div><div class="src">'+esc(p.src)+'</div></div><div class="ft"><button class="e-btn q">‹ Back</button><div class="e-dots" aria-label="Step 3 of 5">'+steps.map(function(_,k){return '<i class="'+(k===i?'on':'')+'"></i>'}).join('')+'</div><button class="e-btn">Next ›</button></div></div>';
+};
+R.library=function(C,st){
+  var q=[['Who?',[['People of the history','262'],['Church Fathers on the Bible','every verse'],['Saints and feasts','7 traditions'],['Apostolic succession','']]],
+         ['When?',[['Timeline','all eras'],['The fifteen seasons',C.seasons.length+' seasons'],['Councils through time','31'],['The date of Easter','']]],
+         ['What do the churches teach?',[['Doctrines through the sources',C.doctrines.length+''],['Traditions compared','7'],['Creeds and confessions','full texts'],['Heresies','']]],
+         ['Where?',[['Maps','councils, sees'],['The spread of Christianity','animated'],['Places','']]],
+         ['Read the sources',[['Eusebius, Church History','full text'],['Augustine, Confessions','full text'],['Ephrem, Athanasius…','']]],
+         ['Pray',[['Prayers',C.totalPrayers+''],['Lectionaries','4 traditions'],['Reading plans','']]]];
+  var s='<p class="e-eyebrow">Library</p><h1 class="e-h1">Ask the library</h1><p class="e-lede">Everything in the app, grouped by the question you are asking.</p><div class="e-qs">'+
+  q.map(function(g){return '<div class="e-q"><h3>'+g[0]+'</h3><ul>'+g[1].map(function(r){return '<li'+(r[0]==='Timeline'?' data-go="timeline" style="cursor:pointer"':'')+'>'+r[0]+'<span>'+r[1]+'</span></li>'}).join('')+'</ul></div>'}).join('')+'</div>'+
+  '<section class="e-sec" style="margin-top:22px"><h2>The series <span>Season 4 · Constantine and the Imperial Church</span></h2><div class="e-shelf">'+
+  ['The road to Nicaea and the Creed of 325','After Nicaea: Athanasius and the parties (325–361)'].map(function(t,k){return '<div class="e-ep"><span>S4 · E'+(6+k)+'</span><b>'+esc(t)+'</b></div>'}).join('')+'<div class="e-ep"><span>Library · Creeds</span><b>The Creed of Nicaea (325)</b></div></div></section>';
+  return page(st,s);
+};
+R.timeline=function(C,st){
+  var ev=C.timeline.filter(function(t){return t[0]>=300&&t[0]<=460}),col={council:'var(--lapis)',division:'var(--rubric)',empire:'var(--gold)'};
+  var ax='<div class="e-axis" aria-hidden="true">'+ev.map(function(e){return '<i style="left:'+((e[0]-300)/160*100)+'%;background:'+(col[e[3]]||'var(--muted)')+'"></i>'}).join('')+[300,340,380,420,460].map(function(y){return '<span style="left:'+((y-300)/160*100)+'%">'+y+'</span>'}).join('')+'</div>';
+  var s='<p class="e-eyebrow">Library · Timeline</p><h1 class="e-h1">The age of the councils</h1><div class="e-chips" style="margin-top:12px"><span class="e-chip on">All tracks</span><span class="e-chip" style="color:var(--lapis)">Councils</span><span class="e-chip" style="color:var(--rubric)">Divisions</span><span class="e-chip" style="color:var(--gold)">Empire</span><span class="e-chip">+ Scripture</span><span class="e-chip">+ Doctrine</span></div>'+ax+'<div style="height:16px"></div>'+
+  ev.map(function(e){return '<div class="e-tl"><span class="y">'+esc(e[1])+'</span><span class="x">'+esc(e[2])+'</span><span class="e-trk" style="color:'+(col[e[3]]||'var(--muted)')+'">'+e[3]+'</span></div>'}).join('');
+  return page(st,s);
+};
+R.search=function(C,st){
+  var tl=C.timeline.filter(function(t){return /Nica/.test(t[2])});
+  function hl(x){return esc(x).replace(/(Nicaea|Nicene)/g,'<mark>$1</mark>')}
+  var s='<p class="e-eyebrow">Search</p><h1 class="e-h1">“Nicaea”</h1><div class="e-chips" style="margin-top:12px"><span class="e-chip on">All '+(4+tl.length)+'</span><span class="e-chip">Episodes 2</span><span class="e-chip">Texts 1</span><span class="e-chip">Tools 1</span><span class="e-chip">Timeline '+tl.length+'</span><span class="e-chip">Bible 0</span></div>'+
+  '<section class="e-sec"><h2>Episodes <span>2</span></h2><div class="e-res"><div class="k">Season 4 · Episode 6 · c. 325 · 4 min</div><b>The road to Nicaea and the Creed of 325</b><p>'+hl(C.episode.p[0])+'</p></div><div class="e-res"><div class="k">Season 4 · Episode 7 · 325–361</div><b>After Nicaea: Athanasius and the parties</b></div></section>'+
+  '<section class="e-sec"><h2>Texts and tools <span>2</span></h2><div class="e-res"><div class="k">Creed · trans. Percival (1900)</div><b>The Creed of Nicaea (325)</b></div><div class="e-res"><div class="k">Tool</div><b>Map of the councils</b><p>Thirty-one councils on a map and through time.</p></div></section>'+
+  '<section class="e-sec"><h2>Timeline <span>'+tl.length+'</span></h2>'+tl.map(function(t){return '<div class="e-res"><div class="k">'+esc(t[1])+'</div><p style="color:var(--ink)">'+hl(t[2])+'</p></div>'}).join('')+'</section>'+
+  '<p style="font-size:13px;color:var(--muted)">One result per page, counts of pages not paragraphs, metadata separated: fixes BUG-06 and BUG-07.</p>';
+  return page(st,s);
+};
+R.notes=function(C,st){
+  var d=C.studies[0];
+  var s='<p class="e-eyebrow">You</p><h1 class="e-h1">Your notebook</h1><div class="e-chips" style="margin-top:12px"><span class="e-chip on">Notes '+C.notes.length+'</span><span class="e-chip">Highlights</span><span class="e-chip">Studies 1</span><span class="e-chip">Bookmarks</span><span class="e-chip">Reading plans</span><span class="e-chip">Prayer rule</span></div>'+
+  C.notes.map(function(n){return '<div class="e-note"><div style="font-size:12.5px;color:var(--muted)"><span class="e-ref">'+esc(n.ref)+'</span> · '+n.d+'</div><b>'+esc(n.t)+'</b><p>'+esc(n.body)+'</p>'+n.tags.map(function(t){return '<span class="e-tag">#'+esc(t)+'</span>'}).join('')+'</div>'}).join('')+
+  '<section class="e-sec" style="margin-top:16px"><h2>Studies</h2><div class="e-row"><div><div class="t">'+d.t+'</div><div class="m">'+d.for+' '+d.fn+' · '+d.ag+' '+d.an+' · no verdict given</div></div><span class="go">›</span></div></section>'+
+  '<p style="font-size:13px;color:var(--muted)">Stored on this device only. Sync through a file you choose, or not at all.</p>';
+  return page(st,s);
+};
+window.PROTO={name:'E · Codex',tag:'Recommended hybrid: Read · Study · Pray',render:R};
+})();
+</script>
+<script src="shared/frame.js"></script>
+</body>
+</html>
