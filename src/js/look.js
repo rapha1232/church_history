@@ -25,6 +25,22 @@ function accentRow(){
 }
 setTimeout(accentRow, 400); document.addEventListener("click", function(e){ if(e.target.closest("#rsBtn")) setTimeout(accentRow, 30); });
 
+/* ---------- looks: Codex (default), Lumen, Stillness (looks.css, DESIGN.md §9) ---------- */
+var LOOKS = [["codex","Codex","Manuscript: vellum, rubrics, serif"],["lumen","Lumen","Clean and modern"],["stillness","Stillness","Quiet, for prayer and reading"]];
+function curLook(){ var l = get("hcc.look", "codex"); return l === "lumen" || l === "stillness" ? l : "codex"; }
+function setLook(l){
+  if(l !== "lumen" && l !== "stillness") l = "codex";
+  if(l === "codex") document.documentElement.removeAttribute("data-look"); else document.documentElement.setAttribute("data-look", l);
+  put("hcc.look", l);
+  $$("[data-look-pick]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.dataset.lookPick === l)); });
+  try{ document.dispatchEvent(new CustomEvent("hcc:look", {detail: l})); }catch(e){}
+}
+function lookRow(){ var c = curLook(); return '<div class="look-row" role="group" aria-label="Look">' + LOOKS.map(function(x){ return '<button type="button" data-look-pick="'+x[0]+'" aria-pressed="'+(c === x[0])+'">'+x[1]+'<small>'+x[2]+'</small></button>'; }).join("") + '</div>'; }
+document.addEventListener("click", function(e){ var b = e.target.closest("[data-look-pick]"); if(b){ setLook(b.dataset.lookPick); hap(); } });
+window.HCCLook = {list: LOOKS, get: curLook, set: setLook, row: lookRow};
+function lookInPanel(){ var p = $(".rset"); if(!p || $(".rs-look", p)) return; var h = document.createElement("div"); h.className = "rs-look"; h.innerHTML = '<h4>Look</h4>' + lookRow(); var a = $(".rs-acc", p); if(a) p.insertBefore(h, a); else p.appendChild(h); }
+setTimeout(lookInPanel, 450); document.addEventListener("click", function(e){ if(e.target.closest("#rsBtn")) setTimeout(lookInPanel, 40); });
+
 /* ---------- onboarding ---------- */
 var TRADS = [["catholic","Catholic","Douay–Rheims and the World English Bible (Catholic canon); daily Mass readings","webc","cath"],["maronite","Maronite","The Catholic canon in modern English; the Maronite calendar and readings of the Qurbono","webc","maro"],["orthodox","Orthodox","The Septuagint canon in modern English; the Orthodox lectionary","webo","orth"],
   ["coptic","Coptic Orthodox","The Septuagint canon in modern English; the Coptic calendar (no Coptic lectionary yet, so readings stay as you set them)","webo",""],
@@ -52,7 +68,7 @@ function onboard(force){
     var body = "";
     if(step === 0) body = '<div class="onb-mark" aria-hidden="true"><svg viewBox="0 0 108 108"><use href="#hcc-tile"/></svg></div><h2 id="onbH">Welcome</h2><p>Two thousand years of the Church told in fifteen seasons, with the whole Bible in ten editions, Arabic among them, the Fathers, maps and daily readings.</p><p class="onb-sm">Three quick questions so the app fits you. You can change all of this later in Settings.</p>';
     if(step === 1) body = '<h2 id="onbH">Your tradition</h2><p class="onb-sm">This sets your default Bible, calendar and daily readings. Every edition and lectionary stays available. Coptic, Ethiopian, Armenian and Syriac are in Settings → Your tradition.</p><div class="onb-opts">' + TRADS.filter(function(t){ return ONB_TRADS.indexOf(t[0]) >= 0 || t[0] === trad; }).map(function(t){ return '<button type="button" data-trad="'+t[0]+'" aria-pressed="'+(trad === t[0])+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></button>'; }).join("") + '</div>';
-    if(step === 2) body = '<h2 id="onbH">Your look</h2><div class="onb-th">' + [["dark","Night","#15130f"],["light","Light","#f5f1e8"],["sepia","Sepia","#f3ead6"]].map(function(t){ return '<button type="button" data-oth="'+t[0]+'" aria-pressed="'+(theme === t[0])+'"><i style="background:'+t[2]+'"></i>'+t[1]+'</button>'; }).join("") + '</div><p class="onb-sm">Accent colour</p><div class="acc-row">' + ACC.map(function(a){ return '<button type="button" data-acc="'+a[0]+'" aria-label="'+a[0]+'" style="--a1:'+a[1]+';--a2:'+a[2]+'" aria-pressed="'+(get("hcc.accent","orange") === a[0])+'"></button>'; }).join("") + '</div>';
+    if(step === 2) body = '<h2 id="onbH">Your look</h2>' + lookRow() + '<p class="onb-sm">Day or night</p><div class="onb-th">' + [["dark","Night","#15130f"],["light","Light","#f5f1e8"],["sepia","Sepia","#f3ead6"]].map(function(t){ return '<button type="button" data-oth="'+t[0]+'" aria-pressed="'+(theme === t[0])+'"><i style="background:'+t[2]+'"></i>'+t[1]+'</button>'; }).join("") + '</div><p class="onb-sm">Accent colour</p><div class="acc-row">' + ACC.map(function(a){ return '<button type="button" data-acc="'+a[0]+'" aria-label="'+a[0]+'" style="--a1:'+a[1]+';--a2:'+a[2]+'" aria-pressed="'+(get("hcc.accent","orange") === a[0])+'"></button>'; }).join("") + '</div>';
     if(step === 3) body = '<h2 id="onbH">Each day</h2>' + (APP ? '<p class="onb-sm">A gentle notification once a day. You can also add home-screen widgets.</p><label class="onb-sw"><span><b>Verse of the day</b><small>7:00, with the Greek or Hebrew</small></span><input type="checkbox" class="switch" id="onbV"></label><label class="onb-sw"><span><b>Quote from the Fathers</b><small>8:00</small></span><input type="checkbox" class="switch" id="onbQ"></label>'
       : '<p>Each morning the home page has a verse of the day, a quote from the Church Fathers, what happened on this day in church history, and today’s readings for your tradition.</p><p class="onb-sm">On a phone, add this page to your home screen to use it like an app, even offline.</p>');
     o.innerHTML = '<div class="onb-in"><div class="onb-dots" aria-hidden="true">'+[0,1,2,3].map(function(i){ return '<i class="'+(i === step ? "on" : "")+'"></i>'; }).join("")+'</div>' + body +

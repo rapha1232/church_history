@@ -376,11 +376,36 @@ never a background fill larger than a button.
 
 - [ ] Uses tokens only: no new hex values in components.
 - [ ] No item from the ban list (§2.4).
-- [ ] Looks right in Night, Light and Sepia, at 375 px and 1280 px, with no horizontal scroll.
+- [ ] Looks right in Night, Light and Sepia, in the Codex, Lumen and Stillness looks, at 375 px and 1280 px, with no horizontal scroll.
 - [ ] Prose ≤ 66ch, ledes ≤ 62ch, headings balanced.
 - [ ] Touch targets ≥ 44 px on phones; focus ring visible.
 - [ ] Reduced motion honoured.
 - [ ] User-facing text is plain words, with no internal codes or edition numbers.
+
+## 8. Looks
+
+Codex, everything above, is the default and the reference design. A reader can choose one of two other looks in
+Settings → Look, in the Aa panel or during onboarding. A look changes the character of the app; the theme (Night,
+Light, Sepia) still sets day or night, and the reader's accent colour still wins over a look's accent.
+`<html data-look="lumen|stillness">` switches them; the tokens are in `src/css/looks.css`.
+
+| | Codex | Lumen | Stillness |
+|---|---|---|---|
+| Feel | Manuscript: vellum, rubrics | Clean and modern | Quiet, for prayer and reading |
+| Surfaces | Warm paper, tinted panels | Neutral paper, white cards | One paper colour, panels the same as the page |
+| Accent | Vermilion rubric | Gold `#7d5f18` / `#d9b866` | Umber `#7a5a3a` / `#c9a77c` |
+| Night paper | `#15130f` | `#141312` | `#12110f` |
+| Radii | 6 / 10 / 16 | 8 / 14 / 20 | 4 / 6 / 10 |
+| Shadows | Soft | Lighter | None (a hairline at most) |
+| Type | Literata, drop caps | Literata, set tighter; no drop caps | Literata, lighter headings, 1.8 leading, 60ch; no drop caps |
+
+Rules that hold for every look:
+
+- No new fonts: the three looks share Literata and Source Sans 3. The prototypes' Inter, Fraunces and Newsreader are
+  replaced by them (§2.4, A1).
+- No pure black at night (A6): Stillness's prototype used `#000`; it ships as warm `#12110f`.
+- The slop and accessibility checks run in every look, in Night and Light (`tests/slop.js`, `tests/a11y.js`).
+- Components use tokens only, so a look never needs component rules beyond those in `looks.css`.
 
 ## Sources
 
