@@ -13,3 +13,12 @@ The owner's answers to the open questions in [01](01-executive-summary.md), reco
 | 5 | Cloud sync | **Not now** | P2-09 (F-52) is removed. File sync and transfer links stay as they are. |
 | 6 | AI | **No AI** | P3-01 (F-60, source-only assistant) is removed. No generative or embedding-based features. Build-time "related passages" lists, if any, use explicit cross-reference data only. |
 | 7 | Money | **Keep as is** | Free, no ads, no tracking, no accounts. |
+
+## Progress
+
+| Step | Status | Notes |
+|---|---|---|
+| Sprint 0 (T-01 to T-14, QW-1 to QW-10) | **Done** | Import validation and escaping (studies, notebook, backups, sync, transfer links), in-app confirmation sheet, versioned offline cache, Bible link fixes (chapter clamp, address carries the passage, unknown books and missing books announced), search de-duplication and page counts, Explore tiles and credits, Fathers authenticity labels and ranking (`tools/fathers_auth.py`), "Your tradition" in Settings with the Oriental churches, storage-full notice, `lang` on Greek and Latin text, `LICENSES.md`, `PRIVACY.md`, `CHARTER.md` and the in-app charter page. New CI jobs: unit tests, offline cache. |
+| Design system: Codex default, Lumen and Stillness as options | Next | |
+| New tabs: Today · Bible · Pray · Library · You | Planned | |
+| P1, then P2–P4 (without sync and AI) | Planned | |
