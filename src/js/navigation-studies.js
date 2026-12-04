@@ -105,7 +105,7 @@ function syncNav(){
 
 /* ====================================================================== bookmark and "add to study" in the page */
 function marks(){ var m = get("marks", []); return Array.isArray(m) ? m : []; }
-var NOMARK = {home:1, series:1, library:1, studies:1, bible:1, you:1, "ref-settings":1};
+var NOMARK = {home:1, series:1, library:1, studies:1, bible:1, you:1, search:1, "ref-settings":1};
 function printBtn(cls){
   var b = document.createElement("button"); b.type = "button"; b.className = cls + " ed21-print";
   b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3.5h10V9M7 17.5H4.5v-7A1.5 1.5 0 0 1 6 9h12a1.5 1.5 0 0 1 1.5 1.5v7H17"/><path d="M7 14h10v6.5H7z"/></svg><span>'+t("Print or save as PDF")+'</span>';

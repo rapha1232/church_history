@@ -275,6 +275,8 @@ function go(ed, b, c, v){
 }
 var pendingV = 0;
 window.HCCBible = {go: go,
+  /* "John 3:16" for a book code, chapter and verse (the unified notebook) */
+  label: function(b, c, v){ try{ return shortName(qEd(b), b) + " " + c + (v ? ":" + v : ""); }catch(e){ return b + " " + c + (v ? ":" + v : ""); } },
   /* Edition 21: for Studies */
   parse: function(q){ var x = String(q || "").replace(/[\u2013\u2014]/g, "-").match(/^(.*?\d+(?:\s*[:.,]\s*\d+)?)\s*(?:-\s*(\d+))?\s*$/), r = x ? parseRef(x[1]) : null; if(!r || !r.v) return null; var v2 = x[2] ? Math.max(+x[2], r.v) : r.v; return {b: r.b, c: r.c, v: r.v, v2: v2}; },
   /* a reference typed in the main search bar ("John 3:36", "1 Cor 13", "Ps 23:1-4"): needs a chapter; null if the book or chapter does not exist */
