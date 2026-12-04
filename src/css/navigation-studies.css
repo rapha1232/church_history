@@ -227,3 +227,21 @@ body.ed21-modal{overflow:hidden}
 .ed21-addf:hover{border-color:var(--rule-strong)}
 .ed21-adddoc{margin:0 0 12px}
 .ba-row>button.ed21-addv{font-size:18px}
+
+/* the "⋯" page-actions menu (UX-07): a small panel under its button, above the page */
+.ed21-more{position:relative;display:inline-flex}
+.ed21-morebtn{display:inline-flex!important;align-items:center;justify-content:center;min-width:44px;padding-inline:10px}
+.ed21-morebtn svg{width:18px;height:18px}
+.ed21-morebtn[aria-expanded="true"]{border-color:var(--accent)}
+.ed21-moremenu{position:absolute;top:calc(100% + 6px);left:0;z-index:60;min-width:220px;display:flex;flex-direction:column;padding:6px;background:var(--panel);border:1px solid var(--rule-strong);border-radius:var(--r-md);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.ed21-moremenu[hidden]{display:none}
+.ed21-mi{display:flex!important;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:0;border-radius:var(--r-sm);background:none;color:var(--ink);font:500 14.5px var(--font-ui);text-align:left;cursor:pointer;white-space:nowrap}
+.ed21-mi:hover,.ed21-mi:focus-visible{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.ed21-mi svg{width:17px;height:17px;flex:none;color:var(--muted)}
+.ed21-mi.ed21-mark[aria-pressed="true"]{color:var(--accent)}
+.ed21-mi.ed21-mark[aria-pressed="true"] svg{color:var(--accent);fill:currentColor}
+.co-act .ed21-moremenu{top:auto;bottom:calc(100% + 6px)}   /* the episode hero clips what falls below it */
+
+/* Postures (Codex, P1-07; DESIGN.md §9). body[data-posture] is set with the section by js/navigation-studies.js.
+   Pray: the words of prayer a step larger, with more air; the other postures keep the base styles. */
+body[data-posture="pray"] .pr-text,body[data-posture="pray"] #offMount p,body[data-posture="pray"] .pr-stext{font-size:calc(1.12rem * var(--rs,1));line-height:calc(var(--rl,1.75) + .05)}

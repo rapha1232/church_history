@@ -95,6 +95,8 @@ function syncNav(){
   var id = activeId(), sec = sectionOf(id);
   body.classList.toggle("ed21-series", !!SERIES[id] && id !== "series");
   body.dataset.sec = sec || "other";
+  /* the posture (Codex, P1-07): today, read (episodes, the Bible, texts), study (library, reference, search, notebook), pray */
+  body.dataset.posture = sec === "home" ? "today" : sec === "pray" ? "pray" : (sec === "bible" || SERIES[id] || (art(id) && art(id).dataset.ep)) ? "read" : "study";
   $$("[data-sec]", menu).concat(tb ? $$("[data-sec]", tb) : []).forEach(function(a){
     var on = a.dataset.sec === sec;
     if(a.tagName === "A"){ if(on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }
@@ -116,6 +118,20 @@ function citeBtn(cls){
   b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h4.5v5H5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h4.5v5H14"/></svg><span>'+t("Cite")+'</span>';
   return b;
 }
+/* Page actions (UX-07): at most one primary and one secondary button above the content. Bookmark stays in view on
+   reference pages; Print, Cite and (on episodes) Bookmark and Add to study are in a "⋯" menu, a simple disclosure:
+   the button says whether it is open, Escape or a click elsewhere closes it, and focus goes back to the button. */
+var moreN = 0;
+function moreMenu(cls, items){
+  var w = document.createElement("div"); w.className = "ed21-more"; var id = "ed21More" + (++moreN);
+  var b = document.createElement("button"); b.type = "button"; b.className = cls + " ed21-morebtn"; b.setAttribute("aria-expanded", "false"); b.setAttribute("aria-controls", id);
+  b.setAttribute("aria-label", t("More actions")); b.title = t("More actions");
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>';
+  var m = document.createElement("div"); m.className = "ed21-moremenu"; m.id = id; m.hidden = true;
+  items.forEach(function(x){ x.className += " ed21-mi"; m.appendChild(x); });
+  w.appendChild(b); w.appendChild(m); return w;
+}
+function closeMore(focus){ $$(".ed21-moremenu:not([hidden])").forEach(function(m){ m.hidden = true; var b = m.parentNode.querySelector(".ed21-morebtn"); if(b){ b.setAttribute("aria-expanded", "false"); if(focus) b.focus(); } }); }
 function pageTools(){
   var a = $("main > article.active"); if(!a || NOMARK[a.id]) return;
   var on = marks().indexOf(a.id) >= 0;
@@ -123,22 +139,33 @@ function pageTools(){
   var mk = a.querySelector(".ed21-mark");
   if(!mk){
     mk = document.createElement("button"); mk.type = "button"; mk.className = "ed21-mark";
-    if(host){ mk.classList.add("btn-ghost"); host.appendChild(mk);
-      if(a.dataset.ep){ var as = document.createElement("button"); as.type = "button"; as.className = "btn-ghost ed21-addep"; as.innerHTML = svg("plus") + '<span>'+t("Add to study")+'</span>'; host.appendChild(as); }
-      host.appendChild(printBtn("btn-ghost")); host.appendChild(citeBtn("btn-ghost"));
+    if(host){
+      var its = [mk];
+      if(a.dataset.ep){ var as = document.createElement("button"); as.type = "button"; as.className = "ed21-addep"; as.innerHTML = svg("plus") + '<span>'+t("Add to study")+'</span>'; its.push(as); }
+      its.push(printBtn(""), citeBtn(""));
+      host.appendChild(moreMenu("btn-ghost", its));
     } else {
       var h = a.querySelector(":scope > h2"); if(!h) return;
-      var row = document.createElement("div"); row.className = "ed21-ptools"; row.appendChild(mk);
-      h.insertAdjacentElement("afterend", row); mk.classList.add("btn-sm"); row.appendChild(printBtn("btn-sm")); row.appendChild(citeBtn("btn-sm"));
+      var row = document.createElement("div"); row.className = "ed21-ptools"; mk.className += " btn-sm"; row.appendChild(mk);
+      row.appendChild(moreMenu("btn-sm", [printBtn(""), citeBtn("")]));
+      h.insertAdjacentElement("afterend", row);
     }
   }
   mk.setAttribute("aria-pressed", String(on));
   mk.innerHTML = svg("mark") + '<span>' + t(on ? "Bookmarked" : "Bookmark") + '</span>';
 }
 document.addEventListener("click", function(e){
-  var mk = e.target.closest(".ed21-mark"); if(mk){ var mb = $("#markBtn"); if(mb) mb.click(); setTimeout(pageTools, 0); return; }
+  var mb = e.target.closest(".ed21-morebtn");
+  if(mb){ var m = document.getElementById(mb.getAttribute("aria-controls")), open = m.hidden; closeMore(false); if(open){ m.hidden = false; mb.setAttribute("aria-expanded", "true"); var f = m.querySelector("button"); if(f) f.focus(); } return; }
+  var inMenu = e.target.closest(".ed21-moremenu");
+  if(!inMenu) closeMore(false);
+  var mk = e.target.closest(".ed21-mark"); if(mk){ var mb2 = $("#markBtn"); if(mb2) mb2.click(); setTimeout(pageTools, 0); }
   var ae = e.target.closest(".ed21-addep"); if(ae){ var a = $("main > article.active"); if(a) openAdd({type: "ep", ep: a.id}); }
+  /* once an item has done its work, close the menu; a dialog it opened gives focus back to the "⋯" button itself */
+  if(inMenu && e.target.closest(".ed21-mi")){ var btn = inMenu.parentNode.querySelector(".ed21-morebtn"); setTimeout(function(){ inMenu.hidden = true; btn.setAttribute("aria-expanded", "false"); if(!document.querySelector("dialog[open], .ed21-dlg")) btn.focus(); }, 0); }
 });
+document.addEventListener("keydown", function(e){ if(e.key === "Escape" && document.querySelector(".ed21-moremenu:not([hidden])")){ e.stopPropagation(); closeMore(true); } }, true);
+addEventListener("hashchange", function(){ closeMore(false); });
 
 /* ====================================================================== Series page */
 function seasonInfo(s){

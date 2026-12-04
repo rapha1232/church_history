@@ -53,3 +53,12 @@ test('Wednesday and Friday (Orthodox) outside the fasts; none in Bright Week', (
   assert.strictEqual(CY.on(D('2026-09-16'), 'orthodox').fast, 'Wednesday and Friday fast');   // a Wednesday
   assert.strictEqual(CY.on(D('2026-04-15'), 'orthodox').fast, 'Fast-free');                    // Wednesday of Bright Week
 });
+
+test('liturgical colour (Western sequence) for 2027', () => {
+  const c = s => CY.colour(D(s), 'anglican');
+  const want = [['2026-11-29', 'violet'], ['2026-12-24', 'violet'], ['2026-12-25', 'white'], ['2027-01-06', 'white'], ['2027-01-07', 'green'], ['2027-02-10', 'violet'],
+    ['2027-03-21', 'red'], ['2027-03-24', 'violet'], ['2027-03-25', 'white'], ['2027-03-26', 'red'], ['2027-03-28', 'white'], ['2027-05-15', 'white'], ['2027-05-16', 'red'], ['2027-05-17', 'green']];
+  assert.deepStrictEqual(want.map(([d]) => [d, c(d)]), want);
+  assert.strictEqual(CY.colour(D('2027-03-21'), 'maronite'), 'red');
+  assert.strictEqual(CY.colour(D('2027-03-21'), 'orthodox'), '');   // no fixed sequence in the East
+});

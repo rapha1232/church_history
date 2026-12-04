@@ -118,7 +118,22 @@ function on(d, t){
 }
 function fill(o){ o.seasonText = EX[o.key] || ""; o.fastText = o.fastKey && o.fastKey !== o.key ? EX[o.fastKey] || "" : ""; return o; }
 
-var API = {on: on, westernEaster: westernEaster, orthodoxEaster: orthodoxEaster, adventSunday: adventSunday, family: function(t){ return FAMILY[t || ""] || "western"; }};
+/* The liturgical colour (P1-07, the --season token): the common Western sequence (Roman Catholic and Anglican) for
+   Western and Maronite readers: violet in Advent and Lent, white from Christmas to the Epiphany, on Maundy Thursday and through Eastertide,
+   red on Palm Sunday, Good Friday and Pentecost, green in the rest of the year. Churches vary (blue in Advent, red
+   through Holy Week, rose on two Sundays), and Eastern churches have no fixed sequence, so for them it is "". */
+function colour(d, t){
+  var fam = FAMILY[t || ""] || "western"; if(fam !== "western" && fam !== "maronite") return "";
+  d = day0(d); var y = d.getFullYear(), a1 = adventSunday(y), E = westernEaster(y), n = diff(d, E), m = md(d);
+  if(d >= a1 && m <= 1224) return "violet";
+  if(m >= 1225 || m <= 106) return "white";
+  if(n === -7 || n === -2 || n === 49) return "red";
+  if(n === -3) return "white";                                   /* Maundy Thursday */
+  if(n >= -46 && n < 0) return "violet";
+  if(n >= 0 && n < 49) return "white";
+  return "green";
+}
+var API = {on: on, colour: colour, westernEaster: westernEaster, orthodoxEaster: orthodoxEaster, adventSunday: adventSunday, family: function(t){ return FAMILY[t || ""] || "western"; }};
 if(typeof module === "object" && module.exports){ module.exports = API; return; }
 root.HCCChurchYear = API;
 
@@ -130,7 +145,9 @@ function tr(s){ return root.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s;
 var NAMES = {western: "", maronite: "Maronite", byzantine: "Orthodox", coptic: "Coptic"};
 function card(){
   var t = trad(), o = on(new Date(), t), who = NAMES[o.family] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "");
-  var h = '<p class="shelf-h">' + esc(tr("The church year")) + (who ? ' · ' + esc(tr(who)) : "") + '</p><h3>' + esc(tr(o.season)) + '</h3>';
+  var col = t ? colour(new Date(), t) : "";
+  var h = '<p class="shelf-h">' + esc(tr("The church year")) + (who ? ' · ' + esc(tr(who)) : "") + '</p><h3>' + esc(tr(o.season)) + '</h3>' +
+    (col ? '<p class="cy-col"><span class="badge badge-season"><i aria-hidden="true"></i>' + esc(tr("Liturgical colour")) + ': ' + esc(tr(col.charAt(0).toUpperCase() + col.slice(1))) + '</span></p>' : "");
   if(o.fast) h += '<p class="cy-fast"><b>' + esc(tr(o.fast)) + '</b></p>';
   var ex = [o.seasonText, o.fastText, o.note].filter(Boolean);
   if(ex.length) h += '<details class="cy-ex"><summary>' + esc(tr("Explain")) + '</summary>' + ex.map(function(x){ return '<p>' + esc(tr(x)) + '</p>'; }).join("") + '<p><a href="#ref-calendar">' + esc(tr("The calendar")) + '</a>' + (o.family !== "coptic" ? ' · <a href="#ref-easter">' + esc(tr("Why Easter dates differ")) + '</a>' : "") + '</p></details>';
@@ -143,6 +160,9 @@ function mount(){
   if(!b){ b = doc.createElement("section"); b.className = "cy-card"; b.setAttribute("aria-label", tr("The church year")); sh.insertBefore(b, sh.firstChild); }
   b.innerHTML = card();
 }
+/* the --season token follows the reader's tradition; off when no tradition is chosen (css/today.css) */
+function season(){ var t = trad(), c = t ? colour(new Date(), t) : ""; if(c) doc.documentElement.setAttribute("data-season", c); else doc.documentElement.removeAttribute("data-season"); }
+season(); root.addEventListener("hcc:trad", season);
 mount(); setTimeout(mount, 500); setTimeout(mount, 1500);
 root.addEventListener("hcc:trad", mount);
 root.addEventListener("hashchange", function(){ if(/^#(home|today)?$/.test(location.hash)) setTimeout(mount, 60); });

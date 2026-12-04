@@ -53,3 +53,22 @@
 .cy-set{margin:10px 0 0;color:var(--muted);font:.9rem var(--font-ui)}
 .cy-ex summary::before{content:"▸";margin-right:8px;color:var(--muted)}
 .cy-ex[open] summary::before{content:"▾"}
+
+/* The liturgical colour (P1-07): --season follows the church season for Western and Maronite readers (data-season on
+   <html>, set by js/church-year.js; absent when no tradition is chosen). It marks, it never carries meaning alone:
+   the badge always says the colour in words. --season is for swatches and rules, not text. */
+:root{--season:var(--rule-strong)}
+:root[data-season="violet"]{--season:#6b3d8f}
+:root[data-season="green"]{--season:#2f7a4a}
+:root[data-season="red"]{--season:#b3261e}
+:root[data-season="white"]{--season:#efe9dc}
+:root[data-theme="dark"][data-season="violet"]{--season:#b28ad6}
+:root[data-theme="dark"][data-season="green"]{--season:#7cc191}
+:root[data-theme="dark"][data-season="red"]{--season:#f08a7e}
+@media (prefers-color-scheme: dark){ :root:not([data-theme])[data-season="violet"]{--season:#b28ad6} :root:not([data-theme])[data-season="green"]{--season:#7cc191} :root:not([data-theme])[data-season="red"]{--season:#f08a7e} }
+/* badges: small labelled tags (evidence, tradition, season); colour is always paired with text */
+.badge{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:600 12px/1.3 var(--font-ui)}
+.badge-season i{width:11px;height:11px;border-radius:50%;background:var(--season);box-shadow:0 0 0 1px var(--rule-strong)}
+.cy-col{margin:6px 0 4px}
+.cy-card{border-top:3px solid var(--season)}
+:root:not([data-season]) .cy-card{border-top-width:1px;border-top-color:var(--rule)}

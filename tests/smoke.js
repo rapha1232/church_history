@@ -314,6 +314,27 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Page actions (UX-07): one secondary button and a "⋯" menu above a reference page; the menu opens, holds Print and
+  // Cite, and Escape closes it and gives focus back to its button. On an episode, Bookmark is in the menu.
+  {
+    const p = await page(browser, 'more-menu', PHONE);
+    await p.goto(URL + '#ref-councils');
+    await p.waitForTimeout(1500);
+    const vis = await p.evaluate(() => [...document.querySelectorAll('#ref-councils .ed21-ptools > button, #ref-councils .ed21-ptools > .ed21-more > button')].filter(b => b.offsetParent).length);
+    if (vis !== 2) fail('more-menu', vis + ' buttons above the content, expected Bookmark and ⋯');
+    await p.click('#ref-councils .ed21-morebtn');
+    const items = await p.evaluate(() => [...document.querySelectorAll('#ref-councils .ed21-moremenu:not([hidden]) .ed21-mi')].map(b => b.textContent.trim()));
+    if (items.join('|') !== 'Print or save as PDF|Cite') fail('more-menu', 'menu items: ' + items.join('|'));
+    await p.keyboard.press('Escape');
+    const st = await p.evaluate(() => [document.activeElement.classList.contains('ed21-morebtn'), document.querySelector('#ref-councils .ed21-moremenu').hidden]);
+    if (!st[0] || !st[1]) fail('more-menu', 'Escape: focus on ⋯ ' + st[0] + ', closed ' + st[1]);
+    await p.goto(URL + '#iv-6'); await p.waitForTimeout(1500);
+    const ep = await p.evaluate(() => [!!document.querySelector('#iv-6 .ed21-moremenu .ed21-mark'), [...document.querySelectorAll('#iv-6 .co-act > a, #iv-6 .co-act > button, #iv-6 .co-act > .docstrip > *')].filter(b => b.offsetParent).length]);
+    if (!ep[0]) fail('more-menu', 'Bookmark is not in the episode menu');
+    if (!failures.some(f => f.startsWith('more-menu'))) console.log('  ok   more-menu');
+    await p.close();
+  }
+
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {
     const p = await page(browser, 'looks', PHONE);

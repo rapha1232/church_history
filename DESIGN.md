@@ -407,6 +407,41 @@ Rules that hold for every look:
 - The slop and accessibility checks run in every look, in Night and Light (`tests/slop.js`, `tests/a11y.js`).
 - Components use tokens only, so a look never needs component rules beyond those in `looks.css`.
 
+## 9. Postures, the season colour and badges
+
+**Postures.** The app has four kinds of use, and `<body data-posture>` says which one the page is for. It is set
+together with the tab, in `js/navigation-studies.js`:
+
+| Posture | Pages | Treatment |
+|---|---|---|
+| `today` | Today | A short ordered list of cards (§5, `css/today.css`) |
+| `read` | Episodes, season pages, the Bible | The base reading styles: Literata, drop caps, rubric verse numbers |
+| `study` | Library, reference pages, search, the notebook, You | Tools in Source Sans; dense but quiet |
+| `pray` | Pray, Evening Prayer, my rule of prayer | Chrome stays still and the words of prayer are a step larger, with more leading |
+
+Study chrome does not go into the Pray posture: no counts, badges or toolbars beside a prayer.
+
+**Page actions.** At most one primary and one secondary button above a page's content (UX-07). Further actions
+(Print, Cite and, on episodes, Bookmark and Add to study) go in a "⋯" menu: a disclosure button with
+`aria-expanded`, closed by Escape or a click elsewhere, with focus going back to the button.
+
+**`--season`**, the liturgical colour. Readers who have chosen a Western or Maronite tradition get
+`<html data-season="violet|white|red|green">` from the common Western sequence (`HCCChurchYear.colour`). Eastern churches
+have no fixed sequence, so for them, and when no tradition is chosen, the attribute is absent and `--season` falls
+back to `--rule-strong`. It colours swatches and the top rule of Today's church-year card. It is never used for text,
+and never on its own: the badge beside it names the colour in words.
+
+| Season colour | Light | Night |
+|---|---|---|
+| violet | `#6b3d8f` | `#b28ad6` |
+| green | `#2f7a4a` | `#7cc191` |
+| red | `#b3261e` | `#f08a7e` |
+| white | `#efe9dc` (with a hairline ring) | the same |
+
+**Badges** (`.badge`): small labelled tags for evidence, tradition and season. `--r-sm` corners, `--panel` fill, a
+`--rule-strong` border and 12 px semibold UI text. A colour mark inside a badge is an `<i>` swatch, and the text
+always says what the colour means.
+
 ## Sources
 
 - Creative Bloq, "Everything looks the same. Now what?": https://www.creativebloq.com/ai/everything-looks-the-same-now-what
