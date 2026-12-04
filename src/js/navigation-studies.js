@@ -45,7 +45,7 @@ var SERIES = {series: 1};
 (function(){ var a = ORDER.indexOf("method"), b = ORDER.indexOf("ref-timeline"); if(a < 0) a = 0; if(b < 0) b = ORDER.length; ORDER.slice(a, b).forEach(function(id){ SERIES[id] = 1; }); })();
 function activeId(){ var a = $("main > article.active"); return a ? a.id : "home"; }
 /* the five tabs: Today · Bible · Pray · Library · You (docs/product-audit/11-information-architecture.md §2) */
-var PRAY = {prayers: 1, "ref-calendar": 1, "ref-office": 1, "ref-rule": 1, "ref-counter": 1};
+var PRAY = {prayers: 1, "ref-calendar": 1, "ref-office": 1, "ref-rule": 1, "ref-counter": 1, "ref-examen": 1};
 var YOU = {you: 1, studies: 1, "ref-notebook": 1, "ref-plans": 1, "ref-settings": 1};
 function sectionOf(id){
   if(!id || id === "home" || id === "today") return "home";

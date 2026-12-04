@@ -314,6 +314,36 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Prayer beads and the examen (P2-06): the Rosary has 74 steps and shows the bead within a decade; the prayer rope
+  // counts taps and stops at its number; nothing but the choices is stored; the examen loads Scripture and stores nothing.
+  {
+    const p = await page(browser, 'beads', PHONE);
+    await p.goto(URL + '#ref-counter');
+    await p.waitForTimeout(1200);
+    await p.click('#beadMount [data-bdset="joyful"]');
+    await p.click('#beadMount [data-bd="rosary"]');
+    for (let i = 0; i < 11; i++) await p.keyboard.press('ArrowRight');
+    const r = await p.evaluate(() => [document.querySelector('.bd-pray .eyebrow').textContent, document.querySelector('.bd-pray h2').textContent, document.querySelectorAll('.bd-pray .bd-b.done').length]);
+    if (!/Joyful.*12 of 74/.test(r[0]) || r[1] !== 'Hail Mary' || r[2] !== 2) fail('beads', 'rosary: ' + r.join(' | '));
+    await p.keyboard.press('Escape');
+    await p.click('#beadMount [data-bdn="50"]');
+    await p.click('#beadMount [data-bd="rope"]');
+    for (let i = 0; i < 3; i++) await p.click('.bd-pray .bd-tap');
+    const c = await p.evaluate(() => document.querySelector('.bd-pray .bd-count').textContent);
+    if (c.replace(/\s/g, '') !== '3/50') fail('beads', 'rope count: ' + c);
+    await p.keyboard.press('Escape');
+    const keys = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('hcc.beads'))).sort().join());
+    if (keys !== 'n,rp,set,vib') fail('beads', 'stored: ' + keys);
+    await p.goto(URL + '#ref-examen'); await p.waitForTimeout(800);
+    const ig = await p.evaluate(() => document.querySelectorAll('#exMount .ex-pts li').length);
+    if (ig !== 5) fail('beads', 'examen: ' + ig + ' points');
+    await p.click('#exMount [data-exf="beatitudes"]'); await p.waitForTimeout(1500);
+    const bt = await p.evaluate(() => [document.querySelector('#exMount .ex-text').textContent, document.querySelectorAll('#exMount textarea, #exMount input').length]);
+    if (!/Blessed/.test(bt[0]) || bt[1]) fail('beads', 'beatitudes: ' + bt[0].slice(0, 60) + ' | inputs ' + bt[1]);
+    if (!failures.some(f => f.startsWith('beads'))) console.log('  ok   beads');
+    await p.close();
+  }
+
   // Page actions (UX-07): one secondary button and a "⋯" menu above a reference page; the menu opens, holds Print and
   // Cite, and Escape closes it and gives focus back to its button. On an episode, Bookmark is in the menu.
   {
