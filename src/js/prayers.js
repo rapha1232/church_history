@@ -81,7 +81,7 @@ function card(p, open){
     '<div class="pr-body"><div class="pr-text" lang="en">'+(p.x ? (body(p.x)) : '<div class="bib-load"><span></span><span></span><span></span></div>')+'</div>'+
     '<p class="pr-src">'+esc(srcOf(p))+'</p>'+(p.n ? '<p class="pr-note">'+esc(p.n)+'</p>' : "")+
     '<p class="pr-themes">'+p.th.map(function(t){ return '<button type="button" class="lc-ref" data-prth="'+t+'">'+esc(TH[t][1])+'</button>'; }).join("")+'</p>'+
-    '<div class="pr-acts"><button type="button" class="btn-sm" data-pra="fav" aria-pressed="'+fav+'">'+(fav ? "★ Saved" : "☆ Save")+'</button><button type="button" class="btn-sm" data-pra="slow">Pray slowly</button><button type="button" class="btn-sm" data-pra="copy">Copy</button>'+(window.HCCShareCard ? '<button type="button" class="btn-sm" data-pra="card">Share card</button>' : "")+(p.r ? '<button type="button" class="btn-sm" data-pra="ctx">Read in context</button>' : "")+(p.tr === "own" ? '<button type="button" class="btn-sm" data-pra="edit">Edit</button><button type="button" class="btn-sm" data-pra="del">Delete</button>' : "")+'</div></div></details>';
+    '<div class="pr-acts"><button type="button" class="btn-sm" data-pra="fav" aria-pressed="'+fav+'">'+(fav ? "★ Saved" : "☆ Save")+'</button><button type="button" class="btn-sm" data-pra="slow">Pray slowly</button><button type="button" class="btn-sm" data-pra="copy">Copy</button>'+(window.HCCRule ? '<button type="button" class="btn-sm" data-pra="rule">Add to my rule</button>' : "")+(window.HCCShareCard ? '<button type="button" class="btn-sm" data-pra="card">Share card</button>' : "")+(p.r ? '<button type="button" class="btn-sm" data-pra="ctx">Read in context</button>' : "")+(p.tr === "own" ? '<button type="button" class="btn-sm" data-pra="edit">Edit</button><button type="button" class="btn-sm" data-pra="del">Delete</button>' : "")+'</div></div></details>';
 }
 function fillBible(scope){
   $$("details.pr-card[open]", scope || art).forEach(function(d){
@@ -225,6 +225,7 @@ mount.addEventListener("click", function(e){
       $$('[data-prtab="saved"]', mount).forEach(function(b){ b.textContent = "Saved · " + FAV.length; });
       toast(on ? "Prayer saved" : "Removed from saved", on ? {action: "View", run: function(){ S.tab = "saved"; S.th = ""; S.tr = ""; S.q = ""; saveS(); refresh(); toResults(); }} : null); return; }
     if(a === "slow"){ openSlow(p); return; }
+    if(a === "rule" && window.HCCRule){ HCCRule.add({k: "p", id: p.id}); return; }
     if(a === "edit" && p.tr === "own"){ openWrite(p); return; }
     if(a === "del" && p.tr === "own"){ deleteOwn(p); return; }
     if(a === "copy"){ var txt = p.t + "\n\n" + plainText(p) + (srcOf(p) ? "\n\n— " + srcOf(p) : ""), btn = t;
@@ -259,7 +260,10 @@ window.HCCPrayers = {
   open: function(id){ var p = BY[id]; if(!p) return; S.th = ""; S.tr = ""; S.tab = "all"; S.q = ""; saveS(); location.hash = "prayers";
     setTimeout(function(){ render(); var d = $('#prResults [data-pid="'+id+'"]', mount); if(d){ d.open = true; fillBible(d.parentNode); d.scrollIntoView({block: "center"}); } }, 250); },
   theme: function(th){ S.th = th; S.tr = ""; S.tab = "all"; S.q = ""; saveS(); location.hash = "prayers"; setTimeout(function(){ render(); toResults(); }, 250); },
-  get list(){ return ALL(); }, themes: P.themes, trads: P.trads, now: forHour
+  get list(){ return ALL(); }, themes: P.themes, trads: P.trads, now: forHour,
+  /* for the rule of prayer (js/rule.js): a prayer by id, its text as HTML, and Bible prayers' text when loaded */
+  get: function(id){ return BY[id] || null; }, html: function(p, cb){ if(p.x) return cb(body(p.x)); bibleText(p, function(t){ cb(t ? '<p>' + esc(t.text.replace(/\[([^\]]{1,80})\]/g, "$1")) + '</p><p class="pr-ed">' + esc(t.label) + ' · ' + esc(t.ed) + '</p>' : '<p>' + esc(p.r || "") + '</p>'); }); },
+  plain: function(p){ return plainText(p); }
 };
 var drawn = false;
 function route(){ if(location.hash === "#prayers"){ if(!drawn){ drawn = true; render(); } } else closeSlow(); }

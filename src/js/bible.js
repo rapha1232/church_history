@@ -275,15 +275,16 @@ function go(ed, b, c, v){
 }
 var pendingV = 0;
 window.HCCBible = {go: go,
-  /* "John 3:16" for a book code, chapter and verse (the unified notebook) */
-  label: function(b, c, v){ try{ return shortName(qEd(b), b) + " " + c + (v ? ":" + v : ""); }catch(e){ return b + " " + c + (v ? ":" + v : ""); } },
   /* Edition 21: for Studies */
   parse: function(q){ var x = String(q || "").replace(/[\u2013\u2014]/g, "-").match(/^(.*?\d+(?:\s*[:.,]\s*\d+)?)\s*(?:-\s*(\d+))?\s*$/), r = x ? parseRef(x[1]) : null; if(!r || !r.v) return null; var v2 = x[2] ? Math.max(+x[2], r.v) : r.v; return {b: r.b, c: r.c, v: r.v, v2: v2}; },
   /* a reference typed in the main search bar ("John 3:36", "1 Cor 13", "Ps 23:1-4"): needs a chapter; null if the book or chapter does not exist */
   ref: function(q){ var x = String(q || "").replace(/[\u2013\u2014]/g, "-").match(/^(.*?\d+(?:\s*[:.,]\s*\d+)?)\s*(?:-\s*(\d+))?\s*$/), r = x && /[a-z].*\d/i.test(x[1]) ? parseRef(x[1]) : null; if(!r) return null;
     var ed = qEd(r.b), bk = ED[ed].books[ED[ed].idx[r.b]]; if(!bk || r.c < 1 || r.c > bk[3]) return null;
     var v2 = x[2] && r.v ? Math.max(+x[2], r.v) : r.v; return {b: r.b, c: r.c, v: r.v, v2: v2, label: shortName(ed, r.b) + " " + r.c + (r.v ? ":" + r.v + (v2 !== r.v ? "\u2013" + v2 : "") : "")}; },
-  label: function(b, c, v, v2){ try{ return shortName(qEd(b), b) + " " + c + ":" + v + (v2 && v2 !== v ? "\u2013" + v2 : ""); }catch(e){ return b + " " + c + ":" + v; } },
+  /* "John 3:16–18" for a book code, chapter and verses; "John 3" without a verse (the unified notebook) */
+  label: function(b, c, v, v2){ var tail = v ? ":" + v + (v2 && v2 !== v ? "\u2013" + v2 : "") : ""; try{ return shortName(qEd(b), b) + " " + c + tail; }catch(e){ return b + " " + c + tail; } },
+  /* the Daily Office Lectionary (site/bible/lect.js), loaded on first use; cb(LECT or null) (Evening Prayer, js/office.js) */
+  lect: function(cb){ script("bible/lect.js", function(){ return !!LECT; }, function(ok){ cb(ok ? LECT : null); }); },
   text: function(r, cb){ try{ var ed = qEd(r.b), ch = xchap(ed, r.b, r.c), src = srcOf(ed, r.b); if(!src) return cb(null);
     load(src, r.b, function(d){ var t = (chapter(d, ch) || []).filter(function(x){ return x[0] >= r.v && x[0] <= (r.v2 || r.v); }).map(function(x){ return x[1]; }).join(" ").replace(/\s+/g, " ").trim();
       cb(t ? {text: t, ed: ED[ed].short, label: shortName(ed, r.b) + " " + r.c + ":" + r.v + (r.v2 && r.v2 !== r.v ? "\u2013" + r.v2 : "")} : null); }); }catch(e){ cb(null); } },
@@ -995,43 +996,9 @@ view.addEventListener("change", function(e){
 /* ---------- daily office lectionary (BCP 1979) ---------- */
 var LECT = null; window.__LECT = function(d){ LECT = d; };
 var DOW = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], MONS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-function easter(y){ var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1; return new Date(y, mo-1, da); }
 function addD(d, n){ var x = new Date(d); x.setDate(x.getDate() + n); return x; }
-function advent1(y){ var x = new Date(y, 11, 25); var back = x.getDay() === 0 ? 7 : x.getDay(); return addD(x, -back - 21); }
-function sundayOnOrBefore(d){ return addD(d, -d.getDay()); }
-function office(d){
-  d = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-  var y = d.getFullYear(), a1 = advent1(y), start = d >= a1 ? y : y - 1, yr = ((start + 1) % 2 === 1) ? "y1" : "y2";
-  var E = d < a1 ? easter(y) : easter(y + 1);
-  var key = MONS[d.getMonth()] + " " + d.getDate(), dow = DOW[d.getDay()], week = null, dayKey = dow;
-  var jan6 = new Date(d < a1 ? y : y + 1, 0, 6), ep1 = addD(jan6, 7 - jan6.getDay()), ash = addD(E, -46), lastEp = addD(E, -49), pent = addD(E, 49), trin = addD(E, 56);
-  if(d >= a1 && !(d.getMonth() === 11 && d.getDate() >= 24)){ week = "Week of " + (Math.floor(dayDiff(a1, d) / 7) + 1) + " Advent"; }
-  else if((d.getMonth() === 11 && d.getDate() >= 24) || (d.getMonth() === 0 && d < ep1)){
-    dayKey = key; week = d.getMonth() === 11 && d.getDate() === 24 ? "Week of 4 Advent" : d.getMonth() === 0 && d.getDate() >= 6 ? "The Epiphany and Following" : "Christmas Day and Following";
-    if(d.getDay() === 0 && week === "Christmas Day and Following") dayKey = "Sunday";
-  }
-  else if(d < lastEp){ week = "Week of " + (Math.floor(dayDiff(ep1, d) / 7) + 1) + " Epiphany"; }
-  else if(d < ash){ week = "Week of Last Epiphany"; }
-  else if(d < addD(E, -42)){ week = "Ash Wednesday and Following"; }
-  else if(d < addD(E, -7)){ week = "Week of " + (Math.floor(dayDiff(addD(E, -42), d) / 7) + 1) + " Lent"; }
-  else if(d < E){ week = "Holy Week"; }
-  else if(d < addD(E, 7)){ week = "Easter Week"; }
-  else if(d < pent){ week = "Week of " + (Math.floor(dayDiff(E, d) / 7) + 1) + " Easter"; }
-  else if(+d === +pent){ week = "Pentecost"; }
-  else {
-    var may11 = new Date(d.getFullYear(), 4, 11), s0 = addD(may11, -may11.getDay()); if(may11.getDay() > 3) s0 = addD(s0, 7);
-    var S = sundayOnOrBefore(d), n = Math.round(dayDiff(s0, S) / 7) + 1;
-    week = "Proper " + Math.max(1, Math.min(29, n));
-    if(+d === +trin) week = "__trinity";
-    if(+d === +addD(trin, -1)) week = "__trinityeve";
-  }
-  var list = LECT[yr], hit = null;
-  if(week === "__trinity" || week === "__trinityeve") hit = list.filter(function(x){ return /Trinity/.test(x.title||"") && x.day === (week === "__trinity" ? "Sunday" : "Saturday"); })[0];
-  if(!hit) hit = list.filter(function(x){ return x.week === week && x.day === dayKey; })[0];
-  if(!hit && dayKey !== dow) hit = list.filter(function(x){ return x.week === week && x.day === dow; })[0];
-  var holy = (LECT.hd || []).filter(function(x){ return x.day === key; })[0];
-  return {yr: yr === "y1" ? "Year One" : "Year Two", week: week === "__trinity" ? "Trinity Sunday" : week === "__trinityeve" ? "Eve of Trinity Sunday" : week, hit: hit, holy: holy, date: d};
-}
+/* where a date falls in the Prayer Book year, and its psalms and readings: js/office.js (shared with Evening Prayer) */
+function office(d){ return window.HCCOffice.lookup(d, LECT); }
 function refBtns(s){
   return String(s).split(/,\s*|\s+or\s+/).map(function(part){
     var t = part.replace(/[\[\]()]/g, "").trim(), m = t.match(/^((?:[1-4]\s)?[A-Za-z]+\.?)\s*(\d+)(?::(\d+))?/), r = m ? parseRef(m[1] + " " + m[2] + (m[3] ? ":" + m[3] : "")) : null;

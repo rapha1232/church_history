@@ -112,3 +112,51 @@ body.pr-slow-on{overflow:hidden}
 .pr-more a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);color:var(--ink);text-decoration:none;font:600 .92rem/1 var(--font-ui)}
 .pr-more a:hover{border-color:var(--accent);color:var(--accent)}
 .pr-more a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Evening Prayer (js/office.js): an order of service, read top to bottom; rubrics in the rubric colour, as in the book */
+#offMount{max-width:var(--measure)}
+.of-meta{margin:14px 0 4px}
+.of-day{margin:4px 0 0;font:600 1.15rem/1.35 var(--font-display);color:var(--ink)}
+.of-note{margin:8px 0 0;font:14px/1.5 var(--font-ui);color:var(--muted)}
+.of-part{margin:30px 0 0;padding-top:18px;border-top:1px solid var(--rule)}
+.of-part h3{margin:0 0 12px;font:600 11.5px var(--font-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.of-part h3 small,.of-part h4 small{font:400 13px var(--font-ui);letter-spacing:0;text-transform:none;color:var(--muted)}
+.of-part h4{margin:22px 0 8px;font:600 1.05rem/1.35 var(--font-display);color:var(--ink)}
+.of-part h3+h4{margin-top:0}
+#offMount p{font:400 calc(1.06rem * var(--rs,1))/var(--rl,1.75) var(--font-body);color:var(--ink);margin:0 0 .8em;text-wrap:pretty}
+#offMount .of-rub,#offMount .of-ed,#offMount .of-note,#offMount .vs-cite{font:italic 14px/1.5 var(--font-ui);color:var(--rubric)}
+#offMount .of-ed{font-style:normal;color:var(--muted)}
+#offMount .vs-cite{margin-top:34px;font-style:normal;color:var(--muted)}
+.of-in{display:inline-block;padding-left:1.4em}
+.of-star{color:var(--rubric)}
+.of-s{margin:0;padding:0 0 0 16px;border-left:2px solid var(--rule-strong)}
+.of-s cite{display:block;font:13px var(--font-ui);font-style:normal;color:var(--muted)}
+.of-gl,.of-resp{color:var(--muted)!important}
+.of-text{margin:0 0 6px}
+.of-opt{margin:26px 0 0;border:1px solid var(--rule);border-radius:var(--r-md);padding:0 16px;background:var(--panel)}
+.of-opt>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font:600 14px var(--font-ui);color:var(--ink)}
+.of-opt[open]{padding-bottom:10px}
+
+/* My rule of prayer (js/rule.js) */
+#ruleMount{max-width:46rem}
+.rl-empty p{font:15px/1.6 var(--font-ui);color:var(--muted);margin:0 0 8px}
+.rl-top{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.rl-n{font:13px var(--font-ui);color:var(--muted)}
+.rl-list{list-style:none;margin:0;padding:0;counter-reset:rl}
+.rl-it{counter-increment:rl;display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.rl-it::before{content:counter(rl);flex:0 0 1.6em;font:600 13px var(--font-ui);color:var(--rubric);text-align:right}
+.rl-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.rl-tx b{font:600 1rem/1.35 var(--font-display);color:var(--ink)}
+.rl-tx small{font:12.5px/1.4 var(--font-ui);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rl-ac{display:flex;gap:4px;flex:none}
+.rl-ac .btn-sm{min-width:40px;padding:0 8px;justify-content:center}
+.rl-out{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.rl-add{margin:30px 0 0;padding-top:18px;border-top:1px solid var(--rule)}
+.rl-add h3{margin:0 0 12px;font:600 11.5px var(--font-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.rl-quick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.rl-ql{display:block;margin:0 0 6px;font:600 13px var(--font-ui);color:var(--ink)}
+#rlQ{width:100%;min-height:44px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--paper);color:var(--ink);font:15px var(--font-ui);padding:0 12px}
+.rl-found{list-style:none;margin:8px 0 0;padding:0}
+.rl-found li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule);font:15px/1.4 var(--font-ui);color:var(--ink)}
+.rl-found .rl-none{color:var(--muted)}
+.rl-clock{font:600 3rem/1 var(--font-ui);font-variant-numeric:tabular-nums;color:var(--ink);margin:24px 0 16px!important}
