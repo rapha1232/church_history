@@ -159,6 +159,98 @@ async function finish(browser) {
   }
   if (!failures.some(f => f.startsWith('what-moved'))) console.log('  ok   what-moved');
 
+  // Search results page: shareable address, counts that match the results, one group at a time (P1-09)
+  {
+    const p = await page(browser, 'search-page', PHONE);
+    await p.goto(URL + '#search~nicaea');
+    await p.waitForTimeout(2500);
+    const r = await p.evaluate(() => {
+      const groups = [...document.querySelectorAll('#sxpRes .sx-g[data-sxg]')].map(g => [g.dataset.sxg, +((g.querySelector('.sx-h span') || {}).textContent || 0), g.querySelectorAll(':scope > a').length]);
+      return { sum: document.querySelector('#sxpSum').textContent, groups };
+    });
+    const ep = r.groups.find(g => g[0] === 'ep');
+    if (!ep || ep[1] < 5) fail('search-page', 'no episode results for Nicaea: ' + JSON.stringify(r));
+    const total = r.groups.reduce((a, g) => a + g[1], 0);
+    if (!r.sum.startsWith(total + ' pages')) fail('search-page', 'summary "' + r.sum + '" but groups add up to ' + total);
+    await p.click('#sxpRes [data-sxf="ep"]'); await p.waitForTimeout(800);
+    const f = await p.evaluate(() => [location.hash, [...document.querySelectorAll('#sxpRes .sx-g[data-sxg]:not([hidden])')].map(g => g.dataset.sxg), document.querySelectorAll('#sxpRes .sx-g:not([hidden]) > a').length,
+      new Set([...document.querySelectorAll('#sxpRes .sx-g:not([hidden]) > a')].map(a => a.getAttribute('href'))).size]);
+    if (f[0] !== '#search~nicaea~ep' || f[1].join() !== 'ep' || f[2] !== ep[1] || f[3] !== ep[1]) fail('search-page', 'episode filter: ' + JSON.stringify(f) + ', expected ' + ep[1] + ' distinct pages');
+    await p.fill('#sxpQ', 'Chalcedon'); await p.press('#sxpQ', 'Enter'); await p.waitForTimeout(1500);
+    if (!/^#search~Chalcedon$/.test(await p.evaluate(() => location.hash))) fail('search-page', 'the form does not update the address');
+    if (!failures.some(f => f.startsWith('search-page'))) console.log('  ok   search-page');
+    await p.close();
+  }
+
+  // The Church in a Year: 365 days, every chapter once, on Today and Reading plans, no streak (P1-04)
+  {
+    const p = await page(browser, 'year', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1800);
+    const r = await p.evaluate(() => {
+      const Y = window.HCCYear, ch = Y.chapters.map(c => c[0] + c[2]);
+      const eps = new Set(); for (let d = 1; d <= Y.days; d++) eps.add(Y.day(d).ep);
+      return { days: Y.days, chapters: ch.length, unique: new Set(ch).size, eps: eps.size, card: !!document.querySelector('#home .yr-card [data-yrdone="1"]') };
+    });
+    if (r.days !== 365 || r.chapters !== 365 || r.unique !== 365) fail('year', 'chapters: ' + JSON.stringify(r));
+    if (r.eps < 120) fail('year', 'only ' + r.eps + ' episodes in the year');
+    if (!r.card) fail('year', 'no card on Today');
+    await p.click('#home .yr-card [data-yrdone="1"]'); await p.waitForTimeout(300);
+    await p.click('#home .yr-card [data-yrgo="1"]'); await p.click('#home .yr-card [data-yrgo="1"]'); await p.waitForTimeout(200);
+    await p.click('#home .yr-card [data-yrdone="4"]'); await p.waitForTimeout(300);   // skip days 2 and 3
+    const s = await p.evaluate(() => [JSON.parse(localStorage.getItem('hcc.year')).done.join(), HCCYear.current(), document.querySelector('#home .yr-card .shelf-h').textContent]);
+    if (s[0] !== '1,4' || s[1] !== 2 || !/Day 2 of 365/.test(s[2])) fail('year', 'after reading days 1 and 4: ' + s.join(' | '));
+    await p.evaluate(() => { location.hash = 'ref-plans'; }); await p.waitForTimeout(1200);
+    if (!(await p.$('#ref-plans .yr-card'))) fail('year', 'not on Reading plans');
+    if (!failures.some(f => f.startsWith('year'))) console.log('  ok   year');
+    await p.close();
+  }
+
+  // Unified notebook: an episode note and a Bible note in one list, filtered by tag, exported together (P1-11)
+  {
+    const p = await page(browser, 'notebook', PHONE);
+    await p.addInitScript(() => { try {
+      localStorage.setItem('hcc.notes', JSON.stringify([{ id: 'n1', art: 'iv-5', text: 'Arius taught that the Son had a beginning', at: 0, c: 'y', note: 'Compare with #trinity in John', t: 1 }]));
+      localStorage.setItem('hcc.bnotes', JSON.stringify({ 'JOH.1.1': { h: 'y', n: 'The Word was God', g: ['trinity'] }, 'PSA.23.1': { h: 'g' } }));
+    } catch (e) {} });
+    await p.goto(URL + '#ref-notebook');
+    await p.waitForTimeout(1800);
+    const all = await p.$$eval('#nbList .nb-item', x => x.length);
+    if (all !== 3) fail('notebook', all + ' items, want 3 (one episode note, two Bible entries)');
+    await p.click('#nbList [data-nbt="trinity"]'); await p.waitForTimeout(200);
+    const f = await p.$$eval('#nbList .nb-item', x => x.map(i => i.textContent));
+    if (f.length !== 2 || !f.some(t => /Arius/.test(t)) || !f.some(t => /John 1:1/.test(t))) fail('notebook', 'tag #trinity shows: ' + f.join(' | '));
+    const md = await p.evaluate(() => HCCNotebook.md());
+    if (!/Arius taught/.test(md) || !/\*\*John 1:1\*\*/.test(md) || /Psalm/.test(md)) fail('notebook', 'Markdown export: ' + md.slice(0, 300));
+    if (!failures.some(f => f.startsWith('notebook'))) console.log('  ok   notebook');
+    await p.close();
+  }
+
+  // Listen: reads verse by verse with the highlight following, then goes on to the next chapter (P1-02).
+  // Speech is faked here (a headless browser has no voices): each verse "ends" after 30 ms.
+  {
+    const p = await page(browser, 'listen', PHONE);
+    await p.addInitScript(() => {
+      const said = window.__said = [];
+      const fake = { speaking: false, getVoices: () => [], cancel() { clearTimeout(this.t); }, addEventListener() {},
+        speak(u) { said.push(u.text); this.t = setTimeout(() => u.onend && u.onend(), 30); } };
+      Object.defineProperty(window, 'speechSynthesis', { value: fake, configurable: true });
+    });
+    await p.goto(URL + '#bible~kjv~3JO~1');
+    await p.waitForTimeout(1800);
+    await p.click('#bibBar [data-listen]');
+    await p.waitForTimeout(120);
+    const mid = await p.evaluate(() => [document.querySelectorAll('#bibView .bv.tts-on').length, window.__said[0] || '']);
+    if (mid[0] !== 1 || !/^The elder unto/.test(mid[1])) fail('listen', 'first verse: highlighted ' + mid[0] + ', said "' + mid[1].slice(0, 40) + '"');
+    await p.waitForTimeout(2500);
+    const end = await p.evaluate(() => [location.hash, window.__said.length, HCCListen.on]);
+    if (/3JO/.test(end[0]) || !/#bible~kjv~(JUD|REV)/.test(end[0]) || end[1] < 16 || !end[2]) fail('listen', 'did not go on from 3 John to the next chapter: ' + JSON.stringify(end));
+    await p.click('.tts-bar [data-tts="stop"]');
+    if (await p.evaluate(() => HCCListen.on || !document.querySelector('.tts-bar').hidden)) fail('listen', 'stop did not stop');
+    if (!failures.some(f => f.startsWith('listen'))) console.log('  ok   listen');
+    await p.close();
+  }
+
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {
     const p = await page(browser, 'looks', PHONE);
@@ -173,6 +265,7 @@ async function finish(browser) {
     const lumen = await tok();
     if (lumen[0] !== 'lumen' || lumen[1] === codex[1] || lumen[2] !== codex[2]) fail('looks', 'Lumen: ' + lumen.join(' '));
     await p.click('#ref-settings [data-look-pick="stillness"]');
+    await p.waitForTimeout(800); // let the browser write localStorage before the reload
     await p.reload(); await p.waitForTimeout(1200);
     const still = await tok();
     if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness after reload: ' + still.join(' '));

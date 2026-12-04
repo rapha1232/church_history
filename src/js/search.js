@@ -8,7 +8,7 @@ function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){retur
 function norm(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,""); }
 window.__SX__ = true;
 var GROUPS = [["ep","Episodes"],["season","Seasons"],["people","People"],["council","Councils"],["doc","Documents"],["quote","Quotes"],["gloss","Glossary"],["ref","Reference"]];
-var IDX = null, VOCAB = null, JUMP = [], FILT = "", nmLoading = false;
+var IDX = null, VOCAB = null, FILT = "", nmLoading = false;
 function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 
 /* ---------- index (built on first use) ---------- */
@@ -102,10 +102,14 @@ function snippet(raw, terms){
   terms.filter(function(t){ return t.length > 1; }).forEach(function(t){ s = s.replace(new RegExp("(" + t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")", "ig"), "<mark>$1</mark>"); });
   return s;
 }
-function render(){
-  var str = q.value.trim(); if(!str){ return; }
+/* render the results for the field (the dropdown, box = res) or for the results page (box = its mount, page = {q, f}) */
+function render(box, page){
+  box = box || res; if(box !== res && !page) return;
+  var str = page ? page.q : q.value.trim(); if(!str){ return; }
+  var F = page ? (page.f || "") : FILT, JUMP = box._jump = [];
+  function cur(){ return page ? page.q : q.value.trim(); }
+  function lim(g, n){ return F === g ? (page ? 200 : 40) : page ? Math.max(n, 6) : n; }
   var r = run(str) || {hits: [], did: null, terms: []};
-  JUMP = [];
   var by = {}; r.hits.forEach(function(h){ (by[h.e.g] = by[h.e.g] || []).push(h); });
   var bref = bibleRef(str), html = bref ? '<div class="sx-g"><p class="sx-h">Bible</p><a href="#bible" data-sxbib="1"><span class="rt">Open '+esc(bref.label)+'</span><span class="rs" data-sxbt>'+(bref.v ? "Go to the verse in the Bible" : "Go to the chapter in the Bible")+'</span></a></div>' : "";
   html += r.did ? '<div class="sx-did">Showing results for <b>'+esc(r.did)+'</b></div>' : "";
@@ -118,7 +122,7 @@ function render(){
       if(seenTx[tk]) return false; seenTx[tk] = 1;
       if(g[0] === "ep" || g[0] === "ref" || g[0] === "doc" || g[0] === "season"){ if(seen[key]) return false; seen[key] = 1; }
       return true;
-    }), shown = pages.slice(0, FILT === g[0] ? 40 : g[0] === "ep" ? 8 : 5);
+    }), shown = pages.slice(0, lim(g[0], g[0] === "ep" ? 8 : 5));
     counts.push([g[0], g[1], pages.length]);
     html += '<div class="sx-g" data-sxg="'+g[0]+'"><p class="sx-h">'+g[1]+' <span>'+pages.length+'</span></p>' + shown.map(function(h){
       var k = JUMP.push(h.e) - 1, href = h.e.act.art ? "#" + h.e.act.art : "#";
@@ -131,7 +135,7 @@ function render(){
     var TH = {}; PR.themes.forEach(function(t){ TH[t[0]] = t[1]; });
     var ph = PR.list.map(function(p){ var hay = norm([p.t, p.src, p.x || "", p.th.map(function(t){ return TH[t]; }).join(" ")].join(" ")), tt = norm(p.t), sc = 0;
       for(var i = 0; i < toks.length; i++){ if(hay.indexOf(toks[i]) < 0) return null; sc += tt.indexOf(toks[i]) >= 0 ? 10 : 1; } return [sc, p]; }).filter(Boolean).sort(function(a, b){ return b[0] - a[0]; });
-    if(ph.length){ any = true; counts.push(["prayers", "Prayers", ph.length]); html += '<div class="sx-g" data-sxg="prayers"><p class="sx-h">Prayers <span>'+ph.length+'</span></p>' + ph.slice(0, FILT === "prayers" ? 40 : 5).map(function(x){ var p = x[1]; return '<a href="#prayers" data-sxpr="'+esc(p.id)+'"><span class="rt">'+esc(p.t)+'</span><span class="rs">'+esc(p.src || "My prayer")+'</span></a>'; }).join("") + '</div>'; }
+    if(ph.length){ any = true; counts.push(["prayers", "Prayers", ph.length]); html += '<div class="sx-g" data-sxg="prayers"><p class="sx-h">Prayers <span>'+ph.length+'</span></p>' + ph.slice(0, lim("prayers", 5)).map(function(x){ var p = x[1]; return '<a href="#prayers" data-sxpr="'+esc(p.id)+'"><span class="rt">'+esc(p.t)+'</span><span class="rs">'+esc(p.src || "My prayer")+'</span></a>'; }).join("") + '</div>'; }
   }
   /* the Bible: its text, and the Greek and Hebrew lexicon */
   var B = window.HCCBible || {}, sid = !bref && B.strong ? B.strong(str) : null, script = /[\u0370-\u03ff\u1f00-\u1fff\u0590-\u05ff]/.test(str);
@@ -146,7 +150,7 @@ function render(){
   /* people and places of the Bible (the directory is loaded the first time it is needed) */
   var BX = window.HCCBibleX, NM = BX && BX.NAMES ? BX.NAMES() : null, mine = "";
   if(!bref && toks.length && str.length >= 3){
-    if(!NM && BX && !nmLoading){ nmLoading = true; BX.script("bible/names.js", function(){ return !!BX.NAMES(); }, function(){ if(q.value.trim() && !res.hidden) render(); }); }
+    if(!NM && BX && !nmLoading){ nmLoading = true; BX.script("bible/names.js", function(){ return !!BX.NAMES(); }, function(){ if(page ? box.isConnected : (q.value.trim() && !res.hidden)) render(box, page); }); }
     if(NM){
       var nh = [];
       ["p", "l"].forEach(function(k){ Object.keys(NM[k]).forEach(function(id){ var x = NM[k][id], nn = norm(x.n), al = (x.al || []).map(norm), sc = 0;
@@ -154,7 +158,7 @@ function render(){
         if(sc) nh.push([sc + Math.min(30, Math.log(1 + (x.rc || 0)) * 4), k, id, x]); }); });
       nh.sort(function(a, b){ return b[0] - a[0]; });
       if(nh.length){ any = true; counts.push(["bnames", "In the Bible", nh.length]);
-        mine += '<div class="sx-g" data-sxg="bnames"><p class="sx-h">People and places in the Bible <span>'+nh.length+'</span></p>' + nh.slice(0, FILT === "bnames" ? 40 : 4).map(function(h){ var x = h[3];
+        mine += '<div class="sx-g" data-sxg="bnames"><p class="sx-h">People and places in the Bible <span>'+nh.length+'</span></p>' + nh.slice(0, lim("bnames", 4)).map(function(h){ var x = h[3];
           return '<a href="#bible" data-sxnm="'+esc(h[2])+'"><span class="rt">'+esc(x.n)+' <small>'+(h[1] === "l" ? esc(x.area || "Place") : "Person")+'</small></span><span class="rs">'+esc(x.b || x.bb || x.d || x.area || "")+' · '+(x.rc || 0)+' mention'+(x.rc === 1 ? "" : "s")+'</span></a>'; }).join("") + '</div>'; }
     }
   }
@@ -164,23 +168,25 @@ function render(){
     var MO = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], TRN = {R:"Roman", B:"Byzantine", M:"Maronite", A:"Anglican"};
     var sh = SA.fixed.map(function(r){ var hay = norm(r[2] + " " + r[4]), tt = norm(r[2]), sc = 0; for(var i = 0; i < toks.length; i++){ if(hay.indexOf(toks[i]) < 0) return null; sc += tt.indexOf(toks[i]) >= 0 ? 10 : 1; } return [sc, r]; }).filter(Boolean).sort(function(a, b){ return b[0] - a[0]; });
     if(sh.length){ any = true; counts.push(["saints", "Saints and feasts", sh.length]);
-      mine += '<div class="sx-g" data-sxg="saints"><p class="sx-h">Saints and feasts <span>'+sh.length+'</span></p>' + sh.slice(0, FILT === "saints" ? 40 : 4).map(function(x){ var r = x[1];
+      mine += '<div class="sx-g" data-sxg="saints"><p class="sx-h">Saints and feasts <span>'+sh.length+'</span></p>' + sh.slice(0, lim("saints", 4)).map(function(x){ var r = x[1];
         return '<a href="#ref-calendar~m'+r[0]+'" data-sxcal="'+r[0]+'"><span class="rt">'+esc(r[2])+' <small>'+r[1]+' '+MO[r[0]-1]+'</small></span><span class="rs">'+esc(r[3].split("").map(function(c){ return TRN[c]; }).join(", "))+(r[4] ? ' · '+esc(r[4]) : "")+'</span></a>'; }).join("") + '</div>'; }
   }
   if(mine){ var bi = html.indexOf('<div class="sx-g" data-sxg="bible">'); if(bi > 0) html = html.slice(0, bi) + mine + html.slice(bi); else html += mine; }
   /* pages and tools of the app come first, so a tool is found by what it does */
   var FT = window.HCCFeatures ? HCCFeatures.search(str) : [];
   if(FT.length && !bref){ any = true; counts.unshift(["tools", "Pages and tools", FT.length]);
-    html = '<div class="sx-g" data-sxg="tools"><p class="sx-h">Pages and tools <span>'+FT.length+'</span></p>' + FT.slice(0, FILT === "tools" ? 40 : 3).map(function(f){
+    html = '<div class="sx-g" data-sxg="tools"><p class="sx-h">Pages and tools <span>'+FT.length+'</span></p>' + FT.slice(0, lim("tools", 3)).map(function(f){
       return '<a href="'+HCCFeatures.href(f)+'" data-sxft="'+esc(f[0])+'"><span class="rt">'+esc(tr(f[2]))+'</span><span class="rs">'+esc(tr(f[3]))+'</span></a>'; }).join("") + '</div>' + html; }
   if(!any && !bref) html += '<div style="padding:12px;color:var(--muted)">No matches. Try fewer words, or another spelling.</div>';
-  if(FILT && !counts.some(function(c){ return c[0] === FILT; })) FILT = "";
-  if(counts.length > 1) html = '<div class="sx-f" role="group" aria-label="Show results from"><button type="button" class="chip" data-sxf="" aria-pressed="'+(!FILT)+'">All</button>' +
-    counts.map(function(c){ return '<button type="button" class="chip" data-sxf="'+c[0]+'" aria-pressed="'+(FILT === c[0])+'">'+esc(c[1])+(c[2] ? ' <span>'+c[2]+'</span>' : "")+'</button>'; }).join("") + '</div>' + html;
-  res.dataset.f = counts.length > 1 ? FILT : "";
-  res.innerHTML = html; res.hidden = false; res.classList.add("sx");
-  if(sid && B.lexLookup) B.lexLookup(sid, function(e){ var el = $("[data-sxlt]", res); if(e && el && B.strong(q.value.trim()) === sid) el.textContent = e[0] + " · " + e[1] + " · “" + e[3] + "”"; });
-  if(bref && bref.v && HCCBible.text) HCCBible.text(bref, function(t){ var el = $("[data-sxbt]", res); if(t && el && bibleRef(q.value.trim()) && bibleRef(q.value.trim()).label === bref.label){ var tx = t.text.replace(/\[([^\]]{1,80})\]/g, "$1"); el.textContent = tx.length > 220 ? tx.slice(0, 220) + "…" : tx; } });
+  if(F && !counts.some(function(c){ return c[0] === F; })){ F = ""; if(!page) FILT = ""; }
+  if(counts.length > 1) html = '<div class="sx-f" role="group" aria-label="Show results from"><button type="button" class="chip" data-sxf="" aria-pressed="'+(!F)+'">All</button>' +
+    counts.map(function(c){ return '<button type="button" class="chip" data-sxf="'+c[0]+'" aria-pressed="'+(F === c[0])+'">'+esc(c[1])+(c[2] ? ' <span>'+c[2]+'</span>' : "")+'</button>'; }).join("") + '</div>' + html;
+  if(!page && any) html += '<a class="sx-all" href="#search~'+encodeURIComponent(str)+'" data-sxall="1"><span class="rt">'+esc(tr("See all results"))+'</span><span class="rs">'+esc(tr("On their own page, with a link you can share"))+'</span></a>';
+  box.dataset.f = counts.length > 1 ? F : "";
+  box.innerHTML = html; box.classList.add("sx"); if(!page) res.hidden = false;
+  if(page && page.done) page.done(counts, any);
+  if(sid && B.lexLookup) B.lexLookup(sid, function(e){ var el = $("[data-sxlt]", box); if(e && el && B.strong(cur()) === sid) el.textContent = e[0] + " · " + e[1] + " · “" + e[3] + "”"; });
+  if(bref && bref.v && HCCBible.text) HCCBible.text(bref, function(t){ var el = $("[data-sxbt]", box); if(t && el && bibleRef(cur()) && bibleRef(cur()).label === bref.label){ var tx = t.text.replace(/\[([^\]]{1,80})\]/g, "$1"); el.textContent = tx.length > 220 ? tx.slice(0, 220) + "…" : tx; } });
 }
 /* a Bible reference ("John 3:36") goes straight to the verse; render at once so Enter opens it */
 function bibleRef(str){ try{ return window.HCCBible && HCCBible.ref ? HCCBible.ref(str) : null; }catch(e){ return null; } }
@@ -195,19 +201,24 @@ function flash(el){
   scrollTo({top: top, behavior: "smooth"}); el.classList.remove("sx-flash"); void el.offsetWidth; el.classList.add("sx-flash");
 }
 res.addEventListener("mousedown", function(e){ if(e.target.closest("[data-sxf]")) e.preventDefault(); });
-res.addEventListener("click", function(e){
-  var fb = e.target.closest("[data-sxf]"); if(fb){ e.preventDefault(); e.stopPropagation(); FILT = fb.dataset.sxf; render(); var on = $('[data-sxf="'+FILT+'"]', res); if(on) on.focus(); res.scrollTop = 0; return; }
-  if(e.target.closest("[data-sxbib]")){ e.preventDefault(); bibleOpen(); return; }
+/* a click on a result, in the dropdown (box = res) or on the results page (box = its mount, page = {q, f, filter}) */
+function pick(e, box, page){
+  var fb = e.target.closest("[data-sxf]"); if(fb){ e.preventDefault(); e.stopPropagation();
+    if(page){ page.filter(fb.dataset.sxf); return; }
+    FILT = fb.dataset.sxf; render(); var on = $('[data-sxf="'+FILT+'"]', res); if(on) on.focus(); res.scrollTop = 0; return; }
+  if(e.target.closest("[data-sxall]")){ res.hidden = true; q.blur(); document.body.classList.remove("search-on"); return; }
+  var v0 = page ? page.q : q.value.trim();
+  if(e.target.closest("[data-sxbib]")){ e.preventDefault(); var br = bibleRef(v0); if(br && HCCBible.go(null, br.b, br.c, br.v)){ res.hidden = true; q.blur(); } return; }
   var ft = e.target.closest("[data-sxft]"); if(ft){ res.hidden = true; q.blur(); document.body.classList.remove("search-on"); if(window.HCCFeatures && HCCFeatures.act(ft.dataset.sxft)) e.preventDefault(); return; }
   var nmb = e.target.closest("[data-sxnm]"); if(nmb){ e.preventDefault(); res.hidden = true; q.blur(); if(window.HCCBibleX) HCCBibleX.openName(nmb.dataset.sxnm); return; }
-  var fab = e.target.closest("[data-sxfa]"); if(fab){ e.preventDefault(); var fv = q.value.trim(); res.hidden = true; q.blur(); var X2 = window.HCCBibleX; X2.st.fq = fv; X2.st.fa = ""; X2.save(); X2.tool("fathers"); return; }
+  var fab = e.target.closest("[data-sxfa]"); if(fab){ e.preventDefault(); var fv = v0; res.hidden = true; q.blur(); var X2 = window.HCCBibleX; X2.st.fq = fv; X2.st.fa = ""; X2.save(); X2.tool("fathers"); return; }
   var ca = e.target.closest("[data-sxcal]"); if(ca){ res.hidden = true; q.blur(); return; }
   var pr = e.target.closest("[data-sxpr]"); if(pr){ e.preventDefault(); res.hidden = true; q.blur(); if(window.HCCPrayers) HCCPrayers.open(pr.dataset.sxpr); return; }
   var bb = e.target.closest("[data-sxlex],[data-sxlx],[data-sxbs]");
-  if(bb){ e.preventDefault(); var v = q.value.trim(); res.hidden = true; q.blur();
+  if(bb){ e.preventDefault(); var v = v0; res.hidden = true; q.blur();
     if(bb.dataset.sxlex) HCCBible.word(bb.dataset.sxlex); else if(bb.dataset.sxlx) HCCBible.lexicon(v); else HCCBible.search(v); return; }
   var a = e.target.closest("[data-sx]"); if(!a) return;
-  var it = JUMP[+a.dataset.sx]; if(!it) return; var act = it.act;
+  var it = (box._jump || [])[+a.dataset.sx]; if(!it) return; var act = it.act;
   if(act.el){
     var target = act.el, d = target.closest("details"); if(d) d.open = true;
     setTimeout(function(){ flash(target); }, location.hash.slice(1) === act.art ? 30 : 420);
@@ -223,5 +234,7 @@ res.addEventListener("click", function(e){
       $(".qbody", box).innerHTML = '<blockquote>'+esc(qq.q)+'</blockquote><p class="qa"><b>'+esc(qq.a)+'</b>'+(qq.d?' ('+esc(qq.d)+')':'')+' · <i>'+esc(qq.w)+'</i>'+(qq.c?', '+esc(qq.c):'')+'<br><small>'+esc(qq.s)+' (public domain)</small></p>';
       flash(box); }, 450);
   }
-});
+}
+res.addEventListener("click", function(e){ pick(e, res); });
+window.HCCSearch = {render: render, pick: pick, build: function(){ if(!IDX) build(); }};
 })();

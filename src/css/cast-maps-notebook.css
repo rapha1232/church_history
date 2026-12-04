@@ -165,3 +165,14 @@ article.swipe-r{animation:swr .32s var(--ease)}
 }
 @media print{.cast,.smap,.emap,.trail,.tchip,.seltool,.notepop,.sbreak{display:none!important}}
 
+/* unified notebook (P1-11): search, kind and tag filters */
+.nb-bar{display:flex;flex-direction:column;gap:10px;margin:0 0 18px}
+.nb-bar input{min-height:44px;max-width:520px;padding:0 12px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--elev);color:var(--ink);font:1rem var(--font-ui)}
+.nb-bar input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nb-chips{display:flex;flex-wrap:wrap;gap:6px}
+.nb-chips .chip span{color:var(--muted);margin-left:2px}
+.nb-ref{margin:0 0 4px;font-weight:600}
+.nb-tg{margin:6px 0 0}
+.nb-tgc{background:none;border:0;padding:4px 2px;min-height:24px;color:var(--accent);font:600 .85rem var(--font-ui);cursor:pointer}
+.nb-tgc:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nb-chips .chip[aria-pressed="true"] span{color:inherit}

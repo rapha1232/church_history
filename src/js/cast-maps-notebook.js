@@ -276,22 +276,66 @@ pop.addEventListener("click", function(e){
   pop.hidden = true; renderNotebook();
 });
 function title(id){ var a = document.getElementById(id); return a ? a.dataset.title : id; }
+/* ---------- the unified notebook (roadmap P1-11): episode highlights (hcc.notes) and Bible highlights and notes
+   (hcc.bnotes, made in the Bible's verse sheet) in one list, with tags, a filter and one Markdown export.
+   Tags: a Bible note's own tags, and any #word written in a note. ---------- */
+var NBF = {q: "", tag: "", kind: ""};
+function hashtags(s){ var m = String(s || "").match(/#[\p{L}\p{N}_-]{2,30}/gu) || []; return m.map(function(x){ return x.slice(1).toLowerCase(); }); }
+function entries(){
+  NOTES = load(NK, NOTES);
+  var out = NOTES.map(function(n){ return {kind: "ep", id: n.id, art: n.art, where: title(n.art), sub: EP[n.art] ? EP[n.art].g : "", text: n.text, note: n.note || "", c: n.c, t: n.t || 0, tags: hashtags(n.note)}; });
+  var B = load("hcc.bnotes", {}) || {}, HB = window.HCCBible;
+  Object.keys(B).forEach(function(k){
+    var n = B[k] || {}, p = k.split("."); if(!(n.n || n.h || (n.g && n.g.length))) return;
+    var tags = (Array.isArray(n.g) ? n.g.map(function(x){ return String(x).toLowerCase(); }) : []).concat(hashtags(n.n));
+    out.push({kind: "bible", id: k, b: p[0], ch: +p[1], v: +p[2], where: HB && HB.label ? HB.label(p[0], +p[1], +p[2]) : p.join(" "), sub: "Bible", text: "", note: n.n || "", c: n.h || "", t: n.t || 0,
+      tags: tags.filter(function(x, i){ return tags.indexOf(x) === i; })});
+  });
+  return out;
+}
+function nbFilter(list){
+  var q = NBF.q.toLowerCase();
+  return list.filter(function(e){ return (!NBF.kind || e.kind === NBF.kind) && (!NBF.tag || e.tags.indexOf(NBF.tag) >= 0) &&
+    (!q || (e.where + " " + e.text + " " + e.note + " " + e.tags.join(" ")).toLowerCase().indexOf(q) >= 0); });
+}
 function renderNotebook(){
   var box = $("#nbList"); if(!box) return;
-  if(!NOTES.length){ box.innerHTML = '<div class="nb-empty">No highlights yet. Open any episode, select a sentence, and choose a colour or ✎ Note.</div>'; return; }
+  var all = entries();
+  if(!all.length){ box.innerHTML = '<div class="nb-empty">No highlights or notes yet. Select a sentence in any episode and choose a colour or ✎ Note, or tap a verse in the Bible and add a highlight, a note or a tag.</div>'; return; }
+  var tags = {}; all.forEach(function(e){ e.tags.forEach(function(g){ tags[g] = (tags[g] || 0) + 1; }); });
+  var list = nbFilter(all), nEp = all.filter(function(e){ return e.kind === "ep"; }).length, nB = all.length - nEp;
+  var bar = '<div class="nb-bar"><label class="vh" for="nbQ">Search your notes</label><input id="nbQ" type="search" placeholder="Search your notes" value="'+esc(NBF.q)+'" autocomplete="off">' +
+    '<div class="nb-chips" role="group" aria-label="Show"><button type="button" class="chip" data-nbk="" aria-pressed="'+(!NBF.kind)+'">All <span>'+all.length+'</span></button>' +
+    '<button type="button" class="chip" data-nbk="ep" aria-pressed="'+(NBF.kind === "ep")+'">Episodes <span>'+nEp+'</span></button>' +
+    '<button type="button" class="chip" data-nbk="bible" aria-pressed="'+(NBF.kind === "bible")+'">Bible <span>'+nB+'</span></button></div>' +
+    (Object.keys(tags).length ? '<div class="nb-chips nb-tags" role="group" aria-label="Tags">' + Object.keys(tags).sort().map(function(g){ return '<button type="button" class="chip" data-nbt="'+esc(g)+'" aria-pressed="'+(NBF.tag === g)+'">#'+esc(g)+' <span>'+tags[g]+'</span></button>'; }).join("") + '</div>' : "") + '</div>';
   var by = {}, order = [];
-  NOTES.slice().sort(function(a,b){return a.t-b.t;}).forEach(function(n){ if(!by[n.art]){ by[n.art] = []; order.push(n.art); } by[n.art].push(n); });
-  box.innerHTML = order.map(function(id){
-    return '<section class="nb-ep"><h3><a href="#'+esc(id)+'"><small>'+esc(EP[id]?EP[id].g:"")+'</small>'+esc(title(id))+'</a></h3>'+by[id].map(function(n){
-      return '<div class="nb-item" data-c="'+esc(n.c)+'"><q>'+esc(n.text)+'</q>'+(n.note?'<p>'+esc(n.note)+'</p>':'')+'<div class="nb-a"><a href="#'+esc(id)+'" data-goto="'+esc(n.id)+'">Open</a><button type="button" data-nbdel="'+esc(n.id)+'">Delete</button></div></div>'; }).join("")+'</section>';
+  list.slice().sort(function(a, b){ return (a.kind === b.kind ? 0 : a.kind === "ep" ? -1 : 1) || a.t - b.t; }).forEach(function(e){ var k = e.kind === "ep" ? e.art : "bible:" + e.b; if(!by[k]){ by[k] = []; order.push(k); } by[k].push(e); });
+  var body = order.map(function(k){
+    var first = by[k][0], head = first.kind === "ep" ? '<a href="#'+esc(first.art)+'"><small>'+esc(first.sub)+'</small>'+esc(first.where)+'</a>' : '<span><small>Bible</small>'+esc(first.where.replace(/\s+\d+(:\d+)?$/, ""))+'</span>';
+    return '<section class="nb-ep"><h3>'+head+'</h3>'+by[k].map(function(e){
+      return '<div class="nb-item" data-c="'+esc(e.c)+'">' + (e.kind === "ep" ? '<q>'+esc(e.text)+'</q>' : '<p class="nb-ref"><a href="#bible" data-nbv="'+esc(e.id)+'">'+esc(e.where)+'</a></p>') +
+        (e.note ? '<p>'+esc(e.note)+'</p>' : "") + (e.tags.length ? '<p class="nb-tg">' + e.tags.map(function(g){ return '<button type="button" class="nb-tgc" data-nbt="'+esc(g)+'">#'+esc(g)+'</button>'; }).join(" ") + '</p>' : "") +
+        '<div class="nb-a">' + (e.kind === "ep" ? '<a href="#'+esc(e.art)+'" data-goto="'+esc(e.id)+'">Open</a><button type="button" data-nbdel="'+esc(e.id)+'">Delete</button>' : '<a href="#bible" data-nbv="'+esc(e.id)+'">Open in the Bible</a>') + '</div></div>'; }).join("")+'</section>';
   }).join("");
+  box.innerHTML = bar + (list.length ? body : '<div class="nb-empty">Nothing matches. Clear the search or choose another tag.</div>');
 }
+window.HCCNotebook = {entries: function(){ return entries(); }, md: function(){ return toMD(); }, render: function(){ renderNotebook(); }};
 function toMD(){
-  var by = {}; NOTES.forEach(function(n){ (by[n.art] = by[n.art]||[]).push(n); });
-  return "# My notebook — History of the Christian Church\n\nExported " + new Date().toLocaleString() + "\n\n" + Object.keys(by).map(function(id){
-    return "## " + (EP[id]?EP[id].g+" — ":"") + title(id) + "\n\n" + by[id].map(function(n){ return "> " + n.text + (n.note ? "\n\n" + n.note : ""); }).join("\n\n") + "\n";
+  var list = nbFilter(entries()), by = {}, order = [];
+  list.forEach(function(e){ var k = e.kind === "ep" ? e.art : "Bible"; if(!by[k]){ by[k] = []; order.push(k); } by[k].push(e); });
+  var tg = function(e){ return e.tags.length ? "\n\nTags: " + e.tags.map(function(g){ return "#" + g; }).join(" ") : ""; };
+  return "# My notebook — History of the Christian Church\n\nExported " + new Date().toLocaleString() + (NBF.tag ? " · tag #" + NBF.tag : "") + "\n\n" + order.map(function(k){
+    return "## " + (k === "Bible" ? "Bible" : (EP[k] ? EP[k].g + " — " : "") + title(k)) + "\n\n" + by[k].map(function(e){
+      return e.kind === "ep" ? "> " + e.text + (e.note ? "\n\n" + e.note : "") + tg(e) : "**" + e.where + "**" + (e.note ? "\n\n" + e.note : "") + tg(e); }).join("\n\n") + "\n";
   }).join("\n");
 }
+document.addEventListener("input", function(e){ if(e.target.id === "nbQ"){ NBF.q = e.target.value; clearTimeout(e.target._t); e.target._t = setTimeout(function(){ renderNotebook(); var q = $("#nbQ"); if(q){ q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 150); } });
+document.addEventListener("click", function(e){
+  var k = e.target.closest("[data-nbk]"); if(k){ NBF.kind = k.dataset.nbk; renderNotebook(); return; }
+  var g = e.target.closest("[data-nbt]"); if(g){ NBF.tag = NBF.tag === g.dataset.nbt ? "" : g.dataset.nbt; renderNotebook(); return; }
+  var v = e.target.closest("[data-nbv]"); if(v){ e.preventDefault(); var p = v.dataset.nbv.split("."); if(window.HCCBible) HCCBible.go(null, p[0], +p[1], +p[2]); }
+});
 document.addEventListener("click", function(e){
   var d = e.target.closest("[data-nbdel]"); if(d){ var gone = NOTES.filter(function(x){ return x.id === d.dataset.nbdel; })[0]; if(gone && window.HCCToast) HCCToast("Highlight deleted", {action: "Undo", run: function(){ NOTES.push(gone); save(NK, NOTES); var a = document.getElementById(gone.art); if(a && a._hl) wrapRange(a, gone); renderNotebook(); }}); unwrap(d.dataset.nbdel); NOTES = NOTES.filter(function(x){return x.id!==d.dataset.nbdel;}); save(NK, NOTES); renderNotebook(); return; }
   var x = e.target.closest("[data-nb]"); if(!x) return;
