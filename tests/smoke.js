@@ -30,7 +30,7 @@ const fail = (name, msg) => { failures.push(name + ': ' + msg); console.log('  F
 
 async function page(browser, name, vp) {
   const p = await browser.newPage({ viewport: vp, hasTouch: vp.width < 500, isMobile: vp.width < 500 });
-  await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); } catch (e) {} });
+  await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); } catch (e) {} });
   p.on('pageerror', e => fail(name, 'page error: ' + e.message.split('\n')[0]));
   p.on('console', m => {
     if (m.type() !== 'error') return;
@@ -118,6 +118,46 @@ async function finish(browser) {
     if (!failures.some(f => f.startsWith('tradition'))) console.log('  ok   tradition');
     await p.close();
   }
+
+  // Tabs: Today · Bible · Pray · Library · You; every old route still resolves and lights the right tab (P1-08)
+  {
+    const p = await page(browser, 'tabs', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1500);
+    const labels = await p.$$eval('.tabbar.ed21-tabs [data-sec] span', x => x.map(s => s.textContent));
+    if (labels.join() !== 'Today,Bible,Pray,Library,You') fail('tabs', 'tab bar reads ' + labels.join());
+    const cases = [['today', 'home', 'home'], ['home', 'home', 'home'], ['series', 'series', 'library'], ['i-1', 'i-1', 'library'], ['studies', 'studies', 'you'],
+      ['prayers', 'prayers', 'pray'], ['ref-calendar', 'ref-calendar', 'pray'], ['ref-settings', 'ref-settings', 'you'], ['ref-notebook', 'ref-notebook', 'you'],
+      ['you', 'you', 'you'], ['library', 'library', 'library'], ['ref-people', 'ref-people', 'library'], ['bible', 'bible', 'bible']];
+    for (const [h, id, tab] of cases) {
+      await p.evaluate(h => { location.hash = h; }, h);
+      await p.waitForTimeout(350);
+      const r = await p.evaluate(() => [document.querySelector('main > article.active').id, (document.querySelector('.tabbar.ed21-tabs [aria-current="true"]') || {dataset: {}}).dataset.sec]);
+      if (r[0] !== id || r[1] !== tab) fail('tabs', '#' + h + ' shows ' + r[0] + ' with tab ' + r[1] + ' (want ' + id + ', ' + tab + ')');
+    }
+    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(300);
+    if (await p.evaluate(() => location.hash) !== '#prayers') fail('tabs', 'Pray tab does not open #prayers');
+    await p.click('.tabbar.ed21-tabs [data-sec="you"]'); await p.waitForTimeout(300);
+    const you = await p.$$eval('#you a[href]', x => x.map(a => a.getAttribute('href')));
+    if (!['#ref-notebook', '#studies', '#ref-settings'].every(h => you.includes(h))) fail('tabs', 'You lacks ' + you.join(' '));
+    const lib = await p.evaluate(() => { location.hash = 'library'; return new Promise(r => setTimeout(() => r([...document.querySelectorAll('#library h3')].map(h => h.textContent)), 400)); });
+    if (!lib.includes('The Series') || !lib.includes('Who?') || lib.includes('Yours')) fail('tabs', 'Library groups: ' + lib.join(' | '));
+    if (!failures.some(f => f.startsWith('tabs'))) console.log('  ok   tabs');
+    await p.close();
+  }
+
+  // What moved: shown once to a reader who knew the old tabs (then remembered), never to a new reader
+  for (const returning of [true, false]) {
+    const p = await browser.newPage({ viewport: PHONE });
+    await p.addInitScript(r => { try { localStorage.clear(); if (r) localStorage.setItem('hcc.onb', '1'); } catch (e) {} }, returning);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(2200);
+    const r = await p.evaluate(() => [(document.querySelector('.hcc-toast.on') || {}).textContent || '', localStorage.getItem('hcc.ia2')]);
+    if (returning && (!/tabs have changed/i.test(r[0]) || r[1] !== 'true')) fail('what-moved', 'returning reader: note "' + r[0] + '", remembered ' + r[1]);
+    if (!returning && (/tabs have changed/i.test(r[0]) || r[1] !== 'true')) fail('what-moved', 'new reader: note "' + r[0] + '", remembered ' + r[1]);
+    await p.close();
+  }
+  if (!failures.some(f => f.startsWith('what-moved'))) console.log('  ok   what-moved');
 
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {

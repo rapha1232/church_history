@@ -12,7 +12,7 @@ const URL = 'file://' + path.join(ROOT, 'site', 'index.html');
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const PHONE = { width: 390, height: 844 }, DESK = { width: 1280, height: 900 };
 
-const ROUTES = ['#home', '#series', '#iv-6', '#library', '#bible~web~JOH~3~16', '#bible~arb~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
+const ROUTES = ['#home', '#series', '#iv-6', '#library', '#you', '#bible~web~JOH~3~16', '#bible~arb~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
   '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions', '#ref-rites', '#ref-maronite',
   '#ref-places~nicaea', '#ref-writers~augustine-of-hippo', '#ref-easter', '#ref-sidebyside', '#ref-fathers~euseb-he3'];
 // A theme can name a look too: 'dark:lumen' is the night theme in the Lumen look (src/css/looks.css).
@@ -26,7 +26,7 @@ const KNOWN = [];
   const found = [], report = process.env.A11Y_REPORT === '1';
   for (const theme of THEMES) for (const vp of [PHONE, DESK]) for (const hash of ROUTES) {
     const p = await browser.newPage({ viewport: vp });
-    await p.addInitScript(t => { try { const [th, lk] = t.split(':'); localStorage.setItem('hcc.onb', '1'); localStorage.setItem('theme', th); if (lk) localStorage.setItem('hcc.look', JSON.stringify(lk)); } catch (e) {} }, theme);
+    await p.addInitScript(t => { try { const [th, lk] = t.split(':'); localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); localStorage.setItem('theme', th); if (lk) localStorage.setItem('hcc.look', JSON.stringify(lk)); } catch (e) {} }, theme);
     await p.goto(URL + hash);
     await p.waitForTimeout(1500);
     await p.evaluate(t => { const [th, lk] = t.split(':'); document.documentElement.setAttribute('data-theme', th); if (lk) document.documentElement.setAttribute('data-look', lk); }, theme);

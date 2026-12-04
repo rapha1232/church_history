@@ -28,7 +28,7 @@ async function shoot(browser, hash, theme) {
   await ctx.route('https://fonts.gstatic.com/**', r => r.abort());
   const p = await ctx.newPage();
   await p.clock.install({ time: new Date('2026-06-15T10:00:00Z') });
-  await p.addInitScript(t => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('theme', JSON.stringify(t)); localStorage.setItem('hcc.whatsnew', '"999"'); } catch (e) {} }, theme);
+  await p.addInitScript(t => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); localStorage.setItem('theme', JSON.stringify(t)); localStorage.setItem('hcc.whatsnew', '"999"'); } catch (e) {} }, theme);
   const errors = []; p.on('pageerror', e => errors.push(e.message));
   await p.goto(PAGE + '#' + hash);
   for (let i = 0; i < 6; i++) { await p.clock.runFor(1000); await p.waitForTimeout(250); }

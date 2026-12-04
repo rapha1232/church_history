@@ -22,7 +22,7 @@ const fail = m => { console.log('FAIL pwa-cache: ' + m); process.exitCode = 1; }
   const browser = await chromium.launch();
   const ctx = await browser.newContext();
   const p = await ctx.newPage();
-  await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); } catch (e) {} });
+  await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); } catch (e) {} });
   const read = f => p.evaluate(f => fetch(f).then(r => r.text()), f);
   try {
     await p.goto(url + '#home');

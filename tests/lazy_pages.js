@@ -22,7 +22,7 @@ function norm(h) {
 }
 async function collect(file, ids, wait) {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
-  await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); } catch (e) {} });
+  await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); } catch (e) {} });
   const errors = []; p.on('pageerror', e => errors.push(e.message));
   await p.goto('file://' + file + '#home'); await p.waitForTimeout(1500);
   if (!ids) ids = await p.$$eval('main > article', as => as.map(a => a.id));

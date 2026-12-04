@@ -1,0 +1,22 @@
+/* Today (#home): the reader's day first, then the story (docs/product-audit/11 §2; js/today.js).
+   greeting → Continue → Today in the Church → Pray now → verse, on this day, quote → shortcuts → what's new → Series */
+#home .shelves>.today-h{order:0!important}
+#home .shelves>#shCont{order:1!important}
+#home .shelves>.cal-home{order:2!important}
+#home .shelves>.pr-home{order:3!important}
+#home .shelves>.votd{order:4!important}
+#home .shelves>.otd{order:5!important}
+#home .shelves>.qotd{order:6!important}
+#home .shelves>.today-jump{order:7!important}
+#home .shelves>.dv-whatsnew{order:8!important}
+#home .shelves>.dv-try{order:9!important}
+@media (min-width:1000px){
+  #home .shelves>#shCont{grid-column:1/-1}
+  #home .shelves>.cal-home{order:2!important}
+  #home .shelves>.otd{order:2!important}
+  #home .shelves>.dv-try{order:2!important}
+  #home .shelves>.pr-home{order:3!important}
+  #home .shelves>.votd,#home .shelves>.qotd{order:4!important}
+  #home .shelves>.today-jump{order:5!important}
+  #home .shelves>.dv-whatsnew{order:6!important}
+}

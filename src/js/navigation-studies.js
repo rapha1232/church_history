@@ -32,6 +32,9 @@ var ICON = {
   library: '<path d="M4.5 4.5h3.5v15H4.5zM9.5 4.5H13v15H9.5z"/><path d="M14.6 5.4l3.3-.9 3.5 14.4-3.3.9z"/>',
   gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
   mark: '<path d="M7 4h10v16l-5-3.6L7 20z"/>',
+  today: '<path d="M3 18h18"/><path d="M6.5 18a5.5 5.5 0 0 1 11 0"/><path d="M12 4.5V7M5.6 7.6l1.7 1.7M18.4 7.6l-1.7 1.7M3 13h1.8M19.2 13H21"/>',
+  pray: '<path d="M12 3.5c1.4 1.6 1.4 3 0 4.5-1.4-1.5-1.4-2.9 0-4.5z"/><path d="M9.5 10h5v10.5h-5z"/><path d="M7 20.5h10"/>',
+  you: '<circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/>',
   plus: '<path d="M12 5v14M5 12h14"/>'
 };
 function svg(k, cls){ return '<svg class="'+(cls||"")+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICON[k]+'</svg>'; }
@@ -41,21 +44,24 @@ var ORDER = D.order || [];
 var SERIES = {series: 1};
 (function(){ var a = ORDER.indexOf("method"), b = ORDER.indexOf("ref-timeline"); if(a < 0) a = 0; if(b < 0) b = ORDER.length; ORDER.slice(a, b).forEach(function(id){ SERIES[id] = 1; }); })();
 function activeId(){ var a = $("main > article.active"); return a ? a.id : "home"; }
+/* the five tabs: Today · Bible · Pray · Library · You (docs/product-audit/11-information-architecture.md §2) */
+var PRAY = {prayers: 1, "ref-calendar": 1, "ref-office": 1, "ref-rule": 1, "ref-counter": 1};
+var YOU = {you: 1, studies: 1, "ref-notebook": 1, "ref-plans": 1, "ref-settings": 1};
 function sectionOf(id){
-  if(!id || id === "home") return "home";
+  if(!id || id === "home" || id === "today") return "home";
   if(id === "bible" || id.indexOf("bible-") === 0) return "bible";
-  if(id === "studies") return "studies";
-  if(SERIES[id]) return "series";
-  if(id === "ref-settings") return "settings";
-  if(id === "library" || id === "prayers" || id.indexOf("ref-") === 0) return "library";
+  if(PRAY[id]) return "pray";
+  if(YOU[id]) return "you";
+  if(SERIES[id] || id === "library" || id.indexOf("ref-") === 0) return "library";
   return "";
 }
-var NAV = [["home","Home"],["series","Series"],["bible","Bible"],["studies","Studies"],["library","Library"]];
+var NAV = [["home","Today"],["bible","Bible"],["pray","Pray"],["library","Library"],["you","You"]];
+var NAVTO = {home: "home", bible: "bible", pray: "prayers", library: "library", you: "you"};
 
 /* top menu (wide screens) and settings gear */
 var top = $(".topbar"), brand = $(".topbar .brand");
 var menu = document.createElement("nav"); menu.className = "ed21-nav"; menu.setAttribute("aria-label", "Main");
-menu.innerHTML = NAV.map(function(n){ return '<a href="#'+n[0]+'" data-sec="'+n[0]+'">'+t(n[1])+'</a>'; }).join("");
+menu.innerHTML = NAV.map(function(n){ return '<a href="#'+NAVTO[n[0]]+'" data-sec="'+n[0]+'">'+t(n[1])+'</a>'; }).join("");
 if(brand) brand.insertAdjacentElement("afterend", menu);
 var gear = document.createElement("a"); gear.className = "iconbtn ed21-gear"; gear.href = "#ref-settings"; gear.setAttribute("aria-label", "Settings"); gear.title = "Settings"; gear.innerHTML = svg("gear");
 function placeGear(){ if(!top) return; var rs = $("#rsBtn"); if(rs){ if(rs.nextSibling !== gear) rs.insertAdjacentElement("afterend", gear); } else if(!gear.parentNode) top.appendChild(gear); }
@@ -66,16 +72,16 @@ var oldTb = $(".tabbar.tb2"), tb = null;
 function buildTabs(){
   oldTb = $(".tabbar.tb2:not(.ed21-tabs)"); if(!oldTb) return false;
   tb = oldTb.cloneNode(false); tb.classList.add("ed21-tabs");
-  tb.innerHTML = NAV.map(function(n){ return '<button type="button" data-sec="'+n[0]+'" aria-current="false">'+svg(n[0])+'<span>'+t(n[1])+'</span></button>'; }).join("");
+  tb.innerHTML = NAV.map(function(n){ return '<button type="button" data-sec="'+n[0]+'" aria-current="false">'+svg(n[0] === "home" ? "today" : n[0])+'<span>'+t(n[1])+'</span></button>'; }).join("");
   oldTb.parentNode.replaceChild(tb, oldTb);
   tb.addEventListener("click", function(e){
     var b = e.target.closest("[data-sec]"); if(!b) return;
-    var s = b.dataset.sec, now = sectionOf(activeId());
+    var s = b.dataset.sec, now = sectionOf(activeId()), to = NAVTO[s] || s;
     if(window.HCCApp && HCCApp.haptic) try{ HCCApp.haptic("tick"); }catch(err){}
-    if(s === "series" && now === "series" && activeId() !== "series"){ openContents(); return; }
-    if(now === s && hashId().split("~")[0] === s){ scrollTo({top: 0, behavior: "smooth"}); return; }
+    if(now === "library" && s === "library" && SERIES[activeId()] && activeId() !== "series"){ openContents(); return; }
+    if(now === s && hashId().split("~")[0] === to){ scrollTo({top: 0, behavior: "smooth"}); return; }
     body.classList.remove("navopen");
-    location.hash = s === "home" ? "home" : s;
+    location.hash = to;
   });
   return true;
 }
@@ -87,7 +93,7 @@ function openContents(){
 
 function syncNav(){
   var id = activeId(), sec = sectionOf(id);
-  body.classList.toggle("ed21-series", sec === "series" && id !== "series");
+  body.classList.toggle("ed21-series", !!SERIES[id] && id !== "series");
   body.dataset.sec = sec || "other";
   $$("[data-sec]", menu).concat(tb ? $$("[data-sec]", tb) : []).forEach(function(a){
     var on = a.dataset.sec === sec;
@@ -99,7 +105,7 @@ function syncNav(){
 
 /* ====================================================================== bookmark and "add to study" in the page */
 function marks(){ var m = get("marks", []); return Array.isArray(m) ? m : []; }
-var NOMARK = {home:1, series:1, library:1, studies:1, bible:1, "ref-settings":1};
+var NOMARK = {home:1, series:1, library:1, studies:1, bible:1, you:1, "ref-settings":1};
 function printBtn(cls){
   var b = document.createElement("button"); b.type = "button"; b.className = cls + " ed21-print";
   b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3.5h10V9M7 17.5H4.5v-7A1.5 1.5 0 0 1 6 9h12a1.5 1.5 0 0 1 1.5 1.5v7H17"/><path d="M7 14h10v6.5H7z"/></svg><span>'+t("Print or save as PDF")+'</span>';
@@ -163,33 +169,52 @@ function roman(n){ var r = "", m = [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];
 function lede(id){ if(window.HCCPages) HCCPages.ready(id); var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
 
 /* ====================================================================== Library page */
+/* Library, grouped by the reader's question (docs/product-audit/11 §2). Prayer moved to the Pray tab; the reader's own
+   things (studies, notebook, plans, bookmarks, settings) moved to You. Every page keeps its address. */
 var LIB = [
-  ["Prayer", ["prayers"]],
-  ["Timelines and calendars", ["ref-zoom", "ref-timeline", "ref-otd", "ref-calendar", "ref-tree"]],
-  ["People and places", ["ref-people", "ref-succession", "ref-spread", "ref-atlas", "ref-councilmap", "ref-churches"]],
-  ["Councils and doctrine", ["ref-traditions", "ref-doctrines", "ref-councils", "ref-heresies", "ref-debates", "ref-controversies", "ref-compare", "ref-myths", "ref-glossary"]],
-  ["Texts and sources", ["ref-fathers", "ref-texts", "ref-docs", "ref-originals", "ref-bib", "ref-register", "ref-report"]],
-  ["Worship and art", ["ref-rites", "ref-maronite", "ref-buildings", "ref-icons"]],
-  ["Pictures", ["ref-gallery", "ref-images"]],
-  ["Bible companions", ["bible-dcnt", "bible-maps", "bible-canon", "bible-arcs"]]
+  ["Who?", ["ref-people", "ref-writers", "ref-succession", "ref-tree", "ref-churches"]],
+  ["When?", ["ref-zoom", "ref-timeline", "ref-otd", "ref-councils", "ref-easter"]],
+  ["Where?", ["ref-atlas", "ref-spread", "ref-places", "ref-councilmap", "bible-maps"]],
+  ["What do the churches teach?", ["ref-traditions", "ref-doctrines", "ref-compare", "ref-heresies", "ref-debates", "ref-controversies", "ref-myths", "ref-glossary"]],
+  ["Read the sources", ["ref-fathers", "ref-texts", "ref-docs", "ref-originals", "ref-sidebyside", "ref-bib"]],
+  ["Worship and art", ["ref-rites", "ref-maronite", "ref-buildings", "ref-icons", "ref-gallery", "ref-images"]],
+  ["Bible companions", ["bible-dcnt", "bible-canon", "bible-arcs"]],
+  ["About this app", ["method", "ref-charter", "ref-register", "ref-report", "ref-tools"]]
 ];
 window.HCCNav = {lib: LIB, sectionOf: sectionOf, title: titleOf, lede: lede, roman: roman};
+function rows(ids){ return '<ul class="ed21-rows">' + ids.map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul>'; }
+function started(){
+  var W = get("hcc.watch", {}) || {};
+  return Object.keys(W).filter(function(id){ return EP[id] && W[id].p > 0.02 && W[id].p < 0.95; }).sort(function(x, y){ return (W[y].t || 0) - (W[x].t || 0); })[0];
+}
 function renderLibrary(){
   var el = art("library"); if(!el) return;
-  var used = {}, m = marks().filter(art);
-  var html = '<p class="eyebrow">Library</p><h2>Library</h2><p class="lede">Reference tools for the whole story: timelines, people, maps, councils, texts and pictures, and the things you have saved.</p>';
-  html += '<section class="ed21-lsec"><h3 class="ed21-h">Yours</h3><ul class="ed21-rows">' +
-    '<li><a href="#studies"><b>Studies</b><span>'+esc(studies().length + " " + (studies().length === 1 ? "study" : "studies"))+' · questions with the evidence for and against</span></a></li>' +
-    (art("ref-notebook") ? '<li><a href="#ref-notebook"><b>'+esc(titleOf("ref-notebook"))+'</b><span>'+esc(lede("ref-notebook"))+'</span></a></li>' : "") +
-    (art("ref-plans") ? '<li><a href="#ref-plans"><b>'+esc(titleOf("ref-plans"))+'</b><span>'+esc(lede("ref-plans"))+'</span></a></li>' : "") +
-    '<li><a href="#ref-settings"><b>Settings</b><span>Language, backup, Bible editions, offline packs and updates</span></a></li></ul>' +
-    '<h4 class="ed21-sh">Bookmarks</h4>' + (m.length ? '<ul class="ed21-rows ed21-marks">' + m.map(function(id){ var a = art(id); return '<li><a href="#'+id+'"><b>'+esc(a.dataset.title)+'</b>'+(a.dataset.ep ? '<span>'+esc(a.dataset.ep)+'</span>' : "")+'</a></li>'; }).join("") + '</ul>' : '<p class="ed21-empty">No bookmarks yet. Use <b>Bookmark</b> at the top of any episode or reference page to keep it here.</p>') + '</section>';
+  var used = {library: 1, series: 1}, c = started();
+  var html = '<p class="eyebrow">Library</p><h2>Library</h2><p class="lede">The series, and reference tools grouped by the question you are asking: who, when, where, what the churches teach, and the sources themselves.</p>';
+  html += '<section class="ed21-lsec"><h3 class="ed21-h">The Series</h3><ul class="ed21-rows">' +
+    '<li><a href="#series"><b>'+esc(t("Fifteen seasons"))+'</b><span>From ancient Israel to today, in short episodes.</span></a></li>' +
+    (c ? '<li><a href="#'+c+'"><b>'+esc(t("Continue"))+'</b><span>'+esc(EP[c].t)+'</span></a></li>' : '<li><a href="#i-1"><b>'+esc(t("Start the story"))+'</b><span>'+esc(EP["i-1"] ? EP["i-1"].t : "")+'</span></a></li>') + '</ul></section>';
   LIB.forEach(function(g){
     var ids = g[1].filter(art); ids.forEach(function(id){ used[id] = 1; });
-    if(ids.length) html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(g[0])+'</h3><ul class="ed21-rows">' + ids.map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul></section>';
+    if(ids.length) html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t(g[0]))+'</h3>' + rows(ids) + '</section>';
   });
-  var more = ORDER.filter(function(id){ return (/^ref-|^bible-/).test(id) && !used[id] && id !== "ref-settings" && id !== "ref-notebook" && id !== "ref-plans" && art(id); });
-  if(more.length) html += '<section class="ed21-lsec"><h3 class="ed21-h">More</h3><ul class="ed21-rows">' + more.map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul></section>';
+  var more = ORDER.filter(function(id){ return (/^ref-|^bible-/).test(id) && !used[id] && !YOU[id] && !PRAY[id] && art(id); });
+  if(more.length) html += '<section class="ed21-lsec"><h3 class="ed21-h">More</h3>' + rows(more) + '</section>';
+  el.innerHTML = html;
+}
+/* You: the reader's own things */
+function renderYou(){
+  var el = art("you"); if(!el) return;
+  var m = marks().filter(art), n = studies().length;
+  var html = '<p class="eyebrow">You</p><h2>You</h2><p class="lede">Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings.</p>';
+  html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t("Your work"))+'</h3><ul class="ed21-rows">' +
+    (art("ref-notebook") ? '<li><a href="#ref-notebook"><b>'+esc(titleOf("ref-notebook"))+'</b><span>'+esc(lede("ref-notebook"))+'</span></a></li>' : "") +
+    '<li><a href="#studies"><b>Studies</b><span>'+esc(n + " " + (n === 1 ? "study" : "studies"))+' · questions with the evidence for and against</span></a></li>' +
+    (art("ref-plans") ? '<li><a href="#ref-plans"><b>'+esc(titleOf("ref-plans"))+'</b><span>'+esc(lede("ref-plans"))+'</span></a></li>' : "") + '</ul></section>';
+  html += '<section class="ed21-lsec"><h3 class="ed21-h">Bookmarks</h3>' + (m.length ? '<ul class="ed21-rows ed21-marks">' + m.map(function(id){ var a = art(id); return '<li><a href="#'+id+'"><b>'+esc(a.dataset.title)+'</b>'+(a.dataset.ep ? '<span>'+esc(a.dataset.ep)+'</span>' : "")+'</a></li>'; }).join("") + '</ul>' : '<p class="ed21-empty">No bookmarks yet. Use <b>Bookmark</b> at the top of any episode or reference page to keep it here.</p>') + '</section>';
+  html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t("Settings"))+'</h3><ul class="ed21-rows">' +
+    '<li><a href="#ref-settings"><b>Settings</b><span>Look, tradition, language, backup, Bible editions, offline packs and updates</span></a></li>' +
+    '<li><a href="#ref-charter"><b>'+esc(titleOf("ref-charter"))+'</b><span>How texts are chosen and corrected; the app collects nothing.</span></a></li></ul></section>';
   el.innerHTML = html;
 }
 
@@ -703,6 +728,7 @@ function onRoute(){
   if(id === "series") renderSeries();
   else if(id === "library") renderLibrary();
   else if(id === "studies") renderStudies();
+  else if(id === "you") renderYou();
   syncNav(); pageTools(); hook();
 }
 window.addEventListener("hashchange", function(){ setTimeout(onRoute, 0); });

@@ -11,6 +11,7 @@ var order = D.order;
 /* ---------- Routing ---------- */
 var current = null;
 function articleFor(id){
+  if(id === "today") id = "home";   /* Today is the home page (docs/product-audit/11, §2) */
   if(byId[id]) return byId[id];
   var tl = String(id).indexOf("~"); if(tl > 0 && byId[id.slice(0, tl)]) return byId[id.slice(0, tl)];
   var el = document.getElementById(id);

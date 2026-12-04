@@ -13,7 +13,7 @@ const PHONE = { width: 390, height: 844 }, DESK = { width: 1280, height: 900 };
 // 'dark:lumen' is the night theme in the Lumen look (src/css/looks.css)
 const THEMES = ['dark', 'light', 'sepia', 'dark:lumen', 'light:lumen', 'dark:stillness', 'light:stillness'];
 const ACCENTS = ['', 'blue', 'green', 'gold', 'rose', 'purple'];
-const MAIN = ['#home', '#series', '#vol-iv', '#iv-6', '#library', '#bible~web~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
+const MAIN = ['#home', '#you', '#series', '#vol-iv', '#iv-6', '#library', '#bible~web~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
   '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions',
   '#ref-rites', '#ref-places~nicaea', '#ref-writers~augustine-of-hippo', '#ref-easter', '#ref-sidebyside', '#ref-fathers~euseb-he3',
   '#ref-glossary', '#ref-councils', '#ref-tree', '#ref-otd', '#ref-deutero', '#ref-doctrines', '#ref-texts'];
@@ -135,7 +135,7 @@ function scan() {
   };
   for (const vp of [PHONE, DESK]) for (const hash of routes) {
     const p = await browser.newPage({ viewport: vp });
-    await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); } catch (e) {} });
+    await p.addInitScript(() => { try { localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); } catch (e) {} });
     await p.goto(URL + hash);
     await p.waitForTimeout(1200);
     for (const theme of THEMES) {
