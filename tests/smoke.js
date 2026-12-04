@@ -314,6 +314,22 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Parallel view (P2-02): a third edition beside the two on a wide screen; a phone keeps two columns
+  {
+    const p = await page(browser, 'parallel3', {width: 1100, height: 800});
+    await p.goto(URL + '#bible~kjv~JOH~1');
+    await p.waitForTimeout(1500);
+    await p.selectOption('#bibCmp', 'dra'); await p.waitForTimeout(1200);
+    await p.selectOption('#bibCmp3', 'web'); await p.waitForTimeout(1500);
+    const w = await p.evaluate(() => [document.querySelectorAll('.bib-par.three .bib-ph b').length, document.querySelectorAll('.bib-row')[0].children.length]);
+    if (w[0] !== 3 || w[1] !== 3) fail('parallel3', 'wide: ' + w.join());
+    await p.setViewportSize({width: 390, height: 844}); await p.reload(); await p.waitForTimeout(1800);
+    const n = await p.evaluate(() => [document.querySelectorAll('.bib-ph b').length, !!document.querySelector('#bibCmp3') && getComputedStyle(document.querySelector('#bibCmp3').closest('label')).display]);
+    if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join());
+    if (!failures.some(f => f.startsWith('parallel3'))) console.log('  ok   parallel3');
+    await p.close();
+  }
+
   // Prayer beads and the examen (P2-06): the Rosary has 74 steps and shows the bead within a decade; the prayer rope
   // counts taps and stops at its number; nothing but the choices is stored; the examen loads Scripture and stores nothing.
   {

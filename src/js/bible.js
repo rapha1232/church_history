@@ -104,6 +104,9 @@ function setBar(){
     '<div class="bib-seg" role="group" aria-label="Reading mode"><button type="button" data-study="0" aria-pressed="'+(!st.study)+'">Read</button><button type="button" data-study="1" aria-pressed="'+(!!st.study)+'">Study</button></div>'+
     '<button type="button" class="bib-more" data-more="1" aria-expanded="'+(!!st.tools)+'" aria-label="Tools"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/></svg></button>';
   var cs = $("#bibCmp"); if(cs){ cs.innerHTML = '<option value="">Compare with…</option>'+M.eds.filter(function(x){ return x.id !== st.ed; }).map(function(x){ return '<option value="'+x.id+'"'+(st.cmp === x.id ? " selected" : "")+'>'+esc(x.short)+' · '+esc(x.trad)+'</option>'; }).join(""); }
+  /* a third edition beside the two (roadmap P2-02); the column is shown on screens 760 px and wider */
+  if(st.cmp3 && (st.cmp3 === st.ed || st.cmp3 === st.cmp || !ED[st.cmp3])) st.cmp3 = "";
+  var c3 = $("#bibCmp3"); if(c3){ c3.closest("label").hidden = !st.cmp; c3.innerHTML = '<option value="">Add a third…</option>'+M.eds.filter(function(x){ return x.id !== st.ed && x.id !== st.cmp; }).map(function(x){ return '<option value="'+x.id+'"'+(st.cmp3 === x.id ? " selected" : "")+'>'+esc(x.short)+' · '+esc(x.trad)+'</option>'; }).join(""); }
   art.classList.toggle("study", !!st.study); art.classList.toggle("tools-open", !!st.tools);
   art.dataset.mode = mode;
 }
@@ -150,6 +153,7 @@ function clampChapter(asked){
     }
   }
 }
+function wide3(){ return !window.matchMedia || matchMedia("(min-width:760px)").matches; }
 function render(opts){
   opts = opts || {};
   if(!XMODE[mode] && PICK[mode] == null) clampChapter(0);
@@ -186,19 +190,29 @@ function render(opts){
     var b2 = equiv(cmp, st.b);
     if(!b2){ return done('<p class="bib-note">'+esc(bname(st.ed, st.b))+' is not part of the '+esc(ED[cmp].name)+'.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, hl)+'</div>'); }
     var bk2 = ED[cmp].books[ED[cmp].idx[b2]], c2 = mapCh(st.ed, cmp, st.b, st.c);
+    var cmp3 = st.cmp3 && ED[st.cmp3] && st.cmp3 !== cmp && st.cmp3 !== st.ed && wide3() ? st.cmp3 : "", b3 = cmp3 && equiv(cmp3, st.b);
+    if(!b3) cmp3 = "";
     load(bk2[1], b2, function(d2){
       if(myB !== st.b || myC !== st.c || myEd !== st.ed) return;
-      var l2 = chapter(d2, c2) || [], by = {}, keys = [];
-      (list||[]).forEach(function(v){ if(!by[v[0]]) { by[v[0]] = [null,null]; keys.push(v[0]); } by[v[0]][0] = v; });
-      l2.forEach(function(v){ if(!by[v[0]]) { by[v[0]] = [null,null]; keys.push(v[0]); } by[v[0]][1] = v; });
+      if(!cmp3) return two(d2, null);
+      var bk3 = ED[cmp3].books[ED[cmp3].idx[b3]];
+      load(bk3[1], b3, function(d3){ if(myB === st.b && myC === st.c && myEd === st.ed) two(d2, d3); });
+    });
+    function two(d2, d3){
+      var c3 = cmp3 ? mapCh(st.ed, cmp3, st.b, st.c) : 0;
+      var l2 = chapter(d2, c2) || [], l3 = d3 ? chapter(d3, c3) || [] : [], by = {}, keys = [];
+      (list||[]).forEach(function(v){ if(!by[v[0]]) { by[v[0]] = [null,null,null]; keys.push(v[0]); } by[v[0]][0] = v; });
+      l2.forEach(function(v){ if(!by[v[0]]) { by[v[0]] = [null,null,null]; keys.push(v[0]); } by[v[0]][1] = v; });
+      l3.forEach(function(v){ if(!by[v[0]]) { by[v[0]] = [null,null,null]; keys.push(v[0]); } by[v[0]][2] = v; });
       keys.sort(function(a,b){ return a-b; });
       var note = (st.b === "PSA" && c2 !== st.c) ? '<p class="bib-note">Psalm '+st.c+' in the '+esc(ED[st.ed].short)+' numbering is Psalm '+c2+' in the '+esc(ED[cmp].short)+'. Verse numbers can differ by one where the title is counted as a verse.</p>' :
                  (b2 !== st.b ? '<p class="bib-note">Shown from '+esc(bname(cmp, b2))+' in the '+esc(ED[cmp].short)+'; chapter and verse numbers of the Greek additions differ between editions.</p>' : "");
-      done(note + '<div class="bib-par"><div class="bib-ph"><b>'+esc(ED[st.ed].short)+'</b><b>'+esc(ED[cmp].short)+(c2 !== st.c ? " · Ps "+c2 : "")+'</b></div>' + keys.map(function(k){
-        var a = by[k][0], z = by[k][1];
-        return '<div class="bib-row"><p'+ltag(st.ed)+'>'+(a ? '<span class="bv'+(hl===k?" hl":"")+'" data-v="'+k+'"><sup>'+k+'</sup>'+fmt(a[1])+'</span>' : '<span class="bib-gap">—</span>')+'</p><p'+ltag(cmp)+'>'+(z ? '<span class="bv2"><sup>'+k+'</sup>'+fmt(z[1])+'</span>' : '<span class="bib-gap">—</span>')+'</p></div>';
+      function cell(ed, v){ return '<p'+ltag(ed)+'>'+(v ? '<span class="bv2"><sup>'+v[0]+'</sup>'+fmt(v[1])+'</span>' : '<span class="bib-gap">—</span>')+'</p>'; }
+      done(note + '<div class="bib-par'+(cmp3 ? " three" : "")+'"><div class="bib-ph"><b>'+esc(ED[st.ed].short)+'</b><b>'+esc(ED[cmp].short)+(c2 !== st.c ? " · Ps "+c2 : "")+'</b>'+(cmp3 ? '<b>'+esc(ED[cmp3].short)+(c3 !== st.c ? " · Ps "+c3 : "")+'</b>' : "")+'</div>' + keys.map(function(k){
+        var a = by[k][0];
+        return '<div class="bib-row"><p'+ltag(st.ed)+'>'+(a ? '<span class="bv'+(hl===k?" hl":"")+'" data-v="'+k+'"><sup>'+k+'</sup>'+fmt(a[1])+'</span>' : '<span class="bib-gap">—</span>')+'</p>'+cell(cmp, by[k][1])+(cmp3 ? cell(cmp3, by[k][2]) : "")+'</div>';
       }).join("") + '</div>');
-    });
+    }
   });
 }
 /* ---------- copyrighted editions: open the publisher's own text ---------- */
@@ -329,10 +343,10 @@ pkr.addEventListener("click", function(e){
   pickClick(e);
 });
 document.addEventListener("keydown", function(e){ if(e.key === "Escape" && !pkr.hidden){ if(pickSt && mode === "chapters"){ st.b = pickSt.b; st.c = pickSt.c; } pickClose(); } });
-art.addEventListener("change", function(e){ if(e.target.id === "bibCmp"){ st.cmp = e.target.value; save(); mode = "read"; render({keep:true}); } });
+art.addEventListener("change", function(e){ if(e.target.id === "bibCmp" || e.target.id === "bibCmp3"){ st[e.target.id === "bibCmp" ? "cmp" : "cmp3"] = e.target.value; save(); mode = "read"; render({keep:true}); } });
 function pickClick(e){
   var t;
-  if((t = e.target.closest("[data-ed]"))){ st.ed = t.dataset.ed; if(st.cmp === st.ed) st.cmp = ""; var b2 = equiv(st.ed, st.b); if(b2) st.b = b2; mode = b2 ? "read" : "books"; haptic("tick"); render(); return true; }
+  if((t = e.target.closest("[data-ed]"))){ st.ed = t.dataset.ed; if(st.cmp === st.ed) st.cmp = ""; if(st.cmp3 === st.ed) st.cmp3 = ""; var b2 = equiv(st.ed, st.b); if(b2) st.b = b2; mode = b2 ? "read" : "books"; haptic("tick"); render(); return true; }
   if((t = e.target.closest("[data-b]"))){ st.b = t.dataset.b; st.c = 1; var bk = ED[st.ed].books[ED[st.ed].idx[st.b]]; mode = bk[3] > 1 ? "chapters" : "read"; haptic("tick"); render(); return true; }
   if((t = e.target.closest("[data-c]"))){ st.c = +t.dataset.c; mode = "read"; pickSt = null; haptic("tick"); render(); return true; }
   return false;
