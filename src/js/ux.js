@@ -31,7 +31,7 @@ window.HCCAsk = function(o, cb){
   w.innerHTML = '<div class="ed21-scrim" data-ask="0"></div><div class="ed21-panel" role="alertdialog" aria-modal="true" aria-labelledby="hccAskT" aria-describedby="hccAskB">' +
     '<div class="ed21-ph"><h3 id="hccAskT">'+esc(tr(o.title || ""))+'</h3></div><div class="ed21-body" id="hccAskB">' +
     (o.text ? '<p>'+esc(tr(o.text))+'</p>' : "") + (o.list && o.list.length ? '<ul>'+o.list.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>' : "") +
-    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-ask="1">'+esc(tr(o.ok || "Continue"))+'</button><button type="button" class="btn-sm" data-ask="0">'+esc(tr(o.cancel || "Cancel"))+'</button></div></div></div>';
+    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-ask="1">'+esc(tr(o.ok || "Continue"))+'</button>'+(o.cancel === false ? "" : '<button type="button" class="btn-sm" data-ask="0">'+esc(tr(o.cancel || "Cancel"))+'</button>')+'</div></div></div>';
   document.body.appendChild(w);
   function end(v){ if(done) return; done = true; w.remove(); document.removeEventListener("keydown", key, true); try{ back && back.focus && back.focus(); }catch(e){} cb && cb(v); }
   function key(e){ if(e.key === "Escape"){ e.stopPropagation(); end(false); } if(e.key === "Tab"){ var f = [].slice.call(w.querySelectorAll("button")); var i = f.indexOf(document.activeElement); if(e.shiftKey && i <= 0){ e.preventDefault(); f[f.length-1].focus(); } else if(!e.shiftKey && i === f.length-1){ e.preventDefault(); f[0].focus(); } } }

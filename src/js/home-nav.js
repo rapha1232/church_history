@@ -83,9 +83,8 @@ function panelHTML(sec){
   if(sec === "library"){
     var groups = (N.lib || []).map(function(g){ return [g[0], g[1].filter(art)]; }).filter(function(g){ return g[1].length; });
     return '<div class="hn-p-lead"><p class="hn-p-k">' + esc(t("Library")) + '</p><p class="hn-p-t">' + esc(t("Reference tools")) + '</p>' +
-      '<p class="hn-p-d">Timelines, people, maps, councils, texts and pictures.</p><ul class="hn-p-acts">' +
-      '<li><a href="#library">' + esc(t("The whole Library")) + '</a></li>' + (art("ref-notebook") ? '<li><a href="#ref-notebook">' + esc(title("ref-notebook")) + '</a></li>' : "") +
-      (art("ref-tools") ? '<li><a href="#ref-tools">' + esc(title("ref-tools")) + '</a></li>' : "") + '</ul></div>' +
+      '<p class="hn-p-d">The series, and tools for who, when, where and what the churches teach.</p><ul class="hn-p-acts">' +
+      '<li><a href="#series">' + esc(t("The Series")) + '</a></li><li><a href="#library">' + esc(t("The whole Library")) + '</a></li>' + (art("ref-tools") ? '<li><a href="#ref-tools">' + esc(title("ref-tools")) + '</a></li>' : "") + '</ul></div>' +
       '<div class="hn-p-cols hn-p-lib">' + groups.map(function(g){
         return '<section><h3>' + esc(t(g[0])) + '</h3><ul>' + g[1].map(function(id){ return '<li><a href="#' + id + '">' + esc(title(id)) + '</a></li>'; }).join("") + '</ul></section>'; }).join("") + '</div>';
   }

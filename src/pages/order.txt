@@ -3,6 +3,7 @@
 hubs/series.html
 hubs/library.html
 hubs/studies.html
+hubs/you.html
 hubs/prayers.html
 intro/home.html
 intro/method.html
