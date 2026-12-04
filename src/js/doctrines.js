@@ -39,7 +39,7 @@ function render(){
   });
 }
 function item(i){ var d = DATA.filter(function(x){ return x.id === cur; })[0]; return d ? d.items[+i] : null; }
-function openDoc(id){ var d = document.querySelector('details.doctext[data-doc-id="'+id+'"]'); if(!d) return; var art = d.closest("article"); if(art) location.hash = art.id; setTimeout(function(){ d.open = true; d.scrollIntoView({block: "start"}); }, 400); }
+function openDoc(id){ if(window.HCCPages) HCCPages.ready("ref-texts"); var d = document.querySelector('details.doctext[data-doc-id="'+id+'"]'); if(!d) return; var art = d.closest("article"); if(art) location.hash = art.id; setTimeout(function(){ d.open = true; d.scrollIntoView({block: "start"}); }, 400); }
 A.addEventListener("click", function(e){
   var t = e.target.closest("[data-dt]"); if(t){ cur = t.dataset.dt; history.replaceState(null, "", "#ref-doctrines~" + cur); render(); return; }
   var o = e.target.closest("[data-dto]"); if(o){ var it = item(o.dataset.dto); if(!it) return;

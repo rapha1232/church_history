@@ -335,6 +335,22 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Start-up size (P1-10): the heavy reference pages are lazy, so the app starts with far fewer elements; keep it so
+  {
+    const p = await page(browser, 'start-size', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1500);
+    const n = await p.evaluate(() => document.getElementsByTagName('*').length);
+    if (n > 15000) fail('start-size', n + ' elements at start (was about 12,300 after P1-10; 28,000 before)');
+    const lz = await p.evaluate(() => ['ref-texts', 'ref-people', 'ref-images'].map(id => HCCPages.lazy(id)));
+    if (lz.some(x => !x)) fail('start-size', 'heavy reference pages are not lazy: ' + lz.join());
+    await p.goto(URL + '#ref-texts'); await p.waitForTimeout(800);
+    const t = await p.evaluate(() => { const q = document.querySelector('#libq'); if (!q) return -1; q.value = 'nicene'; q.dispatchEvent(new Event('input')); return [...document.querySelectorAll('#textlib details.doctext')].filter(d => !d.hidden).length; });
+    if (!(t > 0)) fail('start-size', 'the texts library filter does not work on the lazy page (' + t + ')');
+    if (!failures.some(f => f.startsWith('start-size'))) console.log('  ok   start-size (' + n + ' elements)');
+    await p.close();
+  }
+
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {
     const p = await page(browser, 'looks', PHONE);

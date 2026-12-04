@@ -50,8 +50,10 @@ $("#rbig").addEventListener("click", function(){ scale = Math.min(1.6, +(scale+.
 document.addEventListener("keydown", function(e){ if(e.key==="Escape" && !reader.hidden){ e.stopPropagation(); closeDoc(); } }, true);
 
 /* ---------- Library filters ---------- */
-var lib = $("#textlib");
-if(lib){
+/* ref-texts is a lazy page (js/pages-lazy.js): set up once its contents exist */
+if(window.HCCPages) HCCPages.when("ref-texts", setupLib); else setupLib();
+function setupLib(){
+  var lib = $("#textlib"); if(!lib) return;
   var fam = "all", q = $("#libq");
   function filt(){
     var s = (q.value||"").toLowerCase().trim();

@@ -113,16 +113,15 @@ document.addEventListener("click", function(e){
 });
 
 /* ---------- Image atlas filters ---------- */
-var gal = $("#galchips");
-if(gal){
-  gal.addEventListener("click", function(e){
-    var b = e.target.closest(".chip"); if(!b) return;
-    $$(".chip", gal).forEach(function(x){ x.setAttribute("aria-pressed", x===b?"true":"false"); });
-    var v = b.dataset.v, n = 0;
-    $$("#masonry .tile").forEach(function(t){ var ok = v==="all" || t.dataset.cat===v; t.classList.toggle("gone", !ok); if(ok) n++; });
-    $("#galcount").textContent = n + " images";
-  });
-}
+/* delegated, so it works whether or not the (lazy) gallery page has been made HTML yet */
+document.addEventListener("click", function(e){
+  var b = e.target.closest("#galchips .chip"); if(!b) return;
+  var gal = $("#galchips");
+  $$(".chip", gal).forEach(function(x){ x.setAttribute("aria-pressed", x===b?"true":"false"); });
+  var v = b.dataset.v, n = 0;
+  $$("#masonry .tile").forEach(function(t){ var ok = v==="all" || t.dataset.cat===v; t.classList.toggle("gone", !ok); if(ok) n++; });
+  $("#galcount").textContent = n + " images";
+});
 
 /* ---------- Home mosaic: slow cross-fade through the collection ---------- */
 var mos = $(".mosaic");

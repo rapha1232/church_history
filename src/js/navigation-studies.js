@@ -261,7 +261,8 @@ function seed(){
   put("hcc.studies.seeded", true);
   function v(b, c, v1, v2, note){ return {id: uid(), type: "verse", b: b, c: c, v: v1, v2: v2 || v1, note: note || ""}; }
   function f(author, work, date, quote, note){ return {id: uid(), type: "father", author: author, work: work, date: date, quote: quote, note: note || ""}; }
-  var pa = $$("details.doctext").filter(function(d){ return /Pastor aeternus/i.test(d.dataset.title || ""); })[0];
+  /* Pastor aeternus (#text-pastor) is on ref-texts, a lazy page: look for it without making the whole page HTML */
+  var pa = document.getElementById("text-pastor") || (window.HCCPages && HCCPages.owner("text-pastor") ? {dataset: {docId: "pastor"}} : null);
   var s = {id: uid(), title: "The papacy", created: Date.now(), updated: Date.now(),
     overview: "An example to show how a study works. It gathers evidence commonly cited on each side of the question of Roman primacy, without a verdict. Edit, add or delete anything, or start your own study.",
     sides: [
@@ -291,7 +292,7 @@ function seed(){
 /* ====================================================================== Studies: Bible, documents, episodes */
 var BIB = function(){ return window.HCCBible || {}; };
 function vLabel(it){ var B = BIB(); var l = B.label ? B.label(it.b, it.c, it.v, it.v2) : (it.b + " " + it.c + ":" + it.v + (it.v2 && it.v2 !== it.v ? "–" + it.v2 : "")); return l; }
-function docs(){ return $$("details.doctext").map(function(d){ return {id: d.dataset.docId, title: d.dataset.title, date: d.dataset.date, fam: d.dataset.fam, el: d.id}; }); }
+function docs(){ if(window.HCCPages) HCCPages.ready("ref-texts"); return $$("details.doctext").map(function(d){ return {id: d.dataset.docId, title: d.dataset.title, date: d.dataset.date, fam: d.dataset.fam, el: d.id}; }); }
 function docBy(id){ return docs().filter(function(d){ return d.id === id; })[0] || null; }
 var TYPES = {verse: "Scripture", father: "Church Father", doc: "Document", ep: "Episode", note: "Note", link: "Link"};
 
