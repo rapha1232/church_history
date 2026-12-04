@@ -167,6 +167,8 @@ reference/ref-otd.html
 reference/ref-calendar.html
 reference/ref-office.html
 reference/ref-rule.html
+reference/ref-counter.html
+reference/ref-examen.html
 reference/ref-easter.html
 reference/ref-succession.html
 reference/ref-heresies.html

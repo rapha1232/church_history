@@ -145,6 +145,12 @@ details.doctext[hidden]{display:none}
 .rtoc[hidden]{display:none}
 .rtoc a{display:block;padding:5px 0;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--rule)}
 .rtoc a:hover{color:var(--lapis)}
+.rq-find{display:flex;flex-direction:column;gap:4px;margin:4px 0 8px;font:600 12.5px var(--font-ui);color:var(--ink)}
+.rq-find input{min-height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink);font:14px var(--font-ui)}
+.rtoc .rq-list a b{display:inline-block;min-width:2.4em;color:var(--rubric);font-variant-numeric:tabular-nums}
+.rtoc a.rq-h{font-weight:600;border-bottom-style:solid;padding-top:10px}
+.rtoc a[hidden],.rq-none[hidden]{display:none}
+.rq-none{margin:8px 0 0;color:var(--muted)}
 body.reading{overflow:hidden}
 
 /* Bottom tab bar (phones and the app) */

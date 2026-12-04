@@ -37,7 +37,7 @@ window.HCCUserEd = {
       var t = d.transaction("eds", "readwrite"); t.objectStore("eds").delete(id); t.oncomplete = ok; t.onerror = ok;
     }); }).then(function(){
       U = U.filter(function(e){ return e.id !== id; }); localStorage.setItem("hcc.useds", JSON.stringify(U));
-      try{ var st = JSON.parse(localStorage.getItem("hcc.bible") || "{}"); if(st.ed === id || st.cmp === id){ st.ed = st.ed === id ? "kjv" : st.ed; if(st.cmp === id) st.cmp = ""; localStorage.setItem("hcc.bible", JSON.stringify(st)); } }catch(e){}
+      try{ var st = JSON.parse(localStorage.getItem("hcc.bible") || "{}"); if(st.ed === id || st.cmp === id || st.cmp3 === id){ st.ed = st.ed === id ? "kjv" : st.ed; if(st.cmp === id) st.cmp = ""; if(st.cmp3 === id) st.cmp3 = ""; localStorage.setItem("hcc.bible", JSON.stringify(st)); } }catch(e){}
     });
   }
 };

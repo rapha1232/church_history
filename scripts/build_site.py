@@ -33,15 +33,20 @@ import json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SRC = os.path.join(ROOT, 'src')
 OUT = os.path.join(ROOT, 'site', 'index.html')
-# Only episodes and season pages are lazy: they are most of the weight, and no script sets them up at start.
-# Reference pages, hubs and the Bible stay plain HTML because their scripts build on them when the app starts.
+# Lazy: episodes and season pages, and the heavy reference pages whose scripts set them up when they are shown (the
+# router's renderLazy, onRoute hooks) or through HCCPages.when (roadmap P1-10). Other reference pages, hubs and the
+# Bible stay plain HTML because their scripts build on them when the app starts. Before adding a page here, check that
+# no script looks inside it at start; tests/lazy_pages.js compares every page with and without lazy pages.
 LAZY_PAGE = re.compile(r'^(?:vol-[ivx]+|[ivx]+-(?:\d+|other|terms)|vol-p[34]|p[34]-[a-z]+)$')
+LAZY_REF = {'ref-texts', 'ref-images', 'ref-people', 'ref-gallery', 'ref-register', 'ref-bib', 'ref-debates', 'bible-canon',
+            'ref-heresies', 'ref-glossary', 'ref-succession', 'ref-docs', 'ref-rites', 'ref-buildings', 'ref-report',
+            'ref-councils', 'ref-originals', 'ref-otd', 'ref-traditions'}
 LAZY = os.environ.get('HCC_EAGER') != '1'
 
 
 def lazy(html, pid):
     """An <article> with its contents as text, for js/pages-lazy.js"""
-    if not LAZY or not LAZY_PAGE.match(pid):
+    if not LAZY or not (LAZY_PAGE.match(pid) or pid in LAZY_REF):
         return html
     a = html.index('>') + 1
     b = html.rindex('</article>')

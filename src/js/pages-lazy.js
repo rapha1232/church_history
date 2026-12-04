@@ -29,7 +29,15 @@ function owner(id){
   for(var i = 0; i < arts.length; i++){ var s = src(arts[i]); if(s && s.textContent.indexOf(needle) >= 0) return arts[i]; }
   return null;
 }
-window.HCCPages = {ready: ready, all: all, owner: owner, lazy: function(a){ return !!src(typeof a === "string" ? document.getElementById(a) : a); }};
+/* run fn(article) once the page's contents exist: now if they do, or when the page is first made HTML. For scripts that
+   set up a page when the app starts (filters, saved choices): HCCPages.when("ref-texts", function(a){ ... }) */
+function when(id, fn){
+  var a = document.getElementById(id); if(!a) return;
+  if(!src(a)){ fn(a); return; }
+  var done = false;
+  document.addEventListener("hcc:page", function(e){ if(!done && e.detail === a){ done = true; fn(a); } });
+}
+window.HCCPages = {ready: ready, all: all, owner: owner, when: when, lazy: function(a){ return !!src(typeof a === "string" ? document.getElementById(a) : a); }};
 
 /* the page the app opens at, and printing (which shows only the open page) */
 var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){}

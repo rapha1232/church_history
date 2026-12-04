@@ -52,6 +52,7 @@ episodes, reference pages, study notes) is part of this repository under the sam
 |---|---|---|---|---|
 | `site/bible/lect.js` | Book of Common Prayer (1979) daily office lectionary | reubenlillie/daily-office (JSON) | MIT (data); the 1979 BCP is public domain | |
 | `site/bible/office.js` | Book of Common Prayer (1979): the collects (contemporary) and Daily Evening Prayer, Rite Two | bcponline.org transcription, built by `tools/office.py` | Public domain (the 1979 BCP) | |
+| `src/js/examen.js` (in `site/index.html`) | St Ignatius of Loyola, the General Examen (*Spiritual Exercises* §43) | Translated by Father Elder Mullan, S.J. (New York: P.J. Kenedy, 1914), as transcribed by the Christian Classics Ethereal Library | Public domain (published 1914) | Named in the app |
 | `site/bible/lect2.js` | Catholic Mass reading references; Orthodox (OCA) lectionary | cpbjr/catholic-readings-api; brianglass/orthocal | MIT (references only, no liturgical text) | |
 | `site/bible/maro.js` | Maronite celebrations and reading references | Liturgical calendars of the Eparchy of Saint Maron of Brooklyn and the Eparchy of Saint Maron of Canada | Facts and references only; no liturgical text is copied | Named in the app |
 

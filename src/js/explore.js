@@ -36,7 +36,8 @@ if(hx){
     }
     apply();
   });
-  apply();
+  /* the page may be lazy (js/pages-lazy.js): count once its contents exist */
+  if(window.HCCPages) HCCPages.when("ref-heresies", apply); else apply();
 }
 
 /* ---------- in-page tabs (succession, buildings, icons): jump without leaving the page ---------- */

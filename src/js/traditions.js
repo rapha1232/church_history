@@ -16,5 +16,6 @@ a.addEventListener("click", function(e){
   try{ localStorage.setItem("hcc.trf", JSON.stringify(off)); }catch(err){}
   apply();
 });
-apply();
+/* the page may be lazy (js/pages-lazy.js): apply the saved choice once its contents exist */
+if(window.HCCPages) HCCPages.when("ref-traditions", apply); else apply();
 })();

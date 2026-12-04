@@ -48,7 +48,8 @@ function open(btn){
       var txt = b.dataset.cc === "link" ? dlg.dataset.url : dlg.querySelectorAll(".cite-raw")[+b.dataset.cc].textContent;
       try{ navigator.clipboard.writeText(txt).then(function(){ toast(t("Citation copied")); }, function(){ prompt("Copy:", txt); }); }catch(x){ prompt("Copy:", txt); }
     });
-    dlg.addEventListener("close", function(){ if(last && last.focus) last.focus({preventScroll: true}); });
+    /* focus back where Cite was chosen: the button, or the "⋯" button of the menu it was in */
+    dlg.addEventListener("close", function(){ var m = last && last.closest(".ed21-more"), to = m ? m.querySelector(".ed21-morebtn") : last; if(to && to.focus) to.focus({preventScroll: true}); });
   }
   dlg.dataset.url = c.url;
   dlg.innerHTML = '<div class="cite-in"><div class="cite-top"><h2 id="citeH">'+esc(t("Cite this page"))+'</h2><button type="button" class="btn-sm cite-x" data-cx="1" aria-label="'+esc(t("Close"))+'">✕</button></div>' +

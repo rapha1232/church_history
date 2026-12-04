@@ -314,6 +314,110 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Catechisms by question (P2-05): Questions in the reader lists every question; a number finds one and Enter goes to it
+  {
+    const p = await page(browser, 'catechism', PHONE);
+    await p.goto(URL + '#ref-texts');
+    await p.waitForTimeout(1500);
+    await p.evaluate(() => document.querySelector('[data-doc="wsc"]').click());
+    await p.waitForTimeout(300);
+    const n = await p.evaluate(() => [document.querySelector('#rtocBtn').textContent, document.querySelectorAll('#rtoc .rq-list a[data-qn]').length]);
+    if (n[0] !== 'Questions' || n[1] < 100) fail('catechism', 'index: ' + n.join());
+    await p.click('#rtocBtn'); await p.fill('#rqQ', '40'); await p.press('#rqQ', 'Enter'); await p.waitForTimeout(400);
+    const d = await p.evaluate(() => document.querySelector('#rq-40').getBoundingClientRect().top - document.querySelector('#rbody').getBoundingClientRect().top);
+    if (Math.abs(d - 12) > 4) fail('catechism', 'question 40 is ' + d + 'px from the top of the text');
+    await p.click('#rclose');
+    await p.evaluate(() => document.querySelector('[data-doc="luthersmall"]').click());
+    await p.waitForTimeout(300);
+    const l = await p.evaluate(() => document.querySelectorAll('#rtoc .rq-list a[data-qn]').length);
+    if (l < 20) fail('catechism', 'Luther: ' + l + ' entries');
+    if (!failures.some(f => f.startsWith('catechism'))) console.log('  ok   catechism');
+    await p.close();
+  }
+
+  // Parallel view (P2-02): a third edition beside the two on a wide screen; a phone keeps two columns
+  {
+    const p = await page(browser, 'parallel3', {width: 1100, height: 800});
+    await p.goto(URL + '#bible~kjv~JOH~1');
+    await p.waitForTimeout(1500);
+    await p.selectOption('#bibCmp', 'dra'); await p.waitForTimeout(1200);
+    await p.selectOption('#bibCmp3', 'web'); await p.waitForTimeout(1500);
+    const w = await p.evaluate(() => [document.querySelectorAll('.bib-par.three .bib-ph b').length, document.querySelectorAll('.bib-row')[0].children.length]);
+    if (w[0] !== 3 || w[1] !== 3) fail('parallel3', 'wide: ' + w.join());
+    await p.setViewportSize({width: 390, height: 844}); await p.reload(); await p.waitForTimeout(1800);
+    const n = await p.evaluate(() => [document.querySelectorAll('.bib-ph b').length, !!document.querySelector('#bibCmp3') && getComputedStyle(document.querySelector('#bibCmp3').closest('label')).display]);
+    if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join());
+    if (!failures.some(f => f.startsWith('parallel3'))) console.log('  ok   parallel3');
+    await p.close();
+  }
+
+  // Prayer beads and the examen (P2-06): the Rosary has 74 steps and shows the bead within a decade; the prayer rope
+  // counts taps and stops at its number; nothing but the choices is stored; the examen loads Scripture and stores nothing.
+  {
+    const p = await page(browser, 'beads', PHONE);
+    await p.goto(URL + '#ref-counter');
+    await p.waitForTimeout(1200);
+    await p.click('#beadMount [data-bdset="joyful"]');
+    await p.click('#beadMount [data-bd="rosary"]');
+    for (let i = 0; i < 11; i++) await p.keyboard.press('ArrowRight');
+    const r = await p.evaluate(() => [document.querySelector('.bd-pray .eyebrow').textContent, document.querySelector('.bd-pray h2').textContent, document.querySelectorAll('.bd-pray .bd-b.done').length]);
+    if (!/Joyful.*12 of 74/.test(r[0]) || r[1] !== 'Hail Mary' || r[2] !== 2) fail('beads', 'rosary: ' + r.join(' | '));
+    await p.keyboard.press('Escape');
+    await p.click('#beadMount [data-bdn="50"]');
+    await p.click('#beadMount [data-bd="rope"]');
+    for (let i = 0; i < 3; i++) await p.click('.bd-pray .bd-tap');
+    const c = await p.evaluate(() => document.querySelector('.bd-pray .bd-count').textContent);
+    if (c.replace(/\s/g, '') !== '3/50') fail('beads', 'rope count: ' + c);
+    await p.keyboard.press('Escape');
+    const keys = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('hcc.beads'))).sort().join());
+    if (keys !== 'n,rp,set,vib') fail('beads', 'stored: ' + keys);
+    await p.goto(URL + '#ref-examen'); await p.waitForTimeout(800);
+    const ig = await p.evaluate(() => document.querySelectorAll('#exMount .ex-pts li').length);
+    if (ig !== 5) fail('beads', 'examen: ' + ig + ' points');
+    await p.click('#exMount [data-exf="beatitudes"]'); await p.waitForTimeout(1500);
+    const bt = await p.evaluate(() => [document.querySelector('#exMount .ex-text').textContent, document.querySelectorAll('#exMount textarea, #exMount input').length]);
+    if (!/Blessed/.test(bt[0]) || bt[1]) fail('beads', 'beatitudes: ' + bt[0].slice(0, 60) + ' | inputs ' + bt[1]);
+    if (!failures.some(f => f.startsWith('beads'))) console.log('  ok   beads');
+    await p.close();
+  }
+
+  // Page actions (UX-07): one secondary button and a "⋯" menu above a reference page; the menu opens, holds Print and
+  // Cite, and Escape closes it and gives focus back to its button. On an episode, Bookmark is in the menu.
+  {
+    const p = await page(browser, 'more-menu', PHONE);
+    await p.goto(URL + '#ref-councils');
+    await p.waitForTimeout(1500);
+    const vis = await p.evaluate(() => [...document.querySelectorAll('#ref-councils .ed21-ptools > button, #ref-councils .ed21-ptools > .ed21-more > button')].filter(b => b.offsetParent).length);
+    if (vis !== 2) fail('more-menu', vis + ' buttons above the content, expected Bookmark and ⋯');
+    await p.click('#ref-councils .ed21-morebtn');
+    const items = await p.evaluate(() => [...document.querySelectorAll('#ref-councils .ed21-moremenu:not([hidden]) .ed21-mi')].map(b => b.textContent.trim()));
+    if (items.join('|') !== 'Print or save as PDF|Cite') fail('more-menu', 'menu items: ' + items.join('|'));
+    await p.keyboard.press('Escape');
+    const st = await p.evaluate(() => [document.activeElement.classList.contains('ed21-morebtn'), document.querySelector('#ref-councils .ed21-moremenu').hidden]);
+    if (!st[0] || !st[1]) fail('more-menu', 'Escape: focus on ⋯ ' + st[0] + ', closed ' + st[1]);
+    await p.goto(URL + '#iv-6'); await p.waitForTimeout(1500);
+    const ep = await p.evaluate(() => [!!document.querySelector('#iv-6 .ed21-moremenu .ed21-mark'), [...document.querySelectorAll('#iv-6 .co-act > a, #iv-6 .co-act > button, #iv-6 .co-act > .docstrip > *')].filter(b => b.offsetParent).length]);
+    if (!ep[0]) fail('more-menu', 'Bookmark is not in the episode menu');
+    if (!failures.some(f => f.startsWith('more-menu'))) console.log('  ok   more-menu');
+    await p.close();
+  }
+
+  // Start-up size (P1-10): the heavy reference pages are lazy, so the app starts with far fewer elements; keep it so
+  {
+    const p = await page(browser, 'start-size', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1500);
+    const n = await p.evaluate(() => document.getElementsByTagName('*').length);
+    if (n > 15000) fail('start-size', n + ' elements at start (was about 12,300 after P1-10; 28,000 before)');
+    const lz = await p.evaluate(() => ['ref-texts', 'ref-people', 'ref-images'].map(id => HCCPages.lazy(id)));
+    if (lz.some(x => !x)) fail('start-size', 'heavy reference pages are not lazy: ' + lz.join());
+    await p.goto(URL + '#ref-texts'); await p.waitForTimeout(800);
+    const t = await p.evaluate(() => { const q = document.querySelector('#libq'); if (!q) return -1; q.value = 'nicene'; q.dispatchEvent(new Event('input')); return [...document.querySelectorAll('#textlib details.doctext')].filter(d => !d.hidden).length; });
+    if (!(t > 0)) fail('start-size', 'the texts library filter does not work on the lazy page (' + t + ')');
+    if (!failures.some(f => f.startsWith('start-size'))) console.log('  ok   start-size (' + n + ' elements)');
+    await p.close();
+  }
+
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {
     const p = await page(browser, 'looks', PHONE);

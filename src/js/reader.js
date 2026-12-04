@@ -28,13 +28,48 @@ function openDoc(id){
   var ir = src.dataset.imgRef, IM = window.__IMG__ || {};
   if(ir && IM[ir]){ var bn = document.createElement("button"); bn.type="button"; bn.className="rbanner ph-wrap"; bn.dataset.img = ir; bn.style.background = IM[ir].c; bn.setAttribute("aria-label","Enlarge: "+IM[ir].t);
     bn.innerHTML = '<img class="ok" src="'+IM[ir].src+'" alt="">'; rbody.insertBefore(bn, rbody.firstChild); }
-  var hs = $$("h4.dh", body);
-  rtoc.innerHTML = hs.map(function(h){ return '<a href="#" data-to="'+h.id+'">'+h.textContent.replace(/</g,"&lt;")+'</a>'; }).join("");
-  rtoc.hidden = true; $("#rtocBtn").hidden = hs.length < 3; $("#rtocBtn").setAttribute("aria-expanded","false");
+  var hs = $$("h4.dh", body), qs = questions(body);
+  if(qs.length >= 8){
+    /* a catechism (roadmap P2-05): every question in Contents, under its heading, with a box to find one by number or words */
+    qs.forEach(function(q){ q.el.id = "rq-" + q.n; q.el.classList.add("rq"); });
+    var ix = {}; qs.forEach(function(q){ ix[q.el.id] = q; });
+    rtoc.innerHTML = '<label class="rq-find"><span>Find a question</span><input type="search" id="rqQ" autocomplete="off" placeholder="A number or words"></label><div class="rq-list">' +
+      $$("h4.dh, p.rq", body).map(function(el){ var q = ix[el.id];
+        return q ? '<a href="#" data-to="'+el.id+'" data-qn="'+q.n+'"><b>'+q.n+'</b> '+esc(q.t)+'</a>' : '<a href="#" class="rq-h" data-to="'+el.id+'">'+esc(el.textContent)+'</a>'; }).join("") +
+      '</div><p class="rq-none" hidden>No question matches.</p>';
+  } else rtoc.innerHTML = hs.map(function(h){ return '<a href="#" data-to="'+h.id+'">'+h.textContent.replace(/</g,"&lt;")+'</a>'; }).join("");
+  rtoc.hidden = true; $("#rtocBtn").hidden = hs.length < 3 && qs.length < 8; $("#rtocBtn").textContent = qs.length >= 8 ? "Questions" : "Contents"; $("#rtocBtn").setAttribute("aria-expanded","false");
   reader.hidden = false; document.body.classList.add("reading");
   rbody.scrollTop = 0; $("#rclose").focus();
   st.set("hcc-lastdoc", id);
 }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+/* the questions of a catechism: paragraphs marked as questions ("Q. 12 …"), or, in Luther's Small Catechism, the
+   commandment, article or petition that each "What does this mean?" explains */
+function questions(body){
+  var dq = $$("p.dq", body);
+  if(dq.length) return dq.map(function(p, i){ var m = p.textContent.match(/^\s*Q\.\s*(\d+)\s*/); return {el: p, n: m ? +m[1] : i + 1, t: p.textContent.replace(/^\s*Q\.\s*\d+\s*/, "").trim()}; })
+    .filter(function(q, i, a){ return !a.some(function(x, j){ return j < i && x.n === q.n; }); });
+  var seen = [], out = [];
+  $$("p", body).forEach(function(p){
+    if(!/^What does this mean\?/.test(p.textContent.trim())) return;
+    var a = p.previousElementSibling;
+    while(a && a.tagName === "P" && a.previousElementSibling && /^[a-z]/.test(a.textContent.trim())) a = a.previousElementSibling;   /* a line broken across two paragraphs */
+    if(!a || a.tagName !== "P" || seen.indexOf(a) >= 0) return;
+    seen.push(a); var t = a.textContent.trim(); out.push({el: a, n: out.length + 1, t: t.length > 110 ? t.slice(0, 107).replace(/\s+\S*$/, "") + "…" : t});
+  });
+  return out;
+}
+rtoc.addEventListener("input", function(e){
+  if(e.target.id !== "rqQ") return;
+  var v = e.target.value.trim().toLowerCase(), num = /^\d+$/.test(v), n = 0;
+  $$(".rq-list a", rtoc).forEach(function(a){
+    var ok = !v || (num ? a.dataset.qn === v : !a.classList.contains("rq-h") && a.textContent.toLowerCase().indexOf(v) >= 0);
+    a.hidden = !ok; if(ok) n++;
+  });
+  $(".rq-none", rtoc).hidden = n > 0;
+});
+rtoc.addEventListener("keydown", function(e){ if(e.target.id === "rqQ" && e.key === "Enter"){ var a = $$(".rq-list a", rtoc).filter(function(x){ return !x.hidden; })[0]; if(a){ e.preventDefault(); a.click(); } } });
 function closeDoc(){ if(reader.hidden) return; reader.hidden = true; if($("#lb").hidden) document.body.classList.remove("reading"); if(lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true}); }
 document.addEventListener("click", function(e){
   var b = e.target.closest("[data-doc]");
@@ -42,7 +77,7 @@ document.addEventListener("click", function(e){
   if(e.target.closest("#rclose") || e.target.classList.contains("rscrim")){ closeDoc(); return; }
   var c = e.target.closest("[data-close]"); if(c && reader.contains(c)){ closeDoc(); return; }
   var t = e.target.closest("[data-to]");
-  if(t){ e.preventDefault(); var h=document.getElementById(t.dataset.to); if(h){ rbody.scrollTop = h.offsetTop - 12; } rtoc.hidden = true; $("#rtocBtn").setAttribute("aria-expanded","false"); }
+  if(t){ e.preventDefault(); var h=document.getElementById(t.dataset.to); if(h){ rbody.scrollTop += h.getBoundingClientRect().top - rbody.getBoundingClientRect().top - 12; }   /* measured from #rbody: offsetTop counted from the panel and overshot by the header */ rtoc.hidden = true; $("#rtocBtn").setAttribute("aria-expanded","false"); }
 });
 $("#rtocBtn").addEventListener("click", function(){ rtoc.hidden = !rtoc.hidden; this.setAttribute("aria-expanded", rtoc.hidden?"false":"true"); });
 $("#rsmall").addEventListener("click", function(){ scale = Math.max(.8, +(scale-.1).toFixed(2)); applyScale(); st.set("hcc-rscale",scale); });
@@ -50,8 +85,10 @@ $("#rbig").addEventListener("click", function(){ scale = Math.min(1.6, +(scale+.
 document.addEventListener("keydown", function(e){ if(e.key==="Escape" && !reader.hidden){ e.stopPropagation(); closeDoc(); } }, true);
 
 /* ---------- Library filters ---------- */
-var lib = $("#textlib");
-if(lib){
+/* ref-texts is a lazy page (js/pages-lazy.js): set up once its contents exist */
+if(window.HCCPages) HCCPages.when("ref-texts", setupLib); else setupLib();
+function setupLib(){
+  var lib = $("#textlib"); if(!lib) return;
   var fam = "all", q = $("#libq");
   function filt(){
     var s = (q.value||"").toLowerCase().trim();
