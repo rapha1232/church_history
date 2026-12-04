@@ -251,6 +251,21 @@ async function finish(browser) {
     await p.close();
   }
 
+  // The church year on Today follows the reader's tradition (P1-06)
+  {
+    const p = await page(browser, 'church-year', PHONE);
+    await p.goto(URL + '#home');
+    await p.waitForTimeout(1600);
+    const a = await p.evaluate(() => { const c = document.querySelector('#home .cy-card'); return c ? [c.querySelector('h3').textContent, HCCChurchYear.on(new Date(), '').season] : null; });
+    if (!a || a[0] !== a[1]) fail('church-year', 'card ' + JSON.stringify(a));
+    await p.evaluate(() => { HCCTradition.set('coptic'); });
+    await p.waitForTimeout(300);
+    const b = await p.evaluate(() => [document.querySelector('#home .cy-card .shelf-h').textContent, document.querySelector('#home .cy-card h3').textContent, HCCChurchYear.on(new Date(), 'coptic').season]);
+    if (!/Coptic/.test(b[0]) || b[1] !== b[2]) fail('church-year', 'after choosing Coptic: ' + b.join(' | '));
+    if (!failures.some(f => f.startsWith('church-year'))) console.log('  ok   church-year');
+    await p.close();
+  }
+
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {
     const p = await page(browser, 'looks', PHONE);

@@ -40,3 +40,16 @@
 .yr-prog{display:flex;align-items:center;gap:10px;margin:12px 0 0;color:var(--muted);font:.85rem var(--font-ui)}
 .yr-prog .plan-p{flex:1;max-width:240px}
 .yr-v small{display:block;margin-top:2px}
+
+/* The church year (js/church-year.js): season and fast in the reader's tradition, before the day's feast */
+#home .shelves>.cy-card{order:2!important}
+@media (min-width:1000px){ #home .shelves>.cy-card{grid-column:1/span 7!important} }
+.cy-card{margin:0 0 14px;padding:20px 22px 16px;background:var(--panel);border:1px solid var(--rule);border-radius:var(--r-md)}
+.cy-card h3{margin:4px 0 2px}
+.cy-fast{margin:4px 0 0;color:var(--accent);font:600 .95rem var(--font-ui)}
+.cy-ex{margin:10px 0 0}
+.cy-ex summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 .9rem var(--font-ui);color:var(--ink)}
+.cy-ex p{margin:6px 0;max-width:62ch}
+.cy-set{margin:10px 0 0;color:var(--muted);font:.9rem var(--font-ui)}
+.cy-ex summary::before{content:"▸";margin-right:8px;color:var(--muted)}
+.cy-ex[open] summary::before{content:"▾"}

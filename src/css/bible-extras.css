@@ -77,3 +77,4 @@ blockquote[lang="ar"]{font-size:1.15rem;line-height:1.9}
 .tts-bar select{min-height:44px;max-width:11em;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:.85rem var(--font-ui);padding:0 6px}
 .bv.tts-on{background:color-mix(in srgb,var(--accent) 16%,transparent);border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 16%,transparent)}
 .bib-listen[aria-pressed="true"]{color:var(--accent)}
+.tts-bar[hidden]{display:none}
