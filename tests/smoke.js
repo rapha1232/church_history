@@ -266,6 +266,54 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Evening Prayer: the office for a set date, with the day's collect, its psalms and readings in the reader's Bible,
+  // and the date controls moving to the next day
+  {
+    const p = await page(browser, 'office', PHONE);
+    await p.goto(URL + '#ref-office~2027-03-25');
+    await p.waitForTimeout(3000);
+    const a = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { parts: m.querySelectorAll('.of-part').length, day: (m.querySelector('.of-day') || {}).textContent, collect: [...m.querySelectorAll('.of-part h4')].map(h => h.textContent).find(t => /Collect of the Day/.test(t)), texts: [...m.querySelectorAll('.of-text')].map(x => x.textContent.trim().length), moved: (m.querySelector('.of-note') || {}).textContent }; });
+    if (a.parts < 8 || a.day !== 'Maundy Thursday' || !/Maundy Thursday/.test(a.collect || '')) fail('office', 'office for 25 March 2027: ' + JSON.stringify(a));
+    if (!a.texts.length || a.texts.some(n => n < 60)) fail('office', 'psalms and readings not all shown: ' + a.texts.join(','));
+    if (!/Annunciation/.test(a.moved || '')) fail('office', 'the Annunciation is not noted as moved');
+    await p.click('#offMount [data-ofd="1"]');
+    await p.waitForTimeout(800);
+    const b = await p.evaluate(() => [document.querySelector('#ofDate').value, (document.querySelector('#offMount .of-day') || {}).textContent]);
+    if (b[0] !== '2027-03-26' || b[1] !== 'Good Friday') fail('office', 'next day: ' + b.join(' | '));
+    const link = await p.evaluate(() => !!document.querySelector('#prayers a[href="#ref-office"]'));
+    if (!link) fail('office', 'no link from the Pray tab');
+    if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
+    await p.close();
+  }
+
+  // My rule of prayer: build five items, reorder them, pray through them, and find a prayer's "Add to my rule" button
+  {
+    const p = await page(browser, 'rule', PHONE);
+    await p.goto(URL + '#ref-rule');
+    await p.waitForTimeout(1200);
+    await p.click('#ruleMount [data-rladd="office"]');
+    await p.click('#ruleMount [data-rladd="silence~2"]');
+    await p.fill('#rlQ', 'peace'); await p.waitForTimeout(400); await p.click('#rlFound [data-rlp]');
+    await p.click('#ruleMount [data-rladd="psalm"]');
+    await p.fill('#rlQ', 'night'); await p.waitForTimeout(400); await p.click('#rlFound [data-rlp]');
+    await p.click('#ruleMount [data-rlmv="1~-1"]');
+    const k = await p.evaluate(() => HCCRule.items.map(i => i.k));
+    if (k.join() !== 'silence,office,p,psalm,p') fail('rule', 'items after reordering: ' + k.join());
+    const saved = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.prayers.rule')).items.length);
+    if (saved !== 5) fail('rule', 'saved ' + saved + ' items');
+    await p.click('#ruleMount [data-rl="pray"]');
+    for (let i = 0; i < 2; i++) await p.click('.rl-pray [data-rlg="1"]');
+    await p.waitForTimeout(500);
+    const pr = await p.evaluate(() => [document.querySelector('.rl-pray .eyebrow').textContent, document.querySelector('.rl-pray .pr-stext').textContent.trim().length]);
+    if (!/3 of 5/.test(pr[0]) || pr[1] < 40) fail('rule', 'praying: ' + pr.join(' | '));
+    await p.keyboard.press('Escape');
+    await p.goto(URL + '#prayers'); await p.waitForTimeout(1000);
+    const btn = await p.evaluate(() => !!document.querySelector('#prayers [data-pra="rule"]'));
+    if (!btn) fail('rule', 'no "Add to my rule" on prayers');
+    if (!failures.some(f => f.startsWith('rule'))) console.log('  ok   rule');
+    await p.close();
+  }
+
   // Looks: Codex is the default; Lumen and Stillness change the tokens, survive a reload, and leave the theme alone
   {
     const p = await page(browser, 'looks', PHONE);
