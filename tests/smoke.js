@@ -314,6 +314,27 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Catechisms by question (P2-05): Questions in the reader lists every question; a number finds one and Enter goes to it
+  {
+    const p = await page(browser, 'catechism', PHONE);
+    await p.goto(URL + '#ref-texts');
+    await p.waitForTimeout(1500);
+    await p.evaluate(() => document.querySelector('[data-doc="wsc"]').click());
+    await p.waitForTimeout(300);
+    const n = await p.evaluate(() => [document.querySelector('#rtocBtn').textContent, document.querySelectorAll('#rtoc .rq-list a[data-qn]').length]);
+    if (n[0] !== 'Questions' || n[1] < 100) fail('catechism', 'index: ' + n.join());
+    await p.click('#rtocBtn'); await p.fill('#rqQ', '40'); await p.press('#rqQ', 'Enter'); await p.waitForTimeout(400);
+    const d = await p.evaluate(() => document.querySelector('#rq-40').getBoundingClientRect().top - document.querySelector('#rbody').getBoundingClientRect().top);
+    if (Math.abs(d - 12) > 4) fail('catechism', 'question 40 is ' + d + 'px from the top of the text');
+    await p.click('#rclose');
+    await p.evaluate(() => document.querySelector('[data-doc="luthersmall"]').click());
+    await p.waitForTimeout(300);
+    const l = await p.evaluate(() => document.querySelectorAll('#rtoc .rq-list a[data-qn]').length);
+    if (l < 20) fail('catechism', 'Luther: ' + l + ' entries');
+    if (!failures.some(f => f.startsWith('catechism'))) console.log('  ok   catechism');
+    await p.close();
+  }
+
   // Parallel view (P2-02): a third edition beside the two on a wide screen; a phone keeps two columns
   {
     const p = await page(browser, 'parallel3', {width: 1100, height: 800});
