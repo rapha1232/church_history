@@ -153,3 +153,8 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .th-p{font:.98rem/1.65 var(--font-display);color:var(--ink);margin:0 0 8px}
 .th-p mark{background:color-mix(in srgb,var(--rubric) 20%,transparent);color:inherit;border-radius:2px;padding:0 1px}
 .th-sum span{font:600 12px var(--font-ui);color:var(--muted)}
+/* pilgrim mode on #ref-places (js/places.js) */
+.pl-near{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0}
+.pl-near select{min-height:40px;max-width:100%;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:var(--elev);color:var(--ink);font:14px var(--font-ui)}
+.pl-privacy{font:13px/1.5 var(--font-ui);color:var(--muted);margin:8px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#plNearH:focus{outline:none}

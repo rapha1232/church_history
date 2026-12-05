@@ -351,6 +351,26 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Pilgrim mode (P4-03): the places nearest the reader (an opt-in position, never stored) or a chosen place
+  {
+    const ctx = await browser.newContext({viewport: PHONE, geolocation: {latitude: 31.78, longitude: 35.23}, permissions: ['geolocation']});
+    const p = await ctx.newPage();
+    p.on('pageerror', e => fail('pilgrim', e.message));
+    await p.goto(URL + '#ref-places'); await p.waitForTimeout(1200);
+    await p.click('[data-plnear]'); await p.waitForTimeout(800);
+    const r = await p.evaluate(() => [document.querySelector('#plNearH') && document.querySelector('#plNearH').textContent, document.querySelector('.pl-nearest li b') && document.querySelector('.pl-nearest li b').textContent,
+      Object.keys(localStorage).filter(k => /31\.78|35\.23/.test(localStorage.getItem(k) || '')).length]);
+    if (r[0] !== 'Nearest to you' || r[1] !== 'Jerusalem') fail('pilgrim', 'near me: ' + r.join());
+    if (r[2]) fail('pilgrim', 'the position was stored');
+    await p.selectOption('#plFrom', 'nicaea'); await p.waitForTimeout(300);
+    const n = await p.evaluate(() => document.querySelector('.pl-nearest li b').textContent);
+    if (n !== 'Chalcedon') fail('pilgrim', 'nearest to Nicaea: ' + n);
+    await p.goto(URL + '#ref-places~alexandria'); await p.waitForTimeout(800);
+    if (!(await p.$('a[href="#ref-threads~pl-alexandria"]'))) fail('pilgrim', 'no thread link on a place');
+    if (!failures.some(f => f.startsWith('pilgrim'))) console.log('  ok   pilgrim');
+    await ctx.close();
+  }
+
   // Threads (P3-02): a person or a place followed through the episodes, in series order, with the paragraphs that name
   // them and no citation apparatus
   {
