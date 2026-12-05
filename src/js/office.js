@@ -1,5 +1,5 @@
-/* Evening Prayer (roadmap P1-05): the Daily Evening Prayer of the Book of Common Prayer (1979, Rite Two) for any date,
-   at #ref-office in the Pray tab. The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
+/* The Daily Office (roadmap P1-05): Morning Prayer, Evening Prayer (both Rite Two) and Compline from the Book of Common
+   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
    from the 1979 book, which is in the public domain); the psalms and readings come from the Daily Office Lectionary in
    site/bible/lect.js and are shown in the reader's own Bible edition.
    Which collect: the collect of the Sunday (or Proper) is said on the weekdays that follow it; holy days, Ash
@@ -100,7 +100,62 @@ function weekdayCollect(d){ return WEEKDAY[day0(d).getDay()]; }
 function inLent(d){ var w = where(d); return w.d >= w.ash && w.d < w.E; }
 function eastertide(d){ var w = where(d); return w.d >= w.E && w.d <= w.pent; }
 
-var API = {where: where, lookup: lookup, collectFor: collectFor, weekdayCollect: weekdayCollect, inLent: inLent, eastertide: eastertide, easter: easter};
+/* ---- Morning Prayer ----
+   The table of suggested canticles at Morning Prayer (BCP p. 144), with the Rite Two numbers (8-21) where the table
+   offers a Rite One canticle "or" a Rite Two one: [after the Old Testament reading, after the New Testament reading].
+   On feasts of our Lord and other major feasts: 16 and 21. */
+function mpCanticles(d, feast){
+  if(feast) return [16, 21];
+  var w = where(d), dow = w.d.getDay(), adv = /Advent$/.test(w.week || ""), lent = inLent(d);
+  var T = [[16, 21], [9, 19], [13, 18], [11, 16], [8, 20], [10, 18], [12, 19]][dow].slice();
+  if(dow === 0){ if(adv) T = [11, 16]; else if(lent) T = [14, 16]; else if(eastertide(d)) T[0] = 8; }
+  if((dow === 3 || dow === 5) && lent) T[0] = 14;
+  if(dow === 4 && (adv || lent)) T[1] = 19;
+  return T;
+}
+/* what kind of holy day the collect of the day belongs to: feasts of the Incarnation, of our Lord shown forth
+   (the Transfiguration, Holy Cross), or a saint's day; "" otherwise */
+var INCARN = {"Jan 1": 1, "Feb 2": 1, "Mar 25": 1}, SHOWN = {"Aug 6": 1, "Sep 14": 1};
+function holyKind(d, C){ var w = where(d), cf = collectFor(d, C); if(!cf.holy) return ""; return INCARN[w.key] ? "incarnation" : SHOWN[w.key] ? "shown" : "saint"; }
+/* which group of opening sentences (BCP pp. 75-78) */
+function mpSeason(d, kind){
+  var w = where(d), wk = w.week || "";
+  if(kind === "saint") return "All Saints and other Major Saints’ Days";
+  if(wk === "__trinity") return "Trinity Sunday";
+  if(/Advent$/.test(wk)) return "Advent";
+  if(wk === "Christmas Day and Following") return "Christmas";
+  if(wk === "The Epiphany and Following" || /Epiphany$/.test(wk)) return "Epiphany";
+  if(wk === "Holy Week") return "Holy Week";
+  if(inLent(d)) return "Lent";
+  if(eastertide(d)) return "Easter Season";
+  return "At any Time";
+}
+/* which antiphon for the invitatory psalm (BCP pp. 80-81), as its place in the book's list: 0 Advent, 1 the Twelve Days
+   of Christmas, 2 Epiphany to the Baptism of Christ (and the Transfiguration and Holy Cross), 3 Lent, 4 Easter Day to
+   the Ascension, 5 Ascension to Pentecost, 6 Pentecost, 7 Trinity Sunday, 8-10 other days (the book gives three; they
+   take turns here), 11 feasts of the Incarnation, 12 saints' days */
+function mpAntiphon(d, kind){
+  var w = where(d), x = w.d, wk = w.week || "", m = x.getMonth(), n = x.getDate(), dn = Math.floor(Date.UTC(x.getFullYear(), m, n) / 864e5);
+  if(kind === "shown") return 2;
+  if(kind === "incarnation") return 11;
+  if(kind === "saint") return 12;
+  if((m === 11 && n >= 25) || (m === 0 && n <= 5)) return 1;
+  if(/Advent$/.test(wk)) return 0;
+  if(m === 0 && n >= 6 && x <= w.ep1) return 2;
+  if(inLent(d)) return 3;
+  if(+x === +w.pent) return 6;
+  if(wk === "__trinity") return 7;
+  if(x >= w.E && x < addD(w.E, 39)) return 4;
+  if(x >= addD(w.E, 39) && x < w.pent) return 5;
+  return 8 + dn % 3;
+}
+/* the collects after the collect of the day: Sundays, Fridays and Saturdays have their own; on other days the book
+   leaves the choice, and here the other four take turns through the week */
+var MPWEEK = ["Sundays", "the Renewal of Life", "Peace", "Grace", "Guidance", "Fridays", "Saturdays"];
+function mpWeekdayCollect(d){ return MPWEEK[day0(d).getDay()]; }
+
+var API = {where: where, lookup: lookup, collectFor: collectFor, weekdayCollect: weekdayCollect, inLent: inLent, eastertide: eastertide, easter: easter,
+  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect};
 if(typeof module === "object" && module.exports){ module.exports = API; return; }
 root.HCCOffice = API;
 
@@ -110,7 +165,10 @@ var mount = art.querySelector("#offMount"); if(!mount) return;
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 function tr(s){ return root.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
 function ymd(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
-var OFF = null, LECT = null, cur = null;
+var OFF = null, LECT = null, cur = null, kind = null;
+/* the office for the time of day, unless the reader chose one */
+function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }
+var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"]];
 root.__OFFICE = function(d){ OFF = d; };
 function load(file, ready, cb){ if(ready()) return cb(true); var s = doc.createElement("script"); s.src = file; s.async = true; s.onload = function(){ cb(ready()); }; s.onerror = function(){ s.remove(); cb(false); }; doc.head.appendChild(s); }
 
@@ -158,20 +216,99 @@ function fill(){
   });
 }
 
+/* the date controls and the day's place in the year, shared by Morning and Evening Prayer */
+function head(d, o, title, cf){
+  var h = '<div class="lc-nav of-nav"><button type="button" class="btn-sm" data-ofd="-1" aria-label="' + esc(tr("Previous day")) + '">←</button><label class="vh" for="ofDate">' + esc(tr("Date")) + '</label><input type="date" id="ofDate" value="' + ymd(d) + '"><button type="button" class="btn-sm" data-ofd="1" aria-label="' + esc(tr("Next day")) + '">→</button>' + (cur ? '<button type="button" class="btn-sm" data-ofd="0">' + esc(tr("Today")) + '</button>' : "") + '</div>';
+  if(o) h += '<div class="lc-meta of-meta"><span>' + esc(d.toLocaleDateString(undefined, {weekday: "long", day: "numeric", month: "long", year: "numeric"})) + '</span><span>' + esc(o.yr) + '</span><span>' + esc(o.week || "") + '</span></div>' + (title ? '<p class="of-day">' + esc(title) + '</p>' : "");
+  if(cf && cf.moved) h += '<p class="of-note">' + esc(tr("The Prayer Book moves this year’s holy day out of this week:")) + ' ' + esc(short(cf.moved)) + '.</p>';
+  if(cf && cf.also) h += '<p class="of-note">' + esc(tr("Today is also")) + ' ' + esc(short(cf.also)) + esc(tr("; the Sunday comes first.")) + '</p>';
+  return h;
+}
+function sentence(s){ return '<blockquote class="of-s">' + (/\n/.test(s[0]) ? lines(s[0]) : '<p>' + esc(s[0]) + '</p>') + (s[1] ? '<cite>' + esc(s[1]) + '</cite>' : "") + '</blockquote>'; }
+function canticle(n, gl){
+  var c = OFF.mp.canticles[n]; if(!c) return "";
+  var body = c.text.split("\n").map(function(l){ return /^## /.test(l) ? "\u0000" + l.slice(3) : l; }).join("\n");
+  var parts = body.split(/\n?\u0000/).map(function(p, i){ if(!i) return p ? lines(p) : ""; var nl = p.indexOf("\n"); return '<h5 class="of-sub">' + esc(p.slice(0, nl)) + '</h5>' + lines(p.slice(nl + 1)); }).join("");
+  return '<h4>' + esc(tr(c.name)) + ' <small>' + esc(c.latin) + (c.cite ? ' · ' + esc(c.cite) : "") + ' · ' + esc(tr("Canticle")) + ' ' + n + '</small></h4>' + (c.note ? rub(c.note) : "") + parts + (c.gloria ? '<p class="of-gl">' + esc(gl) + '</p>' : "");
+}
+
+/* Daily Morning Prayer, Rite Two (BCP pp. 75-102) */
+function renderMP(d, tabs, o, cf, x, holy, dn){
+  var E = OFF.ep, P = OFF.mp, C = OFF.collects, hk = holyKind(d, C), east = eastertide(d), w = where(d);
+  var ps = holy && holy.psalms && holy.psalms.morning ? holy.psalms.morning : (x.psalms && x.psalms.morning) || [];
+  var L = holy ? (holy.lessons && (holy.lessons.morning || holy.lessons)) : (x.lessons && (x.lessons.morning || x.lessons)) || {};
+  var title = holy ? holy.title : x.title || "", alle = inLent(d) ? "" : " " + tr("Alleluia."), ss = P.sentences[mpSeason(d, hk)] || P.sentences["At any Time"];
+  var h = tabs + head(d, o, title, cf);
+  h += part("Opening sentence", sentence(ss[dn % ss.length]));
+  h += '<details class="of-opt"><summary>' + esc(tr("Confession of sin (may be said)")) + '</summary><p>' + esc(dn % 2 ? E.confessionBid : P.bid) + '</p>' + rub("Silence may be kept.") + lines(E.confession) + lines(E.absolution) + rub(E.absolutionNote) + '</details>';
+  var an = P.antiphons[mpAntiphon(d, hk)] || ["", ""], at = an[1].replace(/\[Alleluia\.\]\s*/g, east ? "Alleluia. " : "").trim();
+  var inv = lines(P.opening) + '<p>' + esc(E.gloria) + esc(alle) + '</p>';
+  if(w.week === "Easter Week") inv += '<h4>' + esc(tr("Christ our Passover")) + ' <small>Pascha nostrum · ' + esc(P.paschaCite) + '</small></h4>' + rub("In Easter Week this is said in place of an invitatory psalm.") + lines(P.pascha);
+  else {
+    inv += '<p class="of-ant"><b>' + esc(at) + '</b></p><h4>' + esc(tr("Venite")) + ' <small>' + esc(tr("Psalm")) + ' 95:1–7</small></h4>' + lines(P.venite) + '<p class="of-ant"><b>' + esc(at) + '</b></p>';
+    inv += '<details class="of-opt"><summary>' + esc(tr("Or the Jubilate (Psalm 100)")) + '</summary>' + lines(P.jubilate) + '</details>';
+    if(east) inv += '<details class="of-opt"><summary>' + esc(tr("Or Christ our Passover (until Pentecost)")) + '</summary>' + lines(P.pascha) + '</details>';
+  }
+  h += part("The Invitatory", inv);
+  h += part(ps.length > 1 ? "The Psalms" : "The Psalm", ps.map(function(p, i){ var opt = /^\[/.test(p); return '<h4>' + esc(tr("Psalm")) + ' ' + esc(p.replace(/[\[\]]/g, "")) + (opt ? ' <small>' + esc(tr("may be added")) + '</small>' : "") + '</h4>' + slot("ofPs" + i, p, "Psalm"); }).join("") + '<p class="of-gl">' + esc(E.gloria) + '</p>');
+  var keys = ["first", "second", "gospel"].filter(function(q){ return L[q]; }), ct = mpCanticles(d, cf.holy);
+  var les = rub(keys.length > 2 ? "The Prayer Book appoints three readings for the day; one or two are read at each office. If three are read here, the Gospel comes after the second canticle." : "One or two readings, as appointed.");
+  keys.forEach(function(q, i){
+    les += '<h4>' + esc(tr({first: "First reading", second: "Second reading", gospel: "The Gospel"}[q])) + ' · ' + esc(L[q]) + '</h4>' + slot("ofL" + i, L[q]) + '<p class="of-resp">' + esc(tr("The Word of the Lord.")) + ' <b>' + esc(tr("Thanks be to God.")) + '</b></p>';
+    if(i < 2) les += canticle(ct[i], E.gloria);
+  });
+  h += part("The Lessons", les);
+  h += part("The Apostles’ Creed", lines(E.creed));
+  h += part("The Prayers", lines(E.salutation) + '<h4>' + esc(tr("The Lord’s Prayer")) + '</h4>' + lines(E.lordsPrayer) + '<h4>' + esc(tr("Suffrages")) + '</h4>' + lines(dn % 2 ? P.suffragesB : E.suffragesA));
+  var cc = (C[cf.title] || [])[0], wk = mpWeekdayCollect(d);
+  h += part("The Collects", '<h4>' + esc(tr("The Collect of the Day")) + ' <small>' + esc(short(cf.title)) + '</small></h4>' + (cc ? '<p>' + esc(cc) + '</p>' : '<p class="vs-none">' + esc(tr("Not found for this day.")) + '</p>') +
+    '<h4>' + esc(tr("A Collect for " + wk)) + '</h4><p>' + esc(P.collects[wk]) + '</p><h4>' + esc(tr("A Prayer for Mission")) + '</h4><p>' + esc(P.mission[dn % P.mission.length]) + '</p>');
+  h += '<details class="of-opt"><summary>' + esc(tr("The General Thanksgiving (may be said)")) + '</summary>' + lines(E.thanksgiving) + '</details>';
+  h += '<details class="of-opt"><summary>' + esc(tr("A Prayer of St. Chrysostom (may be said)")) + '</summary><p>' + esc(P.chrysostom) + '</p></details>';
+  var dis = east ? E.dismissal.replace("Lord.", "Lord. Alleluia, alleluia.").replace("God.", "God. Alleluia, alleluia.") : E.dismissal, cl = P.closing[dn % P.closing.length];
+  h += part("The Dismissal", lines(dis) + '<p>' + esc(cl[0]) + ' <cite>' + esc(cl[1]) + '</cite></p>');
+  h += '<p class="vs-cite">' + esc(tr("Daily Morning Prayer, Rite Two, from the Book of Common Prayer (1979), which is in the public domain. Canticles as suggested in its table (p. 144). Psalms and readings from its Daily Office Lectionary, shown in the Bible edition you read, not the Prayer Book’s own psalter.")) + '</p>';
+  mount.innerHTML = h; fill();
+}
+
+/* An Order for Compline (BCP pp. 127-135): the same every night, except the alleluias (none in Lent; added to the
+   antiphon in Eastertide) and the collect for Saturdays. Its psalms, readings and collects take turns by date. */
+function renderCP(d, tabs, dn){
+  var E = OFF.ep, P = OFF.cp, east = eastertide(d), lent = inLent(d), sat = day0(d).getDay() === 6;
+  var h = tabs + head(d, null, "", null);
+  h += '<p class="of-day">' + esc(tr("An Order for Compline")) + '</p>';
+  h += part("Opening", '<p>' + esc(P.opening) + '</p>' + lines(P.help));
+  h += '<details class="of-opt"><summary>' + esc(tr("Confession of sin (may be said)")) + '</summary><p>' + esc(P.confessionBid) + '</p>' + rub("Silence may be kept.") + lines(P.confession) + '<p>' + esc(P.absolution) + '</p></details>';
+  h += part("The Invitatory", lines(E.invitatory) + '<p>' + esc(E.gloria) + (lent ? "" : " " + esc(tr("Alleluia."))) + '</p>');
+  var pi = dn % P.psalms.length, psalm = function(p){ return '<h4>' + esc(tr("Psalm")) + ' ' + esc(p[0]) + ' <small>' + esc(p[1]) + '</small></h4>' + p[2].map(function(v){ return '<div class="of-v"><span class="of-vn" aria-hidden="true">' + v[0] + '</span>' + lines(v[1]) + '</div>'; }).join(""); };
+  h += part("The Psalm", psalm(P.psalms[pi]) + '<p class="of-gl">' + esc(E.gloria) + '</p>' +
+    '<details class="of-opt"><summary>' + esc(tr("The other psalms of Compline")) + '</summary>' + P.psalms.filter(function(p, i){ return i !== pi; }).map(psalm).join("") + '</details>');
+  var r = P.readings[dn % P.readings.length];
+  h += part("The Reading", '<p>' + esc(r[0]) + ' <cite>' + esc(r[1]) + '</cite></p><p class="of-resp"><b>' + esc(tr("Thanks be to God.")) + '</b></p>' + rub("A hymn suitable for the evening may be sung."));
+  h += part("The Prayers", lines(P.responsory) + lines(P.kyrie) + '<h4>' + esc(tr("The Lord’s Prayer")) + '</h4>' + lines(P.lordsPrayer) + lines(P.hear) +
+    '<h4>' + esc(tr("The Collect")) + '</h4><p>' + esc(P.collects[dn % P.collects.length]) + '</p>' + (sat ? '<h4>' + esc(tr("A Collect for Saturdays")) + '</h4><p>' + esc(P.saturday) + '</p>' : "") +
+    '<p>' + esc(P.prayers[dn % P.prayers.length]) + '</p>' + rub("Silence may be kept, and free intercessions and thanksgivings may be offered."));
+  var ant = P.antiphon + (east ? " " + tr("Alleluia, alleluia, alleluia.") : "");
+  h += part("The Song of Simeon", '<p class="of-ant"><b>' + esc(ant) + '</b></p>' + lines(E.nunc) + '<p class="of-gl">' + esc(E.gloria) + '</p><p class="of-ant"><b>' + esc(ant) + '</b></p>');
+  h += part("The Dismissal", lines(E.dismissal) + '<p>' + esc(P.blessing) + '</p>');
+  h += '<p class="vs-cite">' + esc(tr("An Order for Compline from the Book of Common Prayer (1979), which is in the public domain, with the Prayer Book’s own psalter.")) + '</p>';
+  mount.innerHTML = h;
+}
+
 function render(){
   if(!OFF || !LECT){ mount.innerHTML = '<div class="bib-load"><span></span><span></span><span></span></div>';
     load("bible/office.js", function(){ return !!OFF; }, function(ok){ if(!ok){ mount.innerHTML = '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; return; }
       if(root.HCCBible && HCCBible.lect) HCCBible.lect(function(L){ LECT = L; if(L) render(); else mount.innerHTML = '<p class="vs-none">' + esc(tr("The lectionary could not be loaded.")) + '</p>'; }); });
     return; }
-  var d = cur || new Date(), E = OFF.ep, C = OFF.collects, o = lookup(d, LECT), cf = collectFor(d, C), w = where(d), dn = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+  var d = cur || new Date(), k = kind || nowKind(), E = OFF.ep, C = OFF.collects, o = lookup(d, LECT), cf = collectFor(d, C), w = where(d), dn = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
   var x = o.hit || {}, holy = cf.holy && o.holy ? o.holy : null;
+  var tabs = '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === k) + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>';
+  if(k === "mp" && OFF.mp) return renderMP(d, tabs, o, cf, x, holy, dn);
+  if(k === "cp" && OFF.cp) return renderCP(d, tabs, dn);
   var ps = holy && holy.psalms && holy.psalms.evening ? holy.psalms.evening : (x.psalms && x.psalms.evening) || [];
   var L = holy ? (holy.lessons && (holy.lessons.evening || holy.lessons)) : (x.lessons && (x.lessons.evening || x.lessons)) || {};
   var title = holy ? holy.title : x.title || "", alle = inLent(d) ? "" : " " + tr("Alleluia."), sent = E.sentences[dn % E.sentences.length];
-  var h = '<div class="lc-nav of-nav"><button type="button" class="btn-sm" data-ofd="-1" aria-label="' + esc(tr("Previous day")) + '">←</button><label class="vh" for="ofDate">' + esc(tr("Date")) + '</label><input type="date" id="ofDate" value="' + ymd(d) + '"><button type="button" class="btn-sm" data-ofd="1" aria-label="' + esc(tr("Next day")) + '">→</button>' + (cur ? '<button type="button" class="btn-sm" data-ofd="0">' + esc(tr("Today")) + '</button>' : "") + '</div>';
-  h += '<div class="lc-meta of-meta"><span>' + esc(d.toLocaleDateString(undefined, {weekday: "long", day: "numeric", month: "long", year: "numeric"})) + '</span><span>' + esc(o.yr) + '</span><span>' + esc(o.week || "") + '</span></div>' + (title ? '<p class="of-day">' + esc(title) + '</p>' : "");
-  if(cf.moved) h += '<p class="of-note">' + esc(tr("The Prayer Book moves this year’s holy day out of this week:")) + ' ' + esc(short(cf.moved)) + '.</p>';
-  if(cf.also) h += '<p class="of-note">' + esc(tr("Today is also")) + ' ' + esc(short(cf.also)) + esc(tr("; the Sunday comes first.")) + '</p>';
+  var h = tabs + head(d, o, title, cf);
   h += part("Opening sentence", '<blockquote class="of-s"><p>' + esc(sent[0]) + '</p><cite>' + esc(sent[1]) + '</cite></blockquote>');
   h += '<details class="of-opt"><summary>' + esc(tr("Confession of sin (may be said)")) + '</summary>' + '<p>' + esc(E.confessionBid) + '</p>' + rub("Silence may be kept.") + lines(E.confession) + lines(E.absolution) + rub(E.absolutionNote) + '</details>';
   h += part("The Invitatory", lines(E.invitatory) + '<p>' + esc(E.gloria) + esc(alle) + '</p>' + '<h4>' + esc(tr("O Gracious Light")) + ' <small>Phos hilaron</small></h4>' + lines(E.phos));
@@ -195,11 +332,12 @@ function render(){
   mount.innerHTML = h; fill();
 }
 mount.addEventListener("click", function(e){
+  var kb = e.target.closest("[data-ofk]"); if(kb){ kind = kb.dataset.ofk; try{ history.replaceState(null, "", "#ref-office~" + kind); }catch(err){} render(); var f = mount.querySelector('[data-ofk="' + kind + '"]'); if(f) f.focus(); return; }
   var b = e.target.closest("[data-ofd]");
   if(b){ var n = +b.dataset.ofd; cur = n === 0 ? null : addD(cur || new Date(), n); render(); return; }
   var g = e.target.closest("[data-ofgo]"); if(g){ e.preventDefault(); var p = g.dataset.ofgo.split("~"); HCCBible.go(null, p[0], +p[1], +p[2] || 0); }
 });
 mount.addEventListener("change", function(e){ if(e.target.id === "ofDate" && e.target.value){ var p = e.target.value.split("-"); cur = new Date(+p[0], p[1] - 1, +p[2]); render(); } });
-function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); render(); } }
+function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
 root.addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 })(typeof window !== "undefined" ? window : this);
