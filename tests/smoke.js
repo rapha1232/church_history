@@ -351,6 +351,33 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Arabic interface (P2-12): the top bar and tab bar read right to left, every tab is labelled in Arabic, the back arrow
+  // points right, Arabic paragraphs take their own direction and English ones keep theirs
+  {
+    const p = await page(browser, 'arabic', PHONE);
+    await p.addInitScript(() => { try { localStorage.setItem('hcc.lang', '"ar"'); } catch (e) {} });
+    await p.goto(URL + '#iv-6');
+    await p.waitForTimeout(1500);
+    const r = await p.evaluate(() => {
+      const tabs = [...document.querySelectorAll('.ed21-tabs [data-sec]')];
+      const x = tabs.map(b => b.getBoundingClientRect().left);
+      const back = document.querySelector('.hn-back svg');
+      return [getComputedStyle(document.querySelector('.topbar')).direction, x[0] > x[x.length - 1], tabs.filter(b => /[A-Za-z]/.test(b.textContent)).map(b => b.textContent).join('|'),
+        back ? getComputedStyle(back).transform : 'none', document.querySelector('.co-act') ? document.querySelector('.co-act').textContent.indexOf('Start episode') : -1];
+    });
+    if (r[0] !== 'rtl' || !r[1]) fail('arabic', 'bars not mirrored: ' + r.slice(0, 2).join());
+    if (r[2]) fail('arabic', 'tabs still in English: ' + r[2]);
+    if (!/matrix\(-1/.test(r[3])) fail('arabic', 'back arrow not flipped: ' + r[3]);
+    if (r[4] >= 0) fail('arabic', '"Start episode" not translated');
+    await p.goto(URL + '#ref-settings'); await p.waitForTimeout(800);
+    const s = await p.evaluate(() => { const h = document.querySelector('#ref-settings h2'), r = document.createRange(); r.selectNodeContents(h); const q = r.getBoundingClientRect(), a = h.getBoundingClientRect(); return [h.textContent, a.right - q.right < q.left - a.left]; });
+    if (!s[1]) fail('arabic', 'the Arabic heading "' + s[0] + '" is not set from the right');
+    const sw = await p.evaluate(() => { const x = document.querySelector('#ref-settings input.switch'); return x ? x.getBoundingClientRect().width : 0; });
+    if (sw !== 44) fail('arabic', 'the settings switch is ' + sw + 'px wide, not 44');
+    if (!failures.some(f => f.startsWith('arabic'))) console.log('  ok   arabic');
+    await p.close();
+  }
+
   // Learn by heart and recall (P2-08); intentions and journal (P2-07); recent pages kept apart from recent searches
   {
     const p = await page(browser, 'memory', PHONE);

@@ -122,3 +122,14 @@ article.wide>.dv-further{max-width:none}
 .l10n-v{font:600 13px var(--font-ui);color:var(--muted)}
 .l10n-pop{margin-top:8px;padding-top:8px;border-top:1px solid var(--rule)}
 .l10n-t{display:block;font:13px/1.35 var(--font-ui);color:var(--muted);margin-top:2px}
+
+/* Arabic interface (roadmap P2-12): the app's own chrome reads right to left (the top bar and the tab bar, whose order
+   mirrors, and the back arrow, which points right). The history, the Bible in English and other English text stay left
+   to right; Arabic content blocks set dir="rtl" themselves (js/l10n.js, the Arabic Bible). */
+html[lang="ar"] .topbar,html[lang="ar"] .tabbar{direction:rtl}
+html[lang="ar"] .hn-back svg{transform:scaleX(-1)}
+html[lang="ar"] #q{unicode-bidi:plaintext;text-align:start}
+html[lang="ar"] #results{direction:ltr;text-align:left}
+/* each paragraph takes its direction from its own text: Arabic paragraphs (translated settings, labels, summaries) read
+   right to left and English ones keep reading left to right, in the same page */
+html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,small,.lede){unicode-bidi:plaintext}
