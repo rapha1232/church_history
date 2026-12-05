@@ -268,3 +268,23 @@ body.pr-slow-on{overflow:hidden}
 .ws-pages{margin:6px 0 0;padding-left:18px;font:14px/1.5 var(--font-ui);color:var(--muted)}
 .ws-pages li{margin:2px 0}
 .ws-open{font-weight:400;color:var(--accent)}
+/* presentation mode (js/present.js, class mode P3-05): one slide at a time, large, for a projector */
+.pz{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;background:var(--paper);color:var(--ink)}
+.pz[hidden]{display:none}
+body.pz-on{overflow:hidden}
+.pz-slide{flex:1 1 auto;overflow:auto;display:flex;flex-direction:column;justify-content:center;max-width:1100px;width:100%;margin:0 auto;padding:max(24px,4vh) max(20px,5vw)}
+.pz-k{font:600 clamp(12px,1.4vw,18px) var(--font-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 .6em}
+.pz-h{font:600 clamp(28px,4.6vw,64px)/1.1 var(--font-display);margin:0 0 .5em;text-wrap:balance}
+.pz-body{font:clamp(20px,2.7vw,38px)/1.45 var(--font-body);max-width:40em}
+.pz-body.long{font-size:clamp(18px,2vw,28px)}
+.pz-body p{margin:0 0 .7em}
+.pz-body ol{margin:0;padding-left:1.4em}.pz-body li{margin:0 0 .5em}
+.pz-foot{font:clamp(13px,1.3vw,18px) var(--font-ui);color:var(--muted);margin:1em 0 0}
+.pz-bar{display:flex;align-items:center;gap:8px;padding:8px max(12px,2vw) max(8px,env(safe-area-inset-bottom));border-top:1px solid var(--rule);font:14px var(--font-ui);color:var(--muted)}
+.pz-t{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pz-n{min-width:4.5em;text-align:center;font-variant-numeric:tabular-nums}
+.pz-bar .iconbtn{width:44px;height:44px;font-size:22px}
+.st-class{margin:12px 0;padding:10px 12px;border:1px solid var(--rule);border-radius:12px}
+.st-class summary{font:600 15px var(--font-ui);cursor:pointer;min-height:32px;display:flex;align-items:center}
+.st-class-n{font:13px/1.5 var(--font-ui);color:var(--muted);margin:4px 0 8px}
+#ref-zoom:fullscreen{background:var(--paper);overflow:auto;padding:20px}

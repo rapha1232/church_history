@@ -351,6 +351,28 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Class mode (P3-05): notes and questions on a study, presenting a study and a Bible passage
+  {
+    const p = await page(browser, 'class-mode', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.click('.bv[data-v="1"]'); await p.waitForTimeout(400); await p.click('[data-a="present"]'); await p.waitForTimeout(500);
+    const b = await p.evaluate(() => [document.querySelector('.pz-h').textContent, document.querySelector('.pz-body').textContent, parseFloat(getComputedStyle(document.querySelector('.pz-body p')).fontSize)]);
+    if (b[0] !== 'John 1:1–3') fail('class-mode', 'first slide: ' + b[0]);
+    if (!/^1 In the beginning/.test(b[1])) fail('class-mode', 'slide text: ' + b[1].slice(0, 40));
+    if (b[2] < 26) fail('class-mode', 'slide text only ' + b[2] + 'px');
+    await p.keyboard.press('ArrowRight'); await p.waitForTimeout(150);
+    if ((await p.textContent('.pz-h')) !== 'John 1:4–6') fail('class-mode', 'arrow key does not advance');
+    await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+    await p.goto(URL + '#studies'); await p.waitForTimeout(800); await p.click('[data-st="new"]'); await p.waitForTimeout(800);
+    await p.click('.st-class summary'); await p.fill('#stLead', 'Read John 1 first.'); await p.fill('#stQs', 'What is the Word?\nWho is John?'); await p.waitForTimeout(600);
+    const s = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.studies')).list[0]);
+    if (s.lead !== 'Read John 1 first.' || (s.qs || []).length !== 2) fail('class-mode', 'notes not saved: ' + JSON.stringify([s.lead, s.qs]));
+    await p.click('[data-st="present"]'); await p.waitForTimeout(500); await p.keyboard.press('End'); await p.waitForTimeout(150);
+    if ((await p.$$('.pz-body li')).length !== 2) fail('class-mode', 'no question slide');
+    if (!failures.some(f => f.startsWith('class-mode'))) console.log('  ok   class-mode');
+    await p.close();
+  }
+
   // Workspaces (P3-06): a named set of places; the bar on every page; a Bible place brings back its comparison edition
   {
     const p = await page(browser, 'workspaces', DESK);

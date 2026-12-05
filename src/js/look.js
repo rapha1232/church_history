@@ -244,6 +244,7 @@ if(tl){
   tl.addEventListener("change", function(e){ if(e.target.id === "tlDoc") setDoc(e.target.value); });
   tl.addEventListener("click", function(e){
     var t;
+    if((t = e.target.closest("[data-tfull]"))){ if(window.HCCPresent) HCCPresent.full(tl); return; }
     if((t = e.target.closest("[data-tall]"))){ var k = t.dataset.tall; all[k] = 1; syncList(); var nx = sync.querySelectorAll('[data-lane="' + k + '"] .tl-row')[8]; if(nx) nx.focus(); return; }
     if((t = e.target.closest("[data-tz]"))){ zoomAt(+t.dataset.tz); return; }
     if((t = e.target.closest("[data-tr]"))){ var r = t.dataset.tr.split(","); scale = Math.max(0.12, Math.min(14, wrap.clientWidth / (+r[1] - +r[0]))); layout(); wrap.scrollLeft = X_(+r[0]); return; }

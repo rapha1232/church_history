@@ -399,7 +399,10 @@ function renderStudy(s){
   var html = '<a class="st-back" href="#studies">← All studies</a>' +
     '<label class="st-lab vh" for="stTitle">Study title</label><input id="stTitle" class="st-title" value="'+esc(s.title)+'" data-stf="title" autocomplete="off">' +
     '<label class="st-lab" for="stOv">Overview and your conclusion</label><textarea id="stOv" class="st-ov" rows="3" data-stf="overview" placeholder="What is the question? What do you conclude so far?">'+esc(s.overview || "")+'</textarea>' +
-    '<div class="ed21-acts st-tools"><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
+    '<details class="st-class"'+(s.lead || (s.qs && s.qs.length) ? " open" : "")+'><summary>For a class</summary><p class="st-class-n">Notes and questions for the people you teach. They go with the study when you share it as a file, and into “Present”.</p>' +
+      '<label class="st-lab" for="stLead">Notes for the class</label><textarea id="stLead" class="st-ov" rows="3" data-stf="lead" placeholder="How to use this study, what to read first">'+esc(s.lead || "")+'</textarea>' +
+      '<label class="st-lab" for="stQs">Questions for discussion, one per line</label><textarea id="stQs" class="st-ov" rows="3" data-stf="qs">'+esc((s.qs || []).join("\n"))+'</textarea></details>' +
+    '<div class="ed21-acts st-tools"><button type="button" class="btn-sm pri" data-st="present">Present</button><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
     '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
     (VIEW === "threads" ? threadsHTML(s, L) : '<div class="st-seg" role="tablist" aria-label="Positions">' + s.sides.map(function(sd, i){ return '<button type="button" role="tab" data-side="'+i+'" aria-selected="'+(i === showSide)+'">'+esc(sd.label)+' <small>'+sd.items.length+'</small></button>'; }).join("") + '</div>' +
     '<div class="st-cols" data-show="'+showSide+'">' + s.sides.map(function(sd, i){
@@ -409,7 +412,7 @@ function renderStudy(s){
         '<button type="button" class="btn-sm st-add" data-st="add" data-i="'+i+'">'+svg("plus")+'Add evidence</button></section>';
     }).join("") + '</div>');
   STV.innerHTML = html;
-  grow($("#stOv", STV));
+  grow($("#stOv", STV)); grow($("#stLead", STV)); grow($("#stQs", STV));
   fillVerses(s);
 }
 function fillVerses(s){
@@ -427,13 +430,13 @@ function fillVerses(s){
 
 function grow(ta){ if(!ta) return; ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight + 2, 420) + "px"; }
 /* field edits */
-var ft = 0;
+var ft = {};   /* one timer per field, so moving to the next field does not drop an edit */
 if(STV) STV.addEventListener("input", function(e){
   var f = e.target.closest("[data-stf]"); if(!f || !CUR) return;
   if(f.tagName === "TEXTAREA") grow(f);
-  clearTimeout(ft); var id = CUR.id, k = f.dataset.stf, val = f.value, i = +f.dataset.i;
-  ft = setTimeout(function(){
-    CUR = update(id, function(s){ if(k === "title") s.title = val.trim() || "Untitled study"; else if(k === "overview") s.overview = val; else if(k === "side" && s.sides[i]) s.sides[i].label = val.trim() || (i ? "Against" : "For"); }) || CUR;
+  var id = CUR.id, k = f.dataset.stf, val = f.value, i = +f.dataset.i; clearTimeout(ft[k + i]);
+  ft[k + i] = setTimeout(function(){
+    CUR = update(id, function(s){ if(k === "title") s.title = val.trim() || "Untitled study"; else if(k === "overview") s.overview = val; else if(k === "lead") s.lead = val; else if(k === "qs") s.qs = val.split("\n").map(function(x){ return x.trim(); }).filter(Boolean).slice(0, 30); else if(k === "side" && s.sides[i]) s.sides[i].label = val.trim() || (i ? "Against" : "For"); }) || CUR;
     if(k === "side"){ var b = STV.querySelector('.st-seg [data-side="'+i+'"]'); if(b) b.firstChild.nodeValue = CUR.sides[i].label + " "; }
   }, 350);
 });
@@ -460,6 +463,7 @@ if(STV) STV.addEventListener("click", function(e){
   if(a === "new"){ var s = newStudy(""); location.hash = "studies~" + s.id; setTimeout(function(){ var ti = $("#stTitle"); if(ti){ ti.focus(); ti.select(); } }, 200); return; }
   if(!CUR) return;
   if(a === "add"){ openAdd({side: +b.dataset.i, study: CUR.id}); return; }
+  if(a === "present"){ present(CUR); return; }
   if(a === "md"){ download(slug(CUR.title) + ".md", "text/markdown", toMD(CUR)); return; }
   if(a === "docx"){ if(window.HCCDocx && HCCDocx.save(slug(CUR.title) + ".docx", CUR.title, toDoc(CUR))) toast("Saved " + slug(CUR.title) + ".docx"); return; }
   if(a === "share"){ download(slug(CUR.title) + ".study.json", "application/json", JSON.stringify({app: "church-history", kind: "study", v: 1, study: CUR}, null, 1)); return; }
@@ -548,6 +552,8 @@ function download(name, mime, text){
 function toDoc(s){
   var out = [], L = links(s);
   if(s.overview) out.push({p: s.overview});
+  if(s.lead){ out.push({h: 1, t: "For the class"}); out.push({p: s.lead}); }
+  if(s.qs && s.qs.length){ out.push({h: 1, t: "Questions for discussion"}); s.qs.forEach(function(q, i){ out.push({p: (i + 1) + ". " + q}); }); }
   s.sides.forEach(function(sd){
     out.push({h: 1, t: sd.label + " (" + sd.items.length + ")"});
     if(!sd.items.length) out.push({p: {t: "Nothing yet.", i: true}});
@@ -568,8 +574,33 @@ function toDoc(s){
   out.push({small: "From History of the Christian Church · " + new Date().toLocaleDateString()});
   return out;
 }
+/* class mode (P3-05): the study as slides, one piece of evidence each, for projecting (js/present.js) */
+function present(s){
+  if(!window.HCCPresent) return;
+  var sl = [{k: "Study", h: s.title, body: [s.overview, s.lead].filter(Boolean).join("\n\n")}], wait = 0, started = false;
+  function go(){ if(started) return; started = true; HCCPresent.open({title: s.title, slides: sl}); }
+  s.sides.forEach(function(sd){
+    sl.push({k: sd.label, h: sd.label, body: sd.items.length + (sd.items.length === 1 ? " piece of evidence" : " pieces of evidence")});
+    sd.items.forEach(function(it){
+      var x = {k: sd.label + " · " + (TYPES[safeType(it.type)] || ""), h: "", body: "", foot: ""};
+      if(it.type === "verse"){ x.h = vLabel(it); x.body = it.text || ""; x.foot = it.ed || "";
+        if(!it.text && BIB().text){ wait++; BIB().text({b: it.b, c: it.c, v: it.v, v2: it.v2 || it.v}, function(r){ if(r){ x.body = r.text; x.foot = r.ed; } if(!--wait) go(); }); } }
+      else if(it.type === "father"){ x.h = it.author || "Church Father"; x.body = it.quote || ""; x.foot = [it.work, it.date].filter(Boolean).join(", "); }
+      else if(it.type === "doc"){ var d = docBy(it.doc); x.h = d ? d.title : it.title || "Document"; x.body = it.quote || ""; x.foot = d && d.date || ""; }
+      else if(it.type === "ep"){ var e = EP[it.ep]; x.h = e ? e.t : titleOf(it.ep); x.body = e && e.y || ""; x.foot = e && e.g || ""; }
+      else if(it.type === "note"){ x.h = it.title || "Note"; x.body = it.text || ""; }
+      else { x.h = it.title || it.url || "Link"; x.body = it.url || ""; }
+      if(it.note) x.body += (x.body ? "\n\n" : "") + it.note;
+      sl.push(x);
+    });
+  });
+  if(s.qs && s.qs.length) sl.push({k: "Discussion", h: "Questions", list: s.qs});
+  if(!wait) go(); else setTimeout(go, 4000);
+}
 function toMD(s){
   var out = ["# " + s.title, ""], L = links(s); if(s.overview) out.push(s.overview, "");
+  if(s.lead) out.push("## For the class", "", s.lead, "");
+  if(s.qs && s.qs.length){ out.push("## Questions for discussion", ""); s.qs.forEach(function(q, i){ out.push((i + 1) + ". " + q); }); out.push(""); }
   s.sides.forEach(function(sd){
     out.push("## " + sd.label, "");
     if(!sd.items.length) out.push("_Nothing yet._", "");

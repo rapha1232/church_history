@@ -376,7 +376,7 @@ function selectVerse(el){
   var n = (typeof NOTES !== "undefined" && NOTES[curKey()]) || {};
   act.innerHTML = '<div class="ba-top"><b>'+esc(shortName(st.ed, st.b))+' '+st.c+':'+el.dataset.v+'</b><button type="button" class="ba-x" data-a="x" aria-label="Close">✕</button></div>'+
     '<div class="ba-row"><span class="ba-hcs">'+["y","g","b","p"].map(function(c){ return '<button type="button" class="hcb hc-'+c+'" data-a="hc" data-hc="'+c+'" aria-label="Highlight" aria-pressed="'+(n.h === c)+'"></button>'; }).join("")+(n.h ? '<button type="button" class="hcb hcx" data-a="hc" data-hc="" aria-label="Remove highlight">✕</button>' : "")+'</span>'+
-    '<button type="button" data-a="bm" aria-pressed="'+(!!n.k)+'">'+(n.k ? "★" : "☆")+'<small>Save</small></button><button type="button" data-a="note">✎<small>Note</small></button><button type="button" data-a="copy">⧉<small>Copy</small></button>'+(window.HCCShareCard ? '<button type="button" data-a="card">↗<small>Share</small></button>' : "")+
+    '<button type="button" data-a="bm" aria-pressed="'+(!!n.k)+'">'+(n.k ? "★" : "☆")+'<small>Save</small></button><button type="button" data-a="note">✎<small>Note</small></button><button type="button" data-a="copy">⧉<small>Copy</small></button>'+(window.HCCShareCard ? '<button type="button" data-a="card">↗<small>Share</small></button>' : "")+'<button type="button" data-a="present">▭<small>Present</small></button>'+
     '<button type="button" class="ba-study" data-a="study">Study<small>Greek · Links · Fathers</small></button></div>';
   act.hidden = false; haptic("tick");
 }
@@ -388,6 +388,12 @@ act.addEventListener("click", function(e){
   if(a === "bm"){ setNote({k: !(NOTES[curKey()]||{}).k}); haptic("tick"); hideAct(); return; }
   if(a === "copy"){ try{ navigator.clipboard.writeText("“"+cur.txt+"” — "+ref); }catch(err){} b.lastChild.textContent = "Copied"; setTimeout(hideAct, 700); return; }
   if(a === "card"){ hideAct(); window.HCCShareCard(cur.txt, ref, ""); return; }
+  /* class mode (P3-05): from this verse to the end of the chapter, three verses a slide, for projecting */
+  if(a === "present"){ hideAct(); if(!window.HCCPresent) return;
+    var seen = {}, sl = [], vs = Array.prototype.slice.call(view.querySelectorAll(".bv")).filter(function(x){ if(+x.dataset.v < +cur.v || seen[x.dataset.v]) return false; seen[x.dataset.v] = 1; return true; });
+    for(var k = 0; k < vs.length; k += 3){ var g = vs.slice(k, k + 3), v1 = g[0].dataset.v, v2 = g[g.length - 1].dataset.v;
+      sl.push({k: ED[cur.ed].short, h: shortName(cur.ed, cur.b) + " " + cur.c + ":" + v1 + (v2 !== v1 ? "–" + v2 : ""), body: g.map(function(x){ var t = x.cloneNode(true); Array.prototype.forEach.call(t.querySelectorAll("sup, button"), function(n){ n.textContent = ""; }); return x.dataset.v + " " + t.textContent.replace(/\s+/g, " ").trim(); }).join("\n\n"), foot: ED[cur.ed].name || ""}); }
+    HCCPresent.open({title: shortName(cur.ed, cur.b) + " " + cur.c, slides: sl}); return; }
   if(a === "study" || a === "note"){ act.hidden = true; if(el) el.classList.add("sel"); openAt(cur.ed, cur.b, cur.c, cur.v, cur.txt); if(a === "note"){ var w = $(".vs-nt", sheet); if(w){ w.hidden = false; mk.classList.add("tg-on"); var ta = $("#vsNote", sheet); if(ta) ta.focus(); } } }
 });
 /* study mode on wide screens keeps the panel docked beside the text */
