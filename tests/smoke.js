@@ -351,6 +351,31 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Workspaces (P3-06): a named set of places; the bar on every page; a Bible place brings back its comparison edition
+  {
+    const p = await page(browser, 'workspaces', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.selectOption('#bibCmp', 'web'); await p.waitForTimeout(300);
+    await p.goto(URL + '#ref-councils'); await p.waitForTimeout(600);
+    await p.goto(URL + '#ref-workspaces'); await p.waitForTimeout(800);
+    await p.fill('#wsName', 'Nicaea'); await p.click('[data-ws="new"]'); await p.waitForTimeout(1500);
+    const r = await p.evaluate(() => [location.hash, document.querySelectorAll('.ws-bar .ws-places a').length, !!document.querySelector('#bible .ws-bar')]);
+    if (r[0] !== '#bible~kjv~JOH~1' || r[1] < 2 || !r[2]) fail('workspaces', 'open: ' + r.join());
+    await p.selectOption('#bibCmp', ''); await p.waitForTimeout(300);
+    await p.click('.ws-bar [data-wsv="1"]'); await p.waitForTimeout(800);
+    await p.goto(URL + '#ref-zoom'); await p.waitForTimeout(800);
+    await p.click('[data-wsadd]'); await p.waitForTimeout(300);
+    const n = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.workspaces'))[0].pages.length);
+    if (n !== 3) fail('workspaces', 'add this page: ' + n + ' places');
+    await p.click('.ws-bar [data-wsv="0"]'); await p.waitForTimeout(1500);
+    const c = await p.evaluate(() => [location.hash, document.querySelector('#bibCmp').value]);
+    if (c[1] !== 'web') fail('workspaces', 'comparison edition not restored: ' + c.join());
+    await p.click('.ws-bar [data-wsclose]'); await p.waitForTimeout(300);
+    if (await p.evaluate(() => !document.querySelector('.ws-bar').hidden)) fail('workspaces', 'bar stays after closing');
+    if (!failures.some(f => f.startsWith('workspaces'))) console.log('  ok   workspaces');
+    await p.close();
+  }
+
   // Synchronised timeline (P3-03): New Testament dates, the spread and a doctrine's witnesses on the line, and the span
   // in view listed lane by lane
   {

@@ -131,6 +131,8 @@ window.HCCVerseBarOpen = function(){ return !act.hidden; }; window.HCCVerseBarCl
 function save(){ put("hcc.bible", st); }
 /* the Bible page is #bible, or #bible~ed~BOOK~chapter: the address always carries the passage being read (audit BUG-04) */
 /* Settings → Your tradition changes the edition and lectionary (js/look.js wrote them to storage) */
+/* a workspace (js/workspaces.js) brings back the comparison editions it was saved with */
+addEventListener("hcc:bible-state", function(){ var b = get("hcc.bible", {}); ["cmp", "cmp3"].forEach(function(k){ st[k] = b[k] && ED[b[k]] ? b[k] : ""; }); if(b.ed && ED[b.ed]) st.ed = b.ed; save(); rendered = false; });
 addEventListener("hcc:trad", function(){ var b = get("hcc.bible", {}); if(b.ed && ED[b.ed]) st.ed = b.ed; if(b.lt) st.lt = b.lt; save(); rendered = false; });
 function onBible(){ return /^#bible(~|$)/.test(location.hash); }
 function syncUrl(){

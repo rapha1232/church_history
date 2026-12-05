@@ -46,7 +46,7 @@ var SERIES = {series: 1};
 function activeId(){ var a = $("main > article.active"); return a ? a.id : "home"; }
 /* the five tabs: Today · Bible · Pray · Library · You (docs/product-audit/11-information-architecture.md §2) */
 var PRAY = {prayers: 1, "ref-calendar": 1, "ref-office": 1, "ref-rule": 1, "ref-counter": 1, "ref-examen": 1};
-var YOU = {you: 1, studies: 1, "ref-notebook": 1, "ref-memory": 1, "ref-journal": 1, "ref-plans": 1, "ref-settings": 1};
+var YOU = {you: 1, studies: 1, "ref-notebook": 1, "ref-memory": 1, "ref-journal": 1, "ref-workspaces": 1, "ref-plans": 1, "ref-settings": 1};
 function sectionOf(id){
   if(!id || id === "home" || id === "today") return "home";
   if(id === "bible" || id.indexOf("bible-") === 0) return "bible";
@@ -238,7 +238,7 @@ function renderYou(){
     (art("ref-notebook") ? '<li><a href="#ref-notebook"><b>'+esc(titleOf("ref-notebook"))+'</b><span>'+esc(lede("ref-notebook"))+'</span></a></li>' : "") +
     '<li><a href="#studies"><b>Studies</b><span>'+esc(n + " " + (n === 1 ? "study" : "studies"))+' · questions with the evidence for and against</span></a></li>' +
     (art("ref-plans") ? '<li><a href="#ref-plans"><b>'+esc(titleOf("ref-plans"))+'</b><span>'+esc(lede("ref-plans"))+'</span></a></li>' : "") +
-    ["ref-memory", "ref-journal"].filter(art).map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul></section>';
+    ["ref-memory", "ref-journal", "ref-workspaces"].filter(art).map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul></section>';
   html += '<section class="ed21-lsec"><h3 class="ed21-h">Bookmarks</h3>' + (m.length ? '<ul class="ed21-rows ed21-marks">' + m.map(function(id){ var a = art(id); return '<li><a href="#'+id+'"><b>'+esc(a.dataset.title)+'</b>'+(a.dataset.ep ? '<span>'+esc(a.dataset.ep)+'</span>' : "")+'</a></li>'; }).join("") + '</ul>' : '<p class="ed21-empty">No bookmarks yet. Use <b>Bookmark</b> at the top of any episode or reference page to keep it here.</p>') + '</section>';
   html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t("Settings"))+'</h3><ul class="ed21-rows">' +
     '<li><a href="#ref-settings"><b>Settings</b><span>Look, tradition, language, backup, Bible editions, offline packs and updates</span></a></li>' +

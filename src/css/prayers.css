@@ -254,3 +254,17 @@ body.pr-slow-on{overflow:hidden}
 .mm-opt:disabled{cursor:default;opacity:1}
 .mm-res{font:600 15px var(--font-ui);color:var(--ink);margin:6px 0}
 .mm-src{font:14px var(--font-ui);color:var(--muted);margin:0 0 12px}
+/* workspaces (js/workspaces.js): the bar shown at the top of every page while one is open, and the list */
+.ws-bar{display:flex;align-items:center;gap:8px;margin:0 0 16px;padding:6px 6px 6px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--elev);font:14px var(--font-ui)}
+.ws-bar[hidden]{display:none}
+.ws-name{font-weight:700;color:var(--ink);white-space:nowrap;text-decoration:none}
+.ws-bar ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.ws-bar ul a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:999px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.ws-bar ul a[aria-current]{background:var(--accent-soft,rgba(160,80,50,.14));color:var(--accent);font-weight:600}
+.ws-bar .btn-sm{white-space:nowrap;flex:0 0 auto}
+.ws-x{flex:0 0 auto}
+.ws-seed{border:0;padding:0;margin:12px 0 0;display:grid;gap:6px}
+.ws-seed label{display:flex;align-items:center;gap:8px;min-height:36px;font:15px var(--font-ui)}
+.ws-pages{margin:6px 0 0;padding-left:18px;font:14px/1.5 var(--font-ui);color:var(--muted)}
+.ws-pages li{margin:2px 0}
+.ws-open{font-weight:400;color:var(--accent)}
