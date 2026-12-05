@@ -56,3 +56,40 @@ test('every day of 2026–2030 has a collect and readings', () => {
   }
   assert.deepStrictEqual(missing.slice(0, 10), []);
 });
+
+// Morning Prayer and Compline (P1-05): the table of suggested canticles (BCP p. 144, Rite Two numbers), the antiphon
+// and the opening sentences of the season, each checked by hand for sample dates
+test('Morning Prayer canticles follow the table on page 144', () => {
+  const cases = [
+    ['2024-12-01', [11, 16]], ['2025-03-09', [14, 16]], ['2025-04-27', [8, 21]], ['2025-07-13', [16, 21]],   // Sundays: Advent, Lent, Easter, other
+    ['2025-07-14', [9, 19]], ['2025-07-15', [13, 18]], ['2025-07-16', [11, 16]], ['2025-03-12', [14, 16]],   // Mon, Tue, Wed, Wed in Lent
+    ['2025-07-17', [8, 20]], ['2024-12-05', [8, 19]], ['2025-03-13', [8, 19]],                               // Thu, Thu in Advent, Thu in Lent
+    ['2025-07-18', [10, 18]], ['2025-03-14', [14, 18]], ['2025-07-19', [12, 19]]                              // Fri, Fri in Lent, Sat
+  ];
+  for (const [d, want] of cases) assert.deepStrictEqual(O.mpCanticles(D(d), false), want, d);
+  assert.deepStrictEqual(O.mpCanticles(D('2025-07-16'), true), [16, 21]);
+  for (const n of [8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20, 21]) assert.ok(OFF.mp.canticles[n] && OFF.mp.canticles[n].text.length > 100, 'canticle ' + n);
+});
+
+test('Morning Prayer antiphon and sentences of the season', () => {
+  const A = (d, k) => O.mpAntiphon(D(d), k || '');
+  assert.strictEqual(A('2024-12-08'), 0); assert.strictEqual(A('2024-12-27'), 1); assert.strictEqual(A('2025-01-05'), 1);
+  assert.strictEqual(A('2025-01-08'), 2); assert.strictEqual(A('2025-01-12'), 2); assert.ok(A('2025-01-13') >= 8);   // the Baptism of Christ is 12 Jan 2025
+  assert.strictEqual(A('2025-03-05'), 3); assert.strictEqual(A('2025-04-20'), 4); assert.strictEqual(A('2025-05-29'), 5);
+  assert.strictEqual(A('2025-06-08'), 6); assert.strictEqual(A('2025-06-15'), 7); assert.strictEqual(A('2025-08-06', 'shown'), 2);
+  assert.strictEqual(A('2025-11-30', 'saint'), 12); assert.strictEqual(A('2025-03-25', 'incarnation'), 11);
+  assert.match(OFF.mp.antiphons[0][1], /^Our King and Savior/); assert.match(OFF.mp.antiphons[12][1], /glorious in his saints/);
+  const S = (d, k) => O.mpSeason(D(d), k || '');
+  assert.strictEqual(S('2024-12-01'), 'Advent'); assert.strictEqual(S('2024-12-26'), 'Christmas'); assert.strictEqual(S('2025-02-02'), 'Epiphany');
+  assert.strictEqual(S('2025-03-10'), 'Lent'); assert.strictEqual(S('2025-04-16'), 'Holy Week'); assert.strictEqual(S('2025-05-10'), 'Easter Season');
+  assert.strictEqual(S('2025-06-15'), 'Trinity Sunday'); assert.strictEqual(S('2025-07-16'), 'At any Time'); assert.strictEqual(S('2025-11-30', 'saint'), 'All Saints and other Major Saints’ Days');
+  for (const k of ['Advent', 'Christmas', 'Epiphany', 'Lent', 'Holy Week', 'Easter Season', 'Trinity Sunday', 'All Saints and other Major Saints’ Days', 'At any Time']) assert.ok(OFF.mp.sentences[k] && OFF.mp.sentences[k].length, k);
+  assert.strictEqual(O.holyKind(D('2026-11-30'), C), 'saint'); assert.strictEqual(O.holyKind(D('2025-11-30'), C), ''); assert.strictEqual(O.holyKind(D('2025-03-25'), C), 'incarnation'); assert.strictEqual(O.holyKind(D('2025-07-16'), C), '');
+});
+
+test('Compline has its psalms, readings and collects', () => {
+  const P = OFF.cp;
+  assert.deepStrictEqual(P.psalms.map(p => p[0] + ':' + p[2].length), ['4:8', '31:5', '91:16', '134:2']);
+  assert.strictEqual(P.readings.length, 4); assert.strictEqual(P.collects.length, 4); assert.strictEqual(P.prayers.length, 2);
+  assert.match(P.antiphon, /^Guide us waking/);
+});

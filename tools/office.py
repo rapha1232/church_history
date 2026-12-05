@@ -4,6 +4,10 @@
   python3 tools/office.py            downloads the collects from bcponline.org and writes site/bible/office.js
   python3 tools/office.py S.html H.html   the same from saved copies of the seasons and holy days pages
 
+Morning Prayer (Rite Two, pp. 75-102) and Compline (pp. 127-135) are in tools/office_texts.json, taken from the same
+transcription (https://www.bcponline.org/DailyOffice/mp2.html and compline.html); the Morning Prayer canticles are
+numbered as in the book (8-21), and the table of suggested canticles (p. 144) is applied in src/js/office.js.
+
 The collects come from the Online Book of Common Prayer (https://www.bcponline.org/Collects/seasonsc.html), a faithful
 transcription of the 1979 book. The fixed texts of the office (below, ORDINARY) are copied from its Evening Prayer,
 Rite Two (pages 115-126 of the book: https://www.bcponline.org/DailyOffice/ep2.html). The psalms and readings of the day
@@ -99,7 +103,10 @@ def main():
     n = sum(1 for v in c.values() if v)
     if n < 100:
         sys.exit('only %d collects found; the page may have changed' % n)
-    data = {'collects': c, 'ep': ORDINARY, 'src': 'The Book of Common Prayer (1979), public domain; text from bcponline.org'}
+    # Morning Prayer (Rite Two) and Compline: extracted from bcponline.org's DailyOffice/mp2.html and compline.html
+    # into office_texts.json (the canticles 8-21, invitatory psalms, antiphons, sentences, collects and prayers)
+    T = json.load(open(R + 'tools/office_texts.json', encoding='utf-8'))
+    data = {'collects': c, 'ep': ORDINARY, 'mp': T['mp'], 'cp': T['cp'], 'src': 'The Book of Common Prayer (1979), public domain; text from bcponline.org'}
     out = R + 'site/bible/office.js'
     s = '__OFFICE(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
     open(out, 'w', encoding='utf-8').write(s)

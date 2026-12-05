@@ -270,7 +270,7 @@ async function finish(browser) {
   // and the date controls moving to the next day
   {
     const p = await page(browser, 'office', PHONE);
-    await p.goto(URL + '#ref-office~2027-03-25');
+    await p.goto(URL + '#ref-office~ep~2027-03-25');
     await p.waitForTimeout(3000);
     const a = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { parts: m.querySelectorAll('.of-part').length, day: (m.querySelector('.of-day') || {}).textContent, collect: [...m.querySelectorAll('.of-part h4')].map(h => h.textContent).find(t => /Collect of the Day/.test(t)), texts: [...m.querySelectorAll('.of-text')].map(x => x.textContent.trim().length), moved: (m.querySelector('.of-note') || {}).textContent }; });
     if (a.parts < 8 || a.day !== 'Maundy Thursday' || !/Maundy Thursday/.test(a.collect || '')) fail('office', 'office for 25 March 2027: ' + JSON.stringify(a));
@@ -282,6 +282,18 @@ async function finish(browser) {
     if (b[0] !== '2027-03-26' || b[1] !== 'Good Friday') fail('office', 'next day: ' + b.join(' | '));
     const link = await p.evaluate(() => !!document.querySelector('#prayers a[href="#ref-office"]'));
     if (!link) fail('office', 'no link from the Pray tab');
+    // Morning Prayer (P1-05): Sunday 1 December 2024, the First Sunday of Advent: the Advent sentences and antiphon, and
+    // the canticles the Prayer Book suggests for a Sunday in Advent (11 and 16)
+    await p.click('#offMount [data-ofk="mp"]'); await p.fill('#ofDate', '2024-12-01'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(1500);
+    const mp = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, on: (m.querySelector('[data-ofk][aria-checked="true"]') || {}).textContent, ant: (m.querySelector('.of-ant') || {}).textContent, h4: [...m.querySelectorAll('.of-part h4')].map(h => h.textContent), sent: (m.querySelector('.of-s cite') || {}).textContent }; });
+    if (mp.on !== 'Morning Prayer' || !/ref-office~mp/.test(mp.hash)) fail('office', 'Morning Prayer not chosen: ' + JSON.stringify(mp));
+    if (!/Our King and Savior now draws near/.test(mp.ant || '')) fail('office', 'Advent antiphon: ' + mp.ant);
+    if (!/^(Mark 13|Isaiah 40)/.test(mp.sent || '')) fail('office', 'Advent sentence: ' + mp.sent);
+    if (!mp.h4.some(t => /Third Song of Isaiah/.test(t)) || !mp.h4.some(t => /Song of Zechariah/.test(t)) || !mp.h4.some(t => /First Sunday of Advent/.test(t))) fail('office', 'Advent Sunday canticles or collect: ' + mp.h4.join(' | '));
+    // Compline: the same office every night; on a Saturday in Eastertide, the Saturday collect and the alleluias
+    await p.click('#offMount [data-ofk="cp"]'); await p.fill('#ofDate', '2025-05-03'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const cp = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('.of-part h4')].map(h => h.textContent), ant: (m.querySelector('.of-ant') || {}).textContent, verses: m.querySelectorAll('.of-part .of-v').length }; });
+    if (!cp.h4.some(t => /A Collect for Saturdays/.test(t)) || !/Guide us waking.*Alleluia, alleluia, alleluia\./.test(cp.ant || '') || cp.verses < 2) fail('office', 'Compline: ' + JSON.stringify(cp));
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }

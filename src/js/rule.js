@@ -92,7 +92,7 @@ function draw(){
   var it = R.items[at], n = R.items.length, last = at === n - 1, Pr = P();
   var body = '<div class="bib-load"><span></span><span></span><span></span></div>';
   if(it.k === "silence"){ left = it.m * 60; body = '<p class="rl-clock" aria-live="off">' + mmss(left) + '</p><p><button type="button" class="btn-sm rl-timer" data-rlg="t">' + esc(t("Start")) + '</button></p>'; }
-  if(it.k === "office") body = '<p>' + esc(t("Tonight’s Evening Prayer, put together for the day, opens in the Pray tab.")) + '</p><p><a class="btn-sm" href="#ref-office" data-rlg="x">' + esc(t("Open Evening Prayer")) + '</a></p>';
+  if(it.k === "office") body = '<p>' + esc(t("Tonight’s Evening Prayer, put together for the day, opens in the Pray tab.")) + '</p><p><a class="btn-sm" href="#ref-office~ep" data-rlg="x">' + esc(t("Open Evening Prayer")) + '</a></p>';
   ov.innerHTML = '<div class="pr-sin"><p class="eyebrow">' + esc(t("My rule")) + ' · ' + (at + 1) + ' ' + esc(t("of")) + ' ' + n + '</p><h2 id="rlPrH">' + esc(label(it)) + '</h2><div class="pr-stext">' + body + '</div><p class="pr-src">' + esc(kind(it)) + '</p></div>' +
     '<div class="pr-snav"><button type="button" class="btn-sm" data-rlg="-1"' + (at ? "" : " disabled") + ' aria-label="' + esc(t("Previous")) + '">←</button><button type="button" class="btn-sm" data-rlg="x">' + esc(t("Close")) + '</button><button type="button" class="btn-sm pri" data-rlg="1">' + esc(t(last ? "Amen" : "Next")) + '</button></div>';
   var x = $(".pr-stext", ov), mine = it;
