@@ -696,12 +696,19 @@ async function finish(browser) {
     const lumen = await tok();
     if (lumen[0] !== 'lumen' || lumen[1] === codex[1] || lumen[2] !== codex[2]) fail('looks', 'Lumen: ' + lumen.join(' '));
     await p.click('#ref-settings [data-look-pick="stillness"]');
-    await p.waitForTimeout(800); // let the browser write localStorage before the reload
-    await p.reload(); await p.waitForTimeout(1200);
-    const still = await tok();
-    if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness after reload: ' + still.join(' '));
-    await p.click('#ref-settings [data-look-pick="codex"]');
-    if ((await tok())[0] !== null) fail('looks', 'Codex did not come back');
+    // a fresh start in a second tab of the same browser, rather than reload(): Chromium can drop file:// localStorage
+    // on a reload under load, which made this check fail at random (the same cause as parallel3)
+    const stored = await p.evaluate(() => Object.keys(localStorage).filter(k => /look/i.test(k)).map(k => k + '=' + localStorage.getItem(k)).join(' '));
+    const p2 = await p.context().newPage();
+    await p2.setViewportSize(PHONE);
+    p2.on('pageerror', e => fail('looks', 'page error: ' + e.message.split('\n')[0]));
+    await p2.goto(URL + '#ref-settings'); await p2.waitForTimeout(1200);
+    const tok2 = () => p2.evaluate(() => [document.documentElement.getAttribute('data-look'), getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(), document.documentElement.getAttribute('data-theme')]);
+    const still = await tok2();
+    if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness in a fresh start: ' + still.join(' ') + ' (stored: ' + stored + ')');
+    await p2.click('#ref-settings [data-look-pick="codex"]');
+    if ((await tok2())[0] !== null) fail('looks', 'Codex did not come back');
+    await p2.close();
     if (!failures.some(f => f.startsWith('looks'))) console.log('  ok   looks');
     await p.close();
   }
