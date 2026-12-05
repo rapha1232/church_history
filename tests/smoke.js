@@ -380,6 +380,23 @@ async function finish(browser) {
     await q.close();
   }
 
+  // Berean Standard Bible (P1-01): the Protestant and "Just exploring" default, its credit, the verses it leaves out
+  {
+    const p = await page(browser, 'bsb', PHONE);
+    await p.goto(URL + '#home');
+    const ed = await p.evaluate(() => { HCCTradition.set('exploring'); return JSON.parse(localStorage.getItem('hcc.bible') || '{}').ed; });
+    if (ed !== 'bsb') fail('bsb', '"Just exploring" sets ' + ed);
+    await p.evaluate(() => { location.hash = '#bible~bsb~MAT~17'; });
+    await p.waitForSelector('.bv[data-v="22"]', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => [!!document.querySelector('.bv[data-v="20"]'), !!document.querySelector('.bv[data-v="21"]'), !!document.querySelector('.bv[data-v="22"]'),
+      (document.querySelector('.bib-src') || {}).textContent || '', (document.querySelector('.bv[data-v="1"]') || {}).textContent || '']);
+    if (!r[0] || r[1] || !r[2]) fail('bsb', 'Matthew 17:20-22 shown as ' + r.slice(0, 3).join());
+    if (!/Berean Standard Bible/.test(r[3])) fail('bsb', 'no credit line: ' + r[3]);
+    if (!/After six days Jesus took with Him Peter, James, and John/.test(r[4])) fail('bsb', 'Matthew 17:1 reads ' + r[4]);
+    if (!failures.some(f => f.startsWith('bsb'))) console.log('  ok   bsb');
+    await p.close();
+  }
+
   // Language primers (P4-01): both alphabets, the most frequent words from the concordance, a chapter in Words mode
   {
     const p = await page(browser, 'primer', PHONE);
