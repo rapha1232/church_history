@@ -98,10 +98,10 @@ function chapGrid(b){
 var mode = "read";
 function setBar(){
   var e = ED[st.ed], chev = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
-  bar.innerHTML = '<button type="button" class="bib-chip bk" data-act="books" aria-expanded="'+(mode==="books"||mode==="chapters")+'">'+esc(shortName(st.ed, st.b))+' '+st.c+' '+chev+'</button>'+
+  bar.innerHTML = '<button type="button" class="bib-chip bk" data-act="books" aria-expanded="'+(mode==="books"||mode==="chapters")+'"><span class="bk-t">'+esc(shortName(st.ed, st.b))+' '+st.c+'</span> '+chev+'</button>'+
     '<button type="button" class="bib-chip ed" data-act="eds" aria-expanded="'+(mode==="eds")+'">'+esc(e.short)+' '+chev+'</button>'+
     '<span class="bib-sp"></span>'+
-    '<div class="bib-seg" role="group" aria-label="Reading mode"><button type="button" data-study="0" aria-pressed="'+(!st.study)+'">Read</button><button type="button" data-study="1" aria-pressed="'+(!!st.study)+'">Study</button></div>'+
+    '<div class="bib-seg" role="group" aria-label="Reading mode"><button type="button" data-study="0" aria-pressed="'+(!st.study && !st.il)+'">Read</button><button type="button" data-study="1" aria-pressed="'+(!!st.study && !st.il)+'">Study</button><button type="button" class="seg-w" data-study="2" aria-pressed="'+(!!st.il)+'" title="Word by word: the Greek or Hebrew under each verse">Words</button></div>'+
     '<button type="button" class="bib-more" data-more="1" aria-expanded="'+(!!st.tools)+'" aria-label="Tools"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/></svg></button>';
   var cs = $("#bibCmp"); if(cs){ cs.innerHTML = '<option value="">Compare with…</option>'+M.eds.filter(function(x){ return x.id !== st.ed; }).map(function(x){ return '<option value="'+x.id+'"'+(st.cmp === x.id ? " selected" : "")+'>'+esc(x.short)+' · '+esc(x.trad)+'</option>'; }).join(""); }
   /* a third edition beside the two (roadmap P2-02); the column is shown on screens 760 px and wider */
@@ -180,14 +180,16 @@ function render(opts){
     var nav = '<nav class="bib-pn" aria-label="Chapters">'+(pv ? '<button type="button" data-step="-1"><small>Previous</small><b>'+lab(pv)+'</b></button>' : '<span></span>')+(nx ? '<button type="button" class="nx" data-step="1"><small>Next</small><b>'+lab(nx)+'</b></button>' : '<span></span>')+'</nav>';
     fabs(pv, nx);
     function done(right){
-      view.innerHTML = head + (cmp ? right : '<div class="bib-text'+(POETRY[st.b] ? " poetry" : "")+'"'+ltag(st.ed)+'>'+verses(list, st.b, hl)+'</div>') + nav + '<section class="bib-conn" id="bibConn" aria-label="Connected chapters"></section>' +
+      view.innerHTML = head + (cmp || right ? right : '<div class="bib-text'+(POETRY[st.b] ? " poetry" : "")+'"'+ltag(st.ed)+'>'+verses(list, st.b, hl)+'</div>') + nav + '<section class="bib-conn" id="bibConn" aria-label="Connected chapters"></section>' +
         ext() + '<p class="bib-src">'+esc(M.src[bk[1]] || "")+'</p>';
       if(!opts.keep) window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70, behavior: "instant" in window ? "instant" : "auto"});
       /* only scroll to the verse when it is not already in view below the toolbar and tool chips: scrolling a verse near
          the top of the chapter to the centre left the chips half hidden under the bar (audit UX-05) */
       if(hl){ var el = $('.bv[data-v="'+hl+'"]', view); if(el) setTimeout(function(){ if(el.getBoundingClientRect().bottom > innerHeight - 90) el.scrollIntoView({block:"center"}); }, 60); }
+      if(opts.anchor){ var an = $('[data-v="'+opts.anchor+'"]', view); if(an) window.scrollTo({top: an.getBoundingClientRect().top + scrollY - 140, behavior: "instant" in window ? "instant" : "auto"}); }
       progress(); conn(); if(studyDock()) setTimeout(function(){ studyAuto(hl); }, 40); else if(sheet.classList.contains("docked")) closeSheet();
     }
+    if(st.il) return interlinear(list, function(h){ if(myB !== st.b || myC !== st.c || myEd !== st.ed) return; view.innerHTML = ""; done(h); }, done);
     if(!cmp) return done();
     var b2 = equiv(cmp, st.b);
     if(!b2){ return done('<p class="bib-note">'+esc(bname(st.ed, st.b))+' is not part of the '+esc(ED[cmp].name)+'.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, hl)+'</div>'); }
@@ -330,7 +332,7 @@ bar.addEventListener("click", function(e){
 var pickSt = null;
 bar.addEventListener("click", function(e){
   var t;
-  if((t = e.target.closest("[data-study]"))){ var on = t.dataset.study === "1"; if(!!st.study === on) return; st.study = on; save(); setBar(); haptic("tick"); hideAct(); if(!on) closeSheet(); else studyAuto(); return; }
+  if((t = e.target.closest("[data-study]"))){ setMode(t.dataset.study); return; }
   if((t = e.target.closest("[data-more]"))){ st.tools = !st.tools; save(); setBar(); return; }
 });
 function goSubmit(e){
@@ -353,6 +355,13 @@ function pickClick(e){
   if((t = e.target.closest("[data-c]"))){ st.c = +t.dataset.c; mode = "read"; pickSt = null; haptic("tick"); render(); return true; }
   return false;
 }
+/* Words mode: a tap on a word opens the verse sheet on the Original tab with that word's lexicon entry */
+view.addEventListener("click", function(e){
+  var w = e.target.closest(".il-w"); if(!w) return;
+  var v = +w.dataset.ilv, i = w.dataset.ilw, en = view.querySelector('.il-v[data-v="'+v+'"] .il-en');
+  tab = "orig"; openAt(st.ed, st.b, st.c, v, en ? en.textContent : "");
+  var tries = 0; (function sel(){ var b = sheet.querySelector('.vw[data-w="'+i+'"]'); if(b){ b.click(); return; } if(++tries < 40) setTimeout(sel, 100); })();
+});
 view.addEventListener("click", function(e){
   var t;
   if((t = e.target.closest("[data-step]"))){ step(+t.dataset.step); return; }
@@ -650,6 +659,7 @@ function goEng(b, c, v){ var ed = ED[st.ed].idx[b] != null ? st.ed : edFor(b); g
 var tools = $("#bibTools");
 function toolsMark(){ if(!tools) return; if(XMODE[mode]){ fab.hidden = true; hideAct(); } $$("[data-act]", tools).forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.act === mode ? "true" : "false"); }); }
 if(tools) tools.addEventListener("click", function(e){
+  var w = e.target.closest("[data-words]"); if(w){ if(mode !== "read"){ mode = "read"; toolsMark(); } setMode("2"); return; }
   var b = e.target.closest("[data-act]"); if(!b) return;
   mode = mode === b.dataset.act ? "read" : b.dataset.act; haptic("tick"); render(); toolsMark();
   window.scrollTo({top: art.getBoundingClientRect().top + scrollY - 70});
@@ -837,6 +847,42 @@ function lxxSection(c, cb){
       }).join("") + '</div><div class="vs-lex" id="vsLex2" aria-live="polite"></div>');
     });
   });
+}
+/* ---------- Words: the chapter word by word (roadmap P2-01, F-03) ----------
+   Each verse as blocks of the original word, its transliteration and an English gloss (STEPBible data, the same as the
+   verse sheet's Original tab), with the verse in the edition being read beneath. A tap on a word opens its lexicon
+   entry in the verse sheet. Books without a Hebrew or Greek original here (most of the deuterocanon) fall back to the
+   plain text with a note. */
+function interlinear(list, cb, plain){
+  var ob = origBook(st.b);
+  if(!ob || !HASORIG[ob]) return plain('<p class="bib-note">There is no word-by-word Hebrew or Greek for '+esc(bname(st.ed, st.b))+' in this data, so the text is shown as usual.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, 0)+'</div>');
+  var ch = engCh(st.ed, st.b, st.c), nt = !!NTB[ob];
+  script("bible/orig/"+grpOf(ob)+".js", function(){ return !!ORIG[ob]; }, function(ok){
+    var vv = ok ? pick(ORIG[ob], ch) : null;
+    if(!vv) return plain('<p class="bib-note">The word-by-word text could not be loaded.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, 0)+'</div>');
+    var en = {}; list.forEach(function(v){ en[v[0]] = v; });
+    cb((ch !== st.c ? '<p class="bib-note">Psalm '+st.c+' here is Psalm '+ch+' in the Hebrew numbering; the verses follow the Hebrew.</p>' : "") +
+      '<div class="bib-il'+(nt ? "" : " rtl")+'">' + vv.map(function(x){
+        var v = x[0], e = en[v];
+        return '<div class="il-v" data-v="'+v+'"><p class="il-n">'+v+'</p><div class="il-ws"'+(nt ? ' lang="grc"' : ' lang="hbo" dir="rtl"')+'>' + x[1].map(function(w, i){
+          return '<button type="button" class="il-w" data-ilv="'+v+'" data-ilw="'+i+'"><b>'+esc(w[0].replace(/[.,;·:]+$/, ""))+'</b><i>'+esc(w[1])+'</i><span>'+esc(w[2])+'</span></button>'; }).join("") +
+          '</div>' + (e ? '<p class="il-en"'+ltag(st.ed)+'>'+vtext(st.b, e)+'</p>' : "") + '</div>';
+      }).join("") + '</div><p class="vs-cite">Word data: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0. '+(nt ? "Greek New Testament (NA28 text)" : "Hebrew Bible (Leningrad Codex)")+'. Tap a word for the lexicon.</p>');
+  });
+}
+/* Read (0), Study (1) or Words (2). Words (interlinear, roadmap P2-01) redraws the chapter at the same verse; on phones
+   it is offered as a tool chip, since the bar has no room for a third button beside Listen */
+function setMode(n){
+  var il = n === "2" ? !st.il : false, on = n === "1";
+  if(n === "2" && !il){ on = !!st.study; }
+  if(il !== !!st.il){ var at = topVerse(); st.il = il; if(il) st.study = false; else st.study = on; save(); setBar(); wordsMark(); haptic("tick"); hideAct(); closeSheet(); render({keep: true, anchor: at}); return; }
+  if(!!st.study === on) return; st.study = on; save(); setBar(); haptic("tick"); hideAct(); if(!on) closeSheet(); else studyAuto();
+}
+function wordsMark(){ var w = tools && tools.querySelector("[data-words]"); if(w) w.setAttribute("aria-pressed", String(!!st.il)); }
+/* the verse nearest the top of the screen, to keep the place when the mode changes */
+function topVerse(){
+  var best = 0; Array.prototype.some.call(view.querySelectorAll(".bv[data-v], .il-v[data-v]"), function(x){ if(x.getBoundingClientRect().top >= 120){ best = +x.dataset.v; return true; } return false; });
+  return best;
 }
 function origView2(c, cb){
   var ob = origBook(c.b), hasO = ob && HASORIG[ob];
@@ -1575,6 +1621,7 @@ view.addEventListener("contextmenu", function(e){ if(e.target.closest(".bv") && 
 if(tools){
   tools.addEventListener("click", function(e){ var b = e.target.closest("[data-red]"); if(!b) return; e.stopPropagation(); redToggle(!st.red); b.setAttribute("aria-pressed", String(!!st.red)); }, true);
   var rb = $("[data-red]", tools); if(rb) rb.setAttribute("aria-pressed", String(!!st.red));
+  wordsMark();
 }
 
 /* open a verse straight on one tab of its sheet (the widgets' "What the Fathers said" uses ~comm) */

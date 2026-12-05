@@ -344,13 +344,40 @@ async function finish(browser) {
     await p.selectOption('#bibCmp3', 'web'); await p.waitForTimeout(1500);
     const w = await p.evaluate(() => [document.querySelectorAll('.bib-par.three .bib-ph b').length, document.querySelectorAll('.bib-row')[0].children.length]);
     if (w[0] !== 3 || w[1] !== 3) fail('parallel3', 'wide: ' + w.join());
-    await p.setViewportSize({width: 390, height: 844}); await p.reload();
-    // the comparison edition loads after the page: wait for its column rather than a fixed time (flaky on slow runners)
+    await p.setViewportSize({width: 390, height: 844});
+    // redraw at phone width by opening the next chapter, not by reloading: Chromium can lose a file:// page's localStorage
+    // on reload when the machine is busy (seen in CI and reproduced locally), which is not something the app can control
+    await p.evaluate(() => { location.hash = '#bible~kjv~JOH~2'; });
     await p.waitForFunction(() => document.querySelectorAll('.bib-ph b').length >= 2, null, {timeout: 15000}).catch(() => {}); await p.waitForTimeout(300);
     const n = await p.evaluate(() => [document.querySelectorAll('.bib-ph b').length, !!document.querySelector('#bibCmp3') && getComputedStyle(document.querySelector('#bibCmp3').closest('label')).display]);
-    if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join());
+    if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join() + ' ' + JSON.stringify(await p.evaluate(() => [location.hash, localStorage.getItem('hcc.bible'), (document.querySelector('#bibView') || {}).textContent.slice(0, 120)])));
     if (!failures.some(f => f.startsWith('parallel3'))) console.log('  ok   parallel3');
     await p.close();
+  }
+
+  // Words mode (P2-01): the chapter word by word, the place kept, a word opens its lexicon entry; on a phone it is a
+  // tool chip and the bar does not overflow
+  {
+    const p = await page(browser, 'interlinear', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.evaluate(() => { const v = document.querySelector('.bv[data-v="14"]'); window.scrollTo(0, v.getBoundingClientRect().top + scrollY - 140); }); await p.waitForTimeout(300);
+    await p.click('#bibBar [data-study="2"]'); await p.waitForSelector('.il-v', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(400);
+    const r = await p.evaluate(() => [document.querySelectorAll('.il-v').length, (document.querySelector('.il-w b') || {}).textContent, ([...document.querySelectorAll('.il-v')].find(x => x.getBoundingClientRect().top >= 120) || {dataset: {}}).dataset.v]);
+    if (r[0] !== 51 || (r[1] || '').normalize('NFC') !== 'Ἐν'.normalize('NFC')) fail('interlinear', 'John 1: ' + r.slice(0, 2).join());
+    if (Math.abs(+r[2] - 14) > 1) fail('interlinear', 'place not kept: verse ' + r[2]);
+    await p.click('.il-v[data-v="14"] .il-w >> nth=2'); await p.waitForTimeout(1500);
+    const l = await p.evaluate(() => [document.querySelector('#vsH').textContent.replace(/\s+/g, ' ').trim(), ((document.querySelector('.vw.on b') || {}).textContent || '').normalize('NFC'), /G3056/.test(document.querySelector('#vsLex').textContent)]);
+    if (l[0] !== 'John 1:14' || l[1] !== 'λόγος'.normalize('NFC') || !l[2]) fail('interlinear', 'lexicon: ' + JSON.stringify(l));
+    await p.close();
+    const q = await page(browser, 'interlinear', PHONE);
+    await q.goto(URL + '#bible~kjv~1TH~1'); await q.waitForTimeout(1500);
+    const bar = await q.evaluate(() => { const b = document.querySelector('.bib-bar'); return b.scrollWidth <= b.clientWidth; });
+    if (!bar) fail('interlinear', 'the Bible bar overflows on a phone');
+    if (!(await q.isVisible('#bibTools [data-words]'))) { await q.click('#bibBar [data-more]'); await q.waitForTimeout(300); }
+    await q.click('#bibTools [data-words]', {timeout: 8000}); await q.waitForSelector('.il-v', {timeout: 15000}).catch(() => {});
+    if (!(await q.$('.il-v'))) fail('interlinear', 'the Word by word chip does not switch the mode');
+    if (!failures.some(f => f.startsWith('interlinear'))) console.log('  ok   interlinear');
+    await q.close();
   }
 
   // Doctrine hubs (P2-04): 24 hubs from the matrix; each gathers definitions, the churches, passages, witnesses, councils
