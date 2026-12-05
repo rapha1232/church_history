@@ -162,6 +162,8 @@ reference/ref-gallery.html
 reference/ref-compare.html
 reference/ref-sidebyside.html
 reference/ref-notebook.html
+reference/ref-memory.html
+reference/ref-journal.html
 reference/ref-tree.html
 reference/ref-otd.html
 reference/ref-calendar.html

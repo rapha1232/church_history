@@ -163,11 +163,14 @@ function toast(m){ if(window.HCCToast) HCCToast(m); else alert(m); }
 var SEEN = get("hcc.seen", {}) || {};
 function seen(id){ if(!id) return; SEEN[id] = Date.now(); clearTimeout(seen.t); seen.t = setTimeout(function(){ put("hcc.seen", SEEN); }, 400); }
 function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h.split("~")[0] || "home"; }
-var RECENT = get("hcc.recent", []) || [];
+/* pages opened, newest first: their own key (hcc.recent holds the search box's recent searches, js/ux.js). Page ids that were
+   kept in hcc.recent before the two were separated are carried over once. */
+var RECENT = get("hcc.recent.pages", null);
+if(!Array.isArray(RECENT)){ RECENT = (get("hcc.recent", []) || []).filter(function(x){ return typeof x === "string" && !!art(x); }).slice(0, 12); put("hcc.recent.pages", RECENT); }
 function visit(){
   var id = hashId(); if(!art(id)) return; seen(id);
   if(/^(home|library|series|studies|ref-settings|ref-tools)$/.test(id)) return;
-  RECENT = [id].concat(RECENT.filter(function(x){ return x !== id; })).slice(0, 12); put("hcc.recent", RECENT);
+  RECENT = [id].concat(RECENT.filter(function(x){ return x !== id; })).slice(0, 12); put("hcc.recent.pages", RECENT);
 }
 addEventListener("hashchange", function(){ setTimeout(visit, 50); }); setTimeout(visit, 300);
 /* Bible tools are opened by their chips, not by the address */

@@ -351,6 +351,43 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Learn by heart and recall (P2-08); intentions and journal (P2-07); recent pages kept apart from recent searches
+  {
+    const p = await page(browser, 'memory', PHONE);
+    await p.addInitScript(() => { try { if (!sessionStorage.getItem('mm')) { sessionStorage.setItem('mm', '1'); localStorage.setItem('hcc.bnotes', JSON.stringify({'JOH.3.16': {k: true}})); localStorage.setItem('hcc.recent', JSON.stringify(['iv-6', 'nicaea'])); } } catch (e) {} });
+    await p.goto(URL + '#ref-memory');
+    await p.waitForTimeout(1200);
+    await p.click('#memMount [data-mmv="JOH.3.16"]');
+    await p.click('#memMount [data-mmp="our-father"]');
+    await p.click('#memMount [data-mm="learn"]'); await p.waitForTimeout(600);
+    const letters = await p.evaluate(() => document.querySelector('.mm-pray .mm-body').textContent);
+    if (!/^F G s l t w/.test(letters)) fail('memory', 'first letters: ' + letters.slice(0, 40));
+    await p.click('.mm-pray [data-mm="show"]'); await p.click('.mm-pray [data-mmg="4"]'); await p.waitForTimeout(300);
+    await p.keyboard.press('Escape');
+    const d = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.memory')).items.map(i => (i.d || 0) - HCCMemory.day()).join());
+    if (d !== '1,0') fail('memory', 'due in: ' + d);
+    await p.click('#memMount [data-mm="tl"]'); await p.waitForTimeout(300);
+    const q = await p.evaluate(() => [document.querySelectorAll('.mm-pray .mm-opt').length, new Set([...document.querySelectorAll('.mm-pray .mm-opt')].map(b => b.textContent)).size]);
+    if (q[0] !== 4 || q[1] !== 4) fail('memory', 'options: ' + q.join());
+    await p.click('.mm-pray .mm-opt');
+    const cite = await p.evaluate(() => { const a = document.querySelector('.mm-pray .mm-src a'); return a && document.getElementById(a.getAttribute('href').slice(1)) ? 1 : 0; });
+    if (!cite) fail('memory', 'the answer does not link to its episode');
+    await p.keyboard.press('Escape');
+    const rec = await p.evaluate(() => [JSON.parse(localStorage.getItem('hcc.recent.pages') || 'null'), document.querySelector('#q') && 1]);
+    if (!Array.isArray(rec[0]) || rec[0].indexOf('iv-6') < 0) fail('memory', 'recent pages not carried over: ' + JSON.stringify(rec[0]));
+    await p.goto(URL + '#ref-journal'); await p.waitForTimeout(800);
+    await p.fill('#jrInt', 'For a friend'); await p.press('#jrInt', 'Enter');
+    await p.fill('#jrTxt', 'A first entry'); await p.click('#jrMount [data-jr="ent"]'); await p.waitForTimeout(200);
+    await p.click('#jrMount [data-jra]'); await p.waitForTimeout(200);
+    const md = await p.evaluate(() => HCCJournal.md());
+    if (!/## Answered\n\n- For a friend/.test(md) || !/A first entry/.test(md)) fail('memory', 'journal export: ' + md.slice(0, 120));
+    await p.goto(URL + '#you'); await p.waitForTimeout(600);
+    const links = await p.evaluate(() => document.querySelectorAll('#you a[href="#ref-memory"], #you a[href="#ref-journal"]').length);
+    if (links !== 2) fail('memory', links + ' links on You');
+    if (!failures.some(f => f.startsWith('memory'))) console.log('  ok   memory');
+    await p.close();
+  }
+
   // Prayer beads and the examen (P2-06): the Rosary has 74 steps and shows the bead within a decade; the prayer rope
   // counts taps and stops at its number; nothing but the choices is stored; the examen loads Scripture and stores nothing.
   {
