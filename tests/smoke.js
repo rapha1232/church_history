@@ -696,11 +696,13 @@ async function finish(browser) {
     const lumen = await tok();
     if (lumen[0] !== 'lumen' || lumen[1] === codex[1] || lumen[2] !== codex[2]) fail('looks', 'Lumen: ' + lumen.join(' '));
     await p.click('#ref-settings [data-look-pick="stillness"]');
-    // a fresh start in a second tab of the same browser, rather than reload(): Chromium can drop file:// localStorage
-    // on a reload under load, which made this check fail at random (the same cause as parallel3)
-    const stored = await p.evaluate(() => Object.keys(localStorage).filter(k => /look/i.test(k)).map(k => k + '=' + localStorage.getItem(k)).join(' '));
-    const p2 = await p.context().newPage();
-    await p2.setViewportSize(PHONE);
+    // a fresh start with the saved storage, rather than reload(): Chromium can drop file:// localStorage on a reload
+    // under load, which made this check fail at random (the same cause as parallel3)
+    const saved = await p.evaluate(() => Object.fromEntries(Object.keys(localStorage).map(k => [k, localStorage.getItem(k)])));
+    const stored = Object.keys(saved).filter(k => /look/i.test(k)).map(k => k + '=' + saved[k]).join(' ');
+    const ctx2 = await browser.newContext({ viewport: PHONE, hasTouch: true, isMobile: true });
+    await ctx2.addInitScript(s => { for (const k in s) try { if (localStorage.getItem(k) === null) localStorage.setItem(k, s[k]); } catch (e) {} }, saved);
+    const p2 = await ctx2.newPage();
     p2.on('pageerror', e => fail('looks', 'page error: ' + e.message.split('\n')[0]));
     await p2.goto(URL + '#ref-settings'); await p2.waitForTimeout(1200);
     const tok2 = () => p2.evaluate(() => [document.documentElement.getAttribute('data-look'), getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(), document.documentElement.getAttribute('data-theme')]);
@@ -708,7 +710,7 @@ async function finish(browser) {
     if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness in a fresh start: ' + still.join(' ') + ' (stored: ' + stored + ')');
     await p2.click('#ref-settings [data-look-pick="codex"]');
     if ((await tok2())[0] !== null) fail('looks', 'Codex did not come back');
-    await p2.close();
+    await ctx2.close();
     if (!failures.some(f => f.startsWith('looks'))) console.log('  ok   looks');
     await p.close();
   }
