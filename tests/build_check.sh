@@ -47,6 +47,9 @@ echo "ok   the Church Fathers: the index matches the commentary, people and text
 python3 tools/traditions.py --check
 echo "ok   what the churches teach: every quotation verified against its source"
 
+python3 tools/passages.py --check
+echo "ok   how the churches read: every passage quotation verified against its source"
+
 python3 tools/l10n.py --check
 echo "ok   translations complete, links kept, built files current"
 

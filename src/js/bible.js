@@ -993,11 +993,19 @@ function refIndex(){
   });
   return REFIDX;
 }
+/* "How the churches read this" (P2-03): each tradition's own words, from the library's creeds, confessions and
+   catechisms (BIBX.json "tq", built and verified by tools/passages.py) */
+function trQuotes(t, label){
+  var qs = ((BX.tq || {})[t[0]+"."+t[1]+"."+t[2]] || []).filter(function(q){ return q[0] === label; });
+  if(!qs.length) return '<p class="tr-none">The documents of this tradition in the library say nothing on this passage.</p>';
+  return qs.map(function(q){ return '<blockquote class="tr-vq"><p>“'+esc(q[3])+'”</p><button type="button" class="tr-src" data-doc="'+esc(q[1])+'">'+esc(q[2])+'</button></blockquote>'; }).join("");
+}
 function commView(c, cb){
   var ob = origBook(c.b) || c.b, ch = engCh(c.ed, c.b, c.c), html = "";
   tradFor(ob, ch, c.v).forEach(function(t){
     html += '<section class="tr-card"><p class="vs-lang">How the churches read '+esc(shortName(edFor(t[0]), t[0]))+' '+t[1]+':'+t[2]+(t[3]!==t[2]?"–"+t[3]:"")+' · '+esc(t[4])+'</p>'+
-      t[5].map(function(r){ return '<div class="tr-r tr-'+r[0].toLowerCase()+'"><b>'+esc(r[0])+'</b><p>'+esc(r[1])+'</p></div>'; }).join("")+(t[6] ? '<p class="tr-note">'+esc(t[6])+'</p>' : "")+'</section>';
+      t[5].map(function(r){ return '<div class="tr-r tr-'+r[0].toLowerCase()+'"><b>'+esc(r[0])+'</b><div><p>'+esc(r[1])+'</p>'+trQuotes(t, r[0])+'</div></div>'; }).join("")+(t[6] ? '<p class="tr-note">'+esc(t[6])+'</p>' : "")+
+      '<p class="vs-cite">The readings are summaries written for this edition. Quotations are word for word from documents in the library (tools/passages.py checks each one); tap a source to open it.</p></section>';
   });
   var eps = (refIndex()[ob+"."+ch+"."+c.v] || []).map(function(id){ var a = document.getElementById(id); return a ? '<button type="button" class="tr-ep" data-gref="'+id+'">'+esc((a.dataset.ep ? a.dataset.ep + " · " : "") + a.dataset.title)+' →</button>' : ""; }).join("");
   if(eps) html += '<p class="vs-lang">In the series</p><div class="tr-eps">'+eps+'</div>';

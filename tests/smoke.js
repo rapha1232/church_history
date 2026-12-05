@@ -411,6 +411,24 @@ async function finish(browser) {
     await p.close();
   }
 
+  // How the churches read this (P2-03): the Commentary tab quotes each tradition's own documents; a source opens the
+  // document over the verse sheet
+  {
+    const p = await page(browser, 'passages', DESK);
+    await p.goto(URL + '#bible~kjv~MAT~16'); await p.waitForTimeout(1500);
+    await p.click('#bibBar [data-study="1"]'); await p.waitForTimeout(300);
+    await p.click('.bv[data-v="18"]'); await p.waitForTimeout(500);
+    await p.click('.vs-tabs [data-tab="comm"]');
+    await p.waitForSelector('.tr-vq', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => [document.querySelectorAll('.tr-card .tr-vq').length, (document.querySelector('.tr-card') || {}).textContent || '']);
+    if (r[0] < 4 || !/Vicar of Jesus Christ/.test(r[1]) || !/no other head of the Church/.test(r[1]) || !/Q\. 261/.test(r[1])) fail('passages', 'Matthew 16:18 panel: ' + r[0] + ' quotations; ' + r[1].slice(0, 200));
+    await p.click('.tr-card .tr-src >> nth=0'); await p.waitForTimeout(700);
+    const o = await p.evaluate(() => { const rd = document.querySelector('#reader'); if (!rd || rd.hidden) return 'reader not open'; const e = document.elementFromPoint(innerWidth / 2, innerHeight / 2); return rd.contains(e) ? '' : 'reader under ' + (e && e.className); });
+    if (o) fail('passages', o);
+    if (!failures.some(f => f.startsWith('passages'))) console.log('  ok   passages');
+    await p.close();
+  }
+
   // Berean Standard Bible (P1-01): the Protestant and "Just exploring" default, its credit, the verses it leaves out
   {
     const p = await page(browser, 'bsb', PHONE);

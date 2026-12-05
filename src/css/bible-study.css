@@ -199,3 +199,9 @@ span.lc-ref{cursor:default;color:var(--muted)}
 .vs-var li{margin:0 0 6px}
 .vs-var i{color:var(--muted)}
 .bv-var{color:var(--rubric);font-weight:600;margin-left:1px}
+/* how the churches read this: quotations (P2-03) */
+.tr-r>div>p{margin:0;font:14px/1.55 var(--font-ui)}
+.tr-vq{margin:6px 0 0;padding:0 0 0 10px;border-left:2px solid var(--rule)}
+.tr-r .tr-vq p{margin:0;font:italic 14px/1.5 var(--font-body)}
+.tr-src{margin:2px 0 0;padding:2px 0;min-height:24px;border:0;background:none;color:var(--lapis);font:600 12.5px/1.4 var(--font-ui);text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+.tr-r .tr-none{margin:6px 0 0;font:12.5px/1.5 var(--font-ui);color:var(--muted)}
