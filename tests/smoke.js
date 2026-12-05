@@ -380,6 +380,23 @@ async function finish(browser) {
     await q.close();
   }
 
+  // Language primers (P4-01): both alphabets, the most frequent words from the concordance, a chapter in Words mode
+  {
+    const p = await page(browser, 'primer', PHONE);
+    await p.goto(URL + '#ref-primer');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-voc li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const g = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-voc li').length, (document.querySelector('.pr-voc li b') || {}).textContent]);
+    if (g[0] !== 24 || g[1] !== 50 || g[2] !== 'ὁ') fail('primer', 'Greek: ' + g.join());
+    await p.click('[data-prl="h"]');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-voc li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const h = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-voc li').length]);
+    if (h[0] !== 22 || h[1] !== 50) fail('primer', 'Hebrew: ' + h.join());
+    await p.click('[data-prread]'); await p.waitForSelector('.il-v', {timeout: 15000}).catch(() => {});
+    if ((await p.evaluate(() => location.hash)) !== '#bible~kjv~GEN~1' || !(await p.$('.il-ws[lang="hbo"]'))) fail('primer', 'Genesis 1 does not open word by word');
+    if (!failures.some(f => f.startsWith('primer'))) console.log('  ok   primer');
+    await p.close();
+  }
+
   // Doctrine hubs (P2-04): 24 hubs from the matrix; each gathers definitions, the churches, passages, witnesses, councils
   {
     const p = await page(browser, 'hubs', PHONE);

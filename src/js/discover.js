@@ -45,6 +45,7 @@ var FEATURES = [
   ["bible:fathers", 1, "Church Fathers on a passage", "What the Fathers wrote on any chapter, verse by verse.", "commentary patristic fathers exegesis"],
   ["bible:lexicon", 1, "Greek and Hebrew lexicon", "Look up any Greek or Hebrew word: meaning, translations and every place it is used.", "strong greek hebrew word study original language"],
   ["bible:psalter", 1, "Psalter", "The Psalms arranged for daily prayer, as the churches pray them.", "psalms prayer office"],
+  ["ref-primer", 1, "Greek and Hebrew primers", "The two alphabets, the most frequent words of each Testament, and a first chapter to read word by word.", "greek hebrew alphabet learn language primer vocabulary"],
   ["bible-maps", 1, "Bible maps", "Abraham, the Exodus, the tribes, the ministry of Jesus and the journeys of Paul.", "journeys paul exodus map"],
   ["bible-canon", 1, "How the canon formed", "The lists of books, from the second century to the Reformation.", "canon books apocrypha deuterocanon"],
   ["bible-dcnt", 1, "The deuterocanon in the New Testament", "Where New Testament writers echo Wisdom, Sirach, Tobit and Maccabees.", "deuterocanonical apocrypha wisdom sirach"],

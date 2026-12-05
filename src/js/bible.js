@@ -792,6 +792,24 @@ view.addEventListener("click", function(e){
 /* ---------- word study ---------- */
 var CONC = {};
 window.__CONC = function(k, d){ CONC[k] = d; };
+/* for the language primers (js/primer.js): the n most frequent words of the Greek New Testament ("g") or the Hebrew
+   Bible ("h"), counted from the concordance, with the lexicon's form, transliteration and gloss:
+   [[strong, lemma, translit, gloss, count]]. And opening a chapter straight in the Words mode. */
+if(window.HCCBible){
+  HCCBible.vocab = function(k, n, cb){
+    script("bible/conc/"+k+".js", function(){ return !!CONC[k]; }, function(ok){
+      if(!ok) return cb(null);
+      script("bible/lex/"+k+".js", function(){ return !!LEX[k]; }, function(ok2){
+        if(!ok2) return cb(null);
+        var by = {};
+        Object.keys(CONC[k]).forEach(function(id){ var r = CONC[k][id], c = r && r[1] ? String(r[1]).split("|").length : 0, s = id.replace(/[A-Z]$/, ""); if(!by[s] || by[s][1] < c) by[s] = [id, c]; });
+        var out = Object.keys(by).map(function(s){ var e = lexEntry(by[s][0]); return e ? [s, e[0], e[1], e[3], by[s][1]] : null; }).filter(Boolean).sort(function(a, b){ return b[4] - a[4]; }).slice(0, n);
+        cb(out);
+      });
+    });
+  };
+  HCCBible.words = function(b, c){ st.il = true; st.study = false; save(); go(null, b, c || 1); };
+}
 var BOOKORDER = "GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SOL ISA JER LAM EZE DAN HOS JOE AMO OBA JON MIC NAH HAB ZEP HAG ZEC MAL MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV".split(" ");
 function wordStudy(id){
   var k = id[0] === "G" ? "g" : "h", body = $("#vsBody", sheet), me = cur;
