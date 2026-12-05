@@ -193,3 +193,9 @@ span.lc-ref{cursor:default;color:var(--muted)}
 .lc-sl b{display:block;font:600 14.5px var(--font-ui);margin:2px 0 4px}
 .lc-sr{display:flex;flex-wrap:wrap}
 .lc-sr .lc-ref{font-size:12.5px;padding:2px 9px}
+/* textual variants (P3-08) */
+.vs-h{margin:0 0 8px;font:600 14px var(--font-ui);color:var(--ink)}
+.vs-var{margin:0 0 10px;padding-left:18px;font:14px/1.5 var(--font-ui)}
+.vs-var li{margin:0 0 6px}
+.vs-var i{color:var(--muted)}
+.bv-var{color:var(--rubric);font-weight:600;margin-left:1px}

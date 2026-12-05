@@ -29,6 +29,7 @@ episodes, reference pages, study notes) is part of this repository under the sam
 |---|---|---|---|---|
 | `site/bible/orig/` | Greek and Hebrew word data per verse (TAGNT, TAHOT) | STEPBible.org | CC BY 4.0 | "STEPBible.org, CC BY 4.0" |
 | `site/bible/lex/` | Greek and Hebrew lexicons (TBESG, TBESH) and the Greek form index | STEPBible.org | CC BY 4.0 | as above |
+| `site/bible/var/` | Differences between the Textus Receptus and Nestle–Aland that change a translation (from TAGNT; `tools/variants.py`) | STEPBible.org | CC BY 4.0 | as above |
 | `site/bible/conc/` | Strong's-number concordance, built from the word data | STEPBible.org | CC BY 4.0 | as above |
 | `site/bible/names.js` | People and places in the Bible | STEPBible.org (TIPNR) | CC BY 4.0 | as above |
 | `site/bible/xref/` | Cross-references | OpenBible.info | CC BY | "Cross-references: OpenBible.info" |

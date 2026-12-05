@@ -392,6 +392,25 @@ async function finish(browser) {
     await q.close();
   }
 
+  // Textual variants (P3-08): in Study mode a dagger marks verses where the printed Greek texts differ; the verse
+  // sheet's Original tab says how
+  {
+    const p = await page(browser, 'variants', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.click('#bibBar [data-study="1"]');
+    await p.waitForSelector('.bv[data-v="18"] .bv-var', {timeout: 15000}).catch(() => {});
+    const d = await p.evaluate(() => [!!document.querySelector('.bv[data-v="18"] .bv-var'), !!document.querySelector('.bv[data-v="14"] .bv-var')]);
+    if (!d[0] || d[1]) fail('variants', 'daggers on John 1:18 and 1:14: ' + d.join());
+    await p.click('.bv[data-v="18"]');
+    await p.waitForSelector('.vs-var', {timeout: 15000}).catch(() => {});
+    const t = await p.evaluate(() => ((document.querySelector('.vs-var') || {}).textContent || '').normalize('NFC'));
+    if (!/A different word/.test(t) || t.indexOf('υἱός'.normalize('NFC')) < 0) fail('variants', 'John 1:18 sheet: ' + t.slice(0, 160));
+    await p.click('#bibBar [data-study="0"]'); await p.waitForTimeout(300);
+    if (await p.$('.bv-var')) fail('variants', 'daggers stay after leaving Study mode');
+    if (!failures.some(f => f.startsWith('variants'))) console.log('  ok   variants');
+    await p.close();
+  }
+
   // Berean Standard Bible (P1-01): the Protestant and "Just exploring" default, its credit, the verses it leaves out
   {
     const p = await page(browser, 'bsb', PHONE);
