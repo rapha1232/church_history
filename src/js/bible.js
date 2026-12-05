@@ -866,6 +866,42 @@ function lxxSection(c, cb){
     });
   });
 }
+/* ---------- textual variants: where the printed Greek texts differ (roadmap P3-08, F-06) ----------
+   From STEPBible's TAGNT, which records for each word which editions have it. Only differences that change a
+   translation are kept (tools/variants.py). The Textus Receptus stands behind the KJV; Nestle-Aland (NA28) behind most
+   modern Bibles. In Study mode verses with a larger difference get a dagger. */
+var VAR = null; window.__VAR = function(d){ VAR = d; };
+function varLoad(cb){ script("bible/var/nt.js", function(){ return !!VAR; }, cb); }
+function varBig(x){ return !!x && (!!x.b || ((x.k||[]).length + (x.n||[]).length) >= 3 || !!(x.s||[]).length); }
+function varWords(a){ return '<span lang="grc">'+a.map(function(w){ return esc(w[0]); }).join(" ")+'</span> <i>('+a.map(function(w){ return esc(w[2]); }).join(" ")+')</i>'; }
+function varCite(){ return '<p class="vs-cite">Variant data: STEPBible TAGNT (Tyndale House, Cambridge), CC BY 4.0. Only differences that change a translation are listed.</p>'; }
+function varSection(c, cb){
+  var ob = origBook(c.b); if(!ob || !NTB[ob]) return cb("");
+  varLoad(function(ok){
+    if(!ok) return cb("");
+    var x = VAR[ob+"."+c.c+"."+c.v], h = '<h4 class="vs-h">How the Greek texts differ here</h4>';
+    if(!x) return cb(h + '<p class="vs-none">The Textus Receptus (behind the KJV) and Nestle–Aland (behind most modern Bibles) agree here in every word that would change a translation.</p>' + varCite());
+    var out = [];
+    if(x.b) out.push('<li><b>In double brackets in Nestle–Aland.</b> Its editors print this verse, or part of it, but judge that it was not part of the original text. Many Bibles set such passages apart or add a note.</li>');
+    if(x.k) out.push('<li><b>Only in the Textus Receptus</b> (and so in the KJV): '+varWords(x.k)+'</li>');
+    if(x.n) out.push('<li><b>Only in Nestle–Aland:</b> '+varWords(x.n)+'</li>');
+    (x.s||[]).forEach(function(w){ out.push('<li><b>A different word.</b> Nestle–Aland: <span lang="grc">'+esc(w[0])+'</span> <i>('+esc(w[2])+')</i>; Textus Receptus: <span lang="grc">'+esc(w[3])+'</span> <i>('+esc(w[5])+')</i></li>'); });
+    cb(h + '<ul class="vs-var">' + out.join("") + '</ul><p class="vs-note">Both are printed editions made from many handwritten copies. Where they differ, translators choose; the difference is usually noted at the foot of the page.</p>' + varCite());
+  });
+}
+function varMark(){
+  if(mode !== "read" || !st.study || st.il) return; var ob = origBook(st.b); if(!ob || !NTB[ob]) return;
+  var b = st.b, c = st.c;
+  varLoad(function(ok){
+    if(!ok || st.b !== b || st.c !== c) return;
+    $$(".bv[data-v]", view).forEach(function(el){
+      if(el.querySelector(".bv-var") || !varBig(VAR[ob+"."+c+"."+el.dataset.v])) return;
+      var m = document.createElement("sup"); m.className = "bv-var"; m.textContent = "†"; m.title = "The Greek texts differ here";
+      var n = el.querySelector("sup"); if(n && n.nextSibling) el.insertBefore(m, n.nextSibling); else el.appendChild(m);
+    });
+  });
+}
+new MutationObserver(function(){ varMark(); }).observe(view, {childList:true});
 /* ---------- Words: the chapter word by word (roadmap P2-01, F-03) ----------
    Each verse as blocks of the original word, its transliteration and an English gloss (STEPBible data, the same as the
    verse sheet's Original tab), with the verse in the edition being read beneath. A tap on a word opens its lexicon
@@ -894,7 +930,7 @@ function setMode(n){
   var il = n === "2" ? !st.il : false, on = n === "1";
   if(n === "2" && !il){ on = !!st.study; }
   if(il !== !!st.il){ var at = topVerse(); st.il = il; if(il) st.study = false; else st.study = on; save(); setBar(); wordsMark(); haptic("tick"); hideAct(); closeSheet(); render({keep: true, anchor: at}); return; }
-  if(!!st.study === on) return; st.study = on; save(); setBar(); haptic("tick"); hideAct(); if(!on) closeSheet(); else studyAuto();
+  if(!!st.study === on) return; st.study = on; save(); setBar(); haptic("tick"); hideAct(); if(!on){ closeSheet(); $$(".bv-var", view).forEach(function(x){ x.parentNode.removeChild(x); }); } else { studyAuto(); varMark(); }
 }
 function wordsMark(){ var w = tools && tools.querySelector("[data-words]"); if(w) w.setAttribute("aria-pressed", String(!!st.il)); }
 /* the verse nearest the top of the screen, to keep the place when the mode changes */
@@ -906,7 +942,7 @@ function origView2(c, cb){
   var ob = origBook(c.b), hasO = ob && HASORIG[ob];
   function withLxx(h){ lxxSection(c, function(x){ cb(h + (x ? '<hr class="vs-hr">' + x + '<p class="vs-cite">Greek text: Brenton’s Septuagint (public domain). Lexicon links use word forms from the Greek New Testament, so some Septuagint words are not matched.</p>' : "")); }); }
   if(!hasO) return lxxSection(c, function(x){ cb(x ? x + '<p class="vs-cite">There is no Hebrew original in this data for '+esc(bname(c.ed, c.b))+'. Greek text: Brenton’s Septuagint (public domain).</p>' : '<p class="vs-none">No original-language text is available for this verse.</p>'); });
-  origView(c, withLxx);
+  origView(c, function(h){ varSection(c, function(v){ withLxx(h + (v ? '<hr class="vs-hr">' + v : "")); }); });
 }
 var _lexView = lexView;
 lexView = function(btn){
