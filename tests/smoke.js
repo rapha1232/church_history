@@ -344,10 +344,257 @@ async function finish(browser) {
     await p.selectOption('#bibCmp3', 'web'); await p.waitForTimeout(1500);
     const w = await p.evaluate(() => [document.querySelectorAll('.bib-par.three .bib-ph b').length, document.querySelectorAll('.bib-row')[0].children.length]);
     if (w[0] !== 3 || w[1] !== 3) fail('parallel3', 'wide: ' + w.join());
-    await p.setViewportSize({width: 390, height: 844}); await p.reload(); await p.waitForTimeout(1800);
+    await p.setViewportSize({width: 390, height: 844});
+    // redraw at phone width by opening the next chapter, not by reloading: Chromium can lose a file:// page's localStorage
+    // on reload when the machine is busy (seen in CI and reproduced locally), which is not something the app can control
+    await p.evaluate(() => { location.hash = '#bible~kjv~JOH~2'; });
+    await p.waitForFunction(() => document.querySelectorAll('.bib-ph b').length >= 2, null, {timeout: 15000}).catch(() => {}); await p.waitForTimeout(300);
     const n = await p.evaluate(() => [document.querySelectorAll('.bib-ph b').length, !!document.querySelector('#bibCmp3') && getComputedStyle(document.querySelector('#bibCmp3').closest('label')).display]);
-    if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join());
+    if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join() + ' ' + JSON.stringify(await p.evaluate(() => [location.hash, localStorage.getItem('hcc.bible'), (document.querySelector('#bibView') || {}).textContent.slice(0, 120)])));
     if (!failures.some(f => f.startsWith('parallel3'))) console.log('  ok   parallel3');
+    await p.close();
+  }
+
+  // Words mode (P2-01): the chapter word by word, the place kept, a word opens its lexicon entry; on a phone it is a
+  // tool chip and the bar does not overflow
+  {
+    const p = await page(browser, 'interlinear', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.evaluate(() => { const v = document.querySelector('.bv[data-v="14"]'); window.scrollTo(0, v.getBoundingClientRect().top + scrollY - 140); }); await p.waitForTimeout(300);
+    await p.click('#bibBar [data-study="2"]'); await p.waitForSelector('.il-v', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(400);
+    const r = await p.evaluate(() => [document.querySelectorAll('.il-v').length, (document.querySelector('.il-w b') || {}).textContent, ([...document.querySelectorAll('.il-v')].find(x => x.getBoundingClientRect().top >= 120) || {dataset: {}}).dataset.v]);
+    if (r[0] !== 51 || (r[1] || '').normalize('NFC') !== 'Ἐν'.normalize('NFC')) fail('interlinear', 'John 1: ' + r.slice(0, 2).join());
+    if (Math.abs(+r[2] - 14) > 1) fail('interlinear', 'place not kept: verse ' + r[2]);
+    await p.click('.il-v[data-v="14"] .il-w >> nth=2'); await p.waitForTimeout(1500);
+    const l = await p.evaluate(() => [document.querySelector('#vsH').textContent.replace(/\s+/g, ' ').trim(), ((document.querySelector('.vw.on b') || {}).textContent || '').normalize('NFC'), /G3056/.test(document.querySelector('#vsLex').textContent)]);
+    if (l[0] !== 'John 1:14' || l[1] !== 'λόγος'.normalize('NFC') || !l[2]) fail('interlinear', 'lexicon: ' + JSON.stringify(l));
+    await p.close();
+    const q = await page(browser, 'interlinear', PHONE);
+    await q.goto(URL + '#bible~kjv~1TH~1'); await q.waitForTimeout(1500);
+    const bar = await q.evaluate(() => { const b = document.querySelector('.bib-bar'); return b.scrollWidth <= b.clientWidth; });
+    if (!bar) fail('interlinear', 'the Bible bar overflows on a phone');
+    if (!(await q.isVisible('#bibTools [data-words]'))) { await q.click('#bibBar [data-more]'); await q.waitForTimeout(300); }
+    await q.click('#bibTools [data-words]', {timeout: 8000}); await q.waitForSelector('.il-v', {timeout: 15000}).catch(() => {});
+    if (!(await q.$('.il-v'))) fail('interlinear', 'the Word by word chip does not switch the mode');
+    if (!failures.some(f => f.startsWith('interlinear'))) console.log('  ok   interlinear');
+    await q.close();
+  }
+
+  // Language primers (P4-01): both alphabets, the most frequent words from the concordance, a chapter in Words mode
+  {
+    const p = await page(browser, 'primer', PHONE);
+    await p.goto(URL + '#ref-primer');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-voc li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const g = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-voc li').length, (document.querySelector('.pr-voc li b') || {}).textContent]);
+    if (g[0] !== 24 || g[1] !== 50 || g[2] !== 'ὁ') fail('primer', 'Greek: ' + g.join());
+    await p.click('[data-prl="h"]');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-voc li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const h = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-voc li').length]);
+    if (h[0] !== 22 || h[1] !== 50) fail('primer', 'Hebrew: ' + h.join());
+    await p.click('[data-prread]'); await p.waitForSelector('.il-v', {timeout: 15000}).catch(() => {});
+    if ((await p.evaluate(() => location.hash)) !== '#bible~kjv~GEN~1' || !(await p.$('.il-ws[lang="hbo"]'))) fail('primer', 'Genesis 1 does not open word by word');
+    if (!failures.some(f => f.startsWith('primer'))) console.log('  ok   primer');
+    await p.close();
+  }
+
+  // Doctrine hubs (P2-04): 24 hubs from the matrix; each gathers definitions, the churches, passages, witnesses, councils
+  {
+    const p = await page(browser, 'hubs', PHONE);
+    await p.goto(URL + '#ref-hubs'); await p.waitForTimeout(1500);
+    const n = await p.$$eval('.hb-idx a', a => a.length);
+    if (n < 24) fail('hubs', n + ' hubs');
+    await p.goto(URL + '#ref-hubs~eucharist'); await p.waitForTimeout(2500);
+    const r = await p.evaluate(() => {
+      const S = {}; document.querySelectorAll('.hb-sec').forEach(s => { S[s.querySelector('h3').textContent] = s; });
+      return [Object.keys(S).join('|'), S['What the churches teach'] ? S['What the churches teach'].querySelectorAll('tr').length : 0,
+        S['Key passages'] ? [...S['Key passages'].querySelectorAll('.hb-vt')].filter(x => x.textContent.length > 10).length : 0,
+        S['Witnesses through the centuries'] ? S['Witnesses through the centuries'].querySelectorAll('li').length : 0,
+        S['Councils'] ? [...S['Councils'].querySelectorAll('b')].map(b => b.textContent).join() : ''];
+    });
+    if (r[1] !== 12) fail('hubs', 'churches: ' + r[1]);
+    if (r[2] < 5) fail('hubs', 'passages with text: ' + r[2]);
+    if (r[3] < 5) fail('hubs', 'witnesses: ' + r[3]);
+    if (!/Lateran IV/.test(r[4]) || !/Trent/.test(r[4])) fail('hubs', 'councils: ' + r[4]);
+    await p.goto(URL + '#ref-hubs~trinity'); await p.waitForTimeout(1200);
+    const c = await p.evaluate(() => [...document.querySelectorAll('.hb-sec')].map(s => s.textContent).join(' '));
+    if (!/Nicaea I/.test(c) || /Council of Arles/.test(c)) fail('hubs', 'Trinity councils are wrong');
+    if (!failures.some(f => f.startsWith('hubs'))) console.log('  ok   hubs');
+    await p.close();
+  }
+
+  // Class mode (P3-05): notes and questions on a study, presenting a study and a Bible passage
+  {
+    const p = await page(browser, 'class-mode', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.click('.bv[data-v="1"]'); await p.waitForTimeout(400); await p.click('[data-a="present"]'); await p.waitForTimeout(500);
+    const b = await p.evaluate(() => [document.querySelector('.pz-h').textContent, document.querySelector('.pz-body').textContent, parseFloat(getComputedStyle(document.querySelector('.pz-body p')).fontSize)]);
+    if (b[0] !== 'John 1:1–3') fail('class-mode', 'first slide: ' + b[0]);
+    if (!/^1 In the beginning/.test(b[1])) fail('class-mode', 'slide text: ' + b[1].slice(0, 40));
+    if (b[2] < 26) fail('class-mode', 'slide text only ' + b[2] + 'px');
+    await p.keyboard.press('ArrowRight'); await p.waitForTimeout(150);
+    if ((await p.textContent('.pz-h')) !== 'John 1:4–6') fail('class-mode', 'arrow key does not advance');
+    await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+    await p.goto(URL + '#studies'); await p.waitForTimeout(800); await p.click('[data-st="new"]'); await p.waitForTimeout(800);
+    await p.click('.st-class summary'); await p.fill('#stLead', 'Read John 1 first.'); await p.fill('#stQs', 'What is the Word?\nWho is John?'); await p.waitForTimeout(600);
+    const s = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.studies')).list[0]);
+    if (s.lead !== 'Read John 1 first.' || (s.qs || []).length !== 2) fail('class-mode', 'notes not saved: ' + JSON.stringify([s.lead, s.qs]));
+    await p.click('[data-st="present"]'); await p.waitForTimeout(500); await p.keyboard.press('End'); await p.waitForTimeout(150);
+    if ((await p.$$('.pz-body li')).length !== 2) fail('class-mode', 'no question slide');
+    if (!failures.some(f => f.startsWith('class-mode'))) console.log('  ok   class-mode');
+    await p.close();
+  }
+
+  // Workspaces (P3-06): a named set of places; the bar on every page; a Bible place brings back its comparison edition
+  {
+    const p = await page(browser, 'workspaces', DESK);
+    await p.goto(URL + '#bible~kjv~JOH~1'); await p.waitForTimeout(1500);
+    await p.selectOption('#bibCmp', 'web'); await p.waitForTimeout(300);
+    await p.goto(URL + '#ref-councils'); await p.waitForTimeout(600);
+    await p.goto(URL + '#ref-workspaces'); await p.waitForTimeout(800);
+    await p.fill('#wsName', 'Nicaea'); await p.click('[data-ws="new"]'); await p.waitForTimeout(1500);
+    const r = await p.evaluate(() => [location.hash, document.querySelectorAll('.ws-bar .ws-places a').length, !!document.querySelector('#bible .ws-bar')]);
+    if (r[0] !== '#bible~kjv~JOH~1' || r[1] < 2 || !r[2]) fail('workspaces', 'open: ' + r.join());
+    await p.selectOption('#bibCmp', ''); await p.waitForTimeout(300);
+    await p.click('.ws-bar [data-wsv="1"]'); await p.waitForTimeout(800);
+    await p.goto(URL + '#ref-zoom'); await p.waitForTimeout(800);
+    await p.click('[data-wsadd]'); await p.waitForTimeout(300);
+    const n = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.workspaces'))[0].pages.length);
+    if (n !== 3) fail('workspaces', 'add this page: ' + n + ' places');
+    await p.click('.ws-bar [data-wsv="0"]'); await p.waitForTimeout(1500);
+    const c = await p.evaluate(() => [location.hash, document.querySelector('#bibCmp').value]);
+    if (c[1] !== 'web') fail('workspaces', 'comparison edition not restored: ' + c.join());
+    await p.click('.ws-bar [data-wsclose]'); await p.waitForTimeout(300);
+    if (await p.evaluate(() => !document.querySelector('.ws-bar').hidden)) fail('workspaces', 'bar stays after closing');
+    if (!failures.some(f => f.startsWith('workspaces'))) console.log('  ok   workspaces');
+    await p.close();
+  }
+
+  // Synchronised timeline (P3-03): New Testament dates, the spread and a doctrine's witnesses on the line, and the span
+  // in view listed lane by lane
+  {
+    const p = await page(browser, 'sync-timeline', PHONE);
+    await p.goto(URL + '#ref-zoom'); await p.waitForTimeout(1500);
+    await p.click('[data-tr="-200,150"]'); await p.waitForTimeout(500);
+    const r = await p.evaluate(() => [document.querySelectorAll('.tl-it.l-nt').length, document.querySelectorAll('.tl-it.l-nt.disp').length, document.querySelectorAll('.tl-it.l-sp').length,
+      [...document.querySelectorAll('.tl-col h4')].map(h => h.firstChild.textContent.trim())]);
+    if (r[0] !== 27) fail('sync-timeline', r[0] + ' New Testament books on the line');
+    if (r[1] < 5) fail('sync-timeline', 'only ' + r[1] + ' disputed datings marked');
+    if (!r[2]) fail('sync-timeline', 'no spread on the line');
+    if (!['Episodes', 'New Testament written', 'Spread'].every(x => r[3].includes(x))) fail('sync-timeline', 'span list: ' + r[3].join());
+    await p.click('[data-tall="nt"]'); await p.waitForTimeout(200);
+    const n = await p.evaluate(() => [document.querySelectorAll('[data-lane="nt"] .tl-row').length, document.activeElement.classList.contains('tl-row')]);
+    if (n[0] !== 27 || !n[1]) fail('sync-timeline', 'show all: ' + n.join());
+    await p.selectOption('#tlDoc', 'rome'); await p.waitForTimeout(800);
+    const d = await p.evaluate(() => document.querySelectorAll('.tl-it.l-dc').length);
+    if (d < 5) fail('sync-timeline', 'doctrine witnesses: ' + d);
+    if (!failures.some(f => f.startsWith('sync-timeline'))) console.log('  ok   sync-timeline');
+    await p.close();
+  }
+
+  // Pilgrim mode (P4-03): the places nearest the reader (an opt-in position, never stored) or a chosen place
+  {
+    const ctx = await browser.newContext({viewport: PHONE, geolocation: {latitude: 31.78, longitude: 35.23}, permissions: ['geolocation']});
+    const p = await ctx.newPage();
+    p.on('pageerror', e => fail('pilgrim', e.message));
+    await p.goto(URL + '#ref-places'); await p.waitForTimeout(1200);
+    await p.click('[data-plnear]'); await p.waitForTimeout(800);
+    const r = await p.evaluate(() => [document.querySelector('#plNearH') && document.querySelector('#plNearH').textContent, document.querySelector('.pl-nearest li b') && document.querySelector('.pl-nearest li b').textContent,
+      Object.keys(localStorage).filter(k => /31\.78|35\.23/.test(localStorage.getItem(k) || '')).length]);
+    if (r[0] !== 'Nearest to you' || r[1] !== 'Jerusalem') fail('pilgrim', 'near me: ' + r.join());
+    if (r[2]) fail('pilgrim', 'the position was stored');
+    await p.selectOption('#plFrom', 'nicaea'); await p.waitForTimeout(300);
+    const n = await p.evaluate(() => document.querySelector('.pl-nearest li b').textContent);
+    if (n !== 'Chalcedon') fail('pilgrim', 'nearest to Nicaea: ' + n);
+    await p.goto(URL + '#ref-places~alexandria'); await p.waitForTimeout(800);
+    if (!(await p.$('a[href="#ref-threads~pl-alexandria"]'))) fail('pilgrim', 'no thread link on a place');
+    if (!failures.some(f => f.startsWith('pilgrim'))) console.log('  ok   pilgrim');
+    await ctx.close();
+  }
+
+  // Threads (P3-02): a person or a place followed through the episodes, in series order, with the paragraphs that name
+  // them and no citation apparatus
+  {
+    const p = await page(browser, 'threads', PHONE);
+    await p.goto(URL + '#ref-threads');
+    await p.waitForTimeout(1200);
+    await p.fill('#thQ', 'athanas'); await p.press('#thQ', 'Enter'); await p.waitForTimeout(800);
+    const r = await p.evaluate(() => {
+      const eps = [...document.querySelectorAll('.th-tl .th-ep a')].map(a => a.getAttribute('href').slice(1)), O = window.__DATA__.order;
+      const idx = eps.map(e => O.indexOf(e));
+      return [location.hash, eps.length, idx.every((v, i) => !i || v > idx[i - 1]), document.querySelectorAll('.th-tl mark').length, [...document.querySelectorAll('.th-p')].filter(x => /Checked against|· checked/.test(x.textContent)).length];
+    });
+    if (r[0] !== '#ref-threads~p-athanasius' || r[1] < 10) fail('threads', 'Athanasius: ' + r.slice(0, 2).join());
+    if (!r[2]) fail('threads', 'episodes are not in series order');
+    if (r[3] < 10) fail('threads', 'only ' + r[3] + ' highlighted mentions');
+    if (r[4]) fail('threads', r[4] + ' paragraphs from the notes or citations');
+    await p.goto(URL + '#ref-threads~pl-alexandria'); await p.waitForTimeout(800);
+    const a = await p.evaluate(() => document.querySelectorAll('.th-tl > li').length);
+    if (a < 30) fail('threads', 'Alexandria: ' + a + ' episodes');
+    if (!failures.some(f => f.startsWith('threads'))) console.log('  ok   threads');
+    await p.close();
+  }
+
+  // Arabic interface (P2-12): the top bar and tab bar read right to left, every tab is labelled in Arabic, the back arrow
+  // points right, Arabic paragraphs take their own direction and English ones keep theirs
+  {
+    const p = await page(browser, 'arabic', PHONE);
+    await p.addInitScript(() => { try { localStorage.setItem('hcc.lang', '"ar"'); } catch (e) {} });
+    await p.goto(URL + '#iv-6');
+    await p.waitForTimeout(1500);
+    const r = await p.evaluate(() => {
+      const tabs = [...document.querySelectorAll('.ed21-tabs [data-sec]')];
+      const x = tabs.map(b => b.getBoundingClientRect().left);
+      const back = document.querySelector('.hn-back svg');
+      return [getComputedStyle(document.querySelector('.topbar')).direction, x[0] > x[x.length - 1], tabs.filter(b => /[A-Za-z]/.test(b.textContent)).map(b => b.textContent).join('|'),
+        back ? getComputedStyle(back).transform : 'none', document.querySelector('.co-act') ? document.querySelector('.co-act').textContent.indexOf('Start episode') : -1];
+    });
+    if (r[0] !== 'rtl' || !r[1]) fail('arabic', 'bars not mirrored: ' + r.slice(0, 2).join());
+    if (r[2]) fail('arabic', 'tabs still in English: ' + r[2]);
+    if (!/matrix\(-1/.test(r[3])) fail('arabic', 'back arrow not flipped: ' + r[3]);
+    if (r[4] >= 0) fail('arabic', '"Start episode" not translated');
+    await p.goto(URL + '#ref-settings'); await p.waitForTimeout(800);
+    const s = await p.evaluate(() => { const h = document.querySelector('#ref-settings h2'), r = document.createRange(); r.selectNodeContents(h); const q = r.getBoundingClientRect(), a = h.getBoundingClientRect(); return [h.textContent, a.right - q.right < q.left - a.left]; });
+    if (!s[1]) fail('arabic', 'the Arabic heading "' + s[0] + '" is not set from the right');
+    const sw = await p.evaluate(() => { const x = document.querySelector('#ref-settings input.switch'); return x ? x.getBoundingClientRect().width : 0; });
+    if (sw !== 44) fail('arabic', 'the settings switch is ' + sw + 'px wide, not 44');
+    if (!failures.some(f => f.startsWith('arabic'))) console.log('  ok   arabic');
+    await p.close();
+  }
+
+  // Learn by heart and recall (P2-08); intentions and journal (P2-07); recent pages kept apart from recent searches
+  {
+    const p = await page(browser, 'memory', PHONE);
+    await p.addInitScript(() => { try { if (!sessionStorage.getItem('mm')) { sessionStorage.setItem('mm', '1'); localStorage.setItem('hcc.bnotes', JSON.stringify({'JOH.3.16': {k: true}})); localStorage.setItem('hcc.recent', JSON.stringify(['iv-6', 'nicaea'])); } } catch (e) {} });
+    await p.goto(URL + '#ref-memory');
+    await p.waitForTimeout(1200);
+    await p.click('#memMount [data-mmv="JOH.3.16"]');
+    await p.click('#memMount [data-mmp="our-father"]');
+    await p.click('#memMount [data-mm="learn"]'); await p.waitForTimeout(600);
+    const letters = await p.evaluate(() => document.querySelector('.mm-pray .mm-body').textContent);
+    if (!/^F G s l t w/.test(letters)) fail('memory', 'first letters: ' + letters.slice(0, 40));
+    await p.click('.mm-pray [data-mm="show"]'); await p.click('.mm-pray [data-mmg="4"]'); await p.waitForTimeout(300);
+    await p.keyboard.press('Escape');
+    const d = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.memory')).items.map(i => (i.d || 0) - HCCMemory.day()).join());
+    if (d !== '1,0') fail('memory', 'due in: ' + d);
+    await p.click('#memMount [data-mm="tl"]'); await p.waitForTimeout(300);
+    const q = await p.evaluate(() => [document.querySelectorAll('.mm-pray .mm-opt').length, new Set([...document.querySelectorAll('.mm-pray .mm-opt')].map(b => b.textContent)).size]);
+    if (q[0] !== 4 || q[1] !== 4) fail('memory', 'options: ' + q.join());
+    await p.click('.mm-pray .mm-opt');
+    const cite = await p.evaluate(() => { const a = document.querySelector('.mm-pray .mm-src a'); return a && document.getElementById(a.getAttribute('href').slice(1)) ? 1 : 0; });
+    if (!cite) fail('memory', 'the answer does not link to its episode');
+    await p.keyboard.press('Escape');
+    const rec = await p.evaluate(() => [JSON.parse(localStorage.getItem('hcc.recent.pages') || 'null'), document.querySelector('#q') && 1]);
+    if (!Array.isArray(rec[0]) || rec[0].indexOf('iv-6') < 0) fail('memory', 'recent pages not carried over: ' + JSON.stringify(rec[0]));
+    await p.goto(URL + '#ref-journal'); await p.waitForTimeout(800);
+    await p.fill('#jrInt', 'For a friend'); await p.press('#jrInt', 'Enter');
+    await p.fill('#jrTxt', 'A first entry'); await p.click('#jrMount [data-jr="ent"]'); await p.waitForTimeout(200);
+    await p.click('#jrMount [data-jra]'); await p.waitForTimeout(200);
+    const md = await p.evaluate(() => HCCJournal.md());
+    if (!/## Answered\n\n- For a friend/.test(md) || !/A first entry/.test(md)) fail('memory', 'journal export: ' + md.slice(0, 120));
+    await p.goto(URL + '#you'); await p.waitForTimeout(600);
+    const links = await p.evaluate(() => document.querySelectorAll('#you a[href="#ref-memory"], #you a[href="#ref-journal"]').length);
+    if (links !== 2) fail('memory', links + ' links on You');
+    if (!failures.some(f => f.startsWith('memory'))) console.log('  ok   memory');
     await p.close();
   }
 

@@ -57,7 +57,11 @@ function study(s){
     n += items.length; if(n > LIM.items) return {ok: false, error: "The study in this file has more than " + LIM.items + " items."};
     sides.push({label: str(sd.label || (i ? "Against" : "For"), LIM.label), items: items.map(item).filter(Boolean)});
   }
-  return {ok: true, value: {id: str(s.id, LIM.id), title: str(s.title || "Imported study", LIM.title), overview: str(s.overview), sides: sides}, count: n};
+  var v = {id: str(s.id, LIM.id), title: str(s.title || "Imported study", LIM.title), overview: str(s.overview), sides: sides};
+  /* class mode (P3-05): the teacher's notes and discussion questions travel with the study */
+  if(s.lead) v.lead = str(s.lead);
+  if(Array.isArray(s.qs)){ var q = s.qs.filter(function(x){ return typeof x === "string" && x.trim(); }).slice(0, 30).map(function(x){ return str(x, 500); }); if(q.length) v.qs = q; }
+  return {ok: true, value: v, count: n};
 }
 
 /* a shared study file: {app, kind: "study", v, study} */

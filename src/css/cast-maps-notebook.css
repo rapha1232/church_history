@@ -156,9 +156,9 @@ article.swipe-r{animation:swr .32s var(--ease)}
 /* settings sheet (app) */
 .setrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--rule);font:14px var(--font-ui)}
 .setrow input[type=time]{font:14px var(--font-ui);padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
-.switch{appearance:none;width:44px;height:26px;border-radius:999px;background:var(--rule);position:relative;cursor:pointer;transition:background .2s;flex:none}
-.switch::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .25s var(--ease)}
-.switch:checked{background:var(--rubric)}.switch:checked::after{transform:translateX(18px)}
+input[type="checkbox"].switch{appearance:none;width:44px;height:26px;border-radius:999px;background:var(--rule);position:relative;cursor:pointer;transition:background .2s;flex:none}
+input[type="checkbox"].switch::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .25s var(--ease)}
+input[type="checkbox"].switch:checked{background:var(--rubric)}input[type="checkbox"].switch:checked::after{transform:translateX(18px)}
 
 @media (prefers-reduced-motion: reduce){
   .sb-media img,.cmp .w,.pin.pop .halo,article.swipe-l,article.swipe-r{animation:none!important;transition:none!important;transform:none!important;opacity:1;stroke-dashoffset:0}

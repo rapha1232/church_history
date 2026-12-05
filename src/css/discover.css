@@ -122,3 +122,73 @@ article.wide>.dv-further{max-width:none}
 .l10n-v{font:600 13px var(--font-ui);color:var(--muted)}
 .l10n-pop{margin-top:8px;padding-top:8px;border-top:1px solid var(--rule)}
 .l10n-t{display:block;font:13px/1.35 var(--font-ui);color:var(--muted);margin-top:2px}
+
+/* Arabic interface (roadmap P2-12): the app's own chrome reads right to left (the top bar and the tab bar, whose order
+   mirrors, and the back arrow, which points right). The history, the Bible in English and other English text stay left
+   to right; Arabic content blocks set dir="rtl" themselves (js/l10n.js, the Arabic Bible). */
+html[lang="ar"] .topbar,html[lang="ar"] .tabbar{direction:rtl}
+html[lang="ar"] .hn-back svg{transform:scaleX(-1)}
+html[lang="ar"] #q{unicode-bidi:plaintext;text-align:start}
+html[lang="ar"] #results{direction:ltr;text-align:left}
+/* each paragraph takes its direction from its own text: Arabic paragraphs (translated settings, labels, summaries) read
+   right to left and English ones keep reading left to right, in the same page */
+html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,small,.lede){unicode-bidi:plaintext}
+
+/* Threads (#ref-threads, js/threads.js) */
+#thQ{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--elev);color:var(--ink);font:15px var(--font-ui)}
+.th-list{list-style:none;margin:6px 0 18px;padding:0}
+.th-list a{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink);min-height:44px}
+.th-list b{font:600 1rem/1.35 var(--font-display)}
+.th-list span{font:12.5px/1.4 var(--font-ui);color:var(--muted)}
+.th-th{margin:8px 0 0}
+.th-th h3{font:600 1.6rem/1.2 var(--font-display);margin:0 0 6px;color:var(--ink)}
+.th-d{font:14px var(--font-ui);color:var(--muted);margin:0 0 8px}
+.th-s{font:1rem/1.6 var(--font-display);color:var(--ink);margin:0 0 8px}
+.th-more{font:14px var(--font-ui);margin:0 0 18px}
+.th-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--rule)}
+.th-tl>li{position:relative;padding:0 0 20px 6px}
+.th-tl>li::before{content:"";position:absolute;left:-25px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--rubric)}
+.th-ep{margin:0 0 6px;font:600 15px/1.4 var(--font-ui)}
+.th-ep span{font:600 11.5px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--rubric);margin-right:4px}
+.th-p{font:.98rem/1.65 var(--font-display);color:var(--ink);margin:0 0 8px}
+.th-p mark{background:color-mix(in srgb,var(--rubric) 20%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.th-sum span{font:600 12px var(--font-ui);color:var(--muted)}
+/* pilgrim mode on #ref-places (js/places.js) */
+.pl-near{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0}
+.pl-near select{min-height:40px;max-width:100%;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:var(--elev);color:var(--ink);font:14px var(--font-ui)}
+.pl-privacy{font:13px/1.5 var(--font-ui);color:var(--muted);margin:8px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#plNearH:focus{outline:none}
+/* doctrine hubs (js/hubs.js) */
+.hb-idx{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.hb-idx a{display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;color:var(--ink);text-decoration:none;font:16px var(--font-ui)}
+.hb-idx a:hover{border-color:var(--accent);color:var(--accent)}
+.hb-h{font:600 clamp(26px,4vw,36px)/1.15 var(--font-display);margin:8px 0 10px}
+.hb-h:focus{outline:none}
+.hb-toc ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 8px;padding:0}
+.hb-toc a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;font:14px var(--font-ui)}
+.hb-sec{margin:28px 0 0}
+.hb-sec h3{font:600 12px var(--font-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.hb-sec h3:focus{outline:none}
+.hb-dl dt{font:600 15px var(--font-ui);margin:12px 0 2px;text-transform:capitalize}
+.hb-dl dd{margin:0;font:16px/1.55 var(--font-body)}
+.hb-tr{width:100%}
+.hb-tr th{text-align:left;font:600 14px var(--font-ui);white-space:nowrap;padding:8px 12px 8px 0;vertical-align:top;width:1%}
+.hb-tr td{font:15px/1.5 var(--font-body);padding:8px 0}
+@media (max-width:520px){.hb-tr th,.hb-tr td{display:block;width:auto;padding:0}.hb-tr tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule)}.hb-tr th{white-space:normal}}
+.hb-note{font:14px/1.5 var(--font-ui);color:var(--muted);margin:10px 0 0}
+.hb-more{font:14px var(--font-ui);margin:10px 0 0}
+.hb-list,.hb-refs,.hb-wit{list-style:none;margin:0;padding:0}
+.hb-list li,.hb-refs li,.hb-wit li{padding:10px 0;border-bottom:1px solid var(--rule);font:15px/1.5 var(--font-ui)}
+.hb-list li span,.hb-d{color:var(--muted);font-size:14px}
+.hb-list p{margin:4px 0 0;font:15px/1.55 var(--font-body);color:var(--ink)}
+.hb-vt{display:block;font:15px/1.55 var(--font-body);margin-top:2px}
+.hb-wit blockquote{margin:6px 0 0;font:15px/1.55 var(--font-body);font-style:italic}
+/* Greek and Hebrew primers (js/primer.js) */
+.pr-ab{width:100%}
+.pr-ab th,.pr-ab td{text-align:start;padding:6px 10px 6px 0;font:15px/1.4 var(--font-ui);vertical-align:top}
+.pr-ab .pr-l{font:24px/1.2 var(--font-body);white-space:nowrap}
+.pr-voc{margin:0;padding-left:2.2em;columns:2 300px;column-gap:28px}
+.pr-voc li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--rule);font:15px/1.45 var(--font-ui)}
+.pr-voc b{font:20px/1.2 var(--font-body)}
+.pr-voc i{color:var(--muted)}
+.pr-voc small{display:block;color:var(--muted)}

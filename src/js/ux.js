@@ -88,7 +88,7 @@ if(q && res){
   function ph(){ var tt = window.HCCSettings && HCCSettings.t ? HCCSettings.t : String; q.placeholder = phone.matches ? tt("Search the history") : tt("Search people, councils, terms, or John 3:16…") + "  ( / )"; }
   ph(); if(phone.addEventListener) phone.addEventListener("change", ph); addEventListener("hcc:lang", ph);
   var SUGGEST = ["Nicaea", "Augustine", "Great Schism", "Reformation", "Chalcedon", "Desert Fathers", "Icons", "Church of the East"];
-  function recent(){ var r = get("hcc.recent", []); return Array.isArray(r) ? r : []; }
+  function recent(){ var r = get("hcc.recent", []); return Array.isArray(r) ? r.filter(function(x){ return typeof x === "string" && !document.getElementById(x); }) : []; }   /* page ids stored here by older versions are not searches */
   function addRecent(v){ v = String(v || "").trim(); if(v.length < 2) return; var r = recent().filter(function(x){ return x.toLowerCase() !== v.toLowerCase(); }); r.unshift(v); put("hcc.recent", r.slice(0, 6)); }
   function start(){
     if(q.value.trim() || document.activeElement !== q) return;

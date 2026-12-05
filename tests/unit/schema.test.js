@@ -66,3 +66,15 @@ test("summary counts notes and studies", () => {
   const p = S.summary({"hcc.notes": "[1,2,3]", "hcc.studies": "[{}]", "theme": "\"dark\""});
   assert.deepStrictEqual(p, ["3 notes", "1 studies", "1 settings and other entries"]);
 });
+
+test("class notes and discussion questions travel with a shared study, cleaned", () => {
+  const f = {kind: "study", study: {...fixture.study, lead: "Read John 1 first.", qs: ["What is the Word?", "", 42, "x".repeat(900)]}};
+  const r = S.studyFile(f);
+  assert.ok(r.ok);
+  assert.strictEqual(r.value.lead, "Read John 1 first.");
+  assert.deepStrictEqual(r.value.qs.slice(0, 1), ["What is the Word?"]);
+  assert.strictEqual(r.value.qs.length, 2);
+  assert.ok(r.value.qs[1].length <= 500);
+  const plain = S.studyFile(fixture);
+  assert.ok(!("lead" in plain.value) && !("qs" in plain.value));
+});

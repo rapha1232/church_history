@@ -148,14 +148,34 @@ addEventListener("hashchange", function(){ srcClose(); setTimeout(srcRoute, 60);
 /* ---------- timeline ---------- */
 var tl = $("#ref-zoom");
 if(tl){
-  var Y0 = -1050, Y1 = 2030, scale = 0.45, built = false, items = [], lanesOn = get("hcc.tl", {ep: 1, co: 1, pe: 1, ev: 1});
-  var LANES = [["ep", "Episodes"], ["co", "Councils"], ["pe", "People"], ["ev", "Events"]];
+  var Y0 = -1050, Y1 = 2030, scale = 0.45, built = false, items = [], lanesOn = get("hcc.tl", {ep: 1, co: 1, pe: 1, ev: 1}), doc = "";
+  /* roadmap P3-03 (F-22): history, Scripture and doctrine on one line. "nt" is when each New Testament book was written,
+     from the dating in the Bible's book introductions (BIBX.intro), drawn over its whole range and dashed where the
+     introduction gives more than one view; "dc" is one doctrine's dated witnesses (bible/doctrines.js, chosen in the
+     bar); "sp" is where the faith had reached (SPREAD). Below the line, the span in view is listed lane by lane. */
+  if(lanesOn.nt == null) lanesOn.nt = 1; if(lanesOn.sp == null) lanesOn.sp = 1;
+  var LANES = [["ep", "Episodes"], ["nt", "New Testament written"], ["co", "Councils"], ["dc", "Doctrine"], ["pe", "People"], ["sp", "Spread"], ["ev", "Events"]];
+  var NT = ["MAT","MAR","LUK","JOH","ACT","ROM","1CO","2CO","GAL","EPH","PHI","COL","1TH","2TH","1TI","2TI","TIT","PHM","HEB","JAM","1PE","2PE","1JO","2JO","3JO","JUD","REV"];
+  /* "c. 80–90 on the majority view; 60s on the traditional view" -> 60..90, disputed; "As 1 Timothy." -> 1 Timothy's */
+  function ntSpan(s){
+    var y = [], m, re = /(early |late )?(\d{2,3})(s)?\b/g;
+    while((m = re.exec(s))){ var n = +m[2]; if(n < 30 || n > 200) continue; if(m[3]){ y.push(m[1] === "late " ? n + 5 : n, m[1] === "early " ? n + 4 : n + 9); } else y.push(n); }
+    if(!y.length) return null;
+    return [Math.min.apply(null, y), Math.max.apply(null, y), /\bor\b|view|later/i.test(s)];
+  }
+  function bname(b){ var B = window.HCCBible; try{ return B && B.label ? B.label(b, 1).replace(/\s+1$/, "") : b; }catch(e){ return b; } }
   function span(p){ var n = String(p || "").replace(/–/g, "-").match(/-?\d+/g); if(!n) return null; var a = +n[0], b = n.length > 1 ? +n[1] : a; if(/BC/.test(p) && a > 0){ a = -a; if(n.length > 1 && !/AD/.test(p)) b = -b; } if(b < a && String(b).length < String(a).length) b = +(String(a).slice(0, String(a).length - String(b).length) + b); return [a, Math.max(a, b)]; }
   function collect(){
     items = [];
     $$("main article[data-ep]").forEach(function(a){ var s = span(a.dataset.period); if(!s || !EP[a.id]) return; items.push({l: "ep", a: s[0], b: s[1], t: EP[a.id].t, g: EP[a.id].g, href: "#" + a.id}); });
     Object.keys(X3.councils || {}).forEach(function(id){ var c = X3.councils[id]; items.push({l: "co", a: c.s, b: c.e, t: c.n, g: c.pl, href: "#ref-councilmap", cg: id}); });
     Object.keys(X.people || {}).forEach(function(id){ var p = X.people[id]; if(p.b == null) return; items.push({l: "pe", a: p.b, b: p.dd != null ? p.dd : p.b + 40, t: p.name, g: p.d, person: id}); });
+    var IN = ((window.__BIBX__ || {}).intro) || {}, ed = (get("hcc.bible", {}) || {}).ed || "kjv";
+    NT.forEach(function(b){ var t = IN[b]; if(!t) return; var d = /^As (.+?)\.?$/.exec(t[2]), src = t, sp;
+      if(d){ NT.forEach(function(o){ if(bname(o) === d[1]) src = IN[o]; }); }
+      sp = ntSpan(src[2]); if(!sp) return;
+      items.push({l: "nt", a: sp[0], b: sp[1], disp: sp[2], t: bname(b), g: "Written " + src[2].replace(/\.$/, "") + ". " + t[1], href: "#bible~" + ed + "~" + b + "~1"}); });
+    (window.__SPREAD__ || []).forEach(function(o){ items.push({l: "sp", a: o[0], b: o[0], t: o[1], g: o[4], href: o[5] ? "#" + o[5] : ""}); });
     (X2.otd || []).forEach(function(o){ if(o[2] == null) return; items.push({l: "ev", a: o[2], b: o[2], t: o[3], g: o[1] + " " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][o[0]-1], href: "#" + o[4]}); });
   }
   var track = $(".tl-track", tl), axis = $(".tl-axis", tl), wrap = $(".tl-wrap", tl), card = $(".tl-card", tl);
@@ -172,30 +192,67 @@ if(tl){
     top = 24 + srow.length * 26;
     LANES.forEach(function(L){
       if(!lanesOn[L[0]]) return;
-      var its = items.filter(function(i){ return i.l === L[0]; }).sort(function(a, b){ return a.a - b.a; }), rows = [];
+      var its = items.filter(function(i){ return i.l === L[0]; }).sort(function(a, b){ return a.a - b.a; }), rows = [], cap = L[0] === "nt" ? 28 : 10;   /* the 27 books overlap in time: every one gets a row */
       html += '<div class="tl-lane-h" style="top:'+(top + 4)+'px">'+L[1]+'</div>'; top += 22;
       its.forEach(function(it){
         var x = X_(it.a), w = Math.max(8, X_(it.b) - x), lw = Math.min(w, 2000) + 6 + Math.min(280, it.t.length * 7) + 16, r = 0;
-        while(rows[r] != null && rows[r] > x - 4) r++; rows[r] = x + lw; if(r > 9) return;
-        html += '<button type="button" class="tl-it l-'+it.l+'" data-ti="'+items.indexOf(it)+'" style="left:'+x+'px;top:'+(top + r * 26)+'px;--w:'+w+'px"><i></i><span>'+esc(it.t)+'</span></button>';
+        while(rows[r] != null && rows[r] > x - 4) r++; rows[r] = x + lw; if(r > cap - 1) return;
+        html += '<button type="button" class="tl-it l-'+it.l+(it.disp ? " disp" : "")+'" data-ti="'+items.indexOf(it)+'" style="left:'+x+'px;top:'+(top + r * 26)+'px;--w:'+w+'px"><i></i><span>'+esc(it.t)+'</span></button>';
       });
-      top += Math.min(10, rows.length) * 26 + 12;
+      top += Math.min(cap, rows.length) * 26 + 12;
     });
-    track.innerHTML = html; track.style.height = top + "px";
+    track.innerHTML = html; track.style.height = top + "px"; syncSoon();
     $(".tl-zoom output", tl).textContent = scale >= 1 ? Math.round(scale) + " px/yr" : Math.round(1 / scale) + " yr/px";
+  }
+  /* the span in view, lane by lane: the same items as the line, readable as a list */
+  var sync = $(".tl-sync", tl), syncT = 0, all = {}, LN = {ep: "Episode", nt: "Written", co: "Council", dc: "Witness", pe: "Person", sp: "Spread", ev: "Event"};
+  function syncSoon(){ clearTimeout(syncT); syncT = setTimeout(syncList, 160); }
+  function syncList(){
+    if(!sync || !built) return;
+    var a = Math.round(wrap.scrollLeft / scale + Y0), b = Math.round((wrap.scrollLeft + wrap.clientWidth) / scale + Y0);
+    var h = '<h3 class="tl-sync-h">' + esc(fy(a)) + ' to ' + esc(fy(b).replace(/^AD /, "")) + ', side by side</h3><div class="tl-cols">';
+    LANES.forEach(function(L){
+      if(!lanesOn[L[0]]) return;
+      var its = items.filter(function(i){ return i.l === L[0] && i.b >= a && i.a <= b; }).sort(function(x, y){ return x.a - y.a; });
+      if(!its.length) return;
+      h += '<section class="tl-col" data-lane="' + L[0] + '"><h4>' + esc(L[1]) + ' <small>' + its.length + '</small></h4><ul>' + (all[L[0]] ? its : its.slice(0, 8)).map(function(it){
+        return '<li><button type="button" class="tl-row" data-ti="' + items.indexOf(it) + '"><span>' + esc(fy(it.a).replace(/^AD /, "") + (it.b !== it.a ? "–" + fy(it.b).replace(/^AD /, "") : "")) + '</span> ' + esc(it.t) + (it.disp ? ' <em>disputed</em>' : "") + '</button></li>'; }).join("") +
+        (its.length > 8 && !all[L[0]] ? '<li><button type="button" class="btn-sm tl-more" data-tall="' + L[0] + '">Show all ' + its.length + '</button></li>' : "") + '</ul></section>';
+    });
+    sync.innerHTML = h + '</div>';
+  }
+  function setDoc(id){
+    doc = id; items = items.filter(function(i){ return i.l !== "dc"; }); lanesOn.dc = id ? 1 : 0;
+    if(!id || !window.HCCDoctrines){ layout(); return; }
+    HCCDoctrines.data(function(D){
+      var d = (D || []).filter(function(x){ return x.id === id; })[0]; if(!d || doc !== id) return;
+      var STN = {affirms: "affirms", denies: "denies", qualified: "affirms in a limited sense", debated: "read both ways"};
+      d.items.forEach(function(it){ if(it.year == null) return;
+        var who = it.type === "bible" ? bname(it.ref[0]) + " " + it.ref[1] + ":" + it.ref[2] + (it.ref[3] !== it.ref[2] ? "–" + it.ref[3] : "") : it.who;
+        items.push({l: "dc", a: it.year, b: it.year, t: who, g: d.title + ": " + STN[it.stance] + ". " + (it.date ? "Dated " + it.date + ". " : "") + (it.note || ""), href: "#ref-doctrines~" + d.id}); });
+      layout();
+    });
+  }
+  function docSelect(){
+    var s = $("#tlDoc", tl); if(!s || s.options.length > 1 || !window.HCCDoctrines) return;
+    HCCDoctrines.data(function(D){ (D || []).forEach(function(x){ var o = document.createElement("option"); o.value = x.id; o.textContent = x.title; s.appendChild(o); }); });
   }
   function zoomAt(f, cx){ var old = scale; scale = Math.max(0.12, Math.min(14, scale * f)); var px = (cx != null ? cx : wrap.clientWidth / 2), yAt = (wrap.scrollLeft + px) / old; layout(); wrap.scrollLeft = yAt * scale - px; }
   function goYear(y){ wrap.scrollLeft = X_(y) - wrap.clientWidth / 2; }
-  function build(){ if(built) return; built = true; collect(); layout(); goYear(300); }
+  function build(){ if(built) return; built = true; collect(); layout(); goYear(300); syncSoon(); docSelect(); }
+  wrap.addEventListener("scroll", syncSoon, {passive: true});
+  tl.addEventListener("change", function(e){ if(e.target.id === "tlDoc") setDoc(e.target.value); });
   tl.addEventListener("click", function(e){
     var t;
+    if((t = e.target.closest("[data-tfull]"))){ if(window.HCCPresent) HCCPresent.full(tl); return; }
+    if((t = e.target.closest("[data-tall]"))){ var k = t.dataset.tall; all[k] = 1; syncList(); var nx = sync.querySelectorAll('[data-lane="' + k + '"] .tl-row')[8]; if(nx) nx.focus(); return; }
     if((t = e.target.closest("[data-tz]"))){ zoomAt(+t.dataset.tz); return; }
     if((t = e.target.closest("[data-tr]"))){ var r = t.dataset.tr.split(","); scale = Math.max(0.12, Math.min(14, wrap.clientWidth / (+r[1] - +r[0]))); layout(); wrap.scrollLeft = X_(+r[0]); return; }
     if((t = e.target.closest("[data-tl]"))){ lanesOn[t.dataset.tl] = !lanesOn[t.dataset.tl]; put("hcc.tl", lanesOn); t.setAttribute("aria-pressed", String(!!lanesOn[t.dataset.tl])); layout(); return; }
     if((t = e.target.closest("[data-ti]"))){ var it = items[+t.dataset.ti]; $$(".tl-it.on", tl).forEach(function(x){ x.classList.remove("on"); }); t.classList.add("on");
-      card.innerHTML = '<p class="eyebrow">'+esc({ep: "Episode", co: "Council", pe: "Person", ev: "Event"}[it.l])+' · '+fy(it.a)+(it.b !== it.a ? "–" + fy(it.b).replace(/^AD /, "") : "")+'</p><h3>'+esc(it.t)+'</h3><p>'+esc(it.g || "")+'</p>'+
+      card.innerHTML = '<p class="eyebrow">'+esc({ep: "Episode", nt: "New Testament book", co: "Council", dc: "Witness to a doctrine", pe: "Person", sp: "The spread of the faith", ev: "Event"}[it.l])+(it.disp ? " · dating disputed" : "")+' · '+fy(it.a)+(it.b !== it.a ? "–" + fy(it.b).replace(/^AD /, "") : "")+'</p><h3>'+esc(it.t)+'</h3><p>'+esc(it.g || "")+'</p>'+
         (it.person ? '<button type="button" class="btn-sm" data-person="'+esc(it.person)+'">Life &amp; times</button>' : it.cg ? '<a class="btn-sm" href="#ref-councilmap" data-cgo2="'+esc(it.cg)+'">Open on the council map</a>' : it.href ? '<a class="btn-sm" href="'+esc(it.href)+'">Open</a>' : "");
-      card.hidden = false; hap(); return; }
+      card.hidden = false; if(t.classList.contains("tl-row")) card.scrollIntoView({block: "nearest"}); hap(); return; }
     if((t = e.target.closest("[data-cgo2]"))){ var id = t.dataset.cgo2; setTimeout(function(){ var g = $('[data-cgo="'+id+'"]'); if(g) g.click(); }, 450); }
   });
   wrap.addEventListener("wheel", function(e){ if(e.ctrlKey || e.metaKey){ e.preventDefault(); zoomAt(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX - wrap.getBoundingClientRect().left); } else if(Math.abs(e.deltaY) > Math.abs(e.deltaX)){ e.preventDefault(); wrap.scrollLeft += e.deltaY; } }, {passive: false});

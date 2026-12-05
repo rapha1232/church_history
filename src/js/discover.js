@@ -45,6 +45,7 @@ var FEATURES = [
   ["bible:fathers", 1, "Church Fathers on a passage", "What the Fathers wrote on any chapter, verse by verse.", "commentary patristic fathers exegesis"],
   ["bible:lexicon", 1, "Greek and Hebrew lexicon", "Look up any Greek or Hebrew word: meaning, translations and every place it is used.", "strong greek hebrew word study original language"],
   ["bible:psalter", 1, "Psalter", "The Psalms arranged for daily prayer, as the churches pray them.", "psalms prayer office"],
+  ["ref-primer", 1, "Greek and Hebrew primers", "The two alphabets, the most frequent words of each Testament, and a first chapter to read word by word.", "greek hebrew alphabet learn language primer vocabulary"],
   ["bible-maps", 1, "Bible maps", "Abraham, the Exodus, the tribes, the ministry of Jesus and the journeys of Paul.", "journeys paul exodus map"],
   ["bible-canon", 1, "How the canon formed", "The lists of books, from the second century to the Reformation.", "canon books apocrypha deuterocanon"],
   ["bible-dcnt", 1, "The deuterocanon in the New Testament", "Where New Testament writers echo Wisdom, Sirach, Tobit and Maccabees.", "deuterocanonical apocrypha wisdom sirach"],
@@ -67,11 +68,13 @@ var FEATURES = [
   ["ref-people", 4, "People directory", "Popes, bishops, rulers, theologians and reformers, with who taught, succeeded and opposed whom.", "people biography who saints fathers"],
   ["ref-succession", 4, "Apostolic succession", "The lists of bishops of the great sees, from the apostles to today.", "popes patriarchs bishops list succession"],
   ["ref-atlas", 4, "Atlas", "Maps of the Church’s world, era by era.", "maps atlas geography"],
+  ["ref-threads", 4, "Threads", "Follow a person or a place through every episode that names them, in order.", "thread follow person place life story through history"],
   ["ref-places", 4, "Places", "Ninety cities, monasteries and sees: what happened there, the episodes, councils, people and pictures.", "places cities gazetteer where geography sees monasteries rome alexandria antioch"],
   ["ref-councilmap", 4, "Map of the councils", "Thirty-one councils on a map and through time.", "councils map nicaea"],
   ["ref-churches", 4, "Directory of churches", "The churches traced in this edition, by family.", "churches denominations directory"],
 
   ["ref-traditions", 5, "What the churches teach", "Baptism, the Eucharist, Mary, justification and authority: what each tradition teaches, in its own documents.", "compare doctrine denominations catholic orthodox lutheran reformed anglican baptist methodist beliefs differences"],
+  ["ref-hubs", 5, "Doctrine hubs", "Twenty-four doctrines, each with its definitions, what the churches teach, the key passages, witnesses, councils and episodes.", "doctrine factbook trinity eucharist baptism mary justification papacy purgatory icons"],
   ["ref-doctrines", 5, "How doctrines developed", "The witnesses for three disputed doctrines, from Scripture to the confessions.", "doctrine development primacy eucharist justification"],
   ["ref-councils", 5, "Councils table", "Which churches receive which councils.", "councils ecumenical recognition"],
   ["ref-heresies", 5, "Heresies and the answers", "What each heresy claimed, who answered it and whether it survives.", "heresy arianism nestorianism gnostic"],
@@ -163,11 +166,14 @@ function toast(m){ if(window.HCCToast) HCCToast(m); else alert(m); }
 var SEEN = get("hcc.seen", {}) || {};
 function seen(id){ if(!id) return; SEEN[id] = Date.now(); clearTimeout(seen.t); seen.t = setTimeout(function(){ put("hcc.seen", SEEN); }, 400); }
 function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h.split("~")[0] || "home"; }
-var RECENT = get("hcc.recent", []) || [];
+/* pages opened, newest first: their own key (hcc.recent holds the search box's recent searches, js/ux.js). Page ids that were
+   kept in hcc.recent before the two were separated are carried over once. */
+var RECENT = get("hcc.recent.pages", null);
+if(!Array.isArray(RECENT)){ RECENT = (get("hcc.recent", []) || []).filter(function(x){ return typeof x === "string" && !!art(x); }).slice(0, 12); put("hcc.recent.pages", RECENT); }
 function visit(){
   var id = hashId(); if(!art(id)) return; seen(id);
   if(/^(home|library|series|studies|ref-settings|ref-tools)$/.test(id)) return;
-  RECENT = [id].concat(RECENT.filter(function(x){ return x !== id; })).slice(0, 12); put("hcc.recent", RECENT);
+  RECENT = [id].concat(RECENT.filter(function(x){ return x !== id; })).slice(0, 12); put("hcc.recent.pages", RECENT);
 }
 addEventListener("hashchange", function(){ setTimeout(visit, 50); }); setTimeout(visit, 300);
 /* Bible tools are opened by their chips, not by the address */

@@ -149,3 +149,21 @@ body.onb-open{overflow:hidden}
   #bible:not(.study)[data-mode="read"] .bib-text p{break-inside:avoid-column}
 }
 .lc-sub{margin:0 0 6px;font:13px var(--font-ui);color:var(--muted)}
+/* synchronised timeline (P3-03): new lanes, disputed ranges, the span in view listed lane by lane */
+.tl-it.l-nt i{background:var(--porphyry,#8a3b3b);opacity:.85}
+.tl-it.l-nt.disp i{background:repeating-linear-gradient(90deg,var(--porphyry,#8a3b3b) 0 6px,transparent 6px 10px);border:1px solid var(--porphyry,#8a3b3b)}
+.tl-it.l-sp i{background:var(--olive,#6b7a3a);width:8px;border-radius:50%!important}
+.tl-it.l-dc i{background:var(--ink);width:8px;transform:rotate(45deg);border-radius:0!important}
+.tl-doc{display:flex;align-items:center;gap:8px;font:13px var(--font-ui);color:var(--muted)}
+.tl-doc select{min-height:40px;max-width:100%;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:var(--elev);color:var(--ink);font:14px var(--font-ui)}
+.tl-sync{margin-top:20px}
+.tl-sync-h{font:600 15px var(--font-ui);margin:0 0 10px}
+.tl-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px 20px}
+.tl-col h4{font:600 11px var(--font-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+.tl-col h4 small{font-weight:400;letter-spacing:0}
+.tl-col ul{list-style:none;margin:0;padding:0}
+.tl-row{display:block;width:100%;text-align:left;border:0;background:none;color:var(--ink);font:14px/1.4 var(--font-ui);padding:6px 0;min-height:32px;cursor:pointer}
+.tl-row span{color:var(--muted);font-variant-numeric:tabular-nums}
+.tl-row em{font-style:normal;font-size:12px;color:var(--muted)}
+.tl-row:hover,.tl-row.on{color:var(--accent)}
+.tl-more{margin-top:4px}

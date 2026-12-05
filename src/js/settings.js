@@ -106,6 +106,7 @@ var T = {
 "Movable feasts":["Fiestas móviles", "Festas móveis", "Fêtes mobiles", "الأعياد المتنقلة"],
 "Year":["Año", "Ano", "Année", "السنة"],
 "Today":["Hoy", "Hoje", "Aujourd’hui", "اليوم"],
+"Pray":["Orar", "Orar", "Prier", "صلاة"], "You":["Tú", "Você", "Vous", "أنت"], "Start episode":["Empezar el episodio", "Começar o episódio", "Commencer l’épisode", "ابدأ الحلقة"],
 "Today in the Church’s year":["Hoy en el año litúrgico", "Hoje no ano litúrgico", "Aujourd’hui dans l’année liturgique", "اليوم في السنة الطقسية"],
 "Meanwhile in the world":["Mientras tanto en el mundo", "Enquanto isso no mundo", "Pendant ce temps dans le monde", "في الوقت نفسه في العالم"],
 "All subjects":["Todos los temas", "Todos os temas", "Tous les sujets", "كل المواضيع"],
