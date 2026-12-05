@@ -133,3 +133,23 @@ html[lang="ar"] #results{direction:ltr;text-align:left}
 /* each paragraph takes its direction from its own text: Arabic paragraphs (translated settings, labels, summaries) read
    right to left and English ones keep reading left to right, in the same page */
 html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,small,.lede){unicode-bidi:plaintext}
+
+/* Threads (#ref-threads, js/threads.js) */
+#thQ{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--elev);color:var(--ink);font:15px var(--font-ui)}
+.th-list{list-style:none;margin:6px 0 18px;padding:0}
+.th-list a{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink);min-height:44px}
+.th-list b{font:600 1rem/1.35 var(--font-display)}
+.th-list span{font:12.5px/1.4 var(--font-ui);color:var(--muted)}
+.th-th{margin:8px 0 0}
+.th-th h3{font:600 1.6rem/1.2 var(--font-display);margin:0 0 6px;color:var(--ink)}
+.th-d{font:14px var(--font-ui);color:var(--muted);margin:0 0 8px}
+.th-s{font:1rem/1.6 var(--font-display);color:var(--ink);margin:0 0 8px}
+.th-more{font:14px var(--font-ui);margin:0 0 18px}
+.th-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--rule)}
+.th-tl>li{position:relative;padding:0 0 20px 6px}
+.th-tl>li::before{content:"";position:absolute;left:-25px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--rubric)}
+.th-ep{margin:0 0 6px;font:600 15px/1.4 var(--font-ui)}
+.th-ep span{font:600 11.5px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--rubric);margin-right:4px}
+.th-p{font:.98rem/1.65 var(--font-display);color:var(--ink);margin:0 0 8px}
+.th-p mark{background:color-mix(in srgb,var(--rubric) 20%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.th-sum span{font:600 12px var(--font-ui);color:var(--muted)}

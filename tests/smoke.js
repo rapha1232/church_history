@@ -351,6 +351,29 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Threads (P3-02): a person or a place followed through the episodes, in series order, with the paragraphs that name
+  // them and no citation apparatus
+  {
+    const p = await page(browser, 'threads', PHONE);
+    await p.goto(URL + '#ref-threads');
+    await p.waitForTimeout(1200);
+    await p.fill('#thQ', 'athanas'); await p.press('#thQ', 'Enter'); await p.waitForTimeout(800);
+    const r = await p.evaluate(() => {
+      const eps = [...document.querySelectorAll('.th-tl .th-ep a')].map(a => a.getAttribute('href').slice(1)), O = window.__DATA__.order;
+      const idx = eps.map(e => O.indexOf(e));
+      return [location.hash, eps.length, idx.every((v, i) => !i || v > idx[i - 1]), document.querySelectorAll('.th-tl mark').length, [...document.querySelectorAll('.th-p')].filter(x => /Checked against|· checked/.test(x.textContent)).length];
+    });
+    if (r[0] !== '#ref-threads~p-athanasius' || r[1] < 10) fail('threads', 'Athanasius: ' + r.slice(0, 2).join());
+    if (!r[2]) fail('threads', 'episodes are not in series order');
+    if (r[3] < 10) fail('threads', 'only ' + r[3] + ' highlighted mentions');
+    if (r[4]) fail('threads', r[4] + ' paragraphs from the notes or citations');
+    await p.goto(URL + '#ref-threads~pl-alexandria'); await p.waitForTimeout(800);
+    const a = await p.evaluate(() => document.querySelectorAll('.th-tl > li').length);
+    if (a < 30) fail('threads', 'Alexandria: ' + a + ' episodes');
+    if (!failures.some(f => f.startsWith('threads'))) console.log('  ok   threads');
+    await p.close();
+  }
+
   // Arabic interface (P2-12): the top bar and tab bar read right to left, every tab is labelled in Arabic, the back arrow
   // points right, Arabic paragraphs take their own direction and English ones keep theirs
   {
