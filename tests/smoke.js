@@ -344,10 +344,37 @@ async function finish(browser) {
     await p.selectOption('#bibCmp3', 'web'); await p.waitForTimeout(1500);
     const w = await p.evaluate(() => [document.querySelectorAll('.bib-par.three .bib-ph b').length, document.querySelectorAll('.bib-row')[0].children.length]);
     if (w[0] !== 3 || w[1] !== 3) fail('parallel3', 'wide: ' + w.join());
-    await p.setViewportSize({width: 390, height: 844}); await p.reload(); await p.waitForTimeout(1800);
+    await p.setViewportSize({width: 390, height: 844}); await p.reload();
+    // the comparison edition loads after the page: wait for its column rather than a fixed time (flaky on slow runners)
+    await p.waitForFunction(() => document.querySelectorAll('.bib-ph b').length >= 2, null, {timeout: 15000}).catch(() => {}); await p.waitForTimeout(300);
     const n = await p.evaluate(() => [document.querySelectorAll('.bib-ph b').length, !!document.querySelector('#bibCmp3') && getComputedStyle(document.querySelector('#bibCmp3').closest('label')).display]);
     if (n[0] !== 2 || n[1] !== 'none') fail('parallel3', 'phone: ' + n.join());
     if (!failures.some(f => f.startsWith('parallel3'))) console.log('  ok   parallel3');
+    await p.close();
+  }
+
+  // Doctrine hubs (P2-04): 24 hubs from the matrix; each gathers definitions, the churches, passages, witnesses, councils
+  {
+    const p = await page(browser, 'hubs', PHONE);
+    await p.goto(URL + '#ref-hubs'); await p.waitForTimeout(1500);
+    const n = await p.$$eval('.hb-idx a', a => a.length);
+    if (n < 24) fail('hubs', n + ' hubs');
+    await p.goto(URL + '#ref-hubs~eucharist'); await p.waitForTimeout(2500);
+    const r = await p.evaluate(() => {
+      const S = {}; document.querySelectorAll('.hb-sec').forEach(s => { S[s.querySelector('h3').textContent] = s; });
+      return [Object.keys(S).join('|'), S['What the churches teach'] ? S['What the churches teach'].querySelectorAll('tr').length : 0,
+        S['Key passages'] ? [...S['Key passages'].querySelectorAll('.hb-vt')].filter(x => x.textContent.length > 10).length : 0,
+        S['Witnesses through the centuries'] ? S['Witnesses through the centuries'].querySelectorAll('li').length : 0,
+        S['Councils'] ? [...S['Councils'].querySelectorAll('b')].map(b => b.textContent).join() : ''];
+    });
+    if (r[1] !== 12) fail('hubs', 'churches: ' + r[1]);
+    if (r[2] < 5) fail('hubs', 'passages with text: ' + r[2]);
+    if (r[3] < 5) fail('hubs', 'witnesses: ' + r[3]);
+    if (!/Lateran IV/.test(r[4]) || !/Trent/.test(r[4])) fail('hubs', 'councils: ' + r[4]);
+    await p.goto(URL + '#ref-hubs~trinity'); await p.waitForTimeout(1200);
+    const c = await p.evaluate(() => [...document.querySelectorAll('.hb-sec')].map(s => s.textContent).join(' '));
+    if (!/Nicaea I/.test(c) || /Council of Arles/.test(c)) fail('hubs', 'Trinity councils are wrong');
+    if (!failures.some(f => f.startsWith('hubs'))) console.log('  ok   hubs');
     await p.close();
   }
 

@@ -1206,6 +1206,8 @@ if(st.red) script("bible/wj.js", function(){ return !!WJ; }, function(){ if(onBi
 var TOPICS = null; window.__TOPICS = function(d){ TOPICS = d; };
 function refLabel(r){ var m = r.match(/^([1-3A-Z]{3})(\d+):(\d+)(?:-(\d+)(?::(\d+))?)?$/); return m ? shortName(edFor(m[1]), m[1]) + " " + m[2] + ":" + m[3] + (m[5] ? "–" + m[4] + ":" + m[5] : m[4] ? "–" + m[4] : "") : r; }
 function refParts(r){ var m = r.match(/^([1-3A-Z]{3})(\d+):(\d+)(?:-(\d+)(?::(\d+))?)?$/); return m ? {b: m[1], c: +m[2], v: +m[3], v2: m[5] ? 999 : (m[4] ? +m[4] : +m[3])} : null; }
+/* for the doctrine hubs (js/hubs.js): the topical index, and its references read and labelled */
+if(window.HCCBible){ HCCBible.topics = function(cb){ script("bible/topics.js", function(){ return !!TOPICS; }, function(){ cb(TOPICS); }); }; HCCBible.refParts = refParts; HCCBible.refLabel = refLabel; }
 function verseList(refs, cb){
   var out = [], left = refs.length; if(!left) return cb("");
   refs.forEach(function(r, i){

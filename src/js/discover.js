@@ -67,11 +67,13 @@ var FEATURES = [
   ["ref-people", 4, "People directory", "Popes, bishops, rulers, theologians and reformers, with who taught, succeeded and opposed whom.", "people biography who saints fathers"],
   ["ref-succession", 4, "Apostolic succession", "The lists of bishops of the great sees, from the apostles to today.", "popes patriarchs bishops list succession"],
   ["ref-atlas", 4, "Atlas", "Maps of the Church’s world, era by era.", "maps atlas geography"],
+  ["ref-threads", 4, "Threads", "Follow a person or a place through every episode that names them, in order.", "thread follow person place life story through history"],
   ["ref-places", 4, "Places", "Ninety cities, monasteries and sees: what happened there, the episodes, councils, people and pictures.", "places cities gazetteer where geography sees monasteries rome alexandria antioch"],
   ["ref-councilmap", 4, "Map of the councils", "Thirty-one councils on a map and through time.", "councils map nicaea"],
   ["ref-churches", 4, "Directory of churches", "The churches traced in this edition, by family.", "churches denominations directory"],
 
   ["ref-traditions", 5, "What the churches teach", "Baptism, the Eucharist, Mary, justification and authority: what each tradition teaches, in its own documents.", "compare doctrine denominations catholic orthodox lutheran reformed anglican baptist methodist beliefs differences"],
+  ["ref-hubs", 5, "Doctrine hubs", "Twenty-four doctrines, each with its definitions, what the churches teach, the key passages, witnesses, councils and episodes.", "doctrine factbook trinity eucharist baptism mary justification papacy purgatory icons"],
   ["ref-doctrines", 5, "How doctrines developed", "The witnesses for three disputed doctrines, from Scripture to the confessions.", "doctrine development primacy eucharist justification"],
   ["ref-councils", 5, "Councils table", "Which churches receive which councils.", "councils ecumenical recognition"],
   ["ref-heresies", 5, "Heresies and the answers", "What each heresy claimed, who answered it and whether it survives.", "heresy arianism nestorianism gnostic"],

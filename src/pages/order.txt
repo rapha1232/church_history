@@ -157,6 +157,7 @@ reference/ref-fathers.html
 reference/ref-writers.html
 bible/bible-dcnt.html
 reference/ref-doctrines.html
+reference/ref-hubs.html
 reference/ref-texts.html
 reference/ref-gallery.html
 reference/ref-compare.html

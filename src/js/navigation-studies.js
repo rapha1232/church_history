@@ -798,5 +798,7 @@ document.addEventListener("click", function(e){
 });
 seed();
 setTimeout(onRoute, 0); setTimeout(hook, 800);
-window.HCCStudies = {open: openAdd, list: studies};
+window.HCCStudies = {open: openAdd, list: studies,
+  /* a ready-made study by its id (the doctrine hubs offer the one on their doctrine) */
+  addReady: function(id){ ready(function(){ var r = (READY || []).filter(function(x){ return x.id === id; })[0]; if(!r){ toast("The ready-made studies could not be loaded"); return; } var have = studies().filter(function(x){ return x.title === r.title || x.title === r.study.title; })[0]; if(have){ location.hash = "studies~" + have.id; return; } addStudy(r.study, "Study added"); }); }};
 })();
