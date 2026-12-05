@@ -351,6 +351,28 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Synchronised timeline (P3-03): New Testament dates, the spread and a doctrine's witnesses on the line, and the span
+  // in view listed lane by lane
+  {
+    const p = await page(browser, 'sync-timeline', PHONE);
+    await p.goto(URL + '#ref-zoom'); await p.waitForTimeout(1500);
+    await p.click('[data-tr="-200,150"]'); await p.waitForTimeout(500);
+    const r = await p.evaluate(() => [document.querySelectorAll('.tl-it.l-nt').length, document.querySelectorAll('.tl-it.l-nt.disp').length, document.querySelectorAll('.tl-it.l-sp').length,
+      [...document.querySelectorAll('.tl-col h4')].map(h => h.firstChild.textContent.trim())]);
+    if (r[0] !== 27) fail('sync-timeline', r[0] + ' New Testament books on the line');
+    if (r[1] < 5) fail('sync-timeline', 'only ' + r[1] + ' disputed datings marked');
+    if (!r[2]) fail('sync-timeline', 'no spread on the line');
+    if (!['Episodes', 'New Testament written', 'Spread'].every(x => r[3].includes(x))) fail('sync-timeline', 'span list: ' + r[3].join());
+    await p.click('[data-tall="nt"]'); await p.waitForTimeout(200);
+    const n = await p.evaluate(() => [document.querySelectorAll('[data-lane="nt"] .tl-row').length, document.activeElement.classList.contains('tl-row')]);
+    if (n[0] !== 27 || !n[1]) fail('sync-timeline', 'show all: ' + n.join());
+    await p.selectOption('#tlDoc', 'rome'); await p.waitForTimeout(800);
+    const d = await p.evaluate(() => document.querySelectorAll('.tl-it.l-dc').length);
+    if (d < 5) fail('sync-timeline', 'doctrine witnesses: ' + d);
+    if (!failures.some(f => f.startsWith('sync-timeline'))) console.log('  ok   sync-timeline');
+    await p.close();
+  }
+
   // Pilgrim mode (P4-03): the places nearest the reader (an opt-in position, never stored) or a chosen place
   {
     const ctx = await browser.newContext({viewport: PHONE, geolocation: {latitude: 31.78, longitude: 35.23}, permissions: ['geolocation']});

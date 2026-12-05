@@ -11,6 +11,8 @@ var A = document.getElementById("ref-doctrines"); if(!A) return;
 var M = $(".dt-mount", A), B = function(){ return window.HCCBible || {}; };
 var DATA = null, wait = [], cur = "";
 window.__DOCTR = function(d){ DATA = d; wait.forEach(function(f){ f(); }); wait = []; };
+/* the dated witnesses, for the Doctrine lane of the interactive timeline (look.js) */
+window.HCCDoctrines = {data: function(cb){ data(function(){ cb(DATA); }); }};
 function data(cb){ if(DATA) return cb(); wait.push(cb); if(wait.length > 1) return; var s = document.createElement("script"); s.src = "bible/doctrines.js"; s.async = true; s.onerror = function(){ var w = wait; wait = []; w.forEach(function(f){ f(); }); }; document.head.appendChild(s); }
 var ST = {affirms: "Affirms", denies: "Denies", qualified: "Affirms in a limited sense", debated: "Read both ways"};
 function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h.split("~"); }
