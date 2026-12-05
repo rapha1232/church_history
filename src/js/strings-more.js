@@ -54,7 +54,7 @@ HCCSettings.add({
 "Debates and uncertainties": ["Debates e incertidumbres", "Debates e incertezas", "Débats et incertitudes", "نقاشات وشكوك"],
 "Common misconceptions": ["Errores comunes", "Equívocos comuns", "Idées reçues", "مفاهيم خاطئة شائعة"],
 "Read everything on one page": ["Leer todo en una página", "Ler tudo numa página", "Tout lire sur une page", "اقرأ كل شيء في صفحة واحدة"],
-"The Bible in ten editions": ["La Biblia en diez ediciones", "A Bíblia em dez edições", "La Bible en dix éditions", "الكتاب المقدس في عشر طبعات"],
+"The Bible in eleven editions": ["La Biblia en once ediciones", "A Bíblia em onze edições", "La Bible en onze éditions", "الكتاب المقدس في إحدى عشرة طبعة"],
 "Search the Bible": ["Buscar en la Biblia", "Pesquisar na Bíblia", "Chercher dans la Bible", "ابحث في الكتاب المقدس"],
 "Bible reading plans": ["Planes de lectura bíblica", "Planos de leitura bíblica", "Plans de lecture biblique", "خطط قراءة الكتاب المقدس"],
 "Your Bible highlights and notes": ["Tus subrayados y notas bíblicas", "Seus destaques e notas bíblicas", "Vos surlignages et notes bibliques", "تظليلاتك وملاحظاتك في الكتاب المقدس"],

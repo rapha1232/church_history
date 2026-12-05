@@ -380,6 +380,23 @@ async function finish(browser) {
     await q.close();
   }
 
+  // Berean Standard Bible (P1-01): the Protestant and "Just exploring" default, its credit, the verses it leaves out
+  {
+    const p = await page(browser, 'bsb', PHONE);
+    await p.goto(URL + '#home');
+    const ed = await p.evaluate(() => { HCCTradition.set('exploring'); return JSON.parse(localStorage.getItem('hcc.bible') || '{}').ed; });
+    if (ed !== 'bsb') fail('bsb', '"Just exploring" sets ' + ed);
+    await p.evaluate(() => { location.hash = '#bible~bsb~MAT~17'; });
+    await p.waitForSelector('.bv[data-v="22"]', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => [!!document.querySelector('.bv[data-v="20"]'), !!document.querySelector('.bv[data-v="21"]'), !!document.querySelector('.bv[data-v="22"]'),
+      (document.querySelector('.bib-src') || {}).textContent || '', (document.querySelector('.bv[data-v="1"]') || {}).textContent || '']);
+    if (!r[0] || r[1] || !r[2]) fail('bsb', 'Matthew 17:20-22 shown as ' + r.slice(0, 3).join());
+    if (!/Berean Standard Bible/.test(r[3])) fail('bsb', 'no credit line: ' + r[3]);
+    if (!/After six days Jesus took with Him Peter, James, and John/.test(r[4])) fail('bsb', 'Matthew 17:1 reads ' + r[4]);
+    if (!failures.some(f => f.startsWith('bsb'))) console.log('  ok   bsb');
+    await p.close();
+  }
+
   // Language primers (P4-01): both alphabets, the most frequent words from the concordance, a chapter in Words mode
   {
     const p = await page(browser, 'primer', PHONE);
@@ -679,12 +696,21 @@ async function finish(browser) {
     const lumen = await tok();
     if (lumen[0] !== 'lumen' || lumen[1] === codex[1] || lumen[2] !== codex[2]) fail('looks', 'Lumen: ' + lumen.join(' '));
     await p.click('#ref-settings [data-look-pick="stillness"]');
-    await p.waitForTimeout(800); // let the browser write localStorage before the reload
-    await p.reload(); await p.waitForTimeout(1200);
-    const still = await tok();
-    if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness after reload: ' + still.join(' '));
-    await p.click('#ref-settings [data-look-pick="codex"]');
-    if ((await tok())[0] !== null) fail('looks', 'Codex did not come back');
+    // a fresh start with the saved storage, rather than reload(): Chromium can drop file:// localStorage on a reload
+    // under load, which made this check fail at random (the same cause as parallel3)
+    const saved = await p.evaluate(() => Object.fromEntries(Object.keys(localStorage).map(k => [k, localStorage.getItem(k)])));
+    const stored = Object.keys(saved).filter(k => /look/i.test(k)).map(k => k + '=' + saved[k]).join(' ');
+    const ctx2 = await browser.newContext({ viewport: PHONE, hasTouch: true, isMobile: true });
+    await ctx2.addInitScript(s => { for (const k in s) try { if (localStorage.getItem(k) === null) localStorage.setItem(k, s[k]); } catch (e) {} }, saved);
+    const p2 = await ctx2.newPage();
+    p2.on('pageerror', e => fail('looks', 'page error: ' + e.message.split('\n')[0]));
+    await p2.goto(URL + '#ref-settings'); await p2.waitForTimeout(1200);
+    const tok2 = () => p2.evaluate(() => [document.documentElement.getAttribute('data-look'), getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(), document.documentElement.getAttribute('data-theme')]);
+    const still = await tok2();
+    if (still[0] !== 'stillness' || still[1] === lumen[1]) fail('looks', 'Stillness in a fresh start: ' + still.join(' ') + ' (stored: ' + stored + ')');
+    await p2.click('#ref-settings [data-look-pick="codex"]');
+    if ((await tok2())[0] !== null) fail('looks', 'Codex did not come back');
+    await ctx2.close();
     if (!failures.some(f => f.startsWith('looks'))) console.log('  ok   looks');
     await p.close();
   }

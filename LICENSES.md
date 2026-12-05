@@ -12,6 +12,7 @@ episodes, reference pages, study notes) is part of this repository under the sam
 | Files | Content | Source | Licence | Attribution |
 |---|---|---|---|---|
 | `site/bible/kjv/` | King James Version, with Apocrypha (KJV, KJV+A) | eBible.org | Public domain (Crown patent applies in the UK only) | "King James Version (eBible.org edition, public domain)" |
+| `site/bible/bsb/` | Berean Standard Bible (BSB), unchanged | BereanBible.com (`bsb.txt`) | Public domain since April 2023; credit requested, and a modified text may not use the BSB name | "The Holy Bible, Berean Standard Bible (BSB), public domain; BereanBible.com" |
 | `site/bible/web/` | World English Bible, with its Catholic and Orthodox canons (WEB, WEB-C, WEB-O) | eBible.org | Public domain | "World English Bible (eBible.org, public domain)" |
 | `site/bible/dra/` | Douay–Rheims, 1899 American edition | eBible.org | Public domain | |
 | `site/bible/lxx/` | Brenton, *The Septuagint Version of the Old Testament* (1851), English | eBible.org | Public domain | |
