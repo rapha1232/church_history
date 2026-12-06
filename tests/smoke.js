@@ -532,7 +532,7 @@ async function finish(browser) {
     await p.close();
   }
 
-  // The same moment in six liturgies (P3-04): five moments, six liturgies each, quoted; on a phone nothing overflows
+  // The same moment in seven liturgies (P3-04): five moments, seven liturgies each, quoted; on a phone nothing overflows
   for (const [nm, vp] of [['liturgies', PHONE], ['liturgies-desktop', DESK]]) {
     const p = await page(browser, nm, vp);
     await p.goto(URL + '#ref-rites'); await p.waitForTimeout(1200);
@@ -540,7 +540,7 @@ async function finish(browser) {
     const r = await p.evaluate(() => {
       const s = document.getElementById('rt-moments'); if (!s) return 'no section';
       const m = s.querySelectorAll('.lm-m'); if (m.length !== 5) return m.length + ' moments';
-      for (const x of m) if (x.querySelectorAll('.lm-c').length !== 6) return 'a moment without six liturgies';
+      for (const x of m) if (x.querySelectorAll('.lm-c').length !== 7) return 'a moment without seven liturgies';
       if (s.querySelectorAll('.lm-q').length < 28) return s.querySelectorAll('.lm-q').length + ' quotations';
       if (!/Lift up your hearts/.test(m[0].textContent) || !/They are towards Thee/.test(m[0].textContent)) return 'dialogue text';
       if (!/no words of institution/.test(m[2].querySelector('[data-rite="addai"]').textContent)) return 'Addai and Mari note';

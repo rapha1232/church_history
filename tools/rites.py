@@ -1,5 +1,5 @@
 """Builds src/pages/reference/ref-rites.html (One rite, many names) from the table G below, followed by the same moment
-in six liturgies (tools/liturgies.py).   python3 tools/rites.py   (--check: fail if the page is out of date)"""
+in seven liturgies (tools/liturgies.py).   python3 tools/rites.py   (--check: fail if the page is out of date)"""
 import html, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from liturgies import section as moments
@@ -57,7 +57,7 @@ for g,items in G:
         rows.append('<div class="rt-row"><h4 class="rt-c">%s</h4>%s</div>'%(e(it[0]),''.join('<p class="rt-v" data-rite="%s"><span class="rt-r">%s</span> %s</p>'%(R[i].lower(),R[i],e(v)) for i,v in enumerate(it[1:]))))
     rows.append('</section>')
 head='<div class="rt-head" aria-hidden="true"><span></span>%s</div>'%''.join('<span>%s</span>'%r for r in R)
-nav='<nav class="tr-nav" aria-label="Sections">%s<a href="#rt-moments">Six liturgies</a></nav>'%''.join('<a href="#rt-%d">%s</a>'%(i,e(g)) for i,(g,_) in enumerate(G))
+nav='<nav class="tr-nav" aria-label="Sections">%s<a href="#rt-moments">Seven liturgies</a></nav>'%''.join('<a href="#rt-%d">%s</a>'%(i,e(g)) for i,(g,_) in enumerate(G))
 out=('<article id="ref-rites" data-title="One rite, many names" data-vol="ref" data-kind="ref" data-topics="liturgy,east-west,maronite" class="wide">'
  '<p class="eyebrow">Reference · Worship</p><h2>One rite, many names</h2>'
  '<p class="lede">The same parts of worship and church life as four traditions name them: the Roman Catholic, the Byzantine (Orthodox and Byzantine Catholic), the Maronite and the Anglican. The names differ more than the things; where the things differ too, the entry says how.</p>'
