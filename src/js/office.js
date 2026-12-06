@@ -1,5 +1,5 @@
 /* The Daily Office (roadmap P1-05): Morning Prayer, Evening Prayer (both Rite Two) and Compline from the Book of Common
-   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
+   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~rc is Compline of the Roman Breviary, from site/bible/compline.js; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
    from the 1979 book, which is in the public domain); the psalms and readings come from the Daily Office Lectionary in
    site/bible/lect.js and are shown in the reader's own Bible edition.
    Which collect: the collect of the Sunday (or Proper) is said on the weekdays that follow it; holy days, Ash
@@ -154,8 +154,17 @@ function mpAntiphon(d, kind){
 var MPWEEK = ["Sundays", "the Renewal of Life", "Peace", "Grace", "Guidance", "Fridays", "Saturdays"];
 function mpWeekdayCollect(d){ return MPWEEK[day0(d).getDay()]; }
 
+/* Compline of the Roman Breviary (Bute, 1879; site/bible/compline.js, made by tools/compline.py): the same psalms every
+   night; the seasons, as Bute's rubrics give them, change the alleluias, the responsory and the anthem of the Virgin */
+function rcSeason(d){
+  d = day0(d); var y = d.getFullYear(), E = easter(y), a1 = advent1(y), t = +d, at = function(n){ return +addD(E, n); };
+  var feb2 = +new Date(y, 1, 2), dec24 = +new Date(y, 11, 24), satAdv = +addD(a1, -1);
+  var bvm = t >= satAdv || t < feb2 ? (t >= dec24 || t < feb2 ? "almax" : "alma") : t < at(-3) ? "ave" : t < at(-1) ? "" : t < at(55) ? "regina" : "salve";
+  return {paschal: t >= at(-1) && t < at(55), septua: t >= at(-64) && t < at(-1), eastertide: t >= at(6) && t < at(55), holy: t >= at(-3) && t < at(6), bvm: bvm};
+}
+
 var API = {where: where, lookup: lookup, collectFor: collectFor, weekdayCollect: weekdayCollect, inLent: inLent, eastertide: eastertide, easter: easter,
-  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect};
+  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect, rcSeason: rcSeason};
 if(typeof module === "object" && module.exports){ module.exports = API; return; }
 root.HCCOffice = API;
 
@@ -168,8 +177,8 @@ function ymd(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice
 var OFF = null, LECT = null, cur = null, kind = null;
 /* the office for the time of day, unless the reader chose one */
 function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }
-var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["bv", "Byzantine Vespers"]];
-var VSP = null; root.__VESPERS = function(d){ VSP = d; };
+var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["rc", "Roman Compline"], ["bv", "Byzantine Vespers"]];
+var VSP = null, RCP = null; root.__VESPERS = function(d){ VSP = d; }; root.__COMPLINE = function(d){ RCP = d; };
 root.__OFFICE = function(d){ OFF = d; };
 function load(file, ready, cb){ if(ready()) return cb(true); var s = doc.createElement("script"); s.src = file; s.async = true; s.onload = function(){ cb(ready()); }; s.onerror = function(){ s.remove(); cb(false); }; doc.head.appendChild(s); }
 
@@ -320,8 +329,39 @@ function renderBV(d, tabs){
   mount.innerHTML = h; fill();
 }
 
+function renderRC(d, tabs){
+  if(!RCP){ mount.innerHTML = tabs + '<div class="bib-load"><span></span><span></span><span></span></div>';
+    load("bible/compline.js", function(){ return !!RCP; }, function(ok){ if(ok) render(); else mount.innerHTML = tabs + '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; });
+    return; }
+  var z = rcSeason(d), on = {paschal: z.paschal, notpaschal: !z.paschal, septua: z.septua, notsepta: !z.septua, eastertide: z.eastertide, noteastertide: !z.eastertide};
+  function say(sp, t){ return '<p class="bv-t">' + (sp ? '<span class="bv-sp">' + esc(tr(sp)) + (/\d$/.test(sp) ? "" : ".") + '</span> ' : "") + esc(t).replace(/\n/g, "<br>") + '</p>'; }
+  function star(v){ return esc(v).replace(/ \* /g, ' <span class="of-star" aria-hidden="true">*</span> ').replace(/ \*$/, ' <span class="of-star" aria-hidden="true">*</span>'); }
+  function items(xs){ return xs.map(function(it){
+    if(it[0] === "r") return rub(it[1]);
+    if(it[0] === "t") return say(it[1], it[2]);
+    if(it[0] === "ps") return '<h4>' + (/^\d/.test(it[1]) ? esc(tr("Psalm")) + ' ' + esc(it[1]) + (it[2] && it[2] !== it[1] ? ' <small>' + esc(tr("Psalm")) + ' ' + esc(it[2]) + ' ' + esc(tr("in the Hebrew numbering")) + '</small>' : "") : esc(it[1])) + '</h4>' + it[3].map(function(v){ return '<p class="rc-v">' + star(v) + '</p>'; }).join("");
+    if(it[0] === "hy") return it[1].map(function(st){ return '<p class="rc-hy">' + esc(st).replace(/\n/g, "<br>") + '</p>'; }).join("");
+    if(it[0] === "when") return on[it[1]] ? items(it[2]) : "";
+    return "";
+  }).join(""); }
+  var h = tabs + head(d, null, "", null) + '<p class="of-day">' + esc(tr("Compline of the Roman Breviary")) + '</p>';
+  if(z.holy) h += '<p class="of-note">' + esc(tr("From Maundy Thursday to the Saturday after Easter the Breviary changes Compline; those changes are not given here.")) + '</p>';
+  RCP.s.forEach(function(sec){
+    var body = items(sec[1]);
+    if(sec[0] === "The Preces") h += '<details class="of-opt"><summary>' + esc(tr("The Preces (omitted on Doubles and within Octaves)")) + '</summary>' + body + '</details>';
+    else h += part(sec[0], body);
+  });
+  var b = RCP.bvm[z.bvm], a = z.bvm === "almax" ? RCP.bvm.alma : b;
+  h += part("The Anthem of the Blessed Virgin", b ? '<h4>' + esc(b[0]) + '</h4>' + rub(a[1]) + say("Antiphon", a[2]) + (z.bvm === "almax" ? rub(b[1]) : "") + say("Verse", b[3]) + say("Answer", b[4]) + say("", tr("Let us pray.")) + say("", b[5]) + say("Answer", "Amen.") + rub(RCP.after[0]) + say("", RCP.after[1]) + say("Answer", "Amen.")
+    : '<p class="vs-none">' + esc(tr("Between Maundy Thursday and Easter the Breviary gives no anthem here.")) + '</p>');
+  h += '<details class="of-opt"><summary>' + esc(tr("The end of the office")) + '</summary>' + rub(RCP.end[0]) + say("", RCP.end[1]) + '</details>';
+  h += '<p class="vs-cite">' + esc(RCP.src) + '</p>';
+  mount.innerHTML = h;
+}
+
 function render(){
-  if((kind || nowKind()) === "bv"){ var dB = cur || new Date(), tB = '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === "bv") + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>'; return renderBV(dB, tB); }
+  var k0 = kind || nowKind();
+  if(k0 === "bv" || k0 === "rc"){ var dB = cur || new Date(), tB = '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === k0) + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>'; return k0 === "bv" ? renderBV(dB, tB) : renderRC(dB, tB); }
   if(!OFF || !LECT){ mount.innerHTML = '<div class="bib-load"><span></span><span></span><span></span></div>';
     load("bible/office.js", function(){ return !!OFF; }, function(ok){ if(!ok){ mount.innerHTML = '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; return; }
       if(root.HCCBible && HCCBible.lect) HCCBible.lect(function(L){ LECT = L; if(L) render(); else mount.innerHTML = '<p class="vs-none">' + esc(tr("The lectionary could not be loaded.")) + '</p>'; }); });
@@ -364,6 +404,6 @@ mount.addEventListener("click", function(e){
   var g = e.target.closest("[data-ofgo]"); if(g){ e.preventDefault(); var p = g.dataset.ofgo.split("~"); HCCBible.go(null, p[0], +p[1], +p[2] || 0); }
 });
 mount.addEventListener("change", function(e){ if(e.target.id === "ofDate" && e.target.value){ var p = e.target.value.split("-"); cur = new Date(+p[0], p[1] - 1, +p[2]); render(); } });
-function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp|bv)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
+function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp|rc|bv)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
 root.addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 })(typeof window !== "undefined" ? window : this);

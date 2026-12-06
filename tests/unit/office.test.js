@@ -93,3 +93,15 @@ test('Compline has its psalms, readings and collects', () => {
   assert.strictEqual(P.readings.length, 4); assert.strictEqual(P.collects.length, 4); assert.strictEqual(P.prayers.length, 2);
   assert.match(P.antiphon, /^Guide us waking/);
 });
+
+test('Roman Compline follows the seasons of Bute\'s rubrics', () => {
+  const Z = d => O.rcSeason(D(d));
+  // 2025: Septuagesima 16 Feb, Easter 20 April, the Saturday after Pentecost 14 June, Advent Sunday 30 November
+  assert.strictEqual(Z('2025-01-10').bvm, 'almax'); assert.strictEqual(Z('2025-02-01').bvm, 'almax'); assert.strictEqual(Z('2025-02-02').bvm, 'ave');
+  assert.strictEqual(Z('2025-04-16').bvm, 'ave'); assert.strictEqual(Z('2025-04-17').bvm, ''); assert.strictEqual(Z('2025-04-19').bvm, 'regina');
+  assert.strictEqual(Z('2025-06-13').bvm, 'regina'); assert.strictEqual(Z('2025-06-14').bvm, 'salve'); assert.strictEqual(Z('2025-11-28').bvm, 'salve');
+  assert.strictEqual(Z('2025-11-29').bvm, 'alma'); assert.strictEqual(Z('2025-12-24').bvm, 'almax');
+  assert.ok(!Z('2025-02-14').septua); assert.ok(Z('2025-02-15').septua); assert.ok(Z('2025-04-18').septua); assert.ok(!Z('2025-04-19').septua);
+  assert.ok(Z('2025-04-19').paschal && !Z('2025-04-19').eastertide); assert.ok(Z('2025-04-26').eastertide); assert.ok(Z('2025-06-13').paschal); assert.ok(!Z('2025-06-14').paschal);
+  assert.ok(Z('2025-04-17').holy && Z('2025-04-25').holy && !Z('2025-04-26').holy);
+});

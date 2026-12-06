@@ -300,3 +300,6 @@ body.pz-on{overflow:hidden}
 .bv-lit{list-style:none;margin:0 0 12px;padding:0}
 .bv-lit li{margin:0 0 8px;padding-left:12px;border-left:2px solid var(--rule)}
 .bv-lit li b{font-weight:600;color:var(--accent)}
+/* Roman Compline (office.js renderRC): psalm verses and the hymn */
+.rc-v{margin:0 0 6px;padding-left:1.2em;text-indent:-1.2em}
+.rc-hy{margin:0 0 10px;font-style:italic}

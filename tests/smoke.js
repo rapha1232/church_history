@@ -329,6 +329,12 @@ async function finish(browser) {
     const bv = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, parts: m.querySelectorAll('.of-part').length, pk: [...m.querySelectorAll('.of-part > h4')].map(h => h.textContent).find(t => /Prokeimenon/.test(t)), text: m.textContent, ps: [...m.querySelectorAll('.of-text')].map(x => x.textContent.trim().length), w: document.documentElement.scrollWidth }; });
     if (!/ref-office~bv/.test(bv.hash) || bv.parts < 12 || !/Wednesday evening/.test(bv.pk || '') || !/O gladsome radiance/.test(bv.text) || !/Save me, O God, for thy Name/.test(bv.text) || bv.ps.length !== 5 || bv.ps.some(n => n < 60) || bv.w > 391)
       fail('office', 'Byzantine Vespers: ' + JSON.stringify(Object.assign(bv, {text: bv.text.length})));
+    // Roman Compline (P1-05): on 26 April 2025, Saturday after Easter, the alleluias of Paschal time and the Regina caeli
+    await p.click('#offMount [data-ofk="rc"]'); await p.waitForSelector('#offMount .rc-v', {timeout: 15000}).catch(() => {});
+    await p.fill('#ofDate', '2025-04-26'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rc = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, v: m.querySelectorAll('.rc-v').length, t: m.textContent, w: document.documentElement.scrollWidth }; });
+    if (!/ref-office~rc/.test(rc.hash) || rc.v < 36 || !/Regina caeli/.test(rc.t) || !/I commend my spirit\. Alleluia, Alleluia/.test(rc.t) || !/The slain and Risen Son/.test(rc.t) || /Have mercy upon me, O Lord, and hear my prayer/.test(rc.t) || rc.w > 391)
+      fail('office', 'Roman Compline: ' + JSON.stringify(Object.assign(rc, {t: rc.t.length})));
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }
