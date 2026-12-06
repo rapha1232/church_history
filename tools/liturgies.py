@@ -1,4 +1,4 @@
-"""The same moment in seven liturgies (roadmap P3-04): five moments of the eucharistic prayer and the dismissal, quoted
+"""The same moment in eight liturgies (roadmap P3-04): five moments of the eucharistic prayer and the dismissal, quoted
 from public-domain translations and shown side by side in src/pages/reference/ref-rites.html (built by tools/rites.py).
 
   python3 tools/liturgies.py --verify DIR   checks every quotation against the source texts saved in DIR:
@@ -36,11 +36,13 @@ L = [
      'Ante-Nicene Fathers, vol. 7 (1886).'),
     ('arm', 'Armenian', 'The Divine Liturgy of the Armenian Apostolic Church (and the Armenian Catholic Church)',
      'F. E. Brightman, Liturgies Eastern and Western, vol. 1 (1896), pp. 412–457, translated from the Jerusalem edition of 1873.'),
+    ('eth', 'Ethiopian', 'The Anaphora of the Apostles (Ethiopian and Eritrean Orthodox Tewahedo Churches)',
+     'F. E. Brightman, Liturgies Eastern and Western, vol. 1 (1896), pp. 194–244, translated from British Museum manuscripts of 1670–1868.'),
     ('bcp', 'Anglican', 'Holy Communion, Book of Common Prayer (1662)',
      'The Book of Common Prayer (1662).'),
 ]
 SRC = {'roman': 'missal1861.txt', 'byz': 'hapgood.txt', 'james': 'anf07.txt', 'mark': 'anf07.txt',
-       'addai': 'anf07.txt', 'arm': 'brightman1896.txt', 'bcp': 'bcp1662.txt'}
+       'addai': 'anf07.txt', 'arm': 'brightman1896.txt', 'eth': 'brightman1896.txt', 'bcp': 'bcp1662.txt'}
 OCR = {'missal1861.txt', 'hapgood.txt', 'brightman1896.txt'}
 # where the scan itself is cut, the part the scan shows is checked instead (the rest is the word the book prints)
 CUT = {'Go, you are dismissed,': 'Go, you are dismi'}  # 1861 Missal, Ordinary of the Mass (after p. xliv): the line runs off the scanned page
@@ -67,6 +69,8 @@ M = [
                 ('Clerks', 'Amen and with thy spirit'), ('Deacon', 'The doors, the doors With all wisdom and caution Lift up your minds with divine fear'),
                 ('Clerks', 'We lift them up unto thee, o Lord almighty'), ('Deacon', 'And give thanks unto the Lord with the whole heart'),
                 ('Clerks', 'It is meet and right')],
+        'eth': [('Priest', 'The Lord be with you all'), ('People', 'With thy spirit'), ('Priest', 'Give ye thanks unto our God'),
+                ('People', 'It is right, it is meet'), ('Priest', 'Lift up your hearts'), ('People', 'We lift them up unto the Lord our God')],
         'bcp': [('Priest', 'Lift up your hearts.'), ('People', 'We lift them up unto the Lord.'),
                 ('Priest', 'Let us give thanks unto our Lord God.'), ('People', 'It is meet and right so to do.')],
     }),
@@ -77,6 +81,8 @@ M = [
         'mark': [('Priest', 'Holy, holy, holy, Lord God of Sabaoth. Heaven and earth are full of Thy glory.')],
         'addai': [('', 'Holy, holy, holy, Lord God Almighty; full are the heavens and the earth of His glory.')],
         'arm': [('Clerks', 'Holy holy holy Lord God of hosts heaven and earth are full of thy glory Blessing in the highest Blessed art thou that didst come and comest in the name of the Lord Hosanna in the highest')],
+        'eth': [('Priest', 'Holy holy holy Lord of Sabaoth: the heavens and the earth are wholly full of the holiness of thy glory'),
+                ('Deacon', 'Answer ye'), ('People', 'Holy holy holy Lord of Sabaoth the heavens and the earth are wholly full of the holiness of thy glory')],
         'bcp': [('', 'Holy, holy, holy, Lord God of hosts, heaven and earth are full of thy glory: Glory be to thee, O Lord most High. Amen.')],
     }),
     ('This is my Body', 'The words of Christ over the bread at the Last Supper (Matthew 26, Mark 14, Luke 22, 1 Corinthians 11).', {
@@ -88,6 +94,10 @@ M = [
         'arm': [('Priest', 'Then taking the bread in his holy divine immortal immaculate and creative hands he blessed, gave thanks, brake it and gave it to his chosen and holy disciples sitting at meat with him saying'),
                 ('Priest', 'Take eat: this is my body which is distributed for you and for many for the expiation and remission of sins'),
                 ('Clerks', 'Amen')],
+        'eth': ('The rubrics printed between the words (where the priest blesses, breaks and points to the bread) are left out, marked …',
+                [('Priest', 'In the same night in which they betrayed him he took bread'), ('People', 'We believe that this is true: we believe'),
+                 ('Priest', 'in his hands holy and blessed that were without spot: he looked up to heaven toward thee his Father … he gave thanks … he blessed … and brake and gave it to his disciples … and said unto them Take, eat: … this bread … is my body … which is broken for you for forgiveness of sin'),
+                 ('People', 'Amen amen amen: we believe and confess: we praise thee, our Lord and our God. This is true: we believe')]),
         'bcp': [('Priest', 'Who, in the same night that he was betrayed, took Bread; and, when he had given thanks, he brake it, and gave it to his disciples, saying, Take, eat, this is my Body which is given for you: Do this in remembrance of me.')],
     }),
     ('Send thy Holy Spirit', 'The epiclesis: the prayer that the Spirit come upon the gifts, or upon the people and the gifts.', {
@@ -104,6 +114,9 @@ M = [
                  ('Priest', 'by whom blessing this bread thou wilt make it truly the body of our Lord and Saviour Jesus Christ'),
                  ('Priest', 'and blessing this cup thou wilt make it really the blood of our Lord and Saviour Jesus Christ'),
                  ('Priest', 'by whom blessing this bread and this wine thou wilt make them truly the body and blood of our Lord and Saviour Jesus Christ, changing them by thine Holy Spirit')]),
+        'eth': [('Priest', 'We pray thee, Lord, and beseech thee that thou wouldest send the Holy Ghost and power upon this bread … and over this cup'),
+                ('People', 'Amen: Lord have mercy upon us, Lord have mercy upon us, Lord be propitious unto us'),
+                ('Priest', 'May he make it … the body and blood of our Lord and our Saviour Jesus Christ for ever and ever')],
         'bcp': ('The 1662 prayer has no epiclesis. In its place, before the words of institution:',
                 [('Priest', 'Hear us, O merciful Father, we most humbly beseech thee; and grant that we receiving these thy creatures of bread and wine, according to thy Son our Saviour Jesus Christ\'s holy institution, in remembrance of his death and passion, may be partakers of his most blessed Body and Blood.')]),
     }),
@@ -116,6 +129,7 @@ M = [
         'addai': ('No spoken dismissal; the service ends with the final blessing:',
                   [('Priest', 'May our Lord Jesus Christ, to whom we have ministered, and whom we have seen and honoured in His renowned, holy, life-giving, and divine mysteries, Himself render us worthy of the splendid glory of His kingdom.')]),
         'arm': [('Priest', 'Be ye blessed with the grace of the Holy Ghost Go in peace and the Lord be with you all. Amen.')],
+        'eth': [('Deacon', 'Depart in peace'), ('Priest', 'The Lord be with you all'), ('People', 'With thy spirit. Amen')],
         'bcp': [('Priest', 'The peace of God, which passeth all understanding, keep your hearts and minds in the knowledge and love of God, and of his Son Jesus Christ our Lord: and the blessing of God Almighty, the Father, the Son, and the Holy Ghost, be amongst you and remain with you always. Amen.')],
     }),
 ]
@@ -135,12 +149,13 @@ def letters(s):
 
 
 def section():
-    out = ['<section class="rt-g lm" id="rt-moments"><h3>The same moment in seven liturgies</h3>',
-           '<p class="lm-intro">Five moments of the Eucharist in the words of seven liturgies, each quoted from an old public-domain '
+    out = ['<section class="rt-g lm" id="rt-moments"><h3>The same moment in eight liturgies</h3>',
+           '<p class="lm-intro">Five moments of the Eucharist in the words of eight liturgies, each quoted from an old public-domain '
            'English translation. The Roman, Byzantine and Anglican texts are those of their churches today in older English; '
            'St James, St Mark and Addai and Mari are the ancient anaphoras behind the Maronite and Syriac, the Coptic, and the '
            'Assyrian and Chaldean liturgies, in the translation of the Ante-Nicene Fathers. The Armenian is the liturgy of that church today, '
-           'in Brightman\'s literal translation of 1896, which prints the people\'s parts with little punctuation.</p>']
+           'and the Ethiopian is the Anaphora of the Apostles, the usual anaphora of the Ethiopian and Eritrean churches, both '
+           'in Brightman\'s literal translations of 1896, which print the people\'s parts with little punctuation.</p>']
     for title, what, cells in M:
         out.append('<div class="lm-m"><h4 class="rt-c">%s</h4><p class="lm-what">%s</p><div class="lm-grid">' % (e(title), e(what)))
         for key, name, fam, _ in L:
@@ -155,7 +170,7 @@ def section():
         out.append('</div></div>')
     out.append('<p class="lm-src">Sources: %s Speakers are given as the books give them. '
                'Spelling and capitals follow each book.</p></section>' % e(' '.join(
-                   '%s: %s' % (n, s) for k, n, _, s in L if k in ('roman', 'byz', 'arm', 'bcp')) + ' St James, St Mark, Addai and Mari: '
+                   '%s: %s' % (n, s) for k, n, _, s in L if k in ('roman', 'byz', 'arm', 'eth', 'bcp')) + ' St James, St Mark, Addai and Mari: '
                    'Ante-Nicene Fathers, vol. 7 (1886).'))
     return ''.join(out)
 
@@ -189,7 +204,16 @@ def verify(d):
     for title, _, cells in M:
         for key, *_ in L:
             for sp, w in parts(cells[key])[1]:
-                f = SRC[key]; q = letters(CUT.get(w, w)); n += 1
+                f = SRC[key]; n += 1
+                # "…" marks words of the book left out (rubrics printed inside the text): each piece is checked
+                qs = [letters(x) for x in CUT.get(w, w).split('…') if letters(x)]
+                q = qs[0] if len(qs) == 1 else ''
+                if len(qs) > 1:
+                    need = 0.9 if f in OCR else 1.0
+                    r = min(best(x, txt[f]) for x in qs)
+                    if r < need:
+                        bad += 1; print('NOT FOUND %s / %s (%.2f): %s' % (title, key, r, w[:70]))
+                    continue
                 r = best(q, txt[f])
                 if r < 1 and f == 'bcp1662.txt' and q[1:] in txt[f]:
                     r = 1.0  # the web page sets the first letter of a paragraph as a drop capital image

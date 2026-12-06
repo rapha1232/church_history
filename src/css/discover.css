@@ -101,7 +101,7 @@ article.wide>.dv-further{max-width:none}
   .rt-r{display:none}
   .rt-v{display:block;margin:0;font-size:14.5px}
 }
-/* the same moment in seven liturgies (tools/liturgies.py) */
+/* the same moment in eight liturgies (tools/liturgies.py) */
 .lm-intro,.lm-what{max-width:66ch;margin:0 0 10px;font:15px/1.55 var(--font-body);color:var(--muted)}
 .lm-m{padding:14px 0 6px;border-top:1px solid var(--rule)}
 .lm-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
