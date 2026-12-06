@@ -335,6 +335,16 @@ async function finish(browser) {
     const rc = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, v: m.querySelectorAll('.rc-v').length, t: m.textContent, w: document.documentElement.scrollWidth }; });
     if (!/ref-office~rc/.test(rc.hash) || rc.v < 36 || !/Regina caeli/.test(rc.t) || !/I commend my spirit\. Alleluia, Alleluia/.test(rc.t) || !/The slain and Risen Son/.test(rc.t) || /Have mercy upon me, O Lord, and hear my prayer/.test(rc.t) || rc.w > 391)
       fail('office', 'Roman Compline: ' + JSON.stringify(Object.assign(rc, {t: rc.t.length})));
+    // Terce, Sext and None (P1-05): on Wednesday 5 March 2025, Ash Wednesday, Sext has the Lenten antiphon and Chapter
+    await p.click('#offMount [data-ofk="rh"]'); await p.waitForSelector('#offMount [data-lhh]', {timeout: 15000}).catch(() => {});
+    await p.fill('#ofDate', '2025-03-05'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="s"]'); await p.waitForTimeout(300);
+    const rh = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, v: m.querySelectorAll('.rc-v').length, t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, w: document.documentElement.scrollWidth }; });
+    if (!/ref-office~rh/.test(rh.hash) || rh.on !== 'Sext' || rh.v !== 48 || !/Let us approve ourselves in much patience, in much fasting/.test(rh.t) || !/Isa\. lv\. 7/.test(rh.t) || !/O God, Who canst not change nor fail/.test(rh.t) || /Hold Thou me up, O Lord, and I shall be safe\./.test(rh.t.replace('Hold Thou me up and I shall be safe', '')) || rh.w > 391)
+      fail('office', 'Sext in Lent: ' + JSON.stringify(Object.assign(rh, {t: rh.t.length})));
+    await p.fill('#ofDate', '2025-01-19'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rs = await p.evaluate(() => document.querySelector('#offMount').textContent);
+    if (!/Gal\. vi\. 2/.test(rs) || !/For ever, O Lord, Thy word is settled\./.test(rs) || !/Alleluia, Alleluia, Alleluia\./.test(rs)) fail('office', 'Sext on a Sunday through the year: no Sunday Chapter, responsory or antiphon');
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }
