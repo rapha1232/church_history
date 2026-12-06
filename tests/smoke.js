@@ -458,6 +458,28 @@ async function finish(browser) {
     await p.close();
   }
 
+  // The same moment in six liturgies (P3-04): five moments, six liturgies each, quoted; on a phone nothing overflows
+  for (const [nm, vp] of [['liturgies', PHONE], ['liturgies-desktop', DESK]]) {
+    const p = await page(browser, nm, vp);
+    await p.goto(URL + '#ref-rites'); await p.waitForTimeout(1200);
+    await p.click('#ref-rites .tr-nav a[href="#rt-moments"]'); await p.waitForTimeout(500);
+    const r = await p.evaluate(() => {
+      const s = document.getElementById('rt-moments'); if (!s) return 'no section';
+      const m = s.querySelectorAll('.lm-m'); if (m.length !== 5) return m.length + ' moments';
+      for (const x of m) if (x.querySelectorAll('.lm-c').length !== 6) return 'a moment without six liturgies';
+      if (s.querySelectorAll('.lm-q').length < 28) return s.querySelectorAll('.lm-q').length + ' quotations';
+      if (!/Lift up your hearts/.test(m[0].textContent) || !/They are towards Thee/.test(m[0].textContent)) return 'dialogue text';
+      if (!/no words of institution/.test(m[2].querySelector('[data-rite="addai"]').textContent)) return 'Addai and Mari note';
+      if (document.documentElement.scrollWidth > innerWidth + 1) return 'page overflows: ' + document.documentElement.scrollWidth;
+      const h = document.querySelector('.rt-head'); const b = s.getBoundingClientRect();
+      if (h && getComputedStyle(h).display !== 'none') { const hb = h.getBoundingClientRect(); if (hb.bottom > b.top + 4 && hb.top < innerHeight && b.top < innerHeight && hb.bottom > 0 && b.top < hb.bottom - 4) return 'the four-rite header covers the section'; }
+      return '';
+    });
+    if (r) fail(nm, r);
+    if (!failures.some(f => f.startsWith(nm))) console.log('  ok   ' + nm);
+    await p.close();
+  }
+
   // Berean Standard Bible (P1-01): the Protestant and "Just exploring" default, its credit, the verses it leaves out
   {
     const p = await page(browser, 'bsb', PHONE);
