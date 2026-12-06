@@ -125,3 +125,24 @@ table.oc tr:hover td{background:color-mix(in srgb,var(--rubric) 5%,transparent)}
 
 #ref-people #pfilter{display:none}
 
+
+/* Study paths (#ref-paths, tools/paths.py) */
+.pth{margin:28px 0 0;padding-top:18px;border-top:1px solid var(--rule)}
+.pth h3{margin:0 0 4px}
+.pth-b{margin:0;color:var(--muted)}
+.pth-prog{margin:6px 0 12px;font:600 .8rem var(--font-ui);color:var(--rubric)}
+.pth-s{margin:0;padding:0;list-style:none;counter-reset:pth}
+.pth-s>li{counter-increment:pth;border:1px solid var(--rule);border-radius:8px;background:var(--panel);margin:0 0 8px}
+.pth-d>summary{display:flex;gap:10px;align-items:baseline;padding:12px 14px;min-height:44px;box-sizing:border-box;cursor:pointer;font:600 1rem var(--font-ui)}
+.pth-d>summary::before{content:counter(pth);font:600 .8rem var(--font-ui);color:var(--muted);min-width:1.4em}
+.pth-in{padding:0 14px 14px}
+.pth-read{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-family:var(--font-ui)}
+.pth-h{margin:16px 0 6px;font:600 .75rem var(--font-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pth-x{margin:0}
+.pth-q{margin:0;padding-left:1.4em}
+.pth-q li{margin:0 0 8px}
+.pth-q summary{cursor:pointer;min-height:32px}
+.pth-q p{margin:6px 0 0}
+.pth-q p a{font:.85rem var(--font-ui);margin-left:6px}
+.pth-done{display:inline-flex;gap:8px;align-items:center;margin-top:12px;min-height:44px;font-family:var(--font-ui)}
+.pth-note{margin-top:24px;font-size:.85rem;color:var(--muted)}

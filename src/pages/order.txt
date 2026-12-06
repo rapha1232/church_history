@@ -181,6 +181,7 @@ reference/ref-buildings.html
 reference/ref-icons.html
 reference/ref-spread.html
 reference/ref-plans.html
+reference/ref-paths.html
 reference/ref-originals.html
 reference/ref-councilmap.html
 reference/ref-debates.html

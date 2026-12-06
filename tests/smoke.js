@@ -206,6 +206,20 @@ async function finish(browser) {
     await p.close();
   }
 
+  { // study paths: five paths, answers revealed, "Session done" kept in hcc.paths
+    const p = await page(browser, 'paths', PHONE);
+    await p.goto(URL + '#ref-paths'); await p.waitForTimeout(1800);
+    const n = await p.evaluate(() => [document.querySelectorAll('#ref-paths .pth').length, document.querySelectorAll('#ref-paths .pth-q > li').length]);
+    if (n[0] !== 5 || n[1] < 90) fail('paths', 'paths and questions: ' + n.join(' '));
+    await p.click('#pth-fathers .pth-d summary'); await p.click('#pth-fathers .pth-q summary');
+    if (!(await p.isVisible('#pth-fathers .pth-q p'))) fail('paths', 'answer not shown');
+    await p.check('#pth-fathers input[data-pth]'); await p.waitForTimeout(200);
+    const s = await p.evaluate(() => [localStorage.getItem('hcc.paths'), document.querySelector('#pth-fathers .pth-prog').textContent]);
+    if (!/fathers~iii-1/.test(s[0]) || !/1 of 8 sessions done/.test(s[1])) fail('paths', 'progress: ' + s.join(' | '));
+    if (!failures.some(f => f.startsWith('paths'))) console.log('  ok   paths');
+    await p.close();
+  }
+
   // Unified notebook: an episode note and a Bible note in one list, filtered by tag, exported together (P1-11)
   {
     const p = await page(browser, 'notebook', PHONE);

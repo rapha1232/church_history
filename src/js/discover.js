@@ -97,6 +97,7 @@ var FEATURES = [
   ["studies", 9, "Studies", "Gather the evidence for and against a question, from the Bible, the Fathers and the documents.", "study research for against evidence"],
   ["ref-notebook", 9, "My notebook", "Your highlights and notes from the episodes.", "notes highlights notebook"],
   ["ref-plans", 9, "Reading plans", "Short guided paths through the series, with a daily reminder.", "plan guided reminder"],
+  ["ref-paths", 9, "Study paths", "Five short courses: an episode, something to read beside it and three questions each session.", "study path course questions recall councils fathers reformation"],
   ["library", 9, "Bookmarks", "The pages you bookmarked, in the Library.", "saved bookmarks"],
 
   ["ref-settings", 10, "Settings", "Language, default Bible, offline packs and updates.", "preferences options language"],
