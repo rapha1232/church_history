@@ -87,6 +87,28 @@ class Bridge(private val act: MainActivity) {
     @JavascriptInterface fun pinWidget(key: String?) = Widgets.pin(act, Widgets.kindByKey(key))
     @JavascriptInterface fun widgetCount() = Widgets.placed(act).size
 
+    /* ---------- Listen with the screen off (ReadAloud) ---------- */
+    /** {"items":[[label,text]...],"from":n,"rate":1,"voice":"","lang":"en","labels":["Pause","Play","Stop","Listening"]} */
+    @JavascriptInterface fun ttsStart(json: String?) {
+        if (json == null) return
+        val o = try { JSONObject(json) } catch (_: Exception) { return }
+        ReadAloud.queue = ReadAloud.Queue.parse(json)
+        ReadAloud.rate = o.optDouble("rate", 1.0).toFloat().coerceIn(0.5f, 2f)
+        ReadAloud.voice = o.optString("voice").ifEmpty { null }
+        ReadAloud.lang = o.optString("lang", "en").ifEmpty { "en" }
+        o.optJSONArray("labels")?.let { a -> ReadAloud.labels = Array(a.length()) { a.optString(it) } }
+        ReadAloud.page = java.lang.ref.WeakReference(act)
+        ReadAloud.send(act, "play")
+    }
+    @JavascriptInterface fun ttsSeek(i: Int) { ReadAloud.queue.i = i.coerceIn(0, maxOf(0, ReadAloud.queue.size - 1)); ReadAloud.send(act, "play") }
+    @JavascriptInterface fun ttsPause() = ReadAloud.send(act, "pause")
+    @JavascriptInterface fun ttsResume() = ReadAloud.send(act, "resume")
+    @JavascriptInterface fun ttsStop() = ReadAloud.send(act, "stop")
+    @JavascriptInterface fun ttsRate(r: Float) { ReadAloud.rate = r.coerceIn(0.5f, 2f); if (ReadAloud.playing) ReadAloud.send(act, "play") }
+    @JavascriptInterface fun ttsVoice(name: String?) { ReadAloud.voice = name?.ifEmpty { null }; if (ReadAloud.playing) ReadAloud.send(act, "play") }
+    @JavascriptInterface fun ttsVoices(lang: String?): String = ReadAloud.voices(lang ?: "")
+    @JavascriptInterface fun ttsState(): String = ReadAloud.state()
+
     /* ---------- study packs ---------- */
 
     @JavascriptInterface fun packsStatus(): String = act.packs.status()

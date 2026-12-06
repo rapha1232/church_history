@@ -251,6 +251,35 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Listen in the Android app (P1-02): the page hands the chapter and the rest of the book to the app's reading
+  // service and follows what it reports. The app's bridge is faked here, recording what the page asks of it.
+  {
+    const p = await page(browser, 'listen-app', PHONE);
+    await p.addInitScript(() => {
+      const log = window.__app = [];
+      window.HCCApp = { isApp: () => false, ttsStart: j => log.push(['start', JSON.parse(j)]), ttsSeek: i => log.push(['seek', i]), ttsPause: () => log.push(['pause']),
+        ttsResume: () => log.push(['resume']), ttsStop: () => log.push(['stop']), ttsRate: r => log.push(['rate', r]), ttsVoice: v => log.push(['voice', v]),
+        ttsVoices: () => '[["en-us-x-sfg-local","en-US"]]', ttsState: () => '{"on":false}' };
+    });
+    await p.goto(URL + '#bible~kjv~1JO~4');
+    await p.waitForTimeout(1800);
+    await p.click('#bibBar [data-listen]');
+    await p.waitForTimeout(600);
+    const s = await p.evaluate(() => { const x = (window.__app.find(e => e[0] === 'start') || [])[1] || {}; return [(x.items || []).length, x.from, (x.items || [[]])[0][0], ((x.items || [])[21] || [])[0], ((x.items || [[]])[0][1] || '').slice(0, 20), document.querySelectorAll('#bibView .bv.tts-on').length]; });
+    if (s[0] !== 42 || s[1] !== 0 || s[2] !== '1 John 4:1' || s[3] !== '1 John 5:1' || !/^Beloved, believe not/.test(s[4]) || s[5] !== 1) fail('listen-app', 'queue handed to the app: ' + JSON.stringify(s));
+    await p.evaluate(() => HCCListen._nat({ev: 'at', i: 22}));
+    await p.waitForTimeout(1500);
+    const a = await p.evaluate(() => [location.hash, (document.querySelector('#bibView .bv.tts-on') || {dataset: {}}).dataset.v, HCCListen.on, document.querySelectorAll('#ttsVoice option').length]);
+    if (a[0] !== '#bible~kjv~1JO~5' || a[1] !== '2' || !a[2] || a[3] !== 2) fail('listen-app', 'following the app into chapter 5: ' + JSON.stringify(a));
+    if (await p.evaluate(() => window.__app.filter(e => e[0] === 'start').length) !== 1) fail('listen-app', 'turning the page restarted the reading');
+    await p.click('.tts-bar [data-tts="play"]');
+    await p.evaluate(() => HCCListen._nat({ev: 'stop', i: 22}));
+    const z = await p.evaluate(() => [window.__app.map(e => e[0]).join(), HCCListen.on, document.querySelector('.tts-bar').hidden]);
+    if (!/pause/.test(z[0]) || z[1] || !z[2]) fail('listen-app', 'pause and stop: ' + JSON.stringify(z));
+    if (!failures.some(f => f.startsWith('listen-app'))) console.log('  ok   listen-app');
+    await p.close();
+  }
+
   // The church year on Today follows the reader's tradition (P1-06)
   {
     const p = await page(browser, 'church-year', PHONE);
