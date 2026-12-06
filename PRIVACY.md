@@ -19,7 +19,10 @@
   - Links to outside websites (sources, references) open only when you tap them.
 - **Notifications** (Android) are scheduled on the device. No server sends them.
 - **Permissions** (Android): internet (for the downloads above), notifications and their rescheduling after a restart,
-  vibration, and installing an update you have accepted. Files are accessed only when you pick one.
+  vibration, installing an update you have accepted, and, for Listen, playing audio in the background and keeping the
+  phone awake between verses while it reads. Listen uses the phone's own text-to-speech: the text is not sent anywhere
+  by this app (if you have chosen an online voice in the phone's settings, that voice's provider handles it).
+  Files are accessed only when you pick one.
 
 Questions: open an issue on the repository.
 

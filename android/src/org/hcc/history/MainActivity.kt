@@ -37,6 +37,7 @@ class MainActivity : Activity() {
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         packs = Packs(applicationContext)
+        ReadAloud.page = java.lang.ref.WeakReference(this)
         web = WebView(this).apply {
             setBackgroundColor(0xFF0B0C10.toInt())
             settings.javaScriptEnabled = true
