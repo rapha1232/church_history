@@ -433,6 +433,31 @@ async function finish(browser) {
     await q.close();
   }
 
+  // English order (P2-01, reverse interlinear): with the BSB, Words mode can follow the English, each phrase over the
+  // Hebrew or Greek word it translates; a phrase opens that word's lexicon entry; the choice is kept
+  {
+    const p = await page(browser, 'english-order', DESK);
+    await p.goto(URL + '#bible~bsb~GEN~1'); await p.waitForTimeout(1500);
+    await p.click('#bibBar [data-study="2"]'); await p.waitForSelector('.il-ord', {timeout: 15000}).catch(() => {});
+    await p.click('[data-ilo="e"]'); await p.waitForSelector('.il-rev', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => { const u = [...document.querySelectorAll('.il-v[data-v="1"] .il-r')];
+      return [document.querySelectorAll('.il-rev .il-v').length, u.map(x => x.querySelector('.il-e').textContent).join(' '), ((u[0] || document).querySelector('b') || {}).textContent, u.length]; });
+    if (r[0] !== 31 || r[1] !== 'In the beginning God – created the heavens and the earth.' || (r[2] || '').normalize('NFC') !== 'בְּרֵאשִׁ֖ית'.normalize('NFC'))
+      fail('english-order', 'Genesis 1: ' + JSON.stringify(r));
+    await p.click('.il-v[data-v="1"] .il-r >> nth=1'); await p.waitForTimeout(2000);
+    const l = await p.evaluate(() => [document.querySelector('#vsH').textContent.replace(/\s+/g, ' ').trim(), (document.querySelector('.vw.on') || {dataset: {}}).dataset.s, /H0?430/.test(document.querySelector('#vsLex').textContent)]);
+    if (l[0] !== 'Genesis 1:1' || !/^H0*430/.test(l[1] || '') || !l[2]) fail('english-order', 'the phrase “God” opens: ' + JSON.stringify(l));
+    await p.close();
+    const q = await page(browser, 'english-order', PHONE);
+    await q.goto(URL + '#bible~bsb~JOH~1'); await q.waitForTimeout(1500);
+    await q.evaluate(() => { const b = JSON.parse(localStorage.getItem('hcc.bible') || '{}'); b.il = true; b.ilo = 'e'; b.study = false; localStorage.setItem('hcc.bible', JSON.stringify(b)); });
+    await q.reload(); await q.waitForSelector('.il-rev', {timeout: 15000}).catch(() => {});
+    const n = await q.evaluate(() => [((document.querySelector('.il-v[data-v="1"] .il-r b') || {}).textContent || '').normalize('NFC'), document.documentElement.scrollWidth <= innerWidth, (document.querySelector('[data-ilo="e"]') || {}).ariaPressed]);
+    if (n[0] !== 'Ἐν'.normalize('NFC') || !n[1] || n[2] !== 'true') fail('english-order', 'John 1 on a phone: ' + JSON.stringify(n));
+    if (!failures.some(f => f.startsWith('english-order'))) console.log('  ok   english-order');
+    await q.close();
+  }
+
   // Textual variants (P3-08): in Study mode a dagger marks verses where the printed Greek texts differ; the verse
   // sheet's Original tab says how
   {
