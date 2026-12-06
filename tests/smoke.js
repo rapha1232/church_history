@@ -345,6 +345,12 @@ async function finish(browser) {
     await p.fill('#ofDate', '2025-01-19'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
     const rs = await p.evaluate(() => document.querySelector('#offMount').textContent);
     if (!/Gal\. vi\. 2/.test(rs) || !/For ever, O Lord, Thy word is settled\./.test(rs) || !/Alleluia, Alleluia, Alleluia\./.test(rs)) fail('office', 'Sext on a Sunday through the year: no Sunday Chapter, responsory or antiphon');
+    // Prime on Friday 7 March 2025, in Lent: Psalm 21 in place of Psalm 117, the Lenten antiphon, the weekday Chapter
+    await p.fill('#ofDate', '2025-03-07'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="p"]'); await p.waitForTimeout(300);
+    const pr = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent }; });
+    if (!pr.h4.some(x => /^Psalm 21\b/.test(x)) || pr.h4.some(x => /^Psalm 117\b/.test(x)) || pr.h4.some(x => /Athanasius/.test(x)) || !/As I live, saith the Lord/.test(pr.t) || !/Love peace and truth/.test(pr.t) || !/Holy God, Holy Mighty, Holy Immortal/.test(pr.t) || !/into the patience of Christ/.test(pr.t) || /Seek ye the Lord, while He may be found/.test(pr.t))
+      fail('office', 'Prime on a Friday in Lent: ' + pr.h4.join(' | '));
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }

@@ -1,5 +1,5 @@
 /* The Daily Office (roadmap P1-05): Morning Prayer, Evening Prayer (both Rite Two) and Compline from the Book of Common
-   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~rh is Terce, Sext and None and ~rc is Compline of the Roman Breviary, from site/bible/littlehours.js and site/bible/compline.js; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
+   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~rh is Prime, Terce, Sext and None and ~rc is Compline of the Roman Breviary, from site/bible/littlehours.js and site/bible/compline.js; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
    from the 1979 book, which is in the public domain); the psalms and readings come from the Daily Office Lectionary in
    site/bible/lect.js and are shown in the reader's own Bible edition.
    Which collect: the collect of the Sunday (or Proper) is said on the weekdays that follow it; holy days, Ash
@@ -184,8 +184,25 @@ function lhSeason(d){
   return r;
 }
 
+/* Prime: which parts of Bute's Prime are said on a date (the keys of the "when" items in site/bible/littlehours.js).
+   The Sunday form is for Sundays and every day of Paschal time; on weekdays Psalm 117 gives way to the psalm of the
+   day (none on Saturday) and the Preces take the longer form. */
+function lhPrime(d){
+  d = day0(d); var y = d.getFullYear(), E = easter(y), a1 = advent1(y), t = +d, at = function(n){ return +addD(E, n); }, z = lhSeason(d), dow = d.getDay();
+  var pasch = t >= at(0) && t < at(56), sun = dow === 0 || pasch, o = {sun: sun, week: !sun, paschal: pasch, notpaschal: !pasch, septua: z.septua, notsepta: !z.septua, holy: z.holy};
+  if(dow === 0 && !pasch){ if(t >= at(-63) && t < at(0)) o.ps92 = true; else o.ps117 = true; }
+  if(!sun && dow < 6) o[["", "mon", "tue", "wed", "thu", "fri"][dow]] = true;
+  o.creed = dow === 0 && t !== at(0) && t !== at(49);
+  var ak = pasch ? "pasch" : dow === 0 ? (z.ant === "sun" ? "sun" : "") : z.ant;
+  o["ant_" + (ak || "proper")] = true;
+  o["rp_" + (t >= at(7) && t < at(39) ? "pasch" : t >= at(39) && t < at(49) ? "asc" : t >= at(49) && t < at(56) ? "pent" : "base")] = true;
+  var oct = +new Date(y, 0, 13), l = t > oct && t < at(-42) || t > at(56) && t < +a1 ? "l1" : t >= +a1 && t < +new Date(y, 11, 24) ? "l2" : t >= at(-42) && t < at(-14) ? "l3" : t >= at(-14) && t < at(-3) ? "l4" : t >= at(0) && t < at(39) ? "l5" : "lnone";
+  o[l] = true;
+  return o;
+}
+
 var API = {where: where, lookup: lookup, collectFor: collectFor, weekdayCollect: weekdayCollect, inLent: inLent, eastertide: eastertide, easter: easter,
-  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect, rcSeason: rcSeason, lhSeason: lhSeason};
+  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect, rcSeason: rcSeason, lhSeason: lhSeason, lhPrime: lhPrime};
 if(typeof module === "object" && module.exports){ module.exports = API; return; }
 root.HCCOffice = API;
 
@@ -198,7 +215,7 @@ function ymd(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice
 var OFF = null, LECT = null, cur = null, kind = null;
 /* the office for the time of day, unless the reader chose one */
 function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }
-var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["rh", "Roman Terce, Sext, None"], ["rc", "Roman Compline"], ["bv", "Byzantine Vespers"]];
+var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["rh", "Roman Day Hours"], ["rc", "Roman Compline"], ["bv", "Byzantine Vespers"]];
 var VSP = null, RCP = null, LH = null, lhHour = null; root.__VESPERS = function(d){ VSP = d; }; root.__COMPLINE = function(d){ RCP = d; }; root.__HOURS = function(d){ LH = d; };
 root.__OFFICE = function(d){ OFF = d; };
 function load(file, ready, cb){ if(ready()) return cb(true); var s = doc.createElement("script"); s.src = file; s.async = true; s.onload = function(){ cb(ready()); }; s.onerror = function(){ s.remove(); cb(false); }; doc.head.appendChild(s); }
@@ -385,7 +402,7 @@ function renderRH(d, tabs){
   if(!LH){ mount.innerHTML = tabs + '<div class="bib-load"><span></span><span></span><span></span></div>';
     load("bible/littlehours.js", function(){ return !!LH; }, function(ok){ if(ok) render(); else mount.innerHTML = tabs + '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; });
     return; }
-  var hr = new Date().getHours(), k = lhHour || (hr < 12 ? "t" : hr < 15 ? "s" : "n"), H = LH.h[k], C = LH.c, z = lhSeason(d);
+  var hr = new Date().getHours(), k = lhHour || (hr < 9 ? "p" : hr < 12 ? "t" : hr < 15 ? "s" : "n"), H = LH.h[k], C = LH.c, z = lhSeason(d);
   var on = {paschal: z.paschal, notpaschal: !z.paschal, septua: z.septua, notsepta: !z.septua};
   function say(sp, t){ return '<p class="bv-t">' + (sp ? '<span class="bv-sp">' + esc(tr(sp)) + '.</span> ' : "") + esc(t).replace(/\n/g, "<br>") + '</p>'; }
   function star(v){ return esc(v).replace(/ \* /g, ' <span class="of-star" aria-hidden="true">*</span> '); }
@@ -395,7 +412,8 @@ function renderRH(d, tabs){
     if(it[0] === "when") return on[it[1]] ? items(it[2]) : "";
     return "";
   }).join(""); }
-  var seg = '<div class="st-view lh-hour" role="radiogroup" aria-label="' + esc(tr("Hour")) + '">' + ["t", "s", "n"].map(function(x){ return '<button type="button" role="radio" data-lhh="' + x + '" aria-checked="' + (x === k) + '">' + esc(tr(LH.h[x].name)) + '</button>'; }).join("") + '</div>';
+  var seg = '<div class="st-view lh-hour" role="radiogroup" aria-label="' + esc(tr("Hour")) + '">' + ["p", "t", "s", "n"].map(function(x){ return '<button type="button" role="radio" data-lhh="' + x + '" aria-checked="' + (x === k) + '">' + esc(tr(x === "p" ? LH.p.name : LH.h[x].name)) + '</button>'; }).join("") + '</div>';
+  if(k === "p") return renderPrime(d, tabs + head(d, null, "", null) + seg, say, star);
   var h = tabs + head(d, null, "", null) + seg + '<p class="of-day">' + esc(tr(H.title)) + '</p>';
   if(z.holy) h += '<p class="of-note">' + esc(tr("From Maundy Thursday to the Saturday after Easter the Breviary has proper hours; they are not given here.")) + '</p>';
   h += part("The Beginning", items(LH.open[k]));
@@ -416,6 +434,29 @@ function renderRH(d, tabs){
   h += part("The Prayer", items(C.prayer) + '<p class="of-note">' + esc(tr("The Prayer for the day is the collect of the Sunday or feast, from the Proper of the Breviary; it is not given here.")) + '</p>');
   h += '<details class="of-opt"><summary>' + esc(tr("The end of the office")) + '</summary>' + rub(C.endr) + items(C.end) + '</details>';
   h += '<p class="vs-cite">' + esc(LH.src) + ' ' + esc(C.feasts) + '</p>';
+  mount.innerHTML = h;
+}
+
+function renderPrime(d, top, say, star){
+  var P = LH.p, on = lhPrime(d);
+  function items(xs){ return xs.map(function(it){
+    if(it[0] === "r") return rub(it[1]);
+    if(it[0] === "t") return say(it[1], it[2]);
+    if(it[0] === "ps") return '<h4>' + (/^\d/.test(it[1]) ? esc(tr("Psalm")) + ' ' + esc(it[1]) + ' <small>' + esc(tr("Psalm")) + ' ' + esc(it[2]) + ' ' + esc(tr("in the Hebrew numbering")) + '</small>' : esc(it[1])) + '</h4>' + it[3].map(function(v){ return '<p class="rc-v">' + star(v) + '</p>'; }).join("");
+    if(it[0] === "hy") return it[1].map(function(st){ return '<p class="rc-hy">' + esc(st).replace(/\n/g, "<br>") + '</p>'; }).join("");
+    if(it[0] === "when") return on[it[1]] ? items(it[2]) : "";
+    return "";
+  }).join(""); }
+  var h = top + '<p class="of-day">' + esc(tr(P.title)) + '</p>';
+  if(on.holy) h += '<p class="of-note">' + esc(tr("From Maundy Thursday to the Saturday after Easter the Breviary has proper hours; they are not given here.")) + '</p>';
+  P.s.forEach(function(sec){
+    var body = items(sec[1]);
+    if(sec[0] === "The Psalms" && on.ant_proper) body = body.replace(/(<\/p>)/, '$1<p class="of-note">' + esc(tr("Today the antiphon is proper to the day (from Lauds); it is not in the Psalter and not given here.")) + '</p>');
+    if(sec[0] === "The Short Lesson" && on.lnone) body = body.replace(/(<\/p>)/, '$1<p class="of-note">' + esc(tr("At this time of year the Short Lesson is proper to the day; it is not in the Psalter and not given here.")) + '</p>');
+    if(sec[0] === "The Preces") h += '<details class="of-opt"><summary>' + esc(tr(on.sun ? "The Preces (omitted on Doubles and within Octaves)" : "The Preces (the longer weekday form)")) + '</summary>' + body + '</details>';
+    else h += part(sec[0], body);
+  });
+  h += '<p class="vs-cite">' + esc(LH.src) + ' ' + esc(P.feasts) + '</p>';
   mount.innerHTML = h;
 }
 
