@@ -52,6 +52,36 @@ function cut(t, w){
 }
 function mark(t, w){ return esc(t).replace(new RegExp("\\b(" + esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")\\b", "gi"), "<mark>$1</mark>"); }
 
+/* Connections (F-61, the graph explorer): the people and places that share the most episodes with this thread, as a
+   small graph around it and as a list. Only the episode lists already used for the thread; nothing is inferred. */
+function links(x){
+  var mine = {}; x.ep.forEach(function(e){ mine[e] = 1; });
+  var L = ALL.filter(function(y){ return y !== x; }).map(function(y){ var n = 0; y.ep.forEach(function(e){ if(mine[e]) n++; }); return {y: y, n: n}; })
+    .filter(function(o){ return o.n >= 2; }).sort(function(a, b){ return b.n - a.n || a.y.ep.length - b.y.ep.length || (a.y.n < b.y.n ? -1 : 1); });
+  var P = L.filter(function(o){ return o.y.k === "p"; }).slice(0, 8), Q = L.filter(function(o){ return o.y.k === "pl"; }).slice(0, 4);
+  return P.concat(Q).sort(function(a, b){ return b.n - a.n; });
+}
+function short(n){ n = n.replace(/\s*\(.*?\)\s*/g, " ").trim(); return n.length > 16 ? n.slice(0, 15).replace(/\s+\S*$/, "") + "…" : n; }
+function graph(x, L){
+  if(!L.length) return "";
+  /* a tall ellipse, so that the names can sit outside it, beside their node, within the picture at phone width */
+  var W = 640, H = 500, cx = W / 2, cy = H / 2, RX = 125, RY = 185, max = L[0].n, g = "";
+  L.forEach(function(o, i){
+    var a = -Math.PI / 2 + i * 2 * Math.PI / L.length, nx = cx + RX * Math.cos(a), ny = cy + RY * Math.sin(a);
+    o.x = nx; o.yy = ny;
+    g += '<line class="tg-e" x1="' + cx + '" y1="' + cy + '" x2="' + nx.toFixed(1) + '" y2="' + ny.toFixed(1) + '" stroke-width="' + (1 + 5 * o.n / max).toFixed(1) + '"/>';
+  });
+  L.forEach(function(o){
+    var r = 7 + 7 * o.n / max, side = o.x > cx + 20 ? 1 : o.x < cx - 20 ? -1 : 0;
+    var tx = side ? o.x + side * (r + 7) : o.x, ty = side ? o.yy + 7 : o.yy + (o.yy > cy ? r + 22 : -r - 9);
+    g += '<a href="#ref-threads~' + esc(o.y.id) + '" class="tg-n tg-' + o.y.k + '"><title>' + esc(o.y.n + " · " + o.n + " episodes together") + '</title><circle cx="' + o.x.toFixed(1) + '" cy="' + o.yy.toFixed(1) + '" r="' + r.toFixed(1) + '"/>' +
+      '<text x="' + tx.toFixed(1) + '" y="' + ty.toFixed(1) + '" text-anchor="' + (side > 0 ? "start" : side < 0 ? "end" : "middle") + '">' + esc(short(o.y.n)) + '</text></a>';
+  });
+  g += '<g class="tg-c tg-' + x.k + '"><circle cx="' + cx + '" cy="' + cy + '" r="22"/><text x="' + cx + '" y="' + (cy + 48) + '" text-anchor="middle">' + esc(short(x.n)) + '</text></g>';
+  return '<figure class="th-g"><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc("Connections of " + x.n + ": the people and places that share the most episodes") + '">' + g + '</svg>' +
+    '<figcaption>People (filled) and places (ringed) that appear in the most episodes with ' + esc(x.n) + '; the thicker the line, the more episodes they share. Tap one to follow it.</figcaption></figure>';
+}
+
 var cur = "";
 function render(){
   var x = BY[cur];
@@ -61,6 +91,8 @@ function render(){
     h += '<section class="th-th" aria-labelledby="thH"><p class="eyebrow">' + (x.k === "p" ? "Person" : "Place") + ' · ' + eps.length + ' episode' + (eps.length === 1 ? "" : "s") + '</p><h3 id="thH">' + esc(x.n) + '</h3>' +
       (x.k === "p" && x.d ? '<p class="th-d">' + esc(x.d) + '</p>' : "") + (x.s ? '<p class="th-s">' + esc(x.s) + '</p>' : "") +
       '<p class="th-more"><a href="' + (x.k === "p" ? "#ref-people~" + esc(x.id) : "#ref-places~" + esc(x.pid)) + '">' + (x.k === "p" ? "In the people directory" : "In the gazetteer") + '</a></p>' +
+      (function(){ var L = links(x); return L.length ? '<details class="th-cx" open><summary>Connections</summary>' + graph(x, L) +
+        '<ul class="th-cl">' + L.map(function(o){ return '<li><a href="#ref-threads~' + esc(o.y.id) + '">' + esc(o.y.n) + '</a> <span>' + (o.y.k === "p" ? "person" : "place") + ' · ' + o.n + ' episodes together</span></li>'; }).join("") + '</ul></details>' : ""; })() +
       '<ol class="th-tl">' + eps.map(function(id){
         var f = found(x, id), e = EP[id] || {}, a = document.getElementById(id);
         return '<li><p class="th-ep"><span>' + esc(e.g || "") + '</span> <a href="#' + esc(id) + '">' + esc(e.t || (a && a.dataset.title) || id) + '</a></p>' +
@@ -85,5 +117,5 @@ function route(){
   if(cur){ var t = $("#thH", mount); if(t) setTimeout(function(){ t.scrollIntoView({block: "start"}); scrollBy(0, -80); }, 50); }
 }
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 80);
-window.HCCThreads = {all: ALL, words: words};
+window.HCCThreads = {all: ALL, words: words, links: function(id){ return BY[id] ? links(BY[id]).map(function(o){ return [o.y.id, o.n]; }) : []; }};
 })();

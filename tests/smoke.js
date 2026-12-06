@@ -680,6 +680,14 @@ async function finish(browser) {
     await p.goto(URL + '#ref-threads~pl-alexandria'); await p.waitForTimeout(800);
     const a = await p.evaluate(() => document.querySelectorAll('.th-tl > li').length);
     if (a < 30) fail('threads', 'Alexandria: ' + a + ' episodes');
+    // the connections graph (F-61): Athanasius's strongest links, each a link to its thread, inside the phone's width
+    await p.goto(URL + '#ref-threads~p-athanasius'); await p.waitForTimeout(800);
+    const g = await p.evaluate(() => { const svg = document.querySelector('.th-g svg'); const b = svg && svg.getBoundingClientRect();
+      return { nodes: document.querySelectorAll('.th-g a.tg-n').length, list: [...document.querySelectorAll('.th-cl a')].map(a => a.textContent), w: b ? Math.round(b.right) : 0, page: document.documentElement.scrollWidth,
+        texts: [...document.querySelectorAll('.th-g text')].map(t => { const r = t.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1; }).every(Boolean) }; });
+    if (g.nodes < 8 || g.list[0] !== 'Alexandria' || !g.list.includes('Arius') || !g.texts || g.page > 391) fail('threads', 'connections: ' + JSON.stringify(g));
+    await p.click('.th-cl a >> text=Arius'); await p.waitForTimeout(800);
+    if (await p.evaluate(() => location.hash) !== '#ref-threads~p-arius') fail('threads', 'a connection does not open its thread');
     if (!failures.some(f => f.startsWith('threads'))) console.log('  ok   threads');
     await p.close();
   }
