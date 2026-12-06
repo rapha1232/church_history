@@ -78,7 +78,7 @@ function graph(x, L){
       '<text x="' + tx.toFixed(1) + '" y="' + ty.toFixed(1) + '" text-anchor="' + (side > 0 ? "start" : side < 0 ? "end" : "middle") + '">' + esc(short(o.y.n)) + '</text></a>';
   });
   g += '<g class="tg-c tg-' + x.k + '"><circle cx="' + cx + '" cy="' + cy + '" r="22"/><text x="' + cx + '" y="' + (cy + 48) + '" text-anchor="middle">' + esc(short(x.n)) + '</text></g>';
-  return '<figure class="th-g"><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc("Connections of " + x.n + ": the people and places that share the most episodes") + '">' + g + '</svg>' +
+  return '<figure class="th-g"><svg viewBox="0 0 ' + W + ' ' + H + '" role="group" aria-label="' + esc("Connections of " + x.n + ": the people and places that share the most episodes") + '">' + g + '</svg>' +
     '<figcaption>People (filled) and places (ringed) that appear in the most episodes with ' + esc(x.n) + '; the thicker the line, the more episodes they share. Tap one to follow it.</figcaption></figure>';
 }
 

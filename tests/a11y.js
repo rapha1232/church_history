@@ -14,7 +14,7 @@ const PHONE = { width: 390, height: 844 }, DESK = { width: 1280, height: 900 };
 
 const ROUTES = ['#home', '#series', '#iv-6', '#library', '#you', '#bible~web~JOH~3~16', '#bible~arb~JOH~3~16', '#prayers', '#ref-people', '#ref-settings',
   '#ref-calendar', '#ref-succession', '#ref-heresies', '#ref-buildings', '#ref-icons', '#ref-spread', '#ref-tools', '#ref-traditions', '#ref-rites', '#ref-maronite',
-  '#ref-places~nicaea', '#ref-writers~augustine-of-hippo', '#ref-easter', '#ref-sidebyside', '#ref-fathers~euseb-he3', '#ref-office~ep~2027-03-25', '#ref-office~mp~2025-03-09', '#ref-office~cp~2025-05-03', '#ref-rule', '#ref-counter', '#ref-examen', '#ref-memory', '#ref-journal', '#ref-threads~p-athanasius', '#ref-zoom', '#ref-workspaces', '#ref-hubs', '#ref-hubs~eucharist', '#ref-primer'];
+  '#ref-places~nicaea', '#ref-writers~augustine-of-hippo', '#ref-easter', '#ref-sidebyside', '#ref-fathers~euseb-he3', '#ref-office~ep~2027-03-25', '#ref-office~mp~2025-03-09', '#ref-office~cp~2025-05-03', '#ref-rule', '#ref-counter', '#ref-examen', '#ref-memory', '#ref-journal', '#ref-threads~p-athanasius', '#ref-zoom', '#ref-workspaces', '#ref-hubs', '#ref-hubs~eucharist', '#ref-primer', '#ref-paths', '#ref-debates'];
 // A theme can name a look too: 'dark:lumen' is the night theme in the Lumen look (src/css/looks.css).
 const THEMES = (process.env.A11Y_THEMES || 'dark,light,sepia,dark:lumen,light:lumen,dark:stillness,light:stillness').split(',');
 
