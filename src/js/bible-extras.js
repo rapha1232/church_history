@@ -83,7 +83,7 @@ function fyear(e){
 function cent(y){ if(y >= 9999) return "Date uncertain"; var c = Math.floor(y / 100) + 1; return c + (c % 10 === 1 && c !== 11 ? "st" : c % 10 === 2 && c !== 12 ? "nd" : c % 10 === 3 && c !== 13 ? "rd" : "th") + " century"; }
 XMODE.fathers = function(){
   var def = st.fq || (sname(st.b) + " " + X.engCh(st.ed, st.b, st.c));
-  view.innerHTML = '<h3 class="bib-h">The Fathers on a passage</h3><p class="cmp-note">Every excerpt from the Church Fathers on a chapter or a passage, oldest first, so you can watch how its reading grew over the centuries. Or type words to find them in everything the Fathers wrote on the Bible.</p>'+
+  view.innerHTML = '<h3 class="bib-h">The Fathers on a passage</h3><p class="cmp-note">Every excerpt from the Church Fathers and the medieval commentators on a chapter or a passage, oldest first, then what the creeds, confessions and definitions of the churches say on it, so you can watch how its reading grew over the centuries. Or type words to find them in everything the Fathers wrote on the Bible.</p>'+
     '<form class="bs-form fp-form" role="search"><label class="vh" for="fpQ">Chapter or passage</label><input id="fpQ" type="search" value="'+esc(def)+'" placeholder="John 1, Romans 8:28-39, or words" autocomplete="off" enterkeyhint="search"><button type="submit" class="btn-sm">Show</button></form><div id="fpOut" aria-live="polite"></div>';
   $("form", view).addEventListener("submit", function(ev){ ev.preventDefault(); st.fq = $("#fpQ", view).value.trim(); st.fa = ""; X.save(); runFathers(); });
   runFathers();
@@ -99,20 +99,34 @@ function runFathers(){
     if(!$("#fpOut", view)) return;
     var list = (X.pick(X.FATH[ob], r.c) || []).filter(function(e){ return e[0] <= v2 && e[1] >= v1; }).map(function(e){ return {e: e, y: fyear(e)}; });
     list.sort(function(a, b){ return a.y - b.y || a.e[0] - b.e[0]; });
-    if(!list.length){ out.innerHTML = '<p class="vs-none">No excerpts from the Fathers are gathered for '+esc(plabel(r))+'.</p>'; return; }
+    /* the churches' documents on the passage (P4-02): the quotations of "How the churches read this" (BIBX.json tq,
+       verified by tools/passages.py), dated by their document, so the reading goes on past the Fathers */
+    var BX = window.__BIBX__ || {}, ty = BX.ty || {}, dl = [];
+    (BX.trad || []).forEach(function(t){
+      if(t[0] !== ob || t[1] !== r.c || t[2] > v2 || t[3] < v1) return;
+      ((BX.tq || {})[t[0] + "." + t[1] + "." + t[2]] || []).forEach(function(q){ if(ty[q[1]]) dl.push({y: ty[q[1]][0], d: q, t: t}); });
+    });
+    if(!list.length && !dl.length){ out.innerHTML = '<p class="vs-none">No excerpts from the Fathers are gathered for '+esc(plabel(r))+'.</p>'; return; }
     var who = {}; list.forEach(function(x){ if(!who[x.e[2]]) who[x.e[2]] = {n: 0, y: x.y}; who[x.e[2]].n++; });
     var names = Object.keys(who).sort(function(a, b){ return who[a].y - who[b].y; });
-    var f = st.fa && who[st.fa] ? st.fa : "", shown = f ? list.filter(function(x){ return x.e[2] === f; }) : list;
+    var f = st.fa && who[st.fa] ? st.fa : "", shown = f ? list.filter(function(x){ return x.e[2] === f; }) : list.concat(dl).sort(function(a, b){ return a.y - b.y; });
     var groups = [], by = {}; shown.forEach(function(x){ var c = cent(x.y); if(!by[c]){ by[c] = []; groups.push(c); } by[c].push(x); });
-    out.innerHTML = '<p class="bs-sum"><b>'+list.length+'</b> excerpt'+(list.length > 1 ? "s" : "")+' from <b>'+names.length+'</b> writer'+(names.length > 1 ? "s" : "")+' on '+esc(plabel(r))+'</p>'+
+    out.innerHTML = '<p class="bs-sum"><b>'+list.length+'</b> excerpt'+(list.length !== 1 ? "s" : "")+' from <b>'+names.length+'</b> writer'+(names.length !== 1 ? "s" : "")+(dl.length ? ' and <b>'+dl.length+'</b> statement'+(dl.length > 1 ? "s" : "")+' of the churches' : "")+' on '+esc(plabel(r))+'</p>'+
       '<div class="fp-tools"><label for="fpWho">Writer</label><select id="fpWho"><option value="">Everyone</option>'+names.map(function(n){ return '<option value="'+esc(n)+'"'+(n === f ? " selected" : "")+'>'+esc(n)+' ('+who[n].n+')</option>'; }).join("")+'</select></div>'+
       (groups.length > 1 ? '<nav class="cm-chips fp-cents" aria-label="Centuries">'+groups.map(function(c, i){ return '<button type="button" class="chip" data-fpc="'+i+'">'+esc(c)+' · '+by[c].length+'</button>'; }).join("")+'</nav>' : "")+
-      groups.map(function(c, i){ return '<section class="fp-sec" id="fpc'+i+'"><p class="shelf-h">'+esc(c)+'</p>'+by[c].map(function(x){ var e = x.e, long = e[4].length > 520;
+      groups.map(function(c, i){ return '<section class="fp-sec" id="fpc'+i+'"><p class="shelf-h">'+esc(c)+'</p>'+by[c].map(function(x){ if(x.d) return docItem(x); var e = x.e, long = e[4].length > 520;
         return '<div class="fa fa-'+esc(e[7] || "g")+'"><p class="fa-h"><b>'+esc(e[2])+'</b>'+(e[5] ? ' <span class="fa-d">'+(e[6] === "w" ? "" : "lived ")+esc(e[5])+'</span>' : "")+(window.HCCAuth && HCCAuth.fchip ? ' '+HCCAuth.fchip(e[7]) : "")+' <small>'+esc(String(e[3]).replace(/^Catena Aurea by Aquinas$/, "quoted in Aquinas, Catena Aurea (1262–64)"))+'</small></p>'+
           '<p class="fp-v"><button type="button" class="lc-ref" data-fpgo="'+r.b+'~'+r.c+'~'+e[0]+'">'+esc(sname(r.b))+' '+r.c+':'+e[0]+(e[1] !== e[0] ? "–" + e[1] : "")+'</button></p>'+
           '<div class="fa-t'+(long ? " clip" : "")+'">'+esc(e[4]).replace(/\n+/g, "</p><p>").replace(/^/, "<p>")+'</p></div>'+(long ? '<button type="button" class="fa-more">Read more</button>' : "")+'</div>'; }).join("")+'</section>'; }).join("")+
-      '<p class="vs-cite">Excerpts from public-domain translations (Ante-Nicene and Nicene and Post-Nicene Fathers, Newman’s Catena Aurea, and others), via the HistoricalChristianFaith Commentaries Database. Dates are when the work was written, or the writer’s lifetime when the work is not precisely dated; the order is approximate.</p>';
+      '<p class="vs-cite">Excerpts from public-domain translations (Ante-Nicene and Nicene and Post-Nicene Fathers, Newman’s Catena Aurea, and others), via the HistoricalChristianFaith Commentaries Database. Dates are when the work was written, or the writer’s lifetime when the work is not precisely dated; the order is approximate.</p>'+
+      (dl.length ? '<p class="vs-cite">The statements of the churches are word for word from the creeds, confessions, catechisms and definitions in the library, dated by the document; tap one to open it.</p>' : "");
   });
+  function docItem(x){
+    var q = x.d, t = x.t, c = (q[0] || "").toLowerCase(), ty = (window.__BIBX__ || {}).ty || {};
+    return '<div class="fa fa-doc tr-'+esc(c)+'"><p class="fa-h"><b>'+esc(ty[q[1]][1])+'</b> <span class="fa-d">'+esc(String(x.y))+'</span> <small>'+esc(q[0])+'</small></p>'+
+      '<p class="fp-v"><button type="button" class="lc-ref" data-fpgo="'+r.b+'~'+r.c+'~'+t[2]+'">'+esc(sname(r.b))+' '+r.c+':'+t[2]+(t[3] !== t[2] ? "–" + t[3] : "")+'</button> <span class="fp-pt">'+esc(t[4])+'</span></p>'+
+      '<blockquote class="tr-vq"><p>“'+esc(q[3])+'”</p><button type="button" class="tr-src" data-doc="'+esc(q[1])+'">'+esc(q[2])+'</button></blockquote></div>';
+  }
 }
 view.addEventListener("click", function(e){
   var t;

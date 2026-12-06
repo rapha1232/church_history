@@ -2534,5 +2534,67 @@
     "From this original corruption, whereby we are utterly indisposed, disabled, and made opposite to all good, and wholly inclined to all evil, do proceed all actual transgressions."
    ]
   ]
+ },
+ "ty": {
+  "art39": [
+   1563,
+   "The Thirty-Nine Articles of Religion"
+  ],
+  "augsburg": [
+   1530,
+   "The Augsburg Confession"
+  ],
+  "belgic": [
+   1561,
+   "The Belgic Confession"
+  ],
+  "heidelberg": [
+   1563,
+   "The Heidelberg Catechism"
+  ],
+  "ineffabilis": [
+   1854,
+   "Ineffabilis Deus: the definition"
+  ],
+  "luthersmall": [
+   1529,
+   "Luther’s Small Catechism"
+  ],
+  "nicaea2": [
+   787,
+   "Definition of Nicaea II on Icons"
+  ],
+  "nicene": [
+   381,
+   "The Niceno-Constantinopolitan (Nicene) Creed"
+  ],
+  "pastor": [
+   1870,
+   "Pastor aeternus: the definition of infallibility"
+  ],
+  "philaret": [
+   1830,
+   "The Longer Catechism of the Orthodox Church (Philaret)"
+  ],
+  "theses95": [
+   1517,
+   "The Ninety-Five Theses"
+  ],
+  "trent6": [
+   1547,
+   "Council of Trent, Decree on Justification"
+  ],
+  "tridentine": [
+   1564,
+   "Profession of the Tridentine Faith"
+  ],
+  "westminster": [
+   1646,
+   "The Westminster Confession of Faith"
+  ],
+  "wsc": [
+   1647,
+   "The Westminster Shorter Catechism"
+  ]
  }
 }

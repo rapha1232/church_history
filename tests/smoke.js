@@ -458,6 +458,27 @@ async function finish(browser) {
     await p.close();
   }
 
+  // A passage through time (P4-02): the Fathers on Matthew 16:18, then the churches' statements, dated and in order
+  {
+    const p = await page(browser, 'through-time', DESK);
+    await p.goto(URL + '#bible~kjv~MAT~16~18'); await p.waitForTimeout(1500);
+    await p.evaluate(() => { HCCBibleX.st.fq = 'Matthew 16:18'; HCCBibleX.st.fa = ''; HCCBibleX.tool('fathers'); });
+    await p.waitForSelector('#bibView .fa-doc', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => {
+      const secs = [...document.querySelectorAll('#bibView .fp-sec')].map(s => s.querySelector('.shelf-h').textContent);
+      const docs = [...document.querySelectorAll('#bibView .fa-doc')];
+      const ys = [...document.querySelectorAll('#bibView .fp-sec .fa')].map(a => a.classList.contains('fa-doc') ? +a.querySelector('.fa-d').textContent : 0);
+      return {secs, n: docs.length, t: docs.map(d => d.textContent).join(' | '), fathers: document.querySelectorAll('#bibView .fp-sec .fa:not(.fa-doc)').length,
+        ordered: ys.filter(Boolean).every((y, i, a) => !i || a[i - 1] <= y), sum: (document.querySelector('#bibView .bs-sum') || {}).textContent || ''};
+    });
+    if (r.n < 4 || r.fathers < 3 || !r.ordered || !/Pastor aeternus/.test(r.t) || !/1870/.test(r.t) || !r.secs.includes('19th century') || !/statements of the churches/.test(r.sum))
+      fail('through-time', JSON.stringify(r).slice(0, 400));
+    await p.click('#bibView .fa-doc .tr-src >> nth=0'); await p.waitForTimeout(700);
+    if (await p.evaluate(() => { const rd = document.querySelector('#reader'); return !rd || rd.hidden; })) fail('through-time', 'the document did not open');
+    if (!failures.some(f => f.startsWith('through-time'))) console.log('  ok   through-time');
+    await p.close();
+  }
+
   // The same moment in six liturgies (P3-04): five moments, six liturgies each, quoted; on a phone nothing overflows
   for (const [nm, vp] of [['liturgies', PHONE], ['liturgies-desktop', DESK]]) {
     const p = await page(browser, nm, vp);
