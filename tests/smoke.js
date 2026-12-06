@@ -323,6 +323,12 @@ async function finish(browser) {
     await p.click('#offMount [data-ofk="cp"]'); await p.fill('#ofDate', '2025-05-03'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
     const cp = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('.of-part h4')].map(h => h.textContent), ant: (m.querySelector('.of-ant') || {}).textContent, verses: m.querySelectorAll('.of-part .of-v').length }; });
     if (!cp.h4.some(t => /A Collect for Saturdays/.test(t)) || !/Guide us waking.*Alleluia, alleluia, alleluia\./.test(cp.ant || '') || cp.verses < 2) fail('office', 'Compline: ' + JSON.stringify(cp));
+    // Byzantine Vespers (P1-05): on a Wednesday, Wednesday's prokeimenon; the five psalms in the reader's Bible
+    await p.click('#offMount [data-ofk="bv"]'); await p.waitForSelector('#offMount .bv-lit', {timeout: 15000}).catch(() => {});
+    await p.fill('#ofDate', '2025-05-07'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(2500);
+    const bv = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, parts: m.querySelectorAll('.of-part').length, pk: [...m.querySelectorAll('.of-part > h4')].map(h => h.textContent).find(t => /Prokeimenon/.test(t)), text: m.textContent, ps: [...m.querySelectorAll('.of-text')].map(x => x.textContent.trim().length), w: document.documentElement.scrollWidth }; });
+    if (!/ref-office~bv/.test(bv.hash) || bv.parts < 12 || !/Wednesday evening/.test(bv.pk || '') || !/O gladsome radiance/.test(bv.text) || !/Save me, O God, for thy Name/.test(bv.text) || bv.ps.length !== 5 || bv.ps.some(n => n < 60) || bv.w > 391)
+      fail('office', 'Byzantine Vespers: ' + JSON.stringify(Object.assign(bv, {text: bv.text.length})));
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }

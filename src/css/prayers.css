@@ -294,3 +294,9 @@ body.pz-on{overflow:hidden}
 .st-class summary{font:600 15px var(--font-ui);cursor:pointer;min-height:32px;display:flex;align-items:center}
 .st-class-n{font:13px/1.5 var(--font-ui);color:var(--muted);margin:4px 0 8px}
 #ref-zoom:fullscreen{background:var(--paper);overflow:auto;padding:20px}
+/* Byzantine Vespers (office.js renderBV): speakers and litanies */
+.bv-t{margin:0 0 8px}
+.bv-sp{font:600 12.5px var(--font-ui);color:var(--muted)}
+.bv-lit{list-style:none;margin:0 0 12px;padding:0}
+.bv-lit li{margin:0 0 8px;padding-left:12px;border-left:2px solid var(--rule)}
+.bv-lit li b{font-weight:600;color:var(--accent)}

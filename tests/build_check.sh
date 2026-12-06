@@ -51,6 +51,7 @@ python3 tools/passages.py --check
 echo "ok   how the churches read: every passage quotation verified against its source"
 
 python3 tools/rites.py --check
+python3 tools/vespers.py --check
 echo "ok   one rite, many names: the page is up to date"
 
 python3 tools/l10n.py --check

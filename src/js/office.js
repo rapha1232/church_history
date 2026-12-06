@@ -1,5 +1,5 @@
 /* The Daily Office (roadmap P1-05): Morning Prayer, Evening Prayer (both Rite Two) and Compline from the Book of Common
-   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
+   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
    from the 1979 book, which is in the public domain); the psalms and readings come from the Daily Office Lectionary in
    site/bible/lect.js and are shown in the reader's own Bible edition.
    Which collect: the collect of the Sunday (or Proper) is said on the weekdays that follow it; holy days, Ash
@@ -168,7 +168,8 @@ function ymd(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice
 var OFF = null, LECT = null, cur = null, kind = null;
 /* the office for the time of day, unless the reader chose one */
 function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }
-var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"]];
+var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["bv", "Byzantine Vespers"]];
+var VSP = null; root.__VESPERS = function(d){ VSP = d; };
 root.__OFFICE = function(d){ OFF = d; };
 function load(file, ready, cb){ if(ready()) return cb(true); var s = doc.createElement("script"); s.src = file; s.async = true; s.onload = function(){ cb(ready()); }; s.onerror = function(){ s.remove(); cb(false); }; doc.head.appendChild(s); }
 
@@ -295,7 +296,32 @@ function renderCP(d, tabs, dn){
   mount.innerHTML = h;
 }
 
+/* Great Vespers of the Byzantine rite (Hapgood, 1906; site/bible/vespers.js, made by tools/vespers.py): its fixed parts,
+   the same every evening except the prokeimenon of the weekday; the psalms in the reader's Bible edition */
+function renderBV(d, tabs){
+  if(!VSP){ mount.innerHTML = tabs + '<div class="bib-load"><span></span><span></span><span></span></div>';
+    load("bible/vespers.js", function(){ return !!VSP; }, function(ok){ if(ok) render(); else mount.innerHTML = tabs + '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; });
+    return; }
+  var dow = DOW[day0(d).getDay()], n = 0;
+  function say(sp, t){ return '<p class="bv-t">' + (sp ? '<span class="bv-sp">' + esc(tr(sp)) + '.</span> ' : "") + esc(t) + '</p>'; }
+  function pk(x, day){ return '<h4>' + esc(tr("Prokeimenon")) + ' <small>' + esc(tr(day + " evening")) + ' · ' + esc(x[2]) + '</small></h4>' + say("Choir", x[0]) + x[1].map(function(v){ return say("Verse", v); }).join(""); }
+  var h = tabs + head(d, null, "", null) + '<p class="of-day">' + esc(tr("Great Vespers")) + '</p>' + rub("The Byzantine evening office, as the Orthodox and the Byzantine Catholic churches pray it: its fixed parts. The hymns that change with the day and the tone are in the Octoechos and the Menaion and are not given here.");
+  VSP.s.forEach(function(sec){
+    h += part(sec[0], sec[1].map(function(it){
+      if(it[0] === "r") return rub(it[1]);
+      if(it[0] === "t") return say(it[1], it[2]);
+      if(it[0] === "ps") return '<h4>' + esc(tr("Psalm")) + ' ' + esc(it[1]) + ' <small>' + esc(it[2]) + '</small></h4>' + slot("bvPs" + (n++), it[1], "Psalm");
+      if(it[0] === "lit") return '<ul class="bv-lit">' + it[1].map(function(x){ return '<li>' + esc(x) + ' <b>' + esc(it[2]) + '</b></li>'; }).join("") + '</ul>';
+      if(it[0] === "pk") return pk(it[1][dow], dow) + '<details class="of-opt"><summary>' + esc(tr("The prokeimena of the other evenings")) + '</summary>' + DOW.filter(function(x){ return x !== dow; }).map(function(x){ return pk(it[1][x], x); }).join("") + '</details>';
+      return "";
+    }).join(""));
+  });
+  h += '<p class="vs-cite">' + esc(VSP.src) + '</p>';
+  mount.innerHTML = h; fill();
+}
+
 function render(){
+  if((kind || nowKind()) === "bv"){ var dB = cur || new Date(), tB = '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === "bv") + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>'; return renderBV(dB, tB); }
   if(!OFF || !LECT){ mount.innerHTML = '<div class="bib-load"><span></span><span></span><span></span></div>';
     load("bible/office.js", function(){ return !!OFF; }, function(ok){ if(!ok){ mount.innerHTML = '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; return; }
       if(root.HCCBible && HCCBible.lect) HCCBible.lect(function(L){ LECT = L; if(L) render(); else mount.innerHTML = '<p class="vs-none">' + esc(tr("The lectionary could not be loaded.")) + '</p>'; }); });
@@ -338,6 +364,6 @@ mount.addEventListener("click", function(e){
   var g = e.target.closest("[data-ofgo]"); if(g){ e.preventDefault(); var p = g.dataset.ofgo.split("~"); HCCBible.go(null, p[0], +p[1], +p[2] || 0); }
 });
 mount.addEventListener("change", function(e){ if(e.target.id === "ofDate" && e.target.value){ var p = e.target.value.split("-"); cur = new Date(+p[0], p[1] - 1, +p[2]); render(); } });
-function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
+function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp|bv)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
 root.addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 })(typeof window !== "undefined" ? window : this);
