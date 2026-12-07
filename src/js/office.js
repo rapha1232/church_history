@@ -1,5 +1,5 @@
 /* The Daily Office (roadmap P1-05): Morning Prayer, Evening Prayer (both Rite Two) and Compline from the Book of Common
-   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~rh is Lauds, Prime, Terce, Sext, None and Vespers and ~rc is Compline of the Roman Breviary, from site/bible/romanlauds.js, site/bible/littlehours.js, site/bible/romanvespers.js and site/bible/compline.js; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
+   Prayer (1979) for any date, at #ref-office in the Pray tab (#ref-office~mp, ~ep, ~cp choose the office; ~rh is Mattins, Lauds, Prime, Terce, Sext, None and Vespers and ~rc is Compline of the Roman Breviary, from site/bible/romanmattins.js, site/bible/romanlauds.js, site/bible/littlehours.js, site/bible/romanvespers.js and site/bible/compline.js; ~bv is Great Vespers of the Byzantine rite, from site/bible/vespers.js). The fixed texts and the collects are in site/bible/office.js (made by tools/office.py
    from the 1979 book, which is in the public domain); the psalms and readings come from the Daily Office Lectionary in
    site/bible/lect.js and are shown in the reader's own Bible edition.
    Which collect: the collect of the Sunday (or Proper) is said on the weekdays that follow it; holy days, Ash
@@ -247,6 +247,35 @@ function rlSeason(d){
   return r;
 }
 
+/* Mattins (Bute's Breviary, site/bible/romanmattins.js): what the Psalter gives for a date. inv and hymn: on Sundays
+   the Invitatory from the Octave of the Epiphany to Septuagesima and from the Octave of Pentecost to Advent, the hymn
+   to the First Sunday in Lent and again from the Octave of Pentecost (summer, the second hymn, until the first Sunday of
+   October); on weekdays both from the Octave of the Epiphany till Passion Sunday and from the Octave of Pentecost to
+   Advent, as Bute's rubric gives it. None in the octave of Corpus Christi. ant: the Sunday antiphons of Advent, of
+   Paschal time (one to each Nocturn) or of the rest of the year. vk: which Verse after the psalms (advent, lent,
+   passion, pasch or year). te: the Te Deum after the last Lesson (Sundays out of Advent and Septuagesima to Easter;
+   every day of Paschal time but Rogation Monday). holy: Maundy Thursday to the Saturday after Easter. */
+function mmSeason(d){
+  d = day0(d); var y = d.getFullYear(), E = easter(y), a1 = advent1(y), t = +d, at = function(n){ return +addD(E, n); }, sun = d.getDay() === 0;
+  var ep = +new Date(y, 0, 14), cc = t >= at(59) && t < at(68), advent = t >= +a1 && t < +new Date(y, 11, 25);
+  var oct = new Date(y, 9, 1); while(oct.getDay() !== 0) oct = addD(oct, 1);
+  var r = {holy: t >= at(-3) && t < at(7), paschal: t >= at(7) && t < at(56), septua: t >= at(-63) && t < at(-2)};
+  r.notsepta = !r.septua;
+  var lent = t >= at(-46) && t < at(-14), passion = t >= at(-14) && t < at(-3);
+  r.vk = advent ? "advent" : r.paschal ? "pasch" : passion ? "passion" : lent ? "lent" : "year";
+  if(sun){
+    r.inv = !cc && (t >= ep && t < at(-63) || t >= at(57) && t < +a1);
+    r.hymn = !cc && (t >= ep && t < at(-42) || t >= at(57) && t < +a1); r.summer = r.hymn && t >= at(57) && t < +oct;
+    r.ant = advent ? "advent" : r.paschal ? "pasch" : "year";
+    r.te = !advent && !(t >= at(-63) && t < at(0));
+  } else {
+    r.inv = r.hymn = !cc && (t >= ep && t < at(-14) || t >= at(57) && t < +a1);
+    r.ant = r.paschal ? "pasch" : "year";
+    r.te = r.paschal && t !== at(36);
+  }
+  return r;
+}
+
 /* Prime: which parts of Bute's Prime are said on a date (the keys of the "when" items in site/bible/littlehours.js).
    The Sunday form is for Sundays and every day of Paschal time; on weekdays Psalm 117 gives way to the psalm of the
    day (none on Saturday) and the Preces take the longer form. */
@@ -265,7 +294,7 @@ function lhPrime(d){
 }
 
 var API = {where: where, lookup: lookup, collectFor: collectFor, weekdayCollect: weekdayCollect, inLent: inLent, eastertide: eastertide, easter: easter,
-  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect, rcSeason: rcSeason, lhSeason: lhSeason, lhPrime: lhPrime, rvSeason: rvSeason, rlSeason: rlSeason};
+  mpCanticles: mpCanticles, mpSeason: mpSeason, mpAntiphon: mpAntiphon, holyKind: holyKind, mpWeekdayCollect: mpWeekdayCollect, rcSeason: rcSeason, lhSeason: lhSeason, lhPrime: lhPrime, rvSeason: rvSeason, rlSeason: rlSeason, mmSeason: mmSeason};
 if(typeof module === "object" && module.exports){ module.exports = API; return; }
 root.HCCOffice = API;
 
@@ -279,7 +308,7 @@ var OFF = null, LECT = null, cur = null, kind = null;
 /* the office for the time of day, unless the reader chose one */
 function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }
 var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["rh", "Roman Day Hours"], ["rc", "Roman Compline"], ["bv", "Byzantine Vespers"]];
-var VSP = null, RCP = null, LH = null, RV = null, RL = null, lhHour = null; root.__RVESP = function(d){ RV = d; }; root.__RLAUDS = function(d){ RL = d; }; root.__VESPERS = function(d){ VSP = d; }; root.__COMPLINE = function(d){ RCP = d; }; root.__HOURS = function(d){ LH = d; };
+var VSP = null, RCP = null, LH = null, RV = null, RL = null, MM = null, lhHour = null; root.__RVESP = function(d){ RV = d; }; root.__RMATT = function(d){ MM = d; }; root.__RLAUDS = function(d){ RL = d; }; root.__VESPERS = function(d){ VSP = d; }; root.__COMPLINE = function(d){ RCP = d; }; root.__HOURS = function(d){ LH = d; };
 root.__OFFICE = function(d){ OFF = d; };
 function load(file, ready, cb){ if(ready()) return cb(true); var s = doc.createElement("script"); s.src = file; s.async = true; s.onload = function(){ cb(ready()); }; s.onerror = function(){ s.remove(); cb(false); }; doc.head.appendChild(s); }
 
@@ -465,7 +494,7 @@ function renderRH(d, tabs){
   if(!LH){ mount.innerHTML = tabs + '<div class="bib-load"><span></span><span></span><span></span></div>';
     load("bible/littlehours.js", function(){ return !!LH; }, function(ok){ if(ok) render(); else mount.innerHTML = tabs + '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; });
     return; }
-  var hr = new Date().getHours(), k = lhHour || (hr < 7 ? "l" : hr < 9 ? "p" : hr < 12 ? "t" : hr < 15 ? "s" : hr < 17 ? "n" : "v"), H = LH.h[k], C = LH.c, z = lhSeason(d);
+  var hr = new Date().getHours(), k = lhHour || (hr < 4 ? "m" : hr < 7 ? "l" : hr < 9 ? "p" : hr < 12 ? "t" : hr < 15 ? "s" : hr < 17 ? "n" : "v"), H = LH.h[k], C = LH.c, z = lhSeason(d);
   var on = {paschal: z.paschal, notpaschal: !z.paschal, septua: z.septua, notsepta: !z.septua};
   function say(sp, t){ return '<p class="bv-t">' + (sp ? '<span class="bv-sp">' + esc(tr(sp)) + '.</span> ' : "") + esc(t).replace(/\n/g, "<br>") + '</p>'; }
   function star(v){ return esc(v).replace(/ \* /g, ' <span class="of-star" aria-hidden="true">*</span> '); }
@@ -475,10 +504,11 @@ function renderRH(d, tabs){
     if(it[0] === "when") return on[it[1]] ? items(it[2]) : "";
     return "";
   }).join(""); }
-  var seg = '<div class="st-view lh-hour" role="radiogroup" aria-label="' + esc(tr("Hour")) + '">' + ["l", "p", "t", "s", "n", "v"].map(function(x){ return '<button type="button" role="radio" data-lhh="' + x + '" aria-checked="' + (x === k) + '">' + esc(tr(x === "p" ? LH.p.name : x === "v" ? "Vespers" : x === "l" ? "Lauds" : LH.h[x].name)) + '</button>'; }).join("") + '</div>';
+  var seg = '<div class="st-view lh-hour" role="radiogroup" aria-label="' + esc(tr("Hour")) + '">' + ["m", "l", "p", "t", "s", "n", "v"].map(function(x){ return '<button type="button" role="radio" data-lhh="' + x + '" aria-checked="' + (x === k) + '">' + esc(tr(x === "p" ? LH.p.name : x === "v" ? "Vespers" : x === "l" ? "Lauds" : x === "m" ? "Mattins" : LH.h[x].name)) + '</button>'; }).join("") + '</div>';
   if(k === "p") return renderPrime(d, tabs + head(d, null, "", null) + seg, say, star);
   if(k === "v") return renderRV(d, tabs, tabs + head(d, null, "", null) + seg, say, star);
   if(k === "l") return renderRL(d, tabs + head(d, null, "", null) + seg, say, star);
+  if(k === "m") return renderMM(d, tabs + head(d, null, "", null) + seg, say, star);
   var h = tabs + head(d, null, "", null) + seg + '<p class="of-day">' + esc(tr(H.title)) + '</p>';
   if(z.holy) h += '<p class="of-note">' + esc(tr("From Maundy Thursday to the Saturday after Easter the Breviary has proper hours; they are not given here.")) + '</p>';
   h += part("The Beginning", items(LH.open[k]));
@@ -500,6 +530,68 @@ function renderRH(d, tabs){
   h += '<details class="of-opt"><summary>' + esc(tr("The end of the office")) + '</summary>' + rub(C.endr) + items(C.end) + '</details>';
   h += '<p class="vs-cite">' + esc(LH.src) + ' ' + esc(C.feasts) + '</p>';
   mount.innerHTML = h;
+}
+
+/* Mattins for the date, from the Psalter of Bute's Breviary: the psalms from the reader's Bible; the Lessons and
+   Responsories, proper to the day, are named and not given */
+function renderMM(d, top, say, star){
+  if(!MM){ mount.innerHTML = top + '<div class="bib-load"><span></span><span></span><span></span></div>';
+    load("bible/romanmattins.js", function(){ return !!MM; }, function(ok){ if(ok) render(); else mount.innerHTML = top + '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; });
+    return; }
+  var z = mmSeason(d), dow = day0(d).getDay(), S = MM.sun, Wd = MM.w[dow], C = MM.c, n = 0;
+  var ORD = ["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth"];
+  function none(s){ return '<p class="of-note">' + esc(tr(s)) + '</p>'; }
+  function items(xs){ return xs.map(function(it){
+    if(it[0] === "r") return rub(it[1]);
+    if(it[0] === "t") return say(it[1], it[2]);
+    if(it[0] === "ps") return '<h4>' + esc(tr("Psalm")) + ' ' + esc(it[1]) + (it[1] === it[2] ? "" : ' <small>' + esc(tr("Psalm")) + ' ' + esc(it[2].replace(/; /g, " and ")) + ' ' + esc(tr("in the Hebrew numbering")) + '</small>') + '</h4>' + slot("mmPs" + (n++), it[2], "Psalm");
+    if(it[0] === "when") return z[it[1]] ? items(it[2]) : "";
+    return "";
+  }).join(""); }
+  function hymn(st){ return st.map(function(x){ return '<p class="rc-hy">' + esc(x).replace(/\n/g, "<br>") + '</p>'; }).join(""); }
+  /* the Absolution, and three Blessings each with its Lesson and Responsory (the Te Deum in place of the last when z.te) */
+  function lessons(ab, bl, first, last){
+    var h = rub(C.paterr) + items(C.pater) + rub(C.absr) + say("", MM.abs[ab]) + say("Answer", "Amen.");
+    bl.forEach(function(b, i){
+      var o = ORD[first + i];
+      h += rub(C.readr) + say("", C.jube) + '<h4>' + esc(tr(o + " Blessing")) + '</h4>' + say("", b) + say("Answer", "Amen.") +
+        rub(C.lessr.replace("%s", o)) + say("", C.tuautem) + say("Answer", C.deo) +
+        (i < 2 ? rub(C.respr.replace("%s", o)) : last && z.te ? "" : rub(C.resp3.replace("%s", o)));
+    });
+    return h + none("The Lessons and Responsories are proper to the day, from Scripture, the Fathers or the life of the saint, and are in the Proper of the Breviary; they are not given here.");
+  }
+  function verse(k, own){ var v = z.vk === "year" ? own || MM.vs[k].year : MM.vs[k][z.vk]; return rub(C.vr) + say("Verse", v[0]) + say("Answer", v[1]); }
+  var h = top + '<p class="of-day">' + esc(tr((dow ? Wd.name : "Sunday") + " at Mattins")) + '</p>';
+  if(z.holy) h += none("From Maundy Thursday to the Saturday after Easter the Breviary has proper hours; they are not given here.");
+  if(dow > 0) h += rub(C.week);
+  h += part("The Beginning", items(MM.open));
+  var inv = dow ? Wd.inv : S.inv, half = inv.split("* ")[1], full = inv.replace("* ", "");
+  h += part("The Invitatory", (z.inv ? rub(dow ? (Wd.invr || C.invpr) : S.invr) + say("Invitatory", full) + say("Repetition", full)
+      : none("Today the Invitatory is proper to the season or the day; it is not in the Psalter and not given here. It is said with this Psalm in the same way.")) +
+    '<h4>' + esc(tr("Psalm")) + ' 94 <small>' + esc(tr("Psalm")) + ' 95 ' + esc(tr("in the Hebrew numbering")) + '</small></h4>' +
+    MM.venite.map(function(v, i){ return '<p class="rc-v">' + esc(v) + '</p>' + (z.inv ? say("", MM.vr[i] === "w" ? full : half) : ""); }).join("") + (z.inv ? say("", full) : ""));
+  var hy = dow ? Wd.hymn : z.summer ? S.summer : S.hymn;
+  h += part("The Hymn", z.hymn ? rub(dow ? C.whymnr : z.summer ? S.summerr : S.hymnr) + hymn(hy) : none("Today the hymn is proper to the season or the day; it is not in the Psalter and not given here."));
+  if(dow === 0){
+    S.n.forEach(function(N, k){
+      var ants = z.ant === "pasch" ? null : N[z.ant], body = z.ant === "pasch" ? rub(C.paschr) + say("Antiphon", N.pasch[0]) : "";
+      body += N.ps.map(function(g, i){ return (ants ? say("Antiphon", ants[i][0]) : "") + items(g) + (ants ? say("Antiphon", ants[i][1]) : ""); }).join("");
+      if(z.ant === "pasch") body += say("Antiphon", N.pasch[1]);
+      if(k === 0) body += rub(C.glr);
+      body += verse(k) + lessons(k, k ? MM.bless.slice(3 * k, 3 * k + 3) : [MM.bless[0], S.bless2, MM.bless[2]], 3 * k, k === 2);
+      h += part(N.name, body);
+    });
+  } else {
+    var set = (dow - 1) % 3, bl = set === 2 ? [C.blessw, MM.bless[7], MM.bless[8]] : MM.bless.slice(3 * set, 3 * set + 3), pa = z.ant === "pasch";
+    var body = rub(C.one) + (pa ? rub(C.paschr) + say("Antiphon", C.wpasch[0]) : "") +
+      Wd.ps.map(function(g, i){ return (pa ? "" : say("Antiphon", Wd.ant[i][0])) + items(g) + (pa ? "" : say("Antiphon", Wd.ant[i][1])); }).join("") +
+      (pa ? say("Antiphon", C.wpasch[1]) : "") + verse(set, z.vk === "year" ? Wd.v : null) + rub(C.threer) + lessons(set, bl, 0, true);
+    h += part("The Nocturn", body);
+  }
+  h += part("We praise Thee, O God", rub(C.tedeumr) + (z.te ? MM.te.map(function(x){ return '<p class="rc-v">' + esc(x) + '</p>'; }).join("") : none(dow ? "Today the third Lesson is followed by its Responsory, and the Te Deum is not said." : "Today the ninth Lesson is followed by its Responsory, and the Te Deum is not said.")));
+  h += '<details class="of-opt"><summary>' + esc(tr("When Mattins are said apart from Lauds")) + '</summary>' + rub(C.endr) + items(C.end) + '</details>';
+  h += '<p class="vs-cite">' + esc(MM.src) + ' ' + esc(C.feasts) + '</p>';
+  mount.innerHTML = h; fill();
 }
 
 /* Lauds for the date, from the Psalter of Bute's Breviary: the psalms and Old Testament canticles from the reader's Bible */

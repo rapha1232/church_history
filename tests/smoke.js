@@ -385,6 +385,16 @@ async function finish(browser) {
     await p.fill('#ofDate', '2025-07-06'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
     const rls = await p.evaluate(() => document.querySelector('#offMount').textContent);
     if (!/O all ye works of the Lord, bless ye the Lord/.test(rls) || !/Paler have grown the shades of night/.test(rls) || !/Blessing, and glory, and wisdom/.test(rls) || !/Hail, O Queen, Mother of mercy/.test(rls) || /Framer of the earth/.test(rls)) fail('office', 'Roman Lauds on a summer Sunday');
+    // Roman Mattins (P1-05) on Sunday 19 January 2025: the Invitatory with Psalm 94, three Nocturns (Psalms 1-20 from the
+    // Bible), the Absolutions and Blessings, the Te Deum; on Wednesday 22 January one Nocturn of twelve psalms
+    await p.fill('#ofDate', '2025-01-19'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="m"]'); await p.waitForSelector('#offMount [data-ofref]', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(1500);
+    const mm = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, slots: m.querySelectorAll('.of-text').length, w: document.documentElement.scrollWidth }; });
+    if (mm.on !== 'Mattins' || !mm.h4.some(x => /^Psalm 9 Psalm 9 and 10/.test(x)) || !mm.h4.some(x => /^Psalm 20 Psalm 21/.test(x)) || mm.slots !== 18 || !/He is our Maker/.test(mm.t) || !/To-day the Blessed Three in One/.test(mm.t) || !/Thou shalt keep us, O Lord, and preserve us/.test(mm.t) || !/We praise Thee, O God: we acknowledge/.test(mm.t) || !/Ninth Blessing/.test(mm.t) || mm.w > 391)
+      fail('office', 'Roman Mattins on a Sunday: ' + JSON.stringify(Object.assign(mm, {t: mm.t.length})));
+    await p.fill('#ofDate', '2025-01-22'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const mw = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { t: m.textContent, slots: m.querySelectorAll('.of-text').length }; });
+    if (mw.slots !== 12 || !/In Thy hand, O Lord, are the inmost depths/.test(mw.t) || !/May His blessing be upon us/.test(mw.t) || !/O God, I have declared my life unto Thee/.test(mw.t) || /We praise Thee, O God: we acknowledge/.test(mw.t)) fail('office', 'Roman Mattins on a Wednesday: ' + mw.slots);
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }

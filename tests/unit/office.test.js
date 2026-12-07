@@ -177,3 +177,24 @@ test('Roman Lauds follow the Psalter\'s seasons for Sundays and weekdays', () =>
   assert.strictEqual(on('2025-12-03'), 'ant preces/alma');                  // Advent
   assert.ok(O.rlSeason(D('2025-12-28')).almax && !O.rlSeason(D('2025-12-03')).almax);
 });
+
+test('Roman Mattins follow the Psalter\'s seasons for Sundays and weekdays', () => {
+  const K = ['inv', 'hymn', 'summer', 'te', 'paschal', 'holy'];
+  const on = d => { const z = O.mmSeason(D(d)); return K.filter(k => z[k]).join(' ') + '/' + z.ant + '/' + z.vk; };
+  // 2025: Easter 20 April, Septuagesima 16 February, Ash Wednesday 5 March, Passion Sunday 6 April, Rogation Monday
+  // 26 May, Corpus Christi 19 June, first Sunday of October 5 October, Advent Sunday 30 November
+  assert.strictEqual(on('2025-01-12'), 'te/year/year');                   // in the Octave of the Epiphany: proper
+  assert.strictEqual(on('2025-01-19'), 'inv hymn te/year/year');
+  assert.strictEqual(on('2025-01-20'), 'inv hymn/year/year');
+  assert.strictEqual(on('2025-02-16'), 'hymn/year/year');                 // Septuagesima: no Te Deum, own Invitatory
+  assert.strictEqual(on('2025-03-10'), 'inv hymn/year/lent');             // Lent: the weekday hymn till Passion Sunday
+  assert.strictEqual(on('2025-04-08'), '/year/passion');
+  assert.ok(O.mmSeason(D('2025-04-19')).holy);                           // Holy Saturday: proper
+  assert.strictEqual(on('2025-04-27'), 'te paschal/pasch/pasch');
+  assert.strictEqual(on('2025-05-26'), 'paschal/pasch/pasch');            // Rogation Monday: no Te Deum
+  assert.strictEqual(on('2025-05-27'), 'te paschal/pasch/pasch');
+  assert.strictEqual(on('2025-06-22'), 'te/year/year');                   // the octave of Corpus Christi
+  assert.strictEqual(on('2025-06-29'), 'inv hymn summer te/year/year');
+  assert.strictEqual(on('2025-10-05'), 'inv hymn te/year/year');          // the first Sunday of October: the first hymn
+  assert.strictEqual(on('2025-12-07'), '/advent/advent');                 // in Advent: Advent antiphons, no Te Deum, own hymn
+});

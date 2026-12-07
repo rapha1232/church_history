@@ -56,6 +56,7 @@ python3 tools/compline.py --check
 python3 tools/littlehours.py --check
 python3 tools/romanvespers.py --check
 python3 tools/romanlauds.py --check
+python3 tools/romanmattins.py --check
 python3 tools/paths.py --check
 python3 tools/debates.py --check
 python3 tools/latin.py --check
