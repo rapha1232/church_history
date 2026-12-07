@@ -1,0 +1,63 @@
+# iv-8 · français · traduit de l’anglais avec l’aide de l’IA
+@ 0b74e36f
+La résolution des débats du IVe siècle dut surtout à trois théologiens de Cappadoce, au centre de l’Anatolie : Basile de Césarée (m. 378 ou 379), son frère Grégoire de Nysse (m. v. 395) et leur ami Grégoire de Nazianze (m. v. 390). Leurs écrits sont abondants et bien conservés. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ aae6c239
+Le concile d’Alexandrie (362) et le problème des mots
+@ f2713b8f
+Après l’avènement de Julien (361), les évêques exilés revinrent. Athanase réunit en 362 à Alexandrie un <button type="button" class="gl" data-term="synod">synode</button> dont le <em>Tome aux Antiochiens</em> fit une concession décisive. Il admettait que ceux qui parlaient de trois <button type="button" class="gl" data-term="hypostasis">hypostases</button> pouvaient être orthodoxes, pourvu qu’ils n’entendent pas trois substances différentes, et que ceux qui parlaient d’une seule hypostase pouvaient l’être, pourvu qu’ils n’entendent pas nier la distinction des personnes.<sup class="fn"><a id="fnr-iv-8-1" href="#fn-iv-8-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Le désaccord avait été en partie une affaire de vocabulaire. En grec, <em>ousia</em> et <em>hypostasis</em> pouvaient toutes deux signifier « réalité » ou « substance ». En latin, <em>substantia</em> était la traduction naturelle d’<em>hypostasis</em>, si bien que les Latins entendaient « trois hypostases » comme « trois substances », c’est-à-dire trois dieux.
+@ 84811ab5
+<b>Grégoire de Nazianze</b> — Saint Grégoire (de Nazianze ?) inspiré par l’Esprit Saint, 1200
+@ 3e583b7e
+La distinction cappadocienne
+@ 9bfd109a
+Basile et les deux Grégoire fixèrent la formule qui devint courante en Orient :
+@ 82301588
+une <em>ousia</em> (essence, substance) · trois <em>hypostaseis</em> (subsistances concrètes, « personnes »)
+@ e47afe39
+Le Père, le Fils et l’Esprit partagent entièrement une seule nature divine. Ils ne se distinguent pas par des degrés de divinité, mais par leurs relations d’origine : le Père est inengendré, le Fils engendré, l’Esprit procédant. Pour une comparaison détaillée des termes, voir <a href="#iv-terms">Termes grecs clés</a>. La théologie latine en vint à exprimer la même structure par <em>una substantia, tres personae</em>. Le recoupement et le décalage entre <em>hypostasis</em> et <em>persona</em> (à l’origine un « rôle » ou un « visage ») restèrent une source de malentendus. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 8f2d36dd
+L’Esprit Saint
+@ ad38c783 q
+Dans les années 360, une nouvelle question avait surgi. Certains qui acceptaient la pleine divinité du Fils la refusaient à l’Esprit Saint ; leurs adversaires les appelèrent <em>pneumatomaques</em>, « combattants de l’Esprit », plus tard identifiés aux « macédoniens ». Le traité de Basile <em>Sur le Saint-Esprit</em> (v. 375) tirait argument du culte de l’Église, précisément de la doxologie qui rend gloire au Père « avec le Fils, ensemble avec l’Esprit Saint », pour montrer que l’Esprit partage le même honneur. De manière caractéristique, il évita d’appeler ouvertement l’Esprit « Dieu » ou <em>homoousios</em>. Grégoire de Nazianze, dans son <em>Cinquième discours théologique</em> (380), fit l’un et l’autre.<sup class="fn"><a id="fnr-iv-8-2" href="#fn-iv-8-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Le traité de Basile contient aussi un argument sur l’image que les iconophiles du VIIIe siècle citeraient plus tard :
+@ 29f8d4c2 q
+… parce que l’honneur rendu à l’image passe au prototype.
+@ d9889073
+<b>Grégoire de Nysse</b> — Grégoire de Nysse par Théophane le Grec, à Anapausas, Météores (Grèce).
+@ dc661b75
+Apollinaire et l’humanité du Christ
+@ d44a8d39
+Apollinaire de Laodicée, nicéen convaincu, enseignait que dans le Christ le Verbe divin tenait la place de l’intelligence humaine (<em>nous</em>). La réponse de Grégoire de Nazianze formula le principe sotériologique classique qui allait régir toute la christologie ultérieure :
+@ f1217ca8 q
+Car ce qu’il n’a pas assumé, il ne l’a pas guéri ; mais ce qui est uni à sa divinité est aussi sauvé.
+@ 06c270a3
+L’apollinarisme fut condamné à Rome et à Constantinople en 381. La question qu’il posait, comment affirmer un seul sujet dans le Christ sans diminuer ni sa divinité ni son humanité, ouvrit les controverses du siècle suivant (<a href="#iv-11">ch. 11</a>).
+@ dbba3500
+En profondeur
+@ 00906dd4
+Trois Cappadociens et les mots pour dire Dieu
+@ 78bf0f16
+Basile de Césarée (v. 330–379), son frère cadet Grégoire de Nysse (v. 335–395) et leur ami Grégoire de Nazianze (v. 329–390) venaient de familles chrétiennes de Cappadoce, au centre de l’Asie Mineure. Leur sœur Macrine, à la tête d’une communauté domestique d’ascètes, marqua la vie spirituelle de Basile et de Grégoire. La Vie de Macrine de Grégoire de Nysse rapporte son influence.
+@ 1971fc62
+Leur apport décisif fut de distinguer deux mots que les anathèmes de Nicée avaient traités comme synonymes : <button type="button" class="gl" data-term="ousia">ousia</button> (essence ou substance) et hypostasis (subsistance concrète). Dieu est une ousia en trois hypostases. Le Père, le Fils et l’Esprit partagent une seule nature divine et agissent inséparablement, mais se distinguent par leurs relations : le Père est inengendré, le Fils engendré, l’Esprit procédant.
+@ 6ad33ea7 q
+Le traité de Basile Sur le Saint-Esprit (375) défendait le fait de rendre gloire à l’Esprit « avec » le Père et le Fils. Les cinq Discours théologiques de Grégoire de Nazianze, prêchés à Constantinople en 380, exposèrent la doctrine de façon si mémorable que l’Église d’Orient l’appelle « le Théologien ». Le concile de Constantinople de 381, qu’il présida brièvement, confirma la foi de Nicée et développa l’article du symbole sur l’Esprit.
+@ 1ed181d4 q
+Contre Apollinaire, qui niait que le Christ ait eu une intelligence humaine, Grégoire de Nazianze écrivit le principe qui guiderait les débats ultérieurs : « Ce qui n’a pas été assumé n’a pas été guéri » (Lettre 101).
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 8b8e7c32
+Le langage cappadocien de trois personnes en une seule essence est la grammaire que parle encore toute Église trinitaire.
+@ efa0357b
+À retenir
+@ a4439a44
+<b>Le concile d’Alexandrie (362) et le problème des mots.</b> Après l’avènement de Julien (361), les évêques exilés revinrent.
+@ 6e93118f
+<b>La distinction cappadocienne.</b> Basile et les deux Grégoire fixèrent la formule qui devint courante en Orient :
+@ 968395fe
+<b>L’Esprit Saint.</b> Dans les années 360, une nouvelle question avait surgi. Certains qui acceptaient la pleine divinité du Fils la refusaient à l’Esprit Saint ; leurs adversaires les appelèrent pneumatomaques, « combattants de l’Esprit », plus tard identifiés aux « macédoniens ».
+@ 770c9dc9
+La saison 4 en un coup d’œil
