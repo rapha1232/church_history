@@ -1,0 +1,39 @@
+# ii-6 · español · traducido del inglés con ayuda de IA
+@ e7ce7971
+<strong>Santiago, hijo de Zebedeo,</strong> fue ejecutado por Herodes Agripa I hacia el año 44 (Hechos 12:2). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ bb8bd3bb q
+<strong>Santiago, el hermano de Jesús,</strong> fue muerto en el año 62, durante un interregno entre dos gobernadores romanos, por iniciativa del sumo sacerdote Anán:
+<blockquote class="src" data-q="Q44"><p>…[él] llevó ante ellos al hermano de Jesús, llamado el Cristo, cuyo nombre era Santiago, y a algunos otros [o: algunos de sus compañeros]; y, tras formular contra ellos una acusación como transgresores de la ley, los entregó para que fueran lapidados…</p><cite>Josefo, <em>Antigüedades judías</em> 20.9.1 (20.200). Traducido por nosotros de la versión inglesa de Whiston, cotejada palabra por palabra con el texto de CCEL; las palabras entre corchetes son de Whiston. <a class="qreg T" href="#reg-Q44" title="Cotejada con el texto de la edición">Q44 · cotejada</a></cite></blockquote>
+Hegesipo (siglo II, en Eusebio, <em>HE</em> 2.23) ofrece un relato posterior y más legendario.<sup class="fn"><a id="fnr-ii-6-1" href="#fn-ii-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 9966fdf7 q
+<strong>Pedro y Pablo en Roma.</strong> Los testimonios y su valoración se dan en <a href="#vii-1">vol. VII, cap. 1</a>. El texto más antiguo, 1 Clemente 5 (c. 96), los recuerda como mártires:
+<blockquote class="src" data-q="Q48"><p>Pedro, por una envidia injusta, soportó no uno ni dos, sino numerosos trabajos, y, habiendo sufrido finalmente el martirio, partió al lugar de gloria que le correspondía.</p><cite>1 Clemente 5.4. Traducido por nosotros de la versión inglesa de ANF 1 (1885), cotejada. <a class="qreg T" href="#reg-Q48" title="Cotejada con el texto de la edición">Q48 · cotejada</a></cite></blockquote>
+La tradición de que Pedro fue crucificado (cabeza abajo, en los posteriores <em>Hechos de Pedro</em>) y Pablo decapitado es más tardía. La crucifixión quizá se insinúa en Juan 21:18–19.<sup class="fn"><a id="fnr-ii-6-2" href="#fn-ii-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev trad" data-ev="trad" aria-label="Evidencia: Tradición de la Iglesia">Tradición de la Iglesia</button>
+@ 9e1feefa q
+<strong>La persecución de Nerón (64).</strong> Tras el gran incendio de Roma, Nerón culpó a los cristianos, a quienes Tácito llama "una clase odiada por sus abominaciones". Muchos fueron ejecutados con crueldad en los jardines imperiales (Tácito, <em>Anales</em> 15.44). Es la primera persecución documentada del Estado romano. Se limitó a Roma.<sup class="fn"><a id="fnr-ii-6-3" href="#fn-ii-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 0cf8a119 q
+<strong>Juan.</strong> La tradición, atestiguada por Ireneo, sitúa a Juan "el discípulo del Señor" en Éfeso hasta el reinado de Trajano. Si este Juan es el hijo de Zebedeo, el autor del Evangelio, el autor del Apocalipsis o el "presbítero Juan" que menciona Papías ya se discutía en la Antigüedad (Eusebio, <em>HE</em> 3.39). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ e7efe52f
+<strong>Otros apóstoles.</strong> Las tradiciones asocian a Tomás con la India, a Andrés con Escitia y Grecia, a Marcos con Alejandría, y a otros con Etiopía, Armenia y Persia. Estas tradiciones son en su mayoría tardías y no pueden verificarse. Importan como relatos fundacionales de Iglesias concretas (<a href="#v-1">vol. V, cap. 1</a>; <a href="#vii-3">VII.3</a>). <button type="button" class="ev trad" data-ev="trad" aria-label="Evidencia: Tradición de la Iglesia">Tradición de la Iglesia</button>
+@ dbba3500
+En profundidad
+@ 539a86c1
+Santiago, Pedro y Pablo: lo que dicen las fuentes sobre su muerte
+@ c3cb251b
+Santiago, hijo de Zebedeo, uno de los Doce, fue decapitado por Herodes Agripa I hacia el año 44 (Hechos 12:2). Es el primer apóstol cuya muerte recoge el Nuevo Testamento.
+@ 06d7ed37 q
+Santiago, "el hermano del Señor", jefe de la Iglesia de Jerusalén, fue lapidado en el año 62. El historiador judío Josefo (Antigüedades 20.200) cuenta que el sumo sacerdote Anán aprovechó el vacío entre dos gobernadores romanos para hacer condenar a "Santiago, el hermano de Jesús llamado el Cristo". Josefo dice que ciudadanos ecuánimes protestaron y que Anán fue destituido. La tradición cristiana posterior (Hegesipo) añade un relato más legendario.
+@ 440d2d0d q
+Ni los Hechos ni ningún libro del Nuevo Testamento narran la muerte de Pedro y de Pablo. El testimonio más antiguo es 1 Clemente 5 (c. 96), que habla de su constancia y su martirio, e Ignacio de Antioquía (c. 110), que menciona a ambos en relación con Roma. Hacia el año 200, el presbítero romano Gayo señalaba sus "trofeos" (monumentos) en la colina vaticana y en el camino de Ostia. La tradición de que ambos murieron bajo Nerón, Pedro crucificado y Pablo decapitado, es ampliamente aceptada, aunque los detalles son posteriores.
+@ 7fc41c45
+Las excavaciones bajo la basílica de San Pedro en los años cuarenta hallaron un modesto santuario (la edícula) construido hacia el año 160 sobre un cementerio pobre. Muestra que los cristianos de Roma veneraban ese lugar como la tumba de Pedro a mediados del siglo II. Si sus huesos están allí sigue siendo discutido.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 2e341f41
+La temporada 2 de un vistazo
+@ 0893edce
+Por qué importa hoy
+@ 2bd5479b
+Roma fundó sus pretensiones sobre las tumbas de Pedro y Pablo; los peregrinos aún las visitan, y la memoria del martirio apostólico sostiene las ideas de sucesión.

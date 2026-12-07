@@ -1,0 +1,39 @@
+# ii-6 · português · traduzido do inglês com ajuda de IA
+@ e7ce7971
+<strong>Tiago, filho de Zebedeu,</strong> foi executado por Herodes Agripa I por volta do ano 44 (Atos 12:2). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ bb8bd3bb q
+<strong>Tiago, o irmão de Jesus,</strong> foi morto no ano 62, durante um interregno entre dois governadores romanos, por iniciativa do sumo sacerdote Anano:
+<blockquote class="src" data-q="Q44"><p>…[ele] trouxe diante deles o irmão de Jesus, chamado Cristo, cujo nome era Tiago, e alguns outros [ou: alguns dos seus companheiros]; e, tendo formulado contra eles uma acusação de transgressores da lei, entregou-os para serem apedrejados…</p><cite>Josefo, <em>Antiguidades Judaicas</em> 20.9.1 (20.200). Traduzido por nós da versão inglesa de Whiston, conferida palavra por palavra com o texto da CCEL; as palavras entre parênteses retos são de Whiston. <a class="qreg T" href="#reg-Q44" title="Conferida com o texto da edição">Q44 · conferida</a></cite></blockquote>
+Hegesipo (século II, em Eusébio, <em>HE</em> 2.23) dá um relato posterior e mais lendário.<sup class="fn"><a id="fnr-ii-6-1" href="#fn-ii-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 9966fdf7 q
+<strong>Pedro e Paulo em Roma.</strong> Os testemunhos e a sua avaliação estão em <a href="#vii-1">vol. VII, cap. 1</a>. O texto mais antigo, 1 Clemente 5 (c. 96), recorda-os como mártires:
+<blockquote class="src" data-q="Q48"><p>Pedro, por causa de uma inveja injusta, suportou não um nem dois, mas numerosos trabalhos, e, tendo por fim sofrido o martírio, partiu para o lugar de glória que lhe era devido.</p><cite>1 Clemente 5.4. Traduzido por nós da versão inglesa de ANF 1 (1885), conferida. <a class="qreg T" href="#reg-Q48" title="Conferida com o texto da edição">Q48 · conferida</a></cite></blockquote>
+A tradição de que Pedro foi crucificado (de cabeça para baixo, nos posteriores <em>Atos de Pedro</em>) e Paulo decapitado é mais tardia. A crucificação talvez seja aludida em João 21:18–19.<sup class="fn"><a id="fnr-ii-6-2" href="#fn-ii-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev trad" data-ev="trad" aria-label="Evidência: Tradição da Igreja">Tradição da Igreja</button>
+@ 9e1feefa q
+<strong>A perseguição de Nero (64).</strong> Depois do grande incêndio de Roma, Nero culpou os cristãos, a quem Tácito chama "uma classe odiada pelas suas abominações". Muitos foram mortos com crueldade nos jardins imperiais (Tácito, <em>Anais</em> 15.44). É a primeira perseguição documentada do Estado romano. Limitou-se a Roma.<sup class="fn"><a id="fnr-ii-6-3" href="#fn-ii-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 0cf8a119 q
+<strong>João.</strong> A tradição, atestada por Ireneu, situa João "o discípulo do Senhor" em Éfeso até ao reinado de Trajano. Se este João é o filho de Zebedeu, o autor do Evangelho, o autor do Apocalipse ou o "presbítero João" mencionado por Papias já era debatido na Antiguidade (Eusébio, <em>HE</em> 3.39). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ e7efe52f
+<strong>Outros apóstolos.</strong> As tradições associam Tomé à Índia, André à Cítia e à Grécia, Marcos a Alexandria, e outros à Etiópia, à Arménia e à Pérsia. Estas tradições são na sua maioria tardias e não podem ser verificadas. Importam como narrativas fundadoras de Igrejas concretas (<a href="#v-1">vol. V, cap. 1</a>; <a href="#vii-3">VII.3</a>). <button type="button" class="ev trad" data-ev="trad" aria-label="Evidência: Tradição da Igreja">Tradição da Igreja</button>
+@ dbba3500
+Em profundidade
+@ 539a86c1
+Tiago, Pedro e Paulo: o que dizem as fontes sobre a sua morte
+@ c3cb251b
+Tiago, filho de Zebedeu, um dos Doze, foi decapitado por Herodes Agripa I por volta do ano 44 (Atos 12:2). É o primeiro apóstolo cuja morte o Novo Testamento regista.
+@ 06d7ed37 q
+Tiago, "o irmão do Senhor", líder da Igreja de Jerusalém, foi apedrejado no ano 62. O historiador judeu Josefo (Antiguidades 20.200) relata que o sumo sacerdote Anano aproveitou o intervalo entre dois governadores romanos para fazer condenar "Tiago, o irmão de Jesus chamado Cristo". Josefo diz que cidadãos equânimes protestaram e que Anano foi destituído. A tradição cristã posterior (Hegesipo) acrescenta um relato mais lendário.
+@ 440d2d0d q
+Nem os Atos nem nenhum livro do Novo Testamento narram a morte de Pedro e de Paulo. O testemunho mais antigo é 1 Clemente 5 (c. 96), que fala da sua constância e martírio, e Inácio de Antioquia (c. 110), que menciona ambos em ligação com Roma. Por volta do ano 200, o presbítero romano Gaio apontava os seus "troféus" (memoriais) na colina do Vaticano e na estrada de Óstia. A tradição de que ambos morreram sob Nero, Pedro crucificado e Paulo decapitado, é amplamente aceite, embora os pormenores sejam posteriores.
+@ 7fc41c45
+As escavações sob a Basílica de São Pedro nos anos 1940 encontraram um santuário modesto (a edícula) construído por volta de 160 sobre um cemitério pobre. Mostra que os cristãos de Roma veneravam este lugar como túmulo de Pedro em meados do século II. Se os seus ossos lá estão continua em discussão.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 2e341f41
+A temporada 2 num relance
+@ 0893edce
+Por que importa hoje
+@ 2bd5479b
+Roma fundou as suas pretensões sobre os túmulos de Pedro e Paulo; os peregrinos ainda os visitam, e a memória do martírio apostólico ancora as ideias de sucessão.
