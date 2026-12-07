@@ -1,11 +1,14 @@
 # Louis Segond 1910 (ebible.org fraLSG), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
 1CO 12:27 | Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.
+1CO 12:28 | Et Dieu a établi dans l’Église premièrement des apôtres, secondement des prophètes, troisièmement des docteurs, ensuite ceux qui ont le don des miracles, puis ceux qui ont les dons de guérir, de secourir, de gouverner, de parler diverses langues.
 1CO 15:3 | Je vous ai enseigné avant tout, comme je l’avais aussi reçu, que Christ est mort pour nos péchés, selon les Écritures;
 1CO 15:4 | qu’il a été enseveli, et qu’il est ressuscité le troisième jour, selon les Écritures;
 1CO 15:5 | et qu’il est apparu à Céphas, puis aux douze.
 1CO 15:6 | Ensuite, il est apparu à plus de cinq cents frères à la fois, dont la plupart sont encore vivants, et dont quelques-uns sont morts.
 1CO 15:7 | Ensuite, il est apparu à Jacques, puis à tous les apôtres.
+1CO 16:2 | Que chacun de vous, le premier jour de la semaine, mette à part chez lui ce qu’il pourra, selon sa prospérité, afin qu’on n’attende pas mon arrivée pour recueillir les dons.
 ACT 11:26 | et, l’ayant trouvé, il l’amena à Antioche. Pendant toute une année, ils se réunirent aux assemblées de l’Église, et ils enseignèrent beaucoup de personnes. Ce fut à Antioche que, pour la première fois, les disciples furent appelés chrétiens.
+ACT 19:5 | Sur ces paroles, ils furent baptisés au nom du Seigneur Jésus.
 GAL 2:10 | Ils nous recommandèrent seulement de nous souvenir des pauvres, ce que j’ai bien eu soin de faire.
 GAL 2:11 | Mais lorsque Céphas vint à Antioche, je lui résistai en face, parce qu’il était répréhensible.
 GAL 2:12 | En effet, avant l’arrivée de quelques personnes envoyées par Jacques, il mangeait avec les païens; et, quand elles furent venues, il s’esquiva et se tint à l’écart, par crainte des circoncis.
@@ -16,4 +19,10 @@ ISA 45:5 | Je suis l’Éternel, et il n’y en a point d’autre, Hors moi il n
 LUK 2:1 | En ce temps-là parut un édit de César Auguste, ordonnant un recensement de toute la terre.
 LUK 2:2 | Ce premier recensement eut lieu pendant que Quirinius était gouverneur de Syrie.
 MAT 27:37 | Pour indiquer le sujet de sa condamnation, on écrivit au-dessus de sa tête: Celui-ci est Jésus, le roi des Juifs.
+MAT 28:19 | Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit,
 MAT 2:1 | Jésus étant né à Bethléhem en Judée, au temps du roi Hérode, voici des mages d’Orient arrivèrent à Jérusalem,
+PHI 1:1 | Paul et Timothée, serviteurs de Jésus-Christ, à tous les saints en Jésus-Christ qui sont à Philippes, aux évêques et aux diacres:
+REV 1:10 | Je fus ravi en esprit au jour du Seigneur, et j’entendis derrière moi une voix forte, comme le son d’une trompette,
+ROM 16:1 | Je vous recommande Phœbé, notre sœur, qui est diaconesse de l’Église de Cenchrées,
+ROM 16:5 | Saluez aussi l’Église qui est dans leur maison. Saluez Épaïnète, mon bien-aimé, qui a été pour Christ les prémices de l’Asie.
+ROM 16:7 | Saluez Andronicus et Junias, mes parents et mes compagnons de captivité, qui jouissent d’une grande considération parmi les apôtres, et qui même ont été en Christ avant moi.
