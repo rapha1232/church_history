@@ -1,0 +1,37 @@
+# iv-5 · español · traducido del inglés con ayuda de IA
+@ 596c4a00
+Arrio era un presbítero respetado, encargado de la iglesia de Baucalis en Alejandría.
+@ db644529
+Arrio era un presbítero respetado, encargado de la iglesia de Baucalis en Alejandría. Hacia 318–321 (la fecha exacta se discute) entró en conflicto con su obispo, Alejandro, sobre cómo describir la relación del Hijo (la Palabra divina, <em>Logos</em>) con Dios Padre.<sup class="fn"><a id="fnr-iv-5-1" href="#fn-iv-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 7dcb52ed
+Las palabras del propio Arrio solo se conservan en unas pocas cartas y en fragmentos de su poema <em>Thalía</em> citados por autores hostiles. Su carta a Eusebio, obispo de Nicomedia y su más poderoso partidario, conserva su postura con su propia voz:
+@ 63a5d24c q
+Se nos persigue porque decimos que el Hijo tiene principio, pero que Dios no tiene principio. Esta es la causa de nuestra persecución, y también porque decimos que Él procede de lo que no existe.
+@ 4ccd20d0 q
+La preocupación de Arrio era proteger la unicidad e indivisibilidad de Dios Padre. Para él, el Hijo era la primera y más alta de las obras de Dios, el agente de la creación y "Dios perfecto" en un sentido derivado. Pero había llegado a existir por voluntad del Padre. Hubo un tiempo "en que no era", y no era eterno como lo es el Padre. Alejandro, y más tarde Atanasio, sostuvieron que esto hacía del Hijo una criatura. Una criatura, argumentaban, no podía revelar a Dios ni salvar a la humanidad. Si el Padre es eternamente Padre, debe tener eternamente un Hijo. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 2cc6e969
+Desde la década de 1970, la investigación ha revisado a fondo la imagen tradicional. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ fa7e9657
+<strong>No un sistema único.</strong> R. P. C. Hanson y otros mostraron que el "arrianismo" como partido coherente es en gran medida una construcción de sus adversarios, sobre todo de Atanasio. Arrio no fundó una escuela, y la mayoría de los "arrianos" posteriores no lo consideraban su maestro.<sup class="fn"><a id="fnr-iv-5-2" href="#fn-iv-5-2" aria-label="Nota 2">2</a></sup>
+@ 1bbffaab
+<strong>Una teología extendida.</strong> Rowan Williams sitúa a Arrio dentro de la teología filosófica alejandrina. Sostiene que muchos obispos compartían una visión ampliamente "subordinacionista" en la que el Hijo es divino pero está por debajo del Padre. A ellos las afirmaciones tajantes de Arrio no les parecían escandalosas, sino demasiado precisas.<sup class="fn"><a id="fnr-iv-5-3" href="#fn-iv-5-3" aria-label="Nota 3">3</a></sup>
+@ a3210ff7
+<strong>Una disputa de método.</strong> Lewis Ayres describe el siglo posterior a 318 como una búsqueda de términos adecuados. En esa búsqueda las posturas se afinaron y a veces se invirtieron, y el consenso "pronicero" final de las décadas de 360–380 no fue un simple regreso a 325.<sup class="fn"><a id="fnr-iv-5-4" href="#fn-iv-5-4" aria-label="Nota 4">4</a></sup>
+@ f32a7e58
+Por eso los especialistas modernos evitan a menudo "arriano" como término general. Cuando lo usan, es una abreviatura para un abanico de teologías no nicenas. Esta edición sigue esa práctica.
+@ 8beabe3d
+Alejandro condenó a Arrio en un <button type="button" class="gl" data-term="synod">sínodo</button> egipcio. Arrio encontró apoyo, entre otros, en Eusebio de Nicomedia y en Eusebio de Cesarea, y la disputa se extendió por el episcopado oriental. Cuando Constantino derrotó a Licinio y tomó el control de Oriente en 324, encontró dividida a la Iglesia de allí. Primero envió a su consejero Osio de Córdoba con una carta que trataba la cuestión como una disputa trivial de palabras. Osio comprobó que no lo era. Un sínodo en Antioquía a comienzos de 325 condenó la postura de Arrio y excomulgó provisionalmente a Eusebio de Cesarea. El emperador convocó entonces un concilio general.<sup class="fn"><a id="fnr-iv-5-5" href="#fn-iv-5-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 3cde5deb
+Grupos como los testigos de Jehová sostienen ideas cercanas a las de Arrio, y la pregunta de quién es Jesús sigue siendo la línea divisoria de la fe cristiana.
+@ efa0357b
+Lo esencial
+@ aa946caa
+Las palabras del propio Arrio solo se conservan en unas pocas cartas y en fragmentos de su poema Thalía citados por autores hostiles.
+@ 85f3a198
+La preocupación de Arrio era proteger la unicidad e indivisibilidad de Dios Padre.
+@ 770c9dc9
+La temporada 4 de un vistazo
