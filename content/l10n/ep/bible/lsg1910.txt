@@ -1,4 +1,5 @@
 # Louis Segond 1910 (ebible.org fraLSG), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 12:27 | Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.
 1CO 15:3 | Je vous ai enseigné avant tout, comme je l’avais aussi reçu, que Christ est mort pour nos péchés, selon les Écritures;
 1CO 15:4 | qu’il a été enseveli, et qu’il est ressuscité le troisième jour, selon les Écritures;
 1CO 15:5 | et qu’il est apparu à Céphas, puis aux douze.
@@ -8,6 +9,7 @@ ACT 11:26 | et, l’ayant trouvé, il l’amena à Antioche. Pendant toute une a
 GAL 2:10 | Ils nous recommandèrent seulement de nous souvenir des pauvres, ce que j’ai bien eu soin de faire.
 GAL 2:11 | Mais lorsque Céphas vint à Antioche, je lui résistai en face, parce qu’il était répréhensible.
 GAL 2:12 | En effet, avant l’arrivée de quelques personnes envoyées par Jacques, il mangeait avec les païens; et, quand elles furent venues, il s’esquiva et se tint à l’écart, par crainte des circoncis.
+GAL 2:16 | Néanmoins, sachant que ce n’est pas par les œuvres de la loi que l’homme est justifié, mais par la foi en Jésus-Christ, nous aussi nous avons cru en Jésus-Christ, afin d’être justifiés par la foi en Christ et non par les œuvres de la loi, parce que nulle chair ne sera justifiée par les œuvres de la loi.
 GAL 2:9 | et ayant reconnu la grâce qui m’avait été accordée, Jacques, Céphas et Jean, qui sont regardés comme des colonnes, me donnèrent, à moi et à Barnabas, la main d’association, afin que nous allassions, nous vers les païens, et eux vers les circoncis.
 ISA 45:1 | Ainsi parle l’Éternel à son oint, à Cyrus, Qu’il tient par la main, Pour terrasser les nations devant lui, Et pour relâcher la ceinture des rois, Pour lui ouvrir les portes, Afin qu’elles ne soient plus fermées;
 ISA 45:5 | Je suis l’Éternel, et il n’y en a point d’autre, Hors moi il n’y a point de Dieu; Je t’ai ceint, avant que tu me connusses.

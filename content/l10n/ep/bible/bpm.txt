@@ -1,4 +1,5 @@
 # Bíblia Portuguesa Mundial (ebible.org porbrbsl), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 12:27 | Ora, vocês são o corpo de Cristo, e membros individualmente.
 1CO 15:3 | Pois eu lhes entreguei em primeiro lugar o que também recebi: que Cristo morreu pelos nossos pecados, segundo as Escrituras,
 1CO 15:4 | que foi sepultado, que ressuscitou ao terceiro dia, segundo as Escrituras,
 1CO 15:5 | e que apareceu a Cefas, e depois aos doze.
@@ -8,6 +9,7 @@ ACT 11:26 | Quando o encontrou, ele o levou para Antioquia. Durante um ano intei
 GAL 2:10 | Eles apenas nos pediram que nos lembrássemos dos pobres — exatamente o que eu também estava empenhado em fazer.
 GAL 2:11 | Mas quando Pedro veio a Antioquia, eu me opus a ele face a face, porque ele estava condenado.
 GAL 2:12 | Pois antes que chegassem algumas pessoas da parte de Tiago, ele comia com os gentios. Mas quando eles chegaram, ele recuou e se separou, temendo aqueles que eram da circuncisão.
+GAL 2:16 | sabendo, contudo, que o homem não é justificado pelas obras da lei, mas pela fé em Jesus Cristo, nós também cremos em Cristo Jesus, para que fôssemos justificados pela fé em Cristo e não pelas obras da lei, porque ninguém será justificado pelas obras da lei.
 GAL 2:9 | e quando perceberam a graça que me foi dada, Tiago, Cefas e João, aqueles que eram considerados colunas, estenderam a Barnabé e a mim a mão direita em sinal de comunhão, para que fôssemos aos gentios, e eles à circuncisão.
 ISA 45:1 | Assim diz o SENHOR ao seu ungido, a Ciro, cuja mão direita eu segurei para subjugar as nações diante dele e despojar os reis de suas armaduras, para abrir as portas diante dele, e os portões não se fecharão:
 ISA 45:5 | Eu sou o SENHOR, e não há nenhum outro. Além de mim, não há Deus. Eu o fortalecerei, embora você não me conhecesse,

@@ -1,0 +1,43 @@
+# ii-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ 934b53b7
+Les lettres de Paul sont les plus anciens documents chrétiens, et une inscription permet de dater en partie sa carrière.
+@ 2b40cc52
+Les lettres de Paul sont les plus anciens documents chrétiens, et une inscription permet de dater en partie sa carrière. Une lettre de Claude découverte à Delphes nomme Gallion proconsul d’Achaïe, ce qui date son mandat d’env. 51–52. Actes 18,12 place Paul à Corinthe devant Gallion.<sup class="fn"><a id="fnr-ii-5-1" href="#fn-ii-5-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ c2aaf2b9
+Quelles lettres Paul a-t-il écrites ?
+@ 9930c5e4
+<strong>Incontestées (sept) :</strong> Romains, 1 et 2 Corinthiens, Galates, Philippiens, 1 Thessaloniciens, Philémon. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 3232cc31
+<strong>Contestées :</strong> 2 Thessaloniciens, Colossiens et Éphésiens. Les spécialistes sont partagés ; Éphésiens est le plus souvent jugée pseudépigraphe.<sup class="fn"><a id="fnr-ii-5-2" href="#fn-ii-5-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 1216c682
+<strong>Les Pastorales</strong> (1–2 Timothée, Tite) sont attribuées par une majorité de spécialistes critiques à un disciple plus tardif. D’autres les défendent comme pauliniennes, et elles sont enseignées comme telles dans une grande partie de l’enseignement chrétien traditionnel. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 634068b0
+<strong>Hébreux</strong> est anonyme. Son attribution à Paul était déjà mise en doute dans l’Antiquité (Origène, cité par Eusèbe, <em>HE</em> 6.25).
+@ b64718e4 b=lsg1910:GAL.2.16,1CO.12.27
+La théologie de Paul était centrée sur le Christ crucifié et ressuscité ; sur la justification par la foi, non par les « œuvres de la loi » ; sur l’Église comme « corps de Christ » ; sur l’Esprit ; et sur l’attente de la venue du Christ. Elle devint centrale pour toutes les traditions ultérieures. Elle fut lue de manières très diverses : par Augustin, par Luther et par la « Nouvelle perspective » sur Paul (à partir d’E. P. Sanders, 1977), qui a réexaminé ce que Paul entendait par « œuvres de la loi ».<sup class="fn"><a id="fnr-ii-5-3" href="#fn-ii-5-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ dbba3500
+En profondeur
+@ 74ed5e3a
+<b>Papyrus 46</b> — Partie du Papyrus 46 contenant 2 Corinthiens 11,33–12,9
+@ c6e052f1
+La chronologie de Paul et le débat sur sa théologie
+@ 7979a52e
+Le point d’ancrage le plus solide de la vie de Paul est une inscription découverte à Delphes qui nomme Gallion proconsul d’Achaïe, ce qui date son mandat d’environ 51–52. Actes 18 place Paul devant Gallion à Corinthe ; son premier séjour y tombe donc vers 50–51. En remontant avec Galates 1–2 (trois ans, puis quatorze ans), sa conversion se situe entre le début et le milieu des années 30 ; en avançant, son arrestation à Jérusalem tombe à la fin des années 50 et sa mort à Rome dans les années 60.
+@ a9d1bc32
+Sept lettres sont reconnues par presque tous les spécialistes comme de Paul lui-même : Romains, 1 et 2 Corinthiens, Galates, Philippiens, 1 Thessaloniciens et Philémon. Ce sont les plus anciens écrits chrétiens conservés, rédigés environ entre 50 et 57. 2 Thessaloniciens, Colossiens et Éphésiens sont contestées ; les Épîtres pastorales (1–2 Timothée, Tite) sont largement considérées comme plus tardives.
+@ 033aa97d b=lsg1910:GAL.2.16
+Les lettres de Paul étaient des écrits de circonstance, rédigés pour traiter des problèmes et non pour exposer un système. La question centrale de Galates et de Romains est de savoir si les croyants non juifs doivent adopter la circoncision et la loi juive. La Réforme a lu son « justifiés par la foi en Christ et non par les œuvres de la loi » comme une réponse aux angoisses de la fin du Moyen Âge sur le mérite. Depuis E. P. Sanders (1977) et la « Nouvelle perspective » (J. D. G. Dunn, N. T. Wright), beaucoup de spécialistes soutiennent que le judaïsme n’était pas une religion où l’on gagne son salut et que les « œuvres de la loi » désignaient surtout les marqueurs qui séparaient les Juifs des non-Juifs. Les défenseurs de la lecture ancienne répondent que l’opposition paulinienne entre la grâce et l’accomplissement humain reste fondamentale. Le débat reste ouvert et a des conséquences œcuméniques, car la justification a divisé catholiques et protestants (voir XI.6).
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 9902530a
+Les lettres de Paul sont lues dans presque tous les cultes chrétiens ; la Réforme et les débats actuels sur la grâce, la Loi et l’Église argumentent tous à partir d’elles.
+@ efa0357b
+À retenir
+@ d3b436c9 b=lsg1910:GAL.2.16,1CO.12.27
+<b>Quelles lettres Paul a-t-il écrites.</b> La théologie de Paul était centrée sur le Christ crucifié et ressuscité ; sur la justification par la foi, non par les « œuvres de la loi » ; sur l’Église comme « corps de Christ » ; sur l’Esprit ; et sur l’attente de la venue du Christ.
+@ 2e341f41
+La saison 2 en un coup d’œil
