@@ -1,0 +1,47 @@
+# ii-1 · español · traducido del inglés con ayuda de IA
+@ 305ec7a7
+Fuentes cristianas
+@ a6a1fbec
+<strong>Las cartas de Pablo</strong> (c. 50–60) son los escritos cristianos más antiguos que se conservan. Dicen poco de la vida de Jesús, pero confirman su ascendencia judía, a su hermano Santiago, a los Doce, la Última Cena, su crucifixión y la fe temprana en su resurrección (1 Cor 11:23–26; 15:3–8; Gál 1:19).
+@ eed68773 q
+<strong>Los Evangelios.</strong> La mayoría de los estudiosos fecha Marcos c. 65–75, Mateo y Lucas c. 80–90, y Juan c. 90–110.<sup class="fn"><a id="fnr-ii-1-1" href="#fn-ii-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Los cuatro eran anónimos; los títulos "según Mateo", etc., están atestiguados desde el siglo II. La tradición antigua que recoge Papías (c. 110–130) vincula a Marcos con Pedro:
+<blockquote class="src" data-q="Q46"><p>Marcos, que fue intérprete de Pedro, puso por escrito con exactitud, aunque no en orden, cuanto recordaba de lo que Cristo había dicho o hecho.</p><cite>Papías, citado en Eusebio, <em>Historia eclesiástica</em> 3.39.15. Traducido por nosotros de la versión inglesa de A. C. McGiffert, NPNF II/1 (1890). <a class="qreg T" href="#reg-Q46" title="Cotejada con el texto de la edición">Q46 · cotejada</a></cite></blockquote>
+Se discute cuánto peso tiene esta tradición.<sup class="fn"><a id="fnr-ii-1-2" href="#fn-ii-1-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 870686d4
+<strong>El problema sinóptico.</strong> Mateo, Marcos y Lucas comparten mucho material, a menudo palabra por palabra. La explicación mayoritaria es la "hipótesis de las dos fuentes": Mateo y Lucas usaron, cada uno por su cuenta, a Marcos y una colección perdida de dichos ("Q"). Las alternativas incluyen la hipótesis de Farrer (sin Q; Lucas usó a Mateo) y la de Griesbach (Marcos es el último). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ b3c12db3
+<strong>Juan</strong> difiere en la cronología (un ministerio de dos a tres años, una acción en el Templo al principio), en el estilo y en la teología. Los estudiosos discuten hasta qué punto conserva una tradición histórica independiente. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 10559962
+<strong>De los evangelios no canónicos</strong>, como el <em>Evangelio de Tomás</em>, una colección de dichos conservada completa en copto y en fragmentos griegos, se sostiene a veces que conservan material antiguo. La mayoría de los estudiosos los fecha después de los Evangelios canónicos o los considera dependientes de ellos. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 74ed5e3a
+<b>Papiro 46</b> — Sección del Papiro 46 que contiene 2 Corintios 11,33–12,9
+@ 10eae427
+Fuentes no cristianas
+@ defe49d9 q
+Por este tiempo vivió Jesús, un hombre sabio, si es lícito llamarlo hombre… [Y cuando] Pilato, a instancias de los principales de entre nosotros, lo hubo condenado a la cruz…
+@ aee1f1ec q
+El "Testimonium Flavianum" se conserva en todos los manuscritos griegos en una forma que difícilmente habría escrito un autor judío ("él era el Cristo"; "se les apareció vivo de nuevo al tercer día"). La opinión mayoritaria es que Josefo escribió una noticia más breve y neutral que copistas cristianos ampliaron después. Una versión árabe del siglo X citada por Agapio se ha aducido en apoyo de esta opinión. Una minoría considera interpolado todo el pasaje.<sup class="fn"><a id="fnr-ii-1-3" href="#fn-ii-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Un segundo pasaje, aceptado casi universalmente, menciona "al hermano de Jesús, llamado el Cristo, cuyo nombre era Santiago" (<a href="#ii-6">cap. 6</a>).
+@ ee90b8e9 q
+Cristo, de quien tomó su origen el nombre, sufrió el castigo extremo durante el reinado de Tiberio a manos de uno de nuestros procuradores, Poncio Pilato…
+@ 731c6085 q
+Plinio el Joven (c. 112) describe a los cristianos de Bitinia reuniéndose antes del alba en un día fijo y cantando "un himno a Cristo como a un dios" (<em lang="la">carmenque Christo quasi deo dicere</em>, <em>Ep.</em> 10.96.7). Suetonio (c. 120) cuenta que Claudio expulsó de Roma a los judíos por disturbios "a instigación de Cresto" (<em lang="la">impulsore Chresto</em>, <em>Claudio</em> 25.4). Probablemente es una referencia confusa a disputas sobre Cristo (compárese Hechos 18:2).<sup class="fn"><a id="fnr-ii-1-4" href="#fn-ii-1-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ ef136f10
+Valoración
+@ 1168173f
+Prácticamente todos los historiadores de la Antigüedad, sean cuales sean sus ideas religiosas, coinciden en que Jesús existió.
+@ 5dec67d9
+Prácticamente todos los historiadores de la Antigüedad, sean cuales sean sus ideas religiosas, coinciden en que Jesús existió. Coinciden en que fue un maestro judío de Galilea, bautizado por Juan, con seguidores, y crucificado bajo Pilato. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> La teoría del "Cristo mítico", que niega su existencia, tiene muy poco apoyo entre los especialistas.<sup class="fn"><a id="fnr-ii-1-5" href="#fn-ii-1-5" aria-label="Nota 5">5</a></sup>
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ c687fe37
+Toda afirmación sobre Jesús, desde la predicación hasta el cine o la investigación, depende de cómo se valoren los Evangelios y las demás fuentes.
+@ efa0357b
+Lo esencial
+@ ed851c43 q
+<b>Fuentes no cristianas.</b> El "Testimonium Flavianum" se conserva en todos los manuscritos griegos en una forma que difícilmente habría escrito un autor judío ("él era el Cristo"; "se les apareció vivo de nuevo al tercer día").
+@ c2f25a8b q
+Plinio el Joven (c. 112) describe a los cristianos de Bitinia reuniéndose antes del alba en un día fijo y cantando "un himno a Cristo como a un dios" ( carmenque Christo quasi deo dicere, Ep. 10.96.7).
+@ 2e341f41
+La temporada 2 de un vistazo
