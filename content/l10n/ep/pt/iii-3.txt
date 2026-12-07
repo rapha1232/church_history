@@ -1,0 +1,53 @@
+# iii-3 · português · traduzido do inglês com ajuda de IA
+@ 359382e5
+A partir do reinado de Adriano, cristãos instruídos dirigiram "apologias" (defesas) aos imperadores e ao público.
+@ 64fd5759
+A partir do reinado de Adriano, cristãos instruídos dirigiram "apologias" (defesas) aos imperadores e ao público.<sup class="fn"><a id="fnr-iii-3-1" href="#fn-iii-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Entre os principais autores contam-se:
+@ aa9eab56
+Quadrato e Aristides (c. 125–140), em Atenas;
+@ 5325bc9d
+<strong>Justino Mártir</strong> (<em>Primeira</em> e <em>Segunda Apologia</em>, c. 150–155; <em>Diálogo com Trifão</em>), um convertido do platonismo que ensinava em Roma;
+@ 30c5f6f3
+Taciano (<em>Discurso aos gregos</em>; e o <em>Diatessarão</em>, uma harmonia dos quatro Evangelhos, influente no cristianismo siríaco);
+@ b3b25fd1
+Atenágoras de Atenas (c. 177);
+@ 69062a21
+Teófilo de Antioquia (c. 180), o primeiro a usar a palavra grega <em>trias</em> para Deus, o seu Verbo e a sua Sabedoria;
+@ 79575127
+Minúcio Félix e Tertuliano, em latim.
+@ 20e7a6ac
+Os <button type="button" class="gl" data-term="apologists">apologistas</button> responderam às acusações de ateísmo, imoralidade e deslealdade. Defenderam que o cristianismo era a verdadeira filosofia e o cumprimento da profecia hebraica, mais antiga do que os pensadores gregos. Justino desenvolveu a ideia do <em>Logos spermatikos</em>, o "Verbo semeador": toda a verdade que os filósofos tinham dito vinha do <button type="button" class="gl" data-term="logos">Logos</button> que se encarnou em Cristo (<em>2 Apologia</em> 13). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 1eb7cbd1
+Justino dá também a mais antiga descrição pormenorizada do culto cristão do domingo:
+@ ed92dce7 q
+E no dia chamado do sol, todos os que vivem nas cidades ou no campo reúnem-se num mesmo lugar, e leem-se as memórias dos apóstolos ou os escritos dos profetas, enquanto o tempo o permite; depois, quando o leitor terminou, o que preside instrui de viva voz e exorta à imitação destas coisas boas.
+@ 4c03cf2c
+Repare-se em "o que preside" (<em>proestōs</em>), a pessoa que dirige a assembleia, por oposição ao leitor. Os estudiosos discutem se Justino se refere a um bispo no sentido posterior.<sup class="fn"><a id="fnr-iii-3-2" href="#fn-iii-3-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ dbba3500
+Em profundidade
+@ 88aee257
+O que defendiam os apologistas, e porquê
+@ c65932ef
+Os apologistas foram escritores do século II que dirigiram defesas (apologiai) do cristianismo a imperadores, magistrados ou pagãos instruídos. Os nomes principais são Aristides e Quadrato (sob Adriano), Justino Mártir (duas Apologias, c. 150–155, e o Diálogo com Trifão), o seu discípulo Taciano, Atenágoras (Petição em favor dos cristãos, c. 177), Teófilo de Antioquia e, em latim, Minúcio Félix e Tertuliano.
+@ 3dca9595
+Responderam a três acusações populares: ateísmo (os cristãos recusavam honrar os deuses), canibalismo (uma má compreensão da <button type="button" class="gl" data-term="eucharist">Eucaristia</button>) e incesto (uma má compreensão de "irmãos e irmãs" e do beijo da paz). Defenderam que os cristãos eram súbditos leais que rezavam pelo imperador, que a sua moral era mais elevada do que a dos seus acusadores e que castigar alguém só pelo nome era injusto.
+@ adf09a5b
+O seu contributo mais duradouro foi intelectual. Justino usou a ideia estoica e platónica do Logos, a razão divina, para explicar Cristo: o mesmo Logos tinha semeado "sementes de verdade" em filósofos como Sócrates e revelou-se plenamente em Jesus. Isto deu aos cristãos uma forma de reivindicar o melhor do pensamento grego, afirmando ao mesmo tempo que ele apontava para Cristo. Levantou também a questão, muito debatida nos séculos III e IV, de como o Logos se relaciona com Deus Pai: é um segundo deus, inferior, ou Deus em sentido pleno? A controvérsia ariana (IV.5) nasceu em parte dessa questão.
+@ f745158b
+Nem todos os apologistas eram favoráveis à filosofia. Taciano atacou a cultura grega no seu conjunto, e Tertuliano perguntaria mais tarde: "Que tem Atenas a ver com Jerusalém?" A tensão entre essas duas atitudes atravessa toda a história cristã.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ fd0405c0
+Os apologistas iniciaram o longo diálogo do cristianismo com a filosofia e a razão pública, um diálogo que prossegue em cada tentativa de explicar a fé em público.
+@ efa0357b
+Ideias principais
+@ c473daf9
+Os apologistas responderam às acusações de ateísmo, imoralidade e deslealdade.
+@ 1eb7cbd1
+Justino dá também a mais antiga descrição pormenorizada do culto cristão do domingo:
+@ baec3bcf
+A temporada 3 num relance

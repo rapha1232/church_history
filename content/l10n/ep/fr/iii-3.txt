@@ -1,0 +1,53 @@
+# iii-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ 359382e5
+Dès le règne d’Hadrien, des chrétiens cultivés adressèrent des « apologies » (défenses) aux empereurs et au public.
+@ 64fd5759
+Dès le règne d’Hadrien, des chrétiens cultivés adressèrent des « apologies » (défenses) aux empereurs et au public.<sup class="fn"><a id="fnr-iii-3-1" href="#fn-iii-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Parmi les principaux auteurs :
+@ aa9eab56
+Quadratus et Aristide (v. 125–140), à Athènes ;
+@ 5325bc9d
+<strong>Justin Martyr</strong> (<em>Première</em> et <em>Seconde Apologie</em>, v. 150–155 ; <em>Dialogue avec Tryphon</em>), un converti venu du platonisme qui enseignait à Rome ;
+@ 30c5f6f3
+Tatien (<em>Discours aux Grecs</em> ; et le <em>Diatessaron</em>, une harmonie des quatre Évangiles, influente dans le christianisme syriaque) ;
+@ b3b25fd1
+Athénagore d’Athènes (v. 177) ;
+@ 69062a21
+Théophile d’Antioche (v. 180), le premier à employer le mot grec <em>trias</em> pour Dieu, son Verbe et sa Sagesse ;
+@ 79575127
+Minucius Felix et Tertullien, en latin.
+@ 20e7a6ac
+Les <button type="button" class="gl" data-term="apologists">apologistes</button> répondirent aux accusations d’athéisme, d’immoralité et de déloyauté. Ils soutinrent que le christianisme était la vraie philosophie et l’accomplissement de la prophétie hébraïque, plus ancienne que les penseurs grecs. Justin développa l’idée du <em>Logos spermatikos</em>, le « Verbe semeur » : toute vérité énoncée par les philosophes venait du <button type="button" class="gl" data-term="logos">Logos</button> qui s’est incarné dans le Christ (<em>2 Apologie</em> 13). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 1eb7cbd1
+Justin donne aussi la plus ancienne description détaillée du culte chrétien du dimanche :
+@ ed92dce7 q
+Et le jour qu’on appelle jour du soleil, tous ceux qui habitent les villes ou les campagnes se rassemblent en un même lieu, et on lit les mémoires des apôtres ou les écrits des prophètes, autant que le temps le permet ; puis, quand le lecteur a fini, celui qui préside instruit de vive voix et exhorte à imiter ces belles choses.
+@ 4c03cf2c
+On remarquera « celui qui préside » (<em>proestōs</em>), la personne qui dirige l’assemblée, par opposition au lecteur. Les spécialistes débattent pour savoir si Justin désigne un évêque au sens ultérieur.<sup class="fn"><a id="fnr-iii-3-2" href="#fn-iii-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ dbba3500
+En profondeur
+@ 88aee257
+Ce que soutenaient les apologistes, et pourquoi
+@ c65932ef
+Les apologistes furent des écrivains du IIe siècle qui adressèrent des défenses (apologiai) du christianisme à des empereurs, des magistrats ou des païens cultivés. Les principaux noms sont Aristide et Quadratus (sous Hadrien), Justin Martyr (deux Apologies, v. 150–155, et le Dialogue avec Tryphon), son disciple Tatien, Athénagore (Supplique au sujet des chrétiens, v. 177), Théophile d’Antioche et, en latin, Minucius Felix et Tertullien.
+@ 3dca9595
+Ils répondirent à trois accusations populaires : l’athéisme (les chrétiens refusaient d’honorer les dieux), le cannibalisme (une incompréhension de l’<button type="button" class="gl" data-term="eucharist">Eucharistie</button>) et l’inceste (une incompréhension des « frères et sœurs » et du baiser de paix). Ils soutinrent que les chrétiens étaient des sujets loyaux qui priaient pour l’empereur, que leur morale était plus élevée que celle de leurs accusateurs et que punir des gens pour le seul nom était injuste.
+@ adf09a5b
+Leur apport le plus durable fut intellectuel. Justin utilisa l’idée stoïcienne et platonicienne du Logos, la raison divine, pour expliquer le Christ : le même Logos avait semé des « semences de vérité » chez des philosophes comme Socrate et s’était pleinement révélé en Jésus. Cela permit aux chrétiens de revendiquer le meilleur de la pensée grecque tout en affirmant qu’elle conduisait au Christ. Cela posa aussi la question, vivement débattue aux IIIe et IVe siècles, du rapport entre le Logos et Dieu le Père : est-il un second dieu, inférieur, ou Dieu au sens plein ? La controverse arienne (IV.5) est née en partie de cette question.
+@ f745158b
+Tous les apologistes n’étaient pas favorables à la philosophie. Tatien attaqua la culture grecque dans son ensemble, et Tertullien demanderait plus tard : « Qu’y a-t-il de commun entre Athènes et Jérusalem ? » La tension entre ces deux attitudes traverse toute l’histoire chrétienne.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ fd0405c0
+Les apologistes ont ouvert le long dialogue du christianisme avec la philosophie et la raison publique, un dialogue que poursuit chaque tentative d’expliquer la foi en public.
+@ efa0357b
+À retenir
+@ c473daf9
+Les apologistes répondirent aux accusations d’athéisme, d’immoralité et de déloyauté.
+@ 1eb7cbd1
+Justin donne aussi la plus ancienne description détaillée du culte chrétien du dimanche :
+@ baec3bcf
+La saison 3 en un coup d’œil
