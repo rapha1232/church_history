@@ -197,7 +197,7 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .hb-list p{margin:4px 0 0;font:15px/1.55 var(--font-body);color:var(--ink)}
 .hb-vt{display:block;font:15px/1.55 var(--font-body);margin-top:2px}
 .hb-wit blockquote{margin:6px 0 0;font:15px/1.55 var(--font-body);font-style:italic}
-/* Greek and Hebrew primers (js/primer.js) */
+/* Language primers (js/primer.js) */
 .pr-ab{width:100%}
 .pr-ab th,.pr-ab td{text-align:start;padding:6px 10px 6px 0;font:15px/1.4 var(--font-ui);vertical-align:top}
 .pr-ab .pr-l{font:24px/1.2 var(--font-body);white-space:nowrap}
@@ -211,6 +211,16 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .pr-ex>span[lang="la"]{font-family:var(--font-body)}
 .pr-ex>span:not([lang]){color:var(--muted)}
 .pr-voc small{display:block;color:var(--muted)}
+[lang="syc"]{font-family:"Noto Sans Syriac","Noto Sans Syriac Estrangela","Estrangelo Edessa",var(--font-body)}
+.pr-voc b[lang="syc"]{font-size:24px}
+.pr-ex>span[lang="syc"]{font-size:19px;line-height:1.7}
+.pr-ex mark{background:color-mix(in srgb,var(--gold) 28%,transparent);color:inherit;border-radius:2px;padding:0 2px}
+.pr-pv{padding:8px 0;border-bottom:1px solid var(--rule)}
+.pr-ws{margin:0;display:flex;flex-wrap:wrap;gap:6px 14px}
+.pr-ws span{display:inline-flex;flex-direction:column;align-items:center}
+.pr-ws b{font-size:22px;font-weight:400;line-height:1.6}
+.pr-ws small{font-size:16px;line-height:1.5;color:var(--muted)}
+.pr-en{margin:4px 0 0;color:var(--muted);font:15px/1.45 var(--font-ui)}
 /* Threads: connections graph (threads.js, F-61) */
 .th-cx{margin:14px 0 18px}
 .th-cx summary{cursor:pointer;font:600 14px/1.4 var(--font-ui);color:var(--ink);min-height:32px}
