@@ -205,6 +205,11 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .pr-voc li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--rule);font:15px/1.45 var(--font-ui)}
 .pr-voc b{font:20px/1.2 var(--font-body)}
 .pr-voc i{color:var(--muted)}
+.pr-lat{columns:1}
+.pr-ex{display:block;margin-top:2px}
+.pr-ex>span{display:block}
+.pr-ex>span[lang="la"]{font-family:var(--font-body)}
+.pr-ex>span:not([lang]){color:var(--muted)}
 .pr-voc small{display:block;color:var(--muted)}
 /* Threads: connections graph (threads.js, F-61) */
 .th-cx{margin:14px 0 18px}

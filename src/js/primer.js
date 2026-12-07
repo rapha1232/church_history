@@ -1,8 +1,12 @@
-/* Greek and Hebrew primers (roadmap P4-01), at #ref-primer in the Library.
+/* Greek, Hebrew and Latin primers (roadmap P4-01), at #ref-primer in the Library.
    For each language: the alphabet, with each letter's name, the transliteration the app's word-by-word data uses and
    the sound it stands for in the usual classroom pronunciation; the words that occur most often, counted from the
    app's own concordance with the lexicon's gloss (HCCBible.vocab); and a first chapter to open in the Words mode.
-   The alphabets are standard reference facts; the vocabulary and glosses come from the STEPBible data (CC BY 4.0). */
+   The alphabets are standard reference facts; the vocabulary and glosses come from the STEPBible data (CC BY 4.0).
+   Latin: the church ("Roman") pronunciation, a standard reference fact like the alphabets; the 50 word forms that occur
+   most often in the app's Vulgate, each with a verse in the Vulgate and the Douay-Rheims (site/bible/latin.js, made by
+   tools/latin.py; the app has no Latin lexicon, so there are no glosses); and the Lord's Prayer to open in the Vulgate
+   beside the Douay-Rheims. */
 (function(){
 "use strict";
 var $ = function(s,r){ return (r||document).querySelector(s); };
@@ -30,14 +34,36 @@ var HEBREW = [
   ["פ ף", "pe", "p, ph", "p; f without the dot"], ["צ ץ", "tsade", "ts", "ts as in cats"], ["ק", "qof", "q", "k, further back"],
   ["ר", "resh", "r", "r"], ["שׁ שׂ", "shin, sin", "sh, s", "sh with the dot on the right; s with the dot on the left"], ["ת", "tav", "t", "t"]
 ];
+/* [letters, where, sound, example] */
+var LATIN = [
+  ["a", "", "a as in father", "pater"], ["e", "", "e as in met, or as in they", "Deus"], ["i", "", "i as in machine", "in"],
+  ["o", "", "o as in for", "Dominus"], ["u", "", "u as in rule", "unus"], ["ae, æ, oe, œ", "", "like e", "cælum, cœna"],
+  ["c", "before e, i, y, ae, oe", "ch as in church", "cæli"], ["c", "elsewhere", "k", "credo"],
+  ["cc", "before e, i", "tch", "ecce"], ["ch", "", "k", "Christus"],
+  ["g", "before e, i, y, ae, oe", "g as in gem", "genuit"], ["g", "elsewhere", "g as in go", "gratia"],
+  ["gn", "", "ny as in canyon", "agnus, regnum"], ["h", "", "silent; k in mihi and nihil", "hodie"],
+  ["j", "", "y as in yes", "Jesus, ejus"], ["qu", "", "kw", "qui"], ["sc", "before e, i", "sh", "descendit"],
+  ["ti", "before a vowel, not after s, t or x", "tsee", "gratia"], ["th", "", "t", "thronus"], ["ph", "", "f", "propheta"],
+  ["xc", "before e, i", "ksh", "excelsis"], ["z", "", "dz", "zelus"]
+];
 var L = {
   g: {name: "Greek", h: "The Greek of the New Testament", lang: "grc", dir: "ltr", read: ["JOH", 1, "John 1"],
     note: "Breathings: a rough breathing (ʽ) over a first vowel adds h, as in ὁ (ho), “the”; a smooth breathing (ʼ) adds nothing. The three accents mark the stressed syllable. Iota is sometimes written small under a vowel (ᾳ ῃ ῳ) and is not pronounced."},
   h: {name: "Hebrew", h: "The Hebrew of the Old Testament", lang: "hbo", dir: "rtl", read: ["GEN", 1, "Genesis 1"],
-    note: "Hebrew is read from right to left. The alphabet has only consonants: the vowels are dots and dashes written under, over or beside them (added by the Masoretes, from about AD 600 to 1000). Five letters have a different form at the end of a word, shown second."}
+    note: "Hebrew is read from right to left. The alphabet has only consonants: the vowels are dots and dashes written under, over or beside them (added by the Masoretes, from about AD 600 to 1000). Five letters have a different form at the end of a word, shown second."},
+  l: {name: "Latin", h: "The Latin of the Vulgate", lang: "la", dir: "ltr", read: ["MAT", 6, "the Lord’s Prayer"],
+    note: "This is the pronunciation used in church, the Roman or Italian one, as in chant and the older liturgy. Schools that teach classical Latin pronounce some letters differently: c and g always hard, v as w, ae as in aisle. The Vulgate in this app writes j and v for the consonants, and æ and œ for the diphthongs."}
 };
-var cur = "g", VOC = {};
+var cur = "g", VOC = {}, LAT = null, latWait = [];
+window.__LATIN = function(d){ LAT = d; var w = latWait; latWait = []; w.forEach(function(f){ f(LAT); }); };
+function latin(cb){
+  if(LAT) return cb(LAT); latWait.push(cb); if(latWait.length > 1) return;
+  var s = document.createElement("script"); s.src = "bible/latin.js"; s.async = true;
+  s.onerror = function(){ var w = latWait; latWait = []; w.forEach(function(f){ f(); }); }; document.head.appendChild(s);
+}
 function alpha(k){
+  if(k === "l") return '<table class="data pr-ab"><caption class="vh">Latin pronunciation</caption><thead><tr><th scope="col">Letters</th><th scope="col">Where</th><th scope="col">Sound</th><th scope="col">Example</th></tr></thead><tbody>' +
+    LATIN.map(function(x){ return '<tr><td lang="la" class="pr-l">' + esc(x[0]) + '</td><td>' + esc(x[1] || "always") + '</td><td>' + esc(x[2]) + '</td><td lang="la">' + esc(x[3]) + '</td></tr>'; }).join("") + '</tbody></table>';
   if(k === "g") return '<table class="data pr-ab"><caption class="vh">The Greek alphabet</caption><thead><tr><th scope="col">Letter</th><th scope="col">Name</th><th scope="col">Written</th><th scope="col">Sound</th></tr></thead><tbody>' +
     GREEK.map(function(x){ return '<tr><td lang="grc" class="pr-l">' + esc(x[0] + " " + x[1]) + '</td><td>' + esc(x[2]) + '</td><td>' + esc(x[3]) + '</td><td>' + esc(x[4]) + '</td></tr>'; }).join("") + '</tbody></table>';
   return '<table class="data pr-ab"><caption class="vh">The Hebrew alphabet</caption><thead><tr><th scope="col">Letter</th><th scope="col">Name</th><th scope="col">Written</th><th scope="col">Sound</th></tr></thead><tbody>' +
@@ -45,11 +71,15 @@ function alpha(k){
 }
 function render(){
   var x = L[cur];
-  mount.innerHTML = '<div class="st-view" role="radiogroup" aria-label="Language">' + ["g", "h"].map(function(k){ return '<button type="button" role="radio" data-prl="' + k + '" aria-checked="' + (k === cur) + '">' + esc(L[k].name) + '</button>'; }).join("") + '</div>' +
-    '<section class="hb-sec" aria-labelledby="prA"><h3 id="prA">The alphabet</h3>' + alpha(cur) + '<p class="hb-note">' + esc(x.note) + '</p></section>' +
-    '<section class="hb-sec" aria-labelledby="prR"><h3 id="prR">Read a first chapter</h3><p>Open ' + esc(x.read[2]) + ' word by word: each word with its transliteration and meaning, and the English beneath. Tap a word for its full lexicon entry.</p><p><button type="button" class="btn-sm pri" data-prread="1">Read ' + esc(x.read[2]) + ' word by word</button></p></section>' +
-    '<section class="hb-sec" aria-labelledby="prV"><h3 id="prV">The 50 most frequent words</h3><div id="prVoc"><p class="st-load">Counting the words…</p></div></section>' +
-    '<p class="vs-cite">Word counts from the concordance and glosses from the lexicon in this app: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0. Pronunciation as usually taught to students; it differs from modern Greek and modern Israeli Hebrew.</p>';
+  mount.innerHTML = '<div class="st-view" role="radiogroup" aria-label="Language">' + ["g", "h", "l"].map(function(k){ return '<button type="button" role="radio" data-prl="' + k + '" aria-checked="' + (k === cur) + '">' + esc(L[k].name) + '</button>'; }).join("") + '</div>' +
+    '<section class="hb-sec" aria-labelledby="prA"><h3 id="prA">' + (cur === "l" ? "Pronunciation" : "The alphabet") + '</h3>' + alpha(cur) + '<p class="hb-note">' + esc(x.note) + '</p></section>' +
+    (cur === "l" ?
+      '<section class="hb-sec" aria-labelledby="prR"><h3 id="prR">Read a first text</h3><p>Open the Lord’s Prayer (Matthew 6:9–13) in the Vulgate, with the Douay-Rheims, the English translation made from it, beside it.</p><p><button type="button" class="btn-sm pri" data-prread="1">Read the Lord’s Prayer in Latin</button></p></section>' +
+      '<section class="hb-sec" aria-labelledby="prV"><h3 id="prV">The 50 most frequent words</h3><div id="prVoc"><p class="st-load">Loading the words…</p></div></section>' +
+      '<p class="vs-cite">Word forms counted in the Clementine Vulgate in this app; each verse is shown in the Vulgate and the Douay-Rheims. The app has no Latin dictionary, so the list gives the forms as written, without meanings: the verse beside each shows it at work.</p>' :
+      '<section class="hb-sec" aria-labelledby="prR"><h3 id="prR">Read a first chapter</h3><p>Open ' + esc(x.read[2]) + ' word by word: each word with its transliteration and meaning, and the English beneath. Tap a word for its full lexicon entry.</p><p><button type="button" class="btn-sm pri" data-prread="1">Read ' + esc(x.read[2]) + ' word by word</button></p></section>' +
+      '<section class="hb-sec" aria-labelledby="prV"><h3 id="prV">The 50 most frequent words</h3><div id="prVoc"><p class="st-load">Counting the words…</p></div></section>' +
+      '<p class="vs-cite">Word counts from the concordance and glosses from the lexicon in this app: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0. Pronunciation as usually taught to students; it differs from modern Greek and modern Israeli Hebrew.</p>');
   vocab(cur);
 }
 function vocab(k){
@@ -61,12 +91,25 @@ function vocab(k){
     box.innerHTML = '<ol class="pr-voc">' + V.map(function(v){ return '<li><b lang="' + L[k].lang + '"' + (k === "h" ? ' dir="rtl"' : "") + '>' + esc(v[1]) + '</b> <i>' + esc(v[2]) + '</i> <span>' + esc(v[3]) + '</span> <small>' + v[4].toLocaleString() + ' times</small></li>'; }).join("") + '</ol>' +
       '<p class="hb-note">Together these ' + V.length + ' words occur ' + total.toLocaleString() + ' times in the ' + (k === "g" ? "New Testament" : "Hebrew Bible") + ', counted in the concordance: learning them first makes most of any page familiar.</p>';
   }
+  if(k === "l") return latin(function(d){
+    if(!box || cur !== "l") return;
+    if(!d){ box.innerHTML = '<p class="mm-note">The word list could not be loaded.</p>'; return; }
+    var n = 0; d.words.forEach(function(w){ n += w[1]; });
+    box.innerHTML = '<ol class="pr-voc pr-lat">' + d.words.map(function(w){
+      return '<li><b lang="la">' + esc(w[0]) + '</b> <small>' + w[1].toLocaleString() + ' times</small><span class="pr-ex"><span lang="la">' + esc(w[3]) + '</span> <span>' + esc(w[4]) + '</span> <button type="button" class="sref" data-sref="' + esc(w[2]) + '">' + esc(w[5]) + '</button></span></li>'; }).join("") + '</ol>' +
+      '<p class="hb-note">Together these ' + d.words.length + ' forms make up ' + n.toLocaleString() + ' of the ' + d.total.toLocaleString() + ' words of the Vulgate, more than ' + Math.floor(100 * n / d.total) + ' in every hundred.</p>';
+  });
   if(VOC[k]) return show(VOC[k]);
   if(!window.HCCBible || !HCCBible.vocab) return show(null);
   HCCBible.vocab(k, 50, function(V){ VOC[k] = V; show(V); });
 }
 mount.addEventListener("click", function(e){
   var b = e.target.closest("[data-prl]"); if(b){ cur = b.dataset.prl; render(); var f = $('[data-prl="' + cur + '"]', mount); if(f) f.focus(); return; }
+  if(e.target.closest("[data-prread]") && cur === "l"){
+    try{ var s = JSON.parse(localStorage.getItem("hcc.bible") || "{}"); s.cmp = "dra"; if(s.cmp3 === "dra" || s.cmp3 === "vul") s.cmp3 = ""; localStorage.setItem("hcc.bible", JSON.stringify(s)); }catch(x){}
+    try{ dispatchEvent(new Event("hcc:bible-state")); }catch(x){}
+    location.hash = "bible~vul~MAT~6~9"; return;
+  }
   if(e.target.closest("[data-prread]") && window.HCCBible && HCCBible.words){ var r = L[cur].read; HCCBible.words(r[0], r[1]); }
 });
 function route(){ if(location.hash === "#ref-primer" && !mount.innerHTML) render(); }

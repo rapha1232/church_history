@@ -598,6 +598,15 @@ async function finish(browser) {
     if (h[0] !== 22 || h[1] !== 50) fail('primer', 'Hebrew: ' + h.join());
     await p.click('[data-prread]'); await p.waitForSelector('.il-v', {timeout: 15000}).catch(() => {});
     if ((await p.evaluate(() => location.hash)) !== '#bible~kjv~GEN~1' || !(await p.$('.il-ws[lang="hbo"]'))) fail('primer', 'Genesis 1 does not open word by word');
+    // Latin: pronunciation, the 50 most frequent Vulgate forms with a verse each, the Lord's Prayer beside the Douay-Rheims
+    await p.goto(URL + '#ref-primer'); await p.waitForTimeout(800);
+    await p.click('[data-prl="l"]');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-lat li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const l = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-lat li').length, (document.querySelector('.pr-lat li b') || {}).textContent, (document.querySelector('.pr-lat .sref') || {}).textContent]);
+    if (l[0] < 20 || l[1] !== 50 || l[2] !== 'et' || !/^[1-3]? ?[A-Z][a-z]+ \d+:\d+$/.test(l[3] || '')) fail('primer', 'Latin: ' + l.join());
+    await p.click('[data-prread]'); await p.waitForTimeout(2500);
+    const lp = await p.evaluate(() => [location.hash, JSON.parse(localStorage.getItem('hcc.bible') || '{}').cmp, document.body.innerText.indexOf('Pater noster') >= 0]);
+    if (!/^#bible~vul~MAT~6/.test(lp[0]) || lp[1] !== 'dra' || !lp[2]) fail('primer', 'Lord\'s Prayer in Latin: ' + lp.join());
     if (!failures.some(f => f.startsWith('primer'))) console.log('  ok   primer');
     await p.close();
   }
