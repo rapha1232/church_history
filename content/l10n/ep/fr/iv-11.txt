@@ -1,0 +1,64 @@
+# iv-11 · français · traduit de l’anglais avec l’aide de l’IA
+@ 81cb551a
+Deux traditions
+@ c0da5a37
+Une fois la pleine divinité du Fils établie, la question devint : comment Dieu et un être humain complet sont-ils unis dans l’unique Christ ? Deux grandes traditions s’étaient formées. Les manuels modernes les appellent « alexandrine » et « antiochienne », étiquettes qui simplifient à l’excès la diversité réelle de chacune.<sup class="fn"><a id="fnr-iv-11-1" href="#fn-iv-11-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ e506e016
+<b>Nestorius</b> — &quot;Portret van Nestorius&quot;
+@ 311e83fa
+La querelle de la Théotokos
+@ d4c5e1d1
+Nestorius, moine et prédicateur d’Antioche, devint évêque de Constantinople en avril 428. Socrate, historien laïc de la capitale qui ne lui était pas hostile, rapporte comment commença la controverse :
+@ 05ad644d q
+Cet Anastase, prêchant un jour à l’église, dit : ‘Que personne n’appelle Marie Théotokos, car Marie n’était qu’une femme, et il est impossible que Dieu naisse d’une femme.’ Ces paroles firent grand bruit…
+@ f8094758
+Nestorius soutint son chapelain. Il proposa <em>Christotokos</em> (« mère du Christ ») comme plus exact, ou n’acceptait <button type="button" class="gl" data-term="theotokos">Théotokos</button> qu’accompagné d’<em>anthropotokos</em> (« mère d’un être humain »). Pour ses adversaires, cela impliquait que celui qui était né de Marie n’était pas le Dieu Verbe lui-même mais un homme uni à lui : en fait, deux fils. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ b8964bb0
+La campagne de Cyrille
+@ c4fb366a
+Cyrille d’Alexandrie (évêque 412–444) répondit par des lettres aux moines égyptiens, à Nestorius et à la cour impériale, et obtint le soutien de Célestin de Rome. Un <button type="button" class="gl" data-term="synod">synode</button> romain condamna Nestorius en août 430. La <em>Troisième lettre</em> de Cyrille à Nestorius (novembre 430) joignait douze anathématismes que Nestorius devait signer :
+@ 2821734d q b=lsg1910:JOH.1.14
+Si quelqu’un ne confesse pas que l’Emmanuel est vrai Dieu, et que par conséquent la sainte Vierge est Mère de Dieu (Théotokos), puisqu’elle a enfanté selon la chair le Verbe de Dieu fait chair [selon qu’il est écrit : « la parole a été faite chair »], qu’il soit <button type="button" class="gl" data-term="anathema">anathème</button>.
+@ be09c2e7 q
+Les anathématismes, avec leur langage d’« union naturelle » ou d’« union hypostatique » et l’affirmation que « le Verbe de Dieu a souffert dans la chair », alarmèrent les théologiens antiochiens, dont Jean d’Antioche et Théodoret. Ils leur paraissaient apollinaristes.<sup class="fn"><a id="fnr-iv-11-2" href="#fn-iv-11-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ ec825fc5
+<b>Concile d’Éphèse</b> — Détail de la mosaïque de la basilique de Fourvière à Lyon (partie de droite)
+@ d144f7eb
+Éphèse, 431
+@ 1483fa6d
+Théodose II convoqua un concile à Éphèse pour la Pentecôte 431. Ce qui suivit fut moins un concile unique que des assemblées rivales :
+@ 90d4f447 q
+<strong>22 juin.</strong> Cyrille ouvrit le concile avant l’arrivée de Jean d’Antioche et des évêques syriens, malgré les protestations du commissaire impérial Candidien et de quelque 68 évêques. Nestorius refusa d’y paraître. En un seul jour, l’assemblée examina sa doctrine et le déposa.
+<blockquote class="src" data-q="Q15"><p>…nous en sommes venus, avec bien des larmes, à cette douloureuse sentence contre lui : notre Seigneur Jésus-Christ, qu’il a blasphémé, décrète par le saint synode que Nestorius soit exclu de la dignité épiscopale et de toute communion sacerdotale.</p><cite>Concile d’Éphèse, Décret contre Nestorius (22 juin 431). Traduit par nous de la version anglaise de Percival, NPNF II/14, vérifiée. <a class="qreg T" href="#reg-Q15" title="Vérifiée sur le texte de l’édition">Q15 · vérifiée</a></cite></blockquote>
+@ 6a1bcad8
+<strong>26 juin.</strong> Jean d’Antioche arriva et tint un contre-synode d’environ 43 évêques qui déposa Cyrille et Memnon d’Éphèse.
+@ 2a73b4a2
+<strong>Juillet.</strong> Les légats romains arrivèrent et approuvèrent le concile de Cyrille.
+@ 8df90171 q
+<strong>Ensuite.</strong> L’empereur confirma d’abord les deux séries de dépositions et fit arrêter Cyrille, Memnon et Nestorius. Il finit par accepter le concile de Cyrille. Des sources contemporaines laissent entendre que les agents de Cyrille s’activèrent à la cour et distribuèrent de généreuses « bénédictions » (cadeaux). Nestorius fut renvoyé dans son monastère près d’Antioche, puis exilé en Égypte, où il mourut après 450.<sup class="fn"><a id="fnr-iv-11-3" href="#fn-iv-11-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ d7920aae q
+Le canon 7 du concile (adopté lors d’une session ultérieure) interdit de composer « une autre foi » que celle de Nicée. On l’invoquerait contre toute tentative ultérieure de nouvelle définition, y compris celle de Chalcédoine (<a href="#vi-3">vol. VI, Éphèse</a>).
+@ 0294f9f8
+La Formule d’union (433)
+@ 62d428c3
+Sous la pression impériale, Cyrille et Jean se réconcilièrent en 433. Jean accepta la déposition de Nestorius. Cyrille accepta une confession de foi rédigée par les Antiochiens, probablement par Théodoret, qui parlait de deux natures :
+@ 384e58f7 q
+…consubstantiel au Père selon la divinité, et consubstantiel à nous selon l’humanité ; car il s’est fait une union de deux natures. C’est pourquoi nous confessons un seul Christ, un seul Fils, un seul Seigneur. Selon ce sens de l’union sans confusion, nous confessons que la sainte Vierge est Mère de Dieu…
+@ a745c848 q
+Beaucoup de partisans de Cyrille lui-même estimèrent qu’il avait trop concédé. La lecture que ses disciples firent de son œuvre, et surtout sa formule « une seule nature incarnée du Dieu Verbe » (<em>mia physis tou theou logou sesarkōmenē</em>), qu’il croyait venir d’Athanase mais qui provenait en fait d’Apollinaire, deviendrait le point de ralliement après Chalcédoine (<a href="#v-2">vol. V, ch. 2</a>).<sup class="fn"><a id="fnr-iv-11-4" href="#fn-iv-11-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 12e06b28
+Catholiques et orthodoxes appellent toujours Marie « Théotokos » ; le débat a marqué la séparation de l’Église de l’Orient.
+@ efa0357b
+À retenir
+@ c1099b8b
+<b>Deux traditions.</b> Une fois la pleine divinité du Fils établie, la question devint : comment Dieu et un être humain complet sont-ils unis dans l’unique Christ ?
+@ fe725b90
+<b>La querelle de la Théotokos.</b> Nestorius, moine et prédicateur d’Antioche, devint évêque de Constantinople en avril 428.
+@ 61df8924
+<b>La campagne de Cyrille.</b> Cyrille d’Alexandrie (évêque 412–444) répondit par des lettres aux moines égyptiens, à Nestorius et à la cour impériale, et obtint le soutien de Célestin de Rome.
+@ 770c9dc9
+La saison 4 en un coup d’œil
