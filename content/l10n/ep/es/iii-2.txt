@@ -1,0 +1,50 @@
+# iii-2 · español · traducido del inglés con ayuda de IA
+@ a9368d09
+La imaginación popular representa a los primeros cristianos escondidos, bajo una persecución constante.
+@ 84ccec5f
+La imaginación popular representa a los primeros cristianos escondidos, bajo una persecución constante. Los testimonios muestran otra cosa: largos periodos de tolerancia local, interrumpidos por estallidos locales de violencia y, después de 250, por unas pocas campañas en todo el imperio. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 08dfb276
+La situación jurídica
+@ 047c202f
+Hacia el año 112, Plinio el Joven, gobernador de Bitinia-Ponto, preguntó al emperador Trajano cómo tratar a las personas acusadas de ser cristianas. La respuesta de Trajano marcó la pauta durante más de un siglo. No había que buscar a los cristianos, y las acusaciones anónimas debían ignorarse. Los acusados formalmente que se negaran a sacrificar a los dioses y a la imagen del emperador debían ser castigados, pero los que se retractaran debían ser perdonados (Plinio, <em>Ep.</em> 10.96–97). Ser cristiano era, pues, punible "por el nombre" mismo, pero no se perseguía activamente.<sup class="fn"><a id="fnr-iii-2-1" href="#fn-iii-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Por qué se odiaba a los cristianos es otra cuestión. Se negaban a honrar a los dioses de los que dependía el bienestar cívico, lo que los convertía en "ateos". Circulaban rumores de incesto y canibalismo, deformaciones del "ágape" y de la <button type="button" class="gl" data-term="eucharist">Eucaristía</button>. Eran además una asociación nueva y no registrada.
+@ 053428fd
+<b>Coliseo</b> — Anfiteatro de la antigua Roma
+@ 7800de76
+Episodios principales
+@ fe613840 q
+<strong>c. 155–167:</strong> Policarpo en Esmirna.
+<blockquote class="src" data-q="Q54"><p>Ochenta y seis años le he servido, y nunca me ha hecho ningún mal: ¿cómo puedo, pues, blasfemar de mi Rey y mi Salvador?</p><cite><em>Martirio de Policarpo</em> 9.3. Traducido por nosotros de la versión inglesa de ANF 1 (1885), cotejada. <a class="qreg T" href="#reg-Q54" title="Cotejada con el texto de la edición">Q54 · cotejada</a></cite></blockquote>
+@ 3edabfbb
+<strong>c. 165:</strong> Justino Mártir y sus compañeros en Roma. El acta de su proceso (<em>Acta Iustini</em>) se conserva en varias recensiones.
+@ 3a25cf9b
+<strong>177:</strong> Lyon y Vienne, en una carta conservada por Eusebio, <em>HE</em> 5.1.
+@ a7aef82b
+<strong>180:</strong> Los mártires escilitanos del norte de África. El acta de su proceso es el documento cristiano fechado más antiguo en latín.
+@ e40f3753
+<strong>203:</strong> Perpetua y Felicidad en Cartago, cuya <em>Pasión</em> contiene el propio diario de cárcel de Perpetua. Es uno de los textos más antiguos que se conservan escritos por una mujer cristiana.
+@ e651a895
+<strong>250–251, Decio.</strong> La primera obligación de sacrificar impuesta a todos los habitantes del imperio. Se conservan en Egipto certificados (<em>libelli</em>) en papiro. Muchos cristianos cumplieron o compraron certificados. El obispo Fabián de Roma fue ejecutado.<sup class="fn"><a id="fnr-iii-2-2" href="#fn-iii-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 8d532d16
+<strong>257–260, Valeriano.</strong> Medidas contra el clero y las propiedades cristianas. Cipriano de Cartago (258) y Sixto II de Roma fueron ejecutados. Galieno puso fin a la persecución en 260.
+@ 1eb4826e
+<strong>303–311, la Gran Persecución.</strong> Véase <a href="#iv-1">IV.1</a>.
+@ d9613297 q
+Cuanto más nos segáis, más crecemos en número; la sangre de los cristianos es semilla.
+@ b4dd19aa
+No existe un total fiable. Los martirologios posteriores multiplicaron las cifras e inventaron relatos. Las estimaciones modernas para todo el periodo anterior a Constantino van de unos pocos miles a unas pocas decenas de miles. Candida Moss (2013) sostuvo que muchos relatos de mártires fueron invenciones posteriores y que la persecución sistemática fue más rara de lo que suele suponerse. Sus críticos aceptan el argumento de crítica de las fuentes, pero subrayan la realidad y el trauma de las persecuciones de Decio, Valeriano y Diocleciano.<sup class="fn"><a id="fnr-iii-2-3" href="#fn-iii-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ af11f0a2
+La persecución marcó al cristianismo más allá de las muertes que causó. Produjo el culto de los mártires, sus tumbas y sus aniversarios. Convirtió a los "confesores" que habían sobrevivido a la tortura en autoridades. Y planteó la cuestión, causa de divisiones, de cómo tratar a los "caídos" (lapsi), que dio lugar a los cismas novaciano (251) y donatista (<a href="#iii-8">cap. 8</a>; <a href="#iv-4">IV.4</a>).
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ dfa1b637
+Los cristianos siguen siendo perseguidos en muchos países, y el ejemplo de los mártires moldea cómo las Iglesias recuerdan el sufrimiento y el testimonio.
+@ efa0357b
+Lo esencial
+@ 9c7cbde9
+<b>La situación jurídica.</b> Hacia el año 112, Plinio el Joven, gobernador de Bitinia-Ponto, preguntó al emperador Trajano cómo tratar a las personas acusadas de ser cristianas.
+@ 71c0fb17
+<b>Episodios principales.</b> No existe un total fiable. Los martirologios posteriores multiplicaron las cifras e inventaron relatos.
+@ baec3bcf
+La temporada 3 de un vistazo
