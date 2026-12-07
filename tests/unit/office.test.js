@@ -135,3 +135,24 @@ test('Prime takes the psalms, antiphon, responsory and Short Lesson of the day',
   assert.strictEqual(keys('2025-06-15'), 'ant_proper creed lnone ps117 rp_base sun');
   assert.strictEqual(keys('2025-12-03'), 'ant_advent l2 rp_base wed week');
 });
+
+test('Roman Vespers take the Chapter, hymn and Magnificat antiphon of the Psalter only in its weeks', () => {
+  const Z = d => O.rvSeason(D(d)), on = d => { const z = Z(d); return ['cap', 'hymn', 'mag', 'paschal', 'preces', 'cross', 'crossp', 'candle', 'holy'].filter(k => z[k]).join(' '); };
+  // 2025: Easter 20 April, Septuagesima 16 February, Ash Wednesday 5 March, Trinity Sunday 15 June, Corpus Christi 19 June,
+  // Advent Sunday 30 November
+  assert.strictEqual(on('2025-01-13'), 'cross');                    // the Octave day of the Epiphany: proper
+  assert.strictEqual(on('2025-01-19'), 'cap hymn candle');          // Sunday: the Magnificat antiphon is proper
+  assert.strictEqual(on('2025-01-20'), 'cap hymn mag cross candle');
+  assert.strictEqual(on('2025-02-08'), 'cap hymn mag');             // Saturday: the Sabbath antiphon until Septuagesima
+  assert.strictEqual(on('2025-02-15'), 'hymn');                     // first Vespers of Septuagesima: the Chapter is special
+  assert.strictEqual(on('2025-02-17'), 'hymn cross');               // a weekday of Septuagesima
+  assert.strictEqual(on('2025-03-06'), 'preces cross');             // Lent
+  assert.strictEqual(on('2025-04-18'), 'cross holy');               // Good Friday: proper hours
+  assert.strictEqual(on('2025-04-28'), 'paschal crossp');
+  assert.strictEqual(on('2025-05-28'), 'paschal');                  // after Rogation Tuesday
+  assert.strictEqual(on('2025-06-16'), 'cap hymn mag cross');
+  assert.strictEqual(on('2025-06-20'), 'cross');                    // in the octave of Corpus Christi
+  assert.strictEqual(on('2025-06-30'), 'cap hymn mag cross');
+  assert.strictEqual(on('2025-11-29'), '');                         // first Vespers of Advent: proper
+  assert.strictEqual(on('2025-12-03'), 'preces');                   // Advent
+});

@@ -365,6 +365,16 @@ async function finish(browser) {
     const pr = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent }; });
     if (!pr.h4.some(x => /^Psalm 21\b/.test(x)) || pr.h4.some(x => /^Psalm 117\b/.test(x)) || pr.h4.some(x => /Athanasius/.test(x)) || !/As I live, saith the Lord/.test(pr.t) || !/Love peace and truth/.test(pr.t) || !/Holy God, Holy Mighty, Holy Immortal/.test(pr.t) || !/into the patience of Christ/.test(pr.t) || /Seek ye the Lord, while He may be found/.test(pr.t))
       fail('office', 'Prime on a Friday in Lent: ' + pr.h4.join(' | '));
+    // Roman Vespers (P1-05) on Monday 20 January 2025, a weekday through the year: Psalms 114-120 from the Bible, the Psalter's
+    // Chapter, Monday's hymn and Magnificat antiphon; in Lent (Thursday 6 March) the Chapter and hymn are proper and the Preces open
+    await p.fill('#ofDate', '2025-01-20'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="v"]'); await p.waitForSelector('#offMount [data-ofref]', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(1500);
+    const rv = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, filled: [...m.querySelectorAll('.of-text')].filter(x => !x.querySelector('.bib-load')).length, w: document.documentElement.scrollWidth }; });
+    if (rv.on !== 'Vespers' || !rv.h4.some(x => /^Psalm 114 Psalm 116:1-9/.test(x)) || !rv.h4.some(x => /^Psalm 120 Psalm 121/.test(x)) || rv.filled < 5 || !/Lord of unbounded space/.test(rv.t) || !/for God hath regarded my lowliness/.test(rv.t) || !/2 Cor\. i\. 3/.test(rv.t) || !/Through Thy Cross's holy sign/.test(rv.t) || rv.w > 391)
+      fail('office', 'Roman Vespers on a Monday: ' + JSON.stringify(Object.assign(rv, {t: rv.t.length})));
+    await p.fill('#ofDate', '2025-03-06'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rl = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { t: m.textContent, open: !!m.querySelector('details.of-opt[open]') }; });
+    if (/Ambitious of heaven/.test(rl.t) || /2 Cor\. i\. 3/.test(rl.t) || !rl.open || !/the Chapter is proper/.test(rl.t)) fail('office', 'Roman Vespers in Lent: the Psalter Chapter or hymn shown, or the Preces closed');
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }
