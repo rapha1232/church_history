@@ -15,7 +15,8 @@ Directives in the template (each on its own, written as an HTML comment):
   <!--@include partials/x.html-->     the file, as is
   <!--@style css/a.css css/b.css-->    one <style> element with the files in that order
   <!--@script js/a.js-->               one <script> element with the files in that order
-  <!--@data DATA IMG-->                <script>window.__DATA__={...};window.__IMG__={...};</script> (minified JSON)
+  <!--@data DATA IMG-->                <script>window.__DATA__={...};window.__IMG__={...};</script> (minified JSON;
+                                       a large one as JSON.parse('...'), which starts faster)
   <!--@pages-->                        every page listed in src/pages/order.txt, in that order
 
 Lazy pages: to make the app start faster, every episode and season page (LAZY_PAGE) is written as its <article> element with
@@ -74,7 +75,13 @@ def build(src=SRC):
 
     def data(name):
         o = json.loads(read('data/%s.json' % name))
-        return 'window.__%s__=%s;' % (name, json.dumps(o, ensure_ascii=False, separators=(',', ':')))
+        j = json.dumps(o, ensure_ascii=False, separators=(',', ':'))
+        if len(j) < 10000:
+            return 'window.__%s__=%s;' % (name, j)
+        # a large object as a JSON string: browsers parse JSON.parse('...') faster than the same object literal
+        # (about 0.4 s less at start-up at 4x CPU slowdown, roadmap P1-10). "</" and the line separators are escaped.
+        lit = json.dumps(j, ensure_ascii=False).replace('</', '<\\/').replace('\u2028', '\\u2028').replace('\u2029', '\\u2029')
+        return 'window.__%s__=JSON.parse(%s);' % (name, lit)
 
     def pages():
         order = read('pages/order.txt')
