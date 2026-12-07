@@ -1,0 +1,49 @@
+# iv-7 · español · traducido del inglés con ayuda de IA
+@ 0f220d50
+Atanasio
+@ ab59ecd2
+Nicea no puso fin a la controversia. Durante una generación, su credo apenas se invocó.
+@ 8f7017e3
+Nicea no puso fin a la controversia. Durante una generación, su credo apenas se invocó. La lucha que siguió tuvo tanto que ver con personas, concilios y favor imperial como con la doctrina.
+@ c4740bb2
+Atanasio había asistido a Nicea como diácono de Alejandro y llegó a ser obispo de Alejandría en 328. Fue desterrado cinco veces: por Constantino en 335, después de que el concilio de Tiro fallara contra él por cargos disciplinarios; y de nuevo en 339, 356, 362 y 365. Pasó unos diecisiete de sus cuarenta y cinco años de episcopado lejos de su sede.<sup class="fn"><a id="fnr-iv-7-1" href="#fn-iv-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Su argumento teológico se apoyaba en la salvación. Solo quien es verdaderamente Dios puede unir la humanidad a Dios:
+@ 81dbc77d q
+Porque Él se hizo hombre para que nosotros fuéramos hechos Dios; y se manifestó por medio de un cuerpo para que recibiéramos la idea del Padre invisible.
+@ 5b6c0e26
+Este tema de la <button type="button" class="gl" data-term="theosis">divinización</button>, la salvación como participación en la vida divina, siguió siendo central en la teología cristiana oriental (<a href="#ix-6">vol. IX, cap. 6</a>).
+@ 7f93307f
+Los partidos teológicos
+@ d5627857
+Tras la muerte de Constantino (337), el imperio se repartió entre sus hijos. Constancio II, único gobernante de 350 a 361, favoreció un arreglo amplio y no niceno. Las posturas que surgieron se agrupan convencionalmente como sigue. Estas etiquetas son simplificaciones modernas. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ ee598fab
+Los concilios de Antioquía (341) y Sárdica (c. 343) mostraron la creciente división entre Oriente y Occidente. Los obispos occidentales, encabezados por Julio de Roma, defendieron a Atanasio y a Marcelo. Muchos obispos orientales veían en Marcelo a un modalista que negaba la existencia distinta del Hijo, y en el apoyo occidental la prueba de que "niceno" significaba "sabeliano". En Sárdica, las dos delegaciones se reunieron por separado y se excomulgaron mutuamente (<a href="#vi-other">vol. VI, otros concilios</a>).
+@ 402348c6 q
+Bajo Constancio, los concilios gemelos de Rímini y Seleucia (359), seguidos del de Constantinopla (360), impusieron un credo <button type="button" class="gl" data-term="homoian">homeo</button> a casi todo el episcopado. Jerónimo, mirando atrás, escribió que el mundo "gimió y se asombró de verse arriano".<sup class="fn"><a id="fnr-iv-7-2" href="#fn-iv-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Durante un tiempo, el cristianismo homeo fue la fe oficial del imperio. Gracias a la misión de Ulfilas, llegó a ser la fe de los godos y, más tarde, de los vándalos, burgundios y lombardos. Ese hecho marcó la política occidental hasta la conversión del rey visigodo Recaredo en 589 (<a href="#viii-5">vol. VIII, cap. 5</a>).
+@ dbba3500
+En profundidad
+@ 7c54ffa6
+Destierros, concilios y credos: la generación posterior a Nicea
+@ 5e9a0151
+Atanasio llegó a ser obispo de Alejandría en 328 y ocupó la sede hasta su muerte en 373, aunque pasó unos diecisiete de esos años en cinco destierros. El concilio de Tiro lo depuso en 335 y Constantino lo envió a Tréveris. Fue desterrado de nuevo en 339, pasó 356–362 escondido entre los monjes de Egipto, y fue expulsado brevemente bajo Juliano y otra vez bajo Valente.
+@ 097db3d8 q
+Nicea no había terminado el debate. A muchos obispos orientales no les gustaba "de una sola sustancia" (<button type="button" class="gl" data-term="homoousios">homoousios</button>), por temor a que difuminara la distinción entre el Padre y el Hijo. El propio Arrio murió en Constantinopla en 336. El emperador Constancio II (337–361) buscó una fórmula amplia, y los concilios produjeron un credo tras otro.
+@ 0255dd46
+Hacia la década de 350 habían surgido tres posturas principales. Los homeos decían solo que el Hijo era "semejante" (homoios) al Padre, evitando el lenguaje de la sustancia; era el arreglo preferido del emperador. Los homeousianos, encabezados por Basilio de Ancira, decían que el Hijo era "semejante en sustancia" al Padre. Un grupo radical, los anomeos o heterousianos en torno a Aecio y Eunomio, llamaba al Hijo "desemejante" del Padre.
+@ 7fbaf3e2 q
+En 359, los concilios gemelos de Rímini y Seleucia fueron presionados para aceptar un credo homeo. Jerónimo escribió más tarde que "el mundo entero gimió y se asombró de verse arriano". Sin embargo, la presión acercó a homeousianos y nicenos, preparando el acuerdo alcanzado bajo Teodosio en 381.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 0c7440f9 q
+La postura de Atanasio "contra el mundo" la siguen invocando quienes creen que la verdad debe defenderse frente a la mayoría.
+@ efa0357b
+Lo esencial
+@ 26c04e38
+<b>Atanasio.</b> Atanasio había asistido a Nicea como diácono de Alejandro y llegó a ser obispo de Alejandría en 328.
+@ 670b512f
+<b>Los partidos teológicos.</b> Tras la muerte de Constantino (337), el imperio se repartió entre sus hijos.
+@ 770c9dc9
+La temporada 4 de un vistazo

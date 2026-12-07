@@ -1,0 +1,49 @@
+# iv-7 · português · traduzido do inglês com ajuda de IA
+@ 0f220d50
+Atanásio
+@ ab59ecd2
+Niceia não pôs fim à controvérsia. Durante uma geração, o seu credo raramente foi invocado.
+@ 8f7017e3
+Niceia não pôs fim à controvérsia. Durante uma geração, o seu credo raramente foi invocado. A luta que se seguiu teve tanto a ver com pessoas, concílios e favor imperial como com doutrina.
+@ c4740bb2
+Atanásio assistira a Niceia como diácono de Alexandre e tornou-se bispo de Alexandria em 328. Foi exilado cinco vezes: por Constantino em 335, depois de o concílio de Tiro o ter condenado por acusações disciplinares; e de novo em 339, 356, 362 e 365. Passou cerca de dezassete dos seus quarenta e cinco anos de episcopado longe da sua sé.<sup class="fn"><a id="fnr-iv-7-1" href="#fn-iv-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> O seu argumento teológico assentava na salvação. Só quem é verdadeiramente Deus pode unir a humanidade a Deus:
+@ 81dbc77d q
+Pois Ele fez-se homem para que nós fôssemos feitos Deus; e manifestou-se num corpo para que recebêssemos a ideia do Pai invisível.
+@ 5b6c0e26
+Este tema da <button type="button" class="gl" data-term="theosis">divinização</button>, a salvação como participação na vida divina, continuou a ser central na teologia cristã oriental (<a href="#ix-6">vol. IX, cap. 6</a>).
+@ 7f93307f
+Os partidos teológicos
+@ d5627857
+Após a morte de Constantino (337), o império foi dividido entre os seus filhos. Constâncio II, único governante de 350 a 361, favoreceu um acordo amplo e não niceno. As posições que surgiram agrupam-se convencionalmente como segue. Estes rótulos são simplificações modernas. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ ee598fab
+Os concílios de Antioquia (341) e Sárdica (c. 343) mostraram a divisão crescente entre Oriente e Ocidente. Os bispos ocidentais, liderados por Júlio de Roma, defenderam Atanásio e Marcelo. Muitos bispos orientais viam em Marcelo um modalista que negava a existência distinta do Filho, e no apoio ocidental a prova de que "niceno" significava "sabeliano". Em Sárdica, as duas delegações reuniram-se separadamente e excomungaram-se mutuamente (<a href="#vi-other">vol. VI, outros concílios</a>).
+@ 402348c6 q
+Sob Constâncio, os concílios gémeos de Rímini e Selêucia (359), seguidos do de Constantinopla (360), impuseram um credo <button type="button" class="gl" data-term="homoian">homeu</button> a quase todo o episcopado. Jerónimo, olhando para trás, escreveu que o mundo "gemeu e espantou-se de se ver ariano".<sup class="fn"><a id="fnr-iv-7-2" href="#fn-iv-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Durante algum tempo, o cristianismo homeu foi a fé oficial do império. Através da missão de Úlfilas, tornou-se a fé dos godos e mais tarde dos vândalos, burgúndios e lombardos. Esse facto marcou a política ocidental até à conversão do rei visigodo Recaredo em 589 (<a href="#viii-5">vol. VIII, cap. 5</a>).
+@ dbba3500
+Em profundidade
+@ 7c54ffa6
+Exílios, concílios e credos: a geração depois de Niceia
+@ 5e9a0151
+Atanásio tornou-se bispo de Alexandria em 328 e ocupou a sé até à sua morte em 373, embora tenha passado cerca de dezassete desses anos em cinco exílios. O concílio de Tiro depô-lo em 335 e Constantino enviou-o para Tréveris. Foi de novo exilado em 339, passou 356–362 escondido entre os monges do Egito, e foi brevemente expulso sob Juliano e de novo sob Valente.
+@ 097db3d8 q
+Niceia não tinha terminado o debate. Muitos bispos orientais não gostavam de "de uma só substância" (<button type="button" class="gl" data-term="homoousios">homoousios</button>), receando que esbatesse a distinção entre o Pai e o Filho. O próprio Ário morreu em Constantinopla em 336. O imperador Constâncio II (337–361) procurou uma fórmula ampla, e os concílios produziram credo atrás de credo.
+@ 0255dd46
+Na década de 350 tinham surgido três posições principais. Os homeus diziam apenas que o Filho era "semelhante" (homoios) ao Pai, evitando a linguagem da substância; era o acordo preferido do imperador. Os homeousianos, liderados por Basílio de Ancira, diziam que o Filho era "semelhante em substância" ao Pai. Um grupo radical, os anomeus ou heterousianos em torno de Aécio e Eunómio, chamava ao Filho "dessemelhante" do Pai.
+@ 7fbaf3e2 q
+Em 359, os concílios gémeos de Rímini e Selêucia foram pressionados a aceitar um credo homeu. Jerónimo escreveu mais tarde que "o mundo inteiro gemeu e espantou-se de se ver ariano". No entanto, a pressão aproximou homeousianos e nicenos, preparando o acordo alcançado sob Teodósio em 381.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 0c7440f9 q
+A posição de Atanásio "contra o mundo" continua a ser invocada por quem acredita que a verdade deve ser defendida contra a maioria.
+@ efa0357b
+Ideias principais
+@ 26c04e38
+<b>Atanásio.</b> Atanásio assistira a Niceia como diácono de Alexandre e tornou-se bispo de Alexandria em 328.
+@ 670b512f
+<b>Os partidos teológicos.</b> Após a morte de Constantino (337), o império foi dividido entre os seus filhos.
+@ 770c9dc9
+A temporada 4 num relance
