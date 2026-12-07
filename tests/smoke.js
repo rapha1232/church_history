@@ -836,6 +836,11 @@ async function finish(browser) {
     await p.click('#i-1 .l10n-en');
     const en = await p.evaluate(() => { const b = document.querySelector('#i-1 [aria-pressed="true"]'); return b ? b.parentElement.getAttribute('lang') + ' ' + /House of David/.test(b.parentElement.textContent) : ''; });
     if (en !== 'en true') fail('episode-l10n', 'the English original is not shown: ' + en);
+    // a Bible quotation names its public-domain edition, and keeps the name after showing the English and coming back
+    await p.goto(URL + '#ii-8'); await p.waitForTimeout(1200);
+    const bib = () => p.evaluate(() => { const b = document.querySelector('#ii-8 .l10n-en').parentElement; return (b.querySelector('.l10n-bib') || {}).textContent || ''; });
+    const b0 = await bib(); await p.click('#ii-8 .l10n-en'); await p.click('#ii-8 .l10n-en'); const b1 = await bib();
+    if (!/Van Dyck/.test(b0) || b1 !== b0) fail('episode-l10n', 'Bible edition label: ' + b0 + ' / ' + b1);
     await p.goto(URL + '#ref-settings'); await p.waitForTimeout(800);
     await p.selectOption('#setLang', 'en'); await p.goto(URL + '#i-1'); await p.waitForTimeout(800);
     const back = await p.evaluate(() => [document.getElementById('i-1').dataset.l10n || '', document.querySelectorAll('#i-1 [lang="ar"]').length, document.querySelector('#i-1 h3').textContent]);
