@@ -3,7 +3,8 @@
     python3 tools/l10n.py            # build site/l10n/<lang>.js from content/l10n/<lang>.txt
     python3 tools/l10n.py --check    # fail if a translation is incomplete, has lost a link, or a built file is out of date
 
-The interface itself is translated in js/settings.js; the episodes and Bible texts stay in English. These files give
+The interface itself is translated in js/settings.js; whole episodes are translated by tools/l10n_ep.py, and 'epx' here lists
+the episodes that have been. These files give
 the reader in Spanish, Portuguese, French or Arabic the glossary (also in the pop-ups and the Word of the day widget),
 the myths page and a summary at the top of every episode. js/l10n.js loads the reader's language on demand.
 
@@ -50,7 +51,8 @@ def build(lang):
         a = sorted(re.findall(r'href="(#(?!fn-)[^"]+)"', m)); b = sorted(re.findall(r'href="(#[^"]+)"', t['myths'][str(i + 1)][2]))
         if a != b: sys.exit('l10n: %s: myth %d links %s, the English has %s' % (lang, i + 1, b, a))
     data = {'lang': lang, 'glossary': {k: t['glossary'][k] for k in G}, 'myths': [t['myths'][str(i + 1)] for i in range(len(M))],
-            'ep': {k: t['episodes'][k] for k in EP}, 'se': {k: t['seasons'][k] for k in SE}}
+            'ep': {k: t['episodes'][k] for k in EP}, 'se': {k: t['seasons'][k] for k in SE},
+            'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 
 def main():

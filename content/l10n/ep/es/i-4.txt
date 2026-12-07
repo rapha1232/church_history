@@ -1,0 +1,49 @@
+# i-4 · español · traducido del inglés con ayuda de IA
+@ c55cd0c9
+El judaísmo de finales del periodo del Segundo Templo (c. 200 a. C. – 70 d. C.) era diverso. Los historiadores hablan a veces de "judaísmos". Lo que unía a los judíos era el culto al Dios único, el Templo de Jerusalén, la Torá y prácticas como el sábado, la circuncisión y las leyes alimentarias. Discrepaban sobre cómo interpretar todo ello. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ e60ff0d6 q
+Los judíos tenían, desde hacía mucho tiempo, tres sectas filosóficas propias…
+@ af375dcb
+Josefo, que escribía para lectores griegos y romanos, describió los partidos como "filosofías":
+@ bb67916e
+Los manuscritos del mar Muerto
+@ bd553d62
+Entre 1947 y 1956 se hallaron unos 900 manuscritos en cuevas cercanas a Qumrán, junto al mar Muerto. Entre ellos están las copias más antiguas conservadas de la Biblia hebrea, con todos los libros representados salvo Ester, y las reglas y escritos de una comunidad separatista que se llamaba a sí misma el <em>Yahad</em> ("la Unión"). La mayoría de los estudiosos identifica esa comunidad con los <button type="button" class="gl" data-term="essenes">esenios</button>, o con una rama de ellos. Una minoría discute tanto la identificación como el vínculo entre las cuevas y el asentamiento. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Los manuscritos muestran que el texto de las Escrituras aún no estaba fijado. Muestran también una comunidad que esperaba el fin de la era, usaba un calendario opuesto al del Templo y esperaba más de una figura mesiánica (un <button type="button" class="gl" data-term="messiah">mesías</button> regio y otro sacerdotal).<sup class="fn"><a id="fnr-i-4-1" href="#fn-i-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 17dda660
+<b>Gran Rollo de Isaías</b> — Reproducción fotográfica del Gran Rollo de Isaías (1QIsa), Qumrán
+@ 3e75d030
+Esperanzas mesiánicas y apocalípticas
+@ eef9ff2d
+No había una única "expectativa judía del Mesías". <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Los textos de la época esperan, según los casos:
+@ 37ef9bf1
+un rey davídico que derrotaría a los enemigos de Israel (<em>Salmos de Salomón</em> 17);
+@ c77d3bf5
+un mesías sacerdotal;
+@ c1571c4a
+un profeta como Moisés o el regreso de Elías;
+@ 1621feab
+una figura celestial de "Hijo del hombre" (Daniel 7; las <em>Parábolas de Henoc</em>, cuya fecha se discute);
+@ db63ff23
+la intervención directa de Dios sin ningún mesías.
+@ d5bebb1a
+La literatura <button type="button" class="gl" data-term="apocalyptic">apocalíptica</button>, como <em>1 Henoc</em>, Daniel y, más tarde, <em>4 Esdras</em> y <em>2 Baruc</em>, hablaba de secretos revelados, de un conflicto cósmico, del juicio y de la resurrección de los muertos. Los primeros cristianos usaron este lenguaje para interpretar a Jesús.
+@ 0e514e18
+Sinagoga y diáspora
+@ 9b6e75d2
+Vivían muchos más judíos fuera de Judea que dentro: en Alejandría, Antioquía, Asia Menor, Roma y Babilonia. Sus reuniones<sup class="fn"><a id="fnr-i-4-2" href="#fn-i-4-2" aria-label="Nota 2">2</a></sup> (<em>synagōgai</em>, <em>proseuchai</em>) para leer e interpretar la Escritura están atestiguadas por inscripciones, como la de Teódoto en la Jerusalén anterior al año 70, y por Filón y Josefo. Algunos gentiles se sentían atraídos por el culto y la ética judíos sin convertirse. Hechos los llama "temerosos de Dios". Estuvieron entre los primeros oyentes de la misión cristiana. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> <strong>Filón de Alejandría</strong> (c. 20 a. C. – c. 50 d. C.) interpretó la Torá a través de la filosofía platónica y habló del <em>Logos</em> ("Palabra") divino como agente de Dios en la creación. Su método influyó profundamente en la teología cristiana posterior de Alejandría (<a href="#iii-6">vol. III, cap. 6</a>).
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 86f283c5
+Los fariseos, las esperanzas apocalípticas y los manuscritos del mar Muerto son el mundo al que habla el Nuevo Testamento; leerlos cambia la manera en que los cristianos entienden los debates de Jesús.
+@ efa0357b
+Ideas clave
+@ 04027053
+<b>Los manuscritos del mar Muerto.</b> Entre 1947 y 1956 se hallaron unos 900 manuscritos en cuevas cercanas a Qumrán, junto al mar Muerto.
+@ 9aa33f28
+<b>Esperanzas mesiánicas y apocalípticas.</b> No había una única "expectativa judía del Mesías".
+@ b54814a9
+<b>Sinagoga y diáspora.</b> Vivían muchos más judíos fuera de Judea que dentro: en Alejandría, Antioquía, Asia Menor, Roma y Babilonia.
+@ f4231294
+La temporada 1 de un vistazo

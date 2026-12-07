@@ -5,7 +5,8 @@
    - the myths page shows each claim, verdict and explanation in that language;
    - every episode opens with its title and summary in that language, and the season pages' episode cards use them;
    - every season and part page opens with its title and introduction in that language.
-   The episodes themselves stay in English: the summary says so. Switching back to English restores everything. */
+   - an episode translated whole (tools/l10n_ep.py, site/l10n/ep/<lang>/<id>.js) shows every paragraph in that language;
+     the others stay in English, and the summary says so. Switching back to English restores everything. */
 var $ = function(s,r){ return (r||document).querySelector(s); };
 var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
@@ -16,6 +17,14 @@ var WORDS = {
   pt: ["Resumo", "O episódio continua em inglês.", "Em português", "Introdução", "Os episódios estão em inglês; cada um começa com um resumo em português."],
   fr: ["Résumé", "L’épisode se poursuit en anglais.", "En français", "Introduction", "Les épisodes sont en anglais ; chacun commence par un résumé en français."],
   ar: ["ملخّص", "تتابع الحلقة باللغة الإنجليزية.", "بالعربية", "مقدمة", "الحلقات باللغة الإنجليزية، وتبدأ كل حلقة بملخّص بالعربية."]
+};
+/* a whole episode in the reader's language: [note under the summary, the button that shows the English, its label when
+   the English is shown, "Bible:"] */
+var EPW = {
+  es: ["Este episodio se ha traducido del inglés con ayuda de IA. Las citas bíblicas son de una Biblia de dominio público; las demás citas son traducción nuestra: pulse «EN» para ver el original en inglés.", "EN", "Volver a la traducción", "Biblia:"],
+  pt: ["Este episódio foi traduzido do inglês com ajuda de IA. As citações bíblicas são de uma Bíblia em domínio público; as outras citações são tradução nossa: toque em «EN» para ver o original em inglês.", "EN", "Voltar à tradução", "Bíblia:"],
+  fr: ["Cet épisode a été traduit de l’anglais avec l’aide de l’IA. Les citations bibliques viennent d’une Bible du domaine public ; les autres citations sont notre traduction : touchez « EN » pour voir l’original anglais.", "EN", "Revenir à la traduction", "Bible :"],
+  ar: ["تُرجمت هذه الحلقة من الإنجليزية بمساعدة الذكاء الاصطناعي. الاقتباسات من الكتاب المقدس مأخوذة من ترجمة في الملك العام؛ أما الاقتباسات الأخرى فهي من ترجمتنا: اضغط «EN» لترى الأصل الإنجليزي.", "EN", "العودة إلى الترجمة", "الكتاب المقدس:"]
 };
 function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
 window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); } };
@@ -67,8 +76,46 @@ function episode(a){
     var hero = a.querySelector(":scope > .coldopen, :scope > header"); if(hero) hero.insertAdjacentElement("afterend", box); else a.insertBefore(box, a.firstChild);
   }
   box.setAttribute("lang", L.lang); if(L.lang === "ar") box.setAttribute("dir", "rtl"); else box.removeAttribute("dir");
-  box.innerHTML = '<p class="l10n-k">' + esc(WORDS[L.lang][0]) + '</p><h3>' + esc(t[0]) + '</h3><p>' + esc(t[1]) + '</p><p class="l10n-note">' + esc(WORDS[L.lang][1]) + '</p>';
+  box.innerHTML = '<p class="l10n-k">' + esc(WORDS[L.lang][0]) + '</p><h3>' + esc(t[0]) + '</h3><p>' + esc(t[1]) + '</p><p class="l10n-note">' + esc(a.dataset.l10n === L.lang ? EPW[L.lang][0] : WORDS[L.lang][1]) + '</p>';
 }
+/* ---------- whole episodes (tools/l10n_ep.py): the same blocks, in document order, as the build picks ---------- */
+var EPL = {}, EPWAIT = {}, BLK = "p, h3, h4, li, figcaption, dt, dd", NOT = ".coldopen, .cast, .strip, .notes, .quick, .upnext, .l10n-sum";
+function blocks(a){ return $$(BLK, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(BLK)); }); }
+window.__L10NEP = function(d){ var k = d.lang + "/" + d.id; EPL[k] = d; (EPWAIT[k] || []).forEach(function(f){ f(d); }); EPWAIT[k] = []; };
+function epLoad(lang, id, cb){
+  var k = lang + "/" + id; if(EPL[k]) return cb(EPL[k]); (EPWAIT[k] = EPWAIT[k] || []).push(cb); if(EPWAIT[k].length > 1) return;
+  var s = document.createElement("script"); s.src = "l10n/ep/" + lang + "/" + id + ".js"; s.async = true; s.onerror = function(){ s.remove(); EPWAIT[k] = []; }; document.head.appendChild(s);
+}
+function whole(a){
+  if(!L.epx || L.epx.indexOf(a.id) < 0 || a.dataset.l10n === L.lang) return;
+  var lang = L.lang;
+  epLoad(lang, a.id, function(d){
+    if(!L || L.lang !== lang || !a.isConnected) return;
+    var B = blocks(a); if(B.length !== d.n) return;            /* the page has changed under the translation: leave it in English */
+    B.forEach(function(b, i){
+      if(!ORIG.has(b)) ORIG.set(b, b.innerHTML);
+      var en = '<button type="button" class="l10n-en" data-l10nen="' + i + '" aria-pressed="false" lang="en">' + EPW[lang][1] + '</button>';
+      b.innerHTML = d.b[i] + (d.q.indexOf(i) >= 0 ? " " + en : "") + (d.bib[i] ? ' <small class="l10n-bib">' + esc(EPW[lang][3] + " " + d.bib[i]) + '</small>' : "");
+      b.setAttribute("lang", lang); if(lang === "ar") b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
+    });
+    a.dataset.l10n = lang;
+    var note = $(":scope > .l10n-sum .l10n-note", a); if(note) note.textContent = EPW[lang][0];
+  });
+}
+function unwhole(){
+  $$("article[data-l10n]").forEach(function(a){
+    blocks(a).forEach(function(b){ if(ORIG.has(b)){ b.innerHTML = ORIG.get(b); b.removeAttribute("lang"); b.removeAttribute("dir"); } });
+    delete a.dataset.l10n;
+  });
+}
+document.addEventListener("click", function(e){
+  var t = e.target.closest("[data-l10nen]"); if(!t) return;
+  var b = t.parentElement, a = b.closest("article"), d = L && a && EPL[L.lang + "/" + a.id], i = +t.dataset.l10nen; if(!d) return;
+  var on = t.getAttribute("aria-pressed") !== "true";
+  b.innerHTML = (on ? ORIG.get(b) : d.b[i]) + ' <button type="button" class="l10n-en" data-l10nen="' + i + '" aria-pressed="' + on + '" lang="' + (on ? L.lang : "en") + '">' + (on ? esc(EPW[L.lang][2]) : "EN") + '</button>';
+  b.setAttribute("lang", on ? "en" : L.lang); if(L.lang === "ar" && !on) b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
+  var f = $("[data-l10nen]", b); if(f) f.focus();
+});
 /* ---------- season and part pages: their title and introduction ---------- */
 function season(a){
   var t = L.se && L.se[a.id], box = a.querySelector(":scope > .l10n-sum");
@@ -95,11 +142,11 @@ function apply(){
   var a = $("main > article.active");
   if(a && a.id === "ref-glossary") glossaryPage();
   if(a && a.id === "ref-myths") myths();
-  if(a && a.dataset.ep) episode(a);
+  if(a && a.dataset.ep){ episode(a); whole(a); }
   if(a && /^vol-/.test(a.id)) season(a);
   cards(true);
 }
-function clear(){ $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
+function clear(){ unwhole(); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
 addEventListener("hashchange", function(){ setTimeout(apply, 80); });
 addEventListener("hcc:lang", function(){ clear(); load(); });
 setTimeout(load, 400);

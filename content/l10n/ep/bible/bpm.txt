@@ -1,0 +1,12 @@
+# Bíblia Portuguesa Mundial (ebible.org porbrbsl), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 15:3 | Pois eu lhes entreguei em primeiro lugar o que também recebi: que Cristo morreu pelos nossos pecados, segundo as Escrituras,
+1CO 15:4 | que foi sepultado, que ressuscitou ao terceiro dia, segundo as Escrituras,
+1CO 15:5 | e que apareceu a Cefas, e depois aos doze.
+1CO 15:6 | Depois apareceu a mais de quinhentos irmãos de uma só vez, a maioria dos quais continua viva até agora, mas alguns já adormeceram.
+1CO 15:7 | Depois apareceu a Tiago, e então a todos os apóstolos;
+ISA 45:1 | Assim diz o SENHOR ao seu ungido, a Ciro, cuja mão direita eu segurei para subjugar as nações diante dele e despojar os reis de suas armaduras, para abrir as portas diante dele, e os portões não se fecharão:
+ISA 45:5 | Eu sou o SENHOR, e não há nenhum outro. Além de mim, não há Deus. Eu o fortalecerei, embora você não me conhecesse,
+LUK 2:1 | Naqueles dias, saiu um decreto da parte de César Augusto para que todo o mundo fosse recenseado.
+LUK 2:2 | Este foi o primeiro recenseamento feito quando Quirino era governador da Síria.
+MAT 27:37 | Colocaram por cima de sua cabeça a acusação escrita contra ele: “ESTE É JESUS, O REI DOS JUDEUS.”
+MAT 2:1 | Tendo Jesus nascido em Belém da Judeia, nos dias do rei Herodes, eis que magos do oriente chegaram a Jerusalém, dizendo:

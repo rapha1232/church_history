@@ -1,0 +1,49 @@
+# i-1 · français · traduit de l'anglais avec l'aide de l'IA
+@ 40638811
+Les origines : ce que les preuves permettent
+@ 717f0b44
+Le récit biblique va des patriarches (Abraham, Isaac, Jacob), en passant par l’exode d’Égypte et la conquête de Canaan, jusqu’à la monarchie unie de Saül, David et Salomon. Historiens et archéologues concluent en général que ce récit a pris forme des siècles après les périodes qu’il décrit.<sup class="fn"><a id="fnr-i-1-1" href="#fn-i-1-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 604b271b
+<strong>Les patriarches et l’exode</strong> ne peuvent être confirmés par des sources extérieures à la Bible. Aucune preuve archéologique ne correspond à l’exode tel qu’il est raconté, une migration de centaines de milliers de personnes. Beaucoup de spécialistes pensent que des souvenirs de groupes plus petits, peut-être de gens qui avaient séjourné en Égypte, ont été tissés en une épopée nationale. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ a06ec7d5
+<strong>Israël en tant que peuple</strong> est nommé pour la première fois hors de la Bible sur la stèle de Mérenptah (Égypte, v. 1208 av. J.-C.). Aux XIIe et XIe siècles av. J.-C., de petits villages se répandent dans les collines centrales. La plupart des archéologues y voient l’émergence d’Israël en grande partie de l’intérieur de la société cananéenne, et non par une conquête venue de l’extérieur.<sup class="fn"><a id="fnr-i-1-2" href="#fn-i-1-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 0f1c889d q
+<strong>David et Salomon.</strong> L’inscription de Tel Dan (IXe siècle av. J.-C.) mentionne la « Maison de David », un indice solide qu’une dynastie se rattachait à David. L’étendue et la puissance du royaume de David et de Salomon sont parmi les questions les plus débattues de l’archéologie biblique. Les « minimalistes » y voient une modeste chefferie. D’autres, citant des découvertes comme Khirbet Qeiyafa, plaident pour un État ancien d’une certaine importance. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ edbebb80
+<b>Stèle de Tel Dan</b> — La stèle de Tel Dan exposée au musée d’Israël, à Jérusalem
+@ 99feb33b
+Deux royaumes
+@ 67bc39ef
+À partir du IXe siècle, les preuves deviennent plus solides. Il y avait deux royaumes. Au nord se trouvait <strong>Israël</strong>, avec Samarie pour capitale. Ses rois Omri et Achab apparaissent dans des inscriptions assyriennes et moabites ; la stèle de Mesha, v. 840 av. J.-C., mentionne Omri. Au sud se trouvait <strong>Juda</strong>, gouverné depuis Jérusalem par la maison de David. L’Assyrie détruisit Israël en 722/720 av. J.-C. et déporta une grande partie de son élite. Juda survécut comme vassal de l’Assyrie. Sous le roi Josias (v. 640–609 av. J.-C.), une réforme centralisa le culte au Temple de Jérusalem. Beaucoup de spécialistes rattachent cette réforme à une forme du Deutéronome.<sup class="fn"><a id="fnr-i-1-3" href="#fn-i-1-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ b04d58c6
+La religion
+@ b78b506c q
+Les inscriptions et l’archéologie montrent que la religion d’Israël et de Juda était plus variée que ne l’approuvaient les auteurs bibliques. Des inscriptions de Kuntillet ‘Ajrud (v. 800 av. J.-C.) invoquent « Yahvé et son Ashéra ». La plupart des spécialistes estiment que le monothéisme strict, la croyance qu’un seul Dieu existe, s’est dégagé peu à peu. Il a été formulé le plus clairement pendant et après l’exil (p. ex. Isaïe 40–55). Il s’agit d’une reconstruction savante. Les lectures traditionnelles juives et chrétiennes voient la foi biblique comme révélée dès l’origine. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ cae49bd0
+<b>Stèle de Mesha</b> — Stèle de Mésha
+@ bf8bff03
+La chute de Jérusalem
+@ ed043288
+Babylone, sous Nabuchodonosor II, prit Jérusalem en 597 av. J.-C. Après une révolte, elle détruisit la ville et le Temple que Salomon aurait bâti, en 587 ou 586 av. J.-C. L’année exacte est discutée parce que les chronologies anciennes se contredisent. Des tablettes administratives babyloniennes (les « tablettes des rations de Joïakîn ») confirment que Joïakîn, le roi de Juda exilé, recevait des rations à Babylone.<sup class="fn"><a id="fnr-i-1-4" href="#fn-i-1-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ a28d5d96
+Pourquoi c’est important pour l’histoire chrétienne
+@ eeb154dc
+Le christianisme a hérité des Écritures d’Israël, de son culte d’un Dieu unique et de son espérance en un roi à venir de la lignée de David (« <button type="button" class="gl" data-term="messiah">messie</button> », l’oint).
+@ 69c77692
+L’idée d’un peuple de l’alliance, le Temple et ses sacrifices, et la critique prophétique de l’injustice ont façonné la manière dont les premiers chrétiens ont compris Jésus.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 5bd8ff87
+Juifs et chrétiens prient encore les Psaumes du Temple et se disputent la terre et la ville au cœur de cette histoire ; Jérusalem reste sainte pour le judaïsme, le christianisme et l’islam.
+@ efa0357b
+À retenir
+@ b0ef84d1
+<b>Les origines : ce que les preuves permettent.</b> Le récit biblique va des patriarches (Abraham, Isaac, Jacob), en passant par l’exode d’Égypte et la conquête de Canaan, jusqu’à la monarchie unie de Saül, David et Salomon.
+@ ce3755af
+<b>Deux royaumes.</b> À partir du IXe siècle, les preuves deviennent plus solides.
+@ 69e80480
+<b>La religion.</b> Les inscriptions et l’archéologie montrent que la religion d’Israël et de Juda était plus variée que ne l’approuvaient les auteurs bibliques.
+@ f4231294
+La saison 1 en un coup d’œil

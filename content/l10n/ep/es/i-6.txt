@@ -1,0 +1,63 @@
+# i-6 · español · traducido del inglés con ayuda de IA
+@ 61bd0711
+Galilea
+@ 6c8118e6
+A la muerte de Herodes (4 a. C.), Augusto repartió su reino entre tres hijos.<sup class="fn"><a id="fnr-i-6-1" href="#fn-i-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 495c011e
+<strong>Arquelao</strong> recibió Judea, Samaria e Idumea. Fue depuesto en el año 6 d. C., y Judea pasó a ser una provincia romana gobernada por un prefecto del orden ecuestre.
+@ fa355570
+<strong>Herodes Antipas</strong> gobernó Galilea y Perea (4 a. C. – 39 d. C.). Es el "Herodes" del ministerio de Jesús, el que hizo ejecutar a Juan el Bautista.
+@ 83383211
+<strong>Filipo</strong> recibió los territorios del nordeste.
+@ 9f7b5b7a
+Poncio Pilato y los sumos sacerdotes
+@ ec5ee309 q
+Poncio Pilato fue prefecto de Judea desde c. 26 hasta 36 d. C. Una inscripción dedicatoria hallada en Cesarea Marítima en 1961 confirma su nombre y su título (<em>praefectus Iudaeae</em>). Filón y Josefo lo presentan como duro y provocador.<sup class="fn"><a id="fnr-i-6-2" href="#fn-i-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> El sumo sacerdote Caifás ejerció el cargo c. 18–36 d. C., un mandato inusualmente largo que sugiere una estrecha colaboración con Roma. Un osario con la inscripción "José hijo de Caifás", hallado en Jerusalén en 1990, se considera de forma amplia, aunque no unánime, que es el suyo. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Bajo los prefectos, la aristocracia sacerdotal de Jerusalén gestionaba los asuntos locales. Roma se reservaba el poder de ejecutar.
+@ 3a8a5828
+<b>Piedra de Pilato</b> — Inscripción con el nombre de Poncio Pilato, procurador de Judea, en tiempos de Yeshúa de Nazaret
+@ a3c348ff
+El censo de Quirinio: un problema de fechas
+@ 5b29b089 b=rv1909:LUK.2.2
+Lucas 2:1–2 vincula el nacimiento de Jesús con un empadronamiento hecho "siendo Cirenio gobernador de la Siria" (es decir, Quirinio). Josefo fecha el censo de Judea bajo Quirinio en el año 6 d. C., diez años después de la muerte de Herodes. Mateo y Lucas sitúan ambos el nacimiento bajo Herodes, es decir, antes del 4 a. C. Las armonizaciones propuestas incluyen un gobierno anterior de Quirinio o otra traducción del griego de Lucas. Ninguna ha logrado una aceptación general. La mayoría de los historiadores concluye que la cronología de Lucas es confusa en este punto.<sup class="fn"><a id="fnr-i-6-3" href="#fn-i-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> El nacimiento de Jesús suele situarse c. 6–4 a. C. La propia era cristiana (a. C./d. C.) la calculó Dionisio el Exiguo en el siglo VI, y tiene un desfase de unos pocos años.
+@ f1396175
+Galilea era una región mayoritariamente judía de aldeas y de dos ciudades nuevas construidas por Antipas, Séforis y Tiberíades, que según los Evangelios Jesús nunca visitó. La arqueología en Nazaret, Cafarnaún y Magdala (incluida una sinagoga del siglo I hallada en 2009) muestra una vida aldeana judía observante: vasijas de piedra para la pureza ritual y piscinas de inmersión. Los estudiosos discuten la situación económica de los campesinos galileos y hasta qué punto la urbanización la agravó. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ efa0357b
+Lo esencial
+@ 7df0ad22
+Jesús vivió en un mundo judío bajo dominio romano, primero indirecto y luego directo, en el que el Templo, la Torá y la esperanza de una intervención de Dios eran cuestiones vivas.
+@ 36033e06
+Los personajes del relato de la Pasión (Pilato, Caifás, Antipas) están atestiguados históricamente.
+@ 1b83baab
+No se pueden fijar fechas exactas para el nacimiento de Jesús. Los indicios apuntan a c. 6–4 a. C.
+@ dbba3500
+En profundidad
+@ fb64fcf9
+<b>Osario de Caifás</b> — Osario del sumo sacerdote José Caifás, hallado en Jerusalén en 1990. Museo de Israel, Jerusalén
+@ b607def4
+Gobernantes, sacerdotes y aldeas en la tierra de Jesús
+@ ecacb9a5
+Tras la muerte de Herodes en el 4 a. C., Augusto repartió el reino entre tres hijos. Arquelao recibió Judea y Samaria, pero fue depuesto en el 6 d. C.; desde entonces Judea fue gobernada por prefectos romanos. Herodes Antipas gobernó Galilea y Perea hasta el 39 d. C.; es el "Herodes" de la vida pública de Jesús. Filipo gobernó los territorios del nordeste.
+@ f842581a q
+Poncio Pilato fue prefecto del 26 al 36. Una inscripción dedicatoria hallada en Cesarea Marítima en 1961 lo nombra "prefecto de Judea". El sumo sacerdote Caifás ejerció el cargo aproximadamente del 18 al 36, un mandato inusualmente largo que hace pensar en una estrecha colaboración con Roma. Un osario con la inscripción "José hijo de Caifás", hallado en Jerusalén en 1990, puede pertenecer a su familia.
+@ 849bb163
+Galilea era una región de aldeas de agricultores y pescadores, con dos ciudades nuevas de estilo helenístico construidas por Antipas, Séforis y Tiberíades. Los Evangelios nunca mencionan que Jesús visitara ninguna de las dos. Las excavaciones en Cafarnaún, Nazaret y Magdala, donde se halló una sinagoga del siglo I en 2009, han completado el cuadro de la vida en las aldeas.
+@ acf65c4b
+La vida religiosa giraba en torno al Templo de Jerusalén, sus sacrificios y las grandes fiestas de peregrinación, y en torno a la Torá leída en las sinagogas. <button type="button" class="gl" data-term="pharisees">Fariseos</button>, <button type="button" class="gl" data-term="sadducees">saduceos</button>, <button type="button" class="gl" data-term="essenes">esenios</button> y otros discrepaban sobre la pureza, el más allá y cómo vivir bajo un dominio extranjero. Las tensiones con Roma estallarían en la revuelta de 66–70.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 9d84efbe
+Los peregrinos siguen recorriendo Galilea y Jerusalén; conocer la política y la pobreza del mundo de Jesús evita leer su enseñanza como una abstracción intemporal.
+@ efa0357b
+Lo esencial
+@ 7587fd42
+<b>Poncio Pilato y los sumos sacerdotes.</b> Poncio Pilato fue prefecto de Judea desde c. 26 hasta 36 d. C.
+@ 65a34c3d b=rv1909:LUK.2.2
+<b>El censo de Quirinio: un problema de fechas.</b> Lucas 2:1–2 vincula el nacimiento de Jesús con un empadronamiento hecho "siendo Cirenio gobernador de la Siria".
+@ a012c68c
+<b>Galilea.</b> Galilea era una región mayoritariamente judía de aldeas y de dos ciudades nuevas construidas por Antipas, Séforis y Tiberíades, que según los Evangelios Jesús nunca visitó.
+@ f4231294
+La temporada 1 de un vistazo

@@ -236,3 +236,14 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .tg-n:hover text,.tg-n:focus text{fill:var(--accent);text-decoration:underline}
 .th-cl{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0;padding:0;list-style:none;font:14px/1.5 var(--font-ui)}
 .th-cl span{color:var(--muted);font-size:12.5px}
+.pr-ws .pr-say{font:italic 14px/1.4 var(--font-ui);color:var(--ink)}
+.pr-ws .pr-none{color:var(--muted)}
+.pr-voc .pr-say{font:italic 15px/1.4 var(--font-ui)}
+.pr-aud{margin:8px 0 12px}
+.pr-aud figcaption{font:15px/1.45 var(--font-ui);margin-bottom:4px}
+.pr-aud figcaption small{color:var(--muted)}
+.pr-aud audio{width:100%;max-width:420px}
+/* a translated episode: the button that shows a quotation's English original, and the Bible edition quoted */
+.l10n-en{display:inline-flex;align-items:center;min-height:24px;padding:1px 8px;margin-inline-start:4px;vertical-align:2px;border:1px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:var(--r-sm);background:none;color:var(--muted);font:600 11px/1.6 var(--font-ui);letter-spacing:.06em;cursor:pointer}
+.l10n-en[aria-pressed="true"]{letter-spacing:0;font-size:13px;text-transform:none}
+.l10n-bib{display:block;color:var(--muted);font:13px/1.4 var(--font-ui)}

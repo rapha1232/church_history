@@ -1,0 +1,49 @@
+# i-4 · português · traduzido do inglês com ajuda de IA
+@ c55cd0c9
+O judaísmo do fim do período do Segundo Templo (c. 200 a.C. – 70 d.C.) era diverso. Os historiadores falam às vezes de "judaísmos". O que unia os judeus era o culto ao Deus único, o Templo de Jerusalém, a Torá e práticas como o sábado, a circuncisão e as leis alimentares. Divergiam sobre como interpretar tudo isso. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ e60ff0d6 q
+Os judeus tinham, havia muito tempo, três seitas filosóficas próprias…
+@ af375dcb
+Josefo, escrevendo para leitores gregos e romanos, descreveu os partidos como "filosofias":
+@ bb67916e
+Os manuscritos do mar Morto
+@ bd553d62
+Entre 1947 e 1956, cerca de 900 manuscritos foram encontrados em cavernas perto de Qumran, junto ao mar Morto. Incluem as cópias mais antigas que restam da Bíblia hebraica, com todos os livros representados exceto Ester, e as regras e escritos de uma comunidade separatista que se chamava <em>Yahad</em> ("a União"). A maioria dos estudiosos identifica essa comunidade com os <button type="button" class="gl" data-term="essenes">essênios</button>, ou com um ramo deles. Uma minoria contesta tanto a identificação quanto a ligação entre as cavernas e o assentamento. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> Os manuscritos mostram que o texto das Escrituras ainda não estava fixado. Mostram também uma comunidade que esperava o fim da era, usava um calendário oposto ao do Templo e esperava mais de uma figura messiânica (um <button type="button" class="gl" data-term="messiah">messias</button> régio e outro sacerdotal).<sup class="fn"><a id="fnr-i-4-1" href="#fn-i-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 17dda660
+<b>Grande Rolo de Isaías</b> — Reprodução fotográfica do Grande Rolo de Isaías (1QIsa), Qumran
+@ 3e75d030
+Esperanças messiânicas e apocalípticas
+@ eef9ff2d
+Não havia uma única "expectativa judaica do Messias". <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> Os textos da época esperam, conforme o caso:
+@ 37ef9bf1
+um rei davídico que derrotaria os inimigos de Israel (<em>Salmos de Salomão</em> 17);
+@ c77d3bf5
+um messias sacerdotal;
+@ c1571c4a
+um profeta como Moisés ou a volta de Elias;
+@ 1621feab
+uma figura celeste de "Filho do Homem" (Daniel 7; as <em>Parábolas de Enoque</em>, cuja data é debatida);
+@ db63ff23
+a intervenção direta de Deus, sem messias algum.
+@ d5bebb1a
+A literatura <button type="button" class="gl" data-term="apocalyptic">apocalíptica</button>, como <em>1 Enoque</em>, Daniel e, mais tarde, <em>4 Esdras</em> e <em>2 Baruc</em>, falava de segredos revelados, de um conflito cósmico, do juízo e da ressurreição dos mortos. Os primeiros cristãos usaram essa linguagem para interpretar Jesus.
+@ 0e514e18
+Sinagoga e diáspora
+@ 9b6e75d2
+Viviam muito mais judeus fora da Judeia do que nela: em Alexandria, Antioquia, Ásia Menor, Roma e Babilônia. Suas reuniões<sup class="fn"><a id="fnr-i-4-2" href="#fn-i-4-2" aria-label="Nota 2">2</a></sup> (<em>synagōgai</em>, <em>proseuchai</em>) para ler e interpretar a Escritura são atestadas por inscrições, como a de Teódoto na Jerusalém anterior a 70, e por Fílon e Josefo. Alguns gentios eram atraídos pelo culto e pela ética judaicos sem se converterem. Atos os chama de "tementes a Deus". Estiveram entre os primeiros ouvintes da missão cristã. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> <strong>Fílon de Alexandria</strong> (c. 20 a.C. – c. 50 d.C.) interpretou a Torá através da filosofia platônica e falou do <em>Logos</em> ("Palavra") divino como agente de Deus na criação. Seu método influenciou profundamente a teologia cristã posterior em Alexandria (<a href="#iii-6">vol. III, cap. 6</a>).
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 86f283c5
+Os fariseus, as esperanças apocalípticas e os manuscritos do mar Morto são o mundo ao qual o Novo Testamento fala; lê-los muda a maneira como os cristãos entendem os debates de Jesus.
+@ efa0357b
+Ideias principais
+@ 04027053
+<b>Os manuscritos do mar Morto.</b> Entre 1947 e 1956, cerca de 900 manuscritos foram encontrados em cavernas perto de Qumran, junto ao mar Morto.
+@ 9aa33f28
+<b>Esperanças messiânicas e apocalípticas.</b> Não havia uma única "expectativa judaica do Messias".
+@ b54814a9
+<b>Sinagoga e diáspora.</b> Viviam muito mais judeus fora da Judeia do que nela: em Alexandria, Antioquia, Ásia Menor, Roma e Babilônia.
+@ f4231294
+A temporada 1 num relance

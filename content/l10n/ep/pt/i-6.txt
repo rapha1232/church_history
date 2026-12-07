@@ -1,0 +1,63 @@
+# i-6 · português · traduzido do inglês com ajuda de IA
+@ 61bd0711
+Galileia
+@ 6c8118e6
+Com a morte de Herodes (4 a.C.), Augusto dividiu o seu reino entre três filhos.<sup class="fn"><a id="fnr-i-6-1" href="#fn-i-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 495c011e
+<strong>Arquelau</strong> recebeu a Judeia, a Samaria e a Idumeia. Foi deposto em 6 d.C., e a Judeia tornou-se uma província romana governada por um prefeito da ordem equestre.
+@ fa355570
+<strong>Herodes Antipas</strong> governou a Galileia e a Pereia (4 a.C. – 39 d.C.). É o "Herodes" do ministério de Jesus, que mandou executar João Batista.
+@ 83383211
+<strong>Filipe</strong> recebeu os territórios do nordeste.
+@ 9f7b5b7a
+Pôncio Pilatos e os sumos sacerdotes
+@ ec5ee309 q
+Pôncio Pilatos foi prefeito da Judeia de c. 26 a 36 d.C. Uma inscrição dedicatória encontrada em Cesareia Marítima em 1961 confirma o seu nome e título (<em>praefectus Iudaeae</em>). Fílon e Josefo retratam-no como duro e provocador.<sup class="fn"><a id="fnr-i-6-2" href="#fn-i-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> O sumo sacerdote Caifás exerceu o cargo c. 18–36 d.C., um mandato invulgarmente longo que sugere estreita cooperação com Roma. Um ossuário com a inscrição "José filho de Caifás", encontrado em Jerusalém em 1990, é considerado por muitos, mas não por todos, como o dele. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> Sob os prefeitos, a aristocracia sacerdotal de Jerusalém administrava os assuntos locais. Roma conservava o poder de executar.
+@ 3a8a5828
+<b>Pedra de Pilatos</b> — Inscrição com o nome de Pôncio Pilatos, procurador da Judeia, no tempo de Yeshua de Nazaré
+@ a3c348ff
+O recenseamento de Quirino: um problema de datação
+@ 5b29b089 b=bpm:LUK.2.2
+Lucas 2:1–2 liga o nascimento de Jesus a um recenseamento feito "quando Quirino era governador da Síria". Josefo data o recenseamento da Judeia sob Quirino em 6 d.C., dez anos depois da morte de Herodes. Mateus e Lucas situam ambos o nascimento sob Herodes, portanto antes de 4 a.C. As harmonizações propostas incluem um governo anterior de Quirino ou uma tradução diferente do grego de Lucas. Nenhuma obteve aceitação geral. A maioria dos historiadores conclui que a cronologia de Lucas é confusa neste ponto.<sup class="fn"><a id="fnr-i-6-3" href="#fn-i-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> O nascimento de Jesus costuma situar-se c. 6–4 a.C. A própria era cristã (a.C./d.C.) foi calculada por Dionísio, o Exíguo, no século VI e está desfasada alguns anos.
+@ f1396175
+A Galileia era uma região sobretudo judaica, de aldeias e de duas cidades novas construídas por Antipas, Séforis e Tiberíades, que os Evangelhos nunca dizem que Jesus visitou. A arqueologia em Nazaré, Cafarnaum e Magdala (incluindo uma sinagoga do século I encontrada em 2009) mostra uma vida de aldeia judaica observante: vasos de pedra para a pureza ritual e tanques de imersão. Os estudiosos debatem a situação económica dos camponeses galileus e até que ponto a urbanização a agravou. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ efa0357b
+Ideias principais
+@ 7df0ad22
+Jesus viveu num mundo judaico sob domínio romano, primeiro indireto e depois direto, em que o Templo, a Torá e a esperança de uma intervenção de Deus eram questões vivas.
+@ 36033e06
+As figuras do relato da Paixão (Pilatos, Caifás, Antipas) estão historicamente atestadas.
+@ 1b83baab
+Não é possível fixar datas exatas para o nascimento de Jesus. Os indícios apontam para c. 6–4 a.C.
+@ dbba3500
+Em profundidade
+@ fb64fcf9
+<b>Ossuário de Caifás</b> — Ossuário do sumo sacerdote José Caifás, encontrado em Jerusalém em 1990. Museu de Israel, Jerusalém
+@ b607def4
+Governantes, sacerdotes e aldeias na terra de Jesus
+@ ecacb9a5
+Depois da morte de Herodes, em 4 a.C., Augusto dividiu o reino entre três filhos. Arquelau recebeu a Judeia e a Samaria, mas foi deposto em 6 d.C.; a partir daí a Judeia foi governada por prefeitos romanos. Herodes Antipas governou a Galileia e a Pereia até 39 d.C.; é o "Herodes" da vida pública de Jesus. Filipe governou os territórios a nordeste.
+@ f842581a q
+Pôncio Pilatos foi prefeito de 26 a 36. Uma inscrição dedicatória encontrada em Cesareia Marítima em 1961 chama-lhe "prefeito da Judeia". O sumo sacerdote Caifás exerceu o cargo de cerca de 18 a 36, um mandato invulgarmente longo que sugere que cooperou de perto com Roma. Um ossuário com a inscrição "José filho de Caifás", encontrado em Jerusalém em 1990, pode pertencer à sua família.
+@ 849bb163
+A Galileia era uma região de aldeias de agricultores e pescadores, com duas cidades novas de estilo helenístico construídas por Antipas, Séforis e Tiberíades. Os Evangelhos nunca dizem que Jesus visitou nenhuma delas. As escavações em Cafarnaum, Nazaré e Magdala, onde se encontrou uma sinagoga do século I em 2009, completaram o quadro da vida nas aldeias.
+@ acf65c4b
+A vida religiosa centrava-se no Templo de Jerusalém, nos seus sacrifícios e nas grandes festas de peregrinação, e na Torá lida nas sinagogas. <button type="button" class="gl" data-term="pharisees">Fariseus</button>, <button type="button" class="gl" data-term="sadducees">saduceus</button>, <button type="button" class="gl" data-term="essenes">essênios</button> e outros discordavam sobre a pureza, a vida após a morte e a maneira de viver sob domínio estrangeiro. As tensões com Roma explodiriam na revolta de 66–70.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 9d84efbe
+Os peregrinos continuam a percorrer a Galileia e Jerusalém; conhecer a política e a pobreza do mundo de Jesus impede que o seu ensino seja lido como uma abstração intemporal.
+@ efa0357b
+Ideias principais
+@ 7587fd42
+<b>Pôncio Pilatos e os sumos sacerdotes.</b> Pôncio Pilatos foi prefeito da Judeia de c. 26 a 36 d.C.
+@ 65a34c3d b=bpm:LUK.2.2
+<b>O recenseamento de Quirino: um problema de datação.</b> Lucas 2:1–2 liga o nascimento de Jesus a um recenseamento feito "quando Quirino era governador da Síria".
+@ a012c68c
+<b>Galileia.</b> A Galileia era uma região sobretudo judaica, de aldeias e de duas cidades novas construídas por Antipas, Séforis e Tiberíades, que os Evangelhos nunca dizem que Jesus visitou.
+@ f4231294
+A temporada 1 num relance
