@@ -76,6 +76,10 @@ The version comes from the tag (`v19` → 19.0, `v19.1` → 19.1). Always use a 
 - **Samsung Galaxy Store** (free seller account at `seller.samsungapps.com`): reaches Samsung phones and updates them
   through the store. Upload the `.apk`, a 512×512 icon (`android/icon512.png`), screenshots, a short description
   and a privacy policy URL. The app collects no data, so a one-paragraph page on GitHub Pages is enough.
+- **Location, for any store listing or privacy page:** the app declares approximate (coarse) location for one
+  feature only, "Near me" in the places gazetteer. Android asks for it only when that button is pressed. The
+  position is used once, on the phone, to sort places by distance, and is never stored or sent. Say this in the
+  listing's permissions or data-safety section; no other personal data is collected.
 
 ## Google Play: not used (one-time fee of US$25)
 

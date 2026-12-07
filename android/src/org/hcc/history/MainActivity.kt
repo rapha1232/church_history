@@ -8,6 +8,7 @@ import android.os.Bundle
 import android.view.HapticFeedbackConstants
 import android.view.ViewTreeObserver
 import android.view.WindowInsets
+import android.webkit.GeolocationPermissions
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
 import android.webkit.WebView
@@ -22,6 +23,8 @@ class MainActivity : Activity() {
         const val REQ_OPEN = 42
         const val REQ_SYNC = 43
         const val REQ_NOTIFY = 7
+        const val REQ_LOC = 8
+        const val COARSE = "android.permission.ACCESS_COARSE_LOCATION"
         private val HASH = Regex("[A-Za-z0-9~_-]{1,80}")
         fun hashOf(i: Intent?): String? = i?.getStringExtra("hash")?.takeIf { HASH.matches(it) }
     }
@@ -31,6 +34,8 @@ class MainActivity : Activity() {
     var pendingText: String? = null
     var pendingBytes: ByteArray? = null
     private var fileCallback: ValueCallback<Array<Uri>>? = null
+    /** A "Near me" request waiting for the Android location prompt. */
+    private var geoPending: Pair<String, GeolocationPermissions.Callback>? = null
     /** Android 12+: the system launch screen stays up until the page has put its own splash in the same place. */
     @Volatile private var holdLaunch = Build.VERSION.SDK_INT >= 31
 
@@ -44,6 +49,7 @@ class MainActivity : Activity() {
             settings.domStorageEnabled = true
             settings.allowFileAccess = true
             settings.textZoom = 100
+            settings.setGeolocationEnabled(true)
             isHapticFeedbackEnabled = true
             webViewClient = Client(this@MainActivity)
             webChromeClient = Chrome()
@@ -155,6 +161,25 @@ class MainActivity : Activity() {
             val i = Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
             return try { startActivityForResult(i, REQ_OPEN); true } catch (_: Exception) { fileCallback = null; false }
         }
+
+        /** Pilgrim mode "Near me": the page asks for one position. Android's own prompt appears only now, the
+         *  first time; the answer is never remembered by the WebView (retain = false), and nothing is stored or sent. */
+        override fun onGeolocationPermissionsShowPrompt(origin: String, cb: GeolocationPermissions.Callback) {
+            if (checkSelfPermission(COARSE) == 0) { cb.invoke(origin, true, false); return }
+            geoPending?.let { it.second.invoke(it.first, false, false) }
+            geoPending = origin to cb
+            requestPermissions(arrayOf(COARSE), REQ_LOC)
+        }
+
+        override fun onGeolocationPermissionsHidePrompt() { geoPending = null }
+    }
+
+    override fun onRequestPermissionsResult(req: Int, perms: Array<String>, res: IntArray) {
+        super.onRequestPermissionsResult(req, perms, res)
+        if (req != REQ_LOC) return
+        val ok = res.isNotEmpty() && res[0] == 0
+        geoPending?.let { it.second.invoke(it.first, ok, false) }
+        geoPending = null
     }
 
     @Deprecated("startActivityForResult is enough for a single WebView activity")
