@@ -1,0 +1,75 @@
+# ii-9 · español · traducido del inglés con ayuda de IA
+@ 2dabb833
+La escritura
+@ e8e1822c
+Los 27 libros del Nuevo Testamento se escribieron entre aproximadamente el año 50 (1 Tesalonicenses) y comienzos del siglo II. 2 Pedro suele fecharse c. 100–130 y es el que con más frecuencia se considera seudónimo. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Otros escritos cristianos antiguos, como 1 Clemente, la Didaché, Ignacio y el <em>Pastor de Hermas</em>, fueron contemporáneos de los últimos libros del Nuevo Testamento. Algunos se leían en las iglesias.
+@ f60a37a3
+<b>Códice Vaticano</b> — Una parte del manuscrito uncial griego Códice Vaticano, de la Biblioteca Vaticana. La imagen muestra pasajes de 2 Tesalonicenses 3:11–18 y Hebreos 1:1–2:2.
+@ 5069bbf2
+La formación del canon
+@ b399f7d0
+Ningún concilio por sí solo creó la Biblia. El reconocimiento de una lista fija de libros con autoridad fue un proceso de varios siglos. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ bdc421f5 b=rv1909:2PE.3.16
+<strong>Comienzos del siglo II.</strong> Las cartas de Pablo circulaban como colección. 2 Pedro 3:16 ya las menciona junto a "las otras Escrituras".
+@ 57655574
+<strong>Hacia 140.</strong> Marción de Sínope rechazó las Escrituras judías y aceptó solo un Lucas editado y diez cartas paulinas. A menudo se le atribuye haber impulsado a otros a definir el canon, una afirmación que algunos estudiosos consideran hoy exagerada. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ abafbaa0 q
+<strong>Hacia 180.</strong> Ireneo sostuvo que debía haber exactamente cuatro Evangelios:
+<blockquote class="src" data-q="Q57"><p>No es posible que los Evangelios sean ni más ni menos de los que son. Pues, ya que hay cuatro regiones del mundo en que vivimos, y cuatro vientos principales…</p><cite>Ireneo, <em>Contra las herejías</em> 3.11.8. Traducido por nosotros de la versión inglesa de ANF 1 (1885), cotejada. <a class="qreg T" href="#reg-Q57" title="Cotejada con el texto de la edición">Q57 · cotejada</a></cite></blockquote>
+@ dca9a677
+<strong>El Fragmento Muratoriano.</strong> Una lista latina de libros del Nuevo Testamento. Tradicionalmente se fecha en la Roma de finales del siglo II, pero algunos estudiosos (A. C. Sundberg, G. M. Hahneman) defienden el Oriente del siglo IV.<sup class="fn"><a id="fnr-ii-9-1" href="#fn-ii-9-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 758e3336 q
+<strong>Comienzos del siglo IV.</strong> Eusebio clasificó los libros en "reconocidos", "discutidos" (Santiago, Judas, 2 Pedro, 2–3 Juan) y "espurios", con el Apocalipsis en una posición incierta (<em>HE</em> 3.25). Sobre 2 Pedro, informa de que no se consideraba canónica pero "ha parecido útil a muchos" (<em>HE</em> 3.3.1).
+@ 0c974146 q
+<strong>367.</strong> La Carta festal 39 de Atanasio es la primera lista conocida exactamente de los 27 libros hoy aceptados:
+<blockquote class="src" data-q="Q58"><p>Estas son fuentes de salvación, para que los sedientos se sacien con las palabras vivas que contienen. Solo en ellas se proclama la doctrina de la piedad. Que nadie añada nada a ellas ni les quite nada.</p><cite>Atanasio, <em>Carta festal</em> 39.6 (367). Traducido por nosotros de la versión inglesa de NPNF II/4 (1892), cotejada. <a class="qreg T" href="#reg-Q58" title="Cotejada con el texto de la edición">Q58 · cotejada</a></cite></blockquote>
+@ ada7379e
+<strong>Finales del siglo IV y comienzos del V.</strong> Concilios regionales de Occidente (Hipona 393; Cartago 397 y 419) y listas romanas confirmaron los 27 libros. En Oriente, el Apocalipsis siguió discutido durante siglos. La Peshitta siríaca tiene 22 libros: omite 2 Pedro, 2–3 Juan, Judas y el Apocalipsis. La Iglesia etíope tiene un canon más amplio. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 9e64738c
+El Concilio de Nicea (325) no trató del canon (<a href="#ref-myths">Ideas equivocadas</a>).
+@ 22738c89
+Los cánones del Antiguo Testamento
+@ 3f9e74d8
+Los primeros cristianos usaban la <button type="button" class="gl" data-term="septuagint">Septuaginta</button>, que incluía libros ausentes del canon hebreo rabínico posterior: Tobías, Judit, Sabiduría, Sirácida, Baruc, 1–2 Macabeos y adiciones a Ester y Daniel. Jerónimo prefería el canon hebreo y llamó a los demás "<button type="button" class="gl" data-term="apocrypha">apócrifos</button>". Agustín y los concilios africanos los aceptaron. La divergencia se formalizó en el siglo XVI. El Concilio de Trento (1546) definió la lista católica, incluidos los libros "<button type="button" class="gl" data-term="deuterocanonical">deuterocanónicos</button>". Las Iglesias protestantes adoptaron el canon hebreo, y Lutero colocó los demás libros en una sección aparte. Las Iglesias ortodoxas aceptan una lista más amplia, con algunas variaciones entre ellas. El canon etíope es el más amplio. El volumen XI trata a fondo el debate de la Reforma. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ c8bb5e0f
+<b>Códice Alejandrino</b> — El folio 41v del Códice Alejandrino contiene el final del Evangelio según Lucas, con el remate decorativo que aparece al final de cada libro.
+@ f4b78d62
+Manuscritos y variantes textuales
+@ 20616990
+El Nuevo Testamento se conserva en más de 5.000 manuscritos griegos, junto con traducciones antiguas (latina, siríaca, copta) y citas de los Padres de la Iglesia. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Los más antiguos son fragmentos de papiro:
+@ e25fa9f1
+El P52 (un fragmento de Juan) se fechaba tradicionalmente c. 125–150. Paleógrafos recientes admiten una fecha posterior del siglo II o incluso del III.<sup class="fn"><a id="fnr-ii-9-2" href="#fn-ii-9-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 2d50a533
+Papiros extensos como el P46 (cartas paulinas) y el P66 y el P75 (Juan, Lucas) suelen fecharse c. 200–250.
+@ 6046735a
+Los primeros Nuevos Testamentos completos son los códices Sinaítico y Vaticano, del siglo IV.
+@ daacf115
+La mayoría de las variantes textuales son menores. Unas pocas afectan a pasajes enteros:
+@ ee57ba95
+El "final largo" de Marcos (16:9–20) falta en el Sinaítico y el Vaticano.
+@ e13bb566
+El relato de la mujer sorprendida en adulterio (Juan 7:53–8:11) falta en los manuscritos más antiguos.
+@ 27ec9f38
+La "coma joánica" trinitaria (1 Juan 5:7–8) es una adición latina tardía.
+@ 45ee6a4a
+Las ediciones críticas modernas (Nestle-Aland, UBS) reconstruyen el texto más antiguo que se puede alcanzar. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 19cead14
+Escritos no canónicos
+@ 8954eaa9
+Circularon muchos otros evangelios, hechos y apocalipsis. Entre ellos están el <em>Protoevangelio de Santiago</em> (siglo II, fuente de los nombres de los padres de María), el <em>Evangelio de Pedro</em>, los <em>Hechos de Pablo y Tecla</em> y los textos hallados en Nag Hammadi en 1945, como el <em>Evangelio de Tomás</em> y el <em>Evangelio de la Verdad</em>. El <em>Evangelio de Judas</em> (Códice Tchacos) se publicó en 2006. Algunos textos apócrifos moldearon la piedad y el arte posteriores. Otros se asociaron con grupos que la corriente principal en formación rechazó (<a href="#iii-4">vol. III, cap. 4</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 58466462
+Qué libros cuentan, qué manuscritos son fiables y cómo se hacen las traducciones siguen determinando la Biblia que la gente lee de verdad.
+@ efa0357b
+Lo esencial
+@ 71262885
+<b>La escritura.</b> Los 27 libros del Nuevo Testamento se escribieron entre aproximadamente el año 50 (1 Tesalonicenses) y comienzos del siglo II. 2 Pedro suele fecharse c. 100–130 y es el que con más frecuencia se considera seudónimo.
+@ e8793a77
+<b>La formación del canon.</b> Ningún concilio por sí solo creó la Biblia. El reconocimiento de una lista fija de libros con autoridad fue un proceso de varios siglos.
+@ ef4614d5
+<b>Los cánones del Antiguo Testamento.</b> Los primeros cristianos usaban la Biblia griega, que incluía libros ausentes del canon hebreo rabínico posterior: Tobías, Judit, Sabiduría, Sirácida, Baruc, 1–2 Macabeos y adiciones a Ester y Daniel.
+@ 2e341f41
+La temporada 2 de un vistazo
