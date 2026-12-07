@@ -211,7 +211,15 @@ def build():
         out[k] = rows
     for k in keys:
         if k not in out: sys.exit('passages.py: the panel %s has no quotations' % k)
-    bx['trad'], bx['tq'] = trad, out
+    # the year and title of each quoted document, for the passage's reading through time (bible-extras.js, P4-02):
+    # the first year in the document's date ("1561, revised 1619" -> 1561)
+    ty = {}
+    for rows in out.values():
+        for _, doc, _, _ in rows:
+            y = re.search(r'\d{3,4}', docs[doc]['date'])
+            if not y: sys.exit('passages.py: no year in the date of %s' % doc)
+            ty[doc] = [int(y.group(0)), docs[doc]['title']]
+    bx['trad'], bx['tq'], bx['ty'] = trad, out, dict(sorted(ty.items()))
     return bx
 
 

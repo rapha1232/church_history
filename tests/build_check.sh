@@ -50,6 +50,15 @@ echo "ok   what the churches teach: every quotation verified against its source"
 python3 tools/passages.py --check
 echo "ok   how the churches read: every passage quotation verified against its source"
 
+python3 tools/rites.py --check
+python3 tools/vespers.py --check
+python3 tools/compline.py --check
+python3 tools/littlehours.py --check
+python3 tools/paths.py --check
+python3 tools/debates.py --check
+python3 tools/bsb_reverse.py --check
+echo "ok   one rite, many names: the page is up to date"
+
 python3 tools/l10n.py --check
 echo "ok   translations complete, links kept, built files current"
 

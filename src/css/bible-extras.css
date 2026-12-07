@@ -92,6 +92,15 @@ blockquote[lang="ar"]{font-size:1.15rem;line-height:1.9}
 .il-ws[dir="rtl"] .il-w{align-items:flex-end}
 .il-ws[dir="rtl"] .il-w i,.il-ws[dir="rtl"] .il-w span{direction:ltr}
 .il-en{font:16px/1.55 var(--font-body);color:var(--muted);margin:8px 0 0}
+/* English order (BSB reverse interlinear) */
+.il-ord{margin:8px 0 4px}
+.il-rev .il-w{align-items:flex-start}
+.il-rev .il-e{font:17px/1.35 var(--font-body);color:var(--ink)}
+.il-rev .il-w b{font-size:17px;color:var(--ink)}
+.il-rev .il-w b[lang="hbo"]{font-size:20px}
+.il-rev .il-w small{font:12px/1.3 var(--font-ui);color:var(--muted)}
+.il-rev span.il-w{cursor:default}
+.il-x{color:var(--muted)}
 /* Words is the third reading mode in the bar; on phones the bar has no room for it beside Listen, so it is the
    "Word by word" tool chip instead. The book chip shortens with an ellipsis so the bar never overflows. */
 @media (min-width:481px){.bib-tools .bib-words{display:none}}
@@ -100,3 +109,8 @@ blockquote[lang="ar"]{font-size:1.15rem;line-height:1.9}
 .bib-bar .bib-chip.bk .bk-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bib-bar .bib-chip.bk svg{flex:0 0 auto}
 @media (max-width:350px){.bib-seg button{padding:0 7px}.bib-bar{gap:4px}}
+/* the churches' statements in the passage's timeline (P4-02) */
+.fp-sec .fa-doc .tr-vq{margin:6px 0 0}
+.fp-sec .fa-doc .tr-vq p{margin:0;font:italic 15px/1.55 var(--font-body)}
+.fp-sec .fa-doc .fa-h small{color:var(--accent)}
+.fp-sec .fa-doc .fp-pt{font:14px/1.4 var(--font-ui);color:var(--muted)}

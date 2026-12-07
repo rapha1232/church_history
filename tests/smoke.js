@@ -206,6 +206,20 @@ async function finish(browser) {
     await p.close();
   }
 
+  { // study paths: five paths, answers revealed, "Session done" kept in hcc.paths
+    const p = await page(browser, 'paths', PHONE);
+    await p.goto(URL + '#ref-paths'); await p.waitForTimeout(1800);
+    const n = await p.evaluate(() => [document.querySelectorAll('#ref-paths .pth').length, document.querySelectorAll('#ref-paths .pth-q > li').length]);
+    if (n[0] !== 5 || n[1] < 90) fail('paths', 'paths and questions: ' + n.join(' '));
+    await p.click('#pth-fathers .pth-d summary'); await p.click('#pth-fathers .pth-q summary');
+    if (!(await p.isVisible('#pth-fathers .pth-q p'))) fail('paths', 'answer not shown');
+    await p.check('#pth-fathers input[data-pth]'); await p.waitForTimeout(200);
+    const s = await p.evaluate(() => [localStorage.getItem('hcc.paths'), document.querySelector('#pth-fathers .pth-prog').textContent]);
+    if (!/fathers~iii-1/.test(s[0]) || !/1 of 8 sessions done/.test(s[1])) fail('paths', 'progress: ' + s.join(' | '));
+    if (!failures.some(f => f.startsWith('paths'))) console.log('  ok   paths');
+    await p.close();
+  }
+
   // Unified notebook: an episode note and a Bible note in one list, filtered by tag, exported together (P1-11)
   {
     const p = await page(browser, 'notebook', PHONE);
@@ -323,6 +337,34 @@ async function finish(browser) {
     await p.click('#offMount [data-ofk="cp"]'); await p.fill('#ofDate', '2025-05-03'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
     const cp = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('.of-part h4')].map(h => h.textContent), ant: (m.querySelector('.of-ant') || {}).textContent, verses: m.querySelectorAll('.of-part .of-v').length }; });
     if (!cp.h4.some(t => /A Collect for Saturdays/.test(t)) || !/Guide us waking.*Alleluia, alleluia, alleluia\./.test(cp.ant || '') || cp.verses < 2) fail('office', 'Compline: ' + JSON.stringify(cp));
+    // Byzantine Vespers (P1-05): on a Wednesday, Wednesday's prokeimenon; the five psalms in the reader's Bible
+    await p.click('#offMount [data-ofk="bv"]'); await p.waitForSelector('#offMount .bv-lit', {timeout: 15000}).catch(() => {});
+    await p.fill('#ofDate', '2025-05-07'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(2500);
+    const bv = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, parts: m.querySelectorAll('.of-part').length, pk: [...m.querySelectorAll('.of-part > h4')].map(h => h.textContent).find(t => /Prokeimenon/.test(t)), text: m.textContent, ps: [...m.querySelectorAll('.of-text')].map(x => x.textContent.trim().length), w: document.documentElement.scrollWidth }; });
+    if (!/ref-office~bv/.test(bv.hash) || bv.parts < 12 || !/Wednesday evening/.test(bv.pk || '') || !/O gladsome radiance/.test(bv.text) || !/Save me, O God, for thy Name/.test(bv.text) || bv.ps.length !== 5 || bv.ps.some(n => n < 60) || bv.w > 391)
+      fail('office', 'Byzantine Vespers: ' + JSON.stringify(Object.assign(bv, {text: bv.text.length})));
+    // Roman Compline (P1-05): on 26 April 2025, Saturday after Easter, the alleluias of Paschal time and the Regina caeli
+    await p.click('#offMount [data-ofk="rc"]'); await p.waitForSelector('#offMount .rc-v', {timeout: 15000}).catch(() => {});
+    await p.fill('#ofDate', '2025-04-26'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rc = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, v: m.querySelectorAll('.rc-v').length, t: m.textContent, w: document.documentElement.scrollWidth }; });
+    if (!/ref-office~rc/.test(rc.hash) || rc.v < 36 || !/Regina caeli/.test(rc.t) || !/I commend my spirit\. Alleluia, Alleluia/.test(rc.t) || !/The slain and Risen Son/.test(rc.t) || /Have mercy upon me, O Lord, and hear my prayer/.test(rc.t) || rc.w > 391)
+      fail('office', 'Roman Compline: ' + JSON.stringify(Object.assign(rc, {t: rc.t.length})));
+    // Terce, Sext and None (P1-05): on Wednesday 5 March 2025, Ash Wednesday, Sext has the Lenten antiphon and Chapter
+    await p.click('#offMount [data-ofk="rh"]'); await p.waitForSelector('#offMount [data-lhh]', {timeout: 15000}).catch(() => {});
+    await p.fill('#ofDate', '2025-03-05'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="s"]'); await p.waitForTimeout(300);
+    const rh = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { hash: location.hash, v: m.querySelectorAll('.rc-v').length, t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, w: document.documentElement.scrollWidth }; });
+    if (!/ref-office~rh/.test(rh.hash) || rh.on !== 'Sext' || rh.v !== 48 || !/Let us approve ourselves in much patience, in much fasting/.test(rh.t) || !/Isa\. lv\. 7/.test(rh.t) || !/O God, Who canst not change nor fail/.test(rh.t) || /Hold Thou me up, O Lord, and I shall be safe\./.test(rh.t.replace('Hold Thou me up and I shall be safe', '')) || rh.w > 391)
+      fail('office', 'Sext in Lent: ' + JSON.stringify(Object.assign(rh, {t: rh.t.length})));
+    await p.fill('#ofDate', '2025-01-19'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rs = await p.evaluate(() => document.querySelector('#offMount').textContent);
+    if (!/Gal\. vi\. 2/.test(rs) || !/For ever, O Lord, Thy word is settled\./.test(rs) || !/Alleluia, Alleluia, Alleluia\./.test(rs)) fail('office', 'Sext on a Sunday through the year: no Sunday Chapter, responsory or antiphon');
+    // Prime on Friday 7 March 2025, in Lent: Psalm 21 in place of Psalm 117, the Lenten antiphon, the weekday Chapter
+    await p.fill('#ofDate', '2025-03-07'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="p"]'); await p.waitForTimeout(300);
+    const pr = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent }; });
+    if (!pr.h4.some(x => /^Psalm 21\b/.test(x)) || pr.h4.some(x => /^Psalm 117\b/.test(x)) || pr.h4.some(x => /Athanasius/.test(x)) || !/As I live, saith the Lord/.test(pr.t) || !/Love peace and truth/.test(pr.t) || !/Holy God, Holy Mighty, Holy Immortal/.test(pr.t) || !/into the patience of Christ/.test(pr.t) || /Seek ye the Lord, while He may be found/.test(pr.t))
+      fail('office', 'Prime on a Friday in Lent: ' + pr.h4.join(' | '));
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }
@@ -421,6 +463,31 @@ async function finish(browser) {
     await q.close();
   }
 
+  // English order (P2-01, reverse interlinear): with the BSB, Words mode can follow the English, each phrase over the
+  // Hebrew or Greek word it translates; a phrase opens that word's lexicon entry; the choice is kept
+  {
+    const p = await page(browser, 'english-order', DESK);
+    await p.goto(URL + '#bible~bsb~GEN~1'); await p.waitForTimeout(1500);
+    await p.click('#bibBar [data-study="2"]'); await p.waitForSelector('.il-ord', {timeout: 15000}).catch(() => {});
+    await p.click('[data-ilo="e"]'); await p.waitForSelector('.il-rev', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => { const u = [...document.querySelectorAll('.il-v[data-v="1"] .il-r')];
+      return [document.querySelectorAll('.il-rev .il-v').length, u.map(x => x.querySelector('.il-e').textContent).join(' '), ((u[0] || document).querySelector('b') || {}).textContent, u.length]; });
+    if (r[0] !== 31 || r[1] !== 'In the beginning God – created the heavens and the earth.' || (r[2] || '').normalize('NFC') !== 'בְּרֵאשִׁ֖ית'.normalize('NFC'))
+      fail('english-order', 'Genesis 1: ' + JSON.stringify(r));
+    await p.click('.il-v[data-v="1"] .il-r >> nth=1'); await p.waitForTimeout(2000);
+    const l = await p.evaluate(() => [document.querySelector('#vsH').textContent.replace(/\s+/g, ' ').trim(), (document.querySelector('.vw.on') || {dataset: {}}).dataset.s, /H0?430/.test(document.querySelector('#vsLex').textContent)]);
+    if (l[0] !== 'Genesis 1:1' || !/^H0*430/.test(l[1] || '') || !l[2]) fail('english-order', 'the phrase “God” opens: ' + JSON.stringify(l));
+    await p.close();
+    const q = await page(browser, 'english-order', PHONE);
+    await q.goto(URL + '#bible~bsb~JOH~1'); await q.waitForTimeout(1500);
+    await q.evaluate(() => { const b = JSON.parse(localStorage.getItem('hcc.bible') || '{}'); b.il = true; b.ilo = 'e'; b.study = false; localStorage.setItem('hcc.bible', JSON.stringify(b)); });
+    await q.reload(); await q.waitForSelector('.il-rev', {timeout: 15000}).catch(() => {});
+    const n = await q.evaluate(() => [((document.querySelector('.il-v[data-v="1"] .il-r b') || {}).textContent || '').normalize('NFC'), document.documentElement.scrollWidth <= innerWidth, (document.querySelector('[data-ilo="e"]') || {}).ariaPressed]);
+    if (n[0] !== 'Ἐν'.normalize('NFC') || !n[1] || n[2] !== 'true') fail('english-order', 'John 1 on a phone: ' + JSON.stringify(n));
+    if (!failures.some(f => f.startsWith('english-order'))) console.log('  ok   english-order');
+    await q.close();
+  }
+
   // Textual variants (P3-08): in Study mode a dagger marks verses where the printed Greek texts differ; the verse
   // sheet's Original tab says how
   {
@@ -455,6 +522,49 @@ async function finish(browser) {
     const o = await p.evaluate(() => { const rd = document.querySelector('#reader'); if (!rd || rd.hidden) return 'reader not open'; const e = document.elementFromPoint(innerWidth / 2, innerHeight / 2); return rd.contains(e) ? '' : 'reader under ' + (e && e.className); });
     if (o) fail('passages', o);
     if (!failures.some(f => f.startsWith('passages'))) console.log('  ok   passages');
+    await p.close();
+  }
+
+  // A passage through time (P4-02): the Fathers on Matthew 16:18, then the churches' statements, dated and in order
+  {
+    const p = await page(browser, 'through-time', DESK);
+    await p.goto(URL + '#bible~kjv~MAT~16~18'); await p.waitForTimeout(1500);
+    await p.evaluate(() => { HCCBibleX.st.fq = 'Matthew 16:18'; HCCBibleX.st.fa = ''; HCCBibleX.tool('fathers'); });
+    await p.waitForSelector('#bibView .fa-doc', {timeout: 15000}).catch(() => {});
+    const r = await p.evaluate(() => {
+      const secs = [...document.querySelectorAll('#bibView .fp-sec')].map(s => s.querySelector('.shelf-h').textContent);
+      const docs = [...document.querySelectorAll('#bibView .fa-doc')];
+      const ys = [...document.querySelectorAll('#bibView .fp-sec .fa')].map(a => a.classList.contains('fa-doc') ? +a.querySelector('.fa-d').textContent : 0);
+      return {secs, n: docs.length, t: docs.map(d => d.textContent).join(' | '), fathers: document.querySelectorAll('#bibView .fp-sec .fa:not(.fa-doc)').length,
+        ordered: ys.filter(Boolean).every((y, i, a) => !i || a[i - 1] <= y), sum: (document.querySelector('#bibView .bs-sum') || {}).textContent || ''};
+    });
+    if (r.n < 4 || r.fathers < 3 || !r.ordered || !/Pastor aeternus/.test(r.t) || !/1870/.test(r.t) || !r.secs.includes('19th century') || !/statements of the churches/.test(r.sum))
+      fail('through-time', JSON.stringify(r).slice(0, 400));
+    await p.click('#bibView .fa-doc .tr-src >> nth=0'); await p.waitForTimeout(700);
+    if (await p.evaluate(() => { const rd = document.querySelector('#reader'); return !rd || rd.hidden; })) fail('through-time', 'the document did not open');
+    if (!failures.some(f => f.startsWith('through-time'))) console.log('  ok   through-time');
+    await p.close();
+  }
+
+  // The same moment in eight liturgies (P3-04): five moments, eight liturgies each, quoted; on a phone nothing overflows
+  for (const [nm, vp] of [['liturgies', PHONE], ['liturgies-desktop', DESK]]) {
+    const p = await page(browser, nm, vp);
+    await p.goto(URL + '#ref-rites'); await p.waitForTimeout(1200);
+    await p.click('#ref-rites .tr-nav a[href="#rt-moments"]'); await p.waitForTimeout(500);
+    const r = await p.evaluate(() => {
+      const s = document.getElementById('rt-moments'); if (!s) return 'no section';
+      const m = s.querySelectorAll('.lm-m'); if (m.length !== 5) return m.length + ' moments';
+      for (const x of m) if (x.querySelectorAll('.lm-c').length !== 8) return 'a moment without eight liturgies';
+      if (s.querySelectorAll('.lm-q').length < 28) return s.querySelectorAll('.lm-q').length + ' quotations';
+      if (!/Lift up your hearts/.test(m[0].textContent) || !/They are towards Thee/.test(m[0].textContent)) return 'dialogue text';
+      if (!/no words of institution/.test(m[2].querySelector('[data-rite="addai"]').textContent)) return 'Addai and Mari note';
+      if (document.documentElement.scrollWidth > innerWidth + 1) return 'page overflows: ' + document.documentElement.scrollWidth;
+      const h = document.querySelector('.rt-head'); const b = s.getBoundingClientRect();
+      if (h && getComputedStyle(h).display !== 'none') { const hb = h.getBoundingClientRect(); if (hb.bottom > b.top + 4 && hb.top < innerHeight && b.top < innerHeight && hb.bottom > 0 && b.top < hb.bottom - 4) return 'the four-rite header covers the section'; }
+      return '';
+    });
+    if (r) fail(nm, r);
+    if (!failures.some(f => f.startsWith(nm))) console.log('  ok   ' + nm);
     await p.close();
   }
 
@@ -625,6 +735,14 @@ async function finish(browser) {
     await p.goto(URL + '#ref-threads~pl-alexandria'); await p.waitForTimeout(800);
     const a = await p.evaluate(() => document.querySelectorAll('.th-tl > li').length);
     if (a < 30) fail('threads', 'Alexandria: ' + a + ' episodes');
+    // the connections graph (F-61): Athanasius's strongest links, each a link to its thread, inside the phone's width
+    await p.goto(URL + '#ref-threads~p-athanasius'); await p.waitForTimeout(800);
+    const g = await p.evaluate(() => { const svg = document.querySelector('.th-g svg'); const b = svg && svg.getBoundingClientRect();
+      return { nodes: document.querySelectorAll('.th-g a.tg-n').length, list: [...document.querySelectorAll('.th-cl a')].map(a => a.textContent), w: b ? Math.round(b.right) : 0, page: document.documentElement.scrollWidth,
+        texts: [...document.querySelectorAll('.th-g text')].map(t => { const r = t.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1; }).every(Boolean) }; });
+    if (g.nodes < 8 || g.list[0] !== 'Alexandria' || !g.list.includes('Arius') || !g.texts || g.page > 391) fail('threads', 'connections: ' + JSON.stringify(g));
+    await p.click('.th-cl a >> text=Arius'); await p.waitForTimeout(800);
+    if (await p.evaluate(() => location.hash) !== '#ref-threads~p-arius') fail('threads', 'a connection does not open its thread');
     if (!failures.some(f => f.startsWith('threads'))) console.log('  ok   threads');
     await p.close();
   }

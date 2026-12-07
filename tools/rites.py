@@ -1,5 +1,8 @@
-"""Builds src/pages/reference/ref-rites.html (One rite, many names) from the table G below.   python3 tools/rites.py"""
-import html
+"""Builds src/pages/reference/ref-rites.html (One rite, many names) from the table G below, followed by the same moment
+in eight liturgies (tools/liturgies.py).   python3 tools/rites.py   (--check: fail if the page is out of date)"""
+import html, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from liturgies import section as moments
 e=lambda s: html.escape(s, quote=False)
 R=['Roman','Byzantine','Maronite','Anglican']
 G=[
@@ -54,13 +57,16 @@ for g,items in G:
         rows.append('<div class="rt-row"><h4 class="rt-c">%s</h4>%s</div>'%(e(it[0]),''.join('<p class="rt-v" data-rite="%s"><span class="rt-r">%s</span> %s</p>'%(R[i].lower(),R[i],e(v)) for i,v in enumerate(it[1:]))))
     rows.append('</section>')
 head='<div class="rt-head" aria-hidden="true"><span></span>%s</div>'%''.join('<span>%s</span>'%r for r in R)
-nav='<nav class="tr-nav" aria-label="Sections">%s</nav>'%''.join('<a href="#rt-%d">%s</a>'%(i,e(g)) for i,(g,_) in enumerate(G))
+nav='<nav class="tr-nav" aria-label="Sections">%s<a href="#rt-moments">Eight liturgies</a></nav>'%''.join('<a href="#rt-%d">%s</a>'%(i,e(g)) for i,(g,_) in enumerate(G))
 out=('<article id="ref-rites" data-title="One rite, many names" data-vol="ref" data-kind="ref" data-topics="liturgy,east-west,maronite" class="wide">'
  '<p class="eyebrow">Reference · Worship</p><h2>One rite, many names</h2>'
  '<p class="lede">The same parts of worship and church life as four traditions name them: the Roman Catholic, the Byzantine (Orthodox and Byzantine Catholic), the Maronite and the Anglican. The names differ more than the things; where the things differ too, the entry says how.</p>'
- + nav + head + ''.join(rows).replace('<section class="rt-g">','<section class="rt-g" id="rt-X">',) +
+ + nav + '<div class="rt-t">' + head + ''.join(rows).replace('<section class="rt-g">','<section class="rt-g" id="rt-X">',) + '</div>' + moments() +
  '<p class="tr-foot">Practice varies within each tradition, between countries and over time; the entries give the common usage of the main books. See also <a href="#ref-buildings">Church buildings and the liturgy</a>, <a href="#ref-calendar">Saints and feasts</a> and the <a href="#ref-glossary">Glossary</a>.</p></article>\n')
 i=0
 while 'id="rt-X"' in out:
     out=out.replace('id="rt-X"','id="rt-%d"'%i,1); i+=1
-open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..','src','pages','reference','ref-rites.html'),'w').write(out)
+P=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','src','pages','reference','ref-rites.html')
+if '--check' in sys.argv:
+    if open(P).read()!=out: sys.exit('FAIL: ref-rites.html is out of date. Run python3 tools/rites.py and commit it.')
+else: open(P,'w').write(out)

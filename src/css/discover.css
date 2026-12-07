@@ -101,6 +101,20 @@ article.wide>.dv-further{max-width:none}
   .rt-r{display:none}
   .rt-v{display:block;margin:0;font-size:14.5px}
 }
+/* the same moment in eight liturgies (tools/liturgies.py) */
+.lm-intro,.lm-what{max-width:66ch;margin:0 0 10px;font:15px/1.55 var(--font-body);color:var(--muted)}
+.lm-m{padding:14px 0 6px;border-top:1px solid var(--rule)}
+.lm-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.lm-c{padding:12px 14px;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--paper)}
+.lm-r{margin:0 0 6px;font:600 12px/1.35 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lm-r span{display:block;margin-top:2px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.lm-q{margin:0;padding:0;border:0}
+.lm-q p,.lm-note{margin:0 0 6px;font:15px/1.5 var(--font-body)}
+.lm-note{font-style:italic;color:var(--muted)}
+.lm-sp{font:600 12px var(--font-ui);color:var(--muted)}
+.lm-src{max-width:66ch;margin:14px 0 0;font:13px/1.5 var(--font-ui);color:var(--muted)}
+@media (min-width:700px){ .lm-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (min-width:1100px){ .lm-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
 /* Back up and sync (js/sync.js) */
 .sync-h{margin:16px 0 6px;font:600 14px/1.4 var(--font-ui);color:var(--ink)}
 .sync-small{font-size:13px!important;color:var(--muted)}
@@ -192,3 +206,18 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .pr-voc b{font:20px/1.2 var(--font-body)}
 .pr-voc i{color:var(--muted)}
 .pr-voc small{display:block;color:var(--muted)}
+/* Threads: connections graph (threads.js, F-61) */
+.th-cx{margin:14px 0 18px}
+.th-cx summary{cursor:pointer;font:600 14px/1.4 var(--font-ui);color:var(--ink);min-height:32px}
+.th-g{margin:8px 0 6px}
+.th-g svg{display:block;width:100%;height:auto;max-width:540px}
+.th-g figcaption{max-width:66ch;font:13px/1.5 var(--font-ui);color:var(--muted)}
+.tg-e{stroke:var(--rule-strong);stroke-linecap:round}
+.tg-n circle,.tg-c circle{stroke-width:2}
+.tg-p circle{fill:var(--accent);stroke:var(--accent)}
+.tg-pl circle{fill:var(--paper);stroke:var(--lapis)}
+.tg-c circle{fill:var(--ink);stroke:var(--ink)}
+.th-g text{font:600 19px var(--font-ui);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.tg-n:hover text,.tg-n:focus text{fill:var(--accent);text-decoration:underline}
+.th-cl{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0;padding:0;list-style:none;font:14px/1.5 var(--font-ui)}
+.th-cl span{color:var(--muted);font-size:12.5px}

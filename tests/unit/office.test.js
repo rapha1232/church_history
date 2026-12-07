@@ -93,3 +93,45 @@ test('Compline has its psalms, readings and collects', () => {
   assert.strictEqual(P.readings.length, 4); assert.strictEqual(P.collects.length, 4); assert.strictEqual(P.prayers.length, 2);
   assert.match(P.antiphon, /^Guide us waking/);
 });
+
+test('Roman Compline follows the seasons of Bute\'s rubrics', () => {
+  const Z = d => O.rcSeason(D(d));
+  // 2025: Septuagesima 16 Feb, Easter 20 April, the Saturday after Pentecost 14 June, Advent Sunday 30 November
+  assert.strictEqual(Z('2025-01-10').bvm, 'almax'); assert.strictEqual(Z('2025-02-01').bvm, 'almax'); assert.strictEqual(Z('2025-02-02').bvm, 'ave');
+  assert.strictEqual(Z('2025-04-16').bvm, 'ave'); assert.strictEqual(Z('2025-04-17').bvm, ''); assert.strictEqual(Z('2025-04-19').bvm, 'regina');
+  assert.strictEqual(Z('2025-06-13').bvm, 'regina'); assert.strictEqual(Z('2025-06-14').bvm, 'salve'); assert.strictEqual(Z('2025-11-28').bvm, 'salve');
+  assert.strictEqual(Z('2025-11-29').bvm, 'alma'); assert.strictEqual(Z('2025-12-24').bvm, 'almax');
+  assert.ok(!Z('2025-02-14').septua); assert.ok(Z('2025-02-15').septua); assert.ok(Z('2025-04-18').septua); assert.ok(!Z('2025-04-19').septua);
+  assert.ok(Z('2025-04-19').paschal && !Z('2025-04-19').eastertide); assert.ok(Z('2025-04-26').eastertide); assert.ok(Z('2025-06-13').paschal); assert.ok(!Z('2025-06-14').paschal);
+  assert.ok(Z('2025-04-17').holy && Z('2025-04-25').holy && !Z('2025-04-26').holy);
+});
+
+test('Terce, Sext and None take the antiphon and Chapter Bute\'s Psalter gives for the day', () => {
+  const Z = d => O.lhSeason(D(d)), k = d => { const z = Z(d); return z.ant + '/' + z.cap + (z.resp ? '/resp' : '') + (z.holy ? '/holy' : ''); };
+  // 2025: second Sunday after the Epiphany 19 Jan, Septuagesima 16 Feb, Ash Wednesday 5 March, Passion Sunday 6 April,
+  // Easter 20 April, Low Sunday 27 April, the third Sunday after Pentecost 29 June, Advent Sunday 30 November
+  assert.strictEqual(k('2025-01-12'), '/'); assert.strictEqual(k('2025-01-19'), 'sun/sun'); assert.strictEqual(k('2025-01-20'), 'week/week');
+  assert.strictEqual(k('2025-02-16'), '//resp'); assert.strictEqual(k('2025-03-02'), '//resp'); assert.strictEqual(k('2025-03-09'), '/');
+  assert.strictEqual(k('2025-03-04'), 'week/week'); assert.strictEqual(k('2025-03-05'), 'lent/lent'); assert.strictEqual(k('2025-04-05'), 'lent/lent');
+  assert.strictEqual(k('2025-04-07'), 'passion/passion'); assert.strictEqual(k('2025-04-16'), 'passion/passion');
+  assert.strictEqual(k('2025-04-17'), '//holy'); assert.strictEqual(k('2025-04-26'), '//holy');
+  assert.strictEqual(k('2025-04-27'), 'pasch/'); assert.strictEqual(k('2025-04-28'), 'pasch/pasch'); assert.strictEqual(k('2025-06-14'), 'pasch/pasch');
+  assert.strictEqual(k('2025-06-16'), 'week/week'); assert.strictEqual(k('2025-06-22'), '/'); assert.strictEqual(k('2025-06-29'), 'sun/sun');
+  assert.strictEqual(k('2025-11-30'), '/'); assert.strictEqual(k('2025-12-01'), 'advent/advent'); assert.strictEqual(k('2025-12-26'), 'week/week');
+  assert.ok(Z('2025-04-28').paschal && !Z('2025-06-15').paschal && Z('2025-02-16').septua && !Z('2025-02-15').septua);
+});
+
+test('Prime takes the psalms, antiphon, responsory and Short Lesson of the day', () => {
+  const P = d => O.lhPrime(D(d)), keys = d => Object.keys(P(d)).filter(k => P(d)[k] === true && !/^(notsepta|notpaschal)$/.test(k)).sort().join(' ');
+  assert.strictEqual(keys('2025-01-19'), 'ant_sun creed l1 ps117 rp_base sun');
+  assert.strictEqual(keys('2025-01-20'), 'ant_week l1 mon rp_base week');
+  assert.strictEqual(keys('2025-01-25'), 'ant_week l1 rp_base week');
+  assert.strictEqual(keys('2025-02-16'), 'ant_proper creed l1 ps92 rp_base septua sun');
+  assert.strictEqual(keys('2025-03-07'), 'ant_lent fri l1 rp_base septua week');
+  assert.strictEqual(keys('2025-04-11'), 'ant_passion fri l4 rp_base septua week');
+  assert.strictEqual(keys('2025-04-28'), 'ant_pasch l5 paschal rp_pasch sun');
+  assert.strictEqual(keys('2025-06-01'), 'ant_pasch creed lnone paschal rp_asc sun');
+  assert.strictEqual(keys('2025-06-08'), 'ant_pasch lnone paschal rp_pent sun');
+  assert.strictEqual(keys('2025-06-15'), 'ant_proper creed lnone ps117 rp_base sun');
+  assert.strictEqual(keys('2025-12-03'), 'ant_advent l2 rp_base wed week');
+});

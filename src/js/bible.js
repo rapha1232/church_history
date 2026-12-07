@@ -359,8 +359,16 @@ function pickClick(e){
 view.addEventListener("click", function(e){
   var w = e.target.closest(".il-w"); if(!w) return;
   var v = +w.dataset.ilv, i = w.dataset.ilw, en = view.querySelector('.il-v[data-v="'+v+'"] .il-en');
+  if(!v) return;
+  if(w.dataset.ils != null) en = null;
   tab = "orig"; openAt(st.ed, st.b, st.c, v, en ? en.textContent : "");
-  var tries = 0; (function sel(){ var b = sheet.querySelector('.vw[data-w="'+i+'"]'); if(b){ b.click(); return; } if(++tries < 40) setTimeout(sel, 100); })();
+  /* in English order the word is found by its Strong's number (the verse sheet's words come from another word list) */
+  function norm(x){ var m = /^([GH])0*(\d+)/.exec(x || ""); return m ? m[1] + m[2] : ""; }
+  var want = norm(w.dataset.ils);
+  var tries = 0; (function sel(){
+    var b = i != null ? sheet.querySelector('.vw[data-w="'+i+'"]') : null;
+    if(want) Array.prototype.some.call(sheet.querySelectorAll(".vw[data-s]"), function(x){ if(norm(x.dataset.s) === want){ b = x; return true; } return false; });
+    if(b){ b.click(); return; } if(++tries < 40) setTimeout(sel, 100); })();
 });
 view.addEventListener("click", function(e){
   var t;
@@ -909,13 +917,14 @@ new MutationObserver(function(){ varMark(); }).observe(view, {childList:true});
    plain text with a note. */
 function interlinear(list, cb, plain){
   var ob = origBook(st.b);
+  if(ob && HASORIG[ob] && st.ed === "bsb" && st.ilo === "e") return reverseIl(list, cb, plain, ob);
   if(!ob || !HASORIG[ob]) return plain('<p class="bib-note">There is no word-by-word Hebrew or Greek for '+esc(bname(st.ed, st.b))+' in this data, so the text is shown as usual.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, 0)+'</div>');
   var ch = engCh(st.ed, st.b, st.c), nt = !!NTB[ob];
   script("bible/orig/"+grpOf(ob)+".js", function(){ return !!ORIG[ob]; }, function(ok){
     var vv = ok ? pick(ORIG[ob], ch) : null;
     if(!vv) return plain('<p class="bib-note">The word-by-word text could not be loaded.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, 0)+'</div>');
     var en = {}; list.forEach(function(v){ en[v[0]] = v; });
-    cb((ch !== st.c ? '<p class="bib-note">Psalm '+st.c+' here is Psalm '+ch+' in the Hebrew numbering; the verses follow the Hebrew.</p>' : "") +
+    cb(ilOrder(nt) + (ch !== st.c ? '<p class="bib-note">Psalm '+st.c+' here is Psalm '+ch+' in the Hebrew numbering; the verses follow the Hebrew.</p>' : "") +
       '<div class="bib-il'+(nt ? "" : " rtl")+'">' + vv.map(function(x){
         var v = x[0], e = en[v];
         return '<div class="il-v" data-v="'+v+'"><p class="il-n">'+v+'</p><div class="il-ws"'+(nt ? ' lang="grc"' : ' lang="hbo" dir="rtl"')+'>' + x[1].map(function(w, i){
@@ -924,6 +933,37 @@ function interlinear(list, cb, plain){
       }).join("") + '</div><p class="vs-cite">Word data: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0. '+(nt ? "Greek New Testament (NA28 text)" : "Hebrew Bible (Leningrad Codex)")+'. Tap a word for the lexicon.</p>');
   });
 }
+/* The Berean Standard Bible in its own word order (the "reverse interlinear", roadmap P2-01): each English phrase of
+   the BSB with the Hebrew or Greek word it translates beneath, from the BSB translation tables (public domain; built by
+   tools/bsb_reverse.py, which checks that the English of every verse is the BSB text). Offered only with the BSB, whose
+   tables these are; a tap on a phrase opens the lexicon entry of its word. */
+var BSBR = {};
+window.__BSBR = function(b, d){ BSBR[b] = d; };
+function ilOrder(nt){
+  if(st.ed !== "bsb") return "";
+  var e = st.ilo === "e";
+  return '<div class="bib-seg il-ord" role="group" aria-label="Word order"><button type="button" data-ilo="o" aria-pressed="'+!e+'">'+(nt ? "Greek" : "Hebrew")+' order</button><button type="button" data-ilo="e" aria-pressed="'+e+'">English order</button></div>';
+}
+function reverseIl(list, cb, plain, ob){
+  var nt = !!NTB[ob];
+  script("bible/bsbr/"+grpOf(ob)+".js", function(){ return !!BSBR[ob]; }, function(ok){
+    var vv = ok ? pick(BSBR[ob], st.c) : null;
+    if(!vv) return plain('<p class="bib-note">The English-order text could not be loaded.</p><div class="bib-text"'+ltag(st.ed)+'>'+verses(list, st.b, 0)+'</div>');
+    var lang = nt ? ' lang="grc"' : ' lang="hbo" dir="rtl"';
+    cb(ilOrder(nt) + '<div class="bib-il il-rev">' + vv.map(function(x){
+      var v = x[0];
+      return '<div class="il-v" data-v="'+v+'"><p class="il-n">'+v+'</p><div class="il-ws">' + x[1].map(function(u){
+        var en = u[0] ? esc(u[0]) : '<span class="il-x" title="No English word of its own">–</span>';
+        if(!u[1]) return '<span class="il-w il-r"><span class="il-e">'+en+'</span></span>';
+        return '<button type="button" class="il-w il-r" data-ilv="'+v+'" data-ils="'+esc(u[3]||"")+'"><span class="il-e">'+en+'</span><b'+lang+'>'+esc(u[1])+'</b><i>'+esc(u[2])+'</i>'+(u[3] ? '<small>'+esc(u.slice(3).join(" "))+'</small>' : "")+'</button>';
+      }).join("") + '</div></div>';
+    }).join("") + '</div><p class="vs-cite">Berean Standard Bible translation tables (BereanBible.com, public domain): the BSB in its own order, with the '+(nt ? "Greek" : "Hebrew")+' word each phrase translates and its Strong’s number. A dash marks a word with no English word of its own. Tap a phrase for the lexicon.</p>');
+  });
+}
+view.addEventListener("click", function(e){
+  var t = e.target.closest("[data-ilo]"); if(!t) return;
+  var at = topVerse(); st.ilo = t.dataset.ilo; save(); haptic("tick"); render({keep: true, anchor: at});
+});
 /* Read (0), Study (1) or Words (2). Words (interlinear, roadmap P2-01) redraws the chapter at the same verse; on phones
    it is offered as a tool chip, since the bar has no room for a third button beside Listen */
 function setMode(n){
