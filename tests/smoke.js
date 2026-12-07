@@ -375,6 +375,16 @@ async function finish(browser) {
     await p.fill('#ofDate', '2025-03-06'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
     const rl = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { t: m.textContent, open: !!m.querySelector('details.of-opt[open]') }; });
     if (/Ambitious of heaven/.test(rl.t) || /2 Cor\. i\. 3/.test(rl.t) || !rl.open || !/the Chapter is proper/.test(rl.t)) fail('office', 'Roman Vespers in Lent: the Psalter Chapter or hymn shown, or the Preces closed');
+    // Roman Lauds (P1-05) on Tuesday 21 January 2025: Psalms 50, 42, 62 and 66, Hezekiah's Song and 148-150 from the Bible, the
+    // Psalter's antiphons, Chapter and hymn, the Benedictus, and Alma Redemptoris with its Christmas prayer
+    await p.fill('#ofDate', '2025-01-21'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="l"]'); await p.waitForSelector('#offMount [data-ofref]', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(1500);
+    const rla = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, filled: [...m.querySelectorAll('.of-text')].filter(x => !x.querySelector('.bib-load')).length, w: document.documentElement.scrollWidth }; });
+    if (rla.on !== 'Lauds' || !rla.h4.some(x => /^Psalm 42 Psalm 43/.test(x)) || !rla.h4.some(x => /^The Song of Hezekiah, King of Judah Isaiah 38:10-20/.test(x)) || !rla.h4.some(x => /^Psalms 148, 149 and 150$/.test(x)) || rla.filled < 7 || !/Day's herald bird/.test(rla.t) || !/The night is far spent/.test(rla.t) || !/The health of countenance, and my God/.test(rla.t) || !/Maiden, Mother of Him Who redeemed us/.test(rla.t) || !/After thy delivery/.test(rla.t) || rla.w > 391)
+      fail('office', 'Roman Lauds on a Tuesday: ' + JSON.stringify(Object.assign(rla, {t: rla.t.length})));
+    await p.fill('#ofDate', '2025-07-06'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rls = await p.evaluate(() => document.querySelector('#offMount').textContent);
+    if (!/O all ye works of the Lord, bless ye the Lord/.test(rls) || !/Paler have grown the shades of night/.test(rls) || !/Blessing, and glory, and wisdom/.test(rls) || !/Hail, O Queen, Mother of mercy/.test(rls) || /Framer of the earth/.test(rls)) fail('office', 'Roman Lauds on a summer Sunday');
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }

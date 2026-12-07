@@ -156,3 +156,24 @@ test('Roman Vespers take the Chapter, hymn and Magnificat antiphon of the Psalte
   assert.strictEqual(on('2025-11-29'), '');                         // first Vespers of Advent: proper
   assert.strictEqual(on('2025-12-03'), 'preces');                   // Advent
 });
+
+test('Roman Lauds follow the Psalter\'s seasons for Sundays and weekdays', () => {
+  const K = ['sunPs', 'ant', 'cap', 'hymn', 'summer', 'v', 'ben', 'lent', 'paschal', 'preces', 'cross', 'crossp', 'holy'];
+  const on = d => { const z = O.rlSeason(D(d)); return K.filter(k => z[k]).join(' ') + '/' + z.bvm; };
+  // 2025: Easter 20 April, Septuagesima 16 February, Ash Wednesday 5 March, Corpus Christi 19 June, first Sunday of October
+  // 5 October, Advent Sunday 30 November
+  assert.strictEqual(on('2025-01-12'), 'sunPs/alma');                       // in the Octave of the Epiphany: proper
+  assert.strictEqual(on('2025-01-19'), 'sunPs ant cap hymn v/alma');
+  assert.strictEqual(on('2025-01-20'), 'ant cap hymn v ben cross/alma');
+  assert.strictEqual(on('2025-02-16'), 'sunPs hymn lent/ave');              // Septuagesima: the Psalter's hymn only
+  assert.strictEqual(on('2025-03-06'), 'ant cap hymn v preces cross/ave');  // after Ash Wednesday: proper Benedictus antiphon
+  assert.strictEqual(on('2025-03-10'), 'ant preces cross/ave');             // Lent
+  assert.strictEqual(on('2025-04-19'), 'ant cross holy/');                  // Holy Saturday: no anthem
+  assert.strictEqual(on('2025-04-27'), 'sunPs paschal/regina');
+  assert.strictEqual(on('2025-04-28'), 'sunPs paschal crossp/regina');      // Paschal weekdays take the Sunday psalms
+  assert.strictEqual(on('2025-06-22'), 'sunPs/salve');                      // the octave of Corpus Christi
+  assert.strictEqual(on('2025-06-29'), 'sunPs ant cap hymn summer v/salve');
+  assert.strictEqual(on('2025-10-05'), 'sunPs ant cap hymn v/salve');       // the first Sunday of October: the first hymn again
+  assert.strictEqual(on('2025-12-03'), 'ant preces/alma');                  // Advent
+  assert.ok(O.rlSeason(D('2025-12-28')).almax && !O.rlSeason(D('2025-12-03')).almax);
+});
