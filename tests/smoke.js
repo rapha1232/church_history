@@ -365,6 +365,26 @@ async function finish(browser) {
     const pr = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent }; });
     if (!pr.h4.some(x => /^Psalm 21\b/.test(x)) || pr.h4.some(x => /^Psalm 117\b/.test(x)) || pr.h4.some(x => /Athanasius/.test(x)) || !/As I live, saith the Lord/.test(pr.t) || !/Love peace and truth/.test(pr.t) || !/Holy God, Holy Mighty, Holy Immortal/.test(pr.t) || !/into the patience of Christ/.test(pr.t) || /Seek ye the Lord, while He may be found/.test(pr.t))
       fail('office', 'Prime on a Friday in Lent: ' + pr.h4.join(' | '));
+    // Roman Vespers (P1-05) on Monday 20 January 2025, a weekday through the year: Psalms 114-120 from the Bible, the Psalter's
+    // Chapter, Monday's hymn and Magnificat antiphon; in Lent (Thursday 6 March) the Chapter and hymn are proper and the Preces open
+    await p.fill('#ofDate', '2025-01-20'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="v"]'); await p.waitForSelector('#offMount [data-ofref]', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(1500);
+    const rv = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, filled: [...m.querySelectorAll('.of-text')].filter(x => !x.querySelector('.bib-load')).length, w: document.documentElement.scrollWidth }; });
+    if (rv.on !== 'Vespers' || !rv.h4.some(x => /^Psalm 114 Psalm 116:1-9/.test(x)) || !rv.h4.some(x => /^Psalm 120 Psalm 121/.test(x)) || rv.filled < 5 || !/Lord of unbounded space/.test(rv.t) || !/for God hath regarded my lowliness/.test(rv.t) || !/2 Cor\. i\. 3/.test(rv.t) || !/Through Thy Cross's holy sign/.test(rv.t) || rv.w > 391)
+      fail('office', 'Roman Vespers on a Monday: ' + JSON.stringify(Object.assign(rv, {t: rv.t.length})));
+    await p.fill('#ofDate', '2025-03-06'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rl = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { t: m.textContent, open: !!m.querySelector('details.of-opt[open]') }; });
+    if (/Ambitious of heaven/.test(rl.t) || /2 Cor\. i\. 3/.test(rl.t) || !rl.open || !/the Chapter is proper/.test(rl.t)) fail('office', 'Roman Vespers in Lent: the Psalter Chapter or hymn shown, or the Preces closed');
+    // Roman Lauds (P1-05) on Tuesday 21 January 2025: Psalms 50, 42, 62 and 66, Hezekiah's Song and 148-150 from the Bible, the
+    // Psalter's antiphons, Chapter and hymn, the Benedictus, and Alma Redemptoris with its Christmas prayer
+    await p.fill('#ofDate', '2025-01-21'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    await p.click('#offMount [data-lhh="l"]'); await p.waitForSelector('#offMount [data-ofref]', {timeout: 15000}).catch(() => {}); await p.waitForTimeout(1500);
+    const rla = await p.evaluate(() => { const m = document.querySelector('#offMount'); return { h4: [...m.querySelectorAll('h4')].map(x => x.textContent), t: m.textContent, on: (m.querySelector('[data-lhh][aria-checked="true"]') || {}).textContent, filled: [...m.querySelectorAll('.of-text')].filter(x => !x.querySelector('.bib-load')).length, w: document.documentElement.scrollWidth }; });
+    if (rla.on !== 'Lauds' || !rla.h4.some(x => /^Psalm 42 Psalm 43/.test(x)) || !rla.h4.some(x => /^The Song of Hezekiah, King of Judah Isaiah 38:10-20/.test(x)) || !rla.h4.some(x => /^Psalms 148, 149 and 150$/.test(x)) || rla.filled < 7 || !/Day's herald bird/.test(rla.t) || !/The night is far spent/.test(rla.t) || !/The health of countenance, and my God/.test(rla.t) || !/Maiden, Mother of Him Who redeemed us/.test(rla.t) || !/After thy delivery/.test(rla.t) || rla.w > 391)
+      fail('office', 'Roman Lauds on a Tuesday: ' + JSON.stringify(Object.assign(rla, {t: rla.t.length})));
+    await p.fill('#ofDate', '2025-07-06'); await p.dispatchEvent('#ofDate', 'change'); await p.waitForTimeout(800);
+    const rls = await p.evaluate(() => document.querySelector('#offMount').textContent);
+    if (!/O all ye works of the Lord, bless ye the Lord/.test(rls) || !/Paler have grown the shades of night/.test(rls) || !/Blessing, and glory, and wisdom/.test(rls) || !/Hail, O Queen, Mother of mercy/.test(rls) || /Framer of the earth/.test(rls)) fail('office', 'Roman Lauds on a summer Sunday');
     if (!failures.some(f => f.startsWith('office'))) console.log('  ok   office');
     await p.close();
   }
@@ -598,6 +618,15 @@ async function finish(browser) {
     if (h[0] !== 22 || h[1] !== 50) fail('primer', 'Hebrew: ' + h.join());
     await p.click('[data-prread]'); await p.waitForSelector('.il-v', {timeout: 15000}).catch(() => {});
     if ((await p.evaluate(() => location.hash)) !== '#bible~kjv~GEN~1' || !(await p.$('.il-ws[lang="hbo"]'))) fail('primer', 'Genesis 1 does not open word by word');
+    // Latin: pronunciation, the 50 most frequent Vulgate forms with a verse each, the Lord's Prayer beside the Douay-Rheims
+    await p.goto(URL + '#ref-primer'); await p.waitForTimeout(800);
+    await p.click('[data-prl="l"]');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-lat li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const l = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-lat li').length, (document.querySelector('.pr-lat li b') || {}).textContent, (document.querySelector('.pr-lat .sref') || {}).textContent]);
+    if (l[0] < 20 || l[1] !== 50 || l[2] !== 'et' || !/^[1-3]? ?[A-Z][a-z]+ \d+:\d+$/.test(l[3] || '')) fail('primer', 'Latin: ' + l.join());
+    await p.click('[data-prread]'); await p.waitForTimeout(2500);
+    const lp = await p.evaluate(() => [location.hash, JSON.parse(localStorage.getItem('hcc.bible') || '{}').cmp, document.body.innerText.indexOf('Pater noster') >= 0]);
+    if (!/^#bible~vul~MAT~6/.test(lp[0]) || lp[1] !== 'dra' || !lp[2]) fail('primer', 'Lord\'s Prayer in Latin: ' + lp.join());
     if (!failures.some(f => f.startsWith('primer'))) console.log('  ok   primer');
     await p.close();
   }
