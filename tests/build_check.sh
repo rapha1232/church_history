@@ -65,6 +65,7 @@ python3 tools/bsb_reverse.py --check
 echo "ok   one rite, many names: the page is up to date"
 
 python3 tools/l10n.py --check
+python3 tools/l10n_ep.py --check
 echo "ok   translations complete, links kept, built files current"
 
 python3 tools/widget_verses.py --check

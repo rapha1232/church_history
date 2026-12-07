@@ -1,0 +1,53 @@
+# i-3 · français · traduit de l'anglais avec l'aide de l'IA
+@ 7f7570a3
+Alexandre le Grand conquit l’Empire perse (334–323 av. J.-C.). La Judée passa d’abord aux Ptolémées d’Égypte (jusque v. 200 av. J.-C.), puis aux Séleucides de Syrie. Le grec devint la langue du pouvoir et de la culture dans toute la Méditerranée orientale. Partout, les Juifs durent décider jusqu’où adopter les usages grecs, et ils en décidèrent diversement. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 3f221717
+La Septante
+@ 8c777c5a
+À Alexandrie, la plus grande communauté juive hors de Judée traduisit ses Écritures en grec. La <em>Lettre d’Aristée</em> raconte que soixante-douze anciens traduisirent la Loi pour Ptolémée II (283–246 av. J.-C.). Ses détails sont légendaires.<sup class="fn"><a id="fnr-i-3-1" href="#fn-i-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev leg" data-ev="leg" aria-label="Preuves : Légende tardive">Légende tardive</button> Les spécialistes s’accordent toutefois à dire que le Pentateuque fut traduit à Alexandrie au IIIe siècle av. J.-C., et les autres livres au cours des deux siècles suivants. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Cette Bible grecque, la <button type="button" class="gl" data-term="septuagint">Septante</button> (LXX), devint l’Ancien Testament de l’Église ancienne. Le Nouveau Testament la cite le plus souvent. Son contenu, qui comprend des livres absents plus tard du canon hébreu comme la Sagesse, le Siracide et 1–2 Maccabées, est à l’origine de la différence entre les Anciens Testaments catholique/orthodoxe et protestant (<a href="#ii-9">vol. II, chap. 9</a>).
+@ 713f73ad
+<b>Antiochos IV Épiphane</b> — Altes Museum, Berlin, Allemagne
+@ 7eeed2de
+La crise maccabéenne
+@ 6c670df6
+En 167 av. J.-C., le roi séleucide Antiochos IV Épiphane, sur fond de conflits entre factions de Jérusalem, interdit les pratiques juives et installa un culte païen dans le Temple. Une révolte menée par la famille sacerdotale de Mattathias et de son fils Judas Maccabée reprit le Temple et le consacra de nouveau en 164 av. J.-C., origine de la fête de Hanoukka. Les sources principales sont 1 et 2 Maccabées et Flavius Josèphe.<sup class="fn"><a id="fnr-i-3-2" href="#fn-i-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> La crise fit naître deux idées durables :
+@ c3cd9774
+<strong>Le martyre</strong>, comme dans l’histoire de la mère et des sept fils en 2 Maccabées 7, que les chrétiens lurent plus tard comme un modèle.
+@ 94939bbb
+<strong>L’espérance apocalyptique.</strong> Le livre de Daniel, dont la plupart des spécialistes datent la forme finale de v. 167–164 av. J.-C., promet la résurrection des morts (Daniel 12:2) et un royaume de Dieu à venir. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 0b1cd3c0
+Hasmonéens, Romains et Hérode
+@ 1b8177d8 b=lsg1910:MAT.2.1
+Les descendants des Maccabées, les Hasmonéens, régnèrent sur un royaume indépendant (v. 140–63 av. J.-C.). Ils cumulèrent les fonctions de roi et de grand prêtre, ce qui choqua certains Juifs pieux. En 63 av. J.-C., le général romain Pompée prit Jérusalem. En 37 av. J.-C., Rome installa <strong>Hérode</strong> (« le Grand ») comme roi client. Hérode régna jusqu’en 4 av. J.-C. et reconstruisit le Temple à une échelle immense, ainsi que Césarée Maritime, Massada et d’autres forteresses.<sup class="fn"><a id="fnr-i-3-3" href="#fn-i-3-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> La naissance de Jésus « au temps du roi Hérode » (Matthieu 2:1) se situe donc avant 4 av. J.-C. Voir le <a href="#i-6">chap. 6</a>.
+@ dbba3500
+En profondeur
+@ e3ba7588
+<b>Second Temple</b> — Le Second Temple juif. Maquette au musée d’Israël.
+@ 5e48d202
+La Septante, les Maccabées et le chemin vers Hérode
+@ c4fe3cff
+Les Juifs de langue grecque, surtout à Alexandrie, avaient besoin de leurs Écritures en grec. La Lettre d’Aristée raconte que soixante-douze anciens traduisirent la Loi pour Ptolémée II (285–246 av. J.-C.). L’histoire est légendaire, mais la Torah fut probablement traduite en Égypte au IIIe siècle av. J.-C., et les autres livres au cours des deux siècles suivants. Cette « Septante » devint la Bible de l’Église ancienne : la plupart des citations de l’Ancien Testament dans le Nouveau la suivent.
+@ 3e3a92b8
+En 167 av. J.-C., le roi séleucide Antiochos IV Épiphane, soutenu par un parti hellénisant à Jérusalem, interdit la circoncision et l’observance du sabbat et dressa un autel païen dans le Temple. La révolte menée par le prêtre Mattathias et son fils Judas Maccabée reprit le Temple et le consacra de nouveau en 164 av. J.-C., origine de Hanoukka. 1 et 2 Maccabées, conservés dans la Bible grecque, racontent l’histoire et témoignent tôt de la foi en la résurrection et de la prière pour les morts (2 Maccabées 7 et 12).
+@ 1d067e16
+Les descendants des Maccabées, les Hasmonéens, régnèrent comme grands prêtres puis comme rois. Leur dynastie fut affaiblie par une guerre civile, et en 63 av. J.-C. le général romain Pompée prit Jérusalem et entra dans le Temple. La Judée devint un État client de Rome.
+@ 3535c0fa
+En 40 av. J.-C., le Sénat romain nomma Hérode, un Iduméen, roi de Judée. Il tint Jérusalem de 37 av. J.-C. jusqu’à sa mort en 4 av. J.-C. Ce fut un souverain habile et impitoyable et un grand bâtisseur : Césarée Maritime, Massada, l’Hérodion et une vaste reconstruction du Temple commencée vers 20 av. J.-C. C’est dans ce monde que naquit Jésus.
+@ 9a7479e8
+Ajouté dans la 5e édition comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ b619267f
+Hanoukka rappelle les Maccabées, et les Bibles catholiques et orthodoxes contiennent leurs livres ; le heurt entre la foi et une culture imposée reste une question pour les croyants.
+@ efa0357b
+À retenir
+@ a9dd2236
+<b>La Septante.</b> À Alexandrie, la plus grande communauté juive hors de Judée traduisit ses Écritures en grec.
+@ 487bae42
+<b>La crise maccabéenne.</b> En 167 av. J.-C., le roi séleucide Antiochos IV Épiphane, sur fond de conflits entre factions de Jérusalem, interdit les pratiques juives et installa un culte païen dans le Temple.
+@ c7e0d16b
+<b>Hasmonéens, Romains et Hérode.</b> Les descendants des Maccabées, les Hasmonéens, régnèrent sur un royaume indépendant (v. 140–63 av. J.-C.).
+@ f4231294
+La saison 1 en un coup d’œil

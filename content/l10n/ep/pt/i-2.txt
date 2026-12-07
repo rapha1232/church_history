@@ -1,0 +1,43 @@
+# i-2 · português · traduzido do inglês com ajuda de IA
+@ a37ad99b
+O exílio babilônico (587/6–539 a.C.) foi a crise que deu forma ao judaísmo antigo.
+@ 8d84b9ed
+O exílio babilônico (587/6–539 a.C.) foi a crise que deu forma ao judaísmo antigo. Sem terra, sem rei e sem Templo, os exilados preservaram sua identidade por meio da lei, do sábado, da circuncisão e da reunião e edição de suas tradições. Muitos estudiosos datam boa parte da edição da Torá, dos livros históricos e dos profetas do exílio e do período persa que se seguiu. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 17c4f579 b=bpm:ISA.45.1
+<strong>539 a.C.</strong> Ciro, o Grande, da Pérsia conquistou a Babilônia. Sua política de permitir que os povos deportados voltassem e restaurassem seus cultos aparece no Cilindro de Ciro, que não menciona especificamente os judeus, e na Bíblia (Esdras 1; Isaías 45:1, que chama Ciro de "ungido" de Deus).<sup class="fn"><a id="fnr-i-2-1" href="#fn-i-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 251a16cf
+<strong>c. 515 a.C.</strong> O Segundo Templo foi concluído em Jerusalém. Judá tornou-se a pequena província persa de <em>Yehud</em>. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 5ee9689f
+<strong>Século V a.C.</strong> Esdras e Neemias realizaram reformas, impondo a lei e a separação dos povos vizinhos. As datas e a ordem de suas missões são debatidas. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 1b9511d3
+<strong>A diáspora.</strong> Muitos judeus ficaram na Babilônia, origem de um grande centro de estudo judaico. Outros se estabeleceram no Egito. Os papiros aramaicos de Elefantina, uma guarnição às margens do Nilo (século V a.C.), mostram uma comunidade judaica com seu próprio templo, em correspondência com Jerusalém.<sup class="fn"><a id="fnr-i-2-2" href="#fn-i-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 0b0eadde
+<strong>Os samaritanos</strong> adoravam o mesmo Deus, seguiam a Torá e tinham seu próprio santuário no monte Gerizim. A tensão entre eles e os judeus forma o pano de fundo de histórias dos Evangelhos como a parábola do bom samaritano.<sup class="fn"><a id="fnr-i-2-3" href="#fn-i-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 98459f88
+No fim do período persa, a Torá (o Pentateuco) tinha muito provavelmente autoridade em Jerusalém.
+@ aa97017a
+No fim do período persa, a Torá (o Pentateuco) tinha muito provavelmente autoridade em Jerusalém. A coleção dos "Profetas" ia tomando forma. Outros escritos, os posteriores "Escritos", circulavam sem uma lista fixa. Como o cânon hebraico foi fechado é discutido no <a href="#ii-9">vol. II, cap. 9</a>. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ dbba3500
+Em profundidade
+@ ffa0fbd4
+Como o exílio transformou a religião de Israel
+@ 292387c9
+As deportações babilônicas vieram em ondas: a primeira em 597 a.C., quando o rei Joaquim e a elite de Jerusalém foram levados; a segunda após a destruição da cidade e do Templo em 587/586 a.C.; uma menor por volta de 582. A maior parte da população ficou na terra. O que mudou foi a classe dirigente, que passou a viver na Babilônia sem templo, sem rei e sem terra.
+@ 581df25f b=bpm:ISA.45.5
+Essa perda é o cenário de boa parte da forma final da Bíblia hebraica. Os historiadores datam comumente deste período a edição dos livros que vão do Deuteronômio a Reis (a 'história deuteronomista'): ela lê a catástrofe como consequência da quebra da aliança, e não de os deuses da Babilônia serem mais fortes. Profetas como Ezequiel e o autor anônimo de Isaías 40–55 desenvolveram um monoteísmo mais nítido ("Eu sou o SENHOR, e não há nenhum outro") e uma esperança de retorno.
+@ d02a88a7
+Ciro da Pérsia tomou a Babilônia em 539 a.C. Sua política de permitir que os povos deportados restaurassem seus cultos locais (conhecida pelo Cilindro de Ciro, que não menciona os judeus) combina com o relato bíblico de um retorno e de um Templo reconstruído, dedicado por volta de 515 a.C. Sob o domínio persa, Judá (Yehud) era uma pequena província. A obra associada a Esdras e Neemias no século V fez da Torá a lei pública da comunidade, endureceu as regras sobre casamentos mistos e reconstruiu as muralhas de Jerusalém.
+@ 9cb80ecb
+Dois outros acontecimentos importariam mais tarde para o cristianismo. Primeiro, uma grande população judaica ficou para sempre fora da terra, na Babilônia e no Egito (os papiros de Elefantina mostram uma guarnição judaica com seu próprio templo às margens do Nilo por volta de 400 a.C.): nasceu a <button type="button" class="gl" data-term="diaspora">diáspora</button>. Segundo, a ruptura com os samaritanos, que tinham seu próprio templo no monte Gerizim e sua própria forma da Torá, criou a tensão que os Evangelhos pressupõem.
+@ 9a7479e8
+Acrescentado na 5ª edição como síntese da pesquisa corrente; veja as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 1f27a2d4
+A ideia de um povo definido pela Escritura, pela sinagoga e pela lei, e não pelo rei e pelo Templo, que tomou forma no exílio, é o modelo do judaísmo e da Igreja.
+@ efa0357b
+Ideias principais
+@ f4231294
+A temporada 1 num relance

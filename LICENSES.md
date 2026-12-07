@@ -5,7 +5,8 @@ came from, its licence, the attribution it asks for, and the files that hold it.
 (`python3 tests/licenses.py`) fails if a folder or file in `site/bible/` is not named here.
 
 The app's own code is under the licence in [`LICENSE`](LICENSE). Narrative text written for this app (the seasons and
-episodes, reference pages, study notes) is part of this repository under the same licence.
+episodes, reference pages, study notes) is part of this repository under the same licence, and so are its translations
+(`content/l10n/`, `site/l10n/`), which were made with AI help and are marked as such in the app.
 
 ## Bible texts
 
@@ -23,6 +24,7 @@ episodes, reference pages, study notes) is part of this repository under the sam
 | `site/bible/grk/` | Greek New Testament (NA28 text), with word data | STEPBible.org, Tyndale House Cambridge: TAGNT | CC BY 4.0 | "STEPBible.org, Tyndale House Cambridge, CC BY 4.0" (shown in the study panel) |
 | `site/bible/wj.js` | Words of Jesus (red letters), as character ranges | eBible.org USFM `\wj` markers | Public domain | |
 | `site/bible/manifest.js` | List of editions and books, with each edition's source line | Built from the above | As above | |
+| `site/l10n/ep/` (Bible verses quoted in translated episodes; kept in `content/l10n/ep/bible/`) | The few verses an episode quotes, word for word, in the reader's language | eBible.org: Reina-Valera 1909 (spaRV1909), Louis Segond 1910 (fraLSG), Bíblia Portuguesa Mundial (porbrbsl); Arabic from `site/bible/arb/` (Van Dyck) | Public domain | The edition is named under each quoting paragraph |
 
 ## Original languages, lexicons and study data
 
@@ -63,7 +65,7 @@ episodes, reference pages, study notes) is part of this repository under the sam
 | `site/bible/romanmattins.js` | Mattins of the Roman Breviary for each day of the week: Invitatory with Psalm 94, hymns, antiphons, Verses, Absolutions and Blessings, the Te Deum (the psalms are read from the reader's Bible; the Lessons and Responsories are proper and not included) | John, Marquess of Bute, *The Roman Breviary* (1879), vol. 1, the Psalter, pp. 1–83 (archive.org `romanbre01cath`); hymns in Newman's translation; built by `tools/romanmattins.py` | Public domain (published 1879) | "Bute, The Roman Breviary (1879)" |
 | `site/bible/romanvespers.js` | Vespers of the Roman Breviary for each day of the week: antiphons, chapters, hymns, Magnificat, Preces, Commemorations (the psalms are read from the reader's Bible) | John, Marquess of Bute, *The Roman Breviary* (1879), vol. 1, pp. 146–171 (archive.org `romanbre01cath`); hymns in Newman's translation; built by `tools/romanvespers.py` | Public domain (published 1879) | "Bute, The Roman Breviary (1879)" |
 | `site/bible/latin.js` | The 50 most frequent word forms of the Vulgate, each with a verse in Latin and in the Douay-Rheims (Latin primer, made by `tools/latin.py`) | Counted from `site/bible/vul/` and `site/bible/dra/` above (eBible.org) | Public domain | |
-| `site/bible/syriac.js` | The 50 most frequent lexemes of the Peshitta New Testament, each with a verse in Syriac and the KJV, and the Lord's Prayer word by word (Syriac primer, made by `tools/syriac.py`) | ETCBC/syrnt (github.com/ETCBC/syrnt), the Text-Fabric edition of the SEDRA database by George A. Kiraz and James W. Bennett; English from `site/bible/kjv/` | Peshitta text public domain; the dataset MIT | "Peshitta text and lexemes: SEDRA (Kiraz and Bennett), via ETCBC/syrnt (MIT)" (shown on the page) |
+| `site/bible/syriac.js` | The 50 most frequent lexemes of the Peshitta New Testament, each with a verse in Syriac and the KJV, and the Lord's Prayer word by word (Syriac primer, made by `tools/syriac.py`) | ETCBC/syrnt (github.com/ETCBC/syrnt), the Text-Fabric edition of the SEDRA database by George A. Kiraz and James W. Bennett; English from `site/bible/kjv/` | Peshitta text public domain; the dataset MIT | "Peshitta text and lexemes: SEDRA (Kiraz and Bennett), via ETCBC/syrnt (MIT)" (shown on the page); how to say the words: Gareth Hughes's transliteration of the Lord's Prayer on Wikimedia Commons (GFDL / CC BY-SA 3.0), the vowel-pointed text on "File:Recording 1648798987707.ogg" by Florin Ciprian Bodin (CC BY 3.0), and Wiktionary (CC BY-SA 4.0), each word checked by `tools/syriac.py` |
 | `src/js/examen.js` (in `site/index.html`) | St Ignatius of Loyola, the General Examen (*Spiritual Exercises* §43) | Translated by Father Elder Mullan, S.J. (New York: P.J. Kenedy, 1914), as transcribed by the Christian Classics Ethereal Library | Public domain (published 1914) | Named in the app |
 | `site/bible/lect2.js` | Catholic Mass reading references; Orthodox (OCA) lectionary | cpbjr/catholic-readings-api; brianglass/orthocal | MIT (references only, no liturgical text) | |
 | `site/bible/maro.js` | Maronite celebrations and reading references | Liturgical calendars of the Eparchy of Saint Maron of Brooklyn and the Eparchy of Saint Maron of Canada | Facts and references only; no liturgical text is copied | Named in the app |

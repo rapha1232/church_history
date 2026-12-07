@@ -1,0 +1,6 @@
+# Reina-Valera 1909 (ebible.org spaRV1909), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+ISA 45:1 | ASÍ dice Jehová á su ungido, á Ciro, al cual tomé yo por su mano derecha, para sujetar gentes delante de él y desatar lomos de reyes; para abrir delante de él puertas, y las puertas no se cerrarán:
+ISA 45:5 | Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;
+LUK 2:1 | Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.
+LUK 2:2 | Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.
+MAT 2:1 | Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,

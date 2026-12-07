@@ -643,6 +643,11 @@ async function finish(browser) {
     await p.waitForFunction(() => document.querySelectorAll('.pr-lat li').length >= 50, null, {timeout: 20000}).catch(() => {});
     const sy = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-lat li').length, (document.querySelector('.pr-lat li b') || {}).textContent, document.querySelectorAll('#prPray .pr-pv').length, document.querySelectorAll('.pr-lat mark').length, (document.querySelector('#prPray .pr-en') || {}).textContent || '']);
     if (sy[0] !== 22 || sy[1] !== 50 || sy[2] !== 'ܠ' || sy[3] !== 5 || sy[4] !== 50 || !/Our Father/.test(sy[5])) fail('primer', 'Syriac: ' + sy.join());
+    // how to say it: every word of the prayer after "pray ye" (4 words) has a sound-spelling, it starts "ah-boon"; the
+    // word list has some; one player per recording that has been downloaded
+    const recs = require('fs').existsSync(require('path').join(__dirname, '../site/bible/audio')) ? require('fs').readdirSync(require('path').join(__dirname, '../site/bible/audio')).filter(f => /^syriac-.*\.ogg$/.test(f)).length : 0;
+    const say = await p.evaluate(() => [document.querySelectorAll('#prPray .pr-say:not(.pr-none)').length, document.querySelectorAll('#prPray .pr-none').length, (document.querySelector('#prPray .pr-say:not(.pr-none)') || {}).textContent, document.querySelectorAll('.pr-lat .pr-say').length, document.querySelectorAll('#prAud audio').length]);
+    if (say[0] < 40 || say[1] !== 4 || say[2] !== 'ah-boon' || say[3] < 30 || say[4] !== recs) fail('primer', 'Syriac sound-spellings: ' + say.join());
     if (!failures.some(f => f.startsWith('primer'))) console.log('  ok   primer');
     await p.close();
   }
@@ -816,6 +821,26 @@ async function finish(browser) {
     const sw = await p.evaluate(() => { const x = document.querySelector('#ref-settings input.switch'); return x ? x.getBoundingClientRect().width : 0; });
     if (sw !== 44) fail('arabic', 'the settings switch is ' + sw + 'px wide, not 44');
     if (!failures.some(f => f.startsWith('arabic'))) console.log('  ok   arabic');
+    await p.close();
+  }
+
+  // A whole episode in the reader's language (tools/l10n_ep.py): every block of i-1 in Arabic, the note says it was
+  // translated with AI, a quotation offers its English original, and English comes back when the language is changed
+  {
+    const p = await page(browser, 'episode-l10n', PHONE);
+    await p.addInitScript(() => { try { if (!sessionStorage.getItem('el')) { sessionStorage.setItem('el', '1'); localStorage.setItem('hcc.lang', '"ar"'); } } catch (e) {} });
+    await p.goto(URL + '#i-1');
+    await p.waitForTimeout(2000);
+    const r = await p.evaluate(() => { const a = document.getElementById('i-1'); return [a.dataset.l10n || '', a.querySelectorAll('[lang="ar"]:not(.l10n-sum):not(.l10n-sum *)').length, (a.querySelector('h3[lang="ar"]') || {}).textContent || '', a.querySelectorAll('.l10n-en').length, /الذكاء الاصطناعي/.test((a.querySelector('.l10n-sum .l10n-note') || {}).textContent || ''), a.querySelectorAll('h3[lang="ar"][dir="rtl"]').length > 0]; });
+    if (r[0] !== 'ar' || r[1] < 20 || r[2] !== 'الأصول: ما تسمح به الأدلة' || r[3] !== 2 || !r[4] || !r[5]) fail('episode-l10n', 'Arabic i-1: ' + r.join());
+    await p.click('#i-1 .l10n-en');
+    const en = await p.evaluate(() => { const b = document.querySelector('#i-1 [aria-pressed="true"]'); return b ? b.parentElement.getAttribute('lang') + ' ' + /House of David/.test(b.parentElement.textContent) : ''; });
+    if (en !== 'en true') fail('episode-l10n', 'the English original is not shown: ' + en);
+    await p.goto(URL + '#ref-settings'); await p.waitForTimeout(800);
+    await p.selectOption('#setLang', 'en'); await p.goto(URL + '#i-1'); await p.waitForTimeout(800);
+    const back = await p.evaluate(() => [document.getElementById('i-1').dataset.l10n || '', document.querySelectorAll('#i-1 [lang="ar"]').length, document.querySelector('#i-1 h3').textContent]);
+    if (back[0] || back[1] || back[2] !== 'Origins: what the evidence allows') fail('episode-l10n', 'English not restored: ' + back.join());
+    if (!failures.some(f => f.startsWith('episode-l10n'))) console.log('  ok   episode-l10n');
     await p.close();
   }
 
