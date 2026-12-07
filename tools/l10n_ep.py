@@ -217,6 +217,8 @@ def main():
             for eid, js in want.items(): open(os.path.join(OUT, lang, eid + '.js'), 'w', encoding='utf-8').write(js)
         ok += len(want)
     print('l10n_ep: %d translated episodes, each block current and keeping its markup' % ok)
+    if not check:   # the list of translated episodes ('epx') lives in site/l10n/<lang>.js: rebuild it too
+        import subprocess; subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'l10n.py')], check=True, stdout=subprocess.DEVNULL)
 
 
 if __name__ == '__main__':
