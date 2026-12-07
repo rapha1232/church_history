@@ -627,6 +627,12 @@ async function finish(browser) {
     await p.click('[data-prread]'); await p.waitForTimeout(2500);
     const lp = await p.evaluate(() => [location.hash, JSON.parse(localStorage.getItem('hcc.bible') || '{}').cmp, document.body.innerText.indexOf('Pater noster') >= 0]);
     if (!/^#bible~vul~MAT~6/.test(lp[0]) || lp[1] !== 'dra' || !lp[2]) fail('primer', 'Lord\'s Prayer in Latin: ' + lp.join());
+    // Syriac: the alphabet, the 50 most frequent Peshitta lexemes with a verse each, the Lord's Prayer word by word
+    await p.goto(URL + '#ref-primer'); await p.waitForTimeout(800);
+    await p.click('[data-prl="s"]');
+    await p.waitForFunction(() => document.querySelectorAll('.pr-lat li').length >= 50, null, {timeout: 20000}).catch(() => {});
+    const sy = await p.evaluate(() => [document.querySelectorAll('.pr-ab tbody tr').length, document.querySelectorAll('.pr-lat li').length, (document.querySelector('.pr-lat li b') || {}).textContent, document.querySelectorAll('#prPray .pr-pv').length, document.querySelectorAll('.pr-lat mark').length, (document.querySelector('#prPray .pr-en') || {}).textContent || '']);
+    if (sy[0] !== 22 || sy[1] !== 50 || sy[2] !== 'ܠ' || sy[3] !== 5 || sy[4] !== 50 || !/Our Father/.test(sy[5])) fail('primer', 'Syriac: ' + sy.join());
     if (!failures.some(f => f.startsWith('primer'))) console.log('  ok   primer');
     await p.close();
   }

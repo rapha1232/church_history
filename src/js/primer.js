@@ -6,7 +6,11 @@
    Latin: the church ("Roman") pronunciation, a standard reference fact like the alphabets; the 50 word forms that occur
    most often in the app's Vulgate, each with a verse in the Vulgate and the Douay-Rheims (site/bible/latin.js, made by
    tools/latin.py; the app has no Latin lexicon, so there are no glosses); and the Lord's Prayer to open in the Vulgate
-   beside the Douay-Rheims. */
+   beside the Douay-Rheims.
+   Syriac: the alphabet (standard reference facts, with the West Syriac letter names and the usual scholarly
+   transliteration); the 50 lexemes that occur most often in the Peshitta New Testament, each with the shortest verse
+   that holds it and the KJV beside it; and the Lord's Prayer word by word (site/bible/syriac.js, made by
+   tools/syriac.py from ETCBC/syrnt, MIT; Peshitta text public domain; SEDRA lexical data by Kiraz and Bennett). */
 (function(){
 "use strict";
 var $ = function(s,r){ return (r||document).querySelector(s); };
@@ -46,34 +50,55 @@ var LATIN = [
   ["ti", "before a vowel, not after s, t or x", "tsee", "gratia"], ["th", "", "t", "thronus"], ["ph", "", "f", "propheta"],
   ["xc", "before e, i", "ksh", "excelsis"], ["z", "", "dz", "zelus"]
 ];
+/* [letter, name, transliteration, sound] */
+var SYRIAC = [
+  ["ܐ", "olaph (alaph)", "'", "a glottal stop, or silent; carries a first vowel"], ["ܒ", "beth", "b, v", "b; v after a vowel (soft)"],
+  ["ܓ", "gomal (gamal)", "g, gh", "g as in go; a throaty gh when soft"], ["ܕ", "dolath (dalath)", "d, dh", "d; th as in this when soft; the dot under it tells it from resh"],
+  ["ܗ", "he", "h", "h"], ["ܘ", "waw", "w", "w; also the vowels o and u"], ["ܙ", "zain", "z", "z"],
+  ["ܚ", "heth", "ḥ", "a throaty h, as in Scottish loch"], ["ܛ", "teth", "ṭ", "an emphatic t"], ["ܝ", "yudh", "y", "y; also the vowels i and e"],
+  ["ܟ", "kaph", "k, kh", "k; kh as in loch when soft"], ["ܠ", "lomadh (lamadh)", "l", "l"], ["ܡ", "mim", "m", "m"], ["ܢ", "nun", "n", "n"],
+  ["ܣ", "semkath", "s", "s"], ["ܥ", "e (ayin)", "ʿ", "a sound from the throat, or silent"], ["ܦ", "pe", "p, f", "p; f when soft"],
+  ["ܨ", "sodhe (sadhe)", "ṣ", "an emphatic s"], ["ܩ", "qoph", "q", "k, further back"], ["ܪ", "rish (resh)", "r", "r; the dot over it tells it from dolath"],
+  ["ܫ", "shin", "sh", "sh"], ["ܬ", "taw", "t, th", "t; th as in thin when soft"]
+];
 var L = {
   g: {name: "Greek", h: "The Greek of the New Testament", lang: "grc", dir: "ltr", read: ["JOH", 1, "John 1"],
     note: "Breathings: a rough breathing (ʽ) over a first vowel adds h, as in ὁ (ho), “the”; a smooth breathing (ʼ) adds nothing. The three accents mark the stressed syllable. Iota is sometimes written small under a vowel (ᾳ ῃ ῳ) and is not pronounced."},
   h: {name: "Hebrew", h: "The Hebrew of the Old Testament", lang: "hbo", dir: "rtl", read: ["GEN", 1, "Genesis 1"],
     note: "Hebrew is read from right to left. The alphabet has only consonants: the vowels are dots and dashes written under, over or beside them (added by the Masoretes, from about AD 600 to 1000). Five letters have a different form at the end of a word, shown second."},
   l: {name: "Latin", h: "The Latin of the Vulgate", lang: "la", dir: "ltr", read: ["MAT", 6, "the Lord’s Prayer"],
-    note: "This is the pronunciation used in church, the Roman or Italian one, as in chant and the older liturgy. Schools that teach classical Latin pronounce some letters differently: c and g always hard, v as w, ae as in aisle. The Vulgate in this app writes j and v for the consonants, and æ and œ for the diphthongs."}
+    note: "This is the pronunciation used in church, the Roman or Italian one, as in chant and the older liturgy. Schools that teach classical Latin pronounce some letters differently: c and g always hard, v as w, ae as in aisle. The Vulgate in this app writes j and v for the consonants, and æ and œ for the diphthongs."},
+  s: {name: "Syriac", h: "The Syriac of the Peshitta", lang: "syc", dir: "rtl", read: ["MAT", 6, "the Lord’s Prayer"],
+    note: "Syriac, the Aramaic of Edessa, is read from right to left, and most letters join the next one. Like Hebrew it writes only consonants: vowels are marks added above or below, in two systems, East Syriac (dots) and West Syriac (small Greek letters), and most texts leave them out. Six letters, b g d k p t, have a hard and a soft sound: soft after a vowel. Two dots over a word (seyame) mark a plural. There are three scripts for the same letters: Estrangela, the oldest, Serto (West) and Madnhaya (East); this page shows them in whichever Syriac font your device has. Pronunciation follows the usual teaching in Western schools; the Syriac churches have their own East and West traditions."}
 };
-var cur = "g", VOC = {}, LAT = null, latWait = [];
-window.__LATIN = function(d){ LAT = d; var w = latWait; latWait = []; w.forEach(function(f){ f(LAT); }); };
-function latin(cb){
-  if(LAT) return cb(LAT); latWait.push(cb); if(latWait.length > 1) return;
-  var s = document.createElement("script"); s.src = "bible/latin.js"; s.async = true;
-  s.onerror = function(){ var w = latWait; latWait = []; w.forEach(function(f){ f(); }); }; document.head.appendChild(s);
+var cur = "g", VOC = {}, DATA = {}, WAIT = {};
+function data(file, cb){
+  if(DATA[file]) return cb(DATA[file]); (WAIT[file] = WAIT[file] || []).push(cb); if(WAIT[file].length > 1) return;
+  function done(d){ DATA[file] = d; var w = WAIT[file]; WAIT[file] = []; w.forEach(function(f){ f(d); }); }
+  window["__" + file.toUpperCase()] = done;
+  var s = document.createElement("script"); s.src = "bible/" + file + ".js"; s.async = true;
+  s.onerror = function(){ var w = WAIT[file]; WAIT[file] = []; w.forEach(function(f){ f(); }); }; document.head.appendChild(s);
 }
+function latin(cb){ data("latin", cb); }
 function alpha(k){
   if(k === "l") return '<table class="data pr-ab"><caption class="vh">Latin pronunciation</caption><thead><tr><th scope="col">Letters</th><th scope="col">Where</th><th scope="col">Sound</th><th scope="col">Example</th></tr></thead><tbody>' +
     LATIN.map(function(x){ return '<tr><td lang="la" class="pr-l">' + esc(x[0]) + '</td><td>' + esc(x[1] || "always") + '</td><td>' + esc(x[2]) + '</td><td lang="la">' + esc(x[3]) + '</td></tr>'; }).join("") + '</tbody></table>';
   if(k === "g") return '<table class="data pr-ab"><caption class="vh">The Greek alphabet</caption><thead><tr><th scope="col">Letter</th><th scope="col">Name</th><th scope="col">Written</th><th scope="col">Sound</th></tr></thead><tbody>' +
     GREEK.map(function(x){ return '<tr><td lang="grc" class="pr-l">' + esc(x[0] + " " + x[1]) + '</td><td>' + esc(x[2]) + '</td><td>' + esc(x[3]) + '</td><td>' + esc(x[4]) + '</td></tr>'; }).join("") + '</tbody></table>';
+  if(k === "s") return '<table class="data pr-ab"><caption class="vh">The Syriac alphabet</caption><thead><tr><th scope="col">Letter</th><th scope="col">Name</th><th scope="col">Written</th><th scope="col">Sound</th></tr></thead><tbody>' +
+    SYRIAC.map(function(x){ return '<tr><td lang="syc" dir="rtl" class="pr-l">' + esc(x[0]) + '</td><td>' + esc(x[1]) + '</td><td>' + esc(x[2]) + '</td><td>' + esc(x[3]) + '</td></tr>'; }).join("") + '</tbody></table>';
   return '<table class="data pr-ab"><caption class="vh">The Hebrew alphabet</caption><thead><tr><th scope="col">Letter</th><th scope="col">Name</th><th scope="col">Written</th><th scope="col">Sound</th></tr></thead><tbody>' +
     HEBREW.map(function(x){ return '<tr><td lang="hbo" dir="rtl" class="pr-l">' + esc(x[0]) + '</td><td>' + esc(x[1]) + '</td><td>' + esc(x[2]) + '</td><td>' + esc(x[3]) + '</td></tr>'; }).join("") + '</tbody></table>';
 }
 function render(){
   var x = L[cur];
-  mount.innerHTML = '<div class="st-view" role="radiogroup" aria-label="Language">' + ["g", "h", "l"].map(function(k){ return '<button type="button" role="radio" data-prl="' + k + '" aria-checked="' + (k === cur) + '">' + esc(L[k].name) + '</button>'; }).join("") + '</div>' +
+  mount.innerHTML = '<div class="st-view" role="radiogroup" aria-label="Language">' + ["g", "h", "l", "s"].map(function(k){ return '<button type="button" role="radio" data-prl="' + k + '" aria-checked="' + (k === cur) + '">' + esc(L[k].name) + '</button>'; }).join("") + '</div>' +
     '<section class="hb-sec" aria-labelledby="prA"><h3 id="prA">' + (cur === "l" ? "Pronunciation" : "The alphabet") + '</h3>' + alpha(cur) + '<p class="hb-note">' + esc(x.note) + '</p></section>' +
-    (cur === "l" ?
+    (cur === "s" ?
+      '<section class="hb-sec" aria-labelledby="prR"><h3 id="prR">Read a first text</h3><p>The Lord’s Prayer (Matthew 6:9–13) in the Peshitta, word by word: each word as written, with its dictionary form beneath, and the King James Version after each verse.</p><div id="prPray"><p class="st-load">Loading the prayer…</p></div></section>' +
+      '<section class="hb-sec" aria-labelledby="prV"><h3 id="prV">The 50 most frequent words</h3><div id="prVoc"><p class="st-load">Loading the words…</p></div></section>' +
+      '<p class="vs-cite">Words counted in the Peshitta New Testament by their dictionary form (lexeme), from the SEDRA database of George A. Kiraz and James W. Bennett, in the ETCBC/syrnt edition (MIT licence); the Peshitta text is in the public domain. The data has no English meanings, so each word is shown in the shortest verse that holds it, with the KJV beside it; the Peshitta and the KJV divide a few verses differently.</p>' :
+    cur === "l" ?
       '<section class="hb-sec" aria-labelledby="prR"><h3 id="prR">Read a first text</h3><p>Open the Lord’s Prayer (Matthew 6:9–13) in the Vulgate, with the Douay-Rheims, the English translation made from it, beside it.</p><p><button type="button" class="btn-sm pri" data-prread="1">Read the Lord’s Prayer in Latin</button></p></section>' +
       '<section class="hb-sec" aria-labelledby="prV"><h3 id="prV">The 50 most frequent words</h3><div id="prVoc"><p class="st-load">Loading the words…</p></div></section>' +
       '<p class="vs-cite">Word forms counted in the Clementine Vulgate in this app; each verse is shown in the Vulgate and the Douay-Rheims. The app has no Latin dictionary, so the list gives the forms as written, without meanings: the verse beside each shows it at work.</p>' :
@@ -91,6 +116,18 @@ function vocab(k){
     box.innerHTML = '<ol class="pr-voc">' + V.map(function(v){ return '<li><b lang="' + L[k].lang + '"' + (k === "h" ? ' dir="rtl"' : "") + '>' + esc(v[1]) + '</b> <i>' + esc(v[2]) + '</i> <span>' + esc(v[3]) + '</span> <small>' + v[4].toLocaleString() + ' times</small></li>'; }).join("") + '</ol>' +
       '<p class="hb-note">Together these ' + V.length + ' words occur ' + total.toLocaleString() + ' times in the ' + (k === "g" ? "New Testament" : "Hebrew Bible") + ', counted in the concordance: learning them first makes most of any page familiar.</p>';
   }
+  if(k === "s") return data("syriac", function(d){
+    var pb = $("#prPray", mount);
+    if(!box || cur !== "s") return;
+    if(!d){ box.innerHTML = '<p class="mm-note">The word list could not be loaded.</p>'; if(pb) pb.innerHTML = ""; return; }
+    if(pb) pb.innerHTML = d.prayer.map(function(v){
+      return '<div class="pr-pv"><p class="pr-ws" lang="syc" dir="rtl">' + v[1].map(function(w){ return '<span><b>' + esc(w[0]) + '</b><small>' + esc(w[1]) + '</small></span>'; }).join(" ") + '</p><p class="pr-en"><button type="button" class="sref" data-sref="MAT~6~' + v[0] + '">Matthew 6:' + v[0] + '</button> ' + esc(v[2]) + '</p></div>'; }).join("");
+    var n = 0; d.words.forEach(function(w){ n += w[1]; });
+    box.innerHTML = '<ol class="pr-voc pr-lat">' + d.words.map(function(w){
+      var v = w[3].split(" ").map(function(f){ return f === w[2] ? '<mark>' + esc(f) + '</mark>' : esc(f); }).join(" ");
+      return '<li><b lang="syc" dir="rtl">' + esc(w[0]) + '</b> <small>' + w[1].toLocaleString() + ' times' + (w[2] !== w[0] ? '; here written <span lang="syc">' + esc(w[2]) + '</span>' : "") + '</small><span class="pr-ex"><span lang="syc" dir="rtl">' + v + '</span> <span>' + esc(w[5]) + '</span> <button type="button" class="sref" data-sref="' + esc(w[4]) + '">' + esc(w[6]) + '</button></span></li>'; }).join("") + '</ol>' +
+      '<p class="hb-note">Together these ' + d.words.length + ' words make up ' + n.toLocaleString() + ' of the ' + d.total.toLocaleString() + ' words of the Peshitta New Testament, more than ' + Math.floor(100 * n / d.total) + ' in every hundred. The little words d- (“of, who, that”), w- (“and”), b- (“in”) and l- (“to”) are written joined to the next word and are not counted on their own.</p>';
+  });
   if(k === "l") return latin(function(d){
     if(!box || cur !== "l") return;
     if(!d){ box.innerHTML = '<p class="mm-note">The word list could not be loaded.</p>'; return; }
