@@ -1,6 +1,12 @@
 # Reina-Valera 1909 (ebible.org spaRV1909), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 15:3 | Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;
+1CO 15:4 | Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;
+1CO 15:5 | Y que apareció á Cefas, y después á los doce.
+1CO 15:6 | Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.
+1CO 15:7 | Después apareció á Jacobo; después á todos los apóstoles.
 ISA 45:1 | ASÍ dice Jehová á su ungido, á Ciro, al cual tomé yo por su mano derecha, para sujetar gentes delante de él y desatar lomos de reyes; para abrir delante de él puertas, y las puertas no se cerrarán:
 ISA 45:5 | Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;
 LUK 2:1 | Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.
 LUK 2:2 | Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.
+MAT 27:37 | Y pusieron sobre su cabeza su causa escrita: ESTE ES JESUS EL REY DE LOS JUDIOS.
 MAT 2:1 | Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,

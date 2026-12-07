@@ -1,6 +1,12 @@
 # Louis Segond 1910 (ebible.org fraLSG), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 15:3 | Je vous ai enseigné avant tout, comme je l’avais aussi reçu, que Christ est mort pour nos péchés, selon les Écritures;
+1CO 15:4 | qu’il a été enseveli, et qu’il est ressuscité le troisième jour, selon les Écritures;
+1CO 15:5 | et qu’il est apparu à Céphas, puis aux douze.
+1CO 15:6 | Ensuite, il est apparu à plus de cinq cents frères à la fois, dont la plupart sont encore vivants, et dont quelques-uns sont morts.
+1CO 15:7 | Ensuite, il est apparu à Jacques, puis à tous les apôtres.
 ISA 45:1 | Ainsi parle l’Éternel à son oint, à Cyrus, Qu’il tient par la main, Pour terrasser les nations devant lui, Et pour relâcher la ceinture des rois, Pour lui ouvrir les portes, Afin qu’elles ne soient plus fermées;
 ISA 45:5 | Je suis l’Éternel, et il n’y en a point d’autre, Hors moi il n’y a point de Dieu; Je t’ai ceint, avant que tu me connusses.
 LUK 2:1 | En ce temps-là parut un édit de César Auguste, ordonnant un recensement de toute la terre.
 LUK 2:2 | Ce premier recensement eut lieu pendant que Quirinius était gouverneur de Syrie.
+MAT 27:37 | Pour indiquer le sujet de sa condamnation, on écrivit au-dessus de sa tête: Celui-ci est Jésus, le roi des Juifs.
 MAT 2:1 | Jésus étant né à Bethléhem en Judée, au temps du roi Hérode, voici des mages d’Orient arrivèrent à Jérusalem,

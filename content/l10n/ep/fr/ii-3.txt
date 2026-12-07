@@ -1,0 +1,49 @@
+# ii-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ e656ba95
+La crucifixion était un châtiment romain réservé aux esclaves, aux rebelles et aux provinciaux, conçu comme une humiliation publique.
+@ 23061e56 b=lsg1910:MAT.27.37
+La crucifixion était un châtiment romain réservé aux esclaves, aux rebelles et aux provinciaux, conçu comme une humiliation publique. Les restes d’un crucifié nommé Yehohanan, découverts à Jérusalem en 1968, un clou traversant encore l’os du talon, montrent qu’un Juif crucifié pouvait recevoir une sépulture. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> L’exécution de Jésus sous l’accusation d’être « le roi des Juifs » indique que Pilate le traita comme une menace politique. Les Évangiles<sup class="fn"><a id="fnr-ii-3-1" href="#fn-ii-3-1" aria-label="Note 1">1</a></sup> attribuent des degrés divers de responsabilité aux dirigeants du Temple. Leur insistance sur la culpabilité juive, surtout Matthieu 27,25, servit plus tard à justifier l’hostilité chrétienne envers les Juifs. L’enseignement catholique moderne rejette explicitement toute culpabilité collective des Juifs (<em>Nostra aetate</em> 4, 1965), comme la plupart des autres Églises. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 118a658b
+Le plus ancien témoignage de la résurrection
+@ 801b2aab b=lsg1910:1CO.15.3,1CO.15.4,1CO.15.5,1CO.15.6,1CO.15.7
+« Je vous ai enseigné avant tout, comme je l’avais aussi reçu, que Christ est mort pour nos péchés, selon les Écritures ; qu’il a été enseveli, et qu’il est ressuscité le troisième jour, selon les Écritures ; et qu’il est apparu à Céphas, puis aux douze. Ensuite, il est apparu à plus de cinq cents frères à la fois » … « Ensuite, il est apparu à Jacques, puis à tous les apôtres. »
+@ 0b50677f
+Paul la présente comme une tradition qu’il avait « reçue ». La plupart des spécialistes datent la formule de quelques années après la crucifixion, probablement des années 30. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Les historiens s’accordent en général sur trois points : peu après la mort de Jésus, plusieurs de ses disciples, ainsi que son frère Jacques et le persécuteur Paul, acquirent la conviction de l’avoir vu vivant. Cette conviction, exprimée par « Dieu l’a ressuscité des morts », fut l’affirmation fondatrice du mouvement. Et cette affirmation, dans un contexte juif, impliquait la résurrection corporelle d’une personne, non la survie d’une âme.<sup class="fn"><a id="fnr-ii-3-2" href="#fn-ii-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 303d4820
+Au-delà, les positions divergent. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Parmi les questions :
+@ 05c3b37b
+Le tombeau a-t-il été trouvé vide ? Les Évangiles le disent, Paul pas explicitement. Beaucoup d’historiens, mais pas tous, pensent que la tradition du tombeau vide est ancienne.
+@ 5c76e8ec
+Comment expliquer ces expériences ? Les explications vont de la foi chrétienne en une résurrection réelle à des explications psychologiques, visionnaires ou sociales.
+@ d9ded25b
+La résurrection comme acte de Dieu est une affirmation de foi.
+@ 7cf71540
+La résurrection comme acte de Dieu est une affirmation de foi. La méthode historique peut documenter la croyance et sa date ancienne, mais ne peut ni confirmer ni exclure sa vérité. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ dbba3500
+En profondeur
+@ 2ddcd925
+<b>Résurrection de Jésus</b> — La Résurrection de Jésus-Christ
+@ 643e879c
+La crucifixion dans l’histoire et la première foi pascale
+@ 37ef64d3
+La crucifixion était un châtiment romain pour les esclaves, les brigands et les rebelles, conçu pour être public et humiliant. Des milliers de personnes furent crucifiées en Judée au Iᵉʳ siècle. L’os du talon d’un crucifié nommé Yehohanan, encore percé d’un clou de fer, fut découvert dans un tombeau de Jérusalem en 1968. Il confirme que les victimes pouvaient être clouées et recevoir une sépulture.
+@ 5b9c291f
+L’exécution de Jésus sous Pilate est l’un des faits les mieux attestés de l’histoire ancienne. L’historien romain Tacite (Annales 15.44, env. 116) dit que « Christus » fut exécuté par le procurateur Ponce Pilate sous le règne de Tibère. Josèphe y fait aussi allusion, dans un passage que des copistes chrétiens ont ensuite amplifié.
+@ d7ad5c67
+Le plus ancien récit écrit de la foi en la résurrection est la formule que Paul a « reçue » et transmise en 1 Corinthiens 15,3–8, écrite vers 54. Beaucoup de spécialistes datent la formule elle-même de quelques années après la crucifixion. Elle énumère des apparitions à Pierre, aux Douze, à plus de cinq cents personnes, à Jacques et à Paul. Les Évangiles ajoutent le tombeau vide et des apparitions à des femmes, dont le témoignage avait alors peu de poids juridique, un détail que des auteurs plus tardifs n’auraient guère inventé.
+@ 795891bd
+Les historiens divergent sur ce que l’on peut dire. Tous s’accordent à dire que les disciples de Jésus crurent sincèrement l’avoir vu vivant et que cette croyance lança le mouvement. La question de savoir si la résurrection a eu lieu relève de la foi et de la philosophie, et la méthode historique seule ne peut la trancher ; cette édition présente les indices et l’éventail des opinions savantes.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ ab6dbe53
+Pâques est le centre de l’année chrétienne ; la résurrection reste l’affirmation sur laquelle, comme le disait Paul, la foi tient ou tombe (1 Corinthiens 15,14).
+@ efa0357b
+À retenir
+@ e015f188
+<b>Le plus ancien témoignage de la résurrection.</b> Paul la présente comme une tradition qu’il avait « reçue ». La plupart des spécialistes datent la formule de quelques années après la crucifixion, probablement des années 30.
+@ 2e341f41
+La saison 2 en un coup d’œil
