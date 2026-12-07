@@ -1,0 +1,43 @@
+# iii-11 · português · traduzido do inglês com ajuda de IA
+@ 62baa06d
+No tempo de Constantino, a Igreja já tinha uma estrutura institucional reconhecível, desenvolvida sem apoio do Estado.
+@ 5654a330
+No tempo de Constantino, a Igreja já tinha uma estrutura institucional reconhecível, desenvolvida sem apoio do Estado.<sup class="fn"><a id="fnr-iii-11-1" href="#fn-iii-11-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 368f0610
+<strong>Sínodos.</strong> Os bispos reuniam-se em concílios para tratar problemas comuns: a Nova Profecia (Ásia, década de 170), a data da Páscoa (c. 190, em várias regiões, Eusébio <em>HE</em> 5.23), os caídos (Cartago e Roma, 251), o rebatismo (Cartago, 255–256) e Paulo de Samósata (Antioquia, 268). Estas reuniões são os antepassados diretos dos concílios do <a href="#vol-vi">vol. VI</a>.
+@ 731d9178
+<strong>Hierarquia regional.</strong> Os bispos das grandes cidades (Roma, Alexandria, Antioquia, Cartago) exerciam uma liderança informal sobre regiões mais vastas. O cânone 6 de Niceia chamar-lhe-ia mais tarde "costume antigo" (<a href="#vii-2">VII.2</a>).
+@ 135a3d36
+<strong>Comunicação.</strong> As cartas de comunhão e de paz permitiam aos cristãos viajar e ser acolhidos. Os bispos comunicavam uns aos outros a sua eleição.
+@ 7ac4e7e5
+<strong>Propriedade.</strong> As Igrejas possuíam cemitérios e edifícios. A restituição de Galieno (260) e a decisão de Aureliano no caso de Paulo de Samósata (272) mostram que o Estado reconhecia a propriedade coletiva cristã. Aureliano ordenou que o edifício da igreja "fosse entregue àqueles a quem os bispos de Itália e da cidade de Roma o adjudicassem" (Eusébio, <em>HE</em> 7.30.19, NPNF II/1). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ ec5efb0c
+<strong>Caridade.</strong> Cuidado organizado de viúvas, órfãos, doentes, presos e mortos, como em Roma em 251 (cap. 8). Observadores pagãos, incluindo o imperador Juliano um século depois, comentaram-no.
+@ 39d1a8b4
+<strong>Dimensão.</strong> Por volta de 300, os cristãos eram talvez um décimo da população do império, distribuídos de forma desigual. É uma estimativa, não uma contagem (<a href="#iv-1">IV.1</a>).<sup class="fn"><a id="fnr-iii-11-2" href="#fn-iii-11-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 1a8bd1c1
+Esta é a Igreja que Constantino encontrou em 312: organizada, dividida pelas suas próprias disputas e habituada a resolvê-las por meio de bispos reunidos em concílio.
+@ d7137537
+Esta é a Igreja que Constantino encontrou em 312: organizada, dividida pelas suas próprias disputas e habituada a resolvê-las por meio de bispos reunidos em concílio. O <a href="#vol-iv">vol. IV</a> continua a história.
+@ dbba3500
+Em profundidade
+@ 3029fb91
+Números, dinheiro e sínodos antes de Constantino
+@ 69cb9541
+Quantos cristãos havia? Não existe nenhum recenseamento, pelo que todos os números são estimativas. Um modelo muito discutido (Rodney Stark, 1996) sugere um crescimento de cerca de 40 por cento por década, de talvez um milhar no ano 40 para mais de seis milhões por volta de 300, cerca de um décimo do império. Outros historiadores pensam que o número para 300 era mais baixo. Os cristãos concentravam-se nas cidades e no Oriente: a Ásia Menor, a Síria, o Egito e o Norte de África tinham muitos mais do que a Gália ou a Hispânia.
+@ 2746cd9c
+As Igrejas possuíam bens, embora o seu estatuto jurídico no direito romano fosse incerto. A carta de Licínio de 313 (ver o texto completo) ordena a devolução dos edifícios "que não pertenciam a indivíduos, mas à sua corporação", o que mostra que as Igrejas eram donas de locais de reunião. O bispo Cornélio de Roma escreveu por volta de 251 que a sua Igreja sustentava 46 presbíteros, 7 diáconos, 7 subdiáconos, 42 acólitos, 52 exorcistas, leitores e porteiros, e mais de 1500 viúvas e necessitados.
+@ 9ca515bd
+Os bispos reuniam-se em sínodos regionais para resolver disputas, uma prática visível na controvérsia pascal da década de 190, em Cartago sob Cipriano na de 250 e em Antioquia contra Paulo de Samósata em 268. O bispo da capital provincial (metrópole) foi adquirindo gradualmente um papel de presidência; Niceia viria a confirmá-lo (VII.2). As cartas entre Igrejas, levadas por viajantes, mantinham esta rede unida.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 7799edf8
+A relação entre dioceses, metropolitas e sínodos continua a ser uma questão viva no diálogo católico-ortodoxo e nas disputas eclesiais sobre a autoridade.
+@ efa0357b
+Ideias principais
+@ baec3bcf
+A temporada 3 num relance
