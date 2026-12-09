@@ -1,0 +1,54 @@
+# vi-1 · español · traducido del inglés con ayuda de IA
+@ aaa65fd2
+A. Contexto histórico
+@ c0150617
+La disputa entre Arrio y el obispo Alejandro de Alejandría (desde c. 318–321) había dividido al episcopado oriental. Constantino acababa de convertirse en emperador único (324) y quería la unidad religiosa. Había además otras cuestiones pendientes: la fecha de la Pascua y el cisma meleciano en Egipto. Relato en el <a href="#iv-5">vol. IV, cap. 5–6</a>.
+@ 6c503800
+B. Participantes
+@ 9829b231
+Entre unos 250 y 300 obispos, en su inmensa mayoría del Oriente griego; la tradición fijó después la cifra en 318. Figuras principales: Alejandro de Alejandría con su diácono Atanasio; Eustacio de Antioquía; Eusebio de Cesarea; Eusebio de Nicomedia; Marcelo de Ancira; Osio de Córdoba. El papa Silvestre no asistió y estuvo representado por los presbíteros Vito y Vicente. También llegaron obispos de Persia (en algunas listas de firmas figura un "Juan el Persa"), Armenia y Gotia.<sup class="fn"><a id="fnr-vi-1-1" href="#fn-vi-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 04f2d040
+C. Contexto político
+@ 7bc84d58
+Constantino convocó el concilio, pagó los viajes, lo inauguró en persona y participó en el debate. Eusebio le atribuye haber propuesto o respaldado el <em>homoousios</em>. Las sentencias de destierro del concilio se ejecutaron con la autoridad imperial.
+@ c058b5e5
+D. Cuestiones teológicas
+@ bbe796e1
+Si el Hijo es eterno y del mismo ser divino que el Padre, o una criatura traída a la existencia por voluntad del Padre. Qué términos podían expresar la respuesta sin caer en el modalismo (sabelianismo).
+@ 3036021b
+E. Argumentos enfrentados
+@ f7e298e9 q b=rv1909:COL.1.15
+<strong>Arrio y sus simpatizantes:</strong> solo el Padre es ingénito y sin principio; decir que el Hijo es "de la sustancia del Padre" implica división o emanación en Dios; la Escritura llama al Hijo "el primogénito de toda criatura" (Col 1,15) y "creado" (Prov 8,22, LXX). <strong>Alejandro y sus aliados:</strong> la Escritura llama al Hijo Dios, Verbo, Sabiduría e Imagen, eterno con el Padre (Jn 1,1; Heb 1,3); una criatura no puede revelar ni salvar; "Padre" implica un Hijo eterno. Muchos obispos se sentían incómodos con una terminología no bíblica, pero más aún con las afirmaciones de Arrio.
+@ 453e04da
+F. Decisiones
+@ 2550ddd7
+El credo con anatemas; veinte cánones (entre ellos el canon 6 sobre Alejandría, Roma y Antioquía, el canon 7 sobre Jerusalén y el canon 19 sobre los seguidores de Pablo de Samosata); un arreglo del cisma meleciano; una decisión a favor de una Pascua común. Arrio fue desterrado con Teonas y Segundo.
+@ ff2d6b8c
+G. Recepción
+@ 92d20f98
+Aceptado por todas las Iglesias históricas: católica, ortodoxa bizantina, ortodoxa oriental, la Iglesia del Oriente (adoptado en el sínodo persa de 410) y las principales confesiones protestantes. Sin embargo, en las décadas posteriores a 325 su credo fue disputado y a menudo eludido. Su autoridad solo quedó asegurada entre las décadas de 360 y 380 (<a href="#iv-7">vol. IV, cap. 7</a>).
+@ 598872ab
+H. Consecuencias
+@ 87c04c99
+A corto plazo: conflicto renovado, la rehabilitación de Arrio (que murió en 336, antes de poder ser readmitido a la comunión) y el destierro de Atanasio. A largo plazo: el precedente de concilios convocados por el emperador que emiten credos vinculantes, y el uso en el dogma de un lenguaje técnico no bíblico.
+@ 45c9a0c6
+I. Fuentes primarias
+@ 9fc2f20e q
+El credo (citado entero en el <a href="#iv-6">vol. IV, cap. 6</a>). Canon 6:
+<blockquote class="src" data-q="Q24"><p>Prevalezcan las antiguas costumbres de Egipto, Libia y la Pentápolis, de modo que el obispo de Alejandría tenga jurisdicción sobre todas ellas, pues lo mismo es costumbre también para el obispo de Roma.</p><cite>Nicea, canon 6. Traducido por nosotros de la versión inglesa de Percival, NPNF II/14 (1900), cotejada palabra por palabra con el texto de CCEL. <a class="qreg T" href="#reg-Q24" title="Cotejada con el texto de la edición">Q24 · cotejada</a></cite></blockquote>
+@ a663a886
+J. Controversias históricas
+@ 903ac847
+El número de participantes; hasta qué punto Constantino dio forma al credo; si el <em>homoousios</em> lo propuso Osio o la delegación occidental; la autenticidad de los "cánones de Nicea" árabes, que son compilaciones posteriores (<a href="#ref-myths">Ideas erróneas</a>). El canon 6 se lee de maneras distintas. Los comentaristas católicos suelen ver en él el reconocimiento de una autoridad romana preexistente usada como modelo. Los ortodoxos y muchos historiadores lo leen como el reconocimiento de una autoridad regional supra-metropolitana, con Roma citada como paralelo.<sup class="fn"><a id="fnr-vi-1-2" href="#fn-vi-1-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 99e6a826
+K. Legado
+@ b63112b8 q
+El momento definitorio de la ortodoxia trinitaria y el modelo de concilio general. Su 1700.º aniversario lo conmemoraron juntos el papa León XIV, el patriarca ecuménico Bartolomé y otros líderes cristianos en İznik el 28 de noviembre de 2025. Su declaración conjunta del 29 de noviembre llamó al concilio "un acontecimiento providencial de unidad".<sup class="fn"><a id="fnr-vi-1-3" href="#fn-vi-1-3" aria-label="Nota 3">3</a></sup>
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 5b096c54
+La temporada 6 de un vistazo
+@ 0893edce
+Por qué importa hoy
+@ 83d385d1
+Nicea fijó el credo, las reglas de la fecha de Pascua y cánones que el derecho eclesiástico aún cita.

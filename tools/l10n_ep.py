@@ -18,8 +18,9 @@ content/l10n/ep/<lang>/<id>.txt:
 <hash> is the first 8 hex digits of the SHA-1 of the English block, so a block whose English has changed shows as
 stale. Flags: q = the block quotes a source that is not the Bible, in our own translation (the page offers the
 English); b=<edition>:<BOOK.c.v>[,<BOOK.c.v>…] = the block quotes those verses of the Bible in that public-domain
-edition (rv1909 for Spanish, lsg1910 for French, bpm for Portuguese, svd for Arabic). The check requires every
-quotation of four or more words in that block, and at least one quotation, to be the edition's own words.
+edition (rv1909 for Spanish, lsg1910 for French, bpm for Portuguese, svd for Arabic). The check requires at least one
+quotation in that block to be the edition's own words, and every quotation of four or more words to be too, unless
+the block is also flagged q (then its other quotations are the non-Bible ones).
 
     python3 tools/l10n_ep.py --verses ED FILE REF…   keep these verses of edition ED, from an eBible VPL file (or, for
                                                      svd, from site/bible/arb when FILE is -)
@@ -127,7 +128,7 @@ def norm(t):
 QUOTE = re.compile(r'"([^"]+)"|“([^”]+)”|«\s*([^»]+?)\s*»|‘([^’]+)’')
 
 
-def bible_ok(html_, ed, refs):
+def bible_ok(html_, ed, refs, other=False):
     text = re.sub(r'<[^>]+>', '', html_).replace('&quot;', '"')
     have = verses(ed); missing = [r for r in refs if r not in have]
     if missing: return 'no text kept for %s in %s' % (', '.join(missing), ed)
@@ -135,7 +136,7 @@ def bible_ok(html_, ed, refs):
     qs = [next(g for g in m.groups() if g) for m in QUOTE.finditer(text)]
     hits = [q for q in qs if norm(q) and norm(q) in src]
     bad = [q for q in qs if len(norm(q).split()) >= 4 and norm(q) not in src]
-    if bad: return 'quotes words that are not in %s %s: %s' % (BIBLES[ed][0], ', '.join(refs), bad[0])
+    if bad and not other: return 'quotes words that are not in %s %s: %s' % (BIBLES[ed][0], ', '.join(refs), bad[0])
     if not hits: return 'has no quotation from %s %s' % (BIBLES[ed][0], ', '.join(refs))
     return ''
 
@@ -159,7 +160,7 @@ def build(lang, eid):
             ed, _, refs = t['b'].partition(':')
             if ed != LANG_BIBLE[lang]: bad.append('%s: the Bible quoted in %s is %s, not %s' % (where, lang, LANG_BIBLE[lang], ed))
             else:
-                why = bible_ok(t['html'], ed, [r.replace('.', ' ', 1).replace('.', ':') for r in refs.split(',')])
+                why = bible_ok(t['html'], ed, [r.replace('.', ' ', 1).replace('.', ':') for r in refs.split(',')], t['q'])
                 if why: bad.append('%s %s' % (where, why))
     if bad: sys.exit('l10n_ep: content/l10n/ep/%s/%s.txt:\n  %s' % (lang, eid, '\n  '.join(bad)))
     d = {'lang': lang, 'id': eid, 'n': len(en), 'b': [t['html'] for t in tr],
