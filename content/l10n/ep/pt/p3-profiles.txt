@@ -1,0 +1,71 @@
+# p3-profiles · português · traduzido do inglês com ajuda de IA
+@ f20ecc59
+Igreja católica romana
+@ 35d3e7b1
+<strong>Origens:</strong> afirma a continuidade com a Igreja apostólica através da sé de Roma; a sua história, nos vols. II–XV. <strong>Governo:</strong> o papa com o colégio dos bispos; Código de Direito Canónico (1983). <strong>Culto:</strong> a missa do rito romano (e outros ritos latinos); sete sacramentos. <strong>Doutrina:</strong> 21 concílios ecuménicos; <em>Catecismo da Igreja Católica</em> (1992). <strong>Escritura:</strong> 73 livros. <strong>Distribuição:</strong> 1406 milhões de batizados no fim de 2023 (<a class="bib" href="#bib-ase2023">Annuarium Statisticum 2023</a>); as maiores comunidades estão na América Latina, na Europa, em África e nas Filipinas. <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 544a8a8f
+Igrejas católicas orientais
+@ a4098551
+23 Igrejas <em>sui iuris</em> em plena comunhão com Roma, que seguem as tradições bizantina, alexandrina, antioquena, arménia e siríaca oriental: por exemplo, a Igreja greco-católica ucraniana, a siro-malabar, a <button type="button" class="gl" data-term="maronite">maronita</button>, a <button type="button" class="gl" data-term="melkite">melquita</button> e a caldeia. <strong>Direito:</strong> Código dos Cânones das Igrejas Orientais (1990). Ver <a href="#xiii-6">XIII.6</a>. Ao todo, talvez 18 a 20 milhões de fiéis. <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 13f02a13
+Igreja ortodoxa
+@ 4c0a9c14
+<strong>Origens:</strong> a Igreja imperial bizantina do primeiro milénio; separou-se de Roma ao longo de séculos (vol. IX). <strong>Governo:</strong> Igrejas autocéfalas (de 14 a 17 consoante o reconhecimento), cada uma com o seu <button type="button" class="gl" data-term="synod">sínodo</button>; o <button type="button" class="gl" data-term="patriarch">patriarca</button> ecuménico é «primeiro entre iguais». <strong>Culto:</strong> a Divina Liturgia bizantina; sete ou mais «mistérios» (o número não está fixado dogmaticamente). <strong>Doutrina:</strong> sete concílios ecuménicos; a Santa Tradição. <strong>Distribuição:</strong> estimada habitualmente em cerca de 220–260 milhões; Rússia, Ucrânia, Roménia, Grécia, Sérvia, Bulgária, Geórgia, Médio Oriente e a <button type="button" class="gl" data-term="diaspora">diáspora</button>.<sup class="fn"><a id="fnr-p3-profiles-1" href="#fn-p3-profiles-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 96a7862d
+Igrejas ortodoxas orientais
+@ a39d30b5
+As Igrejas ortodoxas copta, siríaca, arménia, etíope, eritreia e malankara. Aceitam três concílios e professam uma cristologia <button type="button" class="gl" data-term="miaphysite">miafisita</button> (<a href="#v-2">V.2</a>). Estão em comunhão umas com as outras e cada uma é autocéfala. Liturgias antigas em copta, siríaco, arménio e ge'ez. Estimadas habitualmente em cerca de 60–80 milhões, das quais a Igreja etíope é a maior parte. <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 659d81b6
+Igreja Assíria do Oriente
+@ 52697dd2
+A histórica Igreja do Oriente (<a href="#v-1">V.1</a>). <button type="button" class="gl" data-term="catholicos">Catolicós</button>-patriarca (Mar Awa III desde 2021), com sede em Erbil desde 2015. Liturgia siríaca oriental (Addai e Mari). Aceita os concílios de 325 e 381. Fiéis no Iraque, no Irão, na Síria, na Índia e numa grande diáspora; o total é geralmente dado como várias centenas de milhares. <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ e4bf7c15
+Antiga Igreja do Oriente
+@ 8062e249
+Separou-se da Igreja Assíria em 1968, por causa do calendário e da sucessão hereditária. Sede em Bagdade. Houve conversações de reunificação com a Igreja Assíria a intervalos; as mais recentes fracassaram em 2022. O catolicós-patriarca Gewargis III Younan foi eleito em novembro de 2022 e consagrado em Bagdade a 9 de junho de 2023. <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ a86c001e
+Igrejas luteranas
+@ a08cbc2b
+<strong>Origens:</strong> a Reforma de Wittenberg (<a href="#xi-2">XI.2</a>). <strong>Confissões:</strong> o <em>Livro de Concórdia</em> (1580). <strong>Organização:</strong> variada; episcopal na Escandinávia e no Báltico (algumas na sucessão histórica), sinodal noutros lugares. <strong>Culto:</strong> o Serviço Divino litúrgico; dois sacramentos, com apreço pela confissão. <strong>Organismos mundiais:</strong> a Federação Luterana Mundial; o mais conservador Conselho Luterano Internacional (incluindo o Sínodo de Missouri). O maior crescimento dá-se na Etiópia (Mekane Yesus) e na Tanzânia.<sup class="fn"><a id="fnr-p3-profiles-2" href="#fn-p3-profiles-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ af42384e
+Comunhão anglicana
+@ 2809cb66
+<strong>Origens:</strong> a Reforma inglesa (<a href="#xi-5">XI.5</a>). <strong>Instrumentos de unidade:</strong> o arcebispo da Cantuária, a Conferência de Lambeth, o Conselho Consultivo Anglicano e a Reunião dos Primazes. As províncias são autónomas. <strong>Formulários:</strong> os Trinta e Nove Artigos, o Livro de Oração Comum e o Ordinal; o Quadrilátero de Chicago–Lambeth (1886/88). <strong>Distribuição:</strong> as maiores províncias estão em África (Nigéria, Uganda). Dividida desde 2003–08 por causa da sexualidade (<a href="#xv-8">XV.8</a>).<sup class="fn"><a id="fnr-p3-profiles-3" href="#fn-p3-profiles-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ ba73606e
+Igrejas reformadas e presbiterianas
+@ 1918afba
+<strong>Origens:</strong> Zurique e Genebra (<a href="#xi-3">XI.3</a>). <strong>Confissões:</strong> Heidelberg, a Belga, Dort, Westminster e outras. <strong>Organização:</strong> presbiteriana, com ministros e presbíteros em conselhos, presbitérios e sínodos; os congregacionalistas são uma tradição afim. <strong>Culto:</strong> centrado na pregação; dois sacramentos. <strong>Organismos mundiais:</strong> a Comunhão Mundial de Igrejas Reformadas; também a mais conservadora World Reformed Fellowship. Grandes comunidades na Coreia, na Indonésia, na África Austral, no Brasil e na Hungria. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 2ef14af7
+Igrejas metodistas / wesleyanas
+@ 709d27e6
+<strong>Origens:</strong> o avivamento dos Wesley (<a href="#xiv-3">XIV.3</a>). <strong>Organização:</strong> conexional, governada por conferências; bispos na tradição norte-americana. <strong>Doutrina:</strong> arminiana; a certeza da salvação; a santificação; os Sermões e as Notas de Wesley; os Artigos de Religião (1784). Inclui as Igrejas de santidade, como os nazarenos. <strong>Organismo mundial:</strong> o Conselho Metodista Mundial.<sup class="fn"><a id="fnr-p3-profiles-4" href="#fn-p3-profiles-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ bfa7f297
+Igrejas batistas
+@ 1a6a36be
+<strong>Origens:</strong> os separatistas ingleses (1609–12) (<a href="#xi-5">XI.5</a>). <strong>Traços próprios:</strong> o batismo de crentes por imersão; a autonomia da congregação; a liberdade religiosa; a «competência da alma». Há correntes gerais (arminianas) e particulares (calvinistas). <strong>Organismo mundial:</strong> a Aliança Batista Mundial. A Convenção Batista do Sul, a maior denominação protestante dos Estados Unidos, saiu dela em 2004. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 6bba944b
+Igrejas anabatistas
+@ 9813e611
+Menonitas, amish, huteritas e irmãos (<a href="#xi-4">XI.4</a>). O batismo de crentes, o discipulado, a não violência e a comunidade de fé. <strong>Organismo mundial:</strong> a Conferência Menonita Mundial; as maiores Igrejas nacionais estão agora em África (R. D. do Congo, Etiópia) e na Índia. No total, cerca de 2 milhões. <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 4a50e6e8
+Igrejas pentecostais
+@ e71fa74d
+<strong>Origens:</strong> Topeka e a Rua Azusa (<a href="#xv-3">XV.3</a>). <strong>Traços próprios:</strong> o batismo no Espírito Santo, os dons espirituais, a cura divina e a expectativa do regresso de Cristo. Denominações clássicas (Assembleias de Deus, Igreja de Deus em Cristo, Igreja do Evangelho Quadrangular) e muitas Igrejas independentes. Os pentecostais unicistas não são trinitários. A maior presença é na América Latina, em África e na Ásia. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ e0245da9
+Igreja Adventista do Sétimo Dia
+@ a7af0187
+<strong>Origens:</strong> o movimento milerita; organizada em 1863 (<a href="#xiv-5">XIV.5</a>). <strong>Traços próprios:</strong> o sábado como dia de descanso; o regresso iminente de Cristo; o santuário celeste e o juízo investigativo; a imortalidade condicional (nenhuma existência consciente depois da morte até à ressurreição); a mensagem de saúde; o ministério profético de Ellen G. White. <strong>Organização:</strong> a Conferência Geral. Cerca de 22–23 milhões de membros batizados (estatísticas da Igreja).<sup class="fn"><a id="fnr-p3-profiles-5" href="#fn-p3-profiles-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ f592dbf3
+Movimentos independentes e outros
+@ 7b92463e
+As Igrejas de iniciativa africana (kimbanguista, aladura, Igreja Cristã de Sião); as igrejas domésticas chinesas; as Igrejas não denominacionais e «em rede»; os quakers (Sociedade Religiosa dos Amigos); as Igrejas de Cristo; os veterocatólicos; e outros. Os movimentos que rejeitam a doutrina trinitária de Niceia, como os Santos dos Últimos Dias e as Testemunhas de Jeová, são referidos em <a href="#xiv-5">XIV.5</a>. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 8ec7f109
+Onde se passa este episódio
+@ efa0357b
+Ideias principais
+@ 1eb840e8
+Origens: afirma a continuidade com a Igreja apostólica através da sé de Roma; a sua história, nos vols. II–XV.
+@ a77a511c
+23 Igrejas sui iuris em plena comunhão com Roma, que seguem as tradições bizantina, alexandrina, antioquena, arménia e siríaca oriental: por exemplo, a Igreja greco-católica ucraniana, a siro-malabar, a maronita, a melquita e a caldeia.
+@ 8a841683
+Origens: a Igreja imperial bizantina do primeiro milénio; separou-se de Roma ao longo de séculos (vol. IX).
