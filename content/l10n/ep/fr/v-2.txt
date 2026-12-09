@@ -1,0 +1,67 @@
+# v-2 · français · traduit de l’anglais avec l’aide de l’IA
+@ 8143fbc4
+Chalcédoine ne produisit pas une rupture immédiate et nette.
+@ 29a848bf
+Église copte orthodoxe
+@ d048ca5e
+Chalcédoine ne produisit pas une rupture immédiate et nette. Elle ouvrit plus d’un siècle de <button type="button" class="gl" data-term="reception">réception</button> contestée. En Égypte et dans une grande partie de la Syrie, de larges pans de l’Église estimaient que le concile avait trahi Cyrille. Les empereurs tour à tour imposèrent Chalcédoine, tentèrent de l’écarter et cherchèrent des formules de compromis. Des hiérarchies séparées, et donc des Églises séparées, apparurent progressivement, surtout entre les années 510 et 570. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 424bc7dc
+Résistance et compromis (451–518)
+@ 99448d28
+<strong>Égypte.</strong> Après la déposition de Dioscore, le <button type="button" class="gl" data-term="chalcedonian">chalcédonien</button> Protérius fut installé à Alexandrie. Il fut lynché en 457. On consacra alors l’antichalcédonien Timothée Élure, et Alexandrie eut des évêques rivaux pendant de longues périodes. La Palestine connut une révolte monastique en 451–453.
+@ 9646c230 q
+<strong>L’Hénotique (482).</strong> L’empereur Zénon, avec Acace de Constantinople, promulgua un « instrument d’union ». Il affirmait Nicée, Constantinople et Éphèse ainsi que les douze anathématismes de Cyrille, condamnait Nestorius et Eutychès, et passait Chalcédoine sous silence, condamnant quiconque pensait autrement « que ce soit à Chalcédoine ou dans quelque <button type="button" class="gl" data-term="synod">synode</button> que ce soit ». Il ne satisfit pleinement aucun des deux camps.<sup class="fn"><a id="fnr-v-2-1" href="#fn-v-2-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 806b157f
+<strong>Le schisme acacien (484–519).</strong> Le pape Félix III excommunia Acace pour ce compromis, ouvrant la première rupture prolongée de la communion entre Rome et Constantinople. Elle ne prit fin qu’en 519, lorsque l’empereur Justin Ier et le <button type="button" class="gl" data-term="patriarch">patriarche</button> Jean II acceptèrent la <em>Formule d’Hormisdas</em>. Ce document affirmait Chalcédoine et le Tome et rayait Acace et ses successeurs des <button type="button" class="gl" data-term="diptychs">diptyques</button>. Ses revendications pour le siège romain sont examinées au <a href="#vii-4">vol. VII, ch. 4</a>. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 855e1b79 q
+<strong>Sévère d’Antioche.</strong> Patriarche d’Antioche à partir de 512, Sévère fut le plus important théologien du mouvement antichalcédonien. Il fut déposé sous Justin Ier en 518. Cyrillien systématique, il rejetait Eutychès aussi fermement que Nestorius. Il affirmait que l’humanité du Christ est complète et consubstantielle à la nôtre, mais tenait qu’après l’union il fallait parler d’« une seule nature incarnée » et d’« une seule <button type="button" class="gl" data-term="hypostasis">hypostase</button> composée », et que « deux natures » après l’union impliquait la division.<sup class="fn"><a id="fnr-v-2-2" href="#fn-v-2-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 15d57462
+Des hiérarchies séparées (518–v. 580)
+@ ff320e99
+À partir de 518, Justin Ier et Justinien (527–565) écartèrent les évêques antichalcédoniens de Syrie. Théodora (m. 548), épouse de Justinien, protégea au palais des chefs antichalcédoniens exilés. L’étape décisive fut la consécration de nouveaux évêques indépendants de l’Église impériale. Vers 542/543, à la demande du souverain arabe ghassanide al-Harith et avec le soutien de Théodora, le moine <strong>Jacques Baradée</strong> fut consacré évêque d’Édesse. Voyageant déguisé, il aurait ordonné des dizaines d’évêques et des milliers de clercs avant sa mort en 578.<sup class="fn"><a id="fnr-v-2-3" href="#fn-v-2-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Ses adversaires appelèrent son Église « jacobite », nom que l’Église syriaque orthodoxe ne se donne pas.
+@ 24b3ce19
+Justinien tenta aussi une réconciliation théologique. Il promut la théologie « néo-chalcédonienne », qui lisait Chalcédoine à travers Cyrille, et condamna les « <button type="button" class="gl" data-term="three chapters">Trois Chapitres</button> » (écrits de Théodore, Théodoret et Ibas). Cette condamnation fut l’œuvre de <a href="#vi-5">Constantinople II (553)</a>. Elle ne parvint pas à ramener les antichalcédoniens et provoqua un schisme en Occident (voir vol. VI). Les tentatives d’union du VIIe siècle par le monoénergisme et le <button type="button" class="gl" data-term="monothelitism">monothélisme</button> échouèrent de même (<a href="#vi-6">Constantinople III</a>). Les conquêtes arabes des années 630–640 soustrayèrent ensuite l’Égypte et la Syrie au contrôle impérial, et la séparation devint définitive. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ d69816ea
+Les Églises orthodoxes orientales
+@ 4041605c
+La communion orthodoxe orientale actuelle compte six Églises en pleine communion entre elles. Elles reçoivent les trois premiers conciles (Nicée, Constantinople, Éphèse) et rejettent Chalcédoine et les conciles ultérieurs.
+@ 60bc8e43
+L’Église majoritaire d’Égypte, qui continue la lignée des papes d’Alexandrie par Dioscore et Timothée Élure. Son chef est le pape d’Alexandrie et patriarche du siège de saint Marc. Le copte (dernier stade de l’égyptien) fut sa langue liturgique et littéraire. L’arabe s’imposa dans l’usage quotidien entre le Xe et le XIIIe siècle environ.<sup class="fn"><a id="fnr-v-2-4" href="#fn-v-2-4" aria-label="Note 4">4</a></sup>
+@ e3ae7cb4
+Église syriaque orthodoxe d’Antioche
+@ c505bb31
+Elle descend de Sévère et de Jacques Baradée. Son patriarche, qui porte le titre d’Antioche, a résidé en divers lieux, dont le monastère de Mor Hananyo près de Mardin, Homs et, depuis 1959, Damas. Sa liturgie est en syriaque.
+@ 22b45524
+Église apostolique arménienne
+@ 936c99bf
+La conversion royale de l’Arménie sous Tiridate et Grégoire l’Illuminateur est traditionnellement datée de 301. Beaucoup d’historiens préfèrent v. 314. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> L’Arménie n’envoya pas d’évêques à Chalcédoine : en 451, elle combattait la Perse à la bataille d’Avarayr. Les synodes arméniens de Dvin en 506 et vers 555 alignèrent l’Église sur l’<button type="button" class="gl" data-term="henotikon">Hénotique</button>, puis rejetèrent Chalcédoine, en partie par réaction contre l’influence de l’Église de l’Orient soutenue par la Perse. Le contenu exact et les dates de ces synodes sont débattus.<sup class="fn"><a id="fnr-v-2-5" href="#fn-v-2-5" aria-label="Note 5">5</a></sup> Son chef est le <button type="button" class="gl" data-term="catholicos">catholicos</button> de tous les Arméniens à Etchmiadzine. Il existe aussi un catholicossat de Cilicie, aujourd’hui à Antélias, au Liban.
+@ 484865a9
+Église orthodoxe éthiopienne tewahedo
+@ 3d75eda1
+Le roi Ezana d’Aksoum adopta le christianisme au milieu du IVe siècle ; ses monnaies passent des symboles païens à la croix. Frumence fut consacré évêque par Athanase. Pendant seize siècles, le <button type="button" class="gl" data-term="metropolitan">métropolite</button> d’Éthiopie (l’<em>abouna</em>) fut un moine égyptien envoyé d’Alexandrie. L’Église obtint l’<button type="button" class="gl" data-term="autocephaly">autocéphalie</button> par étapes : un archevêque éthiopien en 1948–51 et un patriarche en 1959. <em>Tewahedo</em> signifie « rendu un », allusion à l’union des natures dans le Christ.<sup class="fn"><a id="fnr-v-2-6" href="#fn-v-2-6" aria-label="Note 6">6</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 9bc5a001
+Église orthodoxe érythréenne tewahedo
+@ 674d4e15
+Elle s’est séparée de l’Église éthiopienne après l’indépendance de l’Érythrée (1993). Son autocéphalie lui fut accordée par l’Église copte orthodoxe dans les années 1990, et son premier patriarche fut intronisé en 1998. L’Église éthiopienne ne reconnut pas d’abord la séparation. Dans les années 2000, le gouvernement érythréen écarta le patriarche Antonios, destitution que l’Église copte et d’autres ne tinrent pas pour canonique. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 39b2dd68
+Église orthodoxe syrienne malankare
+@ 8a387f5e
+Une branche des chrétiens de saint Thomas du Kerala. Après la latinisation portugaise (synode de Diamper, 1599), le serment de la croix de Coonan (1653) rejeta l’autorité des jésuites. L’évêque Grégorios Abdul Jaleel de Jérusalem arriva en 1665 et apporta la liturgie et l’allégeance syriaques occidentales (syriaques orthodoxes). Un catholicat fut établi en Inde en 1912. Les querelles sur la question de savoir si l’Église est autocéphale ou soumise au patriarche syriaque orthodoxe d’Antioche ont divisé la communauté. Ce dernier parti forme aujourd’hui l’Église chrétienne syrienne jacobite, qui fait partie de l’Église syriaque orthodoxe. Le différend est monté à plusieurs reprises jusqu’à la Cour suprême de l’Inde.<sup class="fn"><a id="fnr-v-2-7" href="#fn-v-2-7" aria-label="Note 7">7</a></sup>
+@ 8a1db4b6
+Les chrétiens de saint Thomas sont aujourd’hui répartis entre plusieurs Églises : les Églises catholiques syro-malabare et syro-malankare, les Églises orthodoxe malankare et syrienne jacobite, l’Église syrienne Mar Thoma (réformée au XIXe siècle sous influence anglicane), et d’autres. L’Église syrienne chaldéenne de Thrissur appartient à l’Église assyrienne de l’Orient.
+@ 3dcbb332
+Toutes les communautés chrétiennes de ces régions ne sont pas orthodoxes orientales. L’Égypte et la Syrie ont aussi des patriarcats grecs orthodoxes (chalcédoniens, historiquement « <button type="button" class="gl" data-term="melkite">melkites</button> », du syriaque « impérial ») et des Églises catholiques orientales. L’<strong>Église maronite</strong> du Liban est issue de la communauté monastique de saint Maron, dans le milieu chalcédonien du nord de la Syrie. Son histoire au VIIe siècle, y compris la question du monothélisme, est débattue. Elle sera traitée en détail au volume XIII.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ b0160fa3
+Coptes, Arméniens, Éthiopiens, Syriaques et chrétiens malankars forment la famille orthodoxe orientale, forte de millions de fidèles souvent sous pression.
+@ efa0357b
+À retenir
+@ 3ed50c17
+<b>Des hiérarchies séparées (518–v. 580).</b> À partir de 518, Justin Ier et Justinien (527–565) écartèrent les évêques antichalcédoniens de Syrie.
+@ 8fe1e50e
+<b>Les Églises orthodoxes orientales.</b> La communion orthodoxe orientale actuelle compte six Églises en pleine communion entre elles.
+@ 62b72f5d
+La saison 5 en un coup d’œil

@@ -1,0 +1,67 @@
+# v-2 · español · traducido del inglés con ayuda de IA
+@ 8143fbc4
+Calcedonia no produjo una ruptura inmediata y limpia.
+@ 29a848bf
+Iglesia ortodoxa copta
+@ d048ca5e
+Calcedonia no produjo una ruptura inmediata y limpia. Produjo más de un siglo de <button type="button" class="gl" data-term="reception">recepción</button> disputada. En Egipto y en buena parte de Siria, amplios sectores de la Iglesia consideraron que el concilio había traicionado a Cirilo. Los emperadores impusieron Calcedonia, intentaron dejarla de lado o buscaron fórmulas de compromiso, alternativamente. Las jerarquías separadas, y por tanto las Iglesias separadas, surgieron poco a poco, sobre todo entre las décadas de 510 y 570. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 424bc7dc
+Resistencia y compromiso (451–518)
+@ 99448d28
+<strong>Egipto.</strong> Tras la deposición de Dióscoro se instaló en Alejandría al <button type="button" class="gl" data-term="chalcedonian">calcedoniano</button> Proterio. Fue linchado en 457. Entonces se consagró al anticalcedoniano Timoteo Eluro, y Alejandría tuvo obispos rivales durante largos periodos. Palestina vivió una revuelta monástica en 451–453.
+@ 9646c230 q
+<strong>El Henotikon (482).</strong> El emperador Zenón, con Acacio de Constantinopla, promulgó un "instrumento de unión". Afirmaba Nicea, Constantinopla y Éfeso y los doce anatemas de Cirilo, condenaba a Nestorio y a Eutiques, y pasaba en silencio sobre Calcedonia, condenando a quien pensara de otro modo "ya sea en Calcedonia o en cualquier <button type="button" class="gl" data-term="synod">sínodo</button>". No satisfizo del todo a ninguna de las partes.<sup class="fn"><a id="fnr-v-2-1" href="#fn-v-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 806b157f
+<strong>El cisma acaciano (484–519).</strong> El papa Félix III excomulgó a Acacio por este compromiso, y se abrió la primera ruptura prolongada de la comunión entre Roma y Constantinopla. Solo terminó en 519, cuando el emperador Justino I y el <button type="button" class="gl" data-term="patriarch">patriarca</button> Juan II aceptaron la <em>Fórmula de Hormisdas</em>. Ese documento afirmaba Calcedonia y el Tomo y borraba a Acacio y a sus sucesores de los <button type="button" class="gl" data-term="diptychs">dípticos</button>. Sus pretensiones para la sede romana se tratan en el <a href="#vii-4">vol. VII, cap. 4</a>. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 855e1b79 q
+<strong>Severo de Antioquía.</strong> Patriarca de Antioquía desde 512, Severo fue el teólogo más importante del movimiento anticalcedoniano. Fue depuesto bajo Justino I en 518. Cirilista sistemático, rechazaba a Eutiques con la misma firmeza que a Nestorio. Afirmaba que la humanidad de Cristo es completa y consustancial a la nuestra, pero insistía en que después de la unión debía hablarse de "una sola naturaleza encarnada" y de "una sola <button type="button" class="gl" data-term="hypostasis">hipóstasis</button> compuesta", y en que "dos naturalezas" después de la unión implicaba división.<sup class="fn"><a id="fnr-v-2-2" href="#fn-v-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 15d57462
+Jerarquías separadas (518–c. 580)
+@ ff320e99
+Desde 518 Justino I y Justiniano (527–565) apartaron a los obispos anticalcedonianos de Siria. Teodora (m. 548), esposa de Justiniano, protegió en palacio a dirigentes anticalcedonianos desterrados. El paso decisivo fue la consagración de nuevos obispos independientes de la Iglesia imperial. Hacia 542/543, a petición del soberano árabe gasánida al-Harith y con el apoyo de Teodora, el monje <strong>Jacobo Baradeo</strong> fue consagrado obispo de Edesa. Viajando disfrazado, se dice que ordenó a decenas de obispos y miles de clérigos antes de morir en 578.<sup class="fn"><a id="fnr-v-2-3" href="#fn-v-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Sus adversarios llamaron a su Iglesia "jacobita", nombre que la Iglesia ortodoxa siríaca no usa para sí misma.
+@ 24b3ce19
+Justiniano también intentó una reconciliación teológica. Promovió la teología "neocalcedoniana", que leía Calcedonia a través de Cirilo, y condenó los "<button type="button" class="gl" data-term="three chapters">Tres Capítulos</button>" (escritos de Teodoro, Teodoreto e Ibas). Esa condena fue obra de <a href="#vi-5">Constantinopla II (553)</a>. No logró recuperar a los anticalcedonianos y provocó un cisma en Occidente (véase el vol. VI). Los intentos de unión del siglo VII mediante el monoenergismo y el <button type="button" class="gl" data-term="monothelitism">monotelismo</button> fracasaron igualmente (<a href="#vi-6">Constantinopla III</a>). Las conquistas árabes de las décadas de 630 y 640 sacaron después Egipto y Siria del control imperial, y la separación se volvió permanente. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ d69816ea
+Las Iglesias ortodoxas orientales
+@ 4041605c
+La actual comunión ortodoxa oriental está formada por seis Iglesias en plena comunión entre sí. Aceptan los tres primeros concilios (Nicea, Constantinopla, Éfeso) y rechazan Calcedonia y los concilios posteriores.
+@ 60bc8e43
+La Iglesia mayoritaria de Egipto, que continúa la línea de los papas alejandrinos a través de Dióscoro y Timoteo Eluro. Su cabeza es el papa de Alejandría y patriarca de la sede de San Marcos. El copto (la última fase del egipcio) fue su lengua litúrgica y literaria. El árabe se impuso en el uso diario aproximadamente entre los siglos X y XIII.<sup class="fn"><a id="fnr-v-2-4" href="#fn-v-2-4" aria-label="Nota 4">4</a></sup>
+@ e3ae7cb4
+Iglesia ortodoxa siríaca de Antioquía
+@ c505bb31
+Desciende de Severo y de Jacobo Baradeo. Su patriarca, que lleva el título de Antioquía, ha residido en diversos lugares, entre ellos el monasterio de Mor Hananyo cerca de Mardin, Homs y, desde 1959, Damasco. Su liturgia es en siríaco.
+@ 22b45524
+Iglesia apostólica armenia
+@ 936c99bf
+La conversión real de Armenia bajo Tiridates y Gregorio el Iluminador se fecha tradicionalmente en 301. Muchos historiadores prefieren c. 314. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Armenia no envió obispos a Calcedonia: en 451 combatía contra Persia en la batalla de Avarair. Los sínodos armenios de Dvin de 506 y c. 555 alinearon a la Iglesia con el <button type="button" class="gl" data-term="henotikon">Henotikon</button> y luego rechazaron Calcedonia, en parte como reacción a la influencia de la Iglesia del Oriente patrocinada por Persia. El contenido exacto y las fechas de estos sínodos se discuten.<sup class="fn"><a id="fnr-v-2-5" href="#fn-v-2-5" aria-label="Nota 5">5</a></sup> Su cabeza es el <button type="button" class="gl" data-term="catholicos">católicos</button> de todos los armenios en Echmiadzín. Existe también un catolicosado de Cilicia, hoy en Antelias (Líbano).
+@ 484865a9
+Iglesia ortodoxa tewahedo de Etiopía
+@ 3d75eda1
+El rey Ezana de Aksum adoptó el cristianismo a mediados del siglo IV; sus monedas pasan de los símbolos paganos a la cruz. Frumencio fue consagrado obispo por Atanasio. Durante dieciséis siglos el <button type="button" class="gl" data-term="metropolitan">metropolitano</button> de Etiopía (el <em>abuna</em>) fue un monje egipcio enviado desde Alejandría. La Iglesia obtuvo la <button type="button" class="gl" data-term="autocephaly">autocefalia</button> por etapas: un arzobispo etíope en 1948–51 y un patriarca en 1959. <em>Tewahedo</em> significa "hecho uno", en referencia a la unión de las naturalezas en Cristo.<sup class="fn"><a id="fnr-v-2-6" href="#fn-v-2-6" aria-label="Nota 6">6</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 9bc5a001
+Iglesia ortodoxa tewahedo de Eritrea
+@ 674d4e15
+Se separó de la Iglesia etíope tras la independencia de Eritrea (1993). La autocefalia se la concedió la Iglesia ortodoxa copta en la década de 1990, y su primer patriarca fue entronizado en 1998. La Iglesia etíope no reconoció al principio la separación. En la década de 2000 el Gobierno eritreo apartó al patriarca Antonios, destitución que la Iglesia copta y otras no consideraron canónica. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 39b2dd68
+Iglesia ortodoxa siria malankara
+@ 8a387f5e
+Una rama de los cristianos de Santo Tomás de Kerala. Tras la latinización portuguesa (sínodo de Diamper, 1599), el juramento de la Cruz de Coonan (1653) rechazó la autoridad jesuita. El obispo Gregorios Abdul Jaleel de Jerusalén llegó en 1665 y trajo la liturgia y la obediencia siríaco-occidentales (ortodoxas siríacas). En 1912 se estableció un catolicado en la India. Las disputas sobre si la Iglesia es autocéfala o está bajo el patriarca ortodoxo siríaco de Antioquía han dividido a la comunidad. Ese sector es hoy la Iglesia cristiana siria jacobita, que forma parte de la Iglesia ortodoxa siríaca. La disputa ha llegado repetidamente al Tribunal Supremo de la India.<sup class="fn"><a id="fnr-v-2-7" href="#fn-v-2-7" aria-label="Nota 7">7</a></sup>
+@ 8a1db4b6
+Los cristianos de Santo Tomás están hoy divididos en varias Iglesias: las Iglesias católicas siro-malabar y siro-malankara, las Iglesias ortodoxa malankara y siria jacobita, la Iglesia siria de Mar Thoma (reformada en el siglo XIX bajo influencia anglicana) y otras. La Iglesia siria caldea de Thrissur pertenece a la Iglesia asiria del Oriente.
+@ 3dcbb332
+No toda comunidad cristiana de estas regiones es ortodoxa oriental. Egipto y Siria tienen también patriarcados ortodoxos griegos (calcedonianos, históricamente "<button type="button" class="gl" data-term="melkite">melquitas</button>", del siríaco "imperial") e Iglesias católicas orientales. La <strong>Iglesia maronita</strong> del Líbano surgió de la comunidad monástica de San Marón en el ambiente calcedoniano del norte de Siria. Su historia en el siglo VII, incluida la cuestión del monotelismo, se discute. Se tratará a fondo en el volumen XIII.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ b0160fa3
+Coptos, armenios, etíopes, siríacos y cristianos malankara forman la familia ortodoxa oriental, millones de fieles a menudo bajo presión.
+@ efa0357b
+Lo esencial
+@ 3ed50c17
+<b>Jerarquías separadas (518–c. 580).</b> Desde 518 Justino I y Justiniano (527–565) apartaron a los obispos anticalcedonianos de Siria.
+@ 8fe1e50e
+<b>Las Iglesias ortodoxas orientales.</b> La actual comunión ortodoxa oriental está formada por seis Iglesias en plena comunión entre sí.
+@ 62b72f5d
+La temporada 5 de un vistazo
