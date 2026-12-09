@@ -1,0 +1,49 @@
+# viii-2 · português · traduzido do inglês com ajuda de IA
+@ f4a7c749
+Em meados do século VIII o papado afastou-se de Constantinopla e voltou-se para os francos. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> As razões foram sobretudo práticas:
+@ bf59f373
+Os imperadores iconoclastas não podiam ou não queriam defender Roma contra os lombardos.
+@ 4b0babf9
+O governo de Leão III (c. 732–733) tinha transferido de Roma para Constantinopla os patrimónios papais da Sicília e da Calábria, e a jurisdição sobre o Ilírico, o sul de Itália e a Sicília. A data e as circunstâncias são debatidas.
+@ 9e7107aa
+Os lombardos tomaram Ravena em 751, pondo fim ao exarcado bizantino.
+@ 7a5b1180
+O papa Estêvão II atravessou os Alpes em 753–754 e ungiu o rei franco Pepino em Saint-Denis. Pepino fez campanha contra os lombardos e deu os territórios conquistados a "São Pedro" (a "Doação de Pepino", 756). Esta foi a base dos Estados Pontifícios, que duraram até 1870.<sup class="fn"><a id="fnr-viii-2-1" href="#fn-viii-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> A falsa <em>Doação de Constantino</em>, que afirmava que Constantino tinha concedido ao papa autoridade sobre o Ocidente, foi provavelmente composta neste período (meados a finais do século VIII). Lorenzo Valla demonstrou que era uma falsificação em 1440.<sup class="fn"><a id="fnr-viii-2-2" href="#fn-viii-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ f4fda3b7
+O dia de Natal do ano 800
+@ 8416b57e
+A 25 de dezembro de 800 o papa Leão III coroou Carlos Magno em São Pedro, e o povo romano aclamou-o imperador. Em Constantinopla o trono era ocupado por Irene. Governava em nome próprio desde 797, a primeira mulher a fazê-lo. Os ocidentais podiam alegar que o cargo imperial estava vago; os bizantinos viram a coroação como usurpação. Após anos de conflito, Miguel I reconheceu Carlos Magno como <em>basileus</em> em 812, mas não como "imperador dos romanos", título que Bizâncio reservava para si.<sup class="fn"><a id="fnr-viii-2-3" href="#fn-viii-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ f9f0d003
+A partir daí houve dois impérios cristãos. Cada um pretendia ser romano, e cada um tinha uma Igreja estreitamente ligada ao seu soberano. A Igreja carolíngia era confiante, reformadora e teologicamente afirmativa. Como mostram os capítulos seguintes, tornou-se a principal fonte das posições ocidentais que Bizâncio considerava censuráveis, sobretudo quanto às imagens e ao <button type="button" class="gl" data-term="filioque">Filioque</button>. O papado ficou preso entre os dois.<sup class="fn"><a id="fnr-viii-2-4" href="#fn-viii-2-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ dbba3500
+Em profundidade
+@ cc69247a
+<b>Doação de Constantino</b> — Capela de São Silvestre em Santi Quattro Coronati, Roma
+@ 6e184b8c
+A Doação de Constantino e a Igreja carolíngia
+@ 86f0933c
+A doação de Pepino de 754–756 deu ao papa terras da Itália central tomadas aos lombardos, o núcleo dos Estados Pontifícios, que duraram até 1870. Por volta da mesma época alguém, provavelmente em Roma, forjou a Doação de Constantino (Constitutum Constantini), que afirmava que Constantino, curado da lepra pelo papa Silvestre, tinha concedido ao papa autoridade sobre Roma e as províncias ocidentais, bem como as insígnias imperiais. A falsificação foi amplamente aceite na Idade Média e usada nas pretensões papais, embora nem sempre. Lorenzo Valla demonstrou a sua falsidade em 1440 por razões linguísticas.
+@ 42fccafe
+Carlos Magno (rei em 768, imperador em 800) tratava a Igreja como parte da sua responsabilidade de governante. Promoveu a liturgia romana, o monaquismo beneditino, textos latinos corretos e escolas, um esforço a que os historiadores chamam o renascimento carolíngio. Alcuíno de York foi o seu principal conselheiro em matéria de educação.
+@ cd108c8c q
+A coroação do dia de Natal de 800 foi possível em parte porque o trono de Constantinopla era ocupado por uma mulher, Irene, que os ocidentais podiam tratar como se o deixasse vago. Bizâncio considerou o título usurpado e só reconheceu Carlos Magno como &#x27;imperador&#x27; (não &#x27;dos romanos&#x27;) em 812.
+@ 7251ff11
+Seguiu-se a independência teológica. Os Libri Carolini (c. 790–793) criticaram Niceia II quanto às imagens, a partir de uma má tradução latina, e o <button type="button" class="gl" data-term="synod">sínodo</button> de Frankfurt (794) rejeitou o concílio. Os teólogos francos defenderam também o Filioque, e Carlos Magno pressionou o papa Leão III a acrescentá-lo ao credo. Leão recusou e mandou gravar o credo sem ele em placas de prata em São Pedro.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 2b1905e5
+A coroação de 800 criou o vínculo ocidental entre papa e imperador que marcou a história das relações entre Igreja e Estado na Europa.
+@ efa0357b
+Ideias principais
+@ c7baef59
+<b>O dia de Natal do ano 800.</b> A 25 de dezembro de 800 o papa Leão III coroou Carlos Magno em São Pedro, e o povo romano aclamou-o imperador.
+@ fb0a1f64
+Em meados do século VIII o papado afastou-se de Constantinopla e voltou-se para os francos.
+@ 601ebc59
+O papa Estêvão II atravessou os Alpes em 753–754 e ungiu o rei franco Pepino em Saint-Denis.
+@ 9237e73f
+A temporada 8 num relance
