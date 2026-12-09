@@ -1,0 +1,91 @@
+# home · français · traduit de l’anglais avec l’aide de l’IA
+@ 635db0ef
+Une encyclopédie historique
+@ 5e685a4f
+L’histoire complète du christianisme et de l’Église chrétienne
+@ e6655f32
+Quinze volumes, du monde où naquit le christianisme aux Églises de 2026, avec un guide comparatif des traditions actuelles et des études spécialisées sur le culte, Marie, l’islam, le judaïsme, la violence, l’Église et l’État, et la transmission des textes.
+@ 83db47ef
+v. 1200 av. J.-C. – 2026 apr. J.-C. · Volumes I–XV · Parties III–IV · Mis à jour en novembre 2026
+@ 64cffe75
+Ce qu’est cette édition
+@ ab6b2de2
+<strong>L’édition 5</strong> ajoute une mise en page de lecture repensée, des sections « En profondeur » dans 90 chapitres et une bibliothèque de 25 credo, définitions conciliaires et confessions complets, avec un lecteur intégré. Chaque chapitre qui traite de l’un de ces textes y renvoie désormais directement.
+@ d7fd134c
+Cette édition contient les quinze volumes prévus :
+@ 00993410
+<strong>Volumes I–III :</strong> le contexte du christianisme, Jésus et l’âge apostolique, et l’Église avant Constantin.
+@ c44775a4
+<strong>Volumes IV–IX :</strong> l’Église impériale, les conciles et le schisme entre l’Orient et l’Occident. Ce sont les volumes les plus détaillés, chaque concile y étant analysé sous onze rubriques.
+@ d83d487f
+<strong>Volumes X–XV :</strong> l’Église médiévale, les Réformes protestante et catholique, le christianisme oriental au-delà de Constantinople (avec un chapitre consacré aux Églises antiochienne et maronite), le monde moderne, et les XXe et XXIe siècles.
+@ 6ab42339
+<strong>La partie III</strong> présente quinze traditions chrétiennes et en compare douze sur vingt-quatre thèmes. <strong>La partie IV</strong> réunit des études spécialisées. Les volumes X–XV couvrent de très longues périodes et sont écrits au niveau d’une vue d’ensemble. Le rapport éditorial explique ce qui a été vérifié et ce qui reste à approfondir.
+@ 5fd5b49a
+Le but est une compréhension historique fondée sur les preuves, non la défense d’une religion. Le texte s’efforce partout de distinguer trois choses que les récits de vulgarisation confondent souvent :
+@ 53d9ce8d
+<strong>Ce que montrent les sources conservées</strong> : documents, actes conciliaires, lettres, inscriptions.
+@ e4a56f93
+<strong>Ce que déduisent les historiens</strong>, y compris là où ils s’accordent et là où ils divergent.
+@ a476461d
+<strong>Ce qu’enseignent des Églises particulières</strong> sur ces événements. Ces enseignements sont rapportés avec exactitude et dans leurs propres termes, mais ils ne sont pas présentés comme des conclusions historiques.
+@ 70c0a768
+Comment lire les étiquettes de preuve
+@ 5e17d23a
+Les affirmations importantes portent une petite étiquette indiquant de quel type d’affirmation il s’agit. Touchez une étiquette ou survolez-la pour voir sa définition.
+@ 1ecda76a
+<button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 00a0e62c
+Appuyé sur des sources contemporaines ou presque contemporaines dont l’authenticité n’est pas sérieusement contestée.
+@ 1e17a7c7
+<button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 575a11aa
+Une déduction acceptée par une nette majorité de spécialistes, même si les sources laissent place à la discussion.
+@ ee948914
+<button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 635dc8e9
+Une question sur laquelle des historiens qualifiés sont activement en désaccord. Les deux positions, ou toutes, sont résumées.
+@ c622dfdb
+<button type="button" class="ev trad" data-ev="trad" aria-label="Preuves : Tradition de l’Église">Tradition de l’Église</button>
+@ 82805e83
+Un récit conservé dans la tradition propre d’une Église, qui ne peut être confirmé de façon indépendante par des sources anciennes. Ce n’est pas un jugement de fausseté.
+@ 480f703e
+<button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ d68d2503
+Une position doctrinale enseignée officiellement par une Église. Elle est rapportée comme l’enseignement de cette Église, non comme une conclusion historique.
+@ 46239af7
+<button type="button" class="ev leg" data-ev="leg" aria-label="Preuves : Légende tardive">Légende tardive</button>
+@ 73d3d96d
+Un récit attesté pour la première fois longtemps après les événements qu’il décrit.
+@ d9df7b06
+<button type="button" class="ev unc" data-ev="unc" aria-label="Preuves : Incertain">Incertain</button>
+@ 2316aa13
+Les preuves sont trop minces pour soutenir une conclusion assurée dans un sens ou dans l’autre.
+@ 087c0d28
+Se repérer
+@ 50e84fee
+<strong>Sommaire</strong> (barre latérale gauche, ou le bouton ☰ sur téléphone) liste tous les volumes et chapitres et indique où vous êtes.
+@ ee543096
+<strong>Rechercher</strong> (barre du haut, ou appuyez sur <kbd>/</kbd>) cherche dans le texte intégral, le glossaire, l’annuaire des personnes et les conciles.
+@ 19f64b34
+<strong>Époques</strong> mène à une période historique. <strong>Thèmes</strong> regroupe les chapitres sur les conciles, les schismes, l’autorité, la christologie et la Trinité.
+@ 76fccff9
+Les termes soulignés, comme <button type="button" class="gl" data-term="hypostasis">hypostase</button>, ouvrent une définition du glossaire sans quitter la page. Les numéros en exposant ouvrent la note sur place ; chaque chapitre donne aussi ses notes à la fin.
+@ b4b3a748
+Les encadrés gris marqués <em>Débat savant</em> se déplient pour donner les arguments plus techniques.
+@ 870f47ae
+L’<strong>Atlas</strong>, la <strong>Chronologie</strong> et le <strong>Tableau des conciles</strong> sont des outils de référence interactifs, accessibles depuis la section Référence du sommaire.
+@ 99b9641a
+Utilisez ☆ pour mettre un chapitre en signet dans ce navigateur. L’impression depuis le navigateur donne une copie propre, mise en page pour l’impression, du chapitre en cours, ou de tout si vous choisissez d’abord « Afficher tous les chapitres ».
+@ 91ae4fa3
+Note sur les citations et les traductions
+@ 90d245ef
+Les sources primaires sont citées d’après des traductions du domaine public, principalement les <em>Ante-Nicene Fathers</em> (1885–96) et les <em>Nicene and Post-Nicene Fathers</em> (1886–1900). Leur anglais est vieilli et parfois peu précis, mais leurs textes sont librement accessibles, si bien que chaque citation peut y être vérifiée. Chaque encadré de citation nomme le traducteur et le volume. Lorsqu’une traduction critique moderne diffère sensiblement, la note le signale. Les documents ecclésiastiques modernes encore protégés par le droit d’auteur ne sont cités que par courtes expressions et sont sinon résumés. Toutes les citations figurent dans le <a href="#ref-register">Registre de vérification</a> avec leur statut de vérification.
+@ 4a3995fe
+Limites honnêtes de cette édition
+@ 493685d7
+Les citations marquées « vérifiées » ont été comparées mot à mot avec une édition pendant la préparation. Les autres affirmations reposent sur les travaux de référence cités dans la <a href="#ref-bib">bibliographie</a>, mais elles n’ont pas toutes été revérifiées une à une. Le <a href="#ref-report">rapport éditorial</a> donne les chiffres exacts.
+@ f79eb67b
+Les ouvrages secondaires sont cités par auteur, titre et chapitre ou section, et non par numéro de page. Aucun numéro de page qui n’ait pu être vérifié n’a été donné.
+@ ee024dc1
+Cet environnement d’hébergement ne peut pas afficher de photographies hébergées ailleurs. Les cartes et schémas sont des dessins originaux faits pour cette édition, et la page <a href="#ref-images">Sources visuelles</a> renvoie aux images de musées et d’archives des objets étudiés.
