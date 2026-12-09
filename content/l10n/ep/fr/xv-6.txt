@@ -1,0 +1,31 @@
+# xv-6 · français · traduit de l’anglais avec l’aide de l’IA
+@ e9406105
+<strong>La théologie de la diaspora.</strong> Les émigrés russes de Paris (Institut Saint-Serge, 1925) et d’Amérique (séminaire Saint-Vladimir) renouvelèrent la théologie orthodoxe. La « synthèse néo-patristique » de Georges Florovsky, Vladimir Lossky, Alexandre Schmemann (liturgie), Jean Meyendorff et, en Grèce, Jean Zizioulas (<em>L’Être ecclésial</em>, 1985) marquèrent la pensée orthodoxe et le dialogue œcuménique. La sophiologie de Serge Boulgakov fut controversée.<sup class="fn"><a id="fnr-xv-6-1" href="#fn-xv-6-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 05607d1f
+<strong>Le calendrier.</strong> Constantinople et la Grèce adoptèrent le calendrier julien révisé pour les fêtes fixes (1923–24), ce qui provoqua les schismes « vieux-calendaristes ». La Russie, la Serbie, la Géorgie, Jérusalem et l’Athos gardent le calendrier julien. Pâques reste calculée selon le comput julien pour presque tous les orthodoxes. Une date commune de Pâques avec les chrétiens d’Occident est en discussion (<a href="#ix-5">IX.5</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 502c666f
+<strong>Le saint et grand concile</strong> (Crète, juin 2016) fut préparé pendant des décennies. Moscou, Antioche, la Bulgarie et la Géorgie se retirèrent peu avant sa réunion, si bien que dix des quatorze Églises autocéphales généralement reconnues y assistèrent.<sup class="fn"><a id="fnr-xv-6-2" href="#fn-xv-6-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ a2c93e84 q
+<strong>Ukraine.</strong> Constantinople accorda un tomos d’<button type="button" class="gl" data-term="autocephaly">autocéphalie</button> à l’Église orthodoxe d’Ukraine en janvier 2019. Moscou avait rompu la communion avec Constantinople dès octobre 2018, par anticipation, et plusieurs Églises n’ont pas reconnu la nouvelle Église. Le différend sur la <button type="button" class="gl" data-term="primacy">primauté</button> au sein de l’orthodoxie (la question « Constantinople contre Moscou ») s’est aggravé depuis l’invasion russe de 2022. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ df3f998f
+Les questions modernes de l’orthodoxie
+@ e4cac51b
+L’émigration du XXe siècle a créé en Europe occidentale, en Amérique du Nord et en Australie des communautés orthodoxes qui n’entrent pas dans la règle traditionnelle d’un seul évêque par ville. Plusieurs juridictions se chevauchent aux mêmes endroits, et la question de savoir qui a autorité sur cette « <button type="button" class="gl" data-term="diaspora">diaspora</button> » reste disputée entre Constantinople et d’autres Églises.
+@ 0b341ab3
+Les théologiens russes émigrés à Paris, parmi lesquels Serge Boulgakov, Vladimir Lossky, Georges Florovsky et Alexandre Schmemann (qui partit ensuite à New York), firent connaître la théologie orthodoxe en Occident. La « synthèse néo-patristique » de Florovsky et la théologie liturgique de Schmemann ont influencé aussi catholiques et protestants. L’Église orthodoxe en Amérique reçut l’autocéphalie de Moscou en 1970, ce que Constantinople ne reconnut pas.
+@ 91bcc74e
+Un saint et grand concile, prévu depuis des décennies, se réunit en Crète en juin 2016, mais les Églises d’Antioche, de Bulgarie, de Géorgie et de Russie n’y assistèrent pas, si bien que son autorité est contestée.
+@ 946c8410
+En janvier 2019, Constantinople accorda l’autocéphalie à l’Église orthodoxe d’Ukraine. Moscou, qui considère l’Ukraine comme son territoire canonique, rompit la communion avec Constantinople en 2018. Quelques Églises ont reconnu la nouvelle Église ; la plupart ne l’ont pas fait. L’invasion à grande échelle de l’Ukraine par la Russie en 2022 et le soutien que lui apporta le <button type="button" class="gl" data-term="patriarch">patriarche</button> Kirill ont approfondi la division. L’Église orthodoxe ukrainienne jusque-là liée à Moscou proclama son indépendance en mai 2022, bien que la portée de cette indépendance soit contestée.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 8a86c17b
+La saison 15 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 42dc72fe
+L’orthodoxie fait face aux questions du nationalisme, de la diaspora et du différend de 2018 sur l’autocéphalie ukrainienne.

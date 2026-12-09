@@ -1,0 +1,31 @@
+# xv-6 · português · traduzido do inglês com ajuda de IA
+@ e9406105
+<strong>Teologia da diáspora.</strong> Os emigrados russos em Paris (Instituto São Sérgio, 1925) e na América (Seminário São Vladimir) renovaram a teologia ortodoxa. A «síntese neopatrística» de Georges Florovsky, Vladimir Lossky, Alexander Schmemann (liturgia), John Meyendorff e, na Grécia, John Zizioulas (<em>Being as Communion</em>, 1985) marcaram o pensamento ortodoxo e o diálogo ecuménico. A sofiologia de Sergei Bulgakov foi controversa.<sup class="fn"><a id="fnr-xv-6-1" href="#fn-xv-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 05607d1f
+<strong>O calendário.</strong> Constantinopla e a Grécia adotaram o calendário juliano revisto para as festas fixas (1923–24), o que provocou os cismas «paleocalendaristas». A Rússia, a Sérvia, a Geórgia, Jerusalém e o Monte Atos mantêm o calendário juliano. A Páscoa continua a seguir o cômputo juliano para quase todos os ortodoxos. Uma data comum da Páscoa com os cristãos ocidentais está em discussão (<a href="#ix-5">IX.5</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 502c666f
+<strong>O Santo e Grande Concílio</strong> (Creta, junho de 2016) esteve em preparação durante décadas. Moscovo, Antioquia, a Bulgária e a Geórgia retiraram-se pouco antes da sua reunião, pelo que participaram dez das catorze Igrejas autocéfalas geralmente reconhecidas.<sup class="fn"><a id="fnr-xv-6-2" href="#fn-xv-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ a2c93e84 q
+<strong>Ucrânia.</strong> Constantinopla concedeu um tomos de <button type="button" class="gl" data-term="autocephaly">autocefalia</button> à Igreja ortodoxa da Ucrânia em janeiro de 2019. Moscovo tinha rompido a comunhão com Constantinopla em outubro de 2018, por antecipação, e várias Igrejas não reconheceram a nova Igreja. A disputa sobre o <button type="button" class="gl" data-term="primacy">primado</button> dentro da ortodoxia (a questão «Constantinopla contra Moscovo») agravou-se desde a invasão russa de 2022. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dbba3500
+Em profundidade
+@ df3f998f
+As questões modernas da ortodoxia
+@ e4cac51b
+A emigração do século XX criou comunidades ortodoxas na Europa Ocidental, na América do Norte e na Austrália que não se ajustam à regra tradicional de um bispo por cidade. Várias jurisdições sobrepõem-se nos mesmos lugares, e a questão de quem tem autoridade sobre esta «<button type="button" class="gl" data-term="diaspora">diáspora</button>» continua em disputa entre Constantinopla e outras Igrejas.
+@ 0b341ab3
+Os teólogos russos emigrados em Paris, entre eles Sergei Bulgakov, Vladimir Lossky, Georges Florovsky e Alexander Schmemann (que depois se mudou para Nova Iorque), deram a conhecer a teologia ortodoxa no Ocidente. A «síntese neopatrística» de Florovsky e a teologia litúrgica de Schmemann influenciaram também católicos e protestantes. A Igreja ortodoxa na América recebeu a autocefalia de Moscovo em 1970, o que Constantinopla não reconheceu.
+@ 91bcc74e
+Um Santo e Grande Concílio, planeado durante décadas, reuniu-se em Creta em junho de 2016, mas as Igrejas de Antioquia, da Bulgária, da Geórgia e da Rússia não participaram, pelo que a sua autoridade é contestada.
+@ 946c8410
+Em janeiro de 2019 Constantinopla concedeu a autocefalia à Igreja ortodoxa da Ucrânia. Moscovo, que considera a Ucrânia seu território canónico, rompeu a comunhão com Constantinopla em 2018. Algumas Igrejas reconheceram a nova Igreja; a maioria não. A invasão russa em grande escala da Ucrânia em 2022 e o apoio que lhe deu o <button type="button" class="gl" data-term="patriarch">patriarca</button> Cirilo aprofundaram a divisão. A Igreja ortodoxa ucraniana que estivera ligada a Moscovo declarou a sua independência em maio de 2022, embora o alcance dessa independência seja contestado.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 8a86c17b
+A temporada 15 num relance
+@ 0893edce
+Por que importa hoje
+@ 42dc72fe
+A ortodoxia enfrenta questões de nacionalismo, de diáspora e a disputa de 2018 sobre a autocefalia ucraniana.
