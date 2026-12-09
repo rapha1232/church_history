@@ -1,0 +1,4202 @@
+# Our translation of the names of the days in the readings (site/bible: maro.js, lect2.js, lect.js), made with AI help.
+# Each line is "fingerprint of the English | translation", under the English as a comment. See tools/l10n.py.
+
+# Season of the Church
+902ea3c0 | زمن الكنيسة
+
+# Season of the Glorious Birth of Our Lord
+c0b26df0 | زمن الميلاد المجيد
+
+# Season of the Glorious Epiphany
+2ef064e3 | زمن الدنح المجيد
+
+# Season of Great Lent
+c3747c68 | زمن الصوم الكبير
+
+# Week of the Passion
+afc3cdf1 | أسبوع الآلام
+
+# Season of the Glorious Resurrection
+38bab7c3 | زمن القيامة المجيدة
+
+# Season of Glorious Pentecost
+356b1705 | زمن العنصرة المجيدة
+
+# Season of the Holy Cross
+cce1cc58 | زمن الصليب المقدس
+
+# The Circumcision of Jesus
+edba4e8c | ختانة يسوع
+
+# Feast of the Glorious Epiphany
+a66c448b | عيد الدنح المجيد
+
+# Praises of St. John the Baptist, M
+d546c0ed | مدائح القديس يوحنا المعمدان، M
+
+# 1st Sunday after Epiphany
+9c7307b7 | الأحد 1 بعد الدنح
+
+# 2nd Sunday after Epiphany
+878174af | الأحد 2 بعد الدنح
+
+# 3rd Sunday after Epiphany
+aaf1cf87 | الأحد 3 بعد الدنح
+
+# Sunday of the Priests
+be433cb4 | أحد الكهنة
+
+# Presentation of Christ in the Temple
+e5fdbe76 | تقدمة المسيح إلى الهيكل
+
+# Sunday of the Righteous and Just
+ed5cc8af | أحد الأبرار والصديقين
+
+# St. Maron, C
+3d43a2f0 | القديس مارون، C
+
+# Sunday of the Faithful Departed
+e2e092a3 | أحد الموتى المؤمنين
+
+# Sunday of the Entrance into Lent Miracle at Cana in Galilee
+e29b1717 | أحد مدخل الصوم أعجوبة قانا الجليل
+
+# Ash Monday
+42c75d64 | اثنين الرماد
+
+# President's Day
+d2e2de06 | يوم الرؤساء
+
+# Healing of the Leper
+da43abcc | شفاء الأبرص
+
+# St. John Maron, C
+3889c02a | القديس يوحنا مارون، C
+
+# Healing of the Hemorrhaging Woman
+10c9aef5 | شفاء المرأة النازفة
+
+# The Forty Martyrs, M
+e5f27139 | الشهداء الأربعون، M
+
+# Parable of the Prodigal Son
+4def8ce8 | مثل الابن الشاطر
+
+# Daylight Savings Time Begins
+7238116f | بدء التوقيت الصيفي
+
+# St. Joseph the Virgin, the Spouse of Mary, C
+2b1a4e7e | القديس يوسف البتول، خطيب مريم، C
+
+# The Annunciation to the Virgin Mary
+bd0d8780 | البشارة للعذراء مريم
+
+# Healing of the Blind Man
+5c961574 | شفاء الأعمى
+
+# Temptation of Jesus in the Wilderness
+8df4f719 | تجربة يسوع في البرية
+
+# Lazarus Saturday
+6fb1d5c7 | سبت لعازر
+
+# Hosanna Sunday (Palm Sunday)
+0a8ddf69 | أحد الشعانين (أوصنّا)
+
+# Thursday of the Mysteries Washing of the Feet
+6f700f64 | خميس الأسرار غسل الأرجل
+
+# Great Friday of the Crucifixion Signing of the Chalice
+a5d1877f | الجمعة العظيمة جمعة الصلب رتبة سجود الكأس
+
+# 7 Great Saturday of the Light Saturday of the Awaited Light
+2adc3f33 | 7 سبت النور العظيم سبت النور المنتظر
+
+# The Glorious Resurrection
+b2c05daf | القيامة المجيدة
+
+# 2nd Sunday of the Resurrection New Sunday (Divine Mercy Sunday)
+0f43a26b | الأحد 2 من زمن القيامة الأحد الجديد (أحد الرحمة الإلهية)
+
+# 3rd Sunday of the Resurrection
+a0eaa370 | الأحد 3 من زمن القيامة
+
+# 4th Sunday of the Resurrection
+cdbe470c | الأحد 4 من زمن القيامة
+
+# 5th Sunday of the Resurrection Our Lady of Lebanon
+c30b5c5a | الأحد 5 من زمن القيامة سيدة لبنان
+
+# 6th Sunday of the Resurrection
+ce1ec18b | الأحد 6 من زمن القيامة
+
+# The Ascension of Our Lord
+333cbbfb | صعود ربنا
+
+# 7th Sunday of the Resurrection
+83356df3 | الأحد 7 من زمن القيامة
+
+# Pentecost Sunday
+3f563edf | أحد العنصرة
+
+# Sunday of the Most Holy Trinity
+e8e6b05c | أحد الثالوث الأقدس
+
+# Thursday of the Body of Christ
+8eb70dc7 | خميس جسد المسيح
+
+# 3rd Sunday of Pentecost
+91c78800 | الأحد 3 من زمن العنصرة
+
+# The Sacred Heart of Jesus
+ef5a9afd | قلب يسوع الأقدس
+
+# 4th Sunday of Pentecost
+c6703a39 | الأحد 4 من زمن العنصرة
+
+# Birth of St. John the Baptist, M
+1c4308bd | مولد القديس يوحنا المعمدان، M
+
+# Sts. Peter and Paul, Ap
+fadda725 | القديسان بطرس وبولس، Ap
+
+# 6th Sunday of Pentecost
+dbaea1e9 | الأحد 6 من زمن العنصرة
+
+# 7th Sunday of Pentecost
+dab49651 | الأحد 7 من زمن العنصرة
+
+# 8th Sunday of Pentecost
+c96e4fdf | الأحد 8 من زمن العنصرة
+
+# St. Sharbel, C
+770849cd | القديس شربل، C
+
+# 10th Sunday of Pentecost
+d60e7402 | الأحد 10 من زمن العنصرة
+
+# The Transfiguration of Our Lord
+febfc087 | تجلي ربنا
+
+# 12th Sunday of Pentecost
+351f12fb | الأحد 12 من زمن العنصرة
+
+# The Assumption of the Virgin Mary
+208ce252 | انتقال العذراء مريم
+
+# 13th Sunday of Pentecost
+61fb9d53 | الأحد 13 من زمن العنصرة
+
+# 14th Sunday of Pentecost
+a9bf7f46 | الأحد 14 من زمن العنصرة
+
+# 15th Sunday of Pentecost
+0ab28e85 | الأحد 15 من زمن العنصرة
+
+# Nativity of the Blessed Virgin Mary
+097937b5 | ميلاد الطوباوية مريم العذراء
+
+# Exaltation of the Holy Cross
+77ce372f | ارتفاع الصليب المقدس
+
+# 1st Sunday after Holy Cross
+de3831be | الأحد 1 بعد عيد الصليب
+
+# 2nd Sunday after Holy Cross
+bc447d6b | الأحد 2 بعد عيد الصليب
+
+# 3rd Sunday after Holy Cross Holy Rosary Sunday
+4e5ab7b1 | الأحد 3 بعد عيد الصليب أحد الوردية المقدسة
+
+# 4th Sunday after Holy Cross
+4597a4c2 | الأحد 4 بعد عيد الصليب
+
+# 5th Sunday after Holy Cross
+dbd78909 | الأحد 5 بعد عيد الصليب
+
+# 6th Sunday after Holy Cross
+5495028a | الأحد 6 بعد عيد الصليب
+
+# Sunday of Christ the King
+6bc16e78 | أحد المسيح الملك
+
+# All Saints
+0ce14236 | جميع القديسين
+
+# Commemoration of the Faithful Departed
+d5fc14d1 | تذكار الموتى المؤمنين
+
+# Consecration of the Church
+df2f7c00 | تقديس البيعة
+
+# Daylight Savings Time Ends
+34974f9c | انتهاء التوقيت الصيفي
+
+# Renewal of the Church
+33311b03 | تجديد البيعة
+
+# Announcement to Zechariah
+6e5a6294 | بشارة زكريا
+
+# Announcement to the Virgin Mary
+3940eeae | بشارة العذراء مريم
+
+# Visitation of the Virgin to Elizabeth
+22f05a45 | زيارة العذراء لأليصابات
+
+# The Immaculate Conception
+5c72daa6 | الحبل بلا دنس
+
+# Birth of John the Baptist
+7af23f04 | مولد يوحنا المعمدان
+
+# Revelation to Joseph
+40aaed8c | ظهور الملاك ليوسف
+
+# Genealogy Sunday
+604715a0 | أحد النسبة
+
+# The Glorious Birth of Our Lord
+09cc4c4d | الميلاد المجيد
+
+# Felicitations to the Virgin Mary
+a9d865cb | تهنئة العذراء مريم
+
+# St. Stephen, the First Martyr, the First Deacon, M
+5bf7f5cc | القديس إسطفانوس، أول الشهداء وأول الشمامسة، M
+
+# The Adoration of the Magi
+fcb3d6a1 | سجود المجوس
+
+# The Flight into Egypt
+7289a45f | الهروب إلى مصر
+
+# The Return from Egypt to Nazareth
+6e529158 | العودة من مصر إلى الناصرة
+
+# The Finding of Our Lord in the Temple
+b9377bfd | وجود الرب في الهيكل
+
+# Healing of the Paralytic
+878baf8d | شفاء المخلّع
+
+# Great Saturday of the Light Saturday of the Awaited Light
+b6a6cc28 | سبت النور العظيم سبت النور المنتظر
+
+# 5th Sunday of the Resurrection
+8991a4ae | الأحد 5 من زمن القيامة
+
+# 6th Sunday of the Resurrection Our Lady of Lebanon
+3b5651ba | الأحد 6 من زمن القيامة سيدة لبنان
+
+# 5th Sunday of Pentecost
+169bbd97 | الأحد 5 من زمن العنصرة
+
+# Celebration of Sts. Peter and Paul, Ap
+bc4ad2d4 | عيد القديسين بطرس وبولس، Ap
+
+# 9th Sunday of Pentecost
+71adb846 | الأحد 9 من زمن العنصرة
+
+# Celebration of St. Sharbel, C
+39d2a5cc | عيد القديس شربل، C
+
+# 11th Sunday of Pentecost
+90824aab | الأحد 11 من زمن العنصرة
+
+# 16th Sunday of Pentecost
+155b71e7 | الأحد 16 من زمن العنصرة
+
+# Celebration of the Exaltation of the Holy Cross
+87db9d1e | عيد ارتفاع الصليب المقدس
+
+# 3rd Sunday after Holy Cross
+3339f3ed | الأحد 3 بعد عيد الصليب
+
+# 4th Sunday after Holy Cross Holy Rosary Sunday
+e3948923 | الأحد 4 بعد عيد الصليب أحد الوردية المقدسة
+
+# 3rd Sunday of the Resurrection Our Lady of Lebanon
+2375dccf | الأحد 3 من زمن القيامة سيدة لبنان
+
+# The Immaculate Heart of Mary
+fda7c3ed | قلب مريم الطاهر
+
+# The Consecration of the Church
+58aca99f | تقديس البيعة
+
+# The Announcement to Zechariah
+11abe66c | بشارة زكريا
+
+# The Announcement to Mary, Mother of God
+0f3ea806 | بشارة مريم والدة الإله
+
+# The Visitation of the Virgin to Elizabeth
+9a0b306c | زيارة العذراء لأليصابات
+
+# The Birth of John the Baptist
+3fa176d9 | مولد يوحنا المعمدان
+
+# The Immaculate Conception (The Conception of Mary, Mother of God, in the womb of St. Anne)
+1923d1c9 | الحبل بلا دنس (الحبل بمريم والدة الإله في حشا القديسة حنّة)
+
+# The Revelation to Joseph
+5e7d1176 | ظهور الملاك ليوسف
+
+# The Genealogy of Jesus
+92165e65 | نسبة يسوع
+
+# 1st Sunday after the Glorious Birth of Our Lord (The Word Incarnate)
+e7369b45 | الأحد 1 بعد الميلاد المجيد (الكلمة المتجسد)
+
+# St. Stephen, the First Martyr and First Deacon
+a0147628 | القديس إسطفانوس، أول الشهداء وأول الشمامسة
+
+# Sunday after the Glorious Birth of Our Lord The Adoration of the Magi
+29967e40 | الأحد بعد الميلاد المجيد سجود المجوس
+
+# The Word Became Flesh
+49beff6e | الكلمة صار جسدًا
+
+# St. John Maron, First Maronite Patriarch, C
+be137355 | القديس يوحنا مارون، أول بطريرك ماروني، C
+
+# Daylight Savings Time Begins The Forty Martyrs, M
+00d4e6ee | بدء التوقيت الصيفي الشهداء الأربعون، M
+
+# Daylight Savings Time Ends Commemoration of the Faithful Departed
+80f07d6d | انتهاء التوقيت الصيفي تذكار الموتى المؤمنين
+
+# Praises of the Mother of God
+d1eaa8bf | تهنئة والدة الإله
+
+# The Flight into Egypt and the Massacre of the Children of Bethlehem
+02781585 | الهروب إلى مصر وقتل أطفال بيت لحم
+
+# The Return from Egypt
+96707689 | العودة من مصر
+
+# The Return to Nazareth
+2ae0fd19 | العودة إلى الناصرة
+
+# The Circumcision of the Lord Jesus
+96d7bf2f | ختانة الرب يسوع
+
+# 2nd Sunday after the Glorious Birth of Our Lord (The Finding of the Lord in the Temple)
+d323b5d3 | الأحد 2 بعد الميلاد المجيد (وجود الرب في الهيكل)
+
+# Vigil of the Glorious Epiphany of the Lord
+c740978f | عشية الدنح المجيد
+
+# The Glorious Epiphany of the Lord
+85c93a21 | الدنح المجيد
+
+# The Praises of St. John the Baptist, M
+c782b227 | مدائح القديس يوحنا المعمدان، M
+
+# Commemoration of the Priests
+3a23326b | تذكار الكهنة
+
+# Commemoration of the Righteous and Just
+be5168c1 | تذكار الأبرار والصديقين
+
+# The Presentation of Christ in the Temple
+b7210a96 | تقدمة المسيح إلى الهيكل
+
+# Sunday of the Entrance into Lent (The Miracle at Cana in Galilee)
+58dabf11 | أحد مدخل الصوم (أعجوبة قانا الجليل)
+
+# St. Maron, Father of the Maronite Church
+4c2a5ad2 | القديس مارون، أبو الكنيسة المارونية
+
+# The Healing of the Leper
+e0850a79 | شفاء الأبرص
+
+# The Healing of the Hemorrhaging Woman
+283a048b | شفاء المرأة النازفة
+
+# The Parable of the Prodigal Son
+c6bf4cb4 | مثل الابن الشاطر
+
+# St. John Maron, First Maronite Patriarch
+aa75c709 | القديس يوحنا مارون، أول بطريرك ماروني
+
+# The Healing of the Paralytic
+8ec0ae00 | شفاء المخلّع
+
+# The Forty Martyrs of Sebaste
+8f706bad | الشهداء الأربعون في سبسطية
+
+# The Healing of the Blind Man
+d01672ce | شفاء الأعمى
+
+# St. Joseph, Husband of the Virgin Mary
+d2fb1614 | القديس يوسف، خطيب العذراء مريم
+
+# Hosanna Sunday
+538a2d52 | أحد الشعانين
+
+# 25 Great Friday of the Crucifixion Signing of the Chalice
+e37502bd | 25 الجمعة العظيمة جمعة الصلب رتبة سجود الكأس
+
+# 26 Great Saturday of the Light Saturday of the Awaited Light
+46b22b3d | 26 سبت النور العظيم سبت النور المنتظر
+
+# Sunday of the Glorious Resurrection
+7c10be04 | أحد القيامة المجيدة
+
+# New Sunday (Divine Mercy Sunday)
+459e1600 | الأحد الجديد (أحد الرحمة الإلهية)
+
+# Our Lady of Lebanon (6th Sunday of the Resurrection)
+2460a658 | سيدة لبنان (الأحد 6 من زمن القيامة)
+
+# The Birth of St. John the Baptist, M
+8625f3c5 | مولد القديس يوحنا المعمدان، M
+
+# Celebration of the Apostles Peter and Paul
+b8325f62 | عيد الرسولين بطرس وبولس
+
+# The Apostles Peter and Paul
+046f0840 | الرسولان بطرس وبولس
+
+# Celebration of St. Sharbel
+ce69cbee | عيد القديس شربل
+
+# St. Sharbel
+68ddca79 | القديس شربل
+
+# The Assumption (Dormition) of the Virgin (Our Lady of the Vineyard)
+83728a71 | انتقال (رقاد) العذراء (سيدة الكروم)
+
+# 17th Sunday of Pentecost
+b225b7df | الأحد 17 من زمن العنصرة
+
+# The Birth of Mary, Mother of God
+80e9819c | ميلاد مريم والدة الإله
+
+# 3rd Sunday after Holy Cross (Holy Rosary Sunday)
+dc00ebdb | الأحد 3 بعد عيد الصليب (أحد الوردية المقدسة)
+
+# 7th Sunday after Holy Cross (Sunday of Christ the King)
+7f12d5a1 | الأحد 7 بعد عيد الصليب (أحد المسيح الملك)
+
+# Commemoration of the Righteous and Just (All Saints Day)
+45ac0536 | تذكار الأبرار والصديقين (عيد جميع القديسين)
+
+# Commemoration of the Faithful Departed (All Souls Day)
+b97885b2 | تذكار الموتى المؤمنين (تذكار الموتى)
+
+# 4th Sunday after Epiphany
+c6c2725d | الأحد 4 بعد الدنح
+
+# 5th Sunday after Epiphany
+0a1de62e | الأحد 5 بعد الدنح
+
+# Ordinary Time
+6e66c047 | زمن السنة
+
+# Louis
+7a4d4e2f | لويس
+
+# Monica
+c67a6b41 | مونيكا
+
+# Augustine
+bb9de516 | أوغسطينوس
+
+# Passion of Saint John the Baptist
+03b0b12c | استشهاد القديس يوحنا المعمدان
+
+# Gregory the Great
+34f1b283 | غريغوريوس الكبير
+
+# Birth of Mary
+c735271d | ميلاد مريم
+
+# Peter Claver
+3b53ddae | بطرس كلافير
+
+# Most Holy Name of Mary
+094dd48c | اسم مريم الكلي القداسة
+
+# John Chrysostom
+517307e3 | يوحنا الذهبي الفم
+
+# Our Lady of Sorrows
+f93ee499 | سيدة الأوجاع
+
+# Cornelius and Cyprian
+99bf77b7 | كورنيليوس وكبريانوس
+
+# Robert Bellarmine
+60a6e7e8 | روبرتو بيلارمينو
+
+# Januarius
+6f399d0f | يناريوس
+
+# Andrew Kim Tae-gon and Companions
+beadfe50 | أندراوس كيم تاي-غون ورفاقه
+
+# Matthew
+cf7d73bb | متى
+
+# Saint Pius of Pietrelcina, Priest
+0f8add00 | القديس بيو من بيتريلشينا، كاهن
+
+# Cosmas and Damian
+affdad39 | قزما ودميانوس
+
+# Vincent de Paul
+c8e0235b | منصور دي بول
+
+# Wenceslaus
+a31294eb | فنسسلاوس
+
+# Michael, Gabriel, and Raphael
+72f57c0c | ميخائيل وجبرائيل ورافائيل
+
+# Jerome
+72bd29b0 | إيرونيموس
+
+# Therese of the Child Jesus
+506120c9 | تريزيا الطفل يسوع
+
+# Guardian Angels
+b30c69d9 | الملائكة الحراس
+
+# St. Thérèse of the Child Jesus (Thérèse of Lisieux)
+48002bb1 | القديسة تريزيا الطفل يسوع (تريزيا من ليزيو)
+
+# Francis of Assisi
+e703c4d9 | فرنسيس الأسيزي
+
+# Faustina Kowalska
+d4f890e9 | فوستينا كوفالسكا
+
+# Bruno
+8ed1a4fb | برونو
+
+# Our Lady of the Rosary
+76f03ca7 | سيدة الوردية
+
+# Denis and Companions
+b0da76a5 | دينيس ورفاقه
+
+# John XXIII
+3ada1db3 | يوحنا الثالث والعشرون
+
+# Callistus I
+60dff6c3 | كاليستوس الأول
+
+# Teresa of Avila
+0c0bc924 | تريزيا الأفيلية
+
+# Hedwig
+0b0a45ff | هدويغ
+
+# Ignatius of Antioch
+df384d16 | إغناطيوس الأنطاكي
+
+# Luke
+0e5372f1 | لوقا
+
+# John de Brebeuf and Isaac Jogues
+5ab17727 | يوحنا دي بريبوف وإسحق جوغ
+
+# Paul of the Cross
+7a11e4bc | بولس الصليب
+
+# John Paul II
+0168720d | يوحنا بولس الثاني
+
+# John of Capistrano
+eb3e8e98 | يوحنا الكابسترانوي
+
+# Anthony Mary Claret
+f565bde9 | أنطونيوس ماريا كلاريت
+
+# Simon and Jude
+cf41c4a7 | سمعان ويهوذا
+
+# All Souls
+fa858ec9 | تذكار الموتى المؤمنين
+
+# Martin de Porres
+c87a4556 | مرتينوس دي بوريس
+
+# Charles Borromeo
+15116c40 | كارلوس بوروميو
+
+# Dedication of the Lateran Basilica
+5aa1f826 | تكريس بازيليك اللاتران
+
+# Leo the Great
+03a4e4c3 | لاون الكبير
+
+# Martin of Tours
+24e43af1 | مرتينوس التوري
+
+# Josaphat
+2bc58527 | يوصافاط
+
+# Frances Xavier Cabrini
+9fa06e07 | فرنسيسكا كسافيريا كابريني
+
+# Albert the Great
+bd97c15a | ألبرتوس الكبير
+
+# Margaret of Scotland
+9571f0a6 | مرغريتا الاسكتلندية
+
+# Elizabeth of Hungary
+86a11c37 | أليصابات المجرية
+
+# Dedication of Basilicas of Peter and Paul
+7a4b61af | تكريس بازيليكتي بطرس وبولس
+
+# Presentation of Mary
+7e3e350e | تقدمة مريم إلى الهيكل
+
+# Cecilia
+2abce4b5 | كيكيليا
+
+# Clement I
+82c7738e | إقليمس الأول
+
+# Andrew Dung-Lac and Companions
+ce3771a1 | أندراوس دونغ-لاك ورفاقه
+
+# Catherine of Alexandria
+24fe4bec | كاترينا الإسكندرية
+
+# Advent
+406ca0a6 | زمن المجيء
+
+# Andrew
+34d2c8a7 | أندراوس
+
+# Francis Xavier
+c6d1922e | فرنسيس كسافاريوس
+
+# John Damascene
+fc85d9c7 | يوحنا الدمشقي
+
+# Nicholas
+1659814f | نيقولاوس
+
+# Ambrose
+1c5df3b8 | أمبروسيوس
+
+# Immaculate Conception
+5b5bf1bb | الحبل بلا دنس
+
+# Juan Diego
+5a4b8cda | خوان دييغو
+
+# Damasus I
+daadb12c | داماسوس الأول
+
+# Our Lady of Guadalupe
+f5e4e05c | سيدة غوادالوبي
+
+# Lucy
+c5c8f32b | لوسيا
+
+# John of the Cross
+32026d47 | يوحنا الصليب
+
+# Peter Canisius
+f9ccbbe9 | بطرس كانيسيوس
+
+# John of Kanty
+bfae3061 | يوحنا الكنتي
+
+# Christmas
+051e5668 | الميلاد
+
+# Nativity of the Lord
+c3aede0e | ميلاد الرب
+
+# Stephen
+010f6a31 | إسطفانوس
+
+# John
+5753a498 | يوحنا
+
+# Holy Innocents
+11eb700d | الأطفال الأبرياء
+
+# Thomas Becket
+a2013b44 | توماس بيكيت
+
+# Sylvester I
+001c1b58 | سلفستروس الأول
+
+# Mary, Mother of God
+631a6722 | القديسة مريم والدة الإله
+
+# Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors
+327970c6 | القديسان باسيليوس الكبير وغريغوريوس النزينزي، أسقفان ومعلمان
+
+# The Most Holy Name of Jesus
+a1a19750 | اسم يسوع الكلي القداسة
+
+# Epiphany
+29044497 | الظهور الإلهي
+
+# Monday after Epiphany
+955f5992 | الاثنين بعد الظهور الإلهي
+
+# Tuesday after Epiphany
+79597a2c | الثلاثاء بعد الظهور الإلهي
+
+# Saint Raymond of Penyafort, Priest
+e61ef2f6 | القديس ريموند البنيافورتي، كاهن
+
+# Thursday after Epiphany
+8e760aa1 | الخميس بعد الظهور الإلهي
+
+# Friday after Epiphany
+ef839c5e | الجمعة بعد الظهور الإلهي
+
+# Saturday after Epiphany
+93162d39 | السبت بعد الظهور الإلهي
+
+# Baptism of the Lord
+3eb580d3 | عماد الرب
+
+# Monday of the 1st week of Ordinary Time
+e945751f | الاثنين من الأسبوع 1 من زمن السنة
+
+# Saint Hilary of Poitiers, Bishop and Doctor
+0a91766b | القديس هيلاريوس البواتييهي، أسقف ومعلم
+
+# Wednesday of the 1st week of Ordinary Time
+879f2579 | الأربعاء من الأسبوع 1 من زمن السنة
+
+# Thursday of the 1st week of Ordinary Time
+6ffee8ee | الخميس من الأسبوع 1 من زمن السنة
+
+# Friday of the 1st week of Ordinary Time
+2c439be4 | الجمعة من الأسبوع 1 من زمن السنة
+
+# Saint Anthony of Egypt, Abbot
+6f372a20 | القديس أنطونيوس المصري، رئيس دير
+
+# 2nd Sunday of Ordinary Time
+de63f047 | الأحد 2 من زمن السنة
+
+# Monday of the 2nd week of Ordinary Time
+c38e851b | الاثنين من الأسبوع 2 من زمن السنة
+
+# Saints Fabian, Pope, and Sebastian, Martyrs
+67e5672a | القديسان فابيانوس البابا وسباستيانوس، شهيدان
+
+# Saint Agnes, Virgin and Martyr
+ac860cc4 | القديسة أغنيس، عذراء وشهيدة
+
+# Saint Vincent, Deacon and Martyr
+b0000c2a | القديس منصور، شماس وشهيد
+
+# Friday of the 2nd week of Ordinary Time
+4c7efa97 | الجمعة من الأسبوع 2 من زمن السنة
+
+# Saint Francis de Sales, Bishop and Doctor
+d725cbf3 | القديس فرنسيس دي سال، أسقف ومعلم
+
+# 3rd Sunday of Ordinary Time
+e689a128 | الأحد 3 من زمن السنة
+
+# Saints Timothy and Titus, Bishops
+6dbc3162 | القديسان تيموثاوس وتيطس، أسقفان
+
+# Saint Angela Merici, Virgin
+0dd9280a | القديسة أنجيلا ميريشي، عذراء
+
+# Saint Thomas Aquinas, Priest and Doctor
+249e72e8 | القديس توما الأكويني، كاهن ومعلم
+
+# Thursday of the 3rd week of Ordinary Time
+6e8db8ed | الخميس من الأسبوع 3 من زمن السنة
+
+# Friday of the 3rd week of Ordinary Time
+40e65b30 | الجمعة من الأسبوع 3 من زمن السنة
+
+# Saint John Bosco, Priest
+922bcb5f | القديس يوحنا بوسكو، كاهن
+
+# 4th Sunday of Ordinary Time
+46c53ce3 | الأحد 4 من زمن السنة
+
+# Presentation of the Lord
+72551a28 | تقدمة الرب إلى الهيكل
+
+# Saint Blase, Bishop Martyr and Saint Ansgar, Bishop
+56161a01 | القديس بلاسيوس، أسقف وشهيد، والقديس أنسغار، أسقف
+
+# Wednesday of the 4th week of Ordinary Time
+f8c4f223 | الأربعاء من الأسبوع 4 من زمن السنة
+
+# Saint Agatha, Virgin and Martyr
+52b8c933 | القديسة أغاثا، عذراء وشهيدة
+
+# Saint Paul Miki and Companions, Martyrs
+03cb00ab | القديس بولس ميكي ورفاقه، شهداء
+
+# Saturday of the 4th week of Ordinary Time
+b09b08b0 | السبت من الأسبوع 4 من زمن السنة
+
+# 5th Sunday of Ordinary Time
+c5aa6740 | الأحد 5 من زمن السنة
+
+# Monday of the 5th week of Ordinary Time
+c0d1f627 | الاثنين من الأسبوع 5 من زمن السنة
+
+# Saint Scholastica, Virgin
+568dbcc0 | القديسة سكولاستيكا، عذراء
+
+# Our Lady of Lourdes
+f6d7ccb1 | سيدة لورد
+
+# Thursday of the 5th week of Ordinary Time
+981a7125 | الخميس من الأسبوع 5 من زمن السنة
+
+# Friday of the 5th week of Ordinary Time
+86ca1875 | الجمعة من الأسبوع 5 من زمن السنة
+
+# Saints Cyril, Monk and Methodius, Bishop
+6c02ea18 | القديسان كيرلس الراهب وميثوديوس الأسقف
+
+# 6th Sunday of Ordinary Time
+b392502b | الأحد 6 من زمن السنة
+
+# Monday of the 6th week of Ordinary Time
+a9647e14 | الاثنين من الأسبوع 6 من زمن السنة
+
+# Seven Holy Founders of the Servite Order
+3044ac64 | المؤسسون السبعة القديسون لرهبنة خدام مريم
+
+# Lent
+c509c1aa | الصوم الكبير
+
+# Ash Wednesday
+33fb22ac | أربعاء الرماد
+
+# Thursday after Ash Wednesday
+40aa5a23 | الخميس بعد أربعاء الرماد
+
+# Friday after Ash Wednesday
+1926288f | الجمعة بعد أربعاء الرماد
+
+# Saint Peter Damian, Bishop and Doctor of the Church
+c6c870ef | القديس بطرس داميانوس، أسقف ومعلم للكنيسة
+
+# 1st Sunday of Lent
+62b8d521 | الأحد 1 من الصوم الكبير
+
+# Saint Polycarp, Bishop and Martyr
+56a71964 | القديس بوليكاربوس، أسقف وشهيد
+
+# Tuesday of the 1st week of Lent
+14688fcf | الثلاثاء من الأسبوع 1 من الصوم الكبير
+
+# Wednesday of the 1st week of Lent
+24b086fd | الأربعاء من الأسبوع 1 من الصوم الكبير
+
+# Thursday of the 1st week of Lent
+7df52c3f | الخميس من الأسبوع 1 من الصوم الكبير
+
+# Friday of the 1st week of Lent
+9e12388a | الجمعة من الأسبوع 1 من الصوم الكبير
+
+# Saturday of the 1st week of Lent
+4e030789 | السبت من الأسبوع 1 من الصوم الكبير
+
+# 2nd Sunday of Lent
+78c5d0b1 | الأحد 2 من الصوم الكبير
+
+# Monday of the 2nd week of Lent
+5ee71734 | الاثنين من الأسبوع 2 من الصوم الكبير
+
+# Tuesday of the 2nd week of Lent
+ce49b4fd | الثلاثاء من الأسبوع 2 من الصوم الكبير
+
+# Saint Casimir
+5b78772b | القديس كازيمير
+
+# Thursday of the 2nd week of Lent
+4389a66a | الخميس من الأسبوع 2 من الصوم الكبير
+
+# Friday of the 2nd week of Lent
+3db17637 | الجمعة من الأسبوع 2 من الصوم الكبير
+
+# Saints Perpetua and Felicity, Martyrs
+a3bc0856 | القديستان بربتوا وفيليسيتي، شهيدتان
+
+# 3rd Sunday of Lent
+00f685d2 | الأحد 3 من الصوم الكبير
+
+# Saint Frances of Rome, Religious
+7d984038 | القديسة فرنسيسكا الرومانية، راهبة
+
+# Tuesday of the 3rd week of Lent
+19029a9d | الثلاثاء من الأسبوع 3 من الصوم الكبير
+
+# Wednesday of the 3rd week of Lent
+cf4c1fb5 | الأربعاء من الأسبوع 3 من الصوم الكبير
+
+# Thursday of the 3rd week of Lent
+b99260f5 | الخميس من الأسبوع 3 من الصوم الكبير
+
+# Friday of the 3rd week of Lent
+25a708c8 | الجمعة من الأسبوع 3 من الصوم الكبير
+
+# Saturday of the 3rd week of Lent
+da6b5a4b | السبت من الأسبوع 3 من الصوم الكبير
+
+# 4th Sunday of Lent
+4212510b | الأحد 4 من الصوم الكبير
+
+# Monday of the 4th week of Lent
+5998c2b3 | الاثنين من الأسبوع 4 من الصوم الكبير
+
+# Saint Patrick, Bishop
+34d54d94 | القديس باتريك، أسقف
+
+# Saint Cyril of Jerusalem, Bishop and Doctor
+12047400 | القديس كيرلس الأورشليمي، أسقف ومعلم
+
+# Joseph, Husband of Mary
+812a6346 | يوسف خطيب مريم
+
+# Friday of the 4th week of Lent
+3fbcffdc | الجمعة من الأسبوع 4 من الصوم الكبير
+
+# Saturday of the 4th week of Lent
+cfd66664 | السبت من الأسبوع 4 من الصوم الكبير
+
+# 5th Sunday of Lent
+e615369d | الأحد 5 من الصوم الكبير
+
+# Saint Turibius of Mogrovejo, Bishop
+3781d339 | القديس توريبيوس دي موغروفيخو، أسقف
+
+# Tuesday of the 5th week of Lent
+f2448cc0 | الثلاثاء من الأسبوع 5 من الصوم الكبير
+
+# Annunciation
+25272b2a | البشارة
+
+# Thursday of the 5th week of Lent
+125f3373 | الخميس من الأسبوع 5 من الصوم الكبير
+
+# Friday of the 5th week of Lent
+e077ce39 | الجمعة من الأسبوع 5 من الصوم الكبير
+
+# Saturday of the 5th week of Lent
+a546fa2a | السبت من الأسبوع 5 من الصوم الكبير
+
+# Holy Week
+9236477b | أسبوع الآلام
+
+# Palm Sunday
+0fbaa1f5 | أحد الشعانين
+
+# Monday of Holy Week
+fff92c64 | الاثنين المقدس
+
+# Tuesday of Holy Week
+19f95f83 | الثلاثاء المقدس
+
+# Wednesday of Holy Week
+2dc7affd | الأربعاء المقدس
+
+# Holy Thursday
+5718a7cc | خميس الأسرار
+
+# Good Friday
+f0e5acae | الجمعة العظيمة
+
+# Holy Saturday/Easter Vigil
+108ffcd2 | سبت النور / العشية الفصحية
+
+# Eastertide
+a978817d | الزمن الفصحي
+
+# Easter Sunday
+5dc937f0 | الأحد الفصح
+
+# Easter Monday
+bba3224b | الاثنين الفصح
+
+# Easter Tuesday
+6383f290 | الثلاثاء الفصح
+
+# Easter Wednesday
+27b653f1 | الأربعاء الفصح
+
+# Easter Thursday
+0be14edb | الخميس الفصح
+
+# Easter Friday
+b4324093 | الجمعة الفصح
+
+# Easter Saturday
+412a2dbc | السبت الفصح
+
+# Divine Mercy Sunday
+4741cbd2 | أحد الرحمة الإلهية
+
+# Saint Martin I, Pope and Martyr
+4a4cbc84 | القديس مرتينوس الأول، بابا وشهيد
+
+# Tuesday of the 2nd week of Easter
+013c6a5c | الثلاثاء من الأسبوع 2 من زمن الفصح
+
+# Wednesday of the 2nd week of Easter
+f89e79af | الأربعاء من الأسبوع 2 من زمن الفصح
+
+# Thursday of the 2nd week of Easter
+9e556a3f | الخميس من الأسبوع 2 من زمن الفصح
+
+# Friday of the 2nd week of Easter
+9a092540 | الجمعة من الأسبوع 2 من زمن الفصح
+
+# Saturday of the 2nd week of Easter
+c9e776bb | السبت من الأسبوع 2 من زمن الفصح
+
+# 3rd Sunday of Easter
+0072111e | الأحد 3 من زمن الفصح
+
+# Monday of the 3rd week of Easter
+7402ac02 | الاثنين من الأسبوع 3 من زمن الفصح
+
+# Saint Anselm of Canterbury, Bishop and Doctor of the Church
+4abaefdb | القديس أنسلم الكانتربري، أسقف ومعلم للكنيسة
+
+# Wednesday of the 3rd week of Easter
+8530890d | الأربعاء من الأسبوع 3 من زمن الفصح
+
+# Saint George, Martyr/Saint Adalbert, Bishop and Martyr
+05fe40d6 | القديس جرجس، شهيد / القديس أدالبرت، أسقف وشهيد
+
+# Saint Fidelis of Sigmaringen, Priest and Martyr
+66454869 | القديس فيديليس السيغمارينغي، كاهن وشهيد
+
+# Saint Mark the Evangelist
+6a350da5 | القديس مرقس الإنجيلي
+
+# 4th Sunday of Easter
+f084fa8d | الأحد 4 من زمن الفصح
+
+# Monday of the 4th week of Easter
+cf98cc1a | الاثنين من الأسبوع 4 من زمن الفصح
+
+# Saint Peter Chanel, Priest and Martyr/Saint Louis Grignon de Montfort, Priest
+347b6ed5 | القديس بطرس شانيل، كاهن وشهيد / القديس لويس ماري غرينيون دي مونفور، كاهن
+
+# Saint Catherine of Siena, Virgin and Doctor of The Church, Patron of Europe
+ea9571d4 | القديسة كاترينا السيانية، عذراء ومعلمة للكنيسة، شفيعة أوروبا
+
+# Saint Pius V, Pope
+a4541d32 | القديس بيوس الخامس، بابا
+
+# Saint Joseph the Worker
+b24b4957 | القديس يوسف العامل
+
+# Saint Athanasius, Bishop and Doctor
+6a4e3258 | القديس أثناسيوس، أسقف ومعلم
+
+# 5th Sunday of Easter
+38ce3da7 | الأحد 5 من زمن الفصح
+
+# Monday of the 5th week of Easter
+0f10b20b | الاثنين من الأسبوع 5 من زمن الفصح
+
+# Tuesday of the 5th week of Easter
+3d81ef9a | الثلاثاء من الأسبوع 5 من زمن الفصح
+
+# Wednesday of the 5th week of Easter
+b1f75c7d | الأربعاء من الأسبوع 5 من زمن الفصح
+
+# Thursday of the 5th week of Easter
+30bc6687 | الخميس من الأسبوع 5 من زمن الفصح
+
+# Friday of the 5th week of Easter
+63ceb05d | الجمعة من الأسبوع 5 من زمن الفصح
+
+# Saturday of the 5th week of Easter
+1cf06805 | السبت من الأسبوع 5 من زمن الفصح
+
+# 6th Sunday of Easter
+2536d6e3 | الأحد 6 من زمن الفصح
+
+# Monday of the 6th week of Easter
+62d60714 | الاثنين من الأسبوع 6 من زمن الفصح
+
+# Saints Nereus and Achilleus, Martyrs/Saint Pancras, Martyr
+442bb175 | القديسان نيريوس وأخيليوس، شهيدان / القديس بنكراتيوس، شهيد
+
+# Our Lady of Fatima
+f4a58ac0 | سيدة فاطمة
+
+# Ascension of the Lord
+2ebfce05 | صعود الرب
+
+# Friday of the 6th week of Easter
+bc79c50b | الجمعة من الأسبوع 6 من زمن الفصح
+
+# Saturday of the 6th week of Easter
+903f1be0 | السبت من الأسبوع 6 من زمن الفصح
+
+# 7th Sunday of Easter
+10976bc0 | الأحد 7 من زمن الفصح
+
+# Saint John I, Pope and Martyr
+6b37ff8a | القديس يوحنا الأول، بابا وشهيد
+
+# Tuesday of the 7th week of Easter
+b55f38e6 | الثلاثاء من الأسبوع 7 من زمن الفصح
+
+# Saint Bernardine of Siena, Priest
+11e9dc19 | القديس برناردينوس السياني، كاهن
+
+# Saint Christopher Magallanes and Companions, Martyrs
+4bfc278a | القديس كريستوبال ماغايانس ورفاقه، شهداء
+
+# Saint Rita of Cascia
+f70b1880 | القديسة ريتا من كاشيا
+
+# Saturday of the 7th week of Easter
+e982497b | السبت من الأسبوع 7 من زمن الفصح
+
+# Mary, Mother of The Church
+7e0e9b93 | مريم أم الكنيسة
+
+# Saint Philip Neri, Priest
+c2ce2484 | القديس فيلبس نيري، كاهن
+
+# Saint Augustine of Canterbury, Bishop
+f6b87ca6 | القديس أوغسطينوس الكانتربري، أسقف
+
+# Thursday of the 8th week of Ordinary Time
+38351d58 | الخميس من الأسبوع 8 من زمن السنة
+
+# Friday of the 8th week of Ordinary Time
+85f77fc7 | الجمعة من الأسبوع 8 من زمن السنة
+
+# Saturday of the 8th week of Ordinary Time
+3161a353 | السبت من الأسبوع 8 من زمن السنة
+
+# Trinity Sunday
+de50239c | أحد الثالوث الأقدس
+
+# Saint Justin Martyr
+410102fe | القديس يوستينوس، شهيد
+
+# Saints Marcellinus and Peter, Martyrs
+222573da | القديسان مرسلينوس وبطرس، شهيدان
+
+# Saints Charles Lwanga and Companions, Martyrs
+ac960098 | القديس كارلوس لوانغا ورفاقه، شهداء
+
+# Thursday of the 9th week of Ordinary Time
+40513c9e | الخميس من الأسبوع 9 من زمن السنة
+
+# Saint Boniface, Bishop and Martyr
+ed6ba899 | القديس بونيفاسيوس، أسقف وشهيد
+
+# Saint Norbert, Bishop
+9792ca27 | القديس نوربرت، أسقف
+
+# Corpus Christi
+d02d0501 | عيد جسد المسيح
+
+# Monday of the 10th week of Ordinary Time
+91d9a975 | الاثنين من الأسبوع 10 من زمن السنة
+
+# Saint Ephrem, Deacon and Doctor
+6e2ce72e | القديس أفرام، شماس ومعلم
+
+# Wednesday of the 10th week of Ordinary Time
+45eccb36 | الأربعاء من الأسبوع 10 من زمن السنة
+
+# Saint Barnabas the Apostle
+dd6ee975 | القديس برنابا الرسول
+
+# Sacred Heart of Jesus
+173bf61a | قلب يسوع الأقدس
+
+# Immaculate Heart of Mary
+bd0c6c07 | قلب مريم الطاهر
+
+# 11th Sunday of Ordinary Time
+e3af73e3 | الأحد 11 من زمن السنة
+
+# Monday of the 11th week of Ordinary Time
+e285f675 | الاثنين من الأسبوع 11 من زمن السنة
+
+# Tuesday of the 11th week of Ordinary Time
+4354499f | الثلاثاء من الأسبوع 11 من زمن السنة
+
+# Wednesday of the 11th week of Ordinary Time
+161371c3 | الأربعاء من الأسبوع 11 من زمن السنة
+
+# Thursday of the 11th week of Ordinary Time
+6264c23b | الخميس من الأسبوع 11 من زمن السنة
+
+# Saint Romuald, Abbot
+43db87f6 | القديس روموالدوس، رئيس دير
+
+# Saturday of the 11th week of Ordinary Time
+d7ac54fe | السبت من الأسبوع 11 من زمن السنة
+
+# 12th Sunday of Ordinary Time
+7391fd96 | الأحد 12 من زمن السنة
+
+# Saint Paulinus of Nola, Bishop/Saints John Fisher, Bishop and Thomas More, Martyrs
+d6a29f58 | القديس بولينوس النولي، أسقف / القديسان يوحنا فيشر الأسقف وتوما مور، شهيدان
+
+# Tuesday of the 12th week of Ordinary Time
+bb1f1969 | الثلاثاء من الأسبوع 12 من زمن السنة
+
+# Nativity of Saint John the Baptist
+c307cbb0 | مولد القديس يوحنا المعمدان
+
+# Thursday of the 12th week of Ordinary Time
+619624dd | الخميس من الأسبوع 12 من زمن السنة
+
+# Friday of the 12th week of Ordinary Time
+0d5ef97b | الجمعة من الأسبوع 12 من زمن السنة
+
+# Saint Cyril of Alexandria, Bishop and Doctor
+bb741257 | القديس كيرلس الإسكندري، أسقف ومعلم
+
+# 13th Sunday of Ordinary Time
+8c1c44e8 | الأحد 13 من زمن السنة
+
+# Saints Peter and Paul, Apostles
+7168dc48 | القديسان بطرس وبولس، رسولان
+
+# First Martyrs of the Church of Rome
+c07f5980 | الشهداء الأوائل لكنيسة روما
+
+# Wednesday of the 13th week of Ordinary Time
+ee2e3166 | الأربعاء من الأسبوع 13 من زمن السنة
+
+# Thursday of the 13th week of Ordinary Time
+95ab3015 | الخميس من الأسبوع 13 من زمن السنة
+
+# Saint Thomas the Apostle
+5cebc620 | القديس توما الرسول
+
+# Saint Elizabeth of Portugal
+a35b71b7 | القديسة أليصابات البرتغالية
+
+# 14th Sunday of Ordinary Time
+25f4c178 | الأحد 14 من زمن السنة
+
+# Saint Maria Goretti, Virgin and Martyr
+451d04fc | القديسة ماريا غوريتي، عذراء وشهيدة
+
+# Tuesday of the 14th week of Ordinary Time
+f996fb07 | الثلاثاء من الأسبوع 14 من زمن السنة
+
+# Wednesday of the 14th week of Ordinary Time
+02fc3b00 | الأربعاء من الأسبوع 14 من زمن السنة
+
+# Saints Augustine Zhao Rong, Priest, and Companions, Martyrs
+eeb563b4 | القديس أوغسطينوس جاو رونغ، كاهن، ورفاقه، شهداء
+
+# Friday of the 14th week of Ordinary Time
+e22db85c | الجمعة من الأسبوع 14 من زمن السنة
+
+# Saint Benedict of Nursia, Abbot, Patron of Europe
+490f5039 | القديس بندكتس النورسي، رئيس دير، شفيع أوروبا
+
+# 15th Sunday of Ordinary Time
+4290b13d | الأحد 15 من زمن السنة
+
+# Saint Henry, Bishop and Martyr
+f5d685d8 | القديس هنري، أسقف وشهيد
+
+# Saint Camillus de Lellis, Priest
+7079818e | القديس كاميلوس دي ليليس، كاهن
+
+# Saint Bonaventure, Bishop and Doctor
+f07f205e | القديس بونافنتورا، أسقف ومعلم
+
+# Our Lady of Mount Carmel
+8b4c1509 | سيدة جبل الكرمل
+
+# Friday of the 15th week of Ordinary Time
+ebb829dd | الجمعة من الأسبوع 15 من زمن السنة
+
+# Saturday of the 15th week of Ordinary Time
+48007692 | السبت من الأسبوع 15 من زمن السنة
+
+# 16th Sunday of Ordinary Time
+cdb8407f | الأحد 16 من زمن السنة
+
+# Saint Apollinaris
+7ac24bb2 | القديس أبوليناريوس
+
+# Saint Lawrence of Brindisi, Priest and Doctor
+50ac1bc2 | القديس لورنزو البرينديزي، كاهن ومعلم
+
+# Saint Mary Magdalene
+57d3ac03 | القديسة مريم المجدلية
+
+# Saint Bridget of Sweden, Religious, Patron of Europe
+cdc6f33b | القديسة بريجيتا السويدية، راهبة، شفيعة أوروبا
+
+# Saint Charbel Makhlouf, Priest and Hermit
+92f466ec | القديس شربل مخلوف، كاهن وناسك
+
+# Saint James, Apostle
+c370294a | القديس يعقوب الرسول
+
+# 17th Sunday of Ordinary Time
+c0cabf79 | الأحد 17 من زمن السنة
+
+# Monday of the 17th week of Ordinary Time
+25aada25 | الاثنين من الأسبوع 17 من زمن السنة
+
+# Tuesday of the 17th week of Ordinary Time
+c3388917 | الثلاثاء من الأسبوع 17 من زمن السنة
+
+# Saint Martha
+f015d514 | القديسة مرتا
+
+# Saint Peter Chrysologus, Bishop and Doctor
+0cb20d33 | القديس بطرس خريزولوغوس، أسقف ومعلم
+
+# Saint Ignatius of Loyola, Priest
+a86f6004 | القديس إغناطيوس دي لويولا، كاهن
+
+# Saint Alphonsus Maria de Liguori, Bishop and Doctor of the Church
+5fc7065e | القديس ألفونس ماريا دي ليغوري، أسقف ومعلم للكنيسة
+
+# 18th Sunday of Ordinary Time
+1e7be175 | الأحد 18 من زمن السنة
+
+# Monday of the 18th week of Ordinary Time
+087f66a1 | الاثنين من الأسبوع 18 من زمن السنة
+
+# Saint Jean Vianney (the Cure of Ars), Priest
+11dbca7f | القديس جان ماري فياني (خوري آرس)، كاهن
+
+# Dedication of the Basilica of Saint Mary Major
+b49fe4fe | تكريس بازيليك القديسة مريم الكبرى
+
+# Transfiguration
+99a054ea | التجلي
+
+# Saint Sixtus II, Pope, and Companions, Martyrs/Saint Cajetan, Priest
+51d622c8 | القديس سكستوس الثاني البابا ورفاقه، شهداء / القديس كايتانوس، كاهن
+
+# Saint Dominic, Priest
+3c05993a | القديس عبد الأحد (دومينيك)، كاهن
+
+# 19th Sunday of Ordinary Time
+06d02f09 | الأحد 19 من زمن السنة
+
+# Saint Lawrence of Rome, Deacon and Martyr
+bcc28f6f | القديس لورنزو الروماني، شماس وشهيد
+
+# Saint Clare, Virgin
+7da0d164 | القديسة كلارا، عذراء
+
+# Saint Jane Frances de Chantal, Religious
+ed39ccc8 | القديسة جان فرنسواز دي شانتال، راهبة
+
+# Saints Pontian, Pope and Hippolytus, Priest, Martyrs
+192a64c6 | القديسان بونتيانوس البابا وهيبوليتوس الكاهن، شهيدان
+
+# Saint Maximilian Mary Kolbe, Priest and Martyr
+3c4674cc | القديس مكسيميليان ماريا كولبي، كاهن وشهيد
+
+# The Assumption of the Blessed Virgin Mary
+46db580c | انتقال الطوباوية مريم العذراء
+
+# 20th Sunday of Ordinary Time
+73b98e07 | الأحد 20 من زمن السنة
+
+# Monday of the 20th week of Ordinary Time
+4202c683 | الاثنين من الأسبوع 20 من زمن السنة
+
+# Tuesday of the 20th week of Ordinary Time
+940c68bc | الثلاثاء من الأسبوع 20 من زمن السنة
+
+# Saint John Eudes, Priest
+90ddd8b8 | القديس يوحنا أود، كاهن
+
+# Saint Bernard of Clairvaux, Abbot and Doctor of the Church
+33532029 | القديس برنردس الكليرفوي، رئيس دير ومعلم للكنيسة
+
+# Saint Pius X, Pope
+32619fc7 | القديس بيوس العاشر، بابا
+
+# Queenship of Blessed Virgin Mary
+929cb2d2 | مريم العذراء الملكة
+
+# 21st Sunday of Ordinary Time
+ecf7dde2 | الأحد 21 من زمن السنة
+
+# Saint Bartholomew the Apostle
+f75b4d9e | القديس برتلماوس الرسول
+
+# Saint Louis/Saint Joseph of Calasanz, Priest
+79d168ee | القديس لويس / القديس يوسف الكالاسانزي، كاهن
+
+# Wednesday of the 21st week of Ordinary Time
+a0a052d7 | الأربعاء من الأسبوع 21 من زمن السنة
+
+# Saint Monica
+8c7c777c | القديسة مونيكا
+
+# Saint Augustine of Hippo, Bishop and Doctor of the Church
+a7cb75c1 | القديس أوغسطينوس أسقف هيبو، أسقف ومعلم للكنيسة
+
+# 22nd Sunday of Ordinary Time
+662e67fa | الأحد 22 من زمن السنة
+
+# Monday of the 22nd week of Ordinary Time
+8481a8b7 | الاثنين من الأسبوع 22 من زمن السنة
+
+# Tuesday of the 22nd week of Ordinary Time
+518c036d | الثلاثاء من الأسبوع 22 من زمن السنة
+
+# Wednesday of the 22nd week of Ordinary Time
+06e63c7d | الأربعاء من الأسبوع 22 من زمن السنة
+
+# Saint Gregory the Great, Pope and Doctor of the Church
+50013370 | القديس غريغوريوس الكبير، بابا ومعلم للكنيسة
+
+# Friday of the 22nd week of Ordinary Time
+aae44f8c | الجمعة من الأسبوع 22 من زمن السنة
+
+# Saturday of the 22nd week of Ordinary Time
+c5c10e58 | السبت من الأسبوع 22 من زمن السنة
+
+# 23rd Sunday of Ordinary Time
+a76dbc1b | الأحد 23 من زمن السنة
+
+# Monday of the 23rd week of Ordinary Time
+1146819c | الاثنين من الأسبوع 23 من زمن السنة
+
+# Birth of the Blessed Virgin Mary
+477cbb47 | ميلاد الطوباوية مريم العذراء
+
+# Saint Peter Claver, Priest
+fc0d193e | القديس بطرس كلافير، كاهن
+
+# Thursday of the 23rd week of Ordinary Time
+3993872a | الخميس من الأسبوع 23 من زمن السنة
+
+# Friday of the 23rd week of Ordinary Time
+d0ac175d | الجمعة من الأسبوع 23 من زمن السنة
+
+# Holy Name of the Blessed Virgin Mary
+04c36ba4 | اسم الطوباوية مريم العذراء الكلي القداسة
+
+# 24th Sunday of Ordinary Time
+7e74a707 | الأحد 24 من زمن السنة
+
+# The Exaltation of the Holy Cross
+8b2302f8 | ارتفاع الصليب المقدس
+
+# Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs
+75cc42f3 | القديسان كورنيليوس البابا وكبريانوس الأسقف، شهيدان
+
+# Saint Robert Bellarmine, Bishop and Doctor of the Church
+50168df0 | القديس روبرتو بيلارمينو، أسقف ومعلم للكنيسة
+
+# Friday of the 24th week of Ordinary Time
+20cee83d | الجمعة من الأسبوع 24 من زمن السنة
+
+# Saint Januarius, Bishop and Martyr
+3b80c5f4 | القديس يناريوس، أسقف وشهيد
+
+# 25th Sunday of Ordinary Time
+e0d25b4a | الأحد 25 من زمن السنة
+
+# Saint Matthew, Apostle and Evangelist
+c43f8391 | القديس متى، رسول وإنجيلي
+
+# Tuesday of the 25th week of Ordinary Time
+3003edc2 | الثلاثاء من الأسبوع 25 من زمن السنة
+
+# Thursday of the 25th week of Ordinary Time
+5e6fe1b6 | الخميس من الأسبوع 25 من زمن السنة
+
+# Friday of the 25th week of Ordinary Time
+4662e877 | الجمعة من الأسبوع 25 من زمن السنة
+
+# Saints Cosmas and Damian, Martyrs
+79d3b11b | القديسان قزما ودميانوس، شهيدان
+
+# 26th Sunday of Ordinary Time
+4ecfb4f1 | الأحد 26 من زمن السنة
+
+# Saint Wenceslaus, Martyr/Saints Lawrence Ruiz and Companions, Martyrs
+f21f7ccb | القديس فنسسلاوس، شهيد / القديس لورنزو رويز ورفاقه، شهداء
+
+# Saints Michael, Gabriel and Raphael, Archangels
+71ec7e85 | القديسون ميخائيل وجبرائيل ورافائيل، رؤساء الملائكة
+
+# Saint Jerome, Priest and Doctor
+a2bb0172 | القديس إيرونيموس، كاهن ومعلم
+
+# Saint Therese of the Child Jesus, Virgin and Doctor
+a08a94d1 | القديسة تريزيا الطفل يسوع، عذراء ومعلمة
+
+# Saturday of the 26th week of Ordinary Time
+c2929b8d | السبت من الأسبوع 26 من زمن السنة
+
+# 27th Sunday of Ordinary Time
+99739cdb | الأحد 27 من زمن السنة
+
+# Monday of the 27th week of Ordinary Time
+8994db1f | الاثنين من الأسبوع 27 من زمن السنة
+
+# Saint Bruno, Priest
+dedd0536 | القديس برونو، كاهن
+
+# Thursday of the 27th week of Ordinary Time
+da016f3f | الخميس من الأسبوع 27 من زمن السنة
+
+# Saint Denis and Companions Martyrs/Saint John Leonardi, Priest
+a93ea5fa | القديس دينيس ورفاقه، شهداء / القديس يوحنا ليوناردي، كاهن
+
+# Saturday of the 27th week of Ordinary Time
+94f8bf83 | السبت من الأسبوع 27 من زمن السنة
+
+# 28th Sunday of Ordinary Time
+c0e2346c | الأحد 28 من زمن السنة
+
+# Monday of the 28th week of Ordinary Time
+90e7f194 | الاثنين من الأسبوع 28 من زمن السنة
+
+# Tuesday of the 28th week of Ordinary Time
+82d64c04 | الثلاثاء من الأسبوع 28 من زمن السنة
+
+# Saint Callistus I, Pope and Martyr
+a4bc40a3 | القديس كاليستوس الأول، بابا وشهيد
+
+# Saint Teresa of Jesus, Virgin and Doctor
+cdd365fb | القديسة تريزيا ليسوع، عذراء ومعلمة
+
+# Saint Hedwig, Religious/Saint Margaret Mary Alacoque, Virgin
+c20fadc9 | القديسة هدويغ، راهبة / القديسة مرغريتا ماريا ألاكوك، عذراء
+
+# Saint Ignatius of Antioch, Bishop and Martyr
+7c8890d1 | القديس إغناطيوس الأنطاكي، أسقف وشهيد
+
+# 29th Sunday of Ordinary Time
+0583432c | الأحد 29 من زمن السنة
+
+# Saints Jean de Brebeuf and Isaac Jogues, Priests and Companions, Martyrs/Saint Paul of the Cross, Priest
+c5a791bf | القديسان يوحنا دي بريبوف وإسحق جوغ، كاهنان، ورفاقهما، شهداء / القديس بولس الصليب، كاهن
+
+# Tuesday of the 29th week of Ordinary Time
+903fdbed | الثلاثاء من الأسبوع 29 من زمن السنة
+
+# Wednesday of the 29th week of Ordinary Time
+0db11146 | الأربعاء من الأسبوع 29 من زمن السنة
+
+# Pope Saint John Paul II
+6f189828 | القديس يوحنا بولس الثاني، بابا
+
+# Saint John of Capistrano, Priest
+ecd90850 | القديس يوحنا الكابسترانوي، كاهن
+
+# Saint Anthony Mary Claret, Bishop
+9df3842a | القديس أنطونيوس ماريا كلاريت، أسقف
+
+# 30th Sunday of Ordinary Time
+4fc5a383 | الأحد 30 من زمن السنة
+
+# Monday of the 30th week of Ordinary Time
+5ac81a1f | الاثنين من الأسبوع 30 من زمن السنة
+
+# Tuesday of the 30th week of Ordinary Time
+fec0bae6 | الثلاثاء من الأسبوع 30 من زمن السنة
+
+# Saints Simon and Jude, Apostles
+9ab91ffc | القديسان سمعان ويهوذا، رسولان
+
+# Thursday of the 30th week of Ordinary Time
+4c229f9d | الخميس من الأسبوع 30 من زمن السنة
+
+# Friday of the 30th week of Ordinary Time
+85445f97 | الجمعة من الأسبوع 30 من زمن السنة
+
+# Saturday of the 30th week of Ordinary Time
+822f6765 | السبت من الأسبوع 30 من زمن السنة
+
+# Saint Martin de Porres, Religious
+f9c0314a | القديس مرتينوس دي بوريس، راهب
+
+# Saint Charles Borromeo, Bishop
+7fff4ed9 | القديس كارلوس بوروميو، أسقف
+
+# Thursday of the 31st week of Ordinary Time
+87587c0e | الخميس من الأسبوع 31 من زمن السنة
+
+# Friday of the 31st week of Ordinary Time
+dd14a0fc | الجمعة من الأسبوع 31 من زمن السنة
+
+# Saturday of the 31st week of Ordinary Time
+b2eded80 | السبت من الأسبوع 31 من زمن السنة
+
+# 32nd Sunday of Ordinary Time
+5f6af01d | الأحد 32 من زمن السنة
+
+# Saint Leo the Great, Pope and Doctor
+0764bd28 | القديس لاون الكبير، بابا ومعلم
+
+# Saint Martin of Tours, Bishop
+56ac4156 | القديس مرتينوس التوري، أسقف
+
+# Saint Josaphat, Bishop and Martyr
+2270e3c4 | القديس يوصافاط، أسقف وشهيد
+
+# Friday of the 32nd week of Ordinary Time
+8ef8cc2f | الجمعة من الأسبوع 32 من زمن السنة
+
+# Saturday of the 32nd week of Ordinary Time
+2aebe964 | السبت من الأسبوع 32 من زمن السنة
+
+# 33rd Sunday of Ordinary Time
+3d216f6c | الأحد 33 من زمن السنة
+
+# Saint Margaret of Scotland/Saint Gertrude the Great, Virgin
+b65f660d | القديسة مرغريتا الاسكتلندية / القديسة جرترود الكبرى، عذراء
+
+# Saint Elizabeth of Hungary
+3d8d94ac | القديسة أليصابات المجرية
+
+# Dedication of the basilicas of Saints Peter and Paul, Apostles
+6c108df3 | تكريس بازيليكتي القديسين بطرس وبولس الرسولين
+
+# Thursday of the 33rd week of Ordinary Time
+d03c25ae | الخميس من الأسبوع 33 من زمن السنة
+
+# Friday of the 33rd week of Ordinary Time
+f28f5044 | الجمعة من الأسبوع 33 من زمن السنة
+
+# Presentation of The Blessed Virgin Mary
+9c3da44e | تقدمة الطوباوية مريم العذراء إلى الهيكل
+
+# Christ the King
+dad801df | المسيح الملك
+
+# Saint Clement I, Pope and Martyr/Saint Columban, Religious
+e5a62c94 | القديس إقليمس الأول، بابا وشهيد / القديس كولومبانوس، راهب
+
+# Saint Andrew Dung-Lac and Companions, Martyrs
+be0df92d | القديس أندراوس دونغ-لاك ورفاقه، شهداء
+
+# Saint Catherine of Alexandria, Virgin and Martyr
+b3571cdd | القديسة كاترينا الإسكندرية، عذراء وشهيدة
+
+# Thursday of the 34th week of Ordinary Time
+d3f71947 | الخميس من الأسبوع 34 من زمن السنة
+
+# Friday of the 34th week of Ordinary Time
+092a8d94 | الجمعة من الأسبوع 34 من زمن السنة
+
+# Saturday of the 34th week of Ordinary Time
+f17e06d9 | السبت من الأسبوع 34 من زمن السنة
+
+# 1st Sunday of Advent
+6f7becf5 | الأحد 1 من زمن المجيء
+
+# Saint Andrew the Apostle
+04944cf0 | القديس أندراوس الرسول
+
+# Tuesday of the 1st week of Advent
+b6122399 | الثلاثاء من الأسبوع 1 من زمن المجيء
+
+# Wednesday of the 1st week of Advent
+9374dfc4 | الأربعاء من الأسبوع 1 من زمن المجيء
+
+# Saint Francis Xavier, Priest
+529e5da9 | القديس فرنسيس كسافاريوس، كاهن
+
+# Saint John Damascene, Priest and Doctor
+99b7bc7f | القديس يوحنا الدمشقي، كاهن ومعلم
+
+# Saturday of the 1st week of Advent
+8c216907 | السبت من الأسبوع 1 من زمن المجيء
+
+# 2nd Sunday of Advent
+62c4fd4c | الأحد 2 من زمن المجيء
+
+# Saint Ambrose, Bishop and Doctor
+271db3cd | القديس أمبروسيوس، أسقف ومعلم
+
+# Saint Juan Diego Cuauhtlatoatzin
+7f779b0a | القديس خوان دييغو كواوتلاتواتزين
+
+# Our Lady of Loreto
+0bae1a79 | سيدة لوريتو
+
+# Saint Damasus I, Pope
+13deaad1 | القديس داماسوس الأول، بابا
+
+# 3rd Sunday of Advent
+6cce0851 | الأحد 3 من زمن المجيء
+
+# Saint John of the Cross, Priest and Doctor
+67836e71 | القديس يوحنا الصليب، كاهن ومعلم
+
+# Tuesday of the 3rd week of Advent
+79fbd61b | الثلاثاء من الأسبوع 3 من زمن المجيء
+
+# Wednesday of the 3rd week of Advent
+65697554 | الأربعاء من الأسبوع 3 من زمن المجيء
+
+# Thursday of the 3rd week of Advent
+1c27daf1 | الخميس من الأسبوع 3 من زمن المجيء
+
+# Friday of the 3rd week of Advent
+4292be94 | الجمعة من الأسبوع 3 من زمن المجيء
+
+# Saturday of the 3rd week of Advent
+91409e4a | السبت من الأسبوع 3 من زمن المجيء
+
+# 4th Sunday of Advent
+9354d539 | الأحد 4 من زمن المجيء
+
+# Saint Peter Canisius, Priest and Doctor
+a23f5d05 | القديس بطرس كانيسيوس، كاهن ومعلم
+
+# Tuesday of the 4th week of Advent
+b0c011e0 | الثلاثاء من الأسبوع 4 من زمن المجيء
+
+# Saint John of Kenty, Priest
+5901ddb6 | القديس يوحنا الكنتي، كاهن
+
+# Thursday of the 4th week of Advent
+60e57be4 | الخميس من الأسبوع 4 من زمن المجيء
+
+# Saint Stephen, The First Martyr
+4d174682 | القديس إسطفانوس، أول الشهداء
+
+# Holy Family
+b4950e73 | العائلة المقدسة
+
+# Holy Innocents, Martyrs
+18f25dae | الأطفال الأبرياء، شهداء
+
+# Saint Thomas Becket, Bishop and Martyr
+466ba315 | القديس توماس بيكيت، أسقف وشهيد
+
+# 6th day in the Octave of Christmas
+66678734 | اليوم 6 من ثمانية الميلاد
+
+# Saint Sylvester I, Pope
+3c486e75 | القديس سلفستروس الأول، بابا
+
+# Wednesday after Epiphany
+6e53dd5e | الأربعاء بعد الظهور الإلهي
+
+# Tuesday of the 1st week of Ordinary Time
+ba5cf9e9 | الثلاثاء من الأسبوع 1 من زمن السنة
+
+# Saturday of the 1st week of Ordinary Time
+8768470d | السبت من الأسبوع 1 من زمن السنة
+
+# Tuesday of the 2nd week of Ordinary Time
+c4f9a788 | الثلاثاء من الأسبوع 2 من زمن السنة
+
+# Saturday of the 2nd week of Ordinary Time
+6491ce87 | السبت من الأسبوع 2 من زمن السنة
+
+# Conversion of Saint Paul, Apostle
+2de96974 | اهتداء القديس بولس الرسول
+
+# Saturday of the 3rd week of Ordinary Time
+6eec8994 | السبت من الأسبوع 3 من زمن السنة
+
+# Monday of the 4th week of Ordinary Time
+9828111b | الاثنين من الأسبوع 4 من زمن السنة
+
+# Thursday of the 4th week of Ordinary Time
+70643764 | الخميس من الأسبوع 4 من زمن السنة
+
+# Saint Jerome Emiliani and Saint Josephine Bakhita, Virgin
+3d6251ba | القديس إيرونيموس إميلياني والقديسة جوزفين بخيتة، عذراء
+
+# Tuesday of the 5th week of Ordinary Time
+773f9e99 | الثلاثاء من الأسبوع 5 من زمن السنة
+
+# Saturday after Ash Wednesday
+b7357be9 | السبت بعد أربعاء الرماد
+
+# Monday of the 1st week of Lent
+5597d6e4 | الاثنين من الأسبوع 1 من الصوم الكبير
+
+# Chair of Saint Peter, Apostle
+c56df444 | كرسي القديس بطرس الرسول
+
+# Wednesday of the 2nd week of Lent
+9b527e90 | الأربعاء من الأسبوع 2 من الصوم الكبير
+
+# Saturday of the 2nd week of Lent
+345797b1 | السبت من الأسبوع 2 من الصوم الكبير
+
+# Monday of the 3rd week of Lent
+1f5a30ca | الاثنين من الأسبوع 3 من الصوم الكبير
+
+# Saint John of God, Religious
+e0d3bfea | القديس يوحنا الله، راهب
+
+# Wednesday of the 4th week of Lent
+7c1ed993 | الأربعاء من الأسبوع 4 من الصوم الكبير
+
+# Thursday of the 4th week of Lent
+bf15ded7 | الخميس من الأسبوع 4 من الصوم الكبير
+
+# Monday of the 5th week of Lent
+ed9dd1cb | الاثنين من الأسبوع 5 من الصوم الكبير
+
+# Saint John Baptist de la Salle, Priest
+277f9174 | القديس يوحنا المعمدان دي لا سال، كاهن
+
+# Thursday of the 3rd week of Easter
+555b45fc | الخميس من الأسبوع 3 من زمن الفصح
+
+# Friday of the 3rd week of Easter
+22864f68 | الجمعة من الأسبوع 3 من زمن الفصح
+
+# Saturday of the 3rd week of Easter
+97406103 | السبت من الأسبوع 3 من زمن الفصح
+
+# Tuesday of the 4th week of Easter
+5512f395 | الثلاثاء من الأسبوع 4 من زمن الفصح
+
+# Thursday of the 4th week of Easter
+bfc8cad4 | الخميس من الأسبوع 4 من زمن الفصح
+
+# Saints Philip and James, Apostles
+00b2063c | القديسان فيلبس ويعقوب، رسولان
+
+# Tuesday of the 6th week of Easter
+c3a69796 | الثلاثاء من الأسبوع 6 من زمن الفصح
+
+# Wednesday of the 6th week of Easter
+ce97b891 | الأربعاء من الأسبوع 6 من زمن الفصح
+
+# Monday of the 7th week of Easter
+9b244645 | الاثنين من الأسبوع 7 من زمن الفصح
+
+# Saint Matthias the Apostle
+364f6194 | القديس متيّاس الرسول
+
+# Wednesday of the 7th week of Ordinary Time
+751c8cb3 | الأربعاء من الأسبوع 7 من زمن السنة
+
+# Monday of the 8th week of Ordinary Time
+358acaee | الاثنين من الأسبوع 8 من زمن السنة
+
+# Saint Bede the Venerable, Priest and Doctor/Saint Gregory VII, Pope/Saint Mary Magdalene de Pazzi, Virgin
+aee9b7d3 | القديس بيدا المكرَّم، كاهن ومعلم / القديس غريغوريوس السابع، بابا / القديسة مريم المجدلية دي باتسي، عذراء
+
+# Visitation of the Blessed Virgin Mary
+5bd1ce08 | زيارة الطوباوية مريم العذراء
+
+# 10th Sunday of Ordinary Time
+27c44532 | الأحد 10 من زمن السنة
+
+# Tuesday of the 10th week of Ordinary Time
+0dda843c | الثلاثاء من الأسبوع 10 من زمن السنة
+
+# Thursday of the 10th week of Ordinary Time
+330f4b09 | الخميس من الأسبوع 10 من زمن السنة
+
+# Saturday of the 10th week of Ordinary Time
+4700f1b1 | السبت من الأسبوع 10 من زمن السنة
+
+# Friday of the 11th week of Ordinary Time
+aa21805b | الجمعة من الأسبوع 11 من زمن السنة
+
+# Saint Aloysius Gonzaga, Religious
+3643717e | القديس لويس غونزاغا، راهب
+
+# Wednesday of the 12th week of Ordinary Time
+a2004a8c | الأربعاء من الأسبوع 12 من زمن السنة
+
+# Saturday of the 12th week of Ordinary Time
+f9753d5e | السبت من الأسبوع 12 من زمن السنة
+
+# Saint Irenaeus, Bishop and Martyr
+fe9a3e5e | القديس إيريناوس، أسقف وشهيد
+
+# Friday of the 13th week of Ordinary Time
+0c265cfe | الجمعة من الأسبوع 13 من زمن السنة
+
+# Saint Anthony Zaccaria, Priest
+bb5a3a78 | القديس أنطونيوس ماريا زكريا، كاهن
+
+# Thursday of the 14th week of Ordinary Time
+6038e1c0 | الخميس من الأسبوع 14 من زمن السنة
+
+# Saturday of the 14th week of Ordinary Time
+8563d22c | السبت من الأسبوع 14 من زمن السنة
+
+# Monday of the 15th week of Ordinary Time
+926b2665 | الاثنين من الأسبوع 15 من زمن السنة
+
+# Monday of the 16th week of Ordinary Time
+612f6290 | الاثنين من الأسبوع 16 من زمن السنة
+
+# Saints Joachim and Anne
+e9a087f1 | القديسان يواكيم وحنّة
+
+# Wednesday of the 17th week of Ordinary Time
+8180c93f | الأربعاء من الأسبوع 17 من زمن السنة
+
+# Saint Eusebius of Vercelli, Bishop/Saint Peter Julian Eymard, Priest
+226d3337 | القديس أوسابيوس الفرشيلي، أسقف / القديس بطرس جوليان إيمار، كاهن
+
+# Tuesday of the 18th week of Ordinary Time
+c1b6002c | الثلاثاء من الأسبوع 18 من زمن السنة
+
+# Saint Teresa Benedicta of The Cross (Edith Stein), Virgin and Martyr, Patron of Europe
+0e0493bf | القديسة تريزيا بندكتا للصليب (إديت شتاين)، عذراء وشهيدة، شفيعة أوروبا
+
+# Saint Stephen of Hungary
+21c676ef | القديس إسطفانوس المجري
+
+# Wednesday of the 20th week of Ordinary Time
+6c1f2c34 | الأربعاء من الأسبوع 20 من زمن السنة
+
+# Saint Rose of Lima, Virgin
+39a47224 | القديسة روزا الليمية، عذراء
+
+# Thursday of the 21st week of Ordinary Time
+60ebac3f | الخميس من الأسبوع 21 من زمن السنة
+
+# Thursday of the 22nd week of Ordinary Time
+ce2b007e | الخميس من الأسبوع 22 من زمن السنة
+
+# Tuesday of the 23rd week of Ordinary Time
+86048be8 | الثلاثاء من الأسبوع 23 من زمن السنة
+
+# Saturday of the 23rd week of Ordinary Time
+8f8a2840 | السبت من الأسبوع 23 من زمن السنة
+
+# Saint John Chrysostom, Bishop and Doctor of the Church
+a2047534 | القديس يوحنا الذهبي الفم، أسقف ومعلم للكنيسة
+
+# Saturday of the 24th week of Ordinary Time
+a1261a8a | السبت من الأسبوع 24 من زمن السنة
+
+# Saint Andrew Kim Taegon, Priest, and Paul Chong Hasang and Companions, Martyrs
+96bd3a08 | القديس أندراوس كيم تاي-غون، كاهن، وبولس تشونغ ها-سانغ ورفاقهما، شهداء
+
+# Wednesday of the 25th week of Ordinary Time
+581f0e94 | الأربعاء من الأسبوع 25 من زمن السنة
+
+# Saturday of the 25th week of Ordinary Time
+ef230d3d | السبت من الأسبوع 25 من زمن السنة
+
+# Saint Vincent de Paul, Priest
+58bdb004 | القديس منصور دي بول، كاهن
+
+# Saint Francis of Assisi
+97cd34ef | القديس فرنسيس الأسيزي
+
+# Tuesday of the 27th week of Ordinary Time
+285d65e0 | الثلاثاء من الأسبوع 27 من زمن السنة
+
+# Friday of the 27th week of Ordinary Time
+c58833b1 | الجمعة من الأسبوع 27 من زمن السنة
+
+# Pope Saint John XXIII
+a77ff684 | القديس يوحنا الثالث والعشرون، بابا
+
+# Wednesday of the 28th week of Ordinary Time
+821b8bbe | الأربعاء من الأسبوع 28 من زمن السنة
+
+# Saint Luke the Evangelist
+f33f9737 | القديس لوقا الإنجيلي
+
+# Thursday of the 29th week of Ordinary Time
+b27f0faa | الخميس من الأسبوع 29 من زمن السنة
+
+# Wednesday of the 30th week of Ordinary Time
+8fa6f12f | الأربعاء من الأسبوع 30 من زمن السنة
+
+# 31st Sunday of Ordinary Time
+d773b5b3 | الأحد 31 من زمن السنة
+
+# Monday of the 32nd week of Ordinary Time
+e1d3df29 | الاثنين من الأسبوع 32 من زمن السنة
+
+# Saint Albert the Great, Bishop and Doctor
+3f24ec63 | القديس ألبرتوس الكبير، أسقف ومعلم
+
+# Saturday of the 33rd week of Ordinary Time
+f264c1fc | السبت من الأسبوع 33 من زمن السنة
+
+# Saint Cecilia, Virgin and Martyr
+41d9dc3d | القديسة كيكيليا، عذراء وشهيدة
+
+# Monday of the 1st week of Advent
+cdff3611 | الاثنين من الأسبوع 1 من زمن المجيء
+
+# Thursday of the 1st week of Advent
+ced290ce | الخميس من الأسبوع 1 من زمن المجيء
+
+# Saint Nicholas, Bishop
+073e27d4 | القديس نيقولاوس، أسقف
+
+# Saint Lucy of Syracuse, Virgin and Martyr
+ce4f0448 | القديسة لوسيا السرقوسية، عذراء وشهيدة
+
+# Monday of the 4th week of Advent
+fae1d0b9 | الاثنين من الأسبوع 4 من زمن المجيء
+
+# Wednesday of the 4th week of Advent
+2faeea8d | الأربعاء من الأسبوع 4 من زمن المجيء
+
+# Friday of the 4th week of Advent
+ba55fb9a | الجمعة من الأسبوع 4 من زمن المجيء
+
+# Saint John the Apostle and Evangelist
+c9fce94d | القديس يوحنا، رسول وإنجيلي
+
+# The First Sunday of Advent
+edb1b9a0 | الأحد الأول من زمن المجيء
+
+# Week of 1 Advent
+bc2e8031 | أسبوع الأحد 1 من زمن المجيء
+
+# The Second Sunday of Advent
+2773e33d | الأحد الثاني من زمن المجيء
+
+# Week of 2 Advent
+9a041797 | أسبوع الأحد 2 من زمن المجيء
+
+# The Third Sunday of Advent
+a05eaae3 | الأحد الثالث من زمن المجيء
+
+# Week of 3 Advent
+74a5f670 | أسبوع الأحد 3 من زمن المجيء
+
+# The Fourth Sunday of Advent
+170339dd | الأحد الرابع من زمن المجيء
+
+# Week of 4 Advent
+f360c0ad | أسبوع الأحد 4 من زمن المجيء
+
+# Christmas Eve
+bc0a33b5 | ليلة الميلاد
+
+# The Nativity of Our Lord Jesus Christ: Christmas Day
+764f9b29 | ميلاد ربنا يسوع المسيح: يوم الميلاد
+
+# Christmas Day and Following
+fb431995 | يوم الميلاد والأيام التالية
+
+# The First Sunday after Christmas
+937e8efc | الأحد الأول بعد الميلاد
+
+# Eve of Holy Name
+ba371823 | عشية الاسم القدوس
+
+# The Holy Name of Our Lord Jesus Christ
+d4a12b1b | الاسم القدوس لربنا يسوع المسيح
+
+# The Second Sunday after Christmas
+d52028a0 | الأحد الثاني بعد الميلاد
+
+# Eve of Epiphany
+971004a8 | عشية الظهور الإلهي
+
+# The Epiphany, or the Manifestation of Christ to the Gentiles
+6a236cd0 | الظهور الإلهي، أو ظهور المسيح للأمم
+
+# The Epiphany and Following
+c201a65a | الظهور الإلهي والأيام التالية
+
+# Eve of 1 Epiphany
+2cb005eb | عشية الأحد 1 بعد الظهور الإلهي
+
+# The First Sunday after the Epiphany: The Baptism of our Lord Jesus Christ
+18357adf | الأحد الأول بعد الظهور الإلهي: معمودية ربنا يسوع المسيح
+
+# Week of 1 Epiphany
+5cfd3d6c | أسبوع الأحد 1 بعد الظهور الإلهي
+
+# The Second Sunday after the Epiphany
+da47d657 | الأحد الثاني بعد الظهور الإلهي
+
+# Week of 2 Epiphany
+f8eaf479 | أسبوع الأحد 2 بعد الظهور الإلهي
+
+# The Third Sunday after the Epiphany
+d6a2e942 | الأحد الثالث بعد الظهور الإلهي
+
+# Week of 3 Epiphany
+ab006da2 | أسبوع الأحد 3 بعد الظهور الإلهي
+
+# The Fourth Sunday after the Epiphany
+ef388b48 | الأحد الرابع بعد الظهور الإلهي
+
+# Week of 4 Epiphany
+3711995f | أسبوع الأحد 4 بعد الظهور الإلهي
+
+# The Fifth Sunday after the Epiphany
+f8f08a49 | الأحد الخامس بعد الظهور الإلهي
+
+# Week of 5 Epiphany
+36d321a8 | أسبوع الأحد 5 بعد الظهور الإلهي
+
+# The Sixth Sunday after the Epiphany
+de7e3723 | الأحد السادس بعد الظهور الإلهي
+
+# Week of 6 Epiphany
+fec6b6d3 | أسبوع الأحد 6 بعد الظهور الإلهي
+
+# The Seventh Sunday after the Epiphany
+5884c798 | الأحد السابع بعد الظهور الإلهي
+
+# Week of 7 Epiphany
+625fa8da | أسبوع الأحد 7 بعد الظهور الإلهي
+
+# The Eighth Sunday after the Epiphany
+69ff0ef5 | الأحد الثامن بعد الظهور الإلهي
+
+# Week of 8 Epiphany
+48622b14 | أسبوع الأحد 8 بعد الظهور الإلهي
+
+# The Last Sunday after the Epiphany
+14d476ea | الأحد الأخير بعد الظهور الإلهي
+
+# Week of Last Epiphany
+d8eb6c99 | أسبوع الأحد الأخير بعد الظهور الإلهي
+
+# The First Day of Lent, or Ash Wednesday
+b5f8fe59 | اليوم الأول من الصوم، أو أربعاء الرماد
+
+# Ash Wednesday and Following
+093ffdeb | أربعاء الرماد والأيام التالية
+
+# The First Sunday in Lent
+893440ed | الأحد الأول من الصوم
+
+# Week of 1 Lent
+a3cdf9e4 | أسبوع الأحد 1 من الصوم الكبير
+
+# The Second Sunday in Lent
+908c1f18 | الأحد الثاني من الصوم
+
+# Week of 2 Lent
+b7957d6e | أسبوع الأحد 2 من الصوم الكبير
+
+# The Third Sunday in Lent
+ff3ff5a0 | الأحد الثالث من الصوم
+
+# Week of 3 Lent
+7dd5e890 | أسبوع الأحد 3 من الصوم الكبير
+
+# The Fourth Sunday in Lent
+de0fa8b8 | الأحد الرابع من الصوم
+
+# Week of 4 Lent
+296ddb6a | أسبوع الأحد 4 من الصوم الكبير
+
+# The Fifth Sunday in Lent
+397975c3 | الأحد الخامس من الصوم
+
+# Week of 5 Lent
+a4b20f38 | أسبوع الأحد 5 من الصوم الكبير
+
+# The Sunday of the Passion: Palm Sunday
+b104c212 | أحد الآلام: أحد الشعانين
+
+# Monday in Holy Week
+72b96472 | الاثنين من أسبوع الآلام
+
+# Tuesday in Holy Week
+f5b690cd | الثلاثاء من أسبوع الآلام
+
+# Wednesday in Holy Week
+92caeaf2 | الأربعاء من أسبوع الآلام
+
+# Maundy Thursday
+0b318555 | خميس الأسرار
+
+# Holy Saturday
+73c40ac7 | السبت المقدس
+
+# The Sunday of the Resurrection, or Easter Day
+decf6c7f | أحد القيامة، أو يوم الفصح
+
+# Easter Week
+1ad9c78d | أسبوع الفصح
+
+# Monday in Easter Week
+b2968b68 | الاثنين من أسبوع الفصح
+
+# Tuesday in Easter Week
+1e6021c7 | الثلاثاء من أسبوع الفصح
+
+# Wednesday in Easter Week
+b5c32520 | الأربعاء من أسبوع الفصح
+
+# Thursday in Easter Week
+7389ca4d | الخميس من أسبوع الفصح
+
+# Friday in Easter Week
+77eabed4 | الجمعة من أسبوع الفصح
+
+# Saturday in Easter Week
+064093bb | السبت من أسبوع الفصح
+
+# The Second Sunday of Easter
+3447db21 | الأحد الثاني من زمن الفصح
+
+# Week of 2 Easter
+0433e3b7 | أسبوع الأحد 2 من زمن الفصح
+
+# The Third Sunday of Easter
+6916756b | الأحد الثالث من زمن الفصح
+
+# Week of 3 Easter
+57a7a77f | أسبوع الأحد 3 من زمن الفصح
+
+# The Fourth Sunday of Easter
+d753512a | الأحد الرابع من زمن الفصح
+
+# Week of 4 Easter
+3142e8dd | أسبوع الأحد 4 من زمن الفصح
+
+# The Fifth Sunday of Easter
+3067132e | الأحد الخامس من زمن الفصح
+
+# Week of 5 Easter
+4a8d04c2 | أسبوع الأحد 5 من زمن الفصح
+
+# The Sixth Sunday of Easter
+dcc015f1 | الأحد السادس من زمن الفصح
+
+# Week of 6 Easter
+138cf0f4 | أسبوع الأحد 6 من زمن الفصح
+
+# Eve of Ascension
+60b50ed0 | عشية الصعود
+
+# Ascension Day
+d9afce03 | يوم الصعود
+
+# The Seventh Sunday of Easter: The Sunday after Ascension Day
+7801a8b5 | الأحد السابع من زمن الفصح: الأحد بعد الصعود
+
+# Week of 7 Easter
+7b21d5b4 | أسبوع الأحد 7 من زمن الفصح
+
+# Eve of Pentecost
+936de7b0 | عشية العنصرة
+
+# The Day of Pentecost: Whitsunday
+ec11fd62 | يوم العنصرة: أحد العنصرة
+
+# Pentecost
+7577921f | العنصرة
+
+# Eve of Trinity Sunday
+796e9ea9 | عشية أحد الثالوث
+
+# The First Sunday after Pentecost: Trinity Sunday
+1938144e | الأحد الأول بعد العنصرة: أحد الثالوث
+
+# Proper 1
+886aaa76 | القراءات الخاصة 1
+
+# Proper 2
+5b30a933 | القراءات الخاصة 2
+
+# Proper 3
+7698abc5 | القراءات الخاصة 3
+
+# Proper 4
+7a5403e5 | القراءات الخاصة 4
+
+# Proper 5
+86da7afa | القراءات الخاصة 5
+
+# Proper 6
+6a10c580 | القراءات الخاصة 6
+
+# Proper 7
+40a3a4b7 | القراءات الخاصة 7
+
+# Proper 8
+50880606 | القراءات الخاصة 8
+
+# Proper 9
+95bbee5a | القراءات الخاصة 9
+
+# Proper 10
+1489a75e | القراءات الخاصة 10
+
+# Proper 11
+0b9784e5 | القراءات الخاصة 11
+
+# Proper 12
+1d3f788d | القراءات الخاصة 12
+
+# Proper 13
+d2436f6a | القراءات الخاصة 13
+
+# Proper 14
+38bab5f2 | القراءات الخاصة 14
+
+# Proper 15
+fc69246f | القراءات الخاصة 15
+
+# Proper 16
+4444dbfe | القراءات الخاصة 16
+
+# Proper 17
+c5bd505a | القراءات الخاصة 17
+
+# Proper 18
+57b1f715 | القراءات الخاصة 18
+
+# Proper 19
+c9f8b5b3 | القراءات الخاصة 19
+
+# Proper 20
+f848f3de | القراءات الخاصة 20
+
+# Proper 21
+5a99ff34 | القراءات الخاصة 21
+
+# Proper 22
+03b9ce4e | القراءات الخاصة 22
+
+# Proper 23
+2ef06cd8 | القراءات الخاصة 23
+
+# Proper 24
+4f2edc64 | القراءات الخاصة 24
+
+# Proper 25
+f6f5c6be | القراءات الخاصة 25
+
+# Proper 26
+2881f521 | القراءات الخاصة 26
+
+# Proper 27
+b71c87ca | القراءات الخاصة 27
+
+# Proper 28
+1b78d493 | القراءات الخاصة 28
+
+# Proper 29
+8ce01e1f | القراءات الخاصة 29
+
+# The First Sunday after the Epiphany: The Baptism of Our Lord Jesus Christ
+fd3500a0 | الأحد الأول بعد الظهور الإلهي: معمودية ربنا يسوع المسيح
+
+# Saint Stephen, Deacon and Martyr
+473be730 | القديس إسطفانوس، شماس وشهيد
+
+# Saint John, Apostle and Evangelist
+1604e74b | القديس يوحنا، رسول وإنجيلي
+
+# The Holy Innocents
+004a0e3a | الأطفال الأبرياء القديسون
+
+# The Confession of Saint Peter the Apostle
+170a9ce0 | اعتراف القديس بطرس الرسول
+
+# The Conversion of Saint Paul the Apostle
+263ea53b | اهتداء القديس بولس الرسول
+
+# Eve of the Presentation
+a62a6b69 | عشية التقدمة
+
+# The Presentation of Our Lord Jesus Christ in the Temple
+0ff91959 | تقدمة ربنا يسوع المسيح إلى الهيكل
+
+# Saint Joseph
+58104eda | القديس يوسف
+
+# Eve of the Annunciation
+da32a267 | عشية البشارة
+
+# The Annunciation of Our Lord Jesus Christ to Mary
+500bccde | بشارة ربنا يسوع المسيح لمريم
+
+# Saint Philip and Saint James, Apostles
+5d573c90 | القديسان فيلبس ويعقوب، رسولان
+
+# Eve of the Visitation
+fe8a4147 | عشية الزيارة
+
+# The Visitation of Mary to Elizabeth
+1cf9afc8 | زيارة مريم لأليصابات
+
+# Eve of Saint John the Baptist
+149c540d | عشية القديس يوحنا المعمدان
+
+# The Nativity of Saint John the Baptist
+e299e678 | مولد القديس يوحنا المعمدان
+
+# Saint Peter and Saint Paul, Apostles
+b4bc7529 | القديسان بطرس وبولس، رسولان
+
+# Saint James the Apostle
+05364146 | القديس يعقوب الرسول
+
+# Eve of the Transfiguration
+8556aee1 | عشية التجلي
+
+# The Transfiguration of Our Lord Jesus Christ
+2341b34d | تجلي ربنا يسوع المسيح
+
+# Saint Mary, Mother of Our Lord Jesus Christ
+e7e2180f | القديسة مريم، أم ربنا يسوع المسيح
+
+# Eve of Holy Cross
+a1de1ac2 | عشية الصليب المقدس
+
+# Holy Cross Day
+f0f705b5 | يوم الصليب المقدس
+
+# Saint Michael and All Angels
+c4810418 | القديس ميخائيل وجميع الملائكة
+
+# Saint James of Jerusalem, Brother of Our Lord Jesus Christ
+adbde3dd | القديس يعقوب الأورشليمي، أخو ربنا يسوع المسيح
+
+# Saint Simon and Saint Jude, Apostles
+04f6ff57 | القديسان سمعان ويهوذا، رسولان
+
+# Eve of All Saints
+dd0e42cf | عشية جميع القديسين
+
+# All Saints' Day
+71bca54e | يوم جميع القديسين
+
+# Thanksgiving Day
+b11c31a2 | عيد الشكر
+
+# Sunday of Zacchaeus
+9eacc62f | أحد زكا
+
+# Sunday of the Publican and the Pharisee
+a9c616d2 | أحد الفريسي والعشار
+
+# Beginning of the Lenten Triodion
+3c498b3b | بداية التريودي
+
+# Sunday of the Prodigal Son
+f16be10f | أحد الابن الشاطر
+
+# Monday of Meatfare
+1d42ad81 | الاثنين من أسبوع مرفع اللحم
+
+# Tuesday of Meatfare
+98355820 | الثلاثاء من أسبوع مرفع اللحم
+
+# Wednesday of Meatfare
+e5930ff6 | الأربعاء من أسبوع مرفع اللحم
+
+# Thursday of Meatfare
+03fef046 | الخميس من أسبوع مرفع اللحم
+
+# Friday of Meatfare
+ee397507 | الجمعة من أسبوع مرفع اللحم
+
+# Saturday of Meatfare
+cfb90f65 | السبت من أسبوع مرفع اللحم
+
+# Memorial Saturday
+f5615e11 | سبت الأموات
+
+# Sunday of Meatfare
+782c7cd1 | الأحد من أسبوع مرفع اللحم
+
+# Sunday of the Last Judgment
+c3355b5f | أحد الدينونة
+
+# Monday of Cheesefare
+24b975b0 | الاثنين من أسبوع مرفع الجبن
+
+# Cheesefare Tuesday
+43d7ff9b | الثلاثاء من أسبوع مرفع الجبن
+
+# Cheesefare Wednesday
+da9f3c1a | الأربعاء من أسبوع مرفع الجبن
+
+# Cheesefare Thursday
+a54f2389 | الخميس من أسبوع مرفع الجبن
+
+# Cheesefare Friday
+e41e8f14 | الجمعة من أسبوع مرفع الجبن
+
+# Cheesefare Saturday
+9933ef3c | السبت من أسبوع مرفع الجبن
+
+# Commemoration of Departed Righteous Monastics
+22670975 | تذكار الآباء الأبرار المتوحدين الراقدين
+
+# Sunday of Cheesefare
+83908e07 | الأحد من أسبوع مرفع الجبن
+
+# Expulsion of Adam from Paradise
+cbdfc7ae | طرد آدم من الفردوس
+
+# Forgiveness Sunday
+d554ed34 | أحد الغفران
+
+# Monday of the First Week of Lent
+d27eb0ac | الاثنين من الأسبوع الأول من الصوم الكبير
+
+# Beginning of the Great Fast
+0d00be8c | بداية الصوم الكبير
+
+# Tuesday of the First Week of Lent
+b7d20f19 | الثلاثاء من الأسبوع الأول من الصوم الكبير
+
+# Wednesday of the First Week of Lent
+ce4d7d02 | الأربعاء من الأسبوع الأول من الصوم الكبير
+
+# Thursday of the First Week of Lent
+5466b546 | الخميس من الأسبوع الأول من الصوم الكبير
+
+# Friday of the First Week of Lent
+cf7b95e5 | الجمعة من الأسبوع الأول من الصوم الكبير
+
+# First Saturday of Lent
+c3764981 | السبت الأول من الصوم الكبير
+
+# St Theodore Tyro (the Recruit)
+cbe6b516 | القديس ثيوذوروس التيروني (المجنَّد)
+
+# First Sunday of Lent
+1871e3a3 | الأحد الأول من الصوم الكبير
+
+# Sunday of Orthodoxy
+64da6dce | أحد الأرثوذكسية
+
+# Monday of the Second Week of Lent
+61458d12 | الاثنين من الأسبوع الثاني من الصوم الكبير
+
+# Tuesday of the Second Week of Lent
+2243c64b | الثلاثاء من الأسبوع الثاني من الصوم الكبير
+
+# Wednesday of the Second Week of Lent
+5799cb32 | الأربعاء من الأسبوع الثاني من الصوم الكبير
+
+# Thursday of the Second Week of Lent
+d1a6f2c6 | الخميس من الأسبوع الثاني من الصوم الكبير
+
+# Friday of the Second Week of Lent
+e61db342 | الجمعة من الأسبوع الثاني من الصوم الكبير
+
+# Second Saturday of Lent
+e04bf724 | السبت الثاني من الصوم الكبير
+
+# Second Sunday of Lent
+52a801e8 | الأحد الثاني من الصوم الكبير
+
+# St Gregory Palamas
+20db73ad | القديس غريغوريوس بالاماس
+
+# Monday of the Third Week of Lent
+26d9bc08 | الاثنين من الأسبوع الثالث من الصوم الكبير
+
+# Tuesday of the Third Week of Lent
+563b5021 | الثلاثاء من الأسبوع الثالث من الصوم الكبير
+
+# Wednesday of the Third Week of Lent
+aaa34d78 | الأربعاء من الأسبوع الثالث من الصوم الكبير
+
+# Thursday of the Third Week of Lent
+f74200e0 | الخميس من الأسبوع الثالث من الصوم الكبير
+
+# Friday of the Third Week of Lent
+d8be393a | الجمعة من الأسبوع الثالث من الصوم الكبير
+
+# Third Saturday of Lent
+b2a23836 | السبت الثالث من الصوم الكبير
+
+# Third Sunday of Lent
+5e38b765 | الأحد الثالث من الصوم الكبير
+
+# Veneration of the Precious Cross
+69a90a55 | السجود للصليب الكريم
+
+# Monday of the Fourth Week of Lent
+014c4e69 | الاثنين من الأسبوع الرابع من الصوم الكبير
+
+# Tuesday of the Fourth Week of Lent
+92e0194d | الثلاثاء من الأسبوع الرابع من الصوم الكبير
+
+# Wednesday of the Fourth Week of Lent
+36804061 | الأربعاء من الأسبوع الرابع من الصوم الكبير
+
+# Thursday of the Fourth Week of Lent
+cd9258aa | الخميس من الأسبوع الرابع من الصوم الكبير
+
+# Friday of the Fourth Week of Lent
+dcb8cd93 | الجمعة من الأسبوع الرابع من الصوم الكبير
+
+# Fourth Saturday of Lent
+70d6647c | السبت الرابع من الصوم الكبير
+
+# Fourth Sunday of Lent
+edc9bb88 | الأحد الرابع من الصوم الكبير
+
+# St John Climacus
+3a103111 | القديس يوحنا السلّمي
+
+# Monday of the Fifth Week of Lent
+9cab9aee | الاثنين من الأسبوع الخامس من الصوم الكبير
+
+# Tuesday of the Fifth Week of Lent
+a8720884 | الثلاثاء من الأسبوع الخامس من الصوم الكبير
+
+# Wednesday of the Fifth Week of Lent
+db5cb31f | الأربعاء من الأسبوع الخامس من الصوم الكبير
+
+# Thursday of the Fifth Week of Lent
+9bd7628e | الخميس من الأسبوع الخامس من الصوم الكبير
+
+# Great Canon of St Andrew of Crete
+320050d0 | القانون الكبير للقديس أندراوس الكريتي
+
+# Friday of the Fifth Week of Lent
+23f26945 | الجمعة من الأسبوع الخامس من الصوم الكبير
+
+# Fifth Saturday of Lent
+24ccdd29 | السبت الخامس من الصوم الكبير
+
+# Saturday of the Akathist to the Most-Holy Theotokos
+63b5d68e | سبت المديح لوالدة الإله الكلية القداسة
+
+# Fifth Sunday of Lent
+d9b77022 | الأحد الخامس من الصوم الكبير
+
+# St Mary of Egypt
+a515a30a | القديسة مريم المصرية
+
+# Monday of the Sixth Week of Lent
+c70b8636 | الاثنين من الأسبوع السادس من الصوم الكبير
+
+# Tuesday of the Sixth Week of Lent
+d3b749ff | الثلاثاء من الأسبوع السادس من الصوم الكبير
+
+# Wednesday of the Sixth Week of Lent
+970c6ef1 | الأربعاء من الأسبوع السادس من الصوم الكبير
+
+# Thursday of the Sixth Week of Lent
+589de997 | الخميس من الأسبوع السادس من الصوم الكبير
+
+# Friday of the Sixth Week of Lent
+f6efdfb7 | الجمعة من الأسبوع السادس من الصوم الكبير
+
+# Entrance of Our Lord into Jerusalem
+811d8ba2 | دخول ربنا إلى أورشليم
+
+# Great and Holy Monday
+d2e6d2cb | الاثنين العظيم المقدس
+
+# Great and Holy Tuesday
+75e10044 | الثلاثاء العظيم المقدس
+
+# Great and Holy Wednesday
+c061bb2e | الأربعاء العظيم المقدس
+
+# Great and Holy Thursday
+b44affe1 | الخميس العظيم المقدس
+
+# Great and Holy Friday
+e706fc05 | الجمعة العظيمة المقدسة
+
+# Great and Holy Saturday
+b31b418f | السبت العظيم المقدس
+
+# Holy Pascha
+dde66d94 | الفصح المقدس
+
+# The Resurrection of our Lord and Savior Jesus Christ
+9d1e247f | قيامة ربنا ومخلصنا يسوع المسيح
+
+# Beginning of the Pentecostarion
+3580ebce | بداية البندكستاري
+
+# Bright Monday
+31bb7534 | الاثنين من أسبوع التجديدات
+
+# Bright Tuesday
+b88bd887 | الثلاثاء من أسبوع التجديدات
+
+# Bright Wednesday
+16956f2a | الأربعاء من أسبوع التجديدات
+
+# Bright Thursday
+4674aa56 | الخميس من أسبوع التجديدات
+
+# Bright Friday
+c1c1e736 | الجمعة من أسبوع التجديدات
+
+# The Life-Giving Spring of the Most-holy Theotokos
+be364a63 | الينبوع المحيي لوالدة الإله الكلية القداسة
+
+# Bright Saturday
+d51c08ec | السبت من أسبوع التجديدات
+
+# Antipascha: 2nd Sunday of Pascha
+5baa3ac9 | الأنتيفصح: الأحد 2 من زمن الفصح
+
+# St Thomas Sunday
+38de970b | أحد توما
+
+# Monday of the 2nd Sunday of Pascha
+160f1e15 | الاثنين من أسبوع الأحد 2 من زمن الفصح
+
+# Tuesday of the 2nd Sunday of Pascha
+f8f7aa90 | الثلاثاء من أسبوع الأحد 2 من زمن الفصح
+
+# Day of Rejoicing (Radonitsa)
+b22105cd | يوم الفرح (رادونيتسا)
+
+# Wednesday of the 2nd Sunday of Pascha
+2a23190c | الأربعاء من أسبوع الأحد 2 من زمن الفصح
+
+# Thursday of the 2nd Sunday of Pascha
+77bffd68 | الخميس من أسبوع الأحد 2 من زمن الفصح
+
+# Friday of the 2nd Sunday of Pascha
+ed7d0ba4 | الجمعة من أسبوع الأحد 2 من زمن الفصح
+
+# Saturday of the 2nd Sunday of Pascha
+da7510ba | السبت من أسبوع الأحد 2 من زمن الفصح
+
+# 3rd Sunday of Pascha
+c9b17931 | الأحد 3 من زمن الفصح
+
+# Myrrhbearing Women
+dde05b17 | حاملات الطيب
+
+# Monday of the 3rd Sunday of Pascha
+edde28df | الاثنين من أسبوع الأحد 3 من زمن الفصح
+
+# Tuesday of the 3rd Sunday of Pascha
+a46237ed | الثلاثاء من أسبوع الأحد 3 من زمن الفصح
+
+# Wednesday of the 3rd Sunday of Pascha
+b390f031 | الأربعاء من أسبوع الأحد 3 من زمن الفصح
+
+# Thursday of the 3rd Sunday of Pascha
+337c6c94 | الخميس من أسبوع الأحد 3 من زمن الفصح
+
+# Friday of the 3rd Sunday of Pascha
+d86fba01 | الجمعة من أسبوع الأحد 3 من زمن الفصح
+
+# Saturday of the 3rd Sunday of Pascha
+8627fcfb | السبت من أسبوع الأحد 3 من زمن الفصح
+
+# 4th Sunday of Pascha
+a7922388 | الأحد 4 من زمن الفصح
+
+# Paralytic
+27ae6dc0 | المخلّع
+
+# Monday of the 4th Sunday of Pascha
+4d7f3ced | الاثنين من أسبوع الأحد 4 من زمن الفصح
+
+# Tuesday of the 4th Sunday of Pascha
+620aad07 | الثلاثاء من أسبوع الأحد 4 من زمن الفصح
+
+# Wednesday of the 4th Sunday of Pascha
+940ba28d | الأربعاء من أسبوع الأحد 4 من زمن الفصح
+
+# Midfeast of Pentecost
+ae92fb98 | منتصف الخمسين
+
+# Thursday of the 4th Sunday of Pascha
+5bf054b9 | الخميس من أسبوع الأحد 4 من زمن الفصح
+
+# Friday of the 4th Sunday of Pascha
+897302fe | الجمعة من أسبوع الأحد 4 من زمن الفصح
+
+# Saturday of the 4th Sunday of Pascha
+820b0a91 | السبت من أسبوع الأحد 4 من زمن الفصح
+
+# 5th Sunday of Pascha
+b07cfaad | الأحد 5 من زمن الفصح
+
+# Samaritan Woman
+c0a9c19e | السامرية
+
+# Monday of the 5th Sunday of Pascha
+79c93d64 | الاثنين من أسبوع الأحد 5 من زمن الفصح
+
+# Tuesday of the 5th Sunday of Pascha
+24e7fb35 | الثلاثاء من أسبوع الأحد 5 من زمن الفصح
+
+# Wednesday of the 5th Sunday of Pascha
+e51b7158 | الأربعاء من أسبوع الأحد 5 من زمن الفصح
+
+# Leavetaking of Mid-Pentecost
+55aa4e02 | وداع منتصف الخمسين
+
+# Thursday of the 5th Sunday of Pascha
+e786ff33 | الخميس من أسبوع الأحد 5 من زمن الفصح
+
+# Friday of the 5th Sunday of Pascha
+6c418410 | الجمعة من أسبوع الأحد 5 من زمن الفصح
+
+# Saturday of the 5th Sunday of Pascha
+2bef97c4 | السبت من أسبوع الأحد 5 من زمن الفصح
+
+# 6th Sunday of Pascha
+d8a5327d | الأحد 6 من زمن الفصح
+
+# Blind Man
+36d129cc | الأعمى
+
+# Monday of the 6th Sunday of Pascha
+f8ca2f31 | الاثنين من أسبوع الأحد 6 من زمن الفصح
+
+# Tuesday of the 6th Sunday of Pascha
+eeebac98 | الثلاثاء من أسبوع الأحد 6 من زمن الفصح
+
+# Leavetaking of Pascha
+1e2db3d5 | وداع الفصح
+
+# Forefeast of Ascension
+2ab8e46a | تقدمة عيد الصعود
+
+# The Ascension of our Lord, God, and Saviour Jesus Christ
+4c09737f | صعود ربنا وإلهنا ومخلصنا يسوع المسيح
+
+# Friday of the 6th Sunday of Pascha
+b690b2fb | الجمعة من أسبوع الأحد 6 من زمن الفصح
+
+# Saturday of the 6th Sunday of Pascha
+37537fa6 | السبت من أسبوع الأحد 6 من زمن الفصح
+
+# 7th Sunday of Pascha
+7a708525 | الأحد 7 من زمن الفصح
+
+# Holy Fathers of the First Ecumenical Council
+067dd781 | الآباء القديسون في المجمع المسكوني الأول
+
+# Monday of the 7th Sunday of Pascha
+e8c4bccb | الاثنين من أسبوع الأحد 7 من زمن الفصح
+
+# Tuesday of the 7th Sunday of Pascha
+a1b10d4c | الثلاثاء من أسبوع الأحد 7 من زمن الفصح
+
+# Wednesday of the 7th Sunday of Pascha
+d44c5fef | الأربعاء من أسبوع الأحد 7 من زمن الفصح
+
+# Thursday of the 7th Sunday of Pascha
+7f62f899 | الخميس من أسبوع الأحد 7 من زمن الفصح
+
+# Friday of the 7th Sunday of Pascha
+4024b428 | الجمعة من أسبوع الأحد 7 من زمن الفصح
+
+# Leavetaking of Ascension
+f68e8111 | وداع الصعود
+
+# Saturday of the 7th Sunday of Pascha
+5121e6c0 | السبت من أسبوع الأحد 7 من زمن الفصح
+
+# 8th Sunday of Pascha
+13971f91 | الأحد 8 من زمن الفصح
+
+# Feast of the Holy Trinity
+6c9bd14f | عيد الثالوث القدوس
+
+# Holy Pentecost
+8ff73c77 | العنصرة المقدسة
+
+# Monday of the 1st week after Pentecost
+4bcfec6e | الاثنين من الأسبوع 1 بعد العنصرة
+
+# Day of the Holy Spirit
+aa4404ab | يوم الروح القدس
+
+# Tuesday of the 1st week after Pentecost
+05fdffae | الثلاثاء من الأسبوع 1 بعد العنصرة
+
+# Third Day of the Trinity
+ab2019dd | اليوم الثالث للثالوث
+
+# Wednesday of the 1st week after Pentecost
+aecb3251 | الأربعاء من الأسبوع 1 بعد العنصرة
+
+# Thursday of the 1st week after Pentecost
+440e7a8c | الخميس من الأسبوع 1 بعد العنصرة
+
+# Friday of the 1st week after Pentecost
+9b5f17bd | الجمعة من الأسبوع 1 بعد العنصرة
+
+# Saturday of the 1st week after Pentecost
+c23cca29 | السبت من الأسبوع 1 بعد العنصرة
+
+# Leavetaking of Pentecost
+848db8cf | وداع العنصرة
+
+# 1st Sunday after Pentecost
+bd5c3a95 | الأحد 1 بعد العنصرة
+
+# Monday of the 2nd week after Pentecost
+a5a5d6bf | الاثنين من الأسبوع 2 بعد العنصرة
+
+# Tuesday of the 2nd week after Pentecost
+76190cdf | الثلاثاء من الأسبوع 2 بعد العنصرة
+
+# Wednesday of the 2nd week after Pentecost
+25d87956 | الأربعاء من الأسبوع 2 بعد العنصرة
+
+# Thursday of the 2nd week after Pentecost
+33a632f2 | الخميس من الأسبوع 2 بعد العنصرة
+
+# Friday of the 2nd week after Pentecost
+30a81d28 | الجمعة من الأسبوع 2 بعد العنصرة
+
+# Saturday of the 2nd week after Pentecost
+bdd1ceaa | السبت من الأسبوع 2 بعد العنصرة
+
+# 2nd Sunday after Pentecost
+ef98299a | الأحد 2 بعد العنصرة
+
+# All Saints of America, All Saints of Russia
+98b1d28e | جميع قديسي أميركا، جميع قديسي روسيا
+
+# Monday of the 3rd week after Pentecost
+f288d4bf | الاثنين من الأسبوع 3 بعد العنصرة
+
+# Tuesday of the 3rd week after Pentecost
+7ac03f79 | الثلاثاء من الأسبوع 3 بعد العنصرة
+
+# Wednesday of the 3rd week after Pentecost
+adc4b742 | الأربعاء من الأسبوع 3 بعد العنصرة
+
+# Thursday of the 3rd week after Pentecost
+996acc4e | الخميس من الأسبوع 3 بعد العنصرة
+
+# Friday of the 3rd week after Pentecost
+427527d8 | الجمعة من الأسبوع 3 بعد العنصرة
+
+# Saturday of the 3rd week after Pentecost
+10caafec | السبت من الأسبوع 3 بعد العنصرة
+
+# 3rd Sunday after Pentecost
+542511db | الأحد 3 بعد العنصرة
+
+# Monday of the 4th week after Pentecost
+fed8caaf | الاثنين من الأسبوع 4 بعد العنصرة
+
+# Tuesday of the 4th week after Pentecost
+7b561005 | الثلاثاء من الأسبوع 4 بعد العنصرة
+
+# Wednesday of the 4th week after Pentecost
+de3ecb5c | الأربعاء من الأسبوع 4 بعد العنصرة
+
+# Thursday of the 4th week after Pentecost
+da97cfa9 | الخميس من الأسبوع 4 بعد العنصرة
+
+# Friday of the 4th week after Pentecost
+13e9617c | الجمعة من الأسبوع 4 بعد العنصرة
+
+# Saturday of the 4th week after Pentecost
+eed04dda | السبت من الأسبوع 4 بعد العنصرة
+
+# 4th Sunday after Pentecost
+ca21de74 | الأحد 4 بعد العنصرة
+
+# Monday of the 5th week after Pentecost
+3afb05e5 | الاثنين من الأسبوع 5 بعد العنصرة
+
+# Tuesday of the 5th week after Pentecost
+407552d9 | الثلاثاء من الأسبوع 5 بعد العنصرة
+
+# Wednesday of the 5th week after Pentecost
+0bcf64f9 | الأربعاء من الأسبوع 5 بعد العنصرة
+
+# Thursday of the 5th week after Pentecost
+6bea85f6 | الخميس من الأسبوع 5 بعد العنصرة
+
+# Friday of the 5th week after Pentecost
+ccf7076b | الجمعة من الأسبوع 5 بعد العنصرة
+
+# Saturday of the 5th week after Pentecost
+181cc502 | السبت من الأسبوع 5 بعد العنصرة
+
+# 5th Sunday after Pentecost
+f0324feb | الأحد 5 بعد العنصرة
+
+# Monday of the 6th week after Pentecost
+e0239eb1 | الاثنين من الأسبوع 6 بعد العنصرة
+
+# Tuesday of the 6th week after Pentecost
+b1751639 | الثلاثاء من الأسبوع 6 بعد العنصرة
+
+# Wednesday of the 6th week after Pentecost
+d1f5ae32 | الأربعاء من الأسبوع 6 بعد العنصرة
+
+# Thursday of the 6th week after Pentecost
+12918a36 | الخميس من الأسبوع 6 بعد العنصرة
+
+# Friday of the 6th week after Pentecost
+bf64f3df | الجمعة من الأسبوع 6 بعد العنصرة
+
+# Saturday of the 6th week after Pentecost
+86d99317 | السبت من الأسبوع 6 بعد العنصرة
+
+# 6th Sunday after Pentecost
+ecb159e2 | الأحد 6 بعد العنصرة
+
+# Monday of the 7th week after Pentecost
+9e91dc4f | الاثنين من الأسبوع 7 بعد العنصرة
+
+# Tuesday of the 7th week after Pentecost
+666eeef5 | الثلاثاء من الأسبوع 7 بعد العنصرة
+
+# Wednesday of the 7th week after Pentecost
+8f46a493 | الأربعاء من الأسبوع 7 بعد العنصرة
+
+# Thursday of the 7th week after Pentecost
+7f677739 | الخميس من الأسبوع 7 بعد العنصرة
+
+# Friday of the 7th week after Pentecost
+c85122d3 | الجمعة من الأسبوع 7 بعد العنصرة
+
+# Saturday of the 7th week after Pentecost
+34b04e04 | السبت من الأسبوع 7 بعد العنصرة
+
+# 7th Sunday after Pentecost
+2f6ebf3a | الأحد 7 بعد العنصرة
+
+# Monday of the 8th week after Pentecost
+49e0d37c | الاثنين من الأسبوع 8 بعد العنصرة
+
+# Tuesday of the 8th week after Pentecost
+076f8100 | الثلاثاء من الأسبوع 8 بعد العنصرة
+
+# Wednesday of the 8th week after Pentecost
+28360e3e | الأربعاء من الأسبوع 8 بعد العنصرة
+
+# Thursday of the 8th week after Pentecost
+663f3933 | الخميس من الأسبوع 8 بعد العنصرة
+
+# Friday of the 8th week after Pentecost
+70365a41 | الجمعة من الأسبوع 8 بعد العنصرة
+
+# Saturday of the 8th week after Pentecost
+e90f5aa9 | السبت من الأسبوع 8 بعد العنصرة
+
+# 8th Sunday after Pentecost
+2efaad8a | الأحد 8 بعد العنصرة
+
+# Monday of the 9th week after Pentecost
+773a2766 | الاثنين من الأسبوع 9 بعد العنصرة
+
+# Tuesday of the 9th week after Pentecost
+66da334a | الثلاثاء من الأسبوع 9 بعد العنصرة
+
+# Wednesday of the 9th week after Pentecost
+f666bfc9 | الأربعاء من الأسبوع 9 بعد العنصرة
+
+# Thursday of the 9th week after Pentecost
+ac08d969 | الخميس من الأسبوع 9 بعد العنصرة
+
+# Friday of the 9th week after Pentecost
+fe7e54c9 | الجمعة من الأسبوع 9 بعد العنصرة
+
+# Saturday of the 9th week after Pentecost
+20a34f95 | السبت من الأسبوع 9 بعد العنصرة
+
+# 9th Sunday after Pentecost
+912bccff | الأحد 9 بعد العنصرة
+
+# Monday of the 10th week after Pentecost
+3088b601 | الاثنين من الأسبوع 10 بعد العنصرة
+
+# Tuesday of the 10th week after Pentecost
+a502b85e | الثلاثاء من الأسبوع 10 بعد العنصرة
+
+# Wednesday of the 10th week after Pentecost
+edff8718 | الأربعاء من الأسبوع 10 بعد العنصرة
+
+# Thursday of the 10th week after Pentecost
+b35d2611 | الخميس من الأسبوع 10 بعد العنصرة
+
+# Friday of the 10th week after Pentecost
+4cc6c2c1 | الجمعة من الأسبوع 10 بعد العنصرة
+
+# Saturday of the 10th week after Pentecost
+1814c7b1 | السبت من الأسبوع 10 بعد العنصرة
+
+# 10th Sunday after Pentecost
+21268c0a | الأحد 10 بعد العنصرة
+
+# Monday of the 11th week after Pentecost
+5eb18760 | الاثنين من الأسبوع 11 بعد العنصرة
+
+# Tuesday of the 11th week after Pentecost
+4d45da00 | الثلاثاء من الأسبوع 11 بعد العنصرة
+
+# Wednesday of the 11th week after Pentecost
+f268bd98 | الأربعاء من الأسبوع 11 بعد العنصرة
+
+# Thursday of the 11th week after Pentecost
+52820ec9 | الخميس من الأسبوع 11 بعد العنصرة
+
+# Friday of the 11st week after Pentecost
+8005aeb0 | الجمعة من الأسبوع 11 بعد العنصرة
+
+# Saturday of the 11th week after Pentecost
+9986e11c | السبت من الأسبوع 11 بعد العنصرة
+
+# 11th Sunday after Pentecost
+a37adcee | الأحد 11 بعد العنصرة
+
+# Monday of the 12nd week after Pentecost
+68f8c0d5 | الاثنين من الأسبوع 12 بعد العنصرة
+
+# Tuesday of the 12nd week after Pentecost
+95a7b840 | الثلاثاء من الأسبوع 12 بعد العنصرة
+
+# Wednesday of the 12nd week after Pentecost
+901608ef | الأربعاء من الأسبوع 12 بعد العنصرة
+
+# Thursday of the 12nd week after Pentecost
+7fd38fcd | الخميس من الأسبوع 12 بعد العنصرة
+
+# Friday of the 12nd week after Pentecost
+81c1dc0f | الجمعة من الأسبوع 12 بعد العنصرة
+
+# Saturday of the 12nd week after Pentecost
+080c85df | السبت من الأسبوع 12 بعد العنصرة
+
+# 12nd Sunday after Pentecost
+326825cb | الأحد 12 بعد العنصرة
+
+# Monday of the 13th week after Pentecost
+bb9a2995 | الاثنين من الأسبوع 13 بعد العنصرة
+
+# Tuesday of the 13th week after Pentecost
+9378c24c | الثلاثاء من الأسبوع 13 بعد العنصرة
+
+# Wednesday of the 13th week after Pentecost
+e12dbad2 | الأربعاء من الأسبوع 13 بعد العنصرة
+
+# Thursday of the 13th week after Pentecost
+16fd7997 | الخميس من الأسبوع 13 بعد العنصرة
+
+# Friday of the 13th week after Pentecost
+8b268ae4 | الجمعة من الأسبوع 13 بعد العنصرة
+
+# Saturday of the 13th week after Pentecost
+aca3576c | السبت من الأسبوع 13 بعد العنصرة
+
+# 13th Sunday after Pentecost
+1ae205ab | الأحد 13 بعد العنصرة
+
+# Monday of the 14th week after Pentecost
+7cd42378 | الاثنين من الأسبوع 14 بعد العنصرة
+
+# Tuesday of the 14th week after Pentecost
+8f46f96c | الثلاثاء من الأسبوع 14 بعد العنصرة
+
+# Wednesday of the 14th week after Pentecost
+6ce42e60 | الأربعاء من الأسبوع 14 بعد العنصرة
+
+# Thursday of the 14th week after Pentecost
+991aa53e | الخميس من الأسبوع 14 بعد العنصرة
+
+# Friday of the 14th week after Pentecost
+d0ee7076 | الجمعة من الأسبوع 14 بعد العنصرة
+
+# Saturday of the 14th week after Pentecost
+ed76f1bf | السبت من الأسبوع 14 بعد العنصرة
+
+# 14th Sunday after Pentecost
+ede0d5e7 | الأحد 14 بعد العنصرة
+
+# Monday of the 15th week after Pentecost
+44059cda | الاثنين من الأسبوع 15 بعد العنصرة
+
+# Tuesday of the 15th week after Pentecost
+4cd3726d | الثلاثاء من الأسبوع 15 بعد العنصرة
+
+# Wednesday of the 15th week after Pentecost
+c6c5adac | الأربعاء من الأسبوع 15 بعد العنصرة
+
+# Thursday of the 15th week after Pentecost
+c884a5f9 | الخميس من الأسبوع 15 بعد العنصرة
+
+# Friday of the 15th week after Pentecost
+81159963 | الجمعة من الأسبوع 15 بعد العنصرة
+
+# Saturday of the 15th week after Pentecost
+a4a9488f | السبت من الأسبوع 15 بعد العنصرة
+
+# 15th Sunday after Pentecost
+d0455cf9 | الأحد 15 بعد العنصرة
+
+# Monday of the 16th week after Pentecost
+1b72a2e3 | الاثنين من الأسبوع 16 بعد العنصرة
+
+# Tuesday of the 16th week after Pentecost
+39f1f954 | الثلاثاء من الأسبوع 16 بعد العنصرة
+
+# Wednesday of the 16th week after Pentecost
+c43628ca | الأربعاء من الأسبوع 16 بعد العنصرة
+
+# Thursday of the 16th week after Pentecost
+abfbd651 | الخميس من الأسبوع 16 بعد العنصرة
+
+# Friday of the 16th week after Pentecost
+71567a3c | الجمعة من الأسبوع 16 بعد العنصرة
+
+# Saturday of the 16th week after Pentecost
+9b2501d1 | السبت من الأسبوع 16 بعد العنصرة
+
+# 16th Sunday after Pentecost
+4393a4a1 | الأحد 16 بعد العنصرة
+
+# Monday of the 17th week after Pentecost
+2878a93d | الاثنين من الأسبوع 17 بعد العنصرة
+
+# Tuesday of the 17th week after Pentecost
+8f957f33 | الثلاثاء من الأسبوع 17 بعد العنصرة
+
+# Wednesday of the 17th week after Pentecost
+b00c6733 | الأربعاء من الأسبوع 17 بعد العنصرة
+
+# Thursday of the 17th week after Pentecost
+bd6f3201 | الخميس من الأسبوع 17 بعد العنصرة
+
+# Friday of the 17th week after Pentecost
+45d9ebd6 | الجمعة من الأسبوع 17 بعد العنصرة
+
+# Saturday of the 17th week after Pentecost
+c879ca4c | السبت من الأسبوع 17 بعد العنصرة
+
+# 17th Sunday after Pentecost
+efc4616a | الأحد 17 بعد العنصرة
+
+# Monday of the 18th week after Pentecost
+46ae8f56 | الاثنين من الأسبوع 18 بعد العنصرة
+
+# Tuesday of the 18th week after Pentecost
+daab36ed | الثلاثاء من الأسبوع 18 بعد العنصرة
+
+# Wednesday of the 18th week after Pentecost
+08781bd8 | الأربعاء من الأسبوع 18 بعد العنصرة
+
+# Thursday of the 18th week after Pentecost
+e061db8a | الخميس من الأسبوع 18 بعد العنصرة
+
+# Friday of the 18th week after Pentecost
+a419e331 | الجمعة من الأسبوع 18 بعد العنصرة
+
+# Saturday of the 18th week after Pentecost
+68d8186b | السبت من الأسبوع 18 بعد العنصرة
+
+# 18th Sunday after Pentecost
+78b8054f | الأحد 18 بعد العنصرة
+
+# Monday of the 19th week after Pentecost
+48110813 | الاثنين من الأسبوع 19 بعد العنصرة
+
+# Tuesday of the 19th week after Pentecost
+38e45ba5 | الثلاثاء من الأسبوع 19 بعد العنصرة
+
+# Wednesday of the 19th week after Pentecost
+2182d7dc | الأربعاء من الأسبوع 19 بعد العنصرة
+
+# Thursday of the 19th week after Pentecost
+9b00fca4 | الخميس من الأسبوع 19 بعد العنصرة
+
+# Friday of the 19th week after Pentecost
+597f685b | الجمعة من الأسبوع 19 بعد العنصرة
+
+# Saturday of the 19th week after Pentecost
+4a09aaac | السبت من الأسبوع 19 بعد العنصرة
+
+# 19th Sunday after Pentecost
+5c07bdfa | الأحد 19 بعد العنصرة
+
+# Monday of the 20th week after Pentecost
+ea7dffb3 | الاثنين من الأسبوع 20 بعد العنصرة
+
+# Tuesday of the 20th week after Pentecost
+750848a4 | الثلاثاء من الأسبوع 20 بعد العنصرة
+
+# Wednesday of the 20th week after Pentecost
+1e1996bd | الأربعاء من الأسبوع 20 بعد العنصرة
+
+# Thursday of the 20th week after Pentecost
+3996fa9f | الخميس من الأسبوع 20 بعد العنصرة
+
+# Friday of the 20th week after Pentecost
+baeb07c9 | الجمعة من الأسبوع 20 بعد العنصرة
+
+# Saturday of the 20th week after Pentecost
+433262a8 | السبت من الأسبوع 20 بعد العنصرة
+
+# 20th Sunday after Pentecost
+f25b4bf1 | الأحد 20 بعد العنصرة
+
+# Monday of the 21st week after Pentecost
+54880045 | الاثنين من الأسبوع 21 بعد العنصرة
+
+# Tuesday of the 21st week after Pentecost
+3777e1c6 | الثلاثاء من الأسبوع 21 بعد العنصرة
+
+# Wednesday of the 21st week after Pentecost
+0e2ae385 | الأربعاء من الأسبوع 21 بعد العنصرة
+
+# Thursday of the 21st week after Pentecost
+90135b0d | الخميس من الأسبوع 21 بعد العنصرة
+
+# Friday of the 21st week after Pentecost
+ef6094ce | الجمعة من الأسبوع 21 بعد العنصرة
+
+# Saturday of the 21st week after Pentecost
+c6f95e68 | السبت من الأسبوع 21 بعد العنصرة
+
+# 21st Sunday after Pentecost
+ad65fc33 | الأحد 21 بعد العنصرة
+
+# Monday of the 22nd week after Pentecost
+341a8596 | الاثنين من الأسبوع 22 بعد العنصرة
+
+# Tuesday of the 22nd week after Pentecost
+a4178508 | الثلاثاء من الأسبوع 22 بعد العنصرة
+
+# Wednesday of the 22nd week after Pentecost
+ffb31cf3 | الأربعاء من الأسبوع 22 بعد العنصرة
+
+# Thursday of the 22nd week after Pentecost
+1b0a7580 | الخميس من الأسبوع 22 بعد العنصرة
+
+# Friday of the 22nd week after Pentecost
+e71dc2d4 | الجمعة من الأسبوع 22 بعد العنصرة
+
+# Saturday of the 22nd week after Pentecost
+14ef1bc3 | السبت من الأسبوع 22 بعد العنصرة
+
+# 22nd Sunday after Pentecost
+893f84b0 | الأحد 22 بعد العنصرة
+
+# Monday of the 23rd week after Pentecost
+747b1490 | الاثنين من الأسبوع 23 بعد العنصرة
+
+# Tuesday of the 23rd week after Pentecost
+a8c20d63 | الثلاثاء من الأسبوع 23 بعد العنصرة
+
+# Wednesday of the 23rd week after Pentecost
+9a148362 | الأربعاء من الأسبوع 23 بعد العنصرة
+
+# Thursday of the 23rd week after Pentecost
+04dc0279 | الخميس من الأسبوع 23 بعد العنصرة
+
+# Friday of the 23rd week after Pentecost
+c39c74c6 | الجمعة من الأسبوع 23 بعد العنصرة
+
+# Saturday of the 23rd week after Pentecost
+0ef3c9ae | السبت من الأسبوع 23 بعد العنصرة
+
+# 23rd Sunday after Pentecost
+4ede8985 | الأحد 23 بعد العنصرة
+
+# Monday of the 24th week after Pentecost
+a2469f5f | الاثنين من الأسبوع 24 بعد العنصرة
+
+# Tuesday of the 24th week after Pentecost
+09595c2a | الثلاثاء من الأسبوع 24 بعد العنصرة
+
+# Wednesday of the 24th week after Pentecost
+8ff90d28 | الأربعاء من الأسبوع 24 بعد العنصرة
+
+# Thursday of the 24th week after Pentecost
+b85d1e02 | الخميس من الأسبوع 24 بعد العنصرة
+
+# Friday of the 24th week after Pentecost
+aa271d96 | الجمعة من الأسبوع 24 بعد العنصرة
+
+# Saturday of the 24th week after Pentecost
+a362ce7e | السبت من الأسبوع 24 بعد العنصرة
+
+# 24th Sunday after Pentecost
+1902c5df | الأحد 24 بعد العنصرة
+
+# Monday of the 25th week after Pentecost
+4d849062 | الاثنين من الأسبوع 25 بعد العنصرة
+
+# Tuesday of the 25th week after Pentecost
+76452ec6 | الثلاثاء من الأسبوع 25 بعد العنصرة
+
+# Wednesday of the 25th week after Pentecost
+6fbfe160 | الأربعاء من الأسبوع 25 بعد العنصرة
+
+# Thursday of the 25th week after Pentecost
+ae44b945 | الخميس من الأسبوع 25 بعد العنصرة
+
+# Friday of the 25th week after Pentecost
+b9beed61 | الجمعة من الأسبوع 25 بعد العنصرة
+
+# Saturday of the 25th week after Pentecost
+b5940e0c | السبت من الأسبوع 25 بعد العنصرة
+
+# 25th Sunday after Pentecost
+3b03496a | الأحد 25 بعد العنصرة
+
+# Monday of the 26th week after Pentecost
+9653bb51 | الاثنين من الأسبوع 26 بعد العنصرة
+
+# Tuesday of the 26th week after Pentecost
+352a09b4 | الثلاثاء من الأسبوع 26 بعد العنصرة
+
+# Wednesday of the 26th week after Pentecost
+ebfc71e5 | الأربعاء من الأسبوع 26 بعد العنصرة
+
+# Thursday of the 26th week after Pentecost
+be813a5e | الخميس من الأسبوع 26 بعد العنصرة
+
+# Friday of the 26th week after Pentecost
+c8a6444c | الجمعة من الأسبوع 26 بعد العنصرة
+
+# Saturday of the 26th week after Pentecost
+c8cf95ec | السبت من الأسبوع 26 بعد العنصرة
+
+# 26th Sunday after Pentecost
+f944f503 | الأحد 26 بعد العنصرة
+
+# Monday of the 27th week after Pentecost
+f298e4b2 | الاثنين من الأسبوع 27 بعد العنصرة
+
+# Tuesday of the 27th week after Pentecost
+f40b99e6 | الثلاثاء من الأسبوع 27 بعد العنصرة
+
+# Wednesday of the 27th week after Pentecost
+a7f2e236 | الأربعاء من الأسبوع 27 بعد العنصرة
+
+# Thursday of the 27th week after Pentecost
+d0233775 | الخميس من الأسبوع 27 بعد العنصرة
+
+# Friday of the 27th week after Pentecost
+ccaf7cb9 | الجمعة من الأسبوع 27 بعد العنصرة
+
+# Saturday of the 27th week after Pentecost
+ffe1bdab | السبت من الأسبوع 27 بعد العنصرة
+
+# 27th Sunday after Pentecost
+5400b4ed | الأحد 27 بعد العنصرة
+
+# Monday of the 28th week after Pentecost
+07985eee | الاثنين من الأسبوع 28 بعد العنصرة
+
+# Tuesday of the 28th week after Pentecost
+9d9eceb9 | الثلاثاء من الأسبوع 28 بعد العنصرة
+
+# Wednesday of the 28th week after Pentecost
+dbf29d90 | الأربعاء من الأسبوع 28 بعد العنصرة
+
+# Thursday of the 28th week after Pentecost
+d08ed7c5 | الخميس من الأسبوع 28 بعد العنصرة
+
+# Friday of the 28th week after Pentecost
+c55a57b5 | الجمعة من الأسبوع 28 بعد العنصرة
+
+# Saturday of the 28th week after Pentecost
+3c837e3e | السبت من الأسبوع 28 بعد العنصرة
+
+# 28th Sunday after Pentecost
+2f47887e | الأحد 28 بعد العنصرة
+
+# Monday of the 29th week after Pentecost
+68ef41c9 | الاثنين من الأسبوع 29 بعد العنصرة
+
+# Tuesday of the 29th week after Pentecost
+ad22fa72 | الثلاثاء من الأسبوع 29 بعد العنصرة
+
+# Wednesday of the 29th week after Pentecost
+d2d2186c | الأربعاء من الأسبوع 29 بعد العنصرة
+
+# Thursday of the 29th week after Pentecost
+49cf59fb | الخميس من الأسبوع 29 بعد العنصرة
+
+# Friday of the 29th week after Pentecost
+b071e3fb | الجمعة من الأسبوع 29 بعد العنصرة
+
+# Saturday of the 29th week after Pentecost
+03f5ab2c | السبت من الأسبوع 29 بعد العنصرة
+
+# 29th Sunday after Pentecost
+590df094 | الأحد 29 بعد العنصرة
+
+# Monday of the 30th week after Pentecost
+12546755 | الاثنين من الأسبوع 30 بعد العنصرة
+
+# Tuesday of the 30th week after Pentecost
+b201bc5e | الثلاثاء من الأسبوع 30 بعد العنصرة
+
+# Wednesday of the 30th week after Pentecost
+ac9887ef | الأربعاء من الأسبوع 30 بعد العنصرة
+
+# Thursday of the 30th week after Pentecost
+014b7aa5 | الخميس من الأسبوع 30 بعد العنصرة
+
+# Friday of the 30th week after Pentecost
+aae29f2b | الجمعة من الأسبوع 30 بعد العنصرة
+
+# Saturday of the 30th week after Pentecost
+903d1cb3 | السبت من الأسبوع 30 بعد العنصرة
+
+# 30th Sunday after Pentecost
+45cde469 | الأحد 30 بعد العنصرة
+
+# Monday of the 31st week after Pentecost
+777dc0c7 | الاثنين من الأسبوع 31 بعد العنصرة
+
+# Tuesday of the 31st week after Pentecost
+75e20c6c | الثلاثاء من الأسبوع 31 بعد العنصرة
+
+# Wednesday of the 31st week after Pentecost
+874a4111 | الأربعاء من الأسبوع 31 بعد العنصرة
+
+# Thursday of the 31st week after Pentecost
+cc30886c | الخميس من الأسبوع 31 بعد العنصرة
+
+# Friday of the 31st week after Pentecost
+a222b1e0 | الجمعة من الأسبوع 31 بعد العنصرة
+
+# Saturday of the 31st week after Pentecost
+7c00353a | السبت من الأسبوع 31 بعد العنصرة
+
+# 31st Sunday after Pentecost
+b5f9396f | الأحد 31 بعد العنصرة
+
+# Monday of the 32nd week after Pentecost
+ccf6c0c8 | الاثنين من الأسبوع 32 بعد العنصرة
+
+# Tuesday of the 32nd week after Pentecost
+b4f9b7d7 | الثلاثاء من الأسبوع 32 بعد العنصرة
+
+# Wednesday of the 32nd week after Pentecost
+6718e11a | الأربعاء من الأسبوع 32 بعد العنصرة
+
+# Thursday of the 32nd week after Pentecost
+48fc32f6 | الخميس من الأسبوع 32 بعد العنصرة
+
+# Friday of the 32nd week after Pentecost
+00645b7b | الجمعة من الأسبوع 32 بعد العنصرة
+
+# Saturday of the 32nd week after Pentecost
+899c76d2 | السبت من الأسبوع 32 بعد العنصرة
+
+# 32nd Sunday after Pentecost
+a0b2d912 | الأحد 32 بعد العنصرة
+
+# Monday of the 33rd week after Pentecost
+1b8447bc | الاثنين من الأسبوع 33 بعد العنصرة
+
+# Tuesday of the 33rd week after Pentecost
+4bfbe074 | الثلاثاء من الأسبوع 33 بعد العنصرة
+
+# Wednesday of the 33rd week after Pentecost
+997c4af1 | الأربعاء من الأسبوع 33 بعد العنصرة
+
+# Thursday of the 33rd week after Pentecost
+78aaa258 | الخميس من الأسبوع 33 بعد العنصرة
+
+# Friday of the 33rd week after Pentecost
+26bdf39a | الجمعة من الأسبوع 33 بعد العنصرة
+
+# Saturday of the 33rd week after Pentecost
+55c5adc2 | السبت من الأسبوع 33 بعد العنصرة
+
+# 33rd Sunday after Pentecost
+e1420d55 | الأحد 33 بعد العنصرة
+
+# Monday of the 34th week after Pentecost
+993b9741 | الاثنين من الأسبوع 34 بعد العنصرة
+
+# Tuesday of the 34th week after Pentecost
+96c373bc | الثلاثاء من الأسبوع 34 بعد العنصرة
+
+# Wednesday of the 34th week after Pentecost
+ab3554f0 | الأربعاء من الأسبوع 34 بعد العنصرة
+
+# Thursday of the 34th week after Pentecost
+cbe9bb90 | الخميس من الأسبوع 34 بعد العنصرة
+
+# Friday of the 34th week after Pentecost
+c2fa6671 | الجمعة من الأسبوع 34 بعد العنصرة
+
+# Saturday of the 34th week after Pentecost
+0420e8a3 | السبت من الأسبوع 34 بعد العنصرة
+
+# 34th Sunday after Pentecost
+ac1b6975 | الأحد 34 بعد العنصرة
+
+# Monday of the 35th week after Pentecost
+11d60061 | الاثنين من الأسبوع 35 بعد العنصرة
+
+# Tuesday of the 35th week after Pentecost
+870561cb | الثلاثاء من الأسبوع 35 بعد العنصرة
+
+# Wednesday of the 35th week after Pentecost
+c1cea099 | الأربعاء من الأسبوع 35 بعد العنصرة
+
+# Thursday of the 35th week after Pentecost
+bc1ea489 | الخميس من الأسبوع 35 بعد العنصرة
+
+# Friday of the 35th week after Pentecost
+0cd48f93 | الجمعة من الأسبوع 35 بعد العنصرة
+
+# Saturday of the 35th week after Pentecost
+a6d90298 | السبت من الأسبوع 35 بعد العنصرة
+
+# 35th Sunday after Pentecost
+431de3d6 | الأحد 35 بعد العنصرة
+
+# Monday of the 36th week after Pentecost
+783e9926 | الاثنين من الأسبوع 36 بعد العنصرة
+
+# Tuesday of the 36th week after Pentecost
+61ea2218 | الثلاثاء من الأسبوع 36 بعد العنصرة
+
+# Wednesday of the 36th week after Pentecost
+2e56c35e | الأربعاء من الأسبوع 36 بعد العنصرة
+
+# Thursday of the 36th week after Pentecost
+a181cb5d | الخميس من الأسبوع 36 بعد العنصرة
+
+# Friday of the 36th week after Pentecost
+7f713a34 | الجمعة من الأسبوع 36 بعد العنصرة
+
+# Saturday of the 36th week after Pentecost
+f0c2ede4 | السبت من الأسبوع 36 بعد العنصرة
+
+# 36th Sunday after Pentecost
+5edf9318 | الأحد 36 بعد العنصرة
+
+# Monday of the 37th week after Pentecost
+22ed4bab | الاثنين من الأسبوع 37 بعد العنصرة
+
+# Tuesday of the 37th week after Pentecost
+89fabd16 | الثلاثاء من الأسبوع 37 بعد العنصرة
+
+# Wednesday of the 37th week after Pentecost
+80fb8bbd | الأربعاء من الأسبوع 37 بعد العنصرة
+
+# Thursday of the 37th week after Pentecost
+4f8335c2 | الخميس من الأسبوع 37 بعد العنصرة
+
+# Friday of the 37th week after Pentecost
+f883b9a7 | الجمعة من الأسبوع 37 بعد العنصرة
+
+# Saturday of the 37th week after Pentecost
+d268e563 | السبت من الأسبوع 37 بعد العنصرة
+
+# 37th Sunday after Pentecost
+8cf84fda | الأحد 37 بعد العنصرة
+
+# Monday of the 38th week after Pentecost
+819f4253 | الاثنين من الأسبوع 38 بعد العنصرة
+
+# Tuesday of the 38th week after Pentecost
+9a5ed1ef | الثلاثاء من الأسبوع 38 بعد العنصرة
+
+# Wednesday of the 38th week after Pentecost
+bba8cc96 | الأربعاء من الأسبوع 38 بعد العنصرة
+
+# Thursday of the 38th week after Pentecost
+7b9463e5 | الخميس من الأسبوع 38 بعد العنصرة
+
+# Friday of the 38th week after Pentecost
+e1952bb8 | الجمعة من الأسبوع 38 بعد العنصرة
+
+# Saturday of the 38th week after Pentecost
+cf3d1798 | السبت من الأسبوع 38 بعد العنصرة
+
+# 38th Sunday after Pentecost
+21f0ddf4 | الأحد 38 بعد العنصرة
+
+# Monday of the 39th week after Pentecost
+e1353be7 | الاثنين من الأسبوع 39 بعد العنصرة
+
+# Tuesday of the 39th week after Pentecost
+a42e34ae | الثلاثاء من الأسبوع 39 بعد العنصرة
+
+# Wednesday of the 39th week after Pentecost
+595258e9 | الأربعاء من الأسبوع 39 بعد العنصرة
+
+# Thursday of the 39th week after Pentecost
+733a884b | الخميس من الأسبوع 39 بعد العنصرة
+
+# Friday of the 39th week after Pentecost
+3533f02b | الجمعة من الأسبوع 39 بعد العنصرة
+
+# Saturday of the 39th week after Pentecost
+b6fa248a | السبت من الأسبوع 39 بعد العنصرة
+
+# 39th Sunday after Pentecost
+f88ad88d | الأحد 39 بعد العنصرة
+
+# Monday of the 40th week after Pentecost
+65ae05fb | الاثنين من الأسبوع 40 بعد العنصرة
+
+# Tuesday of the 40th week after Pentecost
+257e0e97 | الثلاثاء من الأسبوع 40 بعد العنصرة
+
+# Wednesday of the 40th week after Pentecost
+4e021089 | الأربعاء من الأسبوع 40 بعد العنصرة
+
+# Thursday of the 40th week after Pentecost
+9e053f65 | الخميس من الأسبوع 40 بعد العنصرة
+
+# Friday of the 40th week after Pentecost
+c81f3043 | الجمعة من الأسبوع 40 بعد العنصرة
+
+# Saturday of the 40th week after Pentecost
+b5cb78c3 | السبت من الأسبوع 40 بعد العنصرة
+
+# 40th Sunday after Pentecost
+44170608 | الأحد 40 بعد العنصرة
+
+# Monday of the 41st week after Pentecost
+7c35a961 | الاثنين من الأسبوع 41 بعد العنصرة
+
+# Tuesday of the 41st week after Pentecost
+0feffc17 | الثلاثاء من الأسبوع 41 بعد العنصرة
+
+# Wednesday of the 41st week after Pentecost
+934ae4c5 | الأربعاء من الأسبوع 41 بعد العنصرة
+
+# Thursday of the 41st week after Pentecost
+7d927fdd | الخميس من الأسبوع 41 بعد العنصرة
+
+# Friday of the 41st week after Pentecost
+bf040d33 | الجمعة من الأسبوع 41 بعد العنصرة
+
+# Saturday of the 41st week after Pentecost
+cb8d4c76 | السبت من الأسبوع 41 بعد العنصرة
+
+# 41st Sunday after Pentecost
+d4639a7c | الأحد 41 بعد العنصرة
+
+# Monday of the 42nd week after Pentecost
+40de1bf5 | الاثنين من الأسبوع 42 بعد العنصرة
+
+# Tuesday of the 42nd week after Pentecost
+84b258e6 | الثلاثاء من الأسبوع 42 بعد العنصرة
+
+# Wednesday of the 42nd week after Pentecost
+d203e8af | الأربعاء من الأسبوع 42 بعد العنصرة
+
+# Thursday of the 42nd week after Pentecost
+d6ce71d3 | الخميس من الأسبوع 42 بعد العنصرة
+
+# Friday of the 42nd week after Pentecost
+cb433c5a | الجمعة من الأسبوع 42 بعد العنصرة
+
+# Saturday of the 42nd week after Pentecost
+b28889fc | السبت من الأسبوع 42 بعد العنصرة
+
+# 42nd Sunday after Pentecost
+4ac7deab | الأحد 42 بعد العنصرة
+
+# Monday of the 43rd week after Pentecost
+cf56f708 | الاثنين من الأسبوع 43 بعد العنصرة
+
+# Tuesday of the 43rd week after Pentecost
+60eadba6 | الثلاثاء من الأسبوع 43 بعد العنصرة
+
+# Wednesday of the 43rd week after Pentecost
+052e52fe | الأربعاء من الأسبوع 43 بعد العنصرة
+
+# Thursday of the 43rd week after Pentecost
+48d554c1 | الخميس من الأسبوع 43 بعد العنصرة
+
+# Friday of the 43rd week after Pentecost
+f1aac614 | الجمعة من الأسبوع 43 بعد العنصرة
+
+# Saturday of the 43rd week after Pentecost
+c1f9158c | السبت من الأسبوع 43 بعد العنصرة
+
+# 43rd Sunday after Pentecost
+2540a215 | الأحد 43 بعد العنصرة
+
+# Monday of the 44th week after Pentecost
+09509670 | الاثنين من الأسبوع 44 بعد العنصرة
+
+# Tuesday of the 44th week after Pentecost
+37284ede | الثلاثاء من الأسبوع 44 بعد العنصرة
+
+# Wednesday of the 44th week after Pentecost
+f325bcb3 | الأربعاء من الأسبوع 44 بعد العنصرة
+
+# Thursday of the 44th week after Pentecost
+98e0c372 | الخميس من الأسبوع 44 بعد العنصرة
+
+# Friday of the 44th week after Pentecost
+4106f563 | الجمعة من الأسبوع 44 بعد العنصرة
+
+# Saturday of the 44th week after Pentecost
+6bf20f8f | السبت من الأسبوع 44 بعد العنصرة
+
+# 44th Sunday after Pentecost
+fc441c7f | الأحد 44 بعد العنصرة
+
+# Circumcision of Our Lord; St Basil the Great
+9e59cd20 | ختانة ربنا؛ القديس باسيليوس الكبير
+
+# Repose of St Seraphim of Sarov
+9d78da92 | رقاد القديس سيرافيم ساروفسكي
+
+# Theophany of Our Lord and Savior Jesus Christ
+4a943e7b | الظهور الإلهي لربنا ومخلصنا يسوع المسيح
+
+# Synaxis of St John the Baptist
+76fcb281 | تذكار جامع للقديس يوحنا المعمدان
+
+# Ven. Theodosius the Great
+1888064c | البار ثيوذوسيوس رئيس الأديار
+
+# Ven. Godbearing Anthony the Great
+6aee3d90 | البار أنطونيوس الكبير المتوشح بالله
+
+# Ven. Euthymius the Great
+50370271 | البار أفثيميوس الكبير
+
+# St Gregory the Theologian
+a0938df7 | القديس غريغوريوس اللاهوتي
+
+# Transl. Relics of St John Chrysostom
+faca6ad5 | نقل رفات القديس يوحنا الذهبي الفم
+
+# Synaxis 3 Hierarchs: Basil the Great, Gregory the Theologian, John Chrysostom
+c0400372 | تذكار جامع للأقمار الـ3: باسيليوس الكبير وغريغوريوس اللاهوتي ويوحنا الذهبي الفم
+
+# Meeting of Christ in the Temple
+e283187b | دخول المسيح إلى الهيكل
+
+# Repose St Theodosius of Chernigov
+5f575561 | رقاد القديس ثيوذوسيوس أسقف تشيرنيغوف
+
+# 1st and 2nd Finding Honorable Head of St John the Baptist
+f5932a24 | وجود هامة القديس يوحنا المعمدان الكريمة للمرة الأولى والثانية
+
+# St Raphael Bishop of Brooklyn
+aacb6a42 | القديس رافائيل أسقف بروكلين
+
+# Holy Forty Martyrs of Sebaste
+313b8cb9 | الشهداء الأربعون القديسون في سبسطية
+
+# Forefeast of Annunciation
+400f1f2a | تقدمة عيد البشارة
+
+# Annunciation Most Holy Theotokos
+e4ccc822 | بشارة والدة الإله الكلية القداسة
+
+# Repose St Innocent, Metr. Moscow and Apostle to Americas
+fa5f438c | رقاد القديس إينوكنديوس، متروبوليت موسكو ورسول الأميركتين
+
+# Repose St. Tikhon, Patriarch of Moscow, Enlightener N. America
+0ef751ed | رقاد القديس تيخون، بطريرك موسكو ومنير أميركا الشمالية
+
+# Holy Greatmartyr, Victorybearer and Wonderworker George
+84b7812a | القديس العظيم في الشهداء جاورجيوس اللابس الظفر والعجائبي
+
+# Holy Apostle and Evangelist Mark
+f425fbd2 | الرسول الإنجيلي القديس مرقس
+
+# Holy Apostle James, Brother of St John
+472d84b8 | الرسول القديس يعقوب أخو القديس يوحنا
+
+# Ven. Theodosius, Abbot of the Kiev Caves
+bf1e11bd | البار ثيوذوسيوس رئيس دير مغاور كييف
+
+# St Alexis Toth, Confessor and Defender of Orthodoxy in America
+dc681f5a | القديس ألكسيس توث، المعترف والمدافع عن الأرثوذكسية في أميركا
+
+# Holy Apostle John the Theologian
+a3cd5f69 | الرسول القديس يوحنا اللاهوتي
+
+# Apostle Simeon the Zealot
+d32c3a80 | الرسول سمعان الغيور
+
+# SS Cyril and Methodius, Apostles to the Slavs
+2865da50 | القديسان كيرلس وميثوديوس، رسولا السلاف
+
+# SS Constantine and Helen, Equals-to-the-Apostles
+ce417320 | القديسان قسطنطين وهيلانة المعادلان للرسل
+
+# 3rd Finding of the Head of St John the Baptist
+bc3bb990 | وجود هامة القديس يوحنا المعمدان للمرة 3
+
+# Holy Apostles Bartholomew and Barnabas
+8afe36f6 | الرسولان القديسان برتلماوس وبرنابا
+
+# Holy Apostle Jude, Brother of the Lord
+b4ee2e1e | الرسول القديس يهوذا أخو الرب
+
+# Nativity of St John the Baptist
+bcf22a26 | مولد القديس يوحنا المعمدان
+
+# Holy Apostles Peter and Paul
+b6684d4d | الرسولان القديسان بطرس وبولس
+
+# Synaxis of the Twelve Apostles
+e0e981fd | تذكار جامع للرسل الاثني عشر
+
+# Unc. Rel. Ven. Sergius of Radonezh; Ven. Athanasius of Athos
+918e5dc3 | وجود رفات البار سرجيوس رادونيج؛ البار أثناسيوس الآثوسي
+
+# Ven. Anthony of the Kiev Caves
+92570e9b | البار أنطونيوس من مغاور كييف
+
+# Great Prince Vladimir, Equal-to-the-Apostles, Enlightener of the Lands of Rus
+594b98d6 | الأمير الكبير فلاديمير المعادل الرسل، منير بلاد الروس
+
+# Unc. Rel. Ven. Seraphim of Sarov
+a6b1a48a | وجود رفات البار سيرافيم ساروفسكي
+
+# Holy Prophet Elijah
+cbf47746 | النبي القديس إيليا
+
+# Martyrs Boris and Gleb, Passionbearers
+0885110d | الشهيدان بوريس وغليب، حاملا الآلام
+
+# Repose of St Jacob Netsvetov, Enlightener of the Peoples of Alaska
+951ccefc | رقاد القديس يعقوب نيتسفيتوف، منير شعوب ألاسكا
+
+# Greatmartyr and Healer Panteleimon
+2ecb1613 | العظيم في الشهداء والطبيب الشافي بندلايمون
+
+# Procession of the Lifegiving Cross; 7 Maccabean Martyrs
+0a54aa40 | زياح الصليب المحيي؛ الشهداء المكابيون الـ7
+
+# Transfiguration of Our Lord
+54464d4f | تجلي ربنا
+
+# Ven. Herman of Alaska, Wonderworker of All America
+02705dfb | البار هرمان الألاسكي، العجائبي في كل أميركا
+
+# St Tikhon of Zadonsk
+e550f2ee | القديس تيخون زادونسكي
+
+# Dormition of the Most-Holy Theotokos
+73f3ae5a | رقاد والدة الإله الكلية القداسة
+
+# Image of Christ Not Made by Hands
+6d899a0b | صورة المسيح غير المصنوعة بيد
+
+# Ven. Job of Pochaev
+2c18ad3e | البار أيوب بوتشاييف
+
+# Beheading of St John the Baptist
+8cda4056 | قطع رأس القديس يوحنا المعمدان
+
+# Church New Year; Ven. Simeon the Stylite (The Elder)
+a1aefcec | رأس السنة الكنسية؛ البار سمعان العمودي (الشيخ)
+
+# Nativity of the Most-Holy Theotokos
+95abec78 | ميلاد والدة الإله الكلية القداسة
+
+# Founding of Church of the Holy Sepulchre
+2b9dc692 | تكريس كنيسة القيامة
+
+# Exaltation (Elevation) of the Precious Cross
+834cccce | رفع الصليب الكريم
+
+# Conception of St John the Baptist
+e443d242 | الحبل بالقديس يوحنا المعمدان
+
+# Holy New Martyrs of Alaska
+59001f42 | الشهداء الجدد القديسون في ألاسكا
+
+# Repose of Ven. Sergius of Radonezh
+a9e937c6 | رقاد البار سرجيوس رادونيج
+
+# Repose of St John the Theologian
+d12b9996 | انتقال القديس يوحنا اللاهوتي
+
+# Ven. Chariton the Confessor
+881df788 | البار خاريطون المعترف
+
+# Protection (Pokrov) of the Most-Holy Theotokos
+c48085ee | حماية (بوكروف) والدة الإله الكلية القداسة
+
+# St Innocent, Metr. of Moscow / Holy Apostle Thomas
+b64a4333 | القديس إينوكنديوس متروبوليت موسكو / الرسول القديس توما
+
+# St Tikhon, Patriarch of Moscow / Holy Apostle James, Son of Alphaeus
+1308f7e5 | القديس تيخون بطريرك موسكو / الرسول القديس يعقوب بن حلفى
+
+# Holy Apostle and Evangelist Luke
+3c459819 | الرسول الإنجيلي القديس لوقا
+
+# Holy Apostle James, Brother of the Lord
+7a2bc23a | الرسول القديس يعقوب أخو الرب
+
+# Greatmartyr Demetrius
+7dda5686 | العظيم في الشهداء ديمتريوس
+
+# Hieromartyr John Kochurov
+69c40780 | الشهيد في الكهنة يوحنا كوتشوروف
+
+# Synaxis of Archangel Michael and the Bodiless Powers
+f34985df | تذكار جامع لرئيس الملائكة ميخائيل وسائر القوات العادمة الأجساد
+
+# St John Chrysostom, Archbishop of Constantinople
+448c3c15 | القديس يوحنا الذهبي الفم، رئيس أساقفة القسطنطينية
+
+# Holy Apostle Philip
+92570674 | الرسول القديس فيلبس
+
+# Holy Apostle and Evangelist Mathew
+7e04810f | الرسول الإنجيلي القديس متى
+
+# Entry of the Most-Holy Theotokos into the Temple
+1896ee31 | دخول والدة الإله الكلية القداسة إلى الهيكل
+
+# Rt. Blv. Great Prince Alexander Nevsky
+bae235d5 | الأمير الكبير المؤمن ألكسندر نيفسكي
+
+# Leavetaking of the Entry
+a5fc6fca | وداع عيد الدخول
+
+# Holy Apostle Andrew the First Called
+bc55efbb | الرسول القديس أندراوس المدعو أولًا
+
+# Hieromartyr Alexander Hotovitzky
+c8114e5c | الشهيد في الكهنة ألكسندر هوتوفيتسكي
+
+# Ven. Sabbas the Sanctified
+76f6359e | البار سابا المتقدس
+
+# St Nicholas the Wonderworker, Abp. of Myra in Lycia
+6bd6c20d | القديس نيقولاوس العجائبي، رئيس أساقفة ميرا ليكيا
+
+# Conception by St Anna of the Theotokos
+1b7a3fd2 | حبل القديسة حنّة بوالدة الإله
+
+# Repose Ven. Herman of Alaska, Wonderworker of All America
+0ef0f94a | رقاد البار هرمان الألاسكي، العجائبي في كل أميركا
+
+# Nativity of Christ
+2720b5f2 | ميلاد المسيح
+
+# Synaxis of the Most-Holy Theotokos
+9a7f6cd0 | تذكار جامع لوالدة الإله الكلية القداسة
+
+# Protomartyr Stephen
+c5690e6b | أول الشهداء إسطفانوس
+
+# Fathers of the 1st Six Ecumenical Councils
+c6d29976 | آباء المجامع المسكونية الستة الأولى
+
+# Fathers of the Seventh Ecumenical Council
+fe7f9ed4 | آباء المجمع المسكوني السابع
+
+# Memorial (Demetrius) Saturday
+e6953448 | سبت الأموات (سبت القديس ديمتريوس)
+
+# Synaxis of the Holy Unmercenaries
+1673bfff | تذكار جامع للقديسين العادمي الفضة
+
+# Saturday before Elevation
+bc6617c0 | السبت قبل رفع الصليب
+
+# Sunday before Elevation
+375ba161 | الأحد قبل رفع الصليب
+
+# Saturday after Elevation
+c3461752 | السبت بعد رفع الصليب
+
+# Sunday after Elevation
+9be4e182 | الأحد بعد رفع الصليب
+
+# Sunday of the Forefathers
+9ece5107 | أحد الأجداد
+
+# Saturday before Nativity
+c37185d8 | السبت قبل الميلاد
+
+# Sunday before Nativity
+6e39ec8f | الأحد قبل الميلاد
+
+# Royal Hours of Nativity
+9b21ce2d | الساعات الملوكية للميلاد
+
+# Eve of Nativity
+fb42cdeb | برامون الميلاد
+
+# Saturday before Nativity – Eve of Nativity
+e6ff5629 | السبت قبل الميلاد – برامون الميلاد
+
+# Sunday before Nativity – Eve of Nativity
+7bf9afa9 | الأحد قبل الميلاد – برامون الميلاد
+
+# Saturday after Nativity – Saturday before Theophany
+e0b91373 | السبت بعد الميلاد – السبت قبل الظهور الإلهي
+
+# Saturday after Nativity
+b4dac348 | السبت بعد الميلاد
+
+# Sunday after Nativity
+50981c7a | الأحد بعد الميلاد
+
+# Saturday before Theophany
+301e6af0 | السبت قبل الظهور الإلهي
+
+# Sunday before Theophany
+c49dbe35 | الأحد قبل الظهور الإلهي
+
+# Royal Hours of Theophany
+fc8070ac | الساعات الملوكية للظهور الإلهي
+
+# Eve of Theophany
+a7e71942 | برامون الظهور الإلهي
+
+# Saturday before Theophany – Eve of Theophany
+67d54577 | السبت قبل الظهور الإلهي – برامون الظهور الإلهي
+
+# Sunday before Theophany – Eve of Theophany
+664ba6b4 | الأحد قبل الظهور الإلهي – برامون الظهور الإلهي
+
+# Saturday after Theophany
+49b11490 | السبت بعد الظهور الإلهي
+
+# Sunday after Theophany
+313bc490 | الأحد بعد الظهور الإلهي
+
+# New Martyrs and Confessors of Russia
+3ac852fe | الشهداء الجدد والمعترفون في روسيا
+
+# Easter
+26062853 | الفصح
+
+# The Season after Pentecost
+77556d63 | الزمن بعد العنصرة
+
+# Year One
+c5292f55 | السنة الأولى
+
+# Year Two
+d309f040 | السنة الثانية

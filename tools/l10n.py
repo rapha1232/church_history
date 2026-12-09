@@ -34,6 +34,12 @@ content/l10n/prayers/<lang>.txt:
   the text, line for line as the English: the same number of lines, the same blank lines, and "V. ", "R. ", "[", "]"
   and "N." where the English has them; every number in the English must be in the translation.
 
+The saints and feasts calendar (src/data/SAINTS.json) and the names of the days in the readings (the Maronite, Catholic,
+Anglican and Orthodox lectionaries in site/bible) are our translation too, made with AI help, in
+content/l10n/saints/<lang>.txt and content/l10n/lect/<lang>.txt: "fingerprint | translation" lines, each under its English as
+a "# " comment; every string must be there and keep the English's numbers. The readings' names are built into their own file,
+site/l10n/lect-<lang>.js, which js/bible.js loads with the readings.
+
 The quotes of the day (X.quotes in src/data/X.json) are our translation too, made with AI help, in
 content/l10n/quotes/<lang>.txt:
   ## names     English | translation   (the authors, the works and the chapter labels that are not made of words)
@@ -137,6 +143,53 @@ def quotes(lang):
         out.append([t, name(q['a']), name(q['w']), name(q.get('c', ''))])
     return out
 
+def fptable(f, en, what):
+    """A "fingerprint | translation" file, each line under its English as a "# " comment: {English: translation}. Fails on
+    a line whose English is unknown (changed or removed), a string given twice, a lost number, or any English left out."""
+    lang = os.path.basename(f)[:-4]; name = os.path.basename(os.path.dirname(f)) + '/' + os.path.basename(f)
+    by = {fp(x): x for x in en}
+    T = {}
+    for n, line in enumerate(open(f, encoding='utf-8'), 1):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('#'): continue
+        k = line.split(' | ', 1)
+        if len(k) != 2 or k[0] not in by: sys.exit('l10n: %s: %s line %d: expected "fingerprint | translation" for one of the %s (changed or removed?)' % (lang, name, n, what))
+        e = by[k[0]]
+        if e in T: sys.exit('l10n: %s: %s line %d: given twice' % (lang, name, n))
+        got = re.findall(r'\d+', k[1])
+        for num in re.findall(r'(?<!\w)\d+(?!\w)', e):
+            if num not in got: sys.exit('l10n: %s: %s line %d has lost the number %s' % (lang, name, n, num))
+            got.remove(num)
+        T[e] = k[1]
+    miss = [x for x in en if x not in T]
+    if miss: sys.exit('l10n: %s: %s has no translation for %d of the %s, the first "%s"' % (lang, name, len(miss), what, miss[0][:60]))
+    return T
+
+def lect_en():
+    """The names of the days in the readings (site/bible/maro.js, lect2.js and lect.js): the Maronite seasons and days, the
+    Catholic seasons and celebrations, the Anglican (BCP) days and weeks, and the Orthodox days and feasts, in that order."""
+    def load(f):
+        t = open(os.path.join(ROOT, 'site', 'bible', f), encoding='utf-8').read(); return json.loads(t[t.index('(') + 1:t.rindex(')')])
+    m, l2, l = load('maro.js'), load('lect2.js'), load('lect.js')
+    en = []
+    def add(x):
+        if x and x not in en: en.append(x)
+    for x in m['seasons']: add(x)
+    for e in m['e']: add(e[0])
+    for k in sorted(l2['cath']): add(l2['cath'][k][0]); add(l2['cath'][k][1].split('|')[0])
+    for y in ('y1', 'y2', 'hd'):
+        for r in l[y]: add(r.get('title')); add(r.get('week'))
+    for r in l2['orth']['d']: add(r[3]); add(r[4]); add(r[5])
+    for y in ('y1', 'y2'):
+        for r in l[y]: add(r.get('season'))
+    add('Year One'); add('Year Two')   # the Anglican two-year cycle, js/office.js
+    return en
+
+def lect(lang):
+    """Our translation of the names of the days in the readings, content/l10n/lect/<lang>.txt (as saints): {English: translation}."""
+    f = os.path.join(SRC, 'lect', lang + '.txt')
+    return fptable(f, lect_en(), 'names of the days in the readings') if os.path.exists(f) else {}
+
 def saints(lang):
     """Our translation of the saints and feasts calendar (SAINTS.json: each name and note, and the closing note):
     {English: translation}. content/l10n/saints/<lang>.txt gives "fingerprint | translation" lines, each under a
@@ -149,23 +202,7 @@ def saints(lang):
         for x in (r[2], r[4]):
             if x and x not in en: en.append(x)
     en.append(S['note'])
-    by = {fp(x): x for x in en}
-    T = {}
-    for n, line in enumerate(open(f, encoding='utf-8'), 1):
-        line = line.rstrip('\n')
-        if not line.strip() or line.startswith('#'): continue
-        k = line.split(' | ', 1)
-        if len(k) != 2 or k[0] not in by: sys.exit('l10n: %s: saints.txt line %d: expected "fingerprint | translation" for an English name or note (changed or removed?)' % (lang, n))
-        e = by[k[0]]
-        if e in T: sys.exit('l10n: %s: saints.txt line %d: given twice' % (lang, n))
-        got = re.findall(r'\d+', k[1])
-        for num in re.findall(r'(?<!\w)\d+(?!\w)', e):
-            if num not in got: sys.exit('l10n: %s: saints.txt line %d has lost the number %s' % (lang, n, num))
-            got.remove(num)
-        T[e] = k[1]
-    miss = [x for x in en if x not in T]
-    if miss: sys.exit('l10n: %s: saints.txt has no translation for %d names or notes, the first "%s"' % (lang, len(miss), miss[0][:60]))
-    return T
+    return fptable(f, en, 'names or notes')
 
 def prayers(lang):
     """Our translation of the prayers that have their own text: {id: [title, source, note, text]} (see above)."""
@@ -263,11 +300,15 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     for lang in LANGS:
         if not os.path.exists(os.path.join(SRC, lang + '.txt')): continue
-        js = build(lang); p = os.path.join(OUT, lang + '.js')
-        if check:
-            if not os.path.exists(p) or open(p, encoding='utf-8').read() != js: sys.exit('l10n: site/l10n/%s.js is out of date; run python3 tools/l10n.py' % lang)
-        else:
-            open(p, 'w', encoding='utf-8').write(js); print('site/l10n/%s.js' % lang)
+        out = [(lang + '.js', build(lang))]
+        lx = lect(lang)
+        if lx: out.append(('lect-' + lang + '.js', '__L10NLECT(' + json.dumps({'lang': lang, 't': lx}, ensure_ascii=False, separators=(',', ':')) + ');\n'))
+        for name, js in out:
+            p = os.path.join(OUT, name)
+            if check:
+                if not os.path.exists(p) or open(p, encoding='utf-8').read() != js: sys.exit('l10n: site/l10n/%s is out of date; run python3 tools/l10n.py' % name)
+            else:
+                open(p, 'w', encoding='utf-8').write(js); print('site/l10n/' + name)
 
 if __name__ == '__main__':
     main()

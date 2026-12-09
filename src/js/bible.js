@@ -464,6 +464,20 @@ function script(file, ready, cb){
   s.onload = function(){ fin(true); }; s.onerror = function(){ fin(false); };
   document.head.appendChild(s);
 }
+/* the names of the days in the readings, in the reader's language: site/l10n/lect-<lang>.js (tools/l10n.py), loaded with them */
+var LX = {}, LXW = {};
+window.__L10NLECT = function(d){ LX[d.lang] = d.t; };
+function lxLang(){ var l = window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; return /^(es|pt|fr|ar)$/.test(l) ? l : ""; }
+function lxLoad(cb){
+  var l = lxLang(); if(!l || LX[l]) return cb();
+  if(LXW[l]){ LXW[l].push(cb); return; } LXW[l] = [cb];
+  var s = document.createElement("script"); s.src = "l10n/lect-" + l + ".js"; s.async = true;
+  function fin(){ var w = LXW[l] || []; LXW[l] = null; w.forEach(function(f){ f(); }); }
+  s.onload = fin; s.onerror = function(){ s.remove(); fin(); };
+  document.head.appendChild(s);
+}
+function lx(x){ var t = LX[lxLang()]; return x && t && t[x] || x; }
+function trs(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function origBook(b){ return {ESG:null, DNG:"DAN"}[b] !== undefined ? {ESG:null, DNG:"DAN"}[b] : b; }
 var HASORIG = {}; "GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SOL ISA JER LAM EZE DAN HOS JOE AMO OBA JON MIC NAH HAB ZEP HAG ZEC MAL MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV".split(" ").forEach(function(b){ HASORIG[b] = 1; });
 var NTB = {}; "MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV".split(" ").forEach(function(b){ NTB[b] = 1; });
@@ -1203,23 +1217,23 @@ function lessonsHTML(L){
   return h;
 }
 function officeHTML(o){
-  var x = o.hit, h = '<div class="lc-meta"><span>'+esc(o.yr)+'</span><span>'+esc((x && x.season) || "")+'</span><span>'+esc(o.week || "")+'</span></div>';
-  if(x && x.title) h += '<h4 class="lc-t">'+esc(x.title)+'</h4>';
+  var x = o.hit, h = '<div class="lc-meta"><span>'+esc(lx(o.yr))+'</span><span>'+esc(lx((x && x.season) || ""))+'</span><span>'+esc(lx(o.week || ""))+'</span></div>';
+  if(x && x.title) h += '<h4 class="lc-t">'+esc(lx(x.title))+'</h4>';
   if(x){ h += '<div class="lc-ps"><p class="lc-o">Psalms</p>'+(x.psalms && x.psalms.morning ? '<p><span>Morning</span>'+psBtns(x.psalms.morning)+'</p>' : "")+(x.psalms && x.psalms.evening ? '<p><span>Evening</span>'+psBtns(x.psalms.evening)+'</p>' : "")+'</div><p class="lc-o">Lessons</p>' + lessonsHTML(x.lessons); }
   else h += '<p class="vs-none">No entry for this day in the table.</p>';
-  if(o.holy) h += '<section class="lc-holy"><p class="eyebrow">Holy day</p><h4 class="lc-t">'+esc(o.holy.title)+'</h4>'+(o.holy.psalms ? '<div class="lc-ps">'+(o.holy.psalms.morning ? '<p><span>Morning</span>'+psBtns(o.holy.psalms.morning)+'</p>' : "")+(o.holy.psalms.evening ? '<p><span>Evening</span>'+psBtns(o.holy.psalms.evening)+'</p>' : "")+'</div>' : "")+lessonsHTML(o.holy.lessons)+'</section>';
+  if(o.holy) h += '<section class="lc-holy"><p class="eyebrow">Holy day</p><h4 class="lc-t">'+esc(lx(o.holy.title))+'</h4>'+(o.holy.psalms ? '<div class="lc-ps">'+(o.holy.psalms.morning ? '<p><span>Morning</span>'+psBtns(o.holy.psalms.morning)+'</p>' : "")+(o.holy.psalms.evening ? '<p><span>Evening</span>'+psBtns(o.holy.psalms.evening)+'</p>' : "")+'</div>' : "")+lessonsHTML(o.holy.lessons)+'</section>';
   return h;
 }
 XMODE.today = function(){
   view.innerHTML = '<h3 class="bib-h">Today’s readings</h3><div class="bib-load"><span></span><span></span><span></span></div>';
-  script("bible/lect.js", function(){ return !!LECT; }, function(ok){
+  script("bible/lect.js", function(){ return !!LECT; }, function(ok){ lxLoad(function(){
     if(mode !== "today") return;
     if(!ok){ view.innerHTML += '<p class="vs-none">The lectionary could not be loaded.</p>'; return; }
     var d = st.ld ? new Date(st.ld + "T00:00:00") : new Date(), o = office(d);
     view.innerHTML = '<h3 class="bib-h">Daily readings</h3><div class="lc-nav"><button type="button" class="btn-sm" data-ld="-1" aria-label="Previous day">←</button><label class="vh" for="lcDate">Date</label><input type="date" id="lcDate" value="'+ymd(d)+'"><button type="button" class="btn-sm" data-ld="1" aria-label="Next day">→</button><button type="button" class="btn-sm" data-ld="0">Today</button></div>'+
       '<p class="cmp-note">The Daily Office Lectionary of the Book of Common Prayer (1979), a two-year cycle of psalms and three readings for Morning and Evening Prayer, used by Anglicans and many others. It follows the church year, so dates move with Easter and Advent.</p>'+
       '<section class="lc-card">'+officeHTML(o)+'</section><p class="vs-cite">Table: Book of Common Prayer 1979 (public domain), data from the open “Daily Office” JSON project (MIT). Readings open in the edition you are using.</p>';
-  });
+  }); });
 };
 view.addEventListener("click", function(e){
   var t;
@@ -1634,10 +1648,12 @@ function lectRef(s){
   var t = String(s).replace(/(\d)\.(\d)/g, "$1:$2").replace(/^1 Kgs/, "1 Samuel").replace(/^2 Kgs/, "2 Samuel").replace(/^3 Kgs/, "1 Kings").replace(/^4 Kgs/, "2 Kings"), m = t.match(/^((?:[1-4]\s)?[A-Za-z]+\.?)\s*(\d+)(?::(\d+))?/), r = m ? parseRef(m[1] + " " + m[2] + (m[3] ? ":" + m[3] : "")) : null;
   return r ? '<button type="button" class="lc-ref" data-goeng2="'+r.b+'~'+r.c+'~'+(r.v||0)+'">'+esc(t)+'</button>' : '<span class="lc-ref">'+esc(t)+'</span>';
 }
+/* an Orthodox day's title is "name" or "name: subtitle" (orthodoxDay), each part translated */
+function lxt(x){ var t = LX[lxLang()], i = x ? x.indexOf(": ") : -1; return !t || t[x] || i < 0 ? lx(x) : lx(x.slice(0, i)) + ": " + lx(x.slice(i + 2)); }
 function orthHTML(o){
   var h = '<div class="lc-meta">'+(o.tone ? '<span>Tone '+o.tone+'</span>' : "")+'<span>'+esc(FASTS[o.fast] || "")+'</span></div>';
-  if(o.feasts.length){ h += '<h4 class="lc-t">'+esc(o.feasts[0])+'</h4>'; if(o.feasts.length > 1) h += '<p class="lc-f">'+o.feasts.slice(1).map(esc).join(" · ")+'</p>'; if(o.titles.length) h += '<p class="lc-sub">'+esc(o.titles[0])+'</p>'; }
-  else if(o.titles.length) h += '<h4 class="lc-t">'+esc(o.titles[0])+'</h4>';
+  if(o.feasts.length){ h += '<h4 class="lc-t">'+esc(lx(o.feasts[0]))+'</h4>'; if(o.feasts.length > 1) h += '<p class="lc-f">'+o.feasts.slice(1).map(function(f){ return esc(lx(f)); }).join(" · ")+'</p>'; if(o.titles.length) h += '<p class="lc-sub">'+esc(lxt(o.titles[0]))+'</p>'; }
+  else if(o.titles.length) h += '<h4 class="lc-t">'+esc(lxt(o.titles[0]))+'</h4>';
   h += '<ul class="lc-l">' + (o.rows.length ? o.rows.map(function(r){ return '<li><span>'+esc(r[3] + (r[4] ? " · " + r[4] : ""))+'</span>'+(r[5] ? lectRef(r[5]) : "")+'</li>'; }).join("") : '<li>No readings for this day.</li>') + '</ul>';
   if(o.saints.length) h += '<p class="lc-o">Commemorations</p><p class="lc-s">'+o.saints.slice(0, 12).map(esc).join(" · ")+'</p>';
   return h;
@@ -1645,7 +1661,7 @@ function orthHTML(o){
 function cathHTML(key){
   var c = LECT2.cath[key]; if(!c) return '<p class="vs-none">This date is outside the range of the Catholic readings data (August 2025 to December 2027). The USCCB publishes the readings for every day.</p>';
   var cel = c[1].split("|");
-  var h = '<div class="lc-meta"><span>'+esc(c[0])+'</span>'+(cel[1] ? '<span>'+esc(cel[1].replace("_", " ").toLowerCase())+'</span>' : "")+'</div>'+(cel[0] ? '<h4 class="lc-t">'+esc(cel[0])+'</h4>' : "");
+  var h = '<div class="lc-meta"><span>'+esc(lx(c[0]))+'</span>'+(cel[1] ? '<span>'+esc(trs(cel[1].replace("_", " ").toLowerCase()))+'</span>' : "")+'</div>'+(cel[0] ? '<h4 class="lc-t">'+esc(lx(cel[0]))+'</h4>' : "");
   h += '<ul class="lc-l">'+[["First reading", c[2]], ["Psalm", c[3]], ["Second reading", c[4]], ["Gospel", c[5]]].filter(function(x){ return x[1]; }).map(function(x){ return '<li><span>'+x[0]+'</span>'+lectRef(x[1])+'</li>'; }).join("")+'</ul>';
   return h;
 }
@@ -1660,7 +1676,7 @@ function maroLabels(n){ return n >= 3 ? ["Old Testament"].concat(Array(n - 2).fi
 function maroHTML(o){
   if(!o) return '<p class="vs-none">This date is outside the years of the Maronite calendar data (2023 to 2040).</p>';
   var L = maroLabels(o.r.length);
-  var h = '<div class="lc-meta"><span>'+esc(o.season)+'</span>'+(new Date(st.ld ? st.ld + "T00:00:00" : Date.now()).getDay() === 0 ? '<span>Sunday</span>' : "")+'</div>'+(o.t ? '<h4 class="lc-t">'+esc(o.t)+'</h4>' : "");
+  var h = '<div class="lc-meta"><span>'+esc(lx(o.season))+'</span>'+(new Date(st.ld ? st.ld + "T00:00:00" : Date.now()).getDay() === 0 ? '<span>'+esc(trs("Sunday"))+'</span>' : "")+'</div>'+(o.t ? '<h4 class="lc-t">'+esc(lx(o.t))+'</h4>' : "");
   h += '<ul class="lc-l">'+(o.r.length ? o.r.map(function(r, i){ var alt = /^or /.test(r); return '<li><span>'+(alt ? "or" : L[i])+'</span>'+lectRef(r.replace(/^or /, ""))+'</li>'; }).join("") : '<li>The calendars this is drawn from have no readings for this day; see your parish calendar.</li>')+'</ul>';
   if(o.alt) h += '<p class="lc-o">Also remembered</p><p class="lc-s">'+esc(o.alt)+'</p>';
   if(!o.exact) h += '<p class="cmp-note">Worked out from the rules of the Maronite year: the eparchy has not printed a calendar for this date yet, and local transfers of feasts may differ.</p>';
@@ -1673,8 +1689,9 @@ var MARO_CITE = '<p class="vs-cite">Calendar: the liturgical calendars of the Ma
 var LT_FILE = {cath: ["bible/lect2.js", function(){ return !!LECT2; }], orth: ["bible/lect2.js", function(){ return !!LECT2; }], maro: ["bible/maro.js", function(){ return !!MARO; }], bcp: ["bible/lect.js", function(){ return !!LECT; }]};
 var LT_NAME = {cath: "Catholic", maro: "Maronite", orth: "Orthodox", bcp: "Anglican (BCP)"};
 function defLt(){ return LT_FILE[st.lt] ? st.lt : ({catholic: "cath", orthodox: "orth", maronite: "maro"}[get("hcc.trad", "")] || "bcp"); }
-function ltLoad(tr, cb){ var f = LT_FILE[tr]; script(f[0], f[1], cb); }
-function dayInfo(tr, d){
+function ltLoad(tr, cb){ var f = LT_FILE[tr]; script(f[0], f[1], function(ok){ lxLoad(function(){ cb(ok); }); }); }
+function dayInfo(tr, d){ var x = dayInfo0(tr, d); if(x) x.t = tr === "orth" ? lxt(x.t) : lx(x.t); return x; }
+function dayInfo0(tr, d){
   try{
     if(tr === "cath"){ var c = LECT2.cath[ymd(d)]; if(!c) return null; return {t: c[1].split("|")[0] || c[0], r: [c[2], c[4], c[5]].filter(Boolean)}; }
     if(tr === "orth"){ var o = orthodoxDay(d); return {t: o.feasts[0] || o.titles[0] || "", r: o.rows.filter(function(x){ return (x[3] === "Epistle" || x[3] === "Gospel") && x[5]; }).map(function(x){ return x[5]; }).slice(0, 4)}; }
@@ -1712,7 +1729,7 @@ XMODE.today = function(){
 function lectTabs(tr){
   if(mode !== "today" || $(".lc-tabs", view)) return;
   var h = $(".bib-h", view); if(!h) return;
-  h.insertAdjacentHTML("afterend", '<div class="cm-chips lc-tabs" role="group" aria-label="Tradition">'+["cath","maro","orth","bcp"].map(function(k){ return '<button type="button" class="chip" data-lt="'+k+'" aria-pressed="'+(k === tr)+'">'+LT_NAME[k]+'</button>'; }).join("")+'</div>');
+  h.insertAdjacentHTML("afterend", '<div class="cm-chips lc-tabs" role="group" aria-label="Tradition">'+["cath","maro","orth","bcp"].map(function(k){ return '<button type="button" class="chip" data-lt="'+k+'" aria-pressed="'+(k === tr)+'">'+esc(trs(LT_NAME[k]))+'</button>'; }).join("")+'</div>');
 }
 view.addEventListener("click", function(e){
   var t = e.target.closest("[data-lt]"); if(t){ st.lt = t.dataset.lt; save(); XMODE.today(); return; }
@@ -1720,13 +1737,15 @@ view.addEventListener("click", function(e){
 });
 /* HCCReadings: Home's "This Sunday" and the widgets */
 window.HCCReadings = {
-  trad: defLt, name: function(tr){ return LT_NAME[tr] || ""; },
+  trad: defLt, name: function(tr){ return trs(LT_NAME[tr] || ""); }, lx: lx,
   day: function(tr, d, cb){ tr = tr || defLt(); ltLoad(tr, function(ok){ cb(ok ? dayInfo(tr, d) : null, tr); }); },
   sunday: function(cb){ var tr = defLt(), d = nextSunday(new Date()); ltLoad(tr, function(ok){ cb(ok ? dayInfo(tr, d) : null, d, tr); }); },
   maronite: function(d, cb){ ltLoad("maro", function(ok){ cb(ok ? maroDay(d) : null); }); },
   maroYear: function(y, cb){ ltLoad("maro", function(ok){ if(!ok || !MARO.y[y]) return cb(null); var out = [], d = new Date(y, 0, 1); while(d.getFullYear() === y){ var m = maroDay(d); m.d = d; out.push(m); d = addD(d, 1); } cb(out, MARO.src); }); },
   open: function(d, tr){ st.ld = d ? ymd(d) : ""; if(tr && LT_FILE[tr]) st.lt = tr; save(); if(window.HCCBibleX) HCCBibleX.tool("today"); }
 };
+/* the language changes: the readings open now are drawn again in it */
+addEventListener("hcc:lang", function(){ if(mode === "today") try{ XMODE.today(); }catch(e){} });
 window.HCCOrthodoxDay = function(y, m, d, cb){ script("bible/lect2.js", function(){ return !!LECT2; }, function(){ cb(orthodoxDay(new Date(y, m - 1, d))); }); };
 
 /* ---------- long-press a verse ---------- */

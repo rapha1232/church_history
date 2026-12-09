@@ -121,9 +121,9 @@ function maroYear(y){
     days.forEach(function(x, i){ if(!i || x.season !== days[i - 1].season) seasons.push(x); if(x.d.getDay() === 0 || BIG[(x.d.getMonth() + 1) + "-" + x.d.getDate()] || /^(The )?Ascension/.test(x.t)) suns.push(x); });
     function refs(x){ return x.r.length ? '<p class="cal-note cal-mr">' + x.r.map(function(r){ var m = r.replace(/^or /, "").match(/^((?:[1-4] )?[A-Za-z]+\.? ?\d+)(?:[:.](\d+))?/), p = m && window.HCCBible && HCCBible.ref(m[1] + (m[2] ? ":" + m[2] : "")); return p ? '<button type="button" class="ch-ref" data-chref="'+p.b+'~'+p.c+'~'+(p.v || 1)+'">'+esc(r)+'</button>' : esc(r); }).join(" · ") + '</p>' : ""; }
     box.innerHTML = '<div class="cal-mvh"><h3>'+esc(tr("The Maronite year"))+' '+y+'</h3></div>' +
-      '<p class="cal-sum">'+esc(tr("Seasons"))+': '+seasons.map(function(x){ return esc(x.season.replace(/^Season of (the )?/, "").replace(/^Week of the /, "")) + ' ' + esc(fmt(x.d)); }).join(" · ")+'</p>' +
+      '<p class="cal-sum">'+esc(tr("Seasons"))+': '+seasons.map(function(x){ return esc(window.HCCReadings && HCCReadings.lx && HCCReadings.lx(x.season) !== x.season ? HCCReadings.lx(x.season) : x.season.replace(/^Season of (the )?/, "").replace(/^Week of the /, "")) + ' ' + esc(fmt(x.d)); }).join(" · ")+'</p>' +
       '<ul class="cal-list cal-msun">' + suns.map(function(x){ var td = same(x.d, now) && y === now.getFullYear();
-        return '<li class="cal-row'+(td ? " today" : "")+'"><b class="cal-d">'+esc(fmt(x.d, true))+'</b><div><p class="cal-n"><button type="button" class="ch-sunb" data-msun="'+x.d.getTime()+'">'+esc(x.t || "—")+'</button></p>'+refs(x)+'</div></li>'; }).join("") + '</ul>' +
+        return '<li class="cal-row'+(td ? " today" : "")+'"><b class="cal-d">'+esc(fmt(x.d, true))+'</b><div><p class="cal-n"><button type="button" class="ch-sunb" data-msun="'+x.d.getTime()+'">'+esc(x.t ? (HCCReadings.lx ? HCCReadings.lx(x.t) : x.t) : "—")+'</button></p>'+refs(x)+'</div></li>'; }).join("") + '</ul>' +
       '<p class="cal-cite">'+esc(src)+' <a href="#ref-maronite">'+esc(tr("The Maronite liturgy"))+'</a></p>';
   });
 }

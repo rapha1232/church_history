@@ -1,0 +1,4202 @@
+# Our translation of the names of the days in the readings (site/bible: maro.js, lect2.js, lect.js), made with AI help.
+# Each line is "fingerprint of the English | translation", under the English as a comment. See tools/l10n.py.
+
+# Season of the Church
+902ea3c0 | Tiempo de la Iglesia
+
+# Season of the Glorious Birth of Our Lord
+c0b26df0 | Tiempo del glorioso Nacimiento de Nuestro Señor
+
+# Season of the Glorious Epiphany
+2ef064e3 | Tiempo de la gloriosa Epifanía
+
+# Season of Great Lent
+c3747c68 | Tiempo de la Gran Cuaresma
+
+# Week of the Passion
+afc3cdf1 | Semana de la Pasión
+
+# Season of the Glorious Resurrection
+38bab7c3 | Tiempo de la gloriosa Resurrección
+
+# Season of Glorious Pentecost
+356b1705 | Tiempo de Pentecostés glorioso
+
+# Season of the Holy Cross
+cce1cc58 | Tiempo de la Santa Cruz
+
+# The Circumcision of Jesus
+edba4e8c | La Circuncisión de Jesús
+
+# Feast of the Glorious Epiphany
+a66c448b | Fiesta de la gloriosa Epifanía
+
+# Praises of St. John the Baptist, M
+d546c0ed | Alabanzas de san Juan Bautista, M
+
+# 1st Sunday after Epiphany
+9c7307b7 | 1.er domingo después de la Epifanía
+
+# 2nd Sunday after Epiphany
+878174af | 2.º domingo después de la Epifanía
+
+# 3rd Sunday after Epiphany
+aaf1cf87 | 3.º domingo después de la Epifanía
+
+# Sunday of the Priests
+be433cb4 | Domingo de los Sacerdotes
+
+# Presentation of Christ in the Temple
+e5fdbe76 | Presentación de Cristo en el Templo
+
+# Sunday of the Righteous and Just
+ed5cc8af | Domingo de los Justos y Rectos
+
+# St. Maron, C
+3d43a2f0 | San Marón, C
+
+# Sunday of the Faithful Departed
+e2e092a3 | Domingo de los Fieles Difuntos
+
+# Sunday of the Entrance into Lent Miracle at Cana in Galilee
+e29b1717 | Domingo de la Entrada en Cuaresma Milagro de Caná de Galilea
+
+# Ash Monday
+42c75d64 | Lunes de Ceniza
+
+# President's Day
+d2e2de06 | Día de los Presidentes
+
+# Healing of the Leper
+da43abcc | Curación del leproso
+
+# St. John Maron, C
+3889c02a | San Juan Marón, C
+
+# Healing of the Hemorrhaging Woman
+10c9aef5 | Curación de la mujer con flujo de sangre
+
+# The Forty Martyrs, M
+e5f27139 | Los Cuarenta Mártires, M
+
+# Parable of the Prodigal Son
+4def8ce8 | Parábola del hijo pródigo
+
+# Daylight Savings Time Begins
+7238116f | Comienza el horario de verano
+
+# St. Joseph the Virgin, the Spouse of Mary, C
+2b1a4e7e | San José el Virgen, esposo de María, C
+
+# The Annunciation to the Virgin Mary
+bd0d8780 | La Anunciación a la Virgen María
+
+# Healing of the Blind Man
+5c961574 | Curación del ciego
+
+# Temptation of Jesus in the Wilderness
+8df4f719 | Tentación de Jesús en el desierto
+
+# Lazarus Saturday
+6fb1d5c7 | Sábado de Lázaro
+
+# Hosanna Sunday (Palm Sunday)
+0a8ddf69 | Domingo de Hosanna (Domingo de Ramos)
+
+# Thursday of the Mysteries Washing of the Feet
+6f700f64 | Jueves de los Misterios Lavatorio de los pies
+
+# Great Friday of the Crucifixion Signing of the Chalice
+a5d1877f | Gran Viernes de la Crucifixión Signación del Cáliz
+
+# 7 Great Saturday of the Light Saturday of the Awaited Light
+2adc3f33 | 7 Gran Sábado de la Luz Sábado de la Luz esperada
+
+# The Glorious Resurrection
+b2c05daf | La gloriosa Resurrección
+
+# 2nd Sunday of the Resurrection New Sunday (Divine Mercy Sunday)
+0f43a26b | 2.º domingo de la Resurrección Domingo Nuevo (Domingo de la Divina Misericordia)
+
+# 3rd Sunday of the Resurrection
+a0eaa370 | 3.º domingo de la Resurrección
+
+# 4th Sunday of the Resurrection
+cdbe470c | 4.º domingo de la Resurrección
+
+# 5th Sunday of the Resurrection Our Lady of Lebanon
+c30b5c5a | 5.º domingo de la Resurrección Nuestra Señora del Líbano
+
+# 6th Sunday of the Resurrection
+ce1ec18b | 6.º domingo de la Resurrección
+
+# The Ascension of Our Lord
+333cbbfb | La Ascensión de Nuestro Señor
+
+# 7th Sunday of the Resurrection
+83356df3 | 7.º domingo de la Resurrección
+
+# Pentecost Sunday
+3f563edf | Domingo de Pentecostés
+
+# Sunday of the Most Holy Trinity
+e8e6b05c | Domingo de la Santísima Trinidad
+
+# Thursday of the Body of Christ
+8eb70dc7 | Jueves del Cuerpo de Cristo
+
+# 3rd Sunday of Pentecost
+91c78800 | 3.º domingo de Pentecostés
+
+# The Sacred Heart of Jesus
+ef5a9afd | El Sagrado Corazón de Jesús
+
+# 4th Sunday of Pentecost
+c6703a39 | 4.º domingo de Pentecostés
+
+# Birth of St. John the Baptist, M
+1c4308bd | Nacimiento de san Juan Bautista, M
+
+# Sts. Peter and Paul, Ap
+fadda725 | Santos Pedro y Pablo, Ap
+
+# 6th Sunday of Pentecost
+dbaea1e9 | 6.º domingo de Pentecostés
+
+# 7th Sunday of Pentecost
+dab49651 | 7.º domingo de Pentecostés
+
+# 8th Sunday of Pentecost
+c96e4fdf | 8.º domingo de Pentecostés
+
+# St. Sharbel, C
+770849cd | San Chárbel, C
+
+# 10th Sunday of Pentecost
+d60e7402 | 10.º domingo de Pentecostés
+
+# The Transfiguration of Our Lord
+febfc087 | La Transfiguración de Nuestro Señor
+
+# 12th Sunday of Pentecost
+351f12fb | 12.º domingo de Pentecostés
+
+# The Assumption of the Virgin Mary
+208ce252 | La Asunción de la Virgen María
+
+# 13th Sunday of Pentecost
+61fb9d53 | 13.º domingo de Pentecostés
+
+# 14th Sunday of Pentecost
+a9bf7f46 | 14.º domingo de Pentecostés
+
+# 15th Sunday of Pentecost
+0ab28e85 | 15.º domingo de Pentecostés
+
+# Nativity of the Blessed Virgin Mary
+097937b5 | Natividad de la Santísima Virgen María
+
+# Exaltation of the Holy Cross
+77ce372f | Exaltación de la Santa Cruz
+
+# 1st Sunday after Holy Cross
+de3831be | 1.er domingo después de la Santa Cruz
+
+# 2nd Sunday after Holy Cross
+bc447d6b | 2.º domingo después de la Santa Cruz
+
+# 3rd Sunday after Holy Cross Holy Rosary Sunday
+4e5ab7b1 | 3.er domingo después de la Santa Cruz Domingo del Santo Rosario
+
+# 4th Sunday after Holy Cross
+4597a4c2 | 4.º domingo después de la Santa Cruz
+
+# 5th Sunday after Holy Cross
+dbd78909 | 5.º domingo después de la Santa Cruz
+
+# 6th Sunday after Holy Cross
+5495028a | 6.º domingo después de la Santa Cruz
+
+# Sunday of Christ the King
+6bc16e78 | Domingo de Cristo Rey
+
+# All Saints
+0ce14236 | Todos los Santos
+
+# Commemoration of the Faithful Departed
+d5fc14d1 | Conmemoración de los Fieles Difuntos
+
+# Consecration of the Church
+df2f7c00 | Consagración de la Iglesia
+
+# Daylight Savings Time Ends
+34974f9c | Termina el horario de verano
+
+# Renewal of the Church
+33311b03 | Renovación de la Iglesia
+
+# Announcement to Zechariah
+6e5a6294 | Anuncio a Zacarías
+
+# Announcement to the Virgin Mary
+3940eeae | Anuncio a la Virgen María
+
+# Visitation of the Virgin to Elizabeth
+22f05a45 | Visitación de la Virgen a Isabel
+
+# The Immaculate Conception
+5c72daa6 | La Inmaculada Concepción
+
+# Birth of John the Baptist
+7af23f04 | Nacimiento de Juan el Bautista
+
+# Revelation to Joseph
+40aaed8c | Revelación a José
+
+# Genealogy Sunday
+604715a0 | Domingo de la Genealogía
+
+# The Glorious Birth of Our Lord
+09cc4c4d | El glorioso Nacimiento de Nuestro Señor
+
+# Felicitations to the Virgin Mary
+a9d865cb | Felicitaciones a la Virgen María
+
+# St. Stephen, the First Martyr, the First Deacon, M
+5bf7f5cc | San Esteban, protomártir y primer diácono, M
+
+# The Adoration of the Magi
+fcb3d6a1 | La Adoración de los Magos
+
+# The Flight into Egypt
+7289a45f | La huida a Egipto
+
+# The Return from Egypt to Nazareth
+6e529158 | El regreso de Egipto a Nazaret
+
+# The Finding of Our Lord in the Temple
+b9377bfd | El hallazgo de Nuestro Señor en el Templo
+
+# Healing of the Paralytic
+878baf8d | Curación del paralítico
+
+# Great Saturday of the Light Saturday of the Awaited Light
+b6a6cc28 | Gran Sábado de la Luz Sábado de la Luz esperada
+
+# 5th Sunday of the Resurrection
+8991a4ae | 5.º domingo de la Resurrección
+
+# 6th Sunday of the Resurrection Our Lady of Lebanon
+3b5651ba | 6.º domingo de la Resurrección Nuestra Señora del Líbano
+
+# 5th Sunday of Pentecost
+169bbd97 | 5.º domingo de Pentecostés
+
+# Celebration of Sts. Peter and Paul, Ap
+bc4ad2d4 | Celebración de los santos Pedro y Pablo, Ap
+
+# 9th Sunday of Pentecost
+71adb846 | 9.º domingo de Pentecostés
+
+# Celebration of St. Sharbel, C
+39d2a5cc | Celebración de san Chárbel, C
+
+# 11th Sunday of Pentecost
+90824aab | 11.º domingo de Pentecostés
+
+# 16th Sunday of Pentecost
+155b71e7 | 16.º domingo de Pentecostés
+
+# Celebration of the Exaltation of the Holy Cross
+87db9d1e | Celebración de la Exaltación de la Santa Cruz
+
+# 3rd Sunday after Holy Cross
+3339f3ed | 3.º domingo después de la Santa Cruz
+
+# 4th Sunday after Holy Cross Holy Rosary Sunday
+e3948923 | 4.º domingo después de la Santa Cruz Domingo del Santo Rosario
+
+# 3rd Sunday of the Resurrection Our Lady of Lebanon
+2375dccf | 3.er domingo de la Resurrección Nuestra Señora del Líbano
+
+# The Immaculate Heart of Mary
+fda7c3ed | El Inmaculado Corazón de María
+
+# The Consecration of the Church
+58aca99f | La Consagración de la Iglesia
+
+# The Announcement to Zechariah
+11abe66c | El Anuncio a Zacarías
+
+# The Announcement to Mary, Mother of God
+0f3ea806 | El Anuncio a María, Madre de Dios
+
+# The Visitation of the Virgin to Elizabeth
+9a0b306c | La Visitación de la Virgen a Isabel
+
+# The Birth of John the Baptist
+3fa176d9 | El Nacimiento de Juan el Bautista
+
+# The Immaculate Conception (The Conception of Mary, Mother of God, in the womb of St. Anne)
+1923d1c9 | La Inmaculada Concepción (la concepción de María, Madre de Dios, en el seno de santa Ana)
+
+# The Revelation to Joseph
+5e7d1176 | La Revelación a José
+
+# The Genealogy of Jesus
+92165e65 | La Genealogía de Jesús
+
+# 1st Sunday after the Glorious Birth of Our Lord (The Word Incarnate)
+e7369b45 | 1.er domingo después del glorioso Nacimiento de Nuestro Señor (el Verbo encarnado)
+
+# St. Stephen, the First Martyr and First Deacon
+a0147628 | San Esteban, protomártir y primer diácono
+
+# Sunday after the Glorious Birth of Our Lord The Adoration of the Magi
+29967e40 | Domingo después del glorioso Nacimiento de Nuestro Señor La Adoración de los Magos
+
+# The Word Became Flesh
+49beff6e | El Verbo se hizo carne
+
+# St. John Maron, First Maronite Patriarch, C
+be137355 | San Juan Marón, primer patriarca maronita, C
+
+# Daylight Savings Time Begins The Forty Martyrs, M
+00d4e6ee | Comienza el horario de verano Los Cuarenta Mártires, M
+
+# Daylight Savings Time Ends Commemoration of the Faithful Departed
+80f07d6d | Termina el horario de verano Conmemoración de los Fieles Difuntos
+
+# Praises of the Mother of God
+d1eaa8bf | Alabanzas a la Madre de Dios
+
+# The Flight into Egypt and the Massacre of the Children of Bethlehem
+02781585 | La huida a Egipto y la matanza de los niños de Belén
+
+# The Return from Egypt
+96707689 | El regreso de Egipto
+
+# The Return to Nazareth
+2ae0fd19 | El regreso a Nazaret
+
+# The Circumcision of the Lord Jesus
+96d7bf2f | La Circuncisión del Señor Jesús
+
+# 2nd Sunday after the Glorious Birth of Our Lord (The Finding of the Lord in the Temple)
+d323b5d3 | 2.º domingo después del glorioso Nacimiento de Nuestro Señor (el hallazgo del Señor en el Templo)
+
+# Vigil of the Glorious Epiphany of the Lord
+c740978f | Vigilia de la gloriosa Epifanía del Señor
+
+# The Glorious Epiphany of the Lord
+85c93a21 | La gloriosa Epifanía del Señor
+
+# The Praises of St. John the Baptist, M
+c782b227 | Las Alabanzas de san Juan Bautista, M
+
+# Commemoration of the Priests
+3a23326b | Conmemoración de los Sacerdotes
+
+# Commemoration of the Righteous and Just
+be5168c1 | Conmemoración de los Justos y Rectos
+
+# The Presentation of Christ in the Temple
+b7210a96 | La Presentación de Cristo en el Templo
+
+# Sunday of the Entrance into Lent (The Miracle at Cana in Galilee)
+58dabf11 | Domingo de la Entrada en Cuaresma (el milagro de Caná de Galilea)
+
+# St. Maron, Father of the Maronite Church
+4c2a5ad2 | San Marón, padre de la Iglesia maronita
+
+# The Healing of the Leper
+e0850a79 | La curación del leproso
+
+# The Healing of the Hemorrhaging Woman
+283a048b | La curación de la mujer con flujo de sangre
+
+# The Parable of the Prodigal Son
+c6bf4cb4 | La parábola del hijo pródigo
+
+# St. John Maron, First Maronite Patriarch
+aa75c709 | San Juan Marón, primer patriarca maronita
+
+# The Healing of the Paralytic
+8ec0ae00 | La curación del paralítico
+
+# The Forty Martyrs of Sebaste
+8f706bad | Los Cuarenta Mártires de Sebaste
+
+# The Healing of the Blind Man
+d01672ce | La curación del ciego
+
+# St. Joseph, Husband of the Virgin Mary
+d2fb1614 | San José, esposo de la Virgen María
+
+# Hosanna Sunday
+538a2d52 | Domingo de Hosanna
+
+# 25 Great Friday of the Crucifixion Signing of the Chalice
+e37502bd | 25 Gran Viernes de la Crucifixión Signación del Cáliz
+
+# 26 Great Saturday of the Light Saturday of the Awaited Light
+46b22b3d | 26 Gran Sábado de la Luz Sábado de la Luz esperada
+
+# Sunday of the Glorious Resurrection
+7c10be04 | Domingo de la gloriosa Resurrección
+
+# New Sunday (Divine Mercy Sunday)
+459e1600 | Domingo Nuevo (Domingo de la Divina Misericordia)
+
+# Our Lady of Lebanon (6th Sunday of the Resurrection)
+2460a658 | Nuestra Señora del Líbano (6.º domingo de la Resurrección)
+
+# The Birth of St. John the Baptist, M
+8625f3c5 | El Nacimiento de san Juan Bautista, M
+
+# Celebration of the Apostles Peter and Paul
+b8325f62 | Celebración de los apóstoles Pedro y Pablo
+
+# The Apostles Peter and Paul
+046f0840 | Los apóstoles Pedro y Pablo
+
+# Celebration of St. Sharbel
+ce69cbee | Celebración de san Chárbel
+
+# St. Sharbel
+68ddca79 | San Chárbel
+
+# The Assumption (Dormition) of the Virgin (Our Lady of the Vineyard)
+83728a71 | La Asunción (Dormición) de la Virgen (Nuestra Señora de las Viñas)
+
+# 17th Sunday of Pentecost
+b225b7df | 17.º domingo de Pentecostés
+
+# The Birth of Mary, Mother of God
+80e9819c | El Nacimiento de María, Madre de Dios
+
+# 3rd Sunday after Holy Cross (Holy Rosary Sunday)
+dc00ebdb | 3.er domingo después de la Santa Cruz (Domingo del Santo Rosario)
+
+# 7th Sunday after Holy Cross (Sunday of Christ the King)
+7f12d5a1 | 7.º domingo después de la Santa Cruz (Domingo de Cristo Rey)
+
+# Commemoration of the Righteous and Just (All Saints Day)
+45ac0536 | Conmemoración de los Justos y Rectos (Todos los Santos)
+
+# Commemoration of the Faithful Departed (All Souls Day)
+b97885b2 | Conmemoración de los Fieles Difuntos (Fieles Difuntos)
+
+# 4th Sunday after Epiphany
+c6c2725d | 4.º domingo después de la Epifanía
+
+# 5th Sunday after Epiphany
+0a1de62e | 5.º domingo después de la Epifanía
+
+# Ordinary Time
+6e66c047 | Tiempo Ordinario
+
+# Louis
+7a4d4e2f | Luis
+
+# Monica
+c67a6b41 | Mónica
+
+# Augustine
+bb9de516 | Agustín
+
+# Passion of Saint John the Baptist
+03b0b12c | Martirio de san Juan Bautista
+
+# Gregory the Great
+34f1b283 | Gregorio Magno
+
+# Birth of Mary
+c735271d | Natividad de María
+
+# Peter Claver
+3b53ddae | Pedro Claver
+
+# Most Holy Name of Mary
+094dd48c | Santísimo Nombre de María
+
+# John Chrysostom
+517307e3 | Juan Crisóstomo
+
+# Our Lady of Sorrows
+f93ee499 | Nuestra Señora de los Dolores
+
+# Cornelius and Cyprian
+99bf77b7 | Cornelio y Cipriano
+
+# Robert Bellarmine
+60a6e7e8 | Roberto Belarmino
+
+# Januarius
+6f399d0f | Jenaro
+
+# Andrew Kim Tae-gon and Companions
+beadfe50 | Andrés Kim Tae-gon y compañeros
+
+# Matthew
+cf7d73bb | Mateo
+
+# Saint Pius of Pietrelcina, Priest
+0f8add00 | San Pío de Pietrelcina, presbítero
+
+# Cosmas and Damian
+affdad39 | Cosme y Damián
+
+# Vincent de Paul
+c8e0235b | Vicente de Paúl
+
+# Wenceslaus
+a31294eb | Wenceslao
+
+# Michael, Gabriel, and Raphael
+72f57c0c | Miguel, Gabriel y Rafael
+
+# Jerome
+72bd29b0 | Jerónimo
+
+# Therese of the Child Jesus
+506120c9 | Teresa del Niño Jesús
+
+# Guardian Angels
+b30c69d9 | Ángeles Custodios
+
+# St. Thérèse of the Child Jesus (Thérèse of Lisieux)
+48002bb1 | Santa Teresa del Niño Jesús (Teresa de Lisieux)
+
+# Francis of Assisi
+e703c4d9 | Francisco de Asís
+
+# Faustina Kowalska
+d4f890e9 | Faustina Kowalska
+
+# Bruno
+8ed1a4fb | Bruno
+
+# Our Lady of the Rosary
+76f03ca7 | Nuestra Señora del Rosario
+
+# Denis and Companions
+b0da76a5 | Dionisio y compañeros
+
+# John XXIII
+3ada1db3 | Juan XXIII
+
+# Callistus I
+60dff6c3 | Calixto I
+
+# Teresa of Avila
+0c0bc924 | Teresa de Ávila
+
+# Hedwig
+0b0a45ff | Eduviges
+
+# Ignatius of Antioch
+df384d16 | Ignacio de Antioquía
+
+# Luke
+0e5372f1 | Lucas
+
+# John de Brebeuf and Isaac Jogues
+5ab17727 | Juan de Brébeuf e Isaac Jogues
+
+# Paul of the Cross
+7a11e4bc | Pablo de la Cruz
+
+# John Paul II
+0168720d | Juan Pablo II
+
+# John of Capistrano
+eb3e8e98 | Juan de Capistrano
+
+# Anthony Mary Claret
+f565bde9 | Antonio María Claret
+
+# Simon and Jude
+cf41c4a7 | Simón y Judas
+
+# All Souls
+fa858ec9 | Fieles Difuntos
+
+# Martin de Porres
+c87a4556 | Martín de Porres
+
+# Charles Borromeo
+15116c40 | Carlos Borromeo
+
+# Dedication of the Lateran Basilica
+5aa1f826 | Dedicación de la Basílica de Letrán
+
+# Leo the Great
+03a4e4c3 | León Magno
+
+# Martin of Tours
+24e43af1 | Martín de Tours
+
+# Josaphat
+2bc58527 | Josafat
+
+# Frances Xavier Cabrini
+9fa06e07 | Francisca Javier Cabrini
+
+# Albert the Great
+bd97c15a | Alberto Magno
+
+# Margaret of Scotland
+9571f0a6 | Margarita de Escocia
+
+# Elizabeth of Hungary
+86a11c37 | Isabel de Hungría
+
+# Dedication of Basilicas of Peter and Paul
+7a4b61af | Dedicación de las basílicas de Pedro y Pablo
+
+# Presentation of Mary
+7e3e350e | Presentación de María
+
+# Cecilia
+2abce4b5 | Cecilia
+
+# Clement I
+82c7738e | Clemente I
+
+# Andrew Dung-Lac and Companions
+ce3771a1 | Andrés Dung-Lac y compañeros
+
+# Catherine of Alexandria
+24fe4bec | Catalina de Alejandría
+
+# Advent
+406ca0a6 | Adviento
+
+# Andrew
+34d2c8a7 | Andrés
+
+# Francis Xavier
+c6d1922e | Francisco Javier
+
+# John Damascene
+fc85d9c7 | Juan Damasceno
+
+# Nicholas
+1659814f | Nicolás
+
+# Ambrose
+1c5df3b8 | Ambrosio
+
+# Immaculate Conception
+5b5bf1bb | Inmaculada Concepción
+
+# Juan Diego
+5a4b8cda | Juan Diego
+
+# Damasus I
+daadb12c | Dámaso I
+
+# Our Lady of Guadalupe
+f5e4e05c | Nuestra Señora de Guadalupe
+
+# Lucy
+c5c8f32b | Lucía
+
+# John of the Cross
+32026d47 | Juan de la Cruz
+
+# Peter Canisius
+f9ccbbe9 | Pedro Canisio
+
+# John of Kanty
+bfae3061 | Juan de Kęty
+
+# Christmas
+051e5668 | Navidad
+
+# Nativity of the Lord
+c3aede0e | Natividad del Señor
+
+# Stephen
+010f6a31 | Esteban
+
+# John
+5753a498 | Juan
+
+# Holy Innocents
+11eb700d | Santos Inocentes
+
+# Thomas Becket
+a2013b44 | Tomás Becket
+
+# Sylvester I
+001c1b58 | Silvestre I
+
+# Mary, Mother of God
+631a6722 | Santa María, Madre de Dios
+
+# Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors
+327970c6 | Santos Basilio Magno y Gregorio Nacianceno, obispos y doctores
+
+# The Most Holy Name of Jesus
+a1a19750 | El Santísimo Nombre de Jesús
+
+# Epiphany
+29044497 | Epifanía
+
+# Monday after Epiphany
+955f5992 | Lunes después de la Epifanía
+
+# Tuesday after Epiphany
+79597a2c | Martes después de la Epifanía
+
+# Saint Raymond of Penyafort, Priest
+e61ef2f6 | San Raimundo de Peñafort, presbítero
+
+# Thursday after Epiphany
+8e760aa1 | Jueves después de la Epifanía
+
+# Friday after Epiphany
+ef839c5e | Viernes después de la Epifanía
+
+# Saturday after Epiphany
+93162d39 | Sábado después de la Epifanía
+
+# Baptism of the Lord
+3eb580d3 | Bautismo del Señor
+
+# Monday of the 1st week of Ordinary Time
+e945751f | Lunes de la 1.ª semana del Tiempo Ordinario
+
+# Saint Hilary of Poitiers, Bishop and Doctor
+0a91766b | San Hilario de Poitiers, obispo y doctor
+
+# Wednesday of the 1st week of Ordinary Time
+879f2579 | Miércoles de la 1.ª semana del Tiempo Ordinario
+
+# Thursday of the 1st week of Ordinary Time
+6ffee8ee | Jueves de la 1.ª semana del Tiempo Ordinario
+
+# Friday of the 1st week of Ordinary Time
+2c439be4 | Viernes de la 1.ª semana del Tiempo Ordinario
+
+# Saint Anthony of Egypt, Abbot
+6f372a20 | San Antonio de Egipto, abad
+
+# 2nd Sunday of Ordinary Time
+de63f047 | 2.º domingo del Tiempo Ordinario
+
+# Monday of the 2nd week of Ordinary Time
+c38e851b | Lunes de la 2.ª semana del Tiempo Ordinario
+
+# Saints Fabian, Pope, and Sebastian, Martyrs
+67e5672a | Santos Fabián, papa, y Sebastián, mártires
+
+# Saint Agnes, Virgin and Martyr
+ac860cc4 | Santa Inés, virgen y mártir
+
+# Saint Vincent, Deacon and Martyr
+b0000c2a | San Vicente, diácono y mártir
+
+# Friday of the 2nd week of Ordinary Time
+4c7efa97 | Viernes de la 2.ª semana del Tiempo Ordinario
+
+# Saint Francis de Sales, Bishop and Doctor
+d725cbf3 | San Francisco de Sales, obispo y doctor
+
+# 3rd Sunday of Ordinary Time
+e689a128 | 3.º domingo del Tiempo Ordinario
+
+# Saints Timothy and Titus, Bishops
+6dbc3162 | Santos Timoteo y Tito, obispos
+
+# Saint Angela Merici, Virgin
+0dd9280a | Santa Ángela Merici, virgen
+
+# Saint Thomas Aquinas, Priest and Doctor
+249e72e8 | Santo Tomás de Aquino, presbítero y doctor
+
+# Thursday of the 3rd week of Ordinary Time
+6e8db8ed | Jueves de la 3.ª semana del Tiempo Ordinario
+
+# Friday of the 3rd week of Ordinary Time
+40e65b30 | Viernes de la 3.ª semana del Tiempo Ordinario
+
+# Saint John Bosco, Priest
+922bcb5f | San Juan Bosco, presbítero
+
+# 4th Sunday of Ordinary Time
+46c53ce3 | 4.º domingo del Tiempo Ordinario
+
+# Presentation of the Lord
+72551a28 | Presentación del Señor
+
+# Saint Blase, Bishop Martyr and Saint Ansgar, Bishop
+56161a01 | San Blas, obispo y mártir, y san Óscar, obispo
+
+# Wednesday of the 4th week of Ordinary Time
+f8c4f223 | Miércoles de la 4.ª semana del Tiempo Ordinario
+
+# Saint Agatha, Virgin and Martyr
+52b8c933 | Santa Águeda, virgen y mártir
+
+# Saint Paul Miki and Companions, Martyrs
+03cb00ab | San Pablo Miki y compañeros, mártires
+
+# Saturday of the 4th week of Ordinary Time
+b09b08b0 | Sábado de la 4.ª semana del Tiempo Ordinario
+
+# 5th Sunday of Ordinary Time
+c5aa6740 | 5.º domingo del Tiempo Ordinario
+
+# Monday of the 5th week of Ordinary Time
+c0d1f627 | Lunes de la 5.ª semana del Tiempo Ordinario
+
+# Saint Scholastica, Virgin
+568dbcc0 | Santa Escolástica, virgen
+
+# Our Lady of Lourdes
+f6d7ccb1 | Nuestra Señora de Lourdes
+
+# Thursday of the 5th week of Ordinary Time
+981a7125 | Jueves de la 5.ª semana del Tiempo Ordinario
+
+# Friday of the 5th week of Ordinary Time
+86ca1875 | Viernes de la 5.ª semana del Tiempo Ordinario
+
+# Saints Cyril, Monk and Methodius, Bishop
+6c02ea18 | Santos Cirilo, monje, y Metodio, obispo
+
+# 6th Sunday of Ordinary Time
+b392502b | 6.º domingo del Tiempo Ordinario
+
+# Monday of the 6th week of Ordinary Time
+a9647e14 | Lunes de la 6.ª semana del Tiempo Ordinario
+
+# Seven Holy Founders of the Servite Order
+3044ac64 | Los siete santos fundadores de la Orden de los Siervos de María
+
+# Lent
+c509c1aa | Cuaresma
+
+# Ash Wednesday
+33fb22ac | Miércoles de Ceniza
+
+# Thursday after Ash Wednesday
+40aa5a23 | Jueves después de Ceniza
+
+# Friday after Ash Wednesday
+1926288f | Viernes después de Ceniza
+
+# Saint Peter Damian, Bishop and Doctor of the Church
+c6c870ef | San Pedro Damián, obispo y doctor de la Iglesia
+
+# 1st Sunday of Lent
+62b8d521 | 1.er domingo de Cuaresma
+
+# Saint Polycarp, Bishop and Martyr
+56a71964 | San Policarpo, obispo y mártir
+
+# Tuesday of the 1st week of Lent
+14688fcf | Martes de la 1.ª semana de Cuaresma
+
+# Wednesday of the 1st week of Lent
+24b086fd | Miércoles de la 1.ª semana de Cuaresma
+
+# Thursday of the 1st week of Lent
+7df52c3f | Jueves de la 1.ª semana de Cuaresma
+
+# Friday of the 1st week of Lent
+9e12388a | Viernes de la 1.ª semana de Cuaresma
+
+# Saturday of the 1st week of Lent
+4e030789 | Sábado de la 1.ª semana de Cuaresma
+
+# 2nd Sunday of Lent
+78c5d0b1 | 2.º domingo de Cuaresma
+
+# Monday of the 2nd week of Lent
+5ee71734 | Lunes de la 2.ª semana de Cuaresma
+
+# Tuesday of the 2nd week of Lent
+ce49b4fd | Martes de la 2.ª semana de Cuaresma
+
+# Saint Casimir
+5b78772b | San Casimiro
+
+# Thursday of the 2nd week of Lent
+4389a66a | Jueves de la 2.ª semana de Cuaresma
+
+# Friday of the 2nd week of Lent
+3db17637 | Viernes de la 2.ª semana de Cuaresma
+
+# Saints Perpetua and Felicity, Martyrs
+a3bc0856 | Santas Perpetua y Felicidad, mártires
+
+# 3rd Sunday of Lent
+00f685d2 | 3.º domingo de Cuaresma
+
+# Saint Frances of Rome, Religious
+7d984038 | Santa Francisca Romana, religiosa
+
+# Tuesday of the 3rd week of Lent
+19029a9d | Martes de la 3.ª semana de Cuaresma
+
+# Wednesday of the 3rd week of Lent
+cf4c1fb5 | Miércoles de la 3.ª semana de Cuaresma
+
+# Thursday of the 3rd week of Lent
+b99260f5 | Jueves de la 3.ª semana de Cuaresma
+
+# Friday of the 3rd week of Lent
+25a708c8 | Viernes de la 3.ª semana de Cuaresma
+
+# Saturday of the 3rd week of Lent
+da6b5a4b | Sábado de la 3.ª semana de Cuaresma
+
+# 4th Sunday of Lent
+4212510b | 4.º domingo de Cuaresma
+
+# Monday of the 4th week of Lent
+5998c2b3 | Lunes de la 4.ª semana de Cuaresma
+
+# Saint Patrick, Bishop
+34d54d94 | San Patricio, obispo
+
+# Saint Cyril of Jerusalem, Bishop and Doctor
+12047400 | San Cirilo de Jerusalén, obispo y doctor
+
+# Joseph, Husband of Mary
+812a6346 | José, esposo de María
+
+# Friday of the 4th week of Lent
+3fbcffdc | Viernes de la 4.ª semana de Cuaresma
+
+# Saturday of the 4th week of Lent
+cfd66664 | Sábado de la 4.ª semana de Cuaresma
+
+# 5th Sunday of Lent
+e615369d | 5.º domingo de Cuaresma
+
+# Saint Turibius of Mogrovejo, Bishop
+3781d339 | Santo Toribio de Mogrovejo, obispo
+
+# Tuesday of the 5th week of Lent
+f2448cc0 | Martes de la 5.ª semana de Cuaresma
+
+# Annunciation
+25272b2a | Anunciación
+
+# Thursday of the 5th week of Lent
+125f3373 | Jueves de la 5.ª semana de Cuaresma
+
+# Friday of the 5th week of Lent
+e077ce39 | Viernes de la 5.ª semana de Cuaresma
+
+# Saturday of the 5th week of Lent
+a546fa2a | Sábado de la 5.ª semana de Cuaresma
+
+# Holy Week
+9236477b | Semana Santa
+
+# Palm Sunday
+0fbaa1f5 | Domingo de Ramos
+
+# Monday of Holy Week
+fff92c64 | Lunes Santo
+
+# Tuesday of Holy Week
+19f95f83 | Martes Santo
+
+# Wednesday of Holy Week
+2dc7affd | Miércoles Santo
+
+# Holy Thursday
+5718a7cc | Jueves Santo
+
+# Good Friday
+f0e5acae | Viernes Santo
+
+# Holy Saturday/Easter Vigil
+108ffcd2 | Sábado Santo / Vigilia Pascual
+
+# Eastertide
+a978817d | Tiempo Pascual
+
+# Easter Sunday
+5dc937f0 | Domingo de Pascua
+
+# Easter Monday
+bba3224b | Lunes de Pascua
+
+# Easter Tuesday
+6383f290 | Martes de Pascua
+
+# Easter Wednesday
+27b653f1 | Miércoles de Pascua
+
+# Easter Thursday
+0be14edb | Jueves de Pascua
+
+# Easter Friday
+b4324093 | Viernes de Pascua
+
+# Easter Saturday
+412a2dbc | Sábado de Pascua
+
+# Divine Mercy Sunday
+4741cbd2 | Domingo de la Divina Misericordia
+
+# Saint Martin I, Pope and Martyr
+4a4cbc84 | San Martín I, papa y mártir
+
+# Tuesday of the 2nd week of Easter
+013c6a5c | Martes de la 2.ª semana de Pascua
+
+# Wednesday of the 2nd week of Easter
+f89e79af | Miércoles de la 2.ª semana de Pascua
+
+# Thursday of the 2nd week of Easter
+9e556a3f | Jueves de la 2.ª semana de Pascua
+
+# Friday of the 2nd week of Easter
+9a092540 | Viernes de la 2.ª semana de Pascua
+
+# Saturday of the 2nd week of Easter
+c9e776bb | Sábado de la 2.ª semana de Pascua
+
+# 3rd Sunday of Easter
+0072111e | 3.º domingo de Pascua
+
+# Monday of the 3rd week of Easter
+7402ac02 | Lunes de la 3.ª semana de Pascua
+
+# Saint Anselm of Canterbury, Bishop and Doctor of the Church
+4abaefdb | San Anselmo de Canterbury, obispo y doctor de la Iglesia
+
+# Wednesday of the 3rd week of Easter
+8530890d | Miércoles de la 3.ª semana de Pascua
+
+# Saint George, Martyr/Saint Adalbert, Bishop and Martyr
+05fe40d6 | San Jorge, mártir / San Adalberto, obispo y mártir
+
+# Saint Fidelis of Sigmaringen, Priest and Martyr
+66454869 | San Fidel de Sigmaringa, presbítero y mártir
+
+# Saint Mark the Evangelist
+6a350da5 | San Marcos evangelista
+
+# 4th Sunday of Easter
+f084fa8d | 4.º domingo de Pascua
+
+# Monday of the 4th week of Easter
+cf98cc1a | Lunes de la 4.ª semana de Pascua
+
+# Saint Peter Chanel, Priest and Martyr/Saint Louis Grignon de Montfort, Priest
+347b6ed5 | San Pedro Chanel, presbítero y mártir / San Luis María Grignion de Montfort, presbítero
+
+# Saint Catherine of Siena, Virgin and Doctor of The Church, Patron of Europe
+ea9571d4 | Santa Catalina de Siena, virgen y doctora de la Iglesia, patrona de Europa
+
+# Saint Pius V, Pope
+a4541d32 | San Pío V, papa
+
+# Saint Joseph the Worker
+b24b4957 | San José obrero
+
+# Saint Athanasius, Bishop and Doctor
+6a4e3258 | San Atanasio, obispo y doctor
+
+# 5th Sunday of Easter
+38ce3da7 | 5.º domingo de Pascua
+
+# Monday of the 5th week of Easter
+0f10b20b | Lunes de la 5.ª semana de Pascua
+
+# Tuesday of the 5th week of Easter
+3d81ef9a | Martes de la 5.ª semana de Pascua
+
+# Wednesday of the 5th week of Easter
+b1f75c7d | Miércoles de la 5.ª semana de Pascua
+
+# Thursday of the 5th week of Easter
+30bc6687 | Jueves de la 5.ª semana de Pascua
+
+# Friday of the 5th week of Easter
+63ceb05d | Viernes de la 5.ª semana de Pascua
+
+# Saturday of the 5th week of Easter
+1cf06805 | Sábado de la 5.ª semana de Pascua
+
+# 6th Sunday of Easter
+2536d6e3 | 6.º domingo de Pascua
+
+# Monday of the 6th week of Easter
+62d60714 | Lunes de la 6.ª semana de Pascua
+
+# Saints Nereus and Achilleus, Martyrs/Saint Pancras, Martyr
+442bb175 | Santos Nereo y Aquiles, mártires / San Pancracio, mártir
+
+# Our Lady of Fatima
+f4a58ac0 | Nuestra Señora de Fátima
+
+# Ascension of the Lord
+2ebfce05 | Ascensión del Señor
+
+# Friday of the 6th week of Easter
+bc79c50b | Viernes de la 6.ª semana de Pascua
+
+# Saturday of the 6th week of Easter
+903f1be0 | Sábado de la 6.ª semana de Pascua
+
+# 7th Sunday of Easter
+10976bc0 | 7.º domingo de Pascua
+
+# Saint John I, Pope and Martyr
+6b37ff8a | San Juan I, papa y mártir
+
+# Tuesday of the 7th week of Easter
+b55f38e6 | Martes de la 7.ª semana de Pascua
+
+# Saint Bernardine of Siena, Priest
+11e9dc19 | San Bernardino de Siena, presbítero
+
+# Saint Christopher Magallanes and Companions, Martyrs
+4bfc278a | San Cristóbal Magallanes y compañeros, mártires
+
+# Saint Rita of Cascia
+f70b1880 | Santa Rita de Casia
+
+# Saturday of the 7th week of Easter
+e982497b | Sábado de la 7.ª semana de Pascua
+
+# Mary, Mother of The Church
+7e0e9b93 | María, Madre de la Iglesia
+
+# Saint Philip Neri, Priest
+c2ce2484 | San Felipe Neri, presbítero
+
+# Saint Augustine of Canterbury, Bishop
+f6b87ca6 | San Agustín de Canterbury, obispo
+
+# Thursday of the 8th week of Ordinary Time
+38351d58 | Jueves de la 8.ª semana del Tiempo Ordinario
+
+# Friday of the 8th week of Ordinary Time
+85f77fc7 | Viernes de la 8.ª semana del Tiempo Ordinario
+
+# Saturday of the 8th week of Ordinary Time
+3161a353 | Sábado de la 8.ª semana del Tiempo Ordinario
+
+# Trinity Sunday
+de50239c | Domingo de la Santísima Trinidad
+
+# Saint Justin Martyr
+410102fe | San Justino, mártir
+
+# Saints Marcellinus and Peter, Martyrs
+222573da | Santos Marcelino y Pedro, mártires
+
+# Saints Charles Lwanga and Companions, Martyrs
+ac960098 | San Carlos Lwanga y compañeros, mártires
+
+# Thursday of the 9th week of Ordinary Time
+40513c9e | Jueves de la 9.ª semana del Tiempo Ordinario
+
+# Saint Boniface, Bishop and Martyr
+ed6ba899 | San Bonifacio, obispo y mártir
+
+# Saint Norbert, Bishop
+9792ca27 | San Norberto, obispo
+
+# Corpus Christi
+d02d0501 | Corpus Christi
+
+# Monday of the 10th week of Ordinary Time
+91d9a975 | Lunes de la 10.ª semana del Tiempo Ordinario
+
+# Saint Ephrem, Deacon and Doctor
+6e2ce72e | San Efrén, diácono y doctor
+
+# Wednesday of the 10th week of Ordinary Time
+45eccb36 | Miércoles de la 10.ª semana del Tiempo Ordinario
+
+# Saint Barnabas the Apostle
+dd6ee975 | San Bernabé apóstol
+
+# Sacred Heart of Jesus
+173bf61a | Sagrado Corazón de Jesús
+
+# Immaculate Heart of Mary
+bd0c6c07 | Inmaculado Corazón de María
+
+# 11th Sunday of Ordinary Time
+e3af73e3 | 11.º domingo del Tiempo Ordinario
+
+# Monday of the 11th week of Ordinary Time
+e285f675 | Lunes de la 11.ª semana del Tiempo Ordinario
+
+# Tuesday of the 11th week of Ordinary Time
+4354499f | Martes de la 11.ª semana del Tiempo Ordinario
+
+# Wednesday of the 11th week of Ordinary Time
+161371c3 | Miércoles de la 11.ª semana del Tiempo Ordinario
+
+# Thursday of the 11th week of Ordinary Time
+6264c23b | Jueves de la 11.ª semana del Tiempo Ordinario
+
+# Saint Romuald, Abbot
+43db87f6 | San Romualdo, abad
+
+# Saturday of the 11th week of Ordinary Time
+d7ac54fe | Sábado de la 11.ª semana del Tiempo Ordinario
+
+# 12th Sunday of Ordinary Time
+7391fd96 | 12.º domingo del Tiempo Ordinario
+
+# Saint Paulinus of Nola, Bishop/Saints John Fisher, Bishop and Thomas More, Martyrs
+d6a29f58 | San Paulino de Nola, obispo / Santos Juan Fisher, obispo, y Tomás Moro, mártires
+
+# Tuesday of the 12th week of Ordinary Time
+bb1f1969 | Martes de la 12.ª semana del Tiempo Ordinario
+
+# Nativity of Saint John the Baptist
+c307cbb0 | Natividad de san Juan Bautista
+
+# Thursday of the 12th week of Ordinary Time
+619624dd | Jueves de la 12.ª semana del Tiempo Ordinario
+
+# Friday of the 12th week of Ordinary Time
+0d5ef97b | Viernes de la 12.ª semana del Tiempo Ordinario
+
+# Saint Cyril of Alexandria, Bishop and Doctor
+bb741257 | San Cirilo de Alejandría, obispo y doctor
+
+# 13th Sunday of Ordinary Time
+8c1c44e8 | 13.º domingo del Tiempo Ordinario
+
+# Saints Peter and Paul, Apostles
+7168dc48 | Santos Pedro y Pablo, apóstoles
+
+# First Martyrs of the Church of Rome
+c07f5980 | Santos protomártires de la Iglesia de Roma
+
+# Wednesday of the 13th week of Ordinary Time
+ee2e3166 | Miércoles de la 13.ª semana del Tiempo Ordinario
+
+# Thursday of the 13th week of Ordinary Time
+95ab3015 | Jueves de la 13.ª semana del Tiempo Ordinario
+
+# Saint Thomas the Apostle
+5cebc620 | Santo Tomás apóstol
+
+# Saint Elizabeth of Portugal
+a35b71b7 | Santa Isabel de Portugal
+
+# 14th Sunday of Ordinary Time
+25f4c178 | 14.º domingo del Tiempo Ordinario
+
+# Saint Maria Goretti, Virgin and Martyr
+451d04fc | Santa María Goretti, virgen y mártir
+
+# Tuesday of the 14th week of Ordinary Time
+f996fb07 | Martes de la 14.ª semana del Tiempo Ordinario
+
+# Wednesday of the 14th week of Ordinary Time
+02fc3b00 | Miércoles de la 14.ª semana del Tiempo Ordinario
+
+# Saints Augustine Zhao Rong, Priest, and Companions, Martyrs
+eeb563b4 | San Agustín Zhao Rong, presbítero, y compañeros, mártires
+
+# Friday of the 14th week of Ordinary Time
+e22db85c | Viernes de la 14.ª semana del Tiempo Ordinario
+
+# Saint Benedict of Nursia, Abbot, Patron of Europe
+490f5039 | San Benito de Nursia, abad, patrono de Europa
+
+# 15th Sunday of Ordinary Time
+4290b13d | 15.º domingo del Tiempo Ordinario
+
+# Saint Henry, Bishop and Martyr
+f5d685d8 | San Enrique, obispo y mártir
+
+# Saint Camillus de Lellis, Priest
+7079818e | San Camilo de Lelis, presbítero
+
+# Saint Bonaventure, Bishop and Doctor
+f07f205e | San Buenaventura, obispo y doctor
+
+# Our Lady of Mount Carmel
+8b4c1509 | Nuestra Señora del Carmen
+
+# Friday of the 15th week of Ordinary Time
+ebb829dd | Viernes de la 15.ª semana del Tiempo Ordinario
+
+# Saturday of the 15th week of Ordinary Time
+48007692 | Sábado de la 15.ª semana del Tiempo Ordinario
+
+# 16th Sunday of Ordinary Time
+cdb8407f | 16.º domingo del Tiempo Ordinario
+
+# Saint Apollinaris
+7ac24bb2 | San Apolinar
+
+# Saint Lawrence of Brindisi, Priest and Doctor
+50ac1bc2 | San Lorenzo de Brindis, presbítero y doctor
+
+# Saint Mary Magdalene
+57d3ac03 | Santa María Magdalena
+
+# Saint Bridget of Sweden, Religious, Patron of Europe
+cdc6f33b | Santa Brígida de Suecia, religiosa, patrona de Europa
+
+# Saint Charbel Makhlouf, Priest and Hermit
+92f466ec | San Chárbel Makhlouf, presbítero y ermitaño
+
+# Saint James, Apostle
+c370294a | Santiago, apóstol
+
+# 17th Sunday of Ordinary Time
+c0cabf79 | 17.º domingo del Tiempo Ordinario
+
+# Monday of the 17th week of Ordinary Time
+25aada25 | Lunes de la 17.ª semana del Tiempo Ordinario
+
+# Tuesday of the 17th week of Ordinary Time
+c3388917 | Martes de la 17.ª semana del Tiempo Ordinario
+
+# Saint Martha
+f015d514 | Santa Marta
+
+# Saint Peter Chrysologus, Bishop and Doctor
+0cb20d33 | San Pedro Crisólogo, obispo y doctor
+
+# Saint Ignatius of Loyola, Priest
+a86f6004 | San Ignacio de Loyola, presbítero
+
+# Saint Alphonsus Maria de Liguori, Bishop and Doctor of the Church
+5fc7065e | San Alfonso María de Ligorio, obispo y doctor de la Iglesia
+
+# 18th Sunday of Ordinary Time
+1e7be175 | 18.º domingo del Tiempo Ordinario
+
+# Monday of the 18th week of Ordinary Time
+087f66a1 | Lunes de la 18.ª semana del Tiempo Ordinario
+
+# Saint Jean Vianney (the Cure of Ars), Priest
+11dbca7f | San Juan María Vianney (el cura de Ars), presbítero
+
+# Dedication of the Basilica of Saint Mary Major
+b49fe4fe | Dedicación de la Basílica de Santa María la Mayor
+
+# Transfiguration
+99a054ea | Transfiguración
+
+# Saint Sixtus II, Pope, and Companions, Martyrs/Saint Cajetan, Priest
+51d622c8 | San Sixto II, papa, y compañeros, mártires / San Cayetano, presbítero
+
+# Saint Dominic, Priest
+3c05993a | Santo Domingo, presbítero
+
+# 19th Sunday of Ordinary Time
+06d02f09 | 19.º domingo del Tiempo Ordinario
+
+# Saint Lawrence of Rome, Deacon and Martyr
+bcc28f6f | San Lorenzo de Roma, diácono y mártir
+
+# Saint Clare, Virgin
+7da0d164 | Santa Clara, virgen
+
+# Saint Jane Frances de Chantal, Religious
+ed39ccc8 | Santa Juana Francisca de Chantal, religiosa
+
+# Saints Pontian, Pope and Hippolytus, Priest, Martyrs
+192a64c6 | Santos Ponciano, papa, e Hipólito, presbítero, mártires
+
+# Saint Maximilian Mary Kolbe, Priest and Martyr
+3c4674cc | San Maximiliano María Kolbe, presbítero y mártir
+
+# The Assumption of the Blessed Virgin Mary
+46db580c | La Asunción de la Bienaventurada Virgen María
+
+# 20th Sunday of Ordinary Time
+73b98e07 | 20.º domingo del Tiempo Ordinario
+
+# Monday of the 20th week of Ordinary Time
+4202c683 | Lunes de la 20.ª semana del Tiempo Ordinario
+
+# Tuesday of the 20th week of Ordinary Time
+940c68bc | Martes de la 20.ª semana del Tiempo Ordinario
+
+# Saint John Eudes, Priest
+90ddd8b8 | San Juan Eudes, presbítero
+
+# Saint Bernard of Clairvaux, Abbot and Doctor of the Church
+33532029 | San Bernardo de Claraval, abad y doctor de la Iglesia
+
+# Saint Pius X, Pope
+32619fc7 | San Pío X, papa
+
+# Queenship of Blessed Virgin Mary
+929cb2d2 | Santa María Virgen, Reina
+
+# 21st Sunday of Ordinary Time
+ecf7dde2 | 21.º domingo del Tiempo Ordinario
+
+# Saint Bartholomew the Apostle
+f75b4d9e | San Bartolomé apóstol
+
+# Saint Louis/Saint Joseph of Calasanz, Priest
+79d168ee | San Luis / San José de Calasanz, presbítero
+
+# Wednesday of the 21st week of Ordinary Time
+a0a052d7 | Miércoles de la 21.ª semana del Tiempo Ordinario
+
+# Saint Monica
+8c7c777c | Santa Mónica
+
+# Saint Augustine of Hippo, Bishop and Doctor of the Church
+a7cb75c1 | San Agustín de Hipona, obispo y doctor de la Iglesia
+
+# 22nd Sunday of Ordinary Time
+662e67fa | 22.º domingo del Tiempo Ordinario
+
+# Monday of the 22nd week of Ordinary Time
+8481a8b7 | Lunes de la 22.ª semana del Tiempo Ordinario
+
+# Tuesday of the 22nd week of Ordinary Time
+518c036d | Martes de la 22.ª semana del Tiempo Ordinario
+
+# Wednesday of the 22nd week of Ordinary Time
+06e63c7d | Miércoles de la 22.ª semana del Tiempo Ordinario
+
+# Saint Gregory the Great, Pope and Doctor of the Church
+50013370 | San Gregorio Magno, papa y doctor de la Iglesia
+
+# Friday of the 22nd week of Ordinary Time
+aae44f8c | Viernes de la 22.ª semana del Tiempo Ordinario
+
+# Saturday of the 22nd week of Ordinary Time
+c5c10e58 | Sábado de la 22.ª semana del Tiempo Ordinario
+
+# 23rd Sunday of Ordinary Time
+a76dbc1b | 23.º domingo del Tiempo Ordinario
+
+# Monday of the 23rd week of Ordinary Time
+1146819c | Lunes de la 23.ª semana del Tiempo Ordinario
+
+# Birth of the Blessed Virgin Mary
+477cbb47 | Natividad de la Bienaventurada Virgen María
+
+# Saint Peter Claver, Priest
+fc0d193e | San Pedro Claver, presbítero
+
+# Thursday of the 23rd week of Ordinary Time
+3993872a | Jueves de la 23.ª semana del Tiempo Ordinario
+
+# Friday of the 23rd week of Ordinary Time
+d0ac175d | Viernes de la 23.ª semana del Tiempo Ordinario
+
+# Holy Name of the Blessed Virgin Mary
+04c36ba4 | Santísimo Nombre de la Bienaventurada Virgen María
+
+# 24th Sunday of Ordinary Time
+7e74a707 | 24.º domingo del Tiempo Ordinario
+
+# The Exaltation of the Holy Cross
+8b2302f8 | La Exaltación de la Santa Cruz
+
+# Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs
+75cc42f3 | Santos Cornelio, papa, y Cipriano, obispo, mártires
+
+# Saint Robert Bellarmine, Bishop and Doctor of the Church
+50168df0 | San Roberto Belarmino, obispo y doctor de la Iglesia
+
+# Friday of the 24th week of Ordinary Time
+20cee83d | Viernes de la 24.ª semana del Tiempo Ordinario
+
+# Saint Januarius, Bishop and Martyr
+3b80c5f4 | San Jenaro, obispo y mártir
+
+# 25th Sunday of Ordinary Time
+e0d25b4a | 25.º domingo del Tiempo Ordinario
+
+# Saint Matthew, Apostle and Evangelist
+c43f8391 | San Mateo, apóstol y evangelista
+
+# Tuesday of the 25th week of Ordinary Time
+3003edc2 | Martes de la 25.ª semana del Tiempo Ordinario
+
+# Thursday of the 25th week of Ordinary Time
+5e6fe1b6 | Jueves de la 25.ª semana del Tiempo Ordinario
+
+# Friday of the 25th week of Ordinary Time
+4662e877 | Viernes de la 25.ª semana del Tiempo Ordinario
+
+# Saints Cosmas and Damian, Martyrs
+79d3b11b | Santos Cosme y Damián, mártires
+
+# 26th Sunday of Ordinary Time
+4ecfb4f1 | 26.º domingo del Tiempo Ordinario
+
+# Saint Wenceslaus, Martyr/Saints Lawrence Ruiz and Companions, Martyrs
+f21f7ccb | San Wenceslao, mártir / Santos Lorenzo Ruiz y compañeros, mártires
+
+# Saints Michael, Gabriel and Raphael, Archangels
+71ec7e85 | Santos Miguel, Gabriel y Rafael, arcángeles
+
+# Saint Jerome, Priest and Doctor
+a2bb0172 | San Jerónimo, presbítero y doctor
+
+# Saint Therese of the Child Jesus, Virgin and Doctor
+a08a94d1 | Santa Teresa del Niño Jesús, virgen y doctora
+
+# Saturday of the 26th week of Ordinary Time
+c2929b8d | Sábado de la 26.ª semana del Tiempo Ordinario
+
+# 27th Sunday of Ordinary Time
+99739cdb | 27.º domingo del Tiempo Ordinario
+
+# Monday of the 27th week of Ordinary Time
+8994db1f | Lunes de la 27.ª semana del Tiempo Ordinario
+
+# Saint Bruno, Priest
+dedd0536 | San Bruno, presbítero
+
+# Thursday of the 27th week of Ordinary Time
+da016f3f | Jueves de la 27.ª semana del Tiempo Ordinario
+
+# Saint Denis and Companions Martyrs/Saint John Leonardi, Priest
+a93ea5fa | San Dionisio y compañeros, mártires / San Juan Leonardi, presbítero
+
+# Saturday of the 27th week of Ordinary Time
+94f8bf83 | Sábado de la 27.ª semana del Tiempo Ordinario
+
+# 28th Sunday of Ordinary Time
+c0e2346c | 28.º domingo del Tiempo Ordinario
+
+# Monday of the 28th week of Ordinary Time
+90e7f194 | Lunes de la 28.ª semana del Tiempo Ordinario
+
+# Tuesday of the 28th week of Ordinary Time
+82d64c04 | Martes de la 28.ª semana del Tiempo Ordinario
+
+# Saint Callistus I, Pope and Martyr
+a4bc40a3 | San Calixto I, papa y mártir
+
+# Saint Teresa of Jesus, Virgin and Doctor
+cdd365fb | Santa Teresa de Jesús, virgen y doctora
+
+# Saint Hedwig, Religious/Saint Margaret Mary Alacoque, Virgin
+c20fadc9 | Santa Eduviges, religiosa / Santa Margarita María Alacoque, virgen
+
+# Saint Ignatius of Antioch, Bishop and Martyr
+7c8890d1 | San Ignacio de Antioquía, obispo y mártir
+
+# 29th Sunday of Ordinary Time
+0583432c | 29.º domingo del Tiempo Ordinario
+
+# Saints Jean de Brebeuf and Isaac Jogues, Priests and Companions, Martyrs/Saint Paul of the Cross, Priest
+c5a791bf | Santos Juan de Brébeuf e Isaac Jogues, presbíteros, y compañeros, mártires / San Pablo de la Cruz, presbítero
+
+# Tuesday of the 29th week of Ordinary Time
+903fdbed | Martes de la 29.ª semana del Tiempo Ordinario
+
+# Wednesday of the 29th week of Ordinary Time
+0db11146 | Miércoles de la 29.ª semana del Tiempo Ordinario
+
+# Pope Saint John Paul II
+6f189828 | San Juan Pablo II, papa
+
+# Saint John of Capistrano, Priest
+ecd90850 | San Juan de Capistrano, presbítero
+
+# Saint Anthony Mary Claret, Bishop
+9df3842a | San Antonio María Claret, obispo
+
+# 30th Sunday of Ordinary Time
+4fc5a383 | 30.º domingo del Tiempo Ordinario
+
+# Monday of the 30th week of Ordinary Time
+5ac81a1f | Lunes de la 30.ª semana del Tiempo Ordinario
+
+# Tuesday of the 30th week of Ordinary Time
+fec0bae6 | Martes de la 30.ª semana del Tiempo Ordinario
+
+# Saints Simon and Jude, Apostles
+9ab91ffc | Santos Simón y Judas, apóstoles
+
+# Thursday of the 30th week of Ordinary Time
+4c229f9d | Jueves de la 30.ª semana del Tiempo Ordinario
+
+# Friday of the 30th week of Ordinary Time
+85445f97 | Viernes de la 30.ª semana del Tiempo Ordinario
+
+# Saturday of the 30th week of Ordinary Time
+822f6765 | Sábado de la 30.ª semana del Tiempo Ordinario
+
+# Saint Martin de Porres, Religious
+f9c0314a | San Martín de Porres, religioso
+
+# Saint Charles Borromeo, Bishop
+7fff4ed9 | San Carlos Borromeo, obispo
+
+# Thursday of the 31st week of Ordinary Time
+87587c0e | Jueves de la 31.ª semana del Tiempo Ordinario
+
+# Friday of the 31st week of Ordinary Time
+dd14a0fc | Viernes de la 31.ª semana del Tiempo Ordinario
+
+# Saturday of the 31st week of Ordinary Time
+b2eded80 | Sábado de la 31.ª semana del Tiempo Ordinario
+
+# 32nd Sunday of Ordinary Time
+5f6af01d | 32.º domingo del Tiempo Ordinario
+
+# Saint Leo the Great, Pope and Doctor
+0764bd28 | San León Magno, papa y doctor
+
+# Saint Martin of Tours, Bishop
+56ac4156 | San Martín de Tours, obispo
+
+# Saint Josaphat, Bishop and Martyr
+2270e3c4 | San Josafat, obispo y mártir
+
+# Friday of the 32nd week of Ordinary Time
+8ef8cc2f | Viernes de la 32.ª semana del Tiempo Ordinario
+
+# Saturday of the 32nd week of Ordinary Time
+2aebe964 | Sábado de la 32.ª semana del Tiempo Ordinario
+
+# 33rd Sunday of Ordinary Time
+3d216f6c | 33.º domingo del Tiempo Ordinario
+
+# Saint Margaret of Scotland/Saint Gertrude the Great, Virgin
+b65f660d | Santa Margarita de Escocia / Santa Gertrudis la Magna, virgen
+
+# Saint Elizabeth of Hungary
+3d8d94ac | Santa Isabel de Hungría
+
+# Dedication of the basilicas of Saints Peter and Paul, Apostles
+6c108df3 | Dedicación de las basílicas de los santos Pedro y Pablo, apóstoles
+
+# Thursday of the 33rd week of Ordinary Time
+d03c25ae | Jueves de la 33.ª semana del Tiempo Ordinario
+
+# Friday of the 33rd week of Ordinary Time
+f28f5044 | Viernes de la 33.ª semana del Tiempo Ordinario
+
+# Presentation of The Blessed Virgin Mary
+9c3da44e | Presentación de la Bienaventurada Virgen María
+
+# Christ the King
+dad801df | Cristo Rey
+
+# Saint Clement I, Pope and Martyr/Saint Columban, Religious
+e5a62c94 | San Clemente I, papa y mártir / San Columbano, religioso
+
+# Saint Andrew Dung-Lac and Companions, Martyrs
+be0df92d | San Andrés Dung-Lac y compañeros, mártires
+
+# Saint Catherine of Alexandria, Virgin and Martyr
+b3571cdd | Santa Catalina de Alejandría, virgen y mártir
+
+# Thursday of the 34th week of Ordinary Time
+d3f71947 | Jueves de la 34.ª semana del Tiempo Ordinario
+
+# Friday of the 34th week of Ordinary Time
+092a8d94 | Viernes de la 34.ª semana del Tiempo Ordinario
+
+# Saturday of the 34th week of Ordinary Time
+f17e06d9 | Sábado de la 34.ª semana del Tiempo Ordinario
+
+# 1st Sunday of Advent
+6f7becf5 | 1.er domingo de Adviento
+
+# Saint Andrew the Apostle
+04944cf0 | San Andrés apóstol
+
+# Tuesday of the 1st week of Advent
+b6122399 | Martes de la 1.ª semana de Adviento
+
+# Wednesday of the 1st week of Advent
+9374dfc4 | Miércoles de la 1.ª semana de Adviento
+
+# Saint Francis Xavier, Priest
+529e5da9 | San Francisco Javier, presbítero
+
+# Saint John Damascene, Priest and Doctor
+99b7bc7f | San Juan Damasceno, presbítero y doctor
+
+# Saturday of the 1st week of Advent
+8c216907 | Sábado de la 1.ª semana de Adviento
+
+# 2nd Sunday of Advent
+62c4fd4c | 2.º domingo de Adviento
+
+# Saint Ambrose, Bishop and Doctor
+271db3cd | San Ambrosio, obispo y doctor
+
+# Saint Juan Diego Cuauhtlatoatzin
+7f779b0a | San Juan Diego Cuauhtlatoatzin
+
+# Our Lady of Loreto
+0bae1a79 | Nuestra Señora de Loreto
+
+# Saint Damasus I, Pope
+13deaad1 | San Dámaso I, papa
+
+# 3rd Sunday of Advent
+6cce0851 | 3.º domingo de Adviento
+
+# Saint John of the Cross, Priest and Doctor
+67836e71 | San Juan de la Cruz, presbítero y doctor
+
+# Tuesday of the 3rd week of Advent
+79fbd61b | Martes de la 3.ª semana de Adviento
+
+# Wednesday of the 3rd week of Advent
+65697554 | Miércoles de la 3.ª semana de Adviento
+
+# Thursday of the 3rd week of Advent
+1c27daf1 | Jueves de la 3.ª semana de Adviento
+
+# Friday of the 3rd week of Advent
+4292be94 | Viernes de la 3.ª semana de Adviento
+
+# Saturday of the 3rd week of Advent
+91409e4a | Sábado de la 3.ª semana de Adviento
+
+# 4th Sunday of Advent
+9354d539 | 4.º domingo de Adviento
+
+# Saint Peter Canisius, Priest and Doctor
+a23f5d05 | San Pedro Canisio, presbítero y doctor
+
+# Tuesday of the 4th week of Advent
+b0c011e0 | Martes de la 4.ª semana de Adviento
+
+# Saint John of Kenty, Priest
+5901ddb6 | San Juan de Kęty, presbítero
+
+# Thursday of the 4th week of Advent
+60e57be4 | Jueves de la 4.ª semana de Adviento
+
+# Saint Stephen, The First Martyr
+4d174682 | San Esteban, protomártir
+
+# Holy Family
+b4950e73 | Sagrada Familia
+
+# Holy Innocents, Martyrs
+18f25dae | Santos Inocentes, mártires
+
+# Saint Thomas Becket, Bishop and Martyr
+466ba315 | Santo Tomás Becket, obispo y mártir
+
+# 6th day in the Octave of Christmas
+66678734 | 6.º día de la Octava de Navidad
+
+# Saint Sylvester I, Pope
+3c486e75 | San Silvestre I, papa
+
+# Wednesday after Epiphany
+6e53dd5e | Miércoles después de la Epifanía
+
+# Tuesday of the 1st week of Ordinary Time
+ba5cf9e9 | Martes de la 1.ª semana del Tiempo Ordinario
+
+# Saturday of the 1st week of Ordinary Time
+8768470d | Sábado de la 1.ª semana del Tiempo Ordinario
+
+# Tuesday of the 2nd week of Ordinary Time
+c4f9a788 | Martes de la 2.ª semana del Tiempo Ordinario
+
+# Saturday of the 2nd week of Ordinary Time
+6491ce87 | Sábado de la 2.ª semana del Tiempo Ordinario
+
+# Conversion of Saint Paul, Apostle
+2de96974 | Conversión de san Pablo, apóstol
+
+# Saturday of the 3rd week of Ordinary Time
+6eec8994 | Sábado de la 3.ª semana del Tiempo Ordinario
+
+# Monday of the 4th week of Ordinary Time
+9828111b | Lunes de la 4.ª semana del Tiempo Ordinario
+
+# Thursday of the 4th week of Ordinary Time
+70643764 | Jueves de la 4.ª semana del Tiempo Ordinario
+
+# Saint Jerome Emiliani and Saint Josephine Bakhita, Virgin
+3d6251ba | San Jerónimo Emiliani y santa Josefina Bakhita, virgen
+
+# Tuesday of the 5th week of Ordinary Time
+773f9e99 | Martes de la 5.ª semana del Tiempo Ordinario
+
+# Saturday after Ash Wednesday
+b7357be9 | Sábado después de Ceniza
+
+# Monday of the 1st week of Lent
+5597d6e4 | Lunes de la 1.ª semana de Cuaresma
+
+# Chair of Saint Peter, Apostle
+c56df444 | Cátedra de san Pedro, apóstol
+
+# Wednesday of the 2nd week of Lent
+9b527e90 | Miércoles de la 2.ª semana de Cuaresma
+
+# Saturday of the 2nd week of Lent
+345797b1 | Sábado de la 2.ª semana de Cuaresma
+
+# Monday of the 3rd week of Lent
+1f5a30ca | Lunes de la 3.ª semana de Cuaresma
+
+# Saint John of God, Religious
+e0d3bfea | San Juan de Dios, religioso
+
+# Wednesday of the 4th week of Lent
+7c1ed993 | Miércoles de la 4.ª semana de Cuaresma
+
+# Thursday of the 4th week of Lent
+bf15ded7 | Jueves de la 4.ª semana de Cuaresma
+
+# Monday of the 5th week of Lent
+ed9dd1cb | Lunes de la 5.ª semana de Cuaresma
+
+# Saint John Baptist de la Salle, Priest
+277f9174 | San Juan Bautista de La Salle, presbítero
+
+# Thursday of the 3rd week of Easter
+555b45fc | Jueves de la 3.ª semana de Pascua
+
+# Friday of the 3rd week of Easter
+22864f68 | Viernes de la 3.ª semana de Pascua
+
+# Saturday of the 3rd week of Easter
+97406103 | Sábado de la 3.ª semana de Pascua
+
+# Tuesday of the 4th week of Easter
+5512f395 | Martes de la 4.ª semana de Pascua
+
+# Thursday of the 4th week of Easter
+bfc8cad4 | Jueves de la 4.ª semana de Pascua
+
+# Saints Philip and James, Apostles
+00b2063c | Santos Felipe y Santiago, apóstoles
+
+# Tuesday of the 6th week of Easter
+c3a69796 | Martes de la 6.ª semana de Pascua
+
+# Wednesday of the 6th week of Easter
+ce97b891 | Miércoles de la 6.ª semana de Pascua
+
+# Monday of the 7th week of Easter
+9b244645 | Lunes de la 7.ª semana de Pascua
+
+# Saint Matthias the Apostle
+364f6194 | San Matías apóstol
+
+# Wednesday of the 7th week of Ordinary Time
+751c8cb3 | Miércoles de la 7.ª semana del Tiempo Ordinario
+
+# Monday of the 8th week of Ordinary Time
+358acaee | Lunes de la 8.ª semana del Tiempo Ordinario
+
+# Saint Bede the Venerable, Priest and Doctor/Saint Gregory VII, Pope/Saint Mary Magdalene de Pazzi, Virgin
+aee9b7d3 | San Beda el Venerable, presbítero y doctor / San Gregorio VII, papa / Santa María Magdalena de Pazzi, virgen
+
+# Visitation of the Blessed Virgin Mary
+5bd1ce08 | Visitación de la Bienaventurada Virgen María
+
+# 10th Sunday of Ordinary Time
+27c44532 | 10.º domingo del Tiempo Ordinario
+
+# Tuesday of the 10th week of Ordinary Time
+0dda843c | Martes de la 10.ª semana del Tiempo Ordinario
+
+# Thursday of the 10th week of Ordinary Time
+330f4b09 | Jueves de la 10.ª semana del Tiempo Ordinario
+
+# Saturday of the 10th week of Ordinary Time
+4700f1b1 | Sábado de la 10.ª semana del Tiempo Ordinario
+
+# Friday of the 11th week of Ordinary Time
+aa21805b | Viernes de la 11.ª semana del Tiempo Ordinario
+
+# Saint Aloysius Gonzaga, Religious
+3643717e | San Luis Gonzaga, religioso
+
+# Wednesday of the 12th week of Ordinary Time
+a2004a8c | Miércoles de la 12.ª semana del Tiempo Ordinario
+
+# Saturday of the 12th week of Ordinary Time
+f9753d5e | Sábado de la 12.ª semana del Tiempo Ordinario
+
+# Saint Irenaeus, Bishop and Martyr
+fe9a3e5e | San Ireneo, obispo y mártir
+
+# Friday of the 13th week of Ordinary Time
+0c265cfe | Viernes de la 13.ª semana del Tiempo Ordinario
+
+# Saint Anthony Zaccaria, Priest
+bb5a3a78 | San Antonio María Zaccaria, presbítero
+
+# Thursday of the 14th week of Ordinary Time
+6038e1c0 | Jueves de la 14.ª semana del Tiempo Ordinario
+
+# Saturday of the 14th week of Ordinary Time
+8563d22c | Sábado de la 14.ª semana del Tiempo Ordinario
+
+# Monday of the 15th week of Ordinary Time
+926b2665 | Lunes de la 15.ª semana del Tiempo Ordinario
+
+# Monday of the 16th week of Ordinary Time
+612f6290 | Lunes de la 16.ª semana del Tiempo Ordinario
+
+# Saints Joachim and Anne
+e9a087f1 | Santos Joaquín y Ana
+
+# Wednesday of the 17th week of Ordinary Time
+8180c93f | Miércoles de la 17.ª semana del Tiempo Ordinario
+
+# Saint Eusebius of Vercelli, Bishop/Saint Peter Julian Eymard, Priest
+226d3337 | San Eusebio de Vercelli, obispo / San Pedro Julián Eymard, presbítero
+
+# Tuesday of the 18th week of Ordinary Time
+c1b6002c | Martes de la 18.ª semana del Tiempo Ordinario
+
+# Saint Teresa Benedicta of The Cross (Edith Stein), Virgin and Martyr, Patron of Europe
+0e0493bf | Santa Teresa Benedicta de la Cruz (Edith Stein), virgen y mártir, patrona de Europa
+
+# Saint Stephen of Hungary
+21c676ef | San Esteban de Hungría
+
+# Wednesday of the 20th week of Ordinary Time
+6c1f2c34 | Miércoles de la 20.ª semana del Tiempo Ordinario
+
+# Saint Rose of Lima, Virgin
+39a47224 | Santa Rosa de Lima, virgen
+
+# Thursday of the 21st week of Ordinary Time
+60ebac3f | Jueves de la 21.ª semana del Tiempo Ordinario
+
+# Thursday of the 22nd week of Ordinary Time
+ce2b007e | Jueves de la 22.ª semana del Tiempo Ordinario
+
+# Tuesday of the 23rd week of Ordinary Time
+86048be8 | Martes de la 23.ª semana del Tiempo Ordinario
+
+# Saturday of the 23rd week of Ordinary Time
+8f8a2840 | Sábado de la 23.ª semana del Tiempo Ordinario
+
+# Saint John Chrysostom, Bishop and Doctor of the Church
+a2047534 | San Juan Crisóstomo, obispo y doctor de la Iglesia
+
+# Saturday of the 24th week of Ordinary Time
+a1261a8a | Sábado de la 24.ª semana del Tiempo Ordinario
+
+# Saint Andrew Kim Taegon, Priest, and Paul Chong Hasang and Companions, Martyrs
+96bd3a08 | San Andrés Kim Taegon, presbítero, y Pablo Chong Hasang y compañeros, mártires
+
+# Wednesday of the 25th week of Ordinary Time
+581f0e94 | Miércoles de la 25.ª semana del Tiempo Ordinario
+
+# Saturday of the 25th week of Ordinary Time
+ef230d3d | Sábado de la 25.ª semana del Tiempo Ordinario
+
+# Saint Vincent de Paul, Priest
+58bdb004 | San Vicente de Paúl, presbítero
+
+# Saint Francis of Assisi
+97cd34ef | San Francisco de Asís
+
+# Tuesday of the 27th week of Ordinary Time
+285d65e0 | Martes de la 27.ª semana del Tiempo Ordinario
+
+# Friday of the 27th week of Ordinary Time
+c58833b1 | Viernes de la 27.ª semana del Tiempo Ordinario
+
+# Pope Saint John XXIII
+a77ff684 | San Juan XXIII, papa
+
+# Wednesday of the 28th week of Ordinary Time
+821b8bbe | Miércoles de la 28.ª semana del Tiempo Ordinario
+
+# Saint Luke the Evangelist
+f33f9737 | San Lucas evangelista
+
+# Thursday of the 29th week of Ordinary Time
+b27f0faa | Jueves de la 29.ª semana del Tiempo Ordinario
+
+# Wednesday of the 30th week of Ordinary Time
+8fa6f12f | Miércoles de la 30.ª semana del Tiempo Ordinario
+
+# 31st Sunday of Ordinary Time
+d773b5b3 | 31.º domingo del Tiempo Ordinario
+
+# Monday of the 32nd week of Ordinary Time
+e1d3df29 | Lunes de la 32.ª semana del Tiempo Ordinario
+
+# Saint Albert the Great, Bishop and Doctor
+3f24ec63 | San Alberto Magno, obispo y doctor
+
+# Saturday of the 33rd week of Ordinary Time
+f264c1fc | Sábado de la 33.ª semana del Tiempo Ordinario
+
+# Saint Cecilia, Virgin and Martyr
+41d9dc3d | Santa Cecilia, virgen y mártir
+
+# Monday of the 1st week of Advent
+cdff3611 | Lunes de la 1.ª semana de Adviento
+
+# Thursday of the 1st week of Advent
+ced290ce | Jueves de la 1.ª semana de Adviento
+
+# Saint Nicholas, Bishop
+073e27d4 | San Nicolás, obispo
+
+# Saint Lucy of Syracuse, Virgin and Martyr
+ce4f0448 | Santa Lucía de Siracusa, virgen y mártir
+
+# Monday of the 4th week of Advent
+fae1d0b9 | Lunes de la 4.ª semana de Adviento
+
+# Wednesday of the 4th week of Advent
+2faeea8d | Miércoles de la 4.ª semana de Adviento
+
+# Friday of the 4th week of Advent
+ba55fb9a | Viernes de la 4.ª semana de Adviento
+
+# Saint John the Apostle and Evangelist
+c9fce94d | San Juan, apóstol y evangelista
+
+# The First Sunday of Advent
+edb1b9a0 | Primer domingo de Adviento
+
+# Week of 1 Advent
+bc2e8031 | Semana del 1.er domingo de Adviento
+
+# The Second Sunday of Advent
+2773e33d | Segundo domingo de Adviento
+
+# Week of 2 Advent
+9a041797 | Semana del 2.º domingo de Adviento
+
+# The Third Sunday of Advent
+a05eaae3 | Tercer domingo de Adviento
+
+# Week of 3 Advent
+74a5f670 | Semana del 3.º domingo de Adviento
+
+# The Fourth Sunday of Advent
+170339dd | Cuarto domingo de Adviento
+
+# Week of 4 Advent
+f360c0ad | Semana del 4.º domingo de Adviento
+
+# Christmas Eve
+bc0a33b5 | Nochebuena
+
+# The Nativity of Our Lord Jesus Christ: Christmas Day
+764f9b29 | La Natividad de Nuestro Señor Jesucristo: día de Navidad
+
+# Christmas Day and Following
+fb431995 | Día de Navidad y días siguientes
+
+# The First Sunday after Christmas
+937e8efc | Primer domingo después de Navidad
+
+# Eve of Holy Name
+ba371823 | Víspera del Santo Nombre
+
+# The Holy Name of Our Lord Jesus Christ
+d4a12b1b | El Santo Nombre de Nuestro Señor Jesucristo
+
+# The Second Sunday after Christmas
+d52028a0 | Segundo domingo después de Navidad
+
+# Eve of Epiphany
+971004a8 | Víspera de la Epifanía
+
+# The Epiphany, or the Manifestation of Christ to the Gentiles
+6a236cd0 | La Epifanía, o la manifestación de Cristo a los gentiles
+
+# The Epiphany and Following
+c201a65a | La Epifanía y días siguientes
+
+# Eve of 1 Epiphany
+2cb005eb | Víspera del 1.er domingo después de la Epifanía
+
+# The First Sunday after the Epiphany: The Baptism of our Lord Jesus Christ
+18357adf | Primer domingo después de la Epifanía: el Bautismo de nuestro Señor Jesucristo
+
+# Week of 1 Epiphany
+5cfd3d6c | Semana del 1.er domingo después de la Epifanía
+
+# The Second Sunday after the Epiphany
+da47d657 | Segundo domingo después de la Epifanía
+
+# Week of 2 Epiphany
+f8eaf479 | Semana del 2.º domingo después de la Epifanía
+
+# The Third Sunday after the Epiphany
+d6a2e942 | Tercer domingo después de la Epifanía
+
+# Week of 3 Epiphany
+ab006da2 | Semana del 3.º domingo después de la Epifanía
+
+# The Fourth Sunday after the Epiphany
+ef388b48 | Cuarto domingo después de la Epifanía
+
+# Week of 4 Epiphany
+3711995f | Semana del 4.º domingo después de la Epifanía
+
+# The Fifth Sunday after the Epiphany
+f8f08a49 | Quinto domingo después de la Epifanía
+
+# Week of 5 Epiphany
+36d321a8 | Semana del 5.º domingo después de la Epifanía
+
+# The Sixth Sunday after the Epiphany
+de7e3723 | Sexto domingo después de la Epifanía
+
+# Week of 6 Epiphany
+fec6b6d3 | Semana del 6.º domingo después de la Epifanía
+
+# The Seventh Sunday after the Epiphany
+5884c798 | Séptimo domingo después de la Epifanía
+
+# Week of 7 Epiphany
+625fa8da | Semana del 7.º domingo después de la Epifanía
+
+# The Eighth Sunday after the Epiphany
+69ff0ef5 | Octavo domingo después de la Epifanía
+
+# Week of 8 Epiphany
+48622b14 | Semana del 8.º domingo después de la Epifanía
+
+# The Last Sunday after the Epiphany
+14d476ea | Último domingo después de la Epifanía
+
+# Week of Last Epiphany
+d8eb6c99 | Semana del último domingo después de la Epifanía
+
+# The First Day of Lent, or Ash Wednesday
+b5f8fe59 | El primer día de Cuaresma, o Miércoles de Ceniza
+
+# Ash Wednesday and Following
+093ffdeb | Miércoles de Ceniza y días siguientes
+
+# The First Sunday in Lent
+893440ed | Primer domingo de Cuaresma
+
+# Week of 1 Lent
+a3cdf9e4 | Semana del 1.er domingo de Cuaresma
+
+# The Second Sunday in Lent
+908c1f18 | Segundo domingo de Cuaresma
+
+# Week of 2 Lent
+b7957d6e | Semana del 2.º domingo de Cuaresma
+
+# The Third Sunday in Lent
+ff3ff5a0 | Tercer domingo de Cuaresma
+
+# Week of 3 Lent
+7dd5e890 | Semana del 3.º domingo de Cuaresma
+
+# The Fourth Sunday in Lent
+de0fa8b8 | Cuarto domingo de Cuaresma
+
+# Week of 4 Lent
+296ddb6a | Semana del 4.º domingo de Cuaresma
+
+# The Fifth Sunday in Lent
+397975c3 | Quinto domingo de Cuaresma
+
+# Week of 5 Lent
+a4b20f38 | Semana del 5.º domingo de Cuaresma
+
+# The Sunday of the Passion: Palm Sunday
+b104c212 | Domingo de la Pasión: Domingo de Ramos
+
+# Monday in Holy Week
+72b96472 | Lunes Santo
+
+# Tuesday in Holy Week
+f5b690cd | Martes Santo
+
+# Wednesday in Holy Week
+92caeaf2 | Miércoles Santo
+
+# Maundy Thursday
+0b318555 | Jueves Santo
+
+# Holy Saturday
+73c40ac7 | Sábado Santo
+
+# The Sunday of the Resurrection, or Easter Day
+decf6c7f | Domingo de la Resurrección, o día de Pascua
+
+# Easter Week
+1ad9c78d | Semana de Pascua
+
+# Monday in Easter Week
+b2968b68 | Lunes de la Octava de Pascua
+
+# Tuesday in Easter Week
+1e6021c7 | Martes de la Octava de Pascua
+
+# Wednesday in Easter Week
+b5c32520 | Miércoles de la Octava de Pascua
+
+# Thursday in Easter Week
+7389ca4d | Jueves de la Octava de Pascua
+
+# Friday in Easter Week
+77eabed4 | Viernes de la Octava de Pascua
+
+# Saturday in Easter Week
+064093bb | Sábado de la Octava de Pascua
+
+# The Second Sunday of Easter
+3447db21 | Segundo domingo de Pascua
+
+# Week of 2 Easter
+0433e3b7 | Semana del 2.º domingo de Pascua
+
+# The Third Sunday of Easter
+6916756b | Tercer domingo de Pascua
+
+# Week of 3 Easter
+57a7a77f | Semana del 3.º domingo de Pascua
+
+# The Fourth Sunday of Easter
+d753512a | Cuarto domingo de Pascua
+
+# Week of 4 Easter
+3142e8dd | Semana del 4.º domingo de Pascua
+
+# The Fifth Sunday of Easter
+3067132e | Quinto domingo de Pascua
+
+# Week of 5 Easter
+4a8d04c2 | Semana del 5.º domingo de Pascua
+
+# The Sixth Sunday of Easter
+dcc015f1 | Sexto domingo de Pascua
+
+# Week of 6 Easter
+138cf0f4 | Semana del 6.º domingo de Pascua
+
+# Eve of Ascension
+60b50ed0 | Víspera de la Ascensión
+
+# Ascension Day
+d9afce03 | Día de la Ascensión
+
+# The Seventh Sunday of Easter: The Sunday after Ascension Day
+7801a8b5 | Séptimo domingo de Pascua: domingo después de la Ascensión
+
+# Week of 7 Easter
+7b21d5b4 | Semana del 7.º domingo de Pascua
+
+# Eve of Pentecost
+936de7b0 | Víspera de Pentecostés
+
+# The Day of Pentecost: Whitsunday
+ec11fd62 | El día de Pentecostés: Domingo de Pentecostés
+
+# Pentecost
+7577921f | Pentecostés
+
+# Eve of Trinity Sunday
+796e9ea9 | Víspera del domingo de la Trinidad
+
+# The First Sunday after Pentecost: Trinity Sunday
+1938144e | Primer domingo después de Pentecostés: domingo de la Trinidad
+
+# Proper 1
+886aaa76 | Propio 1
+
+# Proper 2
+5b30a933 | Propio 2
+
+# Proper 3
+7698abc5 | Propio 3
+
+# Proper 4
+7a5403e5 | Propio 4
+
+# Proper 5
+86da7afa | Propio 5
+
+# Proper 6
+6a10c580 | Propio 6
+
+# Proper 7
+40a3a4b7 | Propio 7
+
+# Proper 8
+50880606 | Propio 8
+
+# Proper 9
+95bbee5a | Propio 9
+
+# Proper 10
+1489a75e | Propio 10
+
+# Proper 11
+0b9784e5 | Propio 11
+
+# Proper 12
+1d3f788d | Propio 12
+
+# Proper 13
+d2436f6a | Propio 13
+
+# Proper 14
+38bab5f2 | Propio 14
+
+# Proper 15
+fc69246f | Propio 15
+
+# Proper 16
+4444dbfe | Propio 16
+
+# Proper 17
+c5bd505a | Propio 17
+
+# Proper 18
+57b1f715 | Propio 18
+
+# Proper 19
+c9f8b5b3 | Propio 19
+
+# Proper 20
+f848f3de | Propio 20
+
+# Proper 21
+5a99ff34 | Propio 21
+
+# Proper 22
+03b9ce4e | Propio 22
+
+# Proper 23
+2ef06cd8 | Propio 23
+
+# Proper 24
+4f2edc64 | Propio 24
+
+# Proper 25
+f6f5c6be | Propio 25
+
+# Proper 26
+2881f521 | Propio 26
+
+# Proper 27
+b71c87ca | Propio 27
+
+# Proper 28
+1b78d493 | Propio 28
+
+# Proper 29
+8ce01e1f | Propio 29
+
+# The First Sunday after the Epiphany: The Baptism of Our Lord Jesus Christ
+fd3500a0 | Primer domingo después de la Epifanía: el Bautismo de Nuestro Señor Jesucristo
+
+# Saint Stephen, Deacon and Martyr
+473be730 | San Esteban, diácono y mártir
+
+# Saint John, Apostle and Evangelist
+1604e74b | San Juan, apóstol y evangelista
+
+# The Holy Innocents
+004a0e3a | Los Santos Inocentes
+
+# The Confession of Saint Peter the Apostle
+170a9ce0 | La Confesión de san Pedro apóstol
+
+# The Conversion of Saint Paul the Apostle
+263ea53b | La Conversión de san Pablo apóstol
+
+# Eve of the Presentation
+a62a6b69 | Víspera de la Presentación
+
+# The Presentation of Our Lord Jesus Christ in the Temple
+0ff91959 | La Presentación de Nuestro Señor Jesucristo en el Templo
+
+# Saint Joseph
+58104eda | San José
+
+# Eve of the Annunciation
+da32a267 | Víspera de la Anunciación
+
+# The Annunciation of Our Lord Jesus Christ to Mary
+500bccde | La Anunciación de Nuestro Señor Jesucristo a María
+
+# Saint Philip and Saint James, Apostles
+5d573c90 | San Felipe y Santiago, apóstoles
+
+# Eve of the Visitation
+fe8a4147 | Víspera de la Visitación
+
+# The Visitation of Mary to Elizabeth
+1cf9afc8 | La Visitación de María a Isabel
+
+# Eve of Saint John the Baptist
+149c540d | Víspera de san Juan Bautista
+
+# The Nativity of Saint John the Baptist
+e299e678 | La Natividad de san Juan Bautista
+
+# Saint Peter and Saint Paul, Apostles
+b4bc7529 | San Pedro y san Pablo, apóstoles
+
+# Saint James the Apostle
+05364146 | Santiago apóstol
+
+# Eve of the Transfiguration
+8556aee1 | Víspera de la Transfiguración
+
+# The Transfiguration of Our Lord Jesus Christ
+2341b34d | La Transfiguración de Nuestro Señor Jesucristo
+
+# Saint Mary, Mother of Our Lord Jesus Christ
+e7e2180f | Santa María, Madre de Nuestro Señor Jesucristo
+
+# Eve of Holy Cross
+a1de1ac2 | Víspera de la Santa Cruz
+
+# Holy Cross Day
+f0f705b5 | Día de la Santa Cruz
+
+# Saint Michael and All Angels
+c4810418 | San Miguel y todos los ángeles
+
+# Saint James of Jerusalem, Brother of Our Lord Jesus Christ
+adbde3dd | Santiago de Jerusalén, hermano de Nuestro Señor Jesucristo
+
+# Saint Simon and Saint Jude, Apostles
+04f6ff57 | San Simón y san Judas, apóstoles
+
+# Eve of All Saints
+dd0e42cf | Víspera de Todos los Santos
+
+# All Saints' Day
+71bca54e | Día de Todos los Santos
+
+# Thanksgiving Day
+b11c31a2 | Día de Acción de Gracias
+
+# Sunday of Zacchaeus
+9eacc62f | Domingo de Zaqueo
+
+# Sunday of the Publican and the Pharisee
+a9c616d2 | Domingo del Publicano y el Fariseo
+
+# Beginning of the Lenten Triodion
+3c498b3b | Comienzo del Triodio de Cuaresma
+
+# Sunday of the Prodigal Son
+f16be10f | Domingo del Hijo Pródigo
+
+# Monday of Meatfare
+1d42ad81 | Lunes de la semana de Carnaval (de la carne)
+
+# Tuesday of Meatfare
+98355820 | Martes de la semana de Carnaval (de la carne)
+
+# Wednesday of Meatfare
+e5930ff6 | Miércoles de la semana de Carnaval (de la carne)
+
+# Thursday of Meatfare
+03fef046 | Jueves de la semana de Carnaval (de la carne)
+
+# Friday of Meatfare
+ee397507 | Viernes de la semana de Carnaval (de la carne)
+
+# Saturday of Meatfare
+cfb90f65 | Sábado de la semana de Carnaval (de la carne)
+
+# Memorial Saturday
+f5615e11 | Sábado de los Difuntos
+
+# Sunday of Meatfare
+782c7cd1 | Domingo de la semana de Carnaval (de la carne)
+
+# Sunday of the Last Judgment
+c3355b5f | Domingo del Juicio Final
+
+# Monday of Cheesefare
+24b975b0 | Lunes de la semana de los lácteos
+
+# Cheesefare Tuesday
+43d7ff9b | Martes de la semana de los lácteos
+
+# Cheesefare Wednesday
+da9f3c1a | Miércoles de la semana de los lácteos
+
+# Cheesefare Thursday
+a54f2389 | Jueves de la semana de los lácteos
+
+# Cheesefare Friday
+e41e8f14 | Viernes de la semana de los lácteos
+
+# Cheesefare Saturday
+9933ef3c | Sábado de la semana de los lácteos
+
+# Commemoration of Departed Righteous Monastics
+22670975 | Conmemoración de los santos monjes difuntos
+
+# Sunday of Cheesefare
+83908e07 | Domingo de la semana de los lácteos
+
+# Expulsion of Adam from Paradise
+cbdfc7ae | Expulsión de Adán del Paraíso
+
+# Forgiveness Sunday
+d554ed34 | Domingo del Perdón
+
+# Monday of the First Week of Lent
+d27eb0ac | Lunes de la 1.ª semana de Cuaresma
+
+# Beginning of the Great Fast
+0d00be8c | Comienzo del Gran Ayuno
+
+# Tuesday of the First Week of Lent
+b7d20f19 | Martes de la 1.ª semana de Cuaresma
+
+# Wednesday of the First Week of Lent
+ce4d7d02 | Miércoles de la 1.ª semana de Cuaresma
+
+# Thursday of the First Week of Lent
+5466b546 | Jueves de la 1.ª semana de Cuaresma
+
+# Friday of the First Week of Lent
+cf7b95e5 | Viernes de la 1.ª semana de Cuaresma
+
+# First Saturday of Lent
+c3764981 | 1.er sábado de Cuaresma
+
+# St Theodore Tyro (the Recruit)
+cbe6b516 | San Teodoro Tirón (el Recluta)
+
+# First Sunday of Lent
+1871e3a3 | 1.er domingo de Cuaresma
+
+# Sunday of Orthodoxy
+64da6dce | Domingo de la Ortodoxia
+
+# Monday of the Second Week of Lent
+61458d12 | Lunes de la 2.ª semana de Cuaresma
+
+# Tuesday of the Second Week of Lent
+2243c64b | Martes de la 2.ª semana de Cuaresma
+
+# Wednesday of the Second Week of Lent
+5799cb32 | Miércoles de la 2.ª semana de Cuaresma
+
+# Thursday of the Second Week of Lent
+d1a6f2c6 | Jueves de la 2.ª semana de Cuaresma
+
+# Friday of the Second Week of Lent
+e61db342 | Viernes de la 2.ª semana de Cuaresma
+
+# Second Saturday of Lent
+e04bf724 | 2.º sábado de Cuaresma
+
+# Second Sunday of Lent
+52a801e8 | 2.º domingo de Cuaresma
+
+# St Gregory Palamas
+20db73ad | San Gregorio Palamás
+
+# Monday of the Third Week of Lent
+26d9bc08 | Lunes de la 3.ª semana de Cuaresma
+
+# Tuesday of the Third Week of Lent
+563b5021 | Martes de la 3.ª semana de Cuaresma
+
+# Wednesday of the Third Week of Lent
+aaa34d78 | Miércoles de la 3.ª semana de Cuaresma
+
+# Thursday of the Third Week of Lent
+f74200e0 | Jueves de la 3.ª semana de Cuaresma
+
+# Friday of the Third Week of Lent
+d8be393a | Viernes de la 3.ª semana de Cuaresma
+
+# Third Saturday of Lent
+b2a23836 | 3.º sábado de Cuaresma
+
+# Third Sunday of Lent
+5e38b765 | 3.º domingo de Cuaresma
+
+# Veneration of the Precious Cross
+69a90a55 | Veneración de la Preciosa Cruz
+
+# Monday of the Fourth Week of Lent
+014c4e69 | Lunes de la 4.ª semana de Cuaresma
+
+# Tuesday of the Fourth Week of Lent
+92e0194d | Martes de la 4.ª semana de Cuaresma
+
+# Wednesday of the Fourth Week of Lent
+36804061 | Miércoles de la 4.ª semana de Cuaresma
+
+# Thursday of the Fourth Week of Lent
+cd9258aa | Jueves de la 4.ª semana de Cuaresma
+
+# Friday of the Fourth Week of Lent
+dcb8cd93 | Viernes de la 4.ª semana de Cuaresma
+
+# Fourth Saturday of Lent
+70d6647c | 4.º sábado de Cuaresma
+
+# Fourth Sunday of Lent
+edc9bb88 | 4.º domingo de Cuaresma
+
+# St John Climacus
+3a103111 | San Juan Clímaco
+
+# Monday of the Fifth Week of Lent
+9cab9aee | Lunes de la 5.ª semana de Cuaresma
+
+# Tuesday of the Fifth Week of Lent
+a8720884 | Martes de la 5.ª semana de Cuaresma
+
+# Wednesday of the Fifth Week of Lent
+db5cb31f | Miércoles de la 5.ª semana de Cuaresma
+
+# Thursday of the Fifth Week of Lent
+9bd7628e | Jueves de la 5.ª semana de Cuaresma
+
+# Great Canon of St Andrew of Crete
+320050d0 | Gran Canon de san Andrés de Creta
+
+# Friday of the Fifth Week of Lent
+23f26945 | Viernes de la 5.ª semana de Cuaresma
+
+# Fifth Saturday of Lent
+24ccdd29 | 5.º sábado de Cuaresma
+
+# Saturday of the Akathist to the Most-Holy Theotokos
+63b5d68e | Sábado del Acatisto a la Santísima Theotokos
+
+# Fifth Sunday of Lent
+d9b77022 | 5.º domingo de Cuaresma
+
+# St Mary of Egypt
+a515a30a | Santa María Egipciaca
+
+# Monday of the Sixth Week of Lent
+c70b8636 | Lunes de la 6.ª semana de Cuaresma
+
+# Tuesday of the Sixth Week of Lent
+d3b749ff | Martes de la 6.ª semana de Cuaresma
+
+# Wednesday of the Sixth Week of Lent
+970c6ef1 | Miércoles de la 6.ª semana de Cuaresma
+
+# Thursday of the Sixth Week of Lent
+589de997 | Jueves de la 6.ª semana de Cuaresma
+
+# Friday of the Sixth Week of Lent
+f6efdfb7 | Viernes de la 6.ª semana de Cuaresma
+
+# Entrance of Our Lord into Jerusalem
+811d8ba2 | Entrada de Nuestro Señor en Jerusalén
+
+# Great and Holy Monday
+d2e6d2cb | Gran y Santo Lunes
+
+# Great and Holy Tuesday
+75e10044 | Gran y Santo Martes
+
+# Great and Holy Wednesday
+c061bb2e | Gran y Santo Miércoles
+
+# Great and Holy Thursday
+b44affe1 | Gran y Santo Jueves
+
+# Great and Holy Friday
+e706fc05 | Gran y Santo Viernes
+
+# Great and Holy Saturday
+b31b418f | Gran y Santo Sábado
+
+# Holy Pascha
+dde66d94 | Santa Pascua
+
+# The Resurrection of our Lord and Savior Jesus Christ
+9d1e247f | La Resurrección de nuestro Señor y Salvador Jesucristo
+
+# Beginning of the Pentecostarion
+3580ebce | Comienzo del Pentecostario
+
+# Bright Monday
+31bb7534 | Lunes de la Semana Luminosa
+
+# Bright Tuesday
+b88bd887 | Martes de la Semana Luminosa
+
+# Bright Wednesday
+16956f2a | Miércoles de la Semana Luminosa
+
+# Bright Thursday
+4674aa56 | Jueves de la Semana Luminosa
+
+# Bright Friday
+c1c1e736 | Viernes de la Semana Luminosa
+
+# The Life-Giving Spring of the Most-holy Theotokos
+be364a63 | La Fuente vivificante de la Santísima Theotokos
+
+# Bright Saturday
+d51c08ec | Sábado de la Semana Luminosa
+
+# Antipascha: 2nd Sunday of Pascha
+5baa3ac9 | Antipascua: 2.º domingo de Pascua
+
+# St Thomas Sunday
+38de970b | Domingo de santo Tomás
+
+# Monday of the 2nd Sunday of Pascha
+160f1e15 | Lunes de la semana del 2.º domingo de Pascua
+
+# Tuesday of the 2nd Sunday of Pascha
+f8f7aa90 | Martes de la semana del 2.º domingo de Pascua
+
+# Day of Rejoicing (Radonitsa)
+b22105cd | Día de la Alegría (Radonitsa)
+
+# Wednesday of the 2nd Sunday of Pascha
+2a23190c | Miércoles de la semana del 2.º domingo de Pascua
+
+# Thursday of the 2nd Sunday of Pascha
+77bffd68 | Jueves de la semana del 2.º domingo de Pascua
+
+# Friday of the 2nd Sunday of Pascha
+ed7d0ba4 | Viernes de la semana del 2.º domingo de Pascua
+
+# Saturday of the 2nd Sunday of Pascha
+da7510ba | Sábado de la semana del 2.º domingo de Pascua
+
+# 3rd Sunday of Pascha
+c9b17931 | 3.º domingo de Pascua
+
+# Myrrhbearing Women
+dde05b17 | Las Mujeres Miróforas
+
+# Monday of the 3rd Sunday of Pascha
+edde28df | Lunes de la semana del 3.º domingo de Pascua
+
+# Tuesday of the 3rd Sunday of Pascha
+a46237ed | Martes de la semana del 3.º domingo de Pascua
+
+# Wednesday of the 3rd Sunday of Pascha
+b390f031 | Miércoles de la semana del 3.º domingo de Pascua
+
+# Thursday of the 3rd Sunday of Pascha
+337c6c94 | Jueves de la semana del 3.º domingo de Pascua
+
+# Friday of the 3rd Sunday of Pascha
+d86fba01 | Viernes de la semana del 3.º domingo de Pascua
+
+# Saturday of the 3rd Sunday of Pascha
+8627fcfb | Sábado de la semana del 3.º domingo de Pascua
+
+# 4th Sunday of Pascha
+a7922388 | 4.º domingo de Pascua
+
+# Paralytic
+27ae6dc0 | El Paralítico
+
+# Monday of the 4th Sunday of Pascha
+4d7f3ced | Lunes de la semana del 4.º domingo de Pascua
+
+# Tuesday of the 4th Sunday of Pascha
+620aad07 | Martes de la semana del 4.º domingo de Pascua
+
+# Wednesday of the 4th Sunday of Pascha
+940ba28d | Miércoles de la semana del 4.º domingo de Pascua
+
+# Midfeast of Pentecost
+ae92fb98 | Mediados de Pentecostés
+
+# Thursday of the 4th Sunday of Pascha
+5bf054b9 | Jueves de la semana del 4.º domingo de Pascua
+
+# Friday of the 4th Sunday of Pascha
+897302fe | Viernes de la semana del 4.º domingo de Pascua
+
+# Saturday of the 4th Sunday of Pascha
+820b0a91 | Sábado de la semana del 4.º domingo de Pascua
+
+# 5th Sunday of Pascha
+b07cfaad | 5.º domingo de Pascua
+
+# Samaritan Woman
+c0a9c19e | La Samaritana
+
+# Monday of the 5th Sunday of Pascha
+79c93d64 | Lunes de la semana del 5.º domingo de Pascua
+
+# Tuesday of the 5th Sunday of Pascha
+24e7fb35 | Martes de la semana del 5.º domingo de Pascua
+
+# Wednesday of the 5th Sunday of Pascha
+e51b7158 | Miércoles de la semana del 5.º domingo de Pascua
+
+# Leavetaking of Mid-Pentecost
+55aa4e02 | Clausura de Mediados de Pentecostés
+
+# Thursday of the 5th Sunday of Pascha
+e786ff33 | Jueves de la semana del 5.º domingo de Pascua
+
+# Friday of the 5th Sunday of Pascha
+6c418410 | Viernes de la semana del 5.º domingo de Pascua
+
+# Saturday of the 5th Sunday of Pascha
+2bef97c4 | Sábado de la semana del 5.º domingo de Pascua
+
+# 6th Sunday of Pascha
+d8a5327d | 6.º domingo de Pascua
+
+# Blind Man
+36d129cc | El Ciego
+
+# Monday of the 6th Sunday of Pascha
+f8ca2f31 | Lunes de la semana del 6.º domingo de Pascua
+
+# Tuesday of the 6th Sunday of Pascha
+eeebac98 | Martes de la semana del 6.º domingo de Pascua
+
+# Leavetaking of Pascha
+1e2db3d5 | Clausura de la Pascua
+
+# Forefeast of Ascension
+2ab8e46a | Antefiesta de la Ascensión
+
+# The Ascension of our Lord, God, and Saviour Jesus Christ
+4c09737f | La Ascensión de nuestro Señor, Dios y Salvador Jesucristo
+
+# Friday of the 6th Sunday of Pascha
+b690b2fb | Viernes de la semana del 6.º domingo de Pascua
+
+# Saturday of the 6th Sunday of Pascha
+37537fa6 | Sábado de la semana del 6.º domingo de Pascua
+
+# 7th Sunday of Pascha
+7a708525 | 7.º domingo de Pascua
+
+# Holy Fathers of the First Ecumenical Council
+067dd781 | Santos Padres del Primer Concilio Ecuménico
+
+# Monday of the 7th Sunday of Pascha
+e8c4bccb | Lunes de la semana del 7.º domingo de Pascua
+
+# Tuesday of the 7th Sunday of Pascha
+a1b10d4c | Martes de la semana del 7.º domingo de Pascua
+
+# Wednesday of the 7th Sunday of Pascha
+d44c5fef | Miércoles de la semana del 7.º domingo de Pascua
+
+# Thursday of the 7th Sunday of Pascha
+7f62f899 | Jueves de la semana del 7.º domingo de Pascua
+
+# Friday of the 7th Sunday of Pascha
+4024b428 | Viernes de la semana del 7.º domingo de Pascua
+
+# Leavetaking of Ascension
+f68e8111 | Clausura de la Ascensión
+
+# Saturday of the 7th Sunday of Pascha
+5121e6c0 | Sábado de la semana del 7.º domingo de Pascua
+
+# 8th Sunday of Pascha
+13971f91 | 8.º domingo de Pascua
+
+# Feast of the Holy Trinity
+6c9bd14f | Fiesta de la Santísima Trinidad
+
+# Holy Pentecost
+8ff73c77 | Santo Pentecostés
+
+# Monday of the 1st week after Pentecost
+4bcfec6e | Lunes de la 1.ª semana después de Pentecostés
+
+# Day of the Holy Spirit
+aa4404ab | Día del Espíritu Santo
+
+# Tuesday of the 1st week after Pentecost
+05fdffae | Martes de la 1.ª semana después de Pentecostés
+
+# Third Day of the Trinity
+ab2019dd | Tercer día de la Trinidad
+
+# Wednesday of the 1st week after Pentecost
+aecb3251 | Miércoles de la 1.ª semana después de Pentecostés
+
+# Thursday of the 1st week after Pentecost
+440e7a8c | Jueves de la 1.ª semana después de Pentecostés
+
+# Friday of the 1st week after Pentecost
+9b5f17bd | Viernes de la 1.ª semana después de Pentecostés
+
+# Saturday of the 1st week after Pentecost
+c23cca29 | Sábado de la 1.ª semana después de Pentecostés
+
+# Leavetaking of Pentecost
+848db8cf | Clausura de Pentecostés
+
+# 1st Sunday after Pentecost
+bd5c3a95 | 1.er domingo después de Pentecostés
+
+# Monday of the 2nd week after Pentecost
+a5a5d6bf | Lunes de la 2.ª semana después de Pentecostés
+
+# Tuesday of the 2nd week after Pentecost
+76190cdf | Martes de la 2.ª semana después de Pentecostés
+
+# Wednesday of the 2nd week after Pentecost
+25d87956 | Miércoles de la 2.ª semana después de Pentecostés
+
+# Thursday of the 2nd week after Pentecost
+33a632f2 | Jueves de la 2.ª semana después de Pentecostés
+
+# Friday of the 2nd week after Pentecost
+30a81d28 | Viernes de la 2.ª semana después de Pentecostés
+
+# Saturday of the 2nd week after Pentecost
+bdd1ceaa | Sábado de la 2.ª semana después de Pentecostés
+
+# 2nd Sunday after Pentecost
+ef98299a | 2.º domingo después de Pentecostés
+
+# All Saints of America, All Saints of Russia
+98b1d28e | Todos los Santos de América, Todos los Santos de Rusia
+
+# Monday of the 3rd week after Pentecost
+f288d4bf | Lunes de la 3.ª semana después de Pentecostés
+
+# Tuesday of the 3rd week after Pentecost
+7ac03f79 | Martes de la 3.ª semana después de Pentecostés
+
+# Wednesday of the 3rd week after Pentecost
+adc4b742 | Miércoles de la 3.ª semana después de Pentecostés
+
+# Thursday of the 3rd week after Pentecost
+996acc4e | Jueves de la 3.ª semana después de Pentecostés
+
+# Friday of the 3rd week after Pentecost
+427527d8 | Viernes de la 3.ª semana después de Pentecostés
+
+# Saturday of the 3rd week after Pentecost
+10caafec | Sábado de la 3.ª semana después de Pentecostés
+
+# 3rd Sunday after Pentecost
+542511db | 3.º domingo después de Pentecostés
+
+# Monday of the 4th week after Pentecost
+fed8caaf | Lunes de la 4.ª semana después de Pentecostés
+
+# Tuesday of the 4th week after Pentecost
+7b561005 | Martes de la 4.ª semana después de Pentecostés
+
+# Wednesday of the 4th week after Pentecost
+de3ecb5c | Miércoles de la 4.ª semana después de Pentecostés
+
+# Thursday of the 4th week after Pentecost
+da97cfa9 | Jueves de la 4.ª semana después de Pentecostés
+
+# Friday of the 4th week after Pentecost
+13e9617c | Viernes de la 4.ª semana después de Pentecostés
+
+# Saturday of the 4th week after Pentecost
+eed04dda | Sábado de la 4.ª semana después de Pentecostés
+
+# 4th Sunday after Pentecost
+ca21de74 | 4.º domingo después de Pentecostés
+
+# Monday of the 5th week after Pentecost
+3afb05e5 | Lunes de la 5.ª semana después de Pentecostés
+
+# Tuesday of the 5th week after Pentecost
+407552d9 | Martes de la 5.ª semana después de Pentecostés
+
+# Wednesday of the 5th week after Pentecost
+0bcf64f9 | Miércoles de la 5.ª semana después de Pentecostés
+
+# Thursday of the 5th week after Pentecost
+6bea85f6 | Jueves de la 5.ª semana después de Pentecostés
+
+# Friday of the 5th week after Pentecost
+ccf7076b | Viernes de la 5.ª semana después de Pentecostés
+
+# Saturday of the 5th week after Pentecost
+181cc502 | Sábado de la 5.ª semana después de Pentecostés
+
+# 5th Sunday after Pentecost
+f0324feb | 5.º domingo después de Pentecostés
+
+# Monday of the 6th week after Pentecost
+e0239eb1 | Lunes de la 6.ª semana después de Pentecostés
+
+# Tuesday of the 6th week after Pentecost
+b1751639 | Martes de la 6.ª semana después de Pentecostés
+
+# Wednesday of the 6th week after Pentecost
+d1f5ae32 | Miércoles de la 6.ª semana después de Pentecostés
+
+# Thursday of the 6th week after Pentecost
+12918a36 | Jueves de la 6.ª semana después de Pentecostés
+
+# Friday of the 6th week after Pentecost
+bf64f3df | Viernes de la 6.ª semana después de Pentecostés
+
+# Saturday of the 6th week after Pentecost
+86d99317 | Sábado de la 6.ª semana después de Pentecostés
+
+# 6th Sunday after Pentecost
+ecb159e2 | 6.º domingo después de Pentecostés
+
+# Monday of the 7th week after Pentecost
+9e91dc4f | Lunes de la 7.ª semana después de Pentecostés
+
+# Tuesday of the 7th week after Pentecost
+666eeef5 | Martes de la 7.ª semana después de Pentecostés
+
+# Wednesday of the 7th week after Pentecost
+8f46a493 | Miércoles de la 7.ª semana después de Pentecostés
+
+# Thursday of the 7th week after Pentecost
+7f677739 | Jueves de la 7.ª semana después de Pentecostés
+
+# Friday of the 7th week after Pentecost
+c85122d3 | Viernes de la 7.ª semana después de Pentecostés
+
+# Saturday of the 7th week after Pentecost
+34b04e04 | Sábado de la 7.ª semana después de Pentecostés
+
+# 7th Sunday after Pentecost
+2f6ebf3a | 7.º domingo después de Pentecostés
+
+# Monday of the 8th week after Pentecost
+49e0d37c | Lunes de la 8.ª semana después de Pentecostés
+
+# Tuesday of the 8th week after Pentecost
+076f8100 | Martes de la 8.ª semana después de Pentecostés
+
+# Wednesday of the 8th week after Pentecost
+28360e3e | Miércoles de la 8.ª semana después de Pentecostés
+
+# Thursday of the 8th week after Pentecost
+663f3933 | Jueves de la 8.ª semana después de Pentecostés
+
+# Friday of the 8th week after Pentecost
+70365a41 | Viernes de la 8.ª semana después de Pentecostés
+
+# Saturday of the 8th week after Pentecost
+e90f5aa9 | Sábado de la 8.ª semana después de Pentecostés
+
+# 8th Sunday after Pentecost
+2efaad8a | 8.º domingo después de Pentecostés
+
+# Monday of the 9th week after Pentecost
+773a2766 | Lunes de la 9.ª semana después de Pentecostés
+
+# Tuesday of the 9th week after Pentecost
+66da334a | Martes de la 9.ª semana después de Pentecostés
+
+# Wednesday of the 9th week after Pentecost
+f666bfc9 | Miércoles de la 9.ª semana después de Pentecostés
+
+# Thursday of the 9th week after Pentecost
+ac08d969 | Jueves de la 9.ª semana después de Pentecostés
+
+# Friday of the 9th week after Pentecost
+fe7e54c9 | Viernes de la 9.ª semana después de Pentecostés
+
+# Saturday of the 9th week after Pentecost
+20a34f95 | Sábado de la 9.ª semana después de Pentecostés
+
+# 9th Sunday after Pentecost
+912bccff | 9.º domingo después de Pentecostés
+
+# Monday of the 10th week after Pentecost
+3088b601 | Lunes de la 10.ª semana después de Pentecostés
+
+# Tuesday of the 10th week after Pentecost
+a502b85e | Martes de la 10.ª semana después de Pentecostés
+
+# Wednesday of the 10th week after Pentecost
+edff8718 | Miércoles de la 10.ª semana después de Pentecostés
+
+# Thursday of the 10th week after Pentecost
+b35d2611 | Jueves de la 10.ª semana después de Pentecostés
+
+# Friday of the 10th week after Pentecost
+4cc6c2c1 | Viernes de la 10.ª semana después de Pentecostés
+
+# Saturday of the 10th week after Pentecost
+1814c7b1 | Sábado de la 10.ª semana después de Pentecostés
+
+# 10th Sunday after Pentecost
+21268c0a | 10.º domingo después de Pentecostés
+
+# Monday of the 11th week after Pentecost
+5eb18760 | Lunes de la 11.ª semana después de Pentecostés
+
+# Tuesday of the 11th week after Pentecost
+4d45da00 | Martes de la 11.ª semana después de Pentecostés
+
+# Wednesday of the 11th week after Pentecost
+f268bd98 | Miércoles de la 11.ª semana después de Pentecostés
+
+# Thursday of the 11th week after Pentecost
+52820ec9 | Jueves de la 11.ª semana después de Pentecostés
+
+# Friday of the 11st week after Pentecost
+8005aeb0 | Viernes de la 11.ª semana después de Pentecostés
+
+# Saturday of the 11th week after Pentecost
+9986e11c | Sábado de la 11.ª semana después de Pentecostés
+
+# 11th Sunday after Pentecost
+a37adcee | 11.º domingo después de Pentecostés
+
+# Monday of the 12nd week after Pentecost
+68f8c0d5 | Lunes de la 12.ª semana después de Pentecostés
+
+# Tuesday of the 12nd week after Pentecost
+95a7b840 | Martes de la 12.ª semana después de Pentecostés
+
+# Wednesday of the 12nd week after Pentecost
+901608ef | Miércoles de la 12.ª semana después de Pentecostés
+
+# Thursday of the 12nd week after Pentecost
+7fd38fcd | Jueves de la 12.ª semana después de Pentecostés
+
+# Friday of the 12nd week after Pentecost
+81c1dc0f | Viernes de la 12.ª semana después de Pentecostés
+
+# Saturday of the 12nd week after Pentecost
+080c85df | Sábado de la 12.ª semana después de Pentecostés
+
+# 12nd Sunday after Pentecost
+326825cb | 12.º domingo después de Pentecostés
+
+# Monday of the 13th week after Pentecost
+bb9a2995 | Lunes de la 13.ª semana después de Pentecostés
+
+# Tuesday of the 13th week after Pentecost
+9378c24c | Martes de la 13.ª semana después de Pentecostés
+
+# Wednesday of the 13th week after Pentecost
+e12dbad2 | Miércoles de la 13.ª semana después de Pentecostés
+
+# Thursday of the 13th week after Pentecost
+16fd7997 | Jueves de la 13.ª semana después de Pentecostés
+
+# Friday of the 13th week after Pentecost
+8b268ae4 | Viernes de la 13.ª semana después de Pentecostés
+
+# Saturday of the 13th week after Pentecost
+aca3576c | Sábado de la 13.ª semana después de Pentecostés
+
+# 13th Sunday after Pentecost
+1ae205ab | 13.º domingo después de Pentecostés
+
+# Monday of the 14th week after Pentecost
+7cd42378 | Lunes de la 14.ª semana después de Pentecostés
+
+# Tuesday of the 14th week after Pentecost
+8f46f96c | Martes de la 14.ª semana después de Pentecostés
+
+# Wednesday of the 14th week after Pentecost
+6ce42e60 | Miércoles de la 14.ª semana después de Pentecostés
+
+# Thursday of the 14th week after Pentecost
+991aa53e | Jueves de la 14.ª semana después de Pentecostés
+
+# Friday of the 14th week after Pentecost
+d0ee7076 | Viernes de la 14.ª semana después de Pentecostés
+
+# Saturday of the 14th week after Pentecost
+ed76f1bf | Sábado de la 14.ª semana después de Pentecostés
+
+# 14th Sunday after Pentecost
+ede0d5e7 | 14.º domingo después de Pentecostés
+
+# Monday of the 15th week after Pentecost
+44059cda | Lunes de la 15.ª semana después de Pentecostés
+
+# Tuesday of the 15th week after Pentecost
+4cd3726d | Martes de la 15.ª semana después de Pentecostés
+
+# Wednesday of the 15th week after Pentecost
+c6c5adac | Miércoles de la 15.ª semana después de Pentecostés
+
+# Thursday of the 15th week after Pentecost
+c884a5f9 | Jueves de la 15.ª semana después de Pentecostés
+
+# Friday of the 15th week after Pentecost
+81159963 | Viernes de la 15.ª semana después de Pentecostés
+
+# Saturday of the 15th week after Pentecost
+a4a9488f | Sábado de la 15.ª semana después de Pentecostés
+
+# 15th Sunday after Pentecost
+d0455cf9 | 15.º domingo después de Pentecostés
+
+# Monday of the 16th week after Pentecost
+1b72a2e3 | Lunes de la 16.ª semana después de Pentecostés
+
+# Tuesday of the 16th week after Pentecost
+39f1f954 | Martes de la 16.ª semana después de Pentecostés
+
+# Wednesday of the 16th week after Pentecost
+c43628ca | Miércoles de la 16.ª semana después de Pentecostés
+
+# Thursday of the 16th week after Pentecost
+abfbd651 | Jueves de la 16.ª semana después de Pentecostés
+
+# Friday of the 16th week after Pentecost
+71567a3c | Viernes de la 16.ª semana después de Pentecostés
+
+# Saturday of the 16th week after Pentecost
+9b2501d1 | Sábado de la 16.ª semana después de Pentecostés
+
+# 16th Sunday after Pentecost
+4393a4a1 | 16.º domingo después de Pentecostés
+
+# Monday of the 17th week after Pentecost
+2878a93d | Lunes de la 17.ª semana después de Pentecostés
+
+# Tuesday of the 17th week after Pentecost
+8f957f33 | Martes de la 17.ª semana después de Pentecostés
+
+# Wednesday of the 17th week after Pentecost
+b00c6733 | Miércoles de la 17.ª semana después de Pentecostés
+
+# Thursday of the 17th week after Pentecost
+bd6f3201 | Jueves de la 17.ª semana después de Pentecostés
+
+# Friday of the 17th week after Pentecost
+45d9ebd6 | Viernes de la 17.ª semana después de Pentecostés
+
+# Saturday of the 17th week after Pentecost
+c879ca4c | Sábado de la 17.ª semana después de Pentecostés
+
+# 17th Sunday after Pentecost
+efc4616a | 17.º domingo después de Pentecostés
+
+# Monday of the 18th week after Pentecost
+46ae8f56 | Lunes de la 18.ª semana después de Pentecostés
+
+# Tuesday of the 18th week after Pentecost
+daab36ed | Martes de la 18.ª semana después de Pentecostés
+
+# Wednesday of the 18th week after Pentecost
+08781bd8 | Miércoles de la 18.ª semana después de Pentecostés
+
+# Thursday of the 18th week after Pentecost
+e061db8a | Jueves de la 18.ª semana después de Pentecostés
+
+# Friday of the 18th week after Pentecost
+a419e331 | Viernes de la 18.ª semana después de Pentecostés
+
+# Saturday of the 18th week after Pentecost
+68d8186b | Sábado de la 18.ª semana después de Pentecostés
+
+# 18th Sunday after Pentecost
+78b8054f | 18.º domingo después de Pentecostés
+
+# Monday of the 19th week after Pentecost
+48110813 | Lunes de la 19.ª semana después de Pentecostés
+
+# Tuesday of the 19th week after Pentecost
+38e45ba5 | Martes de la 19.ª semana después de Pentecostés
+
+# Wednesday of the 19th week after Pentecost
+2182d7dc | Miércoles de la 19.ª semana después de Pentecostés
+
+# Thursday of the 19th week after Pentecost
+9b00fca4 | Jueves de la 19.ª semana después de Pentecostés
+
+# Friday of the 19th week after Pentecost
+597f685b | Viernes de la 19.ª semana después de Pentecostés
+
+# Saturday of the 19th week after Pentecost
+4a09aaac | Sábado de la 19.ª semana después de Pentecostés
+
+# 19th Sunday after Pentecost
+5c07bdfa | 19.º domingo después de Pentecostés
+
+# Monday of the 20th week after Pentecost
+ea7dffb3 | Lunes de la 20.ª semana después de Pentecostés
+
+# Tuesday of the 20th week after Pentecost
+750848a4 | Martes de la 20.ª semana después de Pentecostés
+
+# Wednesday of the 20th week after Pentecost
+1e1996bd | Miércoles de la 20.ª semana después de Pentecostés
+
+# Thursday of the 20th week after Pentecost
+3996fa9f | Jueves de la 20.ª semana después de Pentecostés
+
+# Friday of the 20th week after Pentecost
+baeb07c9 | Viernes de la 20.ª semana después de Pentecostés
+
+# Saturday of the 20th week after Pentecost
+433262a8 | Sábado de la 20.ª semana después de Pentecostés
+
+# 20th Sunday after Pentecost
+f25b4bf1 | 20.º domingo después de Pentecostés
+
+# Monday of the 21st week after Pentecost
+54880045 | Lunes de la 21.ª semana después de Pentecostés
+
+# Tuesday of the 21st week after Pentecost
+3777e1c6 | Martes de la 21.ª semana después de Pentecostés
+
+# Wednesday of the 21st week after Pentecost
+0e2ae385 | Miércoles de la 21.ª semana después de Pentecostés
+
+# Thursday of the 21st week after Pentecost
+90135b0d | Jueves de la 21.ª semana después de Pentecostés
+
+# Friday of the 21st week after Pentecost
+ef6094ce | Viernes de la 21.ª semana después de Pentecostés
+
+# Saturday of the 21st week after Pentecost
+c6f95e68 | Sábado de la 21.ª semana después de Pentecostés
+
+# 21st Sunday after Pentecost
+ad65fc33 | 21.º domingo después de Pentecostés
+
+# Monday of the 22nd week after Pentecost
+341a8596 | Lunes de la 22.ª semana después de Pentecostés
+
+# Tuesday of the 22nd week after Pentecost
+a4178508 | Martes de la 22.ª semana después de Pentecostés
+
+# Wednesday of the 22nd week after Pentecost
+ffb31cf3 | Miércoles de la 22.ª semana después de Pentecostés
+
+# Thursday of the 22nd week after Pentecost
+1b0a7580 | Jueves de la 22.ª semana después de Pentecostés
+
+# Friday of the 22nd week after Pentecost
+e71dc2d4 | Viernes de la 22.ª semana después de Pentecostés
+
+# Saturday of the 22nd week after Pentecost
+14ef1bc3 | Sábado de la 22.ª semana después de Pentecostés
+
+# 22nd Sunday after Pentecost
+893f84b0 | 22.º domingo después de Pentecostés
+
+# Monday of the 23rd week after Pentecost
+747b1490 | Lunes de la 23.ª semana después de Pentecostés
+
+# Tuesday of the 23rd week after Pentecost
+a8c20d63 | Martes de la 23.ª semana después de Pentecostés
+
+# Wednesday of the 23rd week after Pentecost
+9a148362 | Miércoles de la 23.ª semana después de Pentecostés
+
+# Thursday of the 23rd week after Pentecost
+04dc0279 | Jueves de la 23.ª semana después de Pentecostés
+
+# Friday of the 23rd week after Pentecost
+c39c74c6 | Viernes de la 23.ª semana después de Pentecostés
+
+# Saturday of the 23rd week after Pentecost
+0ef3c9ae | Sábado de la 23.ª semana después de Pentecostés
+
+# 23rd Sunday after Pentecost
+4ede8985 | 23.º domingo después de Pentecostés
+
+# Monday of the 24th week after Pentecost
+a2469f5f | Lunes de la 24.ª semana después de Pentecostés
+
+# Tuesday of the 24th week after Pentecost
+09595c2a | Martes de la 24.ª semana después de Pentecostés
+
+# Wednesday of the 24th week after Pentecost
+8ff90d28 | Miércoles de la 24.ª semana después de Pentecostés
+
+# Thursday of the 24th week after Pentecost
+b85d1e02 | Jueves de la 24.ª semana después de Pentecostés
+
+# Friday of the 24th week after Pentecost
+aa271d96 | Viernes de la 24.ª semana después de Pentecostés
+
+# Saturday of the 24th week after Pentecost
+a362ce7e | Sábado de la 24.ª semana después de Pentecostés
+
+# 24th Sunday after Pentecost
+1902c5df | 24.º domingo después de Pentecostés
+
+# Monday of the 25th week after Pentecost
+4d849062 | Lunes de la 25.ª semana después de Pentecostés
+
+# Tuesday of the 25th week after Pentecost
+76452ec6 | Martes de la 25.ª semana después de Pentecostés
+
+# Wednesday of the 25th week after Pentecost
+6fbfe160 | Miércoles de la 25.ª semana después de Pentecostés
+
+# Thursday of the 25th week after Pentecost
+ae44b945 | Jueves de la 25.ª semana después de Pentecostés
+
+# Friday of the 25th week after Pentecost
+b9beed61 | Viernes de la 25.ª semana después de Pentecostés
+
+# Saturday of the 25th week after Pentecost
+b5940e0c | Sábado de la 25.ª semana después de Pentecostés
+
+# 25th Sunday after Pentecost
+3b03496a | 25.º domingo después de Pentecostés
+
+# Monday of the 26th week after Pentecost
+9653bb51 | Lunes de la 26.ª semana después de Pentecostés
+
+# Tuesday of the 26th week after Pentecost
+352a09b4 | Martes de la 26.ª semana después de Pentecostés
+
+# Wednesday of the 26th week after Pentecost
+ebfc71e5 | Miércoles de la 26.ª semana después de Pentecostés
+
+# Thursday of the 26th week after Pentecost
+be813a5e | Jueves de la 26.ª semana después de Pentecostés
+
+# Friday of the 26th week after Pentecost
+c8a6444c | Viernes de la 26.ª semana después de Pentecostés
+
+# Saturday of the 26th week after Pentecost
+c8cf95ec | Sábado de la 26.ª semana después de Pentecostés
+
+# 26th Sunday after Pentecost
+f944f503 | 26.º domingo después de Pentecostés
+
+# Monday of the 27th week after Pentecost
+f298e4b2 | Lunes de la 27.ª semana después de Pentecostés
+
+# Tuesday of the 27th week after Pentecost
+f40b99e6 | Martes de la 27.ª semana después de Pentecostés
+
+# Wednesday of the 27th week after Pentecost
+a7f2e236 | Miércoles de la 27.ª semana después de Pentecostés
+
+# Thursday of the 27th week after Pentecost
+d0233775 | Jueves de la 27.ª semana después de Pentecostés
+
+# Friday of the 27th week after Pentecost
+ccaf7cb9 | Viernes de la 27.ª semana después de Pentecostés
+
+# Saturday of the 27th week after Pentecost
+ffe1bdab | Sábado de la 27.ª semana después de Pentecostés
+
+# 27th Sunday after Pentecost
+5400b4ed | 27.º domingo después de Pentecostés
+
+# Monday of the 28th week after Pentecost
+07985eee | Lunes de la 28.ª semana después de Pentecostés
+
+# Tuesday of the 28th week after Pentecost
+9d9eceb9 | Martes de la 28.ª semana después de Pentecostés
+
+# Wednesday of the 28th week after Pentecost
+dbf29d90 | Miércoles de la 28.ª semana después de Pentecostés
+
+# Thursday of the 28th week after Pentecost
+d08ed7c5 | Jueves de la 28.ª semana después de Pentecostés
+
+# Friday of the 28th week after Pentecost
+c55a57b5 | Viernes de la 28.ª semana después de Pentecostés
+
+# Saturday of the 28th week after Pentecost
+3c837e3e | Sábado de la 28.ª semana después de Pentecostés
+
+# 28th Sunday after Pentecost
+2f47887e | 28.º domingo después de Pentecostés
+
+# Monday of the 29th week after Pentecost
+68ef41c9 | Lunes de la 29.ª semana después de Pentecostés
+
+# Tuesday of the 29th week after Pentecost
+ad22fa72 | Martes de la 29.ª semana después de Pentecostés
+
+# Wednesday of the 29th week after Pentecost
+d2d2186c | Miércoles de la 29.ª semana después de Pentecostés
+
+# Thursday of the 29th week after Pentecost
+49cf59fb | Jueves de la 29.ª semana después de Pentecostés
+
+# Friday of the 29th week after Pentecost
+b071e3fb | Viernes de la 29.ª semana después de Pentecostés
+
+# Saturday of the 29th week after Pentecost
+03f5ab2c | Sábado de la 29.ª semana después de Pentecostés
+
+# 29th Sunday after Pentecost
+590df094 | 29.º domingo después de Pentecostés
+
+# Monday of the 30th week after Pentecost
+12546755 | Lunes de la 30.ª semana después de Pentecostés
+
+# Tuesday of the 30th week after Pentecost
+b201bc5e | Martes de la 30.ª semana después de Pentecostés
+
+# Wednesday of the 30th week after Pentecost
+ac9887ef | Miércoles de la 30.ª semana después de Pentecostés
+
+# Thursday of the 30th week after Pentecost
+014b7aa5 | Jueves de la 30.ª semana después de Pentecostés
+
+# Friday of the 30th week after Pentecost
+aae29f2b | Viernes de la 30.ª semana después de Pentecostés
+
+# Saturday of the 30th week after Pentecost
+903d1cb3 | Sábado de la 30.ª semana después de Pentecostés
+
+# 30th Sunday after Pentecost
+45cde469 | 30.º domingo después de Pentecostés
+
+# Monday of the 31st week after Pentecost
+777dc0c7 | Lunes de la 31.ª semana después de Pentecostés
+
+# Tuesday of the 31st week after Pentecost
+75e20c6c | Martes de la 31.ª semana después de Pentecostés
+
+# Wednesday of the 31st week after Pentecost
+874a4111 | Miércoles de la 31.ª semana después de Pentecostés
+
+# Thursday of the 31st week after Pentecost
+cc30886c | Jueves de la 31.ª semana después de Pentecostés
+
+# Friday of the 31st week after Pentecost
+a222b1e0 | Viernes de la 31.ª semana después de Pentecostés
+
+# Saturday of the 31st week after Pentecost
+7c00353a | Sábado de la 31.ª semana después de Pentecostés
+
+# 31st Sunday after Pentecost
+b5f9396f | 31.º domingo después de Pentecostés
+
+# Monday of the 32nd week after Pentecost
+ccf6c0c8 | Lunes de la 32.ª semana después de Pentecostés
+
+# Tuesday of the 32nd week after Pentecost
+b4f9b7d7 | Martes de la 32.ª semana después de Pentecostés
+
+# Wednesday of the 32nd week after Pentecost
+6718e11a | Miércoles de la 32.ª semana después de Pentecostés
+
+# Thursday of the 32nd week after Pentecost
+48fc32f6 | Jueves de la 32.ª semana después de Pentecostés
+
+# Friday of the 32nd week after Pentecost
+00645b7b | Viernes de la 32.ª semana después de Pentecostés
+
+# Saturday of the 32nd week after Pentecost
+899c76d2 | Sábado de la 32.ª semana después de Pentecostés
+
+# 32nd Sunday after Pentecost
+a0b2d912 | 32.º domingo después de Pentecostés
+
+# Monday of the 33rd week after Pentecost
+1b8447bc | Lunes de la 33.ª semana después de Pentecostés
+
+# Tuesday of the 33rd week after Pentecost
+4bfbe074 | Martes de la 33.ª semana después de Pentecostés
+
+# Wednesday of the 33rd week after Pentecost
+997c4af1 | Miércoles de la 33.ª semana después de Pentecostés
+
+# Thursday of the 33rd week after Pentecost
+78aaa258 | Jueves de la 33.ª semana después de Pentecostés
+
+# Friday of the 33rd week after Pentecost
+26bdf39a | Viernes de la 33.ª semana después de Pentecostés
+
+# Saturday of the 33rd week after Pentecost
+55c5adc2 | Sábado de la 33.ª semana después de Pentecostés
+
+# 33rd Sunday after Pentecost
+e1420d55 | 33.º domingo después de Pentecostés
+
+# Monday of the 34th week after Pentecost
+993b9741 | Lunes de la 34.ª semana después de Pentecostés
+
+# Tuesday of the 34th week after Pentecost
+96c373bc | Martes de la 34.ª semana después de Pentecostés
+
+# Wednesday of the 34th week after Pentecost
+ab3554f0 | Miércoles de la 34.ª semana después de Pentecostés
+
+# Thursday of the 34th week after Pentecost
+cbe9bb90 | Jueves de la 34.ª semana después de Pentecostés
+
+# Friday of the 34th week after Pentecost
+c2fa6671 | Viernes de la 34.ª semana después de Pentecostés
+
+# Saturday of the 34th week after Pentecost
+0420e8a3 | Sábado de la 34.ª semana después de Pentecostés
+
+# 34th Sunday after Pentecost
+ac1b6975 | 34.º domingo después de Pentecostés
+
+# Monday of the 35th week after Pentecost
+11d60061 | Lunes de la 35.ª semana después de Pentecostés
+
+# Tuesday of the 35th week after Pentecost
+870561cb | Martes de la 35.ª semana después de Pentecostés
+
+# Wednesday of the 35th week after Pentecost
+c1cea099 | Miércoles de la 35.ª semana después de Pentecostés
+
+# Thursday of the 35th week after Pentecost
+bc1ea489 | Jueves de la 35.ª semana después de Pentecostés
+
+# Friday of the 35th week after Pentecost
+0cd48f93 | Viernes de la 35.ª semana después de Pentecostés
+
+# Saturday of the 35th week after Pentecost
+a6d90298 | Sábado de la 35.ª semana después de Pentecostés
+
+# 35th Sunday after Pentecost
+431de3d6 | 35.º domingo después de Pentecostés
+
+# Monday of the 36th week after Pentecost
+783e9926 | Lunes de la 36.ª semana después de Pentecostés
+
+# Tuesday of the 36th week after Pentecost
+61ea2218 | Martes de la 36.ª semana después de Pentecostés
+
+# Wednesday of the 36th week after Pentecost
+2e56c35e | Miércoles de la 36.ª semana después de Pentecostés
+
+# Thursday of the 36th week after Pentecost
+a181cb5d | Jueves de la 36.ª semana después de Pentecostés
+
+# Friday of the 36th week after Pentecost
+7f713a34 | Viernes de la 36.ª semana después de Pentecostés
+
+# Saturday of the 36th week after Pentecost
+f0c2ede4 | Sábado de la 36.ª semana después de Pentecostés
+
+# 36th Sunday after Pentecost
+5edf9318 | 36.º domingo después de Pentecostés
+
+# Monday of the 37th week after Pentecost
+22ed4bab | Lunes de la 37.ª semana después de Pentecostés
+
+# Tuesday of the 37th week after Pentecost
+89fabd16 | Martes de la 37.ª semana después de Pentecostés
+
+# Wednesday of the 37th week after Pentecost
+80fb8bbd | Miércoles de la 37.ª semana después de Pentecostés
+
+# Thursday of the 37th week after Pentecost
+4f8335c2 | Jueves de la 37.ª semana después de Pentecostés
+
+# Friday of the 37th week after Pentecost
+f883b9a7 | Viernes de la 37.ª semana después de Pentecostés
+
+# Saturday of the 37th week after Pentecost
+d268e563 | Sábado de la 37.ª semana después de Pentecostés
+
+# 37th Sunday after Pentecost
+8cf84fda | 37.º domingo después de Pentecostés
+
+# Monday of the 38th week after Pentecost
+819f4253 | Lunes de la 38.ª semana después de Pentecostés
+
+# Tuesday of the 38th week after Pentecost
+9a5ed1ef | Martes de la 38.ª semana después de Pentecostés
+
+# Wednesday of the 38th week after Pentecost
+bba8cc96 | Miércoles de la 38.ª semana después de Pentecostés
+
+# Thursday of the 38th week after Pentecost
+7b9463e5 | Jueves de la 38.ª semana después de Pentecostés
+
+# Friday of the 38th week after Pentecost
+e1952bb8 | Viernes de la 38.ª semana después de Pentecostés
+
+# Saturday of the 38th week after Pentecost
+cf3d1798 | Sábado de la 38.ª semana después de Pentecostés
+
+# 38th Sunday after Pentecost
+21f0ddf4 | 38.º domingo después de Pentecostés
+
+# Monday of the 39th week after Pentecost
+e1353be7 | Lunes de la 39.ª semana después de Pentecostés
+
+# Tuesday of the 39th week after Pentecost
+a42e34ae | Martes de la 39.ª semana después de Pentecostés
+
+# Wednesday of the 39th week after Pentecost
+595258e9 | Miércoles de la 39.ª semana después de Pentecostés
+
+# Thursday of the 39th week after Pentecost
+733a884b | Jueves de la 39.ª semana después de Pentecostés
+
+# Friday of the 39th week after Pentecost
+3533f02b | Viernes de la 39.ª semana después de Pentecostés
+
+# Saturday of the 39th week after Pentecost
+b6fa248a | Sábado de la 39.ª semana después de Pentecostés
+
+# 39th Sunday after Pentecost
+f88ad88d | 39.º domingo después de Pentecostés
+
+# Monday of the 40th week after Pentecost
+65ae05fb | Lunes de la 40.ª semana después de Pentecostés
+
+# Tuesday of the 40th week after Pentecost
+257e0e97 | Martes de la 40.ª semana después de Pentecostés
+
+# Wednesday of the 40th week after Pentecost
+4e021089 | Miércoles de la 40.ª semana después de Pentecostés
+
+# Thursday of the 40th week after Pentecost
+9e053f65 | Jueves de la 40.ª semana después de Pentecostés
+
+# Friday of the 40th week after Pentecost
+c81f3043 | Viernes de la 40.ª semana después de Pentecostés
+
+# Saturday of the 40th week after Pentecost
+b5cb78c3 | Sábado de la 40.ª semana después de Pentecostés
+
+# 40th Sunday after Pentecost
+44170608 | 40.º domingo después de Pentecostés
+
+# Monday of the 41st week after Pentecost
+7c35a961 | Lunes de la 41.ª semana después de Pentecostés
+
+# Tuesday of the 41st week after Pentecost
+0feffc17 | Martes de la 41.ª semana después de Pentecostés
+
+# Wednesday of the 41st week after Pentecost
+934ae4c5 | Miércoles de la 41.ª semana después de Pentecostés
+
+# Thursday of the 41st week after Pentecost
+7d927fdd | Jueves de la 41.ª semana después de Pentecostés
+
+# Friday of the 41st week after Pentecost
+bf040d33 | Viernes de la 41.ª semana después de Pentecostés
+
+# Saturday of the 41st week after Pentecost
+cb8d4c76 | Sábado de la 41.ª semana después de Pentecostés
+
+# 41st Sunday after Pentecost
+d4639a7c | 41.º domingo después de Pentecostés
+
+# Monday of the 42nd week after Pentecost
+40de1bf5 | Lunes de la 42.ª semana después de Pentecostés
+
+# Tuesday of the 42nd week after Pentecost
+84b258e6 | Martes de la 42.ª semana después de Pentecostés
+
+# Wednesday of the 42nd week after Pentecost
+d203e8af | Miércoles de la 42.ª semana después de Pentecostés
+
+# Thursday of the 42nd week after Pentecost
+d6ce71d3 | Jueves de la 42.ª semana después de Pentecostés
+
+# Friday of the 42nd week after Pentecost
+cb433c5a | Viernes de la 42.ª semana después de Pentecostés
+
+# Saturday of the 42nd week after Pentecost
+b28889fc | Sábado de la 42.ª semana después de Pentecostés
+
+# 42nd Sunday after Pentecost
+4ac7deab | 42.º domingo después de Pentecostés
+
+# Monday of the 43rd week after Pentecost
+cf56f708 | Lunes de la 43.ª semana después de Pentecostés
+
+# Tuesday of the 43rd week after Pentecost
+60eadba6 | Martes de la 43.ª semana después de Pentecostés
+
+# Wednesday of the 43rd week after Pentecost
+052e52fe | Miércoles de la 43.ª semana después de Pentecostés
+
+# Thursday of the 43rd week after Pentecost
+48d554c1 | Jueves de la 43.ª semana después de Pentecostés
+
+# Friday of the 43rd week after Pentecost
+f1aac614 | Viernes de la 43.ª semana después de Pentecostés
+
+# Saturday of the 43rd week after Pentecost
+c1f9158c | Sábado de la 43.ª semana después de Pentecostés
+
+# 43rd Sunday after Pentecost
+2540a215 | 43.º domingo después de Pentecostés
+
+# Monday of the 44th week after Pentecost
+09509670 | Lunes de la 44.ª semana después de Pentecostés
+
+# Tuesday of the 44th week after Pentecost
+37284ede | Martes de la 44.ª semana después de Pentecostés
+
+# Wednesday of the 44th week after Pentecost
+f325bcb3 | Miércoles de la 44.ª semana después de Pentecostés
+
+# Thursday of the 44th week after Pentecost
+98e0c372 | Jueves de la 44.ª semana después de Pentecostés
+
+# Friday of the 44th week after Pentecost
+4106f563 | Viernes de la 44.ª semana después de Pentecostés
+
+# Saturday of the 44th week after Pentecost
+6bf20f8f | Sábado de la 44.ª semana después de Pentecostés
+
+# 44th Sunday after Pentecost
+fc441c7f | 44.º domingo después de Pentecostés
+
+# Circumcision of Our Lord; St Basil the Great
+9e59cd20 | Circuncisión de Nuestro Señor; san Basilio el Grande
+
+# Repose of St Seraphim of Sarov
+9d78da92 | Tránsito de san Serafín de Sarov
+
+# Theophany of Our Lord and Savior Jesus Christ
+4a943e7b | Teofanía de Nuestro Señor y Salvador Jesucristo
+
+# Synaxis of St John the Baptist
+76fcb281 | Sinaxis de san Juan Bautista
+
+# Ven. Theodosius the Great
+1888064c | San Teodosio el Grande, venerable
+
+# Ven. Godbearing Anthony the Great
+6aee3d90 | San Antonio el Grande, venerable portador de Dios
+
+# Ven. Euthymius the Great
+50370271 | San Eutimio el Grande, venerable
+
+# St Gregory the Theologian
+a0938df7 | San Gregorio el Teólogo
+
+# Transl. Relics of St John Chrysostom
+faca6ad5 | Traslado de las reliquias de san Juan Crisóstomo
+
+# Synaxis 3 Hierarchs: Basil the Great, Gregory the Theologian, John Chrysostom
+c0400372 | Sinaxis de los 3 Jerarcas: Basilio el Grande, Gregorio el Teólogo, Juan Crisóstomo
+
+# Meeting of Christ in the Temple
+e283187b | Encuentro de Cristo en el Templo
+
+# Repose St Theodosius of Chernigov
+5f575561 | Tránsito de san Teodosio de Chernígov
+
+# 1st and 2nd Finding Honorable Head of St John the Baptist
+f5932a24 | 1.er y 2.º hallazgo de la venerable cabeza de san Juan Bautista
+
+# St Raphael Bishop of Brooklyn
+aacb6a42 | San Rafael, obispo de Brooklyn
+
+# Holy Forty Martyrs of Sebaste
+313b8cb9 | Los Santos Cuarenta Mártires de Sebaste
+
+# Forefeast of Annunciation
+400f1f2a | Antefiesta de la Anunciación
+
+# Annunciation Most Holy Theotokos
+e4ccc822 | Anunciación de la Santísima Theotokos
+
+# Repose St Innocent, Metr. Moscow and Apostle to Americas
+fa5f438c | Tránsito de san Inocencio, metropolita de Moscú y apóstol de América
+
+# Repose St. Tikhon, Patriarch of Moscow, Enlightener N. America
+0ef751ed | Tránsito de san Tijón, patriarca de Moscú, iluminador de Norteamérica
+
+# Holy Greatmartyr, Victorybearer and Wonderworker George
+84b7812a | San Jorge, santo gran mártir, portador de la victoria y taumaturgo
+
+# Holy Apostle and Evangelist Mark
+f425fbd2 | Santo apóstol y evangelista Marcos
+
+# Holy Apostle James, Brother of St John
+472d84b8 | Santo apóstol Santiago, hermano de san Juan
+
+# Ven. Theodosius, Abbot of the Kiev Caves
+bf1e11bd | San Teodosio, venerable, abad de las Cuevas de Kiev
+
+# St Alexis Toth, Confessor and Defender of Orthodoxy in America
+dc681f5a | San Alexis Toth, confesor y defensor de la ortodoxia en América
+
+# Holy Apostle John the Theologian
+a3cd5f69 | Santo apóstol Juan el Teólogo
+
+# Apostle Simeon the Zealot
+d32c3a80 | Apóstol Simón el Zelote
+
+# SS Cyril and Methodius, Apostles to the Slavs
+2865da50 | Santos Cirilo y Metodio, apóstoles de los eslavos
+
+# SS Constantine and Helen, Equals-to-the-Apostles
+ce417320 | Santos Constantino y Helena, iguales a los apóstoles
+
+# 3rd Finding of the Head of St John the Baptist
+bc3bb990 | 3.er hallazgo de la cabeza de san Juan Bautista
+
+# Holy Apostles Bartholomew and Barnabas
+8afe36f6 | Santos apóstoles Bartolomé y Bernabé
+
+# Holy Apostle Jude, Brother of the Lord
+b4ee2e1e | Santo apóstol Judas, hermano del Señor
+
+# Nativity of St John the Baptist
+bcf22a26 | Natividad de san Juan Bautista
+
+# Holy Apostles Peter and Paul
+b6684d4d | Santos apóstoles Pedro y Pablo
+
+# Synaxis of the Twelve Apostles
+e0e981fd | Sinaxis de los Doce Apóstoles
+
+# Unc. Rel. Ven. Sergius of Radonezh; Ven. Athanasius of Athos
+918e5dc3 | Hallazgo de las reliquias de san Sergio de Rádonezh; san Atanasio del Athos
+
+# Ven. Anthony of the Kiev Caves
+92570e9b | San Antonio de las Cuevas de Kiev, venerable
+
+# Great Prince Vladimir, Equal-to-the-Apostles, Enlightener of the Lands of Rus
+594b98d6 | Gran príncipe Vladimiro, igual a los apóstoles, iluminador de las tierras de la Rus’
+
+# Unc. Rel. Ven. Seraphim of Sarov
+a6b1a48a | Hallazgo de las reliquias de san Serafín de Sarov
+
+# Holy Prophet Elijah
+cbf47746 | Santo profeta Elías
+
+# Martyrs Boris and Gleb, Passionbearers
+0885110d | Mártires Borís y Gleb, portadores de la pasión
+
+# Repose of St Jacob Netsvetov, Enlightener of the Peoples of Alaska
+951ccefc | Tránsito de san Jacobo Netsvetov, iluminador de los pueblos de Alaska
+
+# Greatmartyr and Healer Panteleimon
+2ecb1613 | Gran mártir y sanador Pantaleón
+
+# Procession of the Lifegiving Cross; 7 Maccabean Martyrs
+0a54aa40 | Procesión de la Cruz vivificante; los 7 mártires Macabeos
+
+# Transfiguration of Our Lord
+54464d4f | Transfiguración de Nuestro Señor
+
+# Ven. Herman of Alaska, Wonderworker of All America
+02705dfb | San Germán de Alaska, venerable, taumaturgo de toda América
+
+# St Tikhon of Zadonsk
+e550f2ee | San Tijón de Zadonsk
+
+# Dormition of the Most-Holy Theotokos
+73f3ae5a | Dormición de la Santísima Theotokos
+
+# Image of Christ Not Made by Hands
+6d899a0b | Imagen de Cristo no hecha por mano humana
+
+# Ven. Job of Pochaev
+2c18ad3e | San Job de Pocháiv, venerable
+
+# Beheading of St John the Baptist
+8cda4056 | Degollación de san Juan Bautista
+
+# Church New Year; Ven. Simeon the Stylite (The Elder)
+a1aefcec | Año Nuevo eclesiástico; san Simeón el Estilita (el Viejo), venerable
+
+# Nativity of the Most-Holy Theotokos
+95abec78 | Natividad de la Santísima Theotokos
+
+# Founding of Church of the Holy Sepulchre
+2b9dc692 | Dedicación de la iglesia del Santo Sepulcro
+
+# Exaltation (Elevation) of the Precious Cross
+834cccce | Exaltación (Elevación) de la Preciosa Cruz
+
+# Conception of St John the Baptist
+e443d242 | Concepción de san Juan Bautista
+
+# Holy New Martyrs of Alaska
+59001f42 | Santos nuevos mártires de Alaska
+
+# Repose of Ven. Sergius of Radonezh
+a9e937c6 | Tránsito de san Sergio de Rádonezh, venerable
+
+# Repose of St John the Theologian
+d12b9996 | Tránsito de san Juan el Teólogo
+
+# Ven. Chariton the Confessor
+881df788 | San Caritón el Confesor, venerable
+
+# Protection (Pokrov) of the Most-Holy Theotokos
+c48085ee | Protección (Pokrov) de la Santísima Theotokos
+
+# St Innocent, Metr. of Moscow / Holy Apostle Thomas
+b64a4333 | San Inocencio, metropolita de Moscú / Santo apóstol Tomás
+
+# St Tikhon, Patriarch of Moscow / Holy Apostle James, Son of Alphaeus
+1308f7e5 | San Tijón, patriarca de Moscú / Santo apóstol Santiago, hijo de Alfeo
+
+# Holy Apostle and Evangelist Luke
+3c459819 | Santo apóstol y evangelista Lucas
+
+# Holy Apostle James, Brother of the Lord
+7a2bc23a | Santo apóstol Santiago, hermano del Señor
+
+# Greatmartyr Demetrius
+7dda5686 | Gran mártir Demetrio
+
+# Hieromartyr John Kochurov
+69c40780 | Hieromártir Juan Kochurov
+
+# Synaxis of Archangel Michael and the Bodiless Powers
+f34985df | Sinaxis del arcángel Miguel y de las potestades incorpóreas
+
+# St John Chrysostom, Archbishop of Constantinople
+448c3c15 | San Juan Crisóstomo, arzobispo de Constantinopla
+
+# Holy Apostle Philip
+92570674 | Santo apóstol Felipe
+
+# Holy Apostle and Evangelist Mathew
+7e04810f | Santo apóstol y evangelista Mateo
+
+# Entry of the Most-Holy Theotokos into the Temple
+1896ee31 | Entrada de la Santísima Theotokos en el Templo
+
+# Rt. Blv. Great Prince Alexander Nevsky
+bae235d5 | Santo y fiel gran príncipe Alejandro Nevski
+
+# Leavetaking of the Entry
+a5fc6fca | Clausura de la Entrada
+
+# Holy Apostle Andrew the First Called
+bc55efbb | Santo apóstol Andrés el Protóclito
+
+# Hieromartyr Alexander Hotovitzky
+c8114e5c | Hieromártir Alejandro Hotovitzky
+
+# Ven. Sabbas the Sanctified
+76f6359e | San Sabas el Santificado, venerable
+
+# St Nicholas the Wonderworker, Abp. of Myra in Lycia
+6bd6c20d | San Nicolás el Taumaturgo, arzobispo de Mira de Licia
+
+# Conception by St Anna of the Theotokos
+1b7a3fd2 | Concepción de la Theotokos por santa Ana
+
+# Repose Ven. Herman of Alaska, Wonderworker of All America
+0ef0f94a | Tránsito de san Germán de Alaska, venerable, taumaturgo de toda América
+
+# Nativity of Christ
+2720b5f2 | Natividad de Cristo
+
+# Synaxis of the Most-Holy Theotokos
+9a7f6cd0 | Sinaxis de la Santísima Theotokos
+
+# Protomartyr Stephen
+c5690e6b | Protomártir Esteban
+
+# Fathers of the 1st Six Ecumenical Councils
+c6d29976 | Padres de los seis primeros concilios ecuménicos
+
+# Fathers of the Seventh Ecumenical Council
+fe7f9ed4 | Padres del Séptimo Concilio Ecuménico
+
+# Memorial (Demetrius) Saturday
+e6953448 | Sábado de los Difuntos (de san Demetrio)
+
+# Synaxis of the Holy Unmercenaries
+1673bfff | Sinaxis de los santos anárgiros
+
+# Saturday before Elevation
+bc6617c0 | Sábado antes de la Exaltación
+
+# Sunday before Elevation
+375ba161 | Domingo antes de la Exaltación
+
+# Saturday after Elevation
+c3461752 | Sábado después de la Exaltación
+
+# Sunday after Elevation
+9be4e182 | Domingo después de la Exaltación
+
+# Sunday of the Forefathers
+9ece5107 | Domingo de los Antepasados
+
+# Saturday before Nativity
+c37185d8 | Sábado antes de la Natividad
+
+# Sunday before Nativity
+6e39ec8f | Domingo antes de la Natividad
+
+# Royal Hours of Nativity
+9b21ce2d | Horas Reales de la Natividad
+
+# Eve of Nativity
+fb42cdeb | Víspera de la Natividad
+
+# Saturday before Nativity – Eve of Nativity
+e6ff5629 | Sábado antes de la Natividad – Víspera de la Natividad
+
+# Sunday before Nativity – Eve of Nativity
+7bf9afa9 | Domingo antes de la Natividad – Víspera de la Natividad
+
+# Saturday after Nativity – Saturday before Theophany
+e0b91373 | Sábado después de la Natividad – Sábado antes de la Teofanía
+
+# Saturday after Nativity
+b4dac348 | Sábado después de la Natividad
+
+# Sunday after Nativity
+50981c7a | Domingo después de la Natividad
+
+# Saturday before Theophany
+301e6af0 | Sábado antes de la Teofanía
+
+# Sunday before Theophany
+c49dbe35 | Domingo antes de la Teofanía
+
+# Royal Hours of Theophany
+fc8070ac | Horas Reales de la Teofanía
+
+# Eve of Theophany
+a7e71942 | Víspera de la Teofanía
+
+# Saturday before Theophany – Eve of Theophany
+67d54577 | Sábado antes de la Teofanía – Víspera de la Teofanía
+
+# Sunday before Theophany – Eve of Theophany
+664ba6b4 | Domingo antes de la Teofanía – Víspera de la Teofanía
+
+# Saturday after Theophany
+49b11490 | Sábado después de la Teofanía
+
+# Sunday after Theophany
+313bc490 | Domingo después de la Teofanía
+
+# New Martyrs and Confessors of Russia
+3ac852fe | Nuevos mártires y confesores de Rusia
+
+# Easter
+26062853 | Pascua
+
+# The Season after Pentecost
+77556d63 | Tiempo después de Pentecostés
+
+# Year One
+c5292f55 | Año primero
+
+# Year Two
+d309f040 | Año segundo
