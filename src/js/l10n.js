@@ -67,6 +67,39 @@ function myths(){
   });
 }
 
+/* ---------- the people directory: each card's dates and role, its summary, and the relation labels and names ---------- */
+var REL = {
+  es: {"Learned from": "Aprendió de", "Taught": "Enseñó a", "Succeeded": "Sucedió a", "Succeeded by": "Le sucedió", "In conflict with": "En conflicto con", "Read more": "Leer más", "Life & times →": "Vida y época →"},
+  pt: {"Learned from": "Aprendeu com", "Taught": "Ensinou", "Succeeded": "Sucedeu a", "Succeeded by": "Sucedido por", "In conflict with": "Em conflito com", "Read more": "Ler mais", "Life & times →": "Vida e época →"},
+  fr: {"Learned from": "A appris de", "Taught": "A enseigné à", "Succeeded": "A succédé à", "Succeeded by": "A eu pour successeur", "In conflict with": "En conflit avec", "Read more": "Lire la suite", "Life & times →": "Vie et époque →"},
+  ar: {"Learned from": "تتلمذ على", "Taught": "علّم", "Succeeded": "خلف", "Succeeded by": "خلفه", "In conflict with": "في خلاف مع", "Read more": "اقرأ المزيد", "Life & times →": "الحياة والعصر ←"}
+};
+function swap(el, html, on, lang){
+  if(!el) return;
+  if(!ORIG.has(el)) ORIG.set(el, el.innerHTML);
+  el.innerHTML = on ? html : ORIG.get(el);
+  if(on){ el.setAttribute("lang", lang); if(lang === "ar") el.setAttribute("dir", "rtl"); else el.removeAttribute("dir"); }
+  else { el.removeAttribute("lang"); el.removeAttribute("dir"); }
+}
+function peoplePage(on){
+  var pe = on && L && L.pe, lang = on && L ? L.lang : "en";
+  if(on && !pe) return;
+  $$("#ref-people .person").forEach(function(c){
+    var t = pe && pe[c.id], body = $(".pbody", c); if(!body) return;
+    var d = $(":scope > .d", body), sm = d && d.nextElementSibling, go = sm && $("a.go", sm);
+    if(on && !t) return;
+    swap(d, t ? esc(t[1]) : "", !!t, lang);
+    if(sm){ var a = go ? go.outerHTML : ""; swap(sm, t ? esc(t[2]) + " " + a : "", !!t, lang); go = $("a.go", sm); if(go) go.setAttribute("aria-label", t ? REL[lang]["Read more"] : "Read more"); }
+    var lb = $(".lifebtn", body); if(lb){ if(!lb.dataset.en) lb.dataset.en = lb.textContent; lb.textContent = on ? (REL[lang][lb.dataset.en] || lb.dataset.en) : lb.dataset.en; }
+    $$(".prels > span", body).forEach(function(r){
+      var i = $("i", r); if(!i) return;
+      if(!i.dataset.en) i.dataset.en = i.textContent;
+      i.textContent = on ? (REL[lang][i.dataset.en] || i.dataset.en) : i.dataset.en;
+      $$(".prel", r).forEach(function(b){ if(!b.dataset.en) b.dataset.en = b.textContent; var u = pe && pe[b.dataset.person]; b.textContent = u ? u[0] : b.dataset.en; });
+    });
+  });
+}
+
 /* ---------- episodes ---------- */
 function episode(a){
   var id = a.id, t = L.ep[id], box = a.querySelector(":scope > .l10n-sum");
@@ -150,12 +183,13 @@ function apply(){
   var a = $("main > article.active");
   if(a && a.id === "ref-glossary") glossaryPage();
   if(a && a.id === "ref-myths") myths();
+  if(a && a.id === "ref-people"){ if(window.HCCPages && HCCPages.when) HCCPages.when("ref-people", function(){ if(L) peoplePage(true); }); else peoplePage(true); }
   if(a && a.dataset.ep) episode(a);
   if(a) whole(a);   /* only pages with a whole translation (L.epx): episodes, Part III/IV, and the prose reference pages */
   if(a && /^vol-/.test(a.id)) season(a);
   cards(true);
 }
-function clear(){ unwhole(); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
+function clear(){ unwhole(); peoplePage(false); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
 addEventListener("hashchange", function(){ setTimeout(apply, 80); });
 addEventListener("hcc:lang", function(){ clear(); load(); });
 setTimeout(load, 400);
