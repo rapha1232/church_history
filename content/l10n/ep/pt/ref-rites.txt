@@ -1,0 +1,621 @@
+# ref-rites · português · traduzido do inglês com ajuda de IA
+@ 3a522eae
+Referência · Culto
+@ 6a8ef30d
+As mesmas partes do culto e da vida da Igreja tal como quatro tradições as designam: a católica romana, a bizantina (ortodoxa e católica bizantina), a maronita e a anglicana. Os nomes diferem mais do que as coisas; onde as coisas também diferem, a entrada diz como.
+@ f68ed2d1
+A Eucaristia
+@ 2dc35c60
+O próprio ofício
+@ 28286397
+<span class="rt-r">Romano</span> A missa (em latim Missa, da despedida «Ite, missa est»).
+@ a9b76f3d
+<span class="rt-r">Bizantino</span> A Divina Liturgia (em grego Theia Leitourgia, «a obra do povo»).
+@ c0c07be7
+<span class="rt-r">Maronita</span> A santa Qurbono (em siríaco, «oferenda»; em árabe Quddas).
+@ 1076c91f
+<span class="rt-r">Anglicano</span> A Santa Comunhão, a Eucaristia ou a Ceia do Senhor.
+@ 8a245f25
+A grande oração de ação de graças
+@ 7bfba4a9
+<span class="rt-r">Romano</span> A Oração eucarística; a mais antiga é o Cânone romano.
+@ 0a3d265a
+<span class="rt-r">Bizantino</span> A anáfora («oferecimento») de São João Crisóstomo, ou a de São Basílio em certos dias.
+@ 44dad739
+<span class="rt-r">Maronita</span> A anáfora; o missal maronita tem várias, entre elas a antiga Sharrar (Terceira Anáfora de São Pedro).
+@ 0ac0a2c3
+<span class="rt-r">Anglicano</span> A Oração de Consagração (1662); várias Orações eucarísticas nos livros modernos.
+@ d8044435
+A invocação do Espírito Santo
+@ e7e035ca
+<span class="rt-r">Romano</span> A epiclese, colocada antes das palavras da instituição nas orações modernas.
+@ dd4e031a
+<span class="rt-r">Bizantino</span> A epiclese, depois das palavras da instituição: para os ortodoxos, o ponto culminante da consagração.
+@ 42171d9e
+<span class="rt-r">Maronita</span> A epiclese, depois das palavras da instituição, como nas outras anáforas siríacas.
+@ c753eeae
+<span class="rt-r">Anglicano</span> Não há epiclese explícita em 1662; as orações modernas incluem uma.
+@ c81e8d43
+A preparação do pão e do vinho
+@ 6eb1c6d7
+<span class="rt-r">Romano</span> A preparação dos dons (o ofertório).
+@ 7d1d06f1
+<span class="rt-r">Bizantino</span> A proscomídia, antes da Liturgia; depois os dons são levados na Grande Entrada.
+@ 701a1a95
+<span class="rt-r">Maronita</span> A preparação das oferendas no início da Qurbono.
+@ 4defc04d
+<span class="rt-r">Anglicano</span> O ofertório.
+@ 36f56c56
+O pão
+@ 15f5e36f
+<span class="rt-r">Romano</span> Hóstias ázimas.
+@ e880123b
+<span class="rt-r">Bizantino</span> Pães levedados (prósforas); o quadrado central, o Cordeiro, é cortado na proscomídia.
+@ 2e41ec61
+<span class="rt-r">Maronita</span> Pão ázimo, adotado por influência latina.
+@ 66c3a4fe
+<span class="rt-r">Anglicano</span> Qualquer um: a rubrica de 1662 permite pão comum; as hóstias também são comuns.
+@ d641a5b0
+A saudação da paz
+@ fa15b1a5
+<span class="rt-r">Romano</span> O gesto da paz, depois do pai-nosso.
+@ 2ea4787c q
+<span class="rt-r">Bizantino</span> O ósculo da paz, antes do Credo: «Amemo-nos uns aos outros…».
+@ a09f9f7b
+<span class="rt-r">Maronita</span> A paz, passada do altar ao povo antes da anáfora.
+@ 6536f2ac
+<span class="rt-r">Anglicano</span> A paz, antes do ofertório nos ritos modernos.
+@ 4a7fdd8c
+Livros
+@ 70bb938a
+O livro do sacerdote
+@ 88e1bda2
+<span class="rt-r">Romano</span> O missal.
+@ 16b77c0b
+<span class="rt-r">Bizantino</span> O Hieratikon (em eslavo, Sluzhebnik).
+@ 82493510
+<span class="rt-r">Maronita</span> A Qurbono, o livro da Oferenda.
+@ ea5d2ea7
+<span class="rt-r">Anglicano</span> O Livro de Oração Comum; em Inglaterra também Common Worship.
+@ 812ec557
+A oração diária
+@ 04ea0391
+<span class="rt-r">Romano</span> A Liturgia das Horas (o breviário).
+@ d70db237
+<span class="rt-r">Bizantino</span> O Horologion, com o Octoechos, o Menaion e o Triodion para as partes variáveis.
+@ dfe70771
+<span class="rt-r">Maronita</span> O Shhimo para os dias comuns e o Fenqitho para as festas.
+@ 8dfca972
+<span class="rt-r">Anglicano</span> A Oração da manhã e da tarde (Mattins e Evensong), no Livro de Oração.
+@ 214f0ee1
+As leituras
+@ 1dd68242
+<span class="rt-r">Romano</span> O lecionário.
+@ 551057ce
+<span class="rt-r">Bizantino</span> O Apostolos (epístolas) e o evangeliário, guardado sobre o altar.
+@ 34662bc2
+<span class="rt-r">Maronita</span> O lecionário do ano maronita.
+@ d57afcbd
+<span class="rt-r">Anglicano</span> O lecionário.
+@ a6327c99
+O edifício da igreja
+@ 8491fa38
+À volta do altar
+@ 2a729a15
+<span class="rt-r">Romano</span> O presbitério (em igrejas antigas, a capela-mor).
+@ a3194a15
+<span class="rt-r">Bizantino</span> O lugar santo atrás da iconóstase, chamado «o altar».
+@ fb6e9911
+<span class="rt-r">Maronita</span> O presbitério elevado, aberto à nave.
+@ 1763b6d7
+<span class="rt-r">Anglicano</span> A capela-mor e o presbitério.
+@ f5bc813a
+Entre o presbitério e a nave
+@ 1b53a006
+<span class="rt-r">Romano</span> Mesa de comunhão, ou nada; as igrejas medievais tinham um anteparo (jubé).
+@ d440abaa
+<span class="rt-r">Bizantino</span> A iconóstase, uma parede de ícones com três portas; a central são as Portas Reais.
+@ 17f7e63d
+<span class="rt-r">Maronita</span> Sem iconóstase; antigamente corria-se uma cortina em certos momentos.
+@ 59acc20a
+<span class="rt-r">Anglicano</span> Mesa de comunhão e, em igrejas antigas, um anteparo do coro.
+@ 3923cc98
+O altar
+@ fa42e918
+<span class="rt-r">Romano</span> O altar, que contém uma relíquia de um santo.
+@ d4771222
+<span class="rt-r">Bizantino</span> A Santa Mesa, com o antimension, um pano assinado pelo bispo com uma relíquia cosida.
+@ 7b4ee73a
+<span class="rt-r">Maronita</span> O altar.
+@ d098f53e
+<span class="rt-r">Anglicano</span> A Santa Mesa ou altar.
+@ ff2bd344
+Onde se guarda o Sacramento
+@ b6726633
+<span class="rt-r">Romano</span> O sacrário.
+@ 7d63593a
+<span class="rt-r">Bizantino</span> O artofórion, sobre a Santa Mesa.
+@ c50805ee
+<span class="rt-r">Maronita</span> O sacrário.
+@ 258e97d9
+<span class="rt-r">Anglicano</span> Um armário ou sacrário, onde se reserva o Sacramento.
+@ 2427bda3
+Paramentos
+@ d12e89b6
+A túnica branca comprida
+@ 56b9cbed
+<span class="rt-r">Romano</span> A alva.
+@ f0331afc
+<span class="rt-r">Bizantino</span> O sticharion.
+@ bd96ec0d
+<span class="rt-r">Maronita</span> O kutino.
+@ bb42ed20
+<span class="rt-r">Anglicano</span> A alva, ou a sobrepeliz sobre a batina.
+@ 8270e75b
+A estola do sacerdote
+@ 2dbeb341
+<span class="rt-r">Romano</span> A estola, cruzada ou pendente.
+@ 3af1aca4
+<span class="rt-r">Bizantino</span> O epitrachelion, usado à volta do pescoço e unido à frente.
+@ 17bd6d62
+<span class="rt-r">Maronita</span> O hamnikho.
+@ a3292311
+<span class="rt-r">Anglicano</span> A estola, ou a faixa preta de pregação.
+@ 9ed817b9
+O paramento exterior
+@ 76e3566d
+<span class="rt-r">Romano</span> A casula.
+@ 514e9551
+<span class="rt-r">Bizantino</span> O felónio.
+@ 13579e2e
+<span class="rt-r">Maronita</span> O phayno, uma capa aberta à frente.
+@ 1cee7888
+<span class="rt-r">Anglicano</span> A casula, onde é usada; caso contrário, sobrepeliz e faixa.
+@ 15fe880c
+Clero
+@ e465479d
+A cabeça da Igreja
+@ fb0aeeab
+<span class="rt-r">Romano</span> O papa, bispo de Roma.
+@ a3c41f20
+<span class="rt-r">Bizantino</span> Os patriarcas e os chefes das Igrejas autocéfalas; Constantinopla, primeira em honra.
+@ f8800128
+<span class="rt-r">Maronita</span> O patriarca de Antioquia e de todo o Oriente, em comunhão com Roma.
+@ 88168f17
+<span class="rt-r">Anglicano</span> O arcebispo de Cantuária, primeiro entre iguais na Comunhão Anglicana.
+@ 0a620559
+Como se trata o sacerdote
+@ ae8fbfca
+<span class="rt-r">Romano</span> Padre.
+@ 541ad4d3
+<span class="rt-r">Bizantino</span> Padre (em grego Pater, em árabe Abouna).
+@ 4cc4b7ad
+<span class="rt-r">Maronita</span> Abouna («nosso pai»); o pároco é um Khouri.
+@ f27dd0d0
+<span class="rt-r">Anglicano</span> Padre, Reverendo, Vigário ou Reitor, conforme o costume.
+@ 5879b57c
+Padres casados
+@ d30ca611
+<span class="rt-r">Romano</span> Os padres são celibatários, com exceções (clérigos convertidos casados, católicos orientais).
+@ f08c080f
+<span class="rt-r">Bizantino</span> Homens casados podem ser ordenados padres; os bispos são escolhidos entre os monges.
+@ ebced537
+<span class="rt-r">Maronita</span> Homens casados podem ser ordenados padres; os bispos são celibatários.
+@ 8054b326
+<span class="rt-r">Anglicano</span> O clero pode casar, antes ou depois da ordenação.
+@ 6467d903
+Sacramentos
+@ 1e2cd4b6
+Como se chamam
+@ c0f29179
+<span class="rt-r">Romano</span> Os sete sacramentos.
+@ 7ce15e7b
+<span class="rt-r">Bizantino</span> Os santos mistérios.
+@ a2eba02f
+<span class="rt-r">Maronita</span> Os mistérios (em siríaco roze).
+@ bc81b87b q
+<span class="rt-r">Anglicano</span> Dois «sacramentos do Evangelho», o batismo e a Ceia, e cinco ritos «comummente chamados sacramentos».
+@ 5080d6a4
+A unção depois do batismo
+@ 6f021106
+<span class="rt-r">Romano</span> A confirmação, normalmente anos depois, por um bispo.
+@ 1f73908d
+<span class="rt-r">Bizantino</span> A crismação, pelo sacerdote, imediatamente depois do batismo.
+@ b51986fc
+<span class="rt-r">Maronita</span> A crismação, dada com o batismo.
+@ 683d1c3a
+<span class="rt-r">Anglicano</span> A confirmação, por um bispo, na juventude ou em adulto.
+@ 8336c72b
+Primeira comunhão
+@ 48f97178
+<span class="rt-r">Romano</span> Por volta dos sete anos.
+@ ece189c3
+<span class="rt-r">Bizantino</span> No batismo, em bebés.
+@ cc67131f
+<span class="rt-r">Maronita</span> Por volta da idade da razão, segundo o costume latino.
+@ 35e13146
+<span class="rt-r">Anglicano</span> Tradicionalmente depois da confirmação; muitas igrejas admitem agora as crianças antes.
+@ 2e44e0cb
+A confissão
+@ d908161b
+<span class="rt-r">Romano</span> O sacramento da penitência (reconciliação).
+@ 9be01e4a
+<span class="rt-r">Bizantino</span> O mistério do arrependimento, muitas vezes diante de um ícone, com o sacerdote ao lado do penitente.
+@ 27629dc5
+<span class="rt-r">Maronita</span> A penitência.
+@ 2ea561d1 q
+<span class="rt-r">Anglicano</span> A reconciliação de um penitente: «todos podem, ninguém é obrigado, alguns deveriam».
+@ b47799a2
+A unção dos doentes
+@ a5aa68b3
+<span class="rt-r">Romano</span> A unção dos doentes (antes extrema-unção).
+@ 2d5d0d07
+<span class="rt-r">Bizantino</span> A santa unção, dada também a todos na Quarta-feira Santa.
+@ 85e9aa11
+<span class="rt-r">Maronita</span> A unção dos doentes.
+@ 5b85c367
+<span class="rt-r">Anglicano</span> Oração e unção no Ministério aos doentes.
+@ 109448d4
+O ano
+@ cb80d70d
+O ano começa
+@ 891c85f5
+<span class="rt-r">Romano</span> O primeiro domingo do Advento.
+@ 381d322f
+<span class="rt-r">Bizantino</span> O 1 de setembro, a Indicção.
+@ 48095bc9
+<span class="rt-r">Maronita</span> O domingo da Consagração da Igreja, no fim de outubro ou início de novembro.
+@ 0962cbbc
+<span class="rt-r">Anglicano</span> O domingo do Advento.
+@ f9616412
+A Quaresma começa
+@ da9432d1
+<span class="rt-r">Romano</span> Quarta-feira de Cinzas.
+@ 56cfb3b4
+<span class="rt-r">Bizantino</span> A Segunda-feira Limpa, sete semanas antes da Páscoa.
+@ f78bde52
+<span class="rt-r">Maronita</span> Segunda-feira de Cinzas.
+@ 5cd56469
+<span class="rt-r">Anglicano</span> Quarta-feira de Cinzas.
+@ 62932f50
+6 de janeiro
+@ 42ed4cf8
+<span class="rt-r">Romano</span> Epifania: os Magos.
+@ 1bf875be
+<span class="rt-r">Bizantino</span> Teofania: o Batismo de Cristo, com a Grande Bênção das Águas.
+@ 5a68f177
+<span class="rt-r">Maronita</span> Denho («o nascer»): o Batismo de Cristo.
+@ ee16c85d
+<span class="rt-r">Anglicano</span> A Epifania.
+@ f96a602f
+15 de agosto
+@ bf7255a3
+<span class="rt-r">Romano</span> A Assunção de Maria.
+@ 4bfea6f9
+<span class="rt-r">Bizantino</span> A Dormição («o adormecer») da Theotokos.
+@ 03875e83
+<span class="rt-r">Maronita</span> A Assunção.
+@ bb18bf63
+<span class="rt-r">Anglicano</span> A Bem-aventurada Virgem Maria.
+@ 777821ae
+A língua do culto
+@ 21a09752
+<span class="rt-r">Romano</span> O latim, e desde 1965 a língua de cada povo.
+@ ed2cadc8
+<span class="rt-r">Bizantino</span> Grego, eslavo eclesiástico, árabe, romeno, georgiano e outras.
+@ 40e3b182
+<span class="rt-r">Maronita</span> O siríaco (um dialeto do aramaico) com o árabe, e hoje outras línguas.
+@ 38443963
+<span class="rt-r">Anglicano</span> O inglês, e a língua de cada província.
+@ 647c0279
+O mesmo momento em oito liturgias
+@ 380b60ab
+Cinco momentos da Eucaristia nas palavras de oito liturgias. Cada texto provém de uma antiga tradução inglesa de domínio público e é aqui dado traduzido por esta edição; o botão EN mostra o inglês original. Os textos romano, bizantino e anglicano são os dessas Igrejas hoje, em inglês antigo; São Tiago, São Marcos e Addai e Mari são as anáforas antigas por trás das liturgias maronita e siríaca, copta, e assíria e caldeia, na tradução dos Ante-Nicene Fathers. A arménia é a liturgia atual dessa Igreja, e a etíope é a Anáfora dos Apóstolos, a habitual das Igrejas da Etiópia e da Eritreia, ambas nas traduções literais de Brightman de 1896, que imprimem as partes do povo com pouca pontuação.
+@ 0cfc776e
+Corações ao alto
+@ ef7af7fb
+O diálogo que abre a oração eucarística, igual no essencial em todos os ritos desde o século III.
+@ 13a3731c
+Romano <span>O Cânone romano (rito latino)</span>
+@ 61935de6 q
+<span class="lm-sp">Sacerdote.</span> O Senhor esteja convosco.
+@ 4a85d4c8 q
+<span class="lm-sp">Povo.</span> E com o teu espírito.
+@ ad4265fa q
+<span class="lm-sp">Sacerdote.</span> Corações ao alto.
+@ 999ba195 q
+<span class="lm-sp">Povo.</span> Já os temos elevados para o Senhor.
+@ d486a20a q
+<span class="lm-sp">Sacerdote.</span> Demos graças ao Senhor nosso Deus.
+@ 1825c3fa q
+<span class="lm-sp">Povo.</span> É digno e justo.
+@ 112dd639
+Bizantino <span>São João Crisóstomo (ortodoxos e católicos bizantinos)</span>
+@ bd859a6a q
+<span class="lm-sp">Sacerdote.</span> A graça de nosso Senhor Jesus Cristo, o amor de Deus e a comunhão do Espírito Santo estejam com todos vós.
+@ 8a9be4de q
+<span class="lm-sp">Coro.</span> E com o teu espírito.
+@ ad4265fa q
+<span class="lm-sp">Sacerdote.</span> Corações ao alto.
+@ 90a844ac q
+<span class="lm-sp">Coro.</span> Elevamo-los para o Senhor.
+@ 66bf548e q
+<span class="lm-sp">Sacerdote.</span> Demos graças ao Senhor.
+@ 8eea15e3 q
+<span class="lm-sp">Coro.</span> Digno e justo é adorar o Pai, o Filho e o Espírito Santo, Trindade consubstancial e indivisível.
+@ a33db4f1
+São Tiago <span>Jerusalém; a família siríaca ocidental, à qual pertencem as anáforas maronitas</span>
+@ 3d6da42a q
+<span class="lm-sp">Sacerdote.</span> O amor do Senhor e Pai, a graça do Senhor e Filho, e a comunhão e o dom do Espírito Santo estejam com todos nós.
+@ 4a85d4c8 q
+<span class="lm-sp">Povo.</span> E com o teu espírito.
+@ 030401fd q
+<span class="lm-sp">Sacerdote.</span> Elevemos a nossa mente e o nosso coração.
+@ 6c4c43cb q
+<span class="lm-sp">Povo.</span> É conveniente e justo.
+@ a165858e
+São Marcos <span>Alexandria; a Igreja copta reza-a como Anáfora de São Cirilo</span>
+@ 2f4820a2 q
+<span class="lm-sp">Sacerdote.</span> O Senhor esteja com todos.
+@ 4a85d4c8 q
+<span class="lm-sp">Povo.</span> E com o teu espírito.
+@ 49e8337e q
+<span class="lm-sp">Sacerdote.</span> Elevemos os corações.
+@ 030d86f9 q
+<span class="lm-sp">Povo.</span> Elevamo-los para o Senhor.
+@ 2b88ed7c q
+<span class="lm-sp">Sacerdote.</span> Demos graças ao Senhor.
+@ bf066435 q
+<span class="lm-sp">Povo.</span> É digno e justo.
+@ dc23e263
+Addai e Mari <span>Siríaco oriental (Igreja Assíria do Oriente, católicos caldeus)</span>
+@ 2a56e3dc q
+<span class="lm-sp">Sacerdote.</span> Elevai a vossa mente:
+@ cd83ac5a q
+<span class="lm-sp">Povo.</span> Estão voltados para ti, ó Deus de Abraão, de Isaac e de Israel, ó Rei glorioso.
+@ 56163a9a q
+<span class="lm-sp">Sacerdote.</span> A oblação é oferecida a Deus, o Senhor de todos.
+@ 8fea0b0c
+Arménio <span>A Divina Liturgia da Igreja Apostólica Arménia (e da Igreja Católica Arménia)</span>
+@ 430de539 q
+<span class="lm-sp">Sacerdote.</span> A graça, o amor e o poder divino santificador do Pai e do Filho e do Espírito Santo estejam convosco e com todos
+@ 4b52fc22 q
+<span class="lm-sp">Clérigos.</span> Ámen e com o teu espírito
+@ 1eb0a602 q
+<span class="lm-sp">Diácono.</span> As portas, as portas Com toda a sabedoria e cautela Elevai a vossa mente com temor divino
+@ 35a853ae q
+<span class="lm-sp">Clérigos.</span> Elevamo-los para ti, ó Senhor todo-poderoso
+@ 1b16f7d3 q
+<span class="lm-sp">Diácono.</span> E dai graças ao Senhor de todo o coração
+@ 6c38cc76 q
+<span class="lm-sp">Clérigos.</span> É digno e justo
+@ b7cf93bf
+Etíope <span>A Anáfora dos Apóstolos (Igrejas Ortodoxas Tewahedo da Etiópia e da Eritreia)</span>
+@ f44b8aff q
+<span class="lm-sp">Sacerdote.</span> O Senhor esteja com todos vós
+@ f6c4cfd7 q
+<span class="lm-sp">Povo.</span> Com o teu espírito
+@ 8f5c4ec3 q
+<span class="lm-sp">Sacerdote.</span> Dai graças ao nosso Deus
+@ 26485fa4 q
+<span class="lm-sp">Povo.</span> É justo, é digno
+@ 296cf896 q
+<span class="lm-sp">Sacerdote.</span> Corações ao alto
+@ 070fe347 q
+<span class="lm-sp">Povo.</span> Elevamo-los para o Senhor nosso Deus
+@ 388736b3
+Anglicano <span>Santa Comunhão, Livro de Oração Comum (1662)</span>
+@ ad4265fa q
+<span class="lm-sp">Sacerdote.</span> Corações ao alto.
+@ d648d962 q
+<span class="lm-sp">Povo.</span> Elevamo-los para o Senhor.
+@ ec9d0a65 q
+<span class="lm-sp">Sacerdote.</span> Demos graças ao Senhor nosso Deus.
+@ 83c24c41 q
+<span class="lm-sp">Povo.</span> É digno e justo fazê-lo.
+@ 00dcb28d
+Santo, santo, santo
+@ 5ae55c24
+O Sanctus: o cântico dos serafins de Isaías 6, a que a maioria dos ritos junta o Hosana do Domingo de Ramos.
+@ 13a3731c
+Romano <span>O Cânone romano (rito latino)</span>
+@ 9d135d00 q
+Santo, santo, santo, Senhor Deus dos exércitos. O céu e a terra estão cheios da tua glória. Hosana nas alturas. Bendito o que vem em nome do Senhor. Hosana nas alturas.
+@ 112dd639
+Bizantino <span>São João Crisóstomo (ortodoxos e católicos bizantinos)</span>
+@ 8a2235c1 q
+<span class="lm-sp">Coro.</span> Santo, santo, santo, Senhor dos exércitos; o céu e a terra estão cheios da tua glória: Hosana nas alturas: Bendito o que vem em Nome do Senhor. Hosana nas alturas.
+@ a33db4f1
+São Tiago <span>Jerusalém; a família siríaca ocidental, à qual pertencem as anáforas maronitas</span>
+@ 38b43517 q
+<span class="lm-sp">Povo.</span> Santo, santo, santo, ó Senhor dos exércitos, o céu e a terra estão cheios da tua glória. Hosana nas alturas; bendito o que vem em nome do Senhor. Hosana nas alturas.
+@ a165858e
+São Marcos <span>Alexandria; a Igreja copta reza-a como Anáfora de São Cirilo</span>
+@ 8cff4c4e q
+<span class="lm-sp">Sacerdote.</span> Santo, santo, santo, Senhor Deus dos exércitos. O céu e a terra estão cheios da tua glória.
+@ dc23e263
+Addai e Mari <span>Siríaco oriental (Igreja Assíria do Oriente, católicos caldeus)</span>
+@ 44619515 q
+Santo, santo, santo, Senhor Deus todo-poderoso; cheios estão os céus e a terra da sua glória.
+@ 8fea0b0c
+Arménio <span>A Divina Liturgia da Igreja Apostólica Arménia (e da Igreja Católica Arménia)</span>
+@ c2361ff3 q
+<span class="lm-sp">Clérigos.</span> Santo santo santo Senhor Deus dos exércitos o céu e a terra estão cheios da tua glória Bênção nas alturas Bendito és tu que vieste e vens em nome do Senhor Hosana nas alturas
+@ b7cf93bf
+Etíope <span>A Anáfora dos Apóstolos (Igrejas Ortodoxas Tewahedo da Etiópia e da Eritreia)</span>
+@ 3d9ded72 q
+<span class="lm-sp">Sacerdote.</span> Santo santo santo Senhor dos exércitos: os céus e a terra estão inteiramente cheios da santidade da tua glória
+@ 5b2a59dd q
+<span class="lm-sp">Diácono.</span> Respondei
+@ 7b04f4b1 q
+<span class="lm-sp">Povo.</span> Santo santo santo Senhor dos exércitos os céus e a terra estão inteiramente cheios da santidade da tua glória
+@ 388736b3
+Anglicano <span>Santa Comunhão, Livro de Oração Comum (1662)</span>
+@ 227c62cb q
+Santo, santo, santo, Senhor Deus dos exércitos, o céu e a terra estão cheios da tua glória: Glória a ti, ó Senhor altíssimo. Ámen.
+@ 2953eee4
+Isto é o meu Corpo
+@ b62d60be
+As palavras de Cristo sobre o pão na Última Ceia (Mateus 26, Marcos 14, Lucas 22, 1 Coríntios 11).
+@ 13a3731c
+Romano <span>O Cânone romano (rito latino)</span>
+@ f98c6c28 q
+<span class="lm-sp">Sacerdote.</span> O qual, na véspera da sua paixão, tomou o pão nas suas santas e veneráveis mãos e, elevando os olhos ao céu, dando-te graças a ti, Deus todo-poderoso, seu Pai, o abençoou, partiu e deu aos seus discípulos, dizendo: Tomai e comei todos dele, porque isto é o meu corpo.
+@ 112dd639
+Bizantino <span>São João Crisóstomo (ortodoxos e católicos bizantinos)</span>
+@ fdc2ee63 q
+<span class="lm-sp">Sacerdote.</span> Tomai, comei, isto é o meu Corpo que é partido por vós, para a remissão dos pecados.
+@ a33db4f1
+São Tiago <span>Jerusalém; a família siríaca ocidental, à qual pertencem as anáforas maronitas</span>
+@ 58098789 q
+<span class="lm-sp">Sacerdote.</span> Tomai, comei: isto é o meu corpo, partido por vós e dado para remissão dos pecados.
+@ a165858e
+São Marcos <span>Alexandria; a Igreja copta reza-a como Anáfora de São Cirilo</span>
+@ 766735a9 q
+<span class="lm-sp">Sacerdote.</span> Tomai, comei.
+@ c3ab3e48 q
+<span class="lm-sp">Sacerdote.</span> Porque isto é o meu corpo, que é partido por vós e repartido para a remissão dos pecados.
+@ dc23e263
+Addai e Mari <span>Siríaco oriental (Igreja Assíria do Oriente, católicos caldeus)</span>
+@ 257a8bb3
+Este texto não tem palavras da instituição: a oração passa da ação de graças ao memorial e à invocação do Espírito.
+@ 8fea0b0c
+Arménio <span>A Divina Liturgia da Igreja Apostólica Arménia (e da Igreja Católica Arménia)</span>
+@ 940c376b q
+<span class="lm-sp">Sacerdote.</span> Depois, tomando o pão nas suas mãos santas, divinas, imortais, imaculadas e criadoras, abençoou, deu graças, partiu-o e deu-o aos seus discípulos escolhidos e santos que estavam à mesa com ele, dizendo
+@ 5b84acc9 q
+<span class="lm-sp">Sacerdote.</span> Tomai comei: isto é o meu corpo que é distribuído por vós e por muitos para a expiação e remissão dos pecados
+@ 9ce4a5e0 q
+<span class="lm-sp">Clérigos.</span> Ámen
+@ b7cf93bf
+Etíope <span>A Anáfora dos Apóstolos (Igrejas Ortodoxas Tewahedo da Etiópia e da Eritreia)</span>
+@ db738908
+Omitem-se as rubricas impressas entre as palavras (onde o sacerdote abençoa, parte e aponta para o pão), marcadas com …
+@ 6f7c3289 q
+<span class="lm-sp">Sacerdote.</span> Na mesma noite em que o entregaram tomou o pão
+@ 83aa4dd3 q
+<span class="lm-sp">Povo.</span> Cremos que isto é verdade: cremos
+@ a75f0e2d q
+<span class="lm-sp">Sacerdote.</span> nas suas mãos santas e benditas que eram sem mancha: olhou para o céu, para ti, seu Pai … deu graças … abençoou … e partiu e deu-o aos seus discípulos … e disse-lhes Tomai, comei: … este pão … é o meu corpo … que é partido por vós para perdão do pecado
+@ 5d413eb9 q
+<span class="lm-sp">Povo.</span> Ámen ámen ámen: cremos e confessamos: louvamos-te, Senhor nosso e Deus nosso. Isto é verdade: cremos
+@ 388736b3
+Anglicano <span>Santa Comunhão, Livro de Oração Comum (1662)</span>
+@ 2586048c q
+<span class="lm-sp">Sacerdote.</span> O qual, na mesma noite em que foi entregue, tomou o Pão; e, tendo dado graças, partiu-o e deu-o aos seus discípulos, dizendo: Tomai, comei, isto é o meu Corpo que é dado por vós: Fazei isto em memória de mim.
+@ 70fec6d4
+Envia o teu Espírito Santo
+@ a9e10736
+A epiclese: a oração para que o Espírito venha sobre os dons, ou sobre o povo e os dons.
+@ 13a3731c
+Romano <span>O Cânone romano (rito latino)</span>
+@ 1e3fef80
+O Cânone romano não nomeia o Espírito. A sua petição mais próxima vem antes das palavras da instituição:
+@ 48874255 q
+<span class="lm-sp">Sacerdote.</span> Digna-te, ó Deus, abençoar, aprovar, ratificar e aceitar em tudo esta oblação, para que se torne para nós o corpo e o sangue do teu diletíssimo Filho Jesus Cristo nosso Senhor.
+@ 112dd639
+Bizantino <span>São João Crisóstomo (ortodoxos e católicos bizantinos)</span>
+@ 86ca44fe q
+<span class="lm-sp">Sacerdote.</span> Oferecemos-te ainda este culto racional e incruento. E pedimos-te, suplicamos-te e rogamos-te que envies o teu Espírito Santo sobre nós e sobre estes Dons aqui expostos.
+@ 61ad5019 q
+<span class="lm-sp">Sacerdote.</span> Transformando-os pelo teu Espírito Santo.
+@ a33db4f1
+São Tiago <span>Jerusalém; a família siríaca ocidental, à qual pertencem as anáforas maronitas</span>
+@ f77ef5d2 q
+<span class="lm-sp">Sacerdote.</span> Este teu Espírito santíssimo, envia-o, ó Senhor, sobre nós e sobre estes santos dons oferecidos;
+@ 3209a738 q
+<span class="lm-sp">Sacerdote.</span> Para que, vindo com a sua santa, boa e gloriosa presença, santifique este pão e o faça o santo corpo do teu Cristo.
+@ a165858e
+São Marcos <span>Alexandria; a Igreja copta reza-a como Anáfora de São Cirilo</span>
+@ f18fb113 q
+<span class="lm-sp">Sacerdote.</span> Envia também sobre nós, sobre este pão e sobre estes cálices o teu Espírito Santo, para que com a sua ação todo-poderosa e divina os santifique e consagre, e faça deste pão o corpo.
+@ dc23e263
+Addai e Mari <span>Siríaco oriental (Igreja Assíria do Oriente, católicos caldeus)</span>
+@ 5a72a3a5 q
+<span class="lm-sp">Sacerdote.</span> E venha, Senhor, o teu Espírito Santo e repouse sobre esta oblação dos teus servos que eles oferecem, e a abençoe e santifique;
+@ 8fea0b0c
+Arménio <span>A Divina Liturgia da Igreja Apostólica Arménia (e da Igreja Católica Arménia)</span>
+@ 6f6ebb9f
+Dito pelo sacerdote em privado e depois sobre o pão, o cálice e ambos, cada vez três vezes:
+@ c4b2f696 q
+<span class="lm-sp">Sacerdote.</span> Adoramos-te e suplicamos-te e pedimos-te, ó Deus bom, envia sobre nós e sobre estes dons aqui expostos o teu Espírito Santo coeterno e consubstancial
+@ dee1d03d q
+<span class="lm-sp">Sacerdote.</span> pelo qual, abençoando este pão, o farás verdadeiramente o corpo de nosso Senhor e Salvador Jesus Cristo
+@ 67a0b918 q
+<span class="lm-sp">Sacerdote.</span> e, abençoando este cálice, o farás realmente o sangue de nosso Senhor e Salvador Jesus Cristo
+@ 96d323a6 q
+<span class="lm-sp">Sacerdote.</span> pelo qual, abençoando este pão e este vinho, os farás verdadeiramente o corpo e o sangue de nosso Senhor e Salvador Jesus Cristo, transformando-os pelo teu Espírito Santo
+@ b7cf93bf
+Etíope <span>A Anáfora dos Apóstolos (Igrejas Ortodoxas Tewahedo da Etiópia e da Eritreia)</span>
+@ 1c7b002f q
+<span class="lm-sp">Sacerdote.</span> Rogamos-te, Senhor, e suplicamos-te que envies o Espírito Santo e o poder sobre este pão … e sobre este cálice
+@ b7e0b028 q
+<span class="lm-sp">Povo.</span> Ámen: Senhor, tem piedade de nós, Senhor, tem piedade de nós, Senhor, sê-nos propício
+@ 73a8b706 q
+<span class="lm-sp">Sacerdote.</span> Que o faça … o corpo e o sangue de nosso Senhor e nosso Salvador Jesus Cristo pelos séculos dos séculos
+@ 388736b3
+Anglicano <span>Santa Comunhão, Livro de Oração Comum (1662)</span>
+@ 57de3e1b
+A oração de 1662 não tem epiclese. Em seu lugar, antes das palavras da instituição:
+@ 29894f5d q
+<span class="lm-sp">Sacerdote.</span> Ouve-nos, ó Pai misericordioso, nós te suplicamos humildemente; e concede que, recebendo estas tuas criaturas de pão e vinho, segundo a santa instituição de teu Filho nosso Salvador Jesus Cristo, em memória da sua morte e paixão, sejamos participantes do seu santíssimo Corpo e Sangue.
+@ 1b54eece
+Ide em paz
+@ d5c4c2d0
+A despedida, que no Ocidente deu nome a todo o ofício: missa, de «Ite, missa est».
+@ 13a3731c
+Romano <span>O Cânone romano (rito latino)</span>
+@ 61935de6 q
+<span class="lm-sp">Sacerdote.</span> O Senhor esteja convosco.
+@ 4a85d4c8 q
+<span class="lm-sp">Povo.</span> E com o teu espírito.
+@ 03b1cf69 q
+<span class="lm-sp">Sacerdote.</span> Ide, estais despedidos,
+@ 76f3a997 q
+ou: Bendigamos o Senhor.
+@ 1b122b8f q
+<span class="lm-sp">Povo.</span> Graças a Deus.
+@ 112dd639
+Bizantino <span>São João Crisóstomo (ortodoxos e católicos bizantinos)</span>
+@ 8a0d158d q
+<span class="lm-sp">Sacerdote.</span> Saiamos em paz.
+@ 75d7ff9c q
+<span class="lm-sp">Coro.</span> Em Nome do Senhor.
+@ a33db4f1
+São Tiago <span>Jerusalém; a família siríaca ocidental, à qual pertencem as anáforas maronitas</span>
+@ 21fca081 q
+<span class="lm-sp">Diácono.</span> Na paz de Cristo prossigamos:
+@ b423d1d1 q
+<span class="lm-sp">Povo.</span> Em nome do Senhor. Senhor, pronuncia a bênção.
+@ a165858e
+São Marcos <span>Alexandria; a Igreja copta reza-a como Anáfora de São Cirilo</span>
+@ c63352dc q
+<span class="lm-sp">Diácono.</span> Ide em paz:
+@ 8b47be1f q
+<span class="lm-sp">Povo.</span> Em nome do Senhor.
+@ dc23e263
+Addai e Mari <span>Siríaco oriental (Igreja Assíria do Oriente, católicos caldeus)</span>
+@ d4dc079f
+Não há despedida falada; o ofício termina com a bênção final:
+@ 504d0717 q
+<span class="lm-sp">Sacerdote.</span> Que nosso Senhor Jesus Cristo, a quem servimos e a quem vimos e honrámos nos seus célebres, santos, vivificantes e divinos mistérios, nos torne ele próprio dignos da esplêndida glória do seu reino.
+@ 8fea0b0c
+Arménio <span>A Divina Liturgia da Igreja Apostólica Arménia (e da Igreja Católica Arménia)</span>
+@ 5c15f1f8 q
+<span class="lm-sp">Sacerdote.</span> Sede abençoados com a graça do Espírito Santo Ide em paz e o Senhor esteja com todos vós. Ámen.
+@ b7cf93bf
+Etíope <span>A Anáfora dos Apóstolos (Igrejas Ortodoxas Tewahedo da Etiópia e da Eritreia)</span>
+@ bff0e380 q
+<span class="lm-sp">Diácono.</span> Ide em paz
+@ f44b8aff q
+<span class="lm-sp">Sacerdote.</span> O Senhor esteja com todos vós
+@ edffe4ea q
+<span class="lm-sp">Povo.</span> Com o teu espírito. Ámen
+@ 388736b3
+Anglicano <span>Santa Comunhão, Livro de Oração Comum (1662)</span>
+@ d6b98c26 q
+<span class="lm-sp">Sacerdote.</span> A paz de Deus, que excede todo o entendimento, guarde os vossos corações e mentes no conhecimento e no amor de Deus e de seu Filho Jesus Cristo nosso Senhor; e a bênção de Deus todo-poderoso, Pai, Filho e Espírito Santo, esteja entre vós e permaneça sempre convosco. Ámen.
+@ 943145da
+Fontes: romana: The Roman Missal translated into the English language for the use of the laity (1861). Bizantina: I. F. Hapgood, Service Book of the Holy Orthodox-Catholic Apostolic Church (1906). Arménia: F. E. Brightman, Liturgies Eastern and Western, vol. 1 (1896), pp. 412–457, traduzida da edição de Jerusalém de 1873. Etíope: F. E. Brightman, Liturgies Eastern and Western, vol. 1 (1896), pp. 194–244, traduzida de manuscritos do British Museum de 1670–1868. Anglicana: The Book of Common Prayer (1662). São Tiago, São Marcos, Addai e Mari: Ante-Nicene Fathers, vol. 7 (1886). Quem fala é indicado como nos livros. As traduções para português são desta edição, feitas a partir do inglês desses livros.
+@ dfe886de
+A prática varia dentro de cada tradição, entre países e ao longo do tempo; as entradas dão o uso comum dos livros principais. Ver também <a href="#ref-buildings">Os edifícios da Igreja e a liturgia</a>, <a href="#ref-calendar">Santos e festas</a> e o <a href="#ref-glossary">Glossário</a>.
