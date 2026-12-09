@@ -1,0 +1,67 @@
+# vi-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ aaa65fd2
+A. Contexte historique
+@ ed1c8a3a
+Justinien chercha à réconcilier les antichalcédoniens sans abandonner Chalcédoine. Les antichalcédoniens reprochaient surtout à Chalcédoine d’avoir réhabilité Théodoret et Ibas et de n’avoir pas condamné Théodore de Mopsueste. En 543/544, Justinien publia un édit condamnant ces « Trois Chapitres » : la personne et les œuvres de Théodore, certains écrits de Théodoret contre Cyrille et une lettre d’Ibas à Mari le Perse. Il condamna aussi des enseignements origénistes, en partie en réponse à des querelles dans les monastères de Palestine.
+@ 6c503800
+B. Participants
+@ 92ad7910
+Environ 150–165 évêques, presque tous orientaux, sous le patriarche Eutychius de Constantinople. Le pape Vigile était à Constantinople, où il était de fait retenu depuis 547, mais refusa d’y assister.<sup class="fn"><a id="fnr-vi-5-1" href="#fn-vi-5-1" aria-label="Note 1">1</a></sup>
+@ 04f2d040
+C. Contexte politique
+@ f769be56
+L’ordre du jour du concile était celui de Justinien. Le traitement infligé à Vigile est le cas le plus frappant de l’époque de pression impériale sur un pape. En 551, Vigile se réfugia dans l’église Sainte-Euphémie de Chalcédoine, et le concile raya plus tard son nom des diptyques. Il publia un <em>Constitutum</em> (mai 553) refusant de condamner les morts décédés dans la communion de l’Église. Après le concile, il se rétracta et accepta ses décisions (décembre 553 et un second <em>Constitutum</em>, février 554). Il mourut sur le chemin du retour vers Rome en 555.<sup class="fn"><a id="fnr-vi-5-2" href="#fn-vi-5-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ c058b5e5
+D. Questions théologiques
+@ ea577622
+Si l’on pouvait condamner des personnes mortes dans la communion de l’Église. Si condamner les Trois Chapitres sapait Chalcédoine. Comment interpréter Chalcédoine dans un sens cyrillien : le « néochalcédonisme », qui employait la formule « un de la Trinité a souffert dans la chair » et admettait « une seule nature incarnée » correctement comprise.
+@ 3036021b
+E. Arguments en présence
+@ 4afac4d2
+<strong>Pour la condamnation :</strong> la christologie de Théodore était la source de l’erreur de Nestorius, et l’écarter montrerait aux antichalcédoniens que Chalcédoine n’était pas nestorien. <strong>Contre (la plupart des évêques occidentaux, surtout en Afrique et en Italie du Nord) :</strong> Chalcédoine avait accepté Ibas et Théodoret ; les condamner mettait Chalcédoine en cause ; condamner les morts était sans précédent.
+@ 453e04da
+F. Décisions
+@ 8642fb16
+Quatorze anathématismes (les « Capitula ») définissant Chalcédoine en termes cyrilliens et condamnant les Trois Chapitres ; condamnation d’Origène, dont le nom figure dans l’anathématisme 11. Les quinze anathématismes contre l’origénisme habituellement rattachés à ce concile furent probablement adoptés par les évêques avant l’ouverture formelle du concile. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ ff2d6b8c
+G. Réception
+@ 765a774f
+Accepté par l’Église grecque et, après l’acceptation de Vigile, par Rome. Les évêques d’Italie du Nord (Aquilée, Milan) rompirent la communion avec Rome dans le « schisme des Trois Chapitres », qui dura à Aquilée jusque vers 698–700. Le concile ne réconcilia pas les antichalcédoniens. L’Église de l’Orient le rejeta comme une condamnation de son Interprète vénéré.<sup class="fn"><a id="fnr-vi-5-3" href="#fn-vi-5-3" aria-label="Note 3">3</a></sup>
+@ 598872ab
+H. Conséquences
+@ 4dfab87b
+Clarification théologique de Chalcédoine dans un sens cyrillien, qui est la norme de la théologie byzantine. Éloignement accru de l’Église de l’Orient. Atteinte au prestige pontifical en Occident.
+@ 45c9a0c6
+I. Sources primaires
+@ 0bbe2236 q
+<blockquote class="src" data-q="Q36"><p>Si quelqu’un défend l’impie Théodore de Mopsueste, qui a dit que le Verbe de Dieu est une personne, mais que le Christ est une autre personne…</p><cite>Constantinople II, anathématisme 12 (début). Traduit par nous de la version anglaise de Percival, NPNF II/14 (1900), vérifiée. <a class="qreg T" href="#reg-Q36" title="Vérifiée sur le texte de l’édition">Q36 · vérifiée</a></cite></blockquote>
+@ a663a886
+J. Controverses historiques
+@ 823b7122
+Si les canons antiorigénistes appartiennent au concile. Dans quelle mesure les résumés byzantins ultérieurs remodèlent les actes (les actes grecs ne survivent qu’en partie ; la version latine a pu être retouchée en faveur de Vigile). Si la rétractation de Vigile fut libre. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 99e6a826
+K. Héritage
+@ e6f6ef60
+Définit la lecture byzantine de Chalcédoine. Un cas d’école dans les débats sur la relation entre pape et concile.
+@ dbba3500
+En profondeur
+@ b8c60056
+Constantinople II (553) : Justinien et les Trois Chapitres
+@ 4866c6e1 q
+Justinien voulait regagner la majorité <button type="button" class="gl" data-term="miaphysite">miaphysite</button> d’Égypte et de Syrie. Il pensait que condamner trois figures vénérées par la tradition antiochienne montrerait que Chalcédoine n’était pas &#x27;<button type="button" class="gl" data-term="nestorian">nestorienne</button>&#x27; : Théodore de Mopsueste (m. 428), les écrits de Théodoret de Cyr contre Cyrille et une lettre d’Ibas d’Édesse. Son édit d’environ 544 condamnant ces &#x27;<button type="button" class="gl" data-term="three chapters">Trois Chapitres</button>&#x27; alarma les évêques occidentaux, puisque Chalcédoine avait accepté Théodoret et Ibas.
+@ 6b05586d
+Le pape Vigile fut amené à Constantinople en 547. Il condamna les Trois Chapitres en 548 (le Iudicatum), se rétracta devant les protestations occidentales, refusa d’assister au concile et publia un Constitutum qui épargnait les personnes de Théodoret et d’Ibas. Soumis à une forte pression, il finit en 553–554 par accepter les décisions du concile.
+@ 19eb2c73 q
+Le concile se réunit en mai et juin 553 avec environ 150 évêques, surtout orientaux. Ses quatorze anathématismes condamnèrent les Trois Chapitres et interprétèrent Chalcédoine à la lumière de Cyrille : l’unique <button type="button" class="gl" data-term="hypostasis">hypostase</button> du Christ est le Verbe éternel, &#x27;un de la Trinité&#x27;. Des anathématismes contre des enseignements origénistes sont associés au concile, mais on débat pour savoir si le concile lui-même les adopta.
+@ f422a92e q
+Les miaphysites ne furent pas regagnés. En Occident, les évêques d’Italie du Nord rompirent la communion avec Rome à cause du concile ; ce &#x27;schisme des Trois Chapitres&#x27; dura à Aquilée jusque vers 700.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 5b096c54
+La saison 6 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 0bc5adf9
+Constantinople II montre comment pression politique et théologie se mêlaient, un schéma reconnaissable dans l’histoire ultérieure de l’Église.
