@@ -1,0 +1,9 @@
+# bible-arcs · français · traduit de l’anglais avec l’aide de l’IA
+@ 0094c4ba
+Bibliothèque · Écriture
+@ f665f5f3
+Chaque arc relie deux chapitres que les lecteurs et le Treasury of Scripture Knowledge rapprochent : plus de huit mille des liens les plus forts de chapitre à chapitre, tirés d’environ 170 000 renvois entre versets. La couleur indique la distance : arcs courts à l’intérieur d’un livre, arcs longs entre les deux Testaments. Touchez la barre pour choisir un chapitre.
+@ cab2d4a2
+Touchez n’importe où sur la barre pour choisir un chapitre, ou essayez : <button type="button" class="chip" data-bajump="GEN~1">Genèse 1</button> <button type="button" class="chip" data-bajump="ISA~53">Ésaïe 53</button> <button type="button" class="chip" data-bajump="PSA~22">Psaume 22</button> <button type="button" class="chip" data-bajump="JOH~1">Jean 1</button> <button type="button" class="chip" data-bajump="HEB~1">Hébreux 1</button>
+@ 6932348f
+Données : renvois d’OpenBible.info (CC BY), regroupés par chapitre.
