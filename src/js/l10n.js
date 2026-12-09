@@ -87,6 +87,7 @@ function swap(el, html, on, lang){
 window.HCCL10nPeople = {
   get: function(id){ var t = L && L.pe && L.pe[id]; return t ? {name: t[0], d: t[1], sum: t[2], lang: L.lang} : null; },
   word: function(en){ return L && REL[L.lang] && REL[L.lang][en] || en; },
+  day: function(en){ return L && L.otd && L.otd[en] || en; },   /* an on-this-day event, in the reader's language */
   lang: function(){ return L && L.pe ? L.lang : ""; }
 };
 /* the cards translated so far: going back to English touches only these, and leaves no mark on the page
@@ -133,7 +134,7 @@ function episode(a){
 /* ---------- whole episodes (tools/l10n_ep.py): the same blocks, in document order, as the build picks ---------- */
 var EPL = {}, EPWAIT = {}, BLK = "p, h3, h4, li, figcaption, dt, dd", NOT = ".coldopen, .cast, .strip, .notes, .quick, .upnext, .l10n-sum, .dv-further, .l10n-skip";
 /* a page marked data-l10n-cells also has its table cells translated, as blocks of their own (tools/l10n_ep.py) */
-function blocks(a){ var k = a.hasAttribute("data-l10n-cells") ? BLK + ", th, td, caption" : BLK; return $$(k, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(k)); }); }
+function blocks(a){ var k = a.hasAttribute("data-l10n-cells") ? BLK + ", th, td, caption, summary" : BLK; return $$(k, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(k)); }); }
 window.__L10NEP = function(d){ var k = d.lang + "/" + d.id; EPL[k] = d; (EPWAIT[k] || []).forEach(function(f){ f(d); }); EPWAIT[k] = []; };
 function epLoad(lang, id, cb){
   var k = lang + "/" + id; if(EPL[k]) return cb(EPL[k]); (EPWAIT[k] = EPWAIT[k] || []).push(cb); if(EPWAIT[k].length > 1) return;

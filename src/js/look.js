@@ -178,7 +178,8 @@ if(tl){
       sp = ntSpan(src[2]); if(!sp) return;
       items.push({l: "nt", a: sp[0], b: sp[1], disp: sp[2], t: bname(b), g: "Written " + src[2].replace(/\.$/, "") + ". " + t[1], href: "#bible~" + ed + "~" + b + "~1"}); });
     (window.__SPREAD__ || []).forEach(function(o){ items.push({l: "sp", a: o[0], b: o[0], t: o[1], g: o[4], href: o[5] ? "#" + o[5] : ""}); });
-    (X2.otd || []).forEach(function(o){ if(o[2] == null) return; items.push({l: "ev", a: o[2], b: o[2], t: o[3], g: o[1] + " " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][o[0]-1], href: "#" + o[4]}); });
+    (X2.otd || []).forEach(function(o){ if(o[2] == null) return; var dl = {es: "es", pt: "pt-PT", fr: "fr", ar: "ar-LB-u-nu-latn"}[window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"];
+      items.push({l: "ev", a: o[2], b: o[2], t: window.HCCL10nPeople ? HCCL10nPeople.day(o[3]) : o[3], g: dl ? new Date(2001, o[0]-1, o[1]).toLocaleDateString(dl, {day: "numeric", month: "long"}) : o[1] + " " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][o[0]-1], href: "#" + o[4]}); });   /* the event and its day in the reader's language */
   }
   var track = $(".tl-track", tl), axis = $(".tl-axis", tl), wrap = $(".tl-wrap", tl), card = $(".tl-card", tl);
   function X_(y){ return (y - Y0) * scale; }

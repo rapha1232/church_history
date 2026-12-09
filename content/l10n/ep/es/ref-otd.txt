@@ -1,0 +1,243 @@
+# ref-otd · español · traducido del inglés con ayuda de IA
+@ title e38408be
+Un día como hoy en la historia de la Iglesia
+@ c7970780
+Referencia · Calendario
+@ 5b81616a
+Concilios, muertes de grandes figuras, momentos decisivos y las principales fiestas, día a día. Algunas fechas antiguas son tradicionales más que seguras; se indican como tales.
+@ 7a22d73d
+Enero
+@ 28640347
+<b>1 ene</b><span><i>379</i> · Muerte de Basilio de Cesarea (fecha tradicional). <a href="#iv-8">S4 · E8</a></span>
+@ 4be24760
+<b>3 ene</b><span><i>1521</i> · El papa León X excomulga a Martín Lutero (Decet Romanum Pontificem). <a href="#xi-2">S11 · E2</a></span>
+@ f24082d0
+<b>5 ene</b><span><i>1964</i> · El papa Pablo VI y el patriarca Atenágoras I se encuentran en Jerusalén, el primer encuentro de este tipo en siglos. <a href="#ix-5">S9 · E5</a></span>
+@ 7d20d399
+<b>6 ene</b><span>Epifanía: la manifestación de Cristo y, en Oriente, su bautismo. <a href="#p4-e">Estudio E</a></span>
+@ 8b428463
+<b>6 ene</b><span><i>2019</i> · La Iglesia ortodoxa de Ucrania recibe de Constantinopla su tomos de autocefalia. <a href="#xv-6">S15 · E6</a></span>
+@ f6d5261b
+<b>17 ene</b><span><i>356</i> · Muerte de Antonio de Egipto, padre de los monjes (fecha tradicional). <a href="#iv-10">S4 · E10</a></span>
+@ 5b76a6b0
+<b>21 ene</b><span><i>1525</i> · Primeros bautismos de adultos (de creyentes) en Zúrich: nace el movimiento anabaptista. <a href="#xi-4">S11 · E4</a></span>
+@ df1e93e2
+<b>25 ene</b><span><i>1077</i> · El emperador Enrique IV comienza tres días de penitencia en la nieve de Canossa. <a href="#x-1">S10 · E1</a></span>
+@ 2b8d26ef
+<b>25 ene</b><span><i>1959</i> · El papa Juan XXIII anuncia su proyecto de un concilio ecuménico (el Vaticano II). <a href="#xv-5">S15 · E5</a></span>
+@ 8be22217
+<b>28 ene</b><span><i>1547</i> · Muerte de Enrique VIII de Inglaterra. <a href="#xi-5">S11 · E5</a></span>
+@ 5c3a35ef
+Febrero
+@ 824e1183
+<b>11 feb</b><span><i>1858</i> · Bernadette Soubirous cuenta su primera visión en Lourdes. <a href="#p4-f">Estudio F</a></span>
+@ edef8378
+<b>11 feb</b><span><i>2013</i> · El papa Benedicto XVI anuncia su renuncia. <a href="#xv-8">S15 · E8</a></span>
+@ 297b8c65
+<b>12 feb</b><span><i>2016</i> · El papa Francisco y el patriarca Cirilo de Moscú se encuentran en La Habana. <a href="#xv-6">S15 · E6</a></span>
+@ 0ed5e3ad
+<b>14 feb</b><span><i>869</i> · Muere en Roma Constantino-Cirilo, apóstol de los eslavos. <a href="#xiii-1">S13 · E1</a></span>
+@ 9dfc0f51
+<b>18 feb</b><span><i>1546</i> · Muerte de Martín Lutero en Eisleben. <a href="#xi-2">S11 · E2</a></span>
+@ d8a11ca2
+<b>23 feb</b><span><i>155</i> · Martirio de Policarpo de Esmirna (fecha tradicional; el año puede ser 156). <a href="#iii-2">S3 · E2</a></span>
+@ 9d61ff16
+<b>23 feb</b><span><i>303</i> · Los soldados de Diocleciano destruyen la iglesia de Nicomedia; comienza la Gran Persecución. <a href="#iv-1">S4 · E1</a></span>
+@ 5a1c59f8
+<b>24 feb</b><span><i>1527</i> · Los anabaptistas suizos adoptan la Confesión de Schleitheim. <a href="#xi-4">S11 · E4</a></span>
+@ 433632ea
+Marzo
+@ 971f7b4a
+<b>7 mar</b><span><i>203</i> · Martirio de Perpetua y Felicidad en Cartago (fecha tradicional). <a href="#iii-2">S3 · E2</a></span>
+@ 15d556db
+<b>7 mar</b><span><i>321</i> · Constantino hace del domingo un día público de descanso. <a href="#iv-2">S4 · E2</a></span>
+@ 74a0d533
+<b>7 mar</b><span><i>1274</i> · Muerte de Tomás de Aquino. <a href="#x-3">S10 · E3</a></span>
+@ 5262ab13
+<b>11 mar</b><span><i>843</i> · El «Triunfo de la Ortodoxia»: las imágenes vuelven a Constantinopla y termina la iconoclasia. <a href="#viii-3">S8 · E3</a></span>
+@ e1e51bef
+<b>12 mar</b><span><i>604</i> · Muerte del papa Gregorio Magno. <a href="#vii-4">S7 · E4</a></span>
+@ 0ce36c61
+<b>13 mar</b><span><i>2013</i> · Jorge Mario Bergoglio es elegido papa con el nombre de Francisco. <a href="#xv-8">S15 · E8</a></span>
+@ a3b5985c
+<b>21 mar</b><span><i>547</i> · Muerte de Benito de Nursia (fecha tradicional). <a href="#x-2">S10 · E2</a></span>
+@ 53efc4dd
+<b>21 mar</b><span><i>1556</i> · Tomás Cranmer muere en la hoguera en Oxford. <a href="#xi-5">S11 · E5</a></span>
+@ 3663073b
+<b>24 mar</b><span><i>1980</i> · El arzobispo Óscar Romero es asesinado de un disparo mientras celebra misa en San Salvador. <a href="#xv-5">S15 · E5</a></span>
+@ d07f9b9d
+<b>25 mar</b><span>La Anunciación: el mensaje de Gabriel a María. <a href="#p4-f">Estudio F</a></span>
+@ 7c4dd58f
+<b>31 mar</b><span><i>1492</i> · Fernando e Isabel firman el decreto que expulsa a los judíos de España. <a href="#p4-h">Estudio H</a></span>
+@ a0393902
+Abril
+@ a269f3a0
+<b>2 abr</b><span><i>2005</i> · Muerte del papa Juan Pablo II. <a href="#xv-8">S15 · E8</a></span>
+@ 42f80d9e
+<b>9 abr</b><span><i>1906</i> · Unas reuniones de oración en Los Ángeles dan inicio al avivamiento de la calle Azusa. <a href="#xv-3">S15 · E3</a></span>
+@ 829e966e
+<b>9 abr</b><span><i>1945</i> · Dietrich Bonhoeffer es ejecutado en Flossenbürg. <a href="#xv-1">S15 · E1</a></span>
+@ 31ab21e9
+<b>13 abr</b><span><i>1204</i> · Los cruzados saquean Constantinopla. <a href="#ix-3">S9 · E3</a></span>
+@ 4f72a892
+<b>18 abr</b><span><i>1521</i> · Lutero se niega a retractarse ante la Dieta de Worms. <a href="#xi-2">S11 · E2</a></span>
+@ c015b393
+<b>21 abr</b><span><i>1109</i> · Muerte de Anselmo de Canterbury. <a href="#x-3">S10 · E3</a></span>
+@ 5cee6217
+<b>21 abr</b><span><i>2025</i> · Muerte del papa Francisco el lunes de Pascua. <a href="#xv-8">S15 · E8</a></span>
+@ 53b106d4
+<b>30 abr</b><span><i>311</i> · Se publica en Nicomedia el edicto de tolerancia de Galerio. <a href="#iv-1">S4 · E1</a></span>
+@ c94f4798
+Mayo
+@ 1d14d218
+<b>2 may</b><span><i>373</i> · Muerte de Atanasio de Alejandría. <a href="#iv-7">S4 · E7</a></span>
+@ e55fc9a4
+<b>5 may</b><span><i>553</i> · Se abre el II Concilio de Constantinopla. <a href="#vi-5">S6 · E5</a></span>
+@ 2b6cff4e
+<b>8 may</b><span><i>2025</i> · Robert Francis Prevost es elegido papa con el nombre de León XIV. <a href="#xv-8">S15 · E8</a></span>
+@ 470c8aac
+<b>11 may</b><span><i>330</i> · Constantino dedica Constantinopla, la «Nueva Roma». <a href="#vii-3">S7 · E3</a></span>
+@ 07fd82a8
+<b>20 may</b><span><i>325</i> · Se abre el Concilio de Nicea (fecha tradicional). <a href="#vi-1">S6 · E1</a></span>
+@ b6e7c4b5
+<b>24 may</b><span><i>1738</i> · John Wesley siente su corazón «extrañamente reconfortado» en Aldersgate Street. <a href="#xiv-3">S14 · E3</a></span>
+@ acfa6d24
+<b>27 may</b><span><i>1564</i> · Muerte de Juan Calvino en Ginebra. <a href="#xi-3">S11 · E3</a></span>
+@ e5ce5cd9
+<b>29 may</b><span><i>1453</i> · Constantinopla cae ante el sultán otomano Mehmed II. <a href="#ix-4">S9 · E4</a></span>
+@ ae9dd668
+<b>31 may</b><span><i>1934</i> · La Iglesia Confesante adopta la Declaración de Barmen. <a href="#xv-1">S15 · E1</a></span>
+@ a9db9067
+Junio
+@ 98daa133
+<b>9 jun</b><span><i>597</i> · Muerte de Columba en Iona. <a href="#viii-1">S8 · E1</a></span>
+@ ccd8ab4c
+<b>13 jun</b><span><i>313</i> · Se fija en Nicomedia la carta de Licinio que concede la tolerancia (el «Edicto de Milán»). <a href="#iv-3">S4 · E3</a></span>
+@ 79ee2a65
+<b>14 jun</b><span><i>1910</i> · Se abre en Edimburgo la Conferencia Misionera Mundial. <a href="#xv-4">S15 · E4</a></span>
+@ 9913f7ed
+<b>19 jun</b><span><i>325</i> · Se adopta el Credo de Nicea (fecha tradicional). <a href="#iv-6">S4 · E6</a></span>
+@ 013aa813
+<b>22 jun</b><span><i>431</i> · En Éfeso, el concilio de Cirilo depone a Nestorio. <a href="#vi-3">S6 · E3</a></span>
+@ d1453d51
+<b>22 jun</b><span><i>1633</i> · Galileo abjura ante la Inquisición romana. <a href="#xiv-1">S14 · E1</a></span>
+@ 0f8770b5
+<b>25 jun</b><span><i>1530</i> · Se presenta a Carlos V la Confesión de Augsburgo. <a href="#xi-2">S11 · E2</a></span>
+@ e10af977
+<b>27 jun</b><span><i>444</i> · Muerte de Cirilo de Alejandría. <a href="#iv-11">S4 · E11</a></span>
+@ 24b22d30
+<b>29 jun</b><span>Fiesta de los santos Pedro y Pablo. <a href="#ii-6">S2 · E6</a></span>
+@ df97a425
+Julio
+@ 13c70111
+<b>6 jul</b><span><i>1415</i> · Jan Hus muere en la hoguera en el Concilio de Constanza. <a href="#x-7">S10 · E7</a></span>
+@ fc6ee7ab
+<b>6 jul</b><span><i>1439</i> · El Concilio de Florencia proclama la unión de las Iglesias griega y latina (Laetentur caeli). <a href="#ix-4">S9 · E4</a></span>
+@ bdcd0a5f
+<b>9 jul</b><span><i>381</i> · Se clausura el I Concilio de Constantinopla. <a href="#vi-2">S6 · E2</a></span>
+@ f069f5b9
+<b>15 jul</b><span><i>1099</i> · La Primera Cruzada toma Jerusalén. <a href="#ix-3">S9 · E3</a></span>
+@ 0f0ce6e5
+<b>16 jul</b><span><i>1054</i> · Los legados papales depositan una bula de excomunión sobre el altar de Santa Sofía. <a href="#ix-2">S9 · E2</a></span>
+@ 171cd05e
+<b>18 jul</b><span><i>64</i> · Comienza el gran incendio de Roma; Nerón culpa a los cristianos. <a href="#ii-6">S2 · E6</a></span>
+@ 81f0eaf2
+<b>18 jul</b><span><i>1870</i> · El Vaticano I define la infalibilidad papal (Pastor aeternus). <a href="#xiv-7">S14 · E7</a></span>
+@ 075778df
+<b>31 jul</b><span><i>1556</i> · Muerte de Ignacio de Loyola. <a href="#xii-2">S12 · E2</a></span>
+@ 69d97c57
+Agosto
+@ 81e39ddc
+<b>8 ago</b><span><i>449</i> · Se abre el «Sínodo de los ladrones» (II Concilio de Éfeso). <a href="#iv-12">S4 · E12</a></span>
+@ f14d846c
+<b>9 ago</b><span><i>1942</i> · Edith Stein (Teresa Benedicta de la Cruz) es asesinada en Auschwitz. <a href="#xv-1">S15 · E1</a></span>
+@ 11af9370
+<b>13 ago</b><span><i>662</i> · Muere en el exilio Máximo el Confesor. <a href="#vi-6">S6 · E6</a></span>
+@ 5302082e
+<b>15 ago</b><span>La Dormición (Oriente) y la Asunción (Occidente) de María. <a href="#p4-f">Estudio F</a></span>
+@ 54d64cf0
+<b>20 ago</b><span><i>1153</i> · Muerte de Bernardo de Claraval. <a href="#x-2">S10 · E2</a></span>
+@ 1823ec83
+<b>23 ago</b><span><i>1948</i> · Se funda en Ámsterdam el Consejo Mundial de Iglesias. <a href="#xv-4">S15 · E4</a></span>
+@ d51eca04
+<b>24 ago</b><span><i>410</i> · Los visigodos saquean Roma; Agustín empieza a pensar en La ciudad de Dios. <a href="#viii-1">S8 · E1</a></span>
+@ 91c1a090
+<b>24 ago</b><span><i>1572</i> · Comienza en París la matanza de San Bartolomé. <a href="#xii-3">S12 · E3</a></span>
+@ 28c58ef4
+<b>28 ago</b><span><i>430</i> · Muerte de Agustín en Hipona, durante el asedio de los vándalos. <a href="#iii-6">S3 · E6</a></span>
+@ 1c542e79
+Septiembre
+@ 309b7cff
+<b>3 sept</b><span><i>590</i> · Gregorio Magno es consagrado obispo de Roma. <a href="#vii-4">S7 · E4</a></span>
+@ 7dba6d01
+<b>14 sept</b><span>Exaltación de la Santa Cruz. <a href="#iv-2">S4 · E2</a></span>
+@ 09054fae
+<b>14 sept</b><span><i>407</i> · Muere en el exilio Juan Crisóstomo. <a href="#vii-3">S7 · E3</a></span>
+@ f4d8544b
+<b>24 sept</b><span><i>787</i> · Se abre el II Concilio de Nicea. <a href="#vi-7">S6 · E7</a></span>
+@ e02e5797
+<b>25 sept</b><span><i>1555</i> · La Paz de Augsburgo: cuius regio, eius religio. <a href="#xii-3">S12 · E3</a></span>
+@ 31f3907a
+<b>27 sept</b><span><i>1540</i> · El papa Pablo III aprueba la Compañía de Jesús. <a href="#xii-2">S12 · E2</a></span>
+@ 652dd250
+<b>30 sept</b><span><i>420</i> · Muerte de Jerónimo en Belén (fecha tradicional). <a href="#p4-k">Estudio K</a></span>
+@ 87206ae2
+Octubre
+@ 3fae1f08
+<b>3 oct</b><span><i>1226</i> · Muerte de Francisco de Asís. <a href="#x-2">S10 · E2</a></span>
+@ 5ae8bdd1
+<b>8 oct</b><span><i>451</i> · Se abre el Concilio de Calcedonia. <a href="#vi-4">S6 · E4</a></span>
+@ 7a76686a
+<b>11 oct</b><span><i>1531</i> · Ulrico Zuinglio muere en la batalla de Kappel. <a href="#xi-3">S11 · E3</a></span>
+@ 3e004ea0
+<b>11 oct</b><span><i>1962</i> · Se abre el Concilio Vaticano II. <a href="#xv-5">S15 · E5</a></span>
+@ 8d852967
+<b>16 oct</b><span><i>1978</i> · Karol Wojtyła es elegido papa con el nombre de Juan Pablo II. <a href="#xv-2">S15 · E2</a></span>
+@ 1964270a
+<b>24 oct</b><span><i>1648</i> · La Paz de Westfalia pone fin a la guerra de los Treinta Años. <a href="#xii-3">S12 · E3</a></span>
+@ bc13d563
+<b>28 oct</b><span><i>312</i> · Constantino vence a Majencio en el puente Milvio. <a href="#iv-2">S4 · E2</a></span>
+@ 9ac5505b
+<b>31 oct</b><span><i>1517</i> · Lutero envía sus noventa y cinco tesis sobre las indulgencias. <a href="#xi-1">S11 · E1</a></span>
+@ cd31af73
+<b>31 oct</b><span><i>1999</i> · Luteranos y católicos firman la Declaración conjunta sobre la justificación. <a href="#xii-5">S12 · E5</a></span>
+@ 3c5bf776
+Noviembre
+@ ec07dabc
+<b>1 nov</b><span>Todos los Santos. <a href="#p4-e">Estudio E</a></span>
+@ 1ea2c81a
+<b>1 nov</b><span><i>1950</i> · El papa Pío XII define la Asunción de María. <a href="#p4-f">Estudio F</a></span>
+@ 18a47948
+<b>7 nov</b><span><i>680</i> · Se abre el III Concilio de Constantinopla. <a href="#vi-6">S6 · E6</a></span>
+@ 8d719212
+<b>10 nov</b><span><i>461</i> · Muerte del papa León Magno. <a href="#vii-4">S7 · E4</a></span>
+@ b40eea9c
+<b>11 nov</b><span><i>1417</i> · Martín V es elegido en Constanza, lo que pone fin al Cisma de Occidente. <a href="#x-6">S10 · E6</a></span>
+@ 9ee68727
+<b>13 nov</b><span><i>354</i> · Nacimiento de Agustín en Tagaste. <a href="#iii-6">S3 · E6</a></span>
+@ 52a85a6d
+<b>18 nov</b><span><i>1302</i> · Bonifacio VIII publica la bula Unam sanctam. <a href="#x-6">S10 · E6</a></span>
+@ deb709ac
+<b>21 nov</b><span><i>1964</i> · El Vaticano II promulga Lumen gentium y el Decreto sobre el ecumenismo. <a href="#xv-4">S15 · E4</a></span>
+@ 8b694605
+<b>27 nov</b><span><i>1095</i> · Urbano II predica la cruzada en Clermont. <a href="#x-4">S10 · E4</a></span>
+@ 65640c65
+Diciembre
+@ 16b644d3
+<b>4 dic</b><span><i>1563</i> · Se clausura el Concilio de Trento. <a href="#xii-1">S12 · E1</a></span>
+@ 2b9a5902
+<b>7 dic</b><span><i>1965</i> · Roma y Constantinopla levantan las excomuniones de 1054. <a href="#ix-5">S9 · E5</a></span>
+@ 09e90f96
+<b>8 dic</b><span><i>1854</i> · Pío IX define la Inmaculada Concepción. <a href="#p4-f">Estudio F</a></span>
+@ 050431f5
+<b>8 dic</b><span><i>1965</i> · Se clausura el Concilio Vaticano II. <a href="#xv-5">S15 · E5</a></span>
+@ 9d1bd6be
+<b>10 dic</b><span><i>1520</i> · Lutero quema la bula papal que lo amenazaba con la excomunión. <a href="#xi-2">S11 · E2</a></span>
+@ c22fa801
+<b>12 dic</b><span><i>1531</i> · Fecha tradicional de la aparición de Nuestra Señora de Guadalupe. <a href="#xii-4">S12 · E4</a></span>
+@ c4a67158
+<b>13 dic</b><span><i>1545</i> · Se abre el Concilio de Trento. <a href="#xii-1">S12 · E1</a></span>
+@ 324c7ed6
+<b>25 dic</b><span>Navidad: el nacimiento de Cristo. <a href="#ii-1">S2 · E1</a></span>
+@ 7c8d242d
+<b>25 dic</b><span><i>800</i> · El papa León III corona emperador a Carlomagno en San Pedro. <a href="#viii-2">S8 · E2</a></span>

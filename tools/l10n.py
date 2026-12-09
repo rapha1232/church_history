@@ -15,8 +15,11 @@ content/l10n/<lang>.txt has three sections, fields separated by " | ":
   ## seasons    id | title | introduction   (every season and part page, vol-i … vol-p4)
   ## people     id | name | dates · role | summary   (every person of the people directory, src/data/X.json;
                 every year in the English dates and summary must be in the translation)
+  ## days       fingerprint | text   (every dated event of the on-this-day calendar, X2.otd in src/data/X2.json; the
+                fingerprint is the first 8 hex digits of the SHA-1 of the English text, so an event whose English changes
+                must be translated again; every year in the English must be in the translation)
 """
-import json, os, re, sys
+import hashlib, json, os, re, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SRC = os.path.join(ROOT, 'content', 'l10n')
@@ -30,27 +33,32 @@ def english():
     myths = re.findall(r'<div class="myth">(.*?)</div>\n', s, re.S)
     SE = [x['id'] for x in json.load(open(os.path.join(ROOT, 'src', 'data', 'SEASONS.json'), encoding='utf-8'))]
     PE = json.load(open(os.path.join(ROOT, 'src', 'data', 'X.json'), encoding='utf-8'))['people']
-    return D['glossary'], EP, myths, SE, PE
+    OT = [o[3] for o in json.load(open(os.path.join(ROOT, 'src', 'data', 'X2.json'), encoding='utf-8'))['otd']]
+    return D['glossary'], EP, myths, SE, PE, OT
+
+def fp(text): return hashlib.sha1(text.encode('utf-8')).hexdigest()[:8]
 
 def parse(lang):
-    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}, 'seasons': {}, 'people': {}}
+    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}, 'seasons': {}, 'people': {}, 'days': {}}
     for n, line in enumerate(open(os.path.join(SRC, lang + '.txt'), encoding='utf-8'), 1):
         line = line.rstrip('\n')
         if not line.strip() or line.startswith('# '): continue
         if line.startswith('## '): sec = line[3:].strip(); continue
         f = [x.strip() for x in line.split(' | ')]
-        want = {'glossary': 3, 'myths': 4, 'episodes': 3, 'seasons': 3, 'people': 4}[sec]
+        want = {'glossary': 3, 'myths': 4, 'episodes': 3, 'seasons': 3, 'people': 4, 'days': 2}[sec]
         if len(f) != want: sys.exit('l10n: %s.txt line %d: %d fields, expected %d' % (lang, n, len(f), want))
         out[sec][f[0]] = f[1:]
     return out
 
 def build(lang):
-    G, EP, M, SE, PE = english()
+    G, EP, M, SE, PE, OT = english()
     t = parse(lang)
     miss = [k for k in G if k not in t['glossary']] + [k for k in EP if k not in t['episodes']] + [str(i + 1) for i in range(len(M)) if str(i + 1) not in t['myths']] + [k for k in SE if k not in t['seasons']]
     extra = [k for k in t['glossary'] if k not in G] + [k for k in t['episodes'] if k not in EP] + [k for k in t['seasons'] if k not in SE]
     if t['people']:
         miss += [k for k in PE if k not in t['people']]; extra += [k for k in t['people'] if k not in PE]
+    if t['days']:
+        miss += ['day: ' + x for x in OT if fp(x) not in t['days']]; extra += [k for k in t['days'] if k not in {fp(x) for x in OT}]
     if miss or extra: sys.exit('l10n: %s: missing %s; unknown %s' % (lang, miss, extra))
     # every number standing alone in the English (a year, not "4th" or "650s") must be in the translation
     lone = lambda x: re.findall(r'(?<!\w)\d+(?!\w)', x)
@@ -63,12 +71,16 @@ def build(lang):
     for k, (n, d, sm) in t['people'].items():
         if not kept(PE[k]['d'], d) or not kept(PE[k]['sum'], sm):
             sys.exit('l10n: %s: person %s has lost a number: %s / %s, the English has %s / %s' % (lang, k, d, sm, PE[k]['d'], PE[k]['sum']))
+    for x in OT:
+        if fp(x) in t['days'] and not kept(x, t['days'][fp(x)][0]):
+            sys.exit('l10n: %s: the day "%s" has lost a number: %s' % (lang, x, t['days'][fp(x)][0]))
     for i, m in enumerate(M):
         a = sorted(re.findall(r'href="(#(?!fn-)[^"]+)"', m)); b = sorted(re.findall(r'href="(#[^"]+)"', t['myths'][str(i + 1)][2]))
         if a != b: sys.exit('l10n: %s: myth %d links %s, the English has %s' % (lang, i + 1, b, a))
     data = {'lang': lang, 'glossary': {k: t['glossary'][k] for k in G}, 'myths': [t['myths'][str(i + 1)] for i in range(len(M))],
             'ep': {k: t['episodes'][k] for k in EP}, 'se': {k: t['seasons'][k] for k in SE},
             'pe': {k: t['people'][k] for k in PE if k in t['people']},
+            'otd': {x: t['days'][fp(x)][0] for x in OT if fp(x) in t['days']},
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 

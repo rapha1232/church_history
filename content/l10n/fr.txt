@@ -527,3 +527,110 @@ p-william-of-ockham | Guillaume d’Ockham | v. 1287–1347 · Philosophe franci
 p-william-tyndale | William Tyndale | v. 1494–1536 · Traducteur | Traduisit le Nouveau Testament du grec en anglais ; brûlé près de Bruxelles.
 p-william-wilberforce | William Wilberforce | 1759–1833 · Abolitionniste | Loi sur la traite des esclaves (1807).
 p-yahballaha-iii | Yahballaha III | 1245–1317 · Catholicos 1281–1317 | Moine ouïghour/öngüt venu de Chine, devenu patriarche.
+## days
+256a163e | Mort de Basile de Césarée (date traditionnelle).
+4986af69 | Le pape Léon X excommunie Martin Luther (Decet Romanum Pontificem).
+6f2a51ba | Le pape Paul VI et le patriarche Athénagoras Ier se rencontrent à Jérusalem, première rencontre de ce genre depuis des siècles.
+c441d6c8 | Épiphanie : la manifestation du Christ et, en Orient, son baptême.
+589131a8 | L’Église orthodoxe d’Ukraine reçoit de Constantinople son tomos d’autocéphalie.
+ae59dd0e | Mort d’Antoine d’Égypte, père des moines (date traditionnelle).
+b7d456b2 | Premiers baptêmes d’adultes (de croyants) à Zurich : naissance du mouvement anabaptiste.
+26614f54 | L’empereur Henri IV commence trois jours de pénitence dans la neige à Canossa.
+82a3a69f | Le pape Jean XXIII annonce son projet de concile œcuménique (Vatican II).
+694dcc99 | Mort d’Henri VIII d’Angleterre.
+294f307d | Bernadette Soubirous rapporte sa première vision à Lourdes.
+6f35516a | Le pape Benoît XVI annonce sa renonciation.
+84474df4 | Le pape François et le patriarche Cyrille de Moscou se rencontrent à La Havane.
+85d01141 | Mort à Rome de Constantin-Cyrille, apôtre des Slaves.
+7012cfc6 | Mort de Martin Luther à Eisleben.
+d0d330f8 | Martyre de Polycarpe de Smyrne (date traditionnelle ; l’année est peut-être 156).
+881c213a | Les soldats de Dioclétien détruisent l’église de Nicomédie ; la Grande Persécution commence.
+a31b5903 | Les anabaptistes suisses adoptent la Confession de Schleitheim.
+f0ce2efa | Martyre de Perpétue et Félicité à Carthage (date traditionnelle).
+aa0e48f6 | Constantin fait du dimanche un jour de repos public.
+3cb724b1 | Mort de Thomas d’Aquin.
+4097e0be | Le « Triomphe de l’Orthodoxie » : les icônes sont rétablies à Constantinople, ce qui met fin à l’iconoclasme.
+77f9ae69 | Mort du pape Grégoire le Grand.
+46d707c7 | Jorge Mario Bergoglio est élu pape sous le nom de François.
+a25d413b | Mort de Benoît de Nursie (date traditionnelle).
+6ac578a6 | Thomas Cranmer est brûlé à Oxford.
+2725b59d | L’archevêque Óscar Romero est abattu alors qu’il célèbre la messe à San Salvador.
+e282616d | L’Annonciation : le message de Gabriel à Marie.
+6e140df8 | Ferdinand et Isabelle signent le décret qui expulse les Juifs d’Espagne.
+77db2d4e | Mort du pape Jean-Paul II.
+655320ff | Des réunions de prière à Los Angeles lancent le réveil d’Azusa Street.
+57bccacb | Dietrich Bonhoeffer est exécuté à Flossenbürg.
+99c4d984 | Les croisés mettent Constantinople à sac.
+99072565 | Luther refuse de se rétracter devant la diète de Worms.
+bb8ca675 | Mort d’Anselme de Cantorbéry.
+03d90a46 | Mort du pape François le lundi de Pâques.
+35643adf | L’édit de tolérance de Galère est publié à Nicomédie.
+5df07422 | Mort d’Athanase d’Alexandrie.
+0b81ce2a | Ouverture du IIe concile de Constantinople.
+8d603934 | Robert Francis Prevost est élu pape sous le nom de Léon XIV.
+5f135c33 | Constantin dédie Constantinople, la « Nouvelle Rome ».
+418a06aa | Ouverture du concile de Nicée (date traditionnelle).
+d1be642c | John Wesley sent son cœur « étrangement réchauffé » à Aldersgate Street.
+ec4c7477 | Mort de Jean Calvin à Genève.
+6a6bbfe8 | Constantinople tombe aux mains du sultan ottoman Mehmed II.
+f00c917b | L’Église confessante adopte la Déclaration de Barmen.
+24633977 | Mort de Columba à Iona.
+a49117d9 | La lettre de Licinius accordant la tolérance (l’« édit de Milan ») est affichée à Nicomédie.
+addf96e7 | Ouverture de la Conférence missionnaire mondiale d’Édimbourg.
+316da615 | Adoption du Credo de Nicée (date traditionnelle).
+d75b45b5 | À Éphèse, le concile de Cyrille dépose Nestorius.
+d0933c54 | Galilée abjure devant l’Inquisition romaine.
+115611cd | La Confession d’Augsbourg est présentée à Charles Quint.
+48b454b1 | Mort de Cyrille d’Alexandrie.
+49803055 | Fête des saints Pierre et Paul.
+42a2ddeb | Jan Hus est brûlé au concile de Constance.
+0722fa3d | Le concile de Florence proclame l’union des Églises grecque et latine (Laetentur caeli).
+f5ab71ce | Clôture du Ier concile de Constantinople.
+89e09223 | La première croisade prend Jérusalem.
+50966ee1 | Les légats du pape déposent une bulle d’excommunication sur l’autel de Sainte-Sophie.
+746a5a45 | Début du grand incendie de Rome ; Néron en accuse les chrétiens.
+843278a7 | Vatican I définit l’infaillibilité pontificale (Pastor aeternus).
+bd991617 | Mort d’Ignace de Loyola.
+72e155eb | Ouverture du « brigandage d’Éphèse » (IIe concile d’Éphèse).
+00235d6b | Edith Stein (Thérèse-Bénédicte de la Croix) est assassinée à Auschwitz.
+04e8d65c | Mort en exil de Maxime le Confesseur.
+4719848a | La Dormition (Orient) et l’Assomption (Occident) de Marie.
+839d0289 | Mort de Bernard de Clairvaux.
+588fa7f1 | Fondation du Conseil œcuménique des Églises à Amsterdam.
+f6ac200b | Les Wisigoths mettent Rome à sac ; Augustin commence à réfléchir à La Cité de Dieu.
+2f813628 | Début du massacre de la Saint-Barthélemy à Paris.
+fb178c5a | Mort d’Augustin à Hippone, pendant le siège des Vandales.
+1da1afab | Grégoire le Grand est consacré évêque de Rome.
+14c1ddb9 | Exaltation de la Sainte-Croix.
+177bed82 | Mort en exil de Jean Chrysostome.
+3f846a59 | Ouverture du IIe concile de Nicée.
+f3c1e524 | La paix d’Augsbourg : cuius regio, eius religio.
+b82e26a0 | Le pape Paul III approuve la Compagnie de Jésus.
+883d0378 | Mort de Jérôme à Bethléem (date traditionnelle).
+9882f859 | Mort de François d’Assise.
+0bd8752a | Ouverture du concile de Chalcédoine.
+1608c2f6 | Huldrych Zwingli est tué à la bataille de Kappel.
+f5a57c80 | Ouverture du concile Vatican II.
+ad4cc1c7 | Karol Wojtyła est élu pape sous le nom de Jean-Paul II.
+21026da7 | Les traités de Westphalie mettent fin à la guerre de Trente Ans.
+43ee7447 | Constantin bat Maxence au pont Milvius.
+1564856e | Luther envoie ses quatre-vingt-quinze thèses sur les indulgences.
+c4d69e89 | Luthériens et catholiques signent la Déclaration commune sur la justification.
+581976a0 | La Toussaint.
+7bbadaf4 | Le pape Pie XII définit l’Assomption de Marie.
+7ea59e77 | Ouverture du IIIe concile de Constantinople.
+f631aa67 | Mort du pape Léon le Grand.
+2934b5d0 | Martin V est élu à Constance, ce qui met fin au Grand Schisme d’Occident.
+3ae7e7f4 | Naissance d’Augustin à Thagaste.
+6aee9ac8 | Boniface VIII publie la bulle Unam sanctam.
+6c3b57a7 | Vatican II promulgue Lumen gentium et le décret sur l’œcuménisme.
+cce3e7bb | Urbain II prêche la croisade à Clermont.
+75195860 | Clôture du concile de Trente.
+c36c09ef | Rome et Constantinople lèvent les excommunications de 1054.
+9d0ad9c8 | Pie IX définit l’Immaculée Conception.
+95d10245 | Clôture du concile Vatican II.
+51e83fdd | Luther brûle la bulle pontificale qui le menaçait d’excommunication.
+90fc3f6e | Date traditionnelle de l’apparition de Notre-Dame de Guadalupe.
+b65d7e9c | Ouverture du concile de Trente.
+c0c869d5 | Noël : la Nativité du Christ.
+f779ae20 | Le pape Léon III couronne Charlemagne empereur à Saint-Pierre.
