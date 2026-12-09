@@ -1,0 +1,1179 @@
+# Notre traduction des prières (faite avec l’aide de l’IA). Built by tools/l10n.py; see its docstring.
+
+@ our-father 9e502cc3
+t: Le Notre Père
+src: Matthieu 6:9–13 ; forme traditionnelle
+n: La doxologie « Car c’est à toi qu’appartiennent le règne… » se dit dans la plupart des usages protestants et orthodoxes, et à la messe après l’embolisme.
+x:
+Notre Père, qui es aux cieux,
+que ton nom soit sanctifié,
+que ton règne vienne,
+que ta volonté soit faite
+sur la terre comme au ciel.
+Donne-nous aujourd’hui notre pain de ce jour.
+Pardonne-nous nos offenses,
+comme nous pardonnons aussi à ceux qui nous ont offensés.
+Et ne nous laisse pas entrer en tentation,
+mais délivre-nous du mal.
+[Car c’est à toi qu’appartiennent le règne,
+la puissance et la gloire,
+pour les siècles des siècles.]
+Amen.
+
+@ glory-be 4ca441f6
+t: Gloire au Père (la petite doxologie)
+src: Forme traditionnelle d’Occident
+x:
+Gloire au Père, et au Fils, et au Saint-Esprit ;
+comme il était au commencement, maintenant et toujours,
+et dans les siècles des siècles. Amen.
+
+@ apostles-creed 826b5837
+t: Le Symbole des apôtres
+src: Le credo baptismal de l’Église de Rome ; d’après le texte du Livre de la prière commune (1662)
+n: Les textes complets du Symbole de Nicée et des autres credos se trouvent dans la Bibliothèque, sous Textes et sources.
+x:
+Je crois en Dieu, le Père tout-puissant,
+Créateur du ciel et de la terre.
+
+Et en Jésus-Christ, son Fils unique, notre Seigneur,
+qui a été conçu du Saint-Esprit,
+est né de la Vierge Marie,
+a souffert sous Ponce Pilate,
+a été crucifié, est mort et a été enseveli,
+est descendu aux enfers ;
+le troisième jour est ressuscité des morts,
+est monté aux cieux,
+est assis à la droite de Dieu le Père tout-puissant,
+d’où il viendra juger les vivants et les morts.
+
+Je crois en l’Esprit Saint,
+à la sainte Église catholique,
+à la communion des saints,
+à la rémission des péchés,
+à la résurrection de la chair
+et à la vie éternelle. Amen.
+
+@ jesus-prayer 2cdb091e
+t: La Prière de Jésus
+src: La prière des Pères du désert et des hésychastes, d’après Luc 18:13 et Marc 10:47
+n: Répétée lentement, souvent au rythme du souffle, aussi longtemps que l’on veut.
+x:
+Seigneur Jésus-Christ, Fils de Dieu, aie pitié de moi, pécheur.
+
+@ kyrie a7cb6168
+t: Kyrie eleison
+src: Réponse des litanies grecques, en usage dans toutes les liturgies anciennes
+x:
+Seigneur, prends pitié.
+Ô Christ, prends pitié.
+Seigneur, prends pitié.
+
+@ trisagion 9a74e9a9
+t: Le Trisagion
+src: Liturgie byzantine, dès le Ve siècle
+n: Dit trois fois, puis « Gloire au Père… ».
+x:
+Dieu saint, Saint fort, Saint immortel, aie pitié de nous.
+
+@ trinity-prayer cf2d13ac
+t: Prière à la Très Sainte Trinité
+src: Les prières du Trisagion de l’Église orthodoxe
+x:
+Très Sainte Trinité, aie pitié de nous.
+Seigneur, purifie-nous de nos péchés.
+Maître, pardonne-nous nos transgressions.
+Saint, visite et guéris nos infirmités, à cause de ton nom.
+
+@ heavenly-king a9f42d14
+t: Roi céleste
+src: Prière orthodoxe à l’Esprit Saint, dite au début de presque tous les offices
+x:
+Roi céleste, Consolateur, Esprit de vérité,
+toi qui es partout présent et qui remplis tout,
+Trésor des biens et Donateur de vie,
+viens et demeure en nous,
+purifie-nous de toute souillure,
+et sauve nos âmes, toi qui es bon.
+
+@ arisen-from-sleep d79ac1f0
+t: Relevés du sommeil
+src: Tropaire des prières orthodoxes du matin
+x:
+Relevés du sommeil, nous nous prosternons devant toi, ô Bienheureux,
+et nous te chantons, ô Puissant, l’hymne des anges :
+Saint, Saint, Saint es-tu, ô Dieu ;
+par la Mère de Dieu, aie pitié de nous.
+
+@ macarius-morning 6e393d77
+t: Prière du matin de saint Macaire
+src: Attribuée à Macaire le Grand (IVe siècle) ; prières orthodoxes du matin
+x:
+Ô Dieu, purifie-moi, pécheur, car je n’ai jamais rien fait de bon devant toi ;
+mais délivre-moi du malin,
+et que ta volonté soit en moi,
+afin que j’ouvre sans condamnation ma bouche indigne
+et que je loue ton saint Nom,
+du Père, et du Fils, et du Saint-Esprit,
+maintenant et toujours, et aux siècles des siècles. Amen.
+
+@ optina 920887b7
+t: Prière du matin des Startsy d’Optino
+src: Le monastère d’Optino, Russie, XIXe siècle
+x:
+Seigneur, donne-moi d’accueillir dans la paix de l’âme tout ce que m’apportera ce jour qui commence.
+Donne-moi de m’abandonner entièrement à ta sainte volonté.
+À chaque heure de ce jour, guide-moi et soutiens-moi en toutes choses.
+Quelles que soient les nouvelles qui me parviennent au cours de la journée, apprends-moi à les recevoir d’une âme tranquille, avec la ferme conviction que tout est soumis à ta sainte volonté.
+Dirige mes pensées et mes sentiments dans toutes mes paroles et dans tous mes actes.
+Dans tous les imprévus, ne me laisse pas oublier que tout est envoyé par toi.
+Apprends-moi à agir avec droiture et sagesse envers chaque membre de ma famille, sans troubler ni attrister personne.
+Seigneur, donne-moi la force de supporter la fatigue de ce jour et tout ce qui s’y passera.
+Dirige ma volonté, et apprends-moi à prier, à croire, à espérer, à patienter, à pardonner et à aimer. Amen.
+
+@ orthodox-evening 8891f1f8
+t: Prière du soir pour le pardon et le repos
+src: Prières orthodoxes du soir
+x:
+Seigneur notre Dieu, toi qui es bon et ami des hommes,
+pardonne-moi ce que j’ai péché aujourd’hui en parole, en acte et en pensée.
+Accorde-moi un sommeil paisible et sans trouble.
+Envoie ton ange gardien pour me protéger et me garder de tout mal.
+Car tu es le gardien de nos âmes et de nos corps,
+et nous te rendons gloire :
+au Père, et au Fils, et au Saint-Esprit,
+maintenant et toujours, et aux siècles des siècles. Amen.
+
+@ into-thy-hands e920a913
+t: Entre tes mains
+src: La dernière des prières orthodoxes du soir, d’après Luc 23:46
+x:
+Entre tes mains, Seigneur Jésus-Christ, mon Dieu, je remets mon esprit.
+Bénis-moi, aie pitié de moi et accorde-moi la vie éternelle. Amen.
+
+@ ephrem 3099d364
+t: La Prière de saint Éphrem
+src: Éphrem le Syrien (v. 306–373) ; dite avec des prosternations pendant le Grand Carême
+x:
+Seigneur et Maître de ma vie,
+éloigne de moi l’esprit de paresse, de découragement, de domination et de vaines paroles.
+
+Accorde plutôt à ton serviteur l’esprit de chasteté, d’humilité, de patience et d’amour.
+
+Oui, Seigneur et Roi,
+donne-moi de voir mes propres fautes
+et de ne pas juger mon frère,
+car tu es béni aux siècles des siècles. Amen.
+
+@ illumine dc4aa49e
+t: Fais briller dans nos cœurs
+src: La prière avant l’Évangile dans la Divine Liturgie de saint Jean Chrysostome
+x:
+Fais briller dans nos cœurs, ô Maître ami des hommes,
+la pure lumière de ta connaissance divine.
+Ouvre les yeux de notre esprit à l’intelligence des enseignements de ton Évangile.
+Mets aussi en nous la crainte de tes saints commandements,
+afin que, foulant aux pieds tous les désirs de la chair,
+nous entrions dans une manière de vivre spirituelle,
+pensant et faisant tout ce qui te plaît.
+Car c’est toi qui es l’illumination de nos âmes et de nos corps, ô Christ notre Dieu,
+et nous te rendons gloire,
+ainsi qu’à ton Père éternel
+et à ton Esprit très saint, bon et vivifiant,
+maintenant et toujours, et aux siècles des siècles. Amen.
+
+@ orthodox-before-meals 008403ac
+t: Avant le repas
+src: Livre de prières orthodoxe, d’après le Psaume 145:15–16
+x:
+Les yeux de tous espèrent en toi, Seigneur,
+et tu leur donnes la nourriture en son temps ;
+tu ouvres ta main et tu combles de bienveillance tout être vivant.
+
+Christ notre Dieu, bénis la nourriture et la boisson de tes serviteurs,
+car tu es saint, toujours, maintenant et toujours, et aux siècles des siècles. Amen.
+
+@ orthodox-after-meals fcb85a8e
+t: Après le repas
+src: Livre de prières orthodoxe
+x:
+Nous te rendons grâce, ô Christ notre Dieu,
+de nous avoir rassasiés de tes biens terrestres ;
+ne nous prive pas de ton royaume céleste,
+mais, comme tu es venu au milieu de tes disciples, ô Sauveur, et leur as donné la paix,
+viens à nous et sauve-nous. Amen.
+
+@ chrysostom-communion 1f57daa8
+t: Avant la communion : Je crois, Seigneur
+src: Attribuée à Jean Chrysostome (v. 347–407) ; dite avant la communion dans la Divine Liturgie
+x:
+Je crois, Seigneur, et je confesse que tu es vraiment le Christ, le Fils du Dieu vivant,
+venu dans le monde pour sauver les pécheurs, dont je suis le premier.
+Je crois aussi que ceci est vraiment ton Corps très pur
+et que ceci est vraiment ton Sang précieux.
+C’est pourquoi je te prie : aie pitié de moi et pardonne mes fautes, volontaires et involontaires,
+en parole et en acte, commises sciemment ou par ignorance ;
+et rends-moi digne de communier sans condamnation à tes Mystères très purs,
+pour la rémission des péchés et pour la vie éternelle. Amen.
+
+@ axion-estin bde2e099
+t: Il est digne en vérité (Axion estin)
+src: Hymne byzantine à la Mère de Dieu ; la seconde moitié est de Cosmas l’Hymnographe (VIIIe siècle)
+x:
+Il est digne en vérité de te dire bienheureuse, ô Mère de Dieu,
+toujours bienheureuse et toute pure, et Mère de notre Dieu.
+Plus vénérable que les chérubins
+et incomparablement plus glorieuse que les séraphins,
+toi qui sans corruption as enfanté Dieu le Verbe,
+vraiment Mère de Dieu, nous te magnifions.
+
+@ orthodox-departed 465d53bd
+t: Pour les défunts : Dieu des esprits
+src: Office orthodoxe des défunts (Panikhide)
+x:
+Dieu des esprits et de toute chair,
+qui as foulé aux pieds la mort et terrassé le diable,
+et donné la vie à ton monde :
+accorde le repos, Seigneur, à l’âme de ton serviteur défunt N.,
+dans un lieu de lumière, un lieu de fraîcheur, un lieu de repos,
+d’où ont fui toute maladie, toute plainte et toute tristesse.
+Pardonne-lui toute faute commise en parole, en acte ou en pensée,
+car tu es un Dieu bon et ami des hommes ;
+car il n’est personne qui vive et ne pèche pas : toi seul es sans péché.
+Car tu es la Résurrection, la Vie et le Repos de ton serviteur défunt N., ô Christ notre Dieu,
+et nous te rendons gloire, ainsi qu’à ton Père éternel
+et à ton Esprit très saint, bon et vivifiant,
+maintenant et toujours, et aux siècles des siècles. Amen.
+
+@ paschal-troparion d5195c12
+t: Le Christ est ressuscité
+src: Le tropaire de Pâques, chanté de Pâques à l’Ascension
+x:
+Le Christ est ressuscité des morts,
+par sa mort il a vaincu la mort,
+et à ceux qui sont dans les tombeaux il a donné la vie !
+
+@ hail-mary 0c8fa85e
+t: Je vous salue, Marie
+src: Luc 1:28 et 1:42, avec une supplication ajoutée vers le XVe siècle
+x:
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous ;
+vous êtes bénie entre toutes les femmes,
+et Jésus, le fruit de vos entrailles, est béni.
+Sainte Marie, Mère de Dieu,
+priez pour nous, pauvres pécheurs,
+maintenant et à l’heure de notre mort. Amen.
+
+@ morning-offering 446c0f5d
+t: L’offrande de la journée
+src: François-Xavier Gautrelet, Apostolat de la prière (1844)
+x:
+Ô Jésus, par le Cœur immaculé de Marie,
+je t’offre mes prières, mes actions, mes joies et mes souffrances de ce jour
+à toutes les intentions de ton Sacré-Cœur,
+en union avec le saint sacrifice de la messe offert dans le monde entier,
+en réparation de mes péchés,
+aux intentions de tous nos associés,
+et en particulier à l’intention du Saint-Père pour ce mois. Amen.
+
+@ angel-of-god 007038d8
+t: Ange de Dieu (à l’ange gardien)
+src: Traditionnelle ; d’après une prière latine du XIe siècle
+x:
+Ange de Dieu, mon gardien,
+à qui la bonté divine me confie ici-bas,
+aujourd’hui reste à mes côtés
+pour m’éclairer, me garder, me diriger et me conduire. Amen.
+
+@ angelus 0da192e5
+t: L’Angélus
+src: Prié à 6 heures du matin, à midi et à 6 heures du soir au son de la cloche, depuis le XVIe siècle
+x:
+V. L’ange du Seigneur apporta l’annonce à Marie,
+R. Et elle conçut du Saint-Esprit.
+Je vous salue, Marie…
+
+V. Voici la servante du Seigneur.
+R. Qu’il me soit fait selon votre parole.
+Je vous salue, Marie…
+
+V. Et le Verbe s’est fait chair,
+R. Et il a habité parmi nous.
+Je vous salue, Marie…
+
+V. Priez pour nous, sainte Mère de Dieu,
+R. Afin que nous soyons rendus dignes des promesses du Christ.
+
+Prions. Que ta grâce, Seigneur, se répande en nos cœurs ;
+par le message de l’ange, tu nous as fait connaître l’incarnation du Christ, ton Fils ;
+conduis-nous par sa passion et par sa croix jusqu’à la gloire de la résurrection.
+Par le même Christ notre Seigneur. Amen.
+
+@ memorare 2bf2e15c
+t: Le Souvenez-vous
+src: XVe siècle ; répandu par Claude Bernard (1588–1641)
+x:
+Souvenez-vous, ô très miséricordieuse Vierge Marie,
+qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection,
+imploré votre assistance ou réclamé vos suffrages ait été abandonné.
+Animé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous ;
+je viens à vous, et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds.
+Ô Mère du Verbe incarné, ne méprisez pas mes prières,
+mais écoutez-les favorablement et daignez les exaucer. Amen.
+
+@ salve-regina 31378343
+t: Salut, ô Reine (Salve Regina)
+src: XIe siècle ; chanté à la fin des Complies
+x:
+Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut.
+Enfants d’Ève exilés, nous crions vers vous ;
+vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes.
+Ô vous, notre avocate, tournez vers nous vos regards miséricordieux ;
+et, après cet exil, montrez-nous Jésus, le fruit béni de vos entrailles.
+Ô clémente, ô miséricordieuse, ô douce Vierge Marie.
+
+V. Priez pour nous, sainte Mère de Dieu,
+R. Afin que nous soyons rendus dignes des promesses du Christ.
+
+@ st-michael 0e7d4b0d
+t: Prière à saint Michel Archange
+src: Le pape Léon XIII (1886)
+x:
+Saint Michel Archange, défendez-nous dans le combat.
+Soyez notre secours contre la malice et les embûches du démon.
+Que Dieu exerce sur lui son empire, nous vous en supplions ;
+et vous, Prince de la milice céleste,
+par la puissance divine, repoussez en enfer Satan et les autres esprits mauvais
+qui rôdent dans le monde pour la perte des âmes. Amen.
+
+@ act-of-contrition 8e916879
+t: Acte de contrition
+src: Forme traditionnelle
+x:
+Mon Dieu, j’ai un très grand regret de vous avoir offensé,
+et je déteste tous mes péchés à cause de vos justes châtiments,
+mais surtout parce qu’ils vous offensent, mon Dieu,
+vous qui êtes infiniment bon et digne de tout mon amour.
+Je prends la ferme résolution, avec le secours de votre grâce,
+de ne plus pécher et d’éviter les occasions prochaines de péché. Amen.
+
+@ act-of-faith 464d0f9c
+t: Acte de foi
+src: Forme traditionnelle
+x:
+Mon Dieu, je crois fermement que vous êtes un seul Dieu en trois Personnes divines, le Père, le Fils et le Saint-Esprit.
+Je crois que votre divin Fils s’est fait homme et qu’il est mort pour nos péchés,
+et qu’il viendra juger les vivants et les morts.
+Je crois ces vérités et toutes celles qu’enseigne la sainte Église catholique,
+parce que c’est vous qui les avez révélées, vous qui ne pouvez ni vous tromper ni nous tromper. Amen.
+
+@ act-of-hope a032237c
+t: Acte d’espérance
+src: Forme traditionnelle
+x:
+Mon Dieu, m’appuyant sur votre bonté infinie et sur vos promesses,
+j’espère obtenir le pardon de mes péchés, le secours de votre grâce et la vie éternelle,
+par les mérites de Jésus-Christ, mon Seigneur et Rédempteur. Amen.
+
+@ act-of-love 083d2109
+t: Acte de charité
+src: Forme traditionnelle
+x:
+Mon Dieu, je vous aime par-dessus toutes choses, de tout mon cœur et de toute mon âme,
+parce que vous êtes infiniment bon et digne de tout amour.
+J’aime mon prochain comme moi-même pour l’amour de vous.
+Je pardonne à tous ceux qui m’ont offensé, et je demande pardon à tous ceux que j’ai offensés. Amen.
+
+@ anima-christi 3d9bdaec
+t: Âme du Christ (Anima Christi)
+src: XIVe siècle ; chère à Ignace de Loyola
+x:
+Âme du Christ, sanctifie-moi.
+Corps du Christ, sauve-moi.
+Sang du Christ, enivre-moi.
+Eau du côté du Christ, lave-moi.
+Passion du Christ, fortifie-moi.
+Ô bon Jésus, exauce-moi.
+Dans tes blessures, cache-moi.
+Ne permets pas que je sois séparé de toi.
+De l’ennemi malin, défends-moi.
+À l’heure de ma mort, appelle-moi
+et ordonne-moi de venir à toi,
+pour qu’avec tes saints je te loue
+dans les siècles des siècles. Amen.
+
+@ spiritual-communion 0a21169c
+t: Acte de communion spirituelle
+src: Alphonse de Liguori (1696–1787)
+n: Pour ceux qui ne peuvent pas recevoir la communion.
+x:
+Mon Jésus, je crois que tu es présent dans le très saint Sacrement.
+Je t’aime par-dessus toutes choses, et je désire te recevoir dans mon âme.
+Puisque je ne peux pas en ce moment te recevoir sacramentellement,
+viens au moins spirituellement dans mon cœur.
+Je t’embrasse comme si tu y étais déjà, et je m’unis tout entier à toi.
+Ne permets pas que je sois jamais séparé de toi. Amen.
+
+@ come-holy-spirit 598889e4
+t: Viens, Esprit Saint
+src: Antienne et collecte de la Pentecôte
+x:
+Viens, Esprit Saint, remplis le cœur de tes fidèles,
+et allume en eux le feu de ton amour.
+
+V. Envoie ton Esprit, et tout sera créé.
+R. Et tu renouvelleras la face de la terre.
+
+Prions. Ô Dieu, qui as instruit le cœur de tes fidèles par la lumière de l’Esprit Saint,
+donne-nous, dans ce même Esprit, de discerner ce qui est bien et de goûter toujours sa consolation.
+Par le Christ notre Seigneur. Amen.
+
+@ veni-creator a9d5a5b0
+t: Viens, Esprit créateur
+src: Veni Creator Spiritus (IXe siècle, attribué à Raban Maur) ; traduit en anglais par John Cosin (1627), premières strophes
+n: Chanté aux ordinations et à la Pentecôte dans les Églises catholique et anglicane.
+x:
+Viens, Esprit Saint, inspire nos âmes,
+et illumine-les du feu céleste.
+Tu es l’Esprit qui donne l’onction,
+toi qui répands tes sept dons.
+
+Ta bienheureuse onction d’en haut
+est réconfort, vie et feu d’amour.
+Éclaire d’une lumière sans fin
+l’engourdissement de nos yeux aveuglés.
+
+@ bless-us-o-lord 4281fcd0
+t: Bénédicité
+src: Traditionnelle
+x:
+Bénis-nous, Seigneur, ainsi que ces dons
+que nous allons recevoir de ta générosité,
+par le Christ notre Seigneur. Amen.
+
+@ we-give-thee-thanks 1195a865
+t: Grâces après le repas
+src: Traditionnelle
+x:
+Nous te rendons grâce, Dieu tout-puissant, pour tous tes bienfaits,
+toi qui vis et règnes pour les siècles des siècles. Amen.
+
+Que les âmes des fidèles défunts, par la miséricorde de Dieu, reposent en paix. Amen.
+
+@ eternal-rest 5a4d8887
+t: Donne-leur, Seigneur, le repos éternel
+src: De la messe de requiem, d’après 2 Esdras 2:34–35 (le 4e livre d’Esdras de la Vulgate)
+x:
+Donne-leur, Seigneur, le repos éternel,
+et que la lumière sans déclin brille sur eux.
+Qu’ils reposent en paix. Amen.
+
+Que leurs âmes et les âmes de tous les fidèles défunts,
+par la miséricorde de Dieu, reposent en paix. Amen.
+
+@ suscipe ddb45fc0
+t: Prends, Seigneur, et reçois (Suscipe)
+src: Ignace de Loyola, Exercices spirituels (1548)
+x:
+Prends, Seigneur, et reçois toute ma liberté,
+ma mémoire, mon intelligence et toute ma volonté,
+tout ce que j’ai et possède.
+C’est toi qui m’as tout donné ;
+à toi, Seigneur, je le rends.
+Tout est à toi : disposes-en selon ton entière volonté.
+Donne-moi seulement ton amour et ta grâce,
+c’est assez pour moi.
+
+@ teach-us-good-lord 3c5dc49d
+t: Prière pour la générosité
+src: Attribuée à Ignace de Loyola (1491–1556)
+x:
+Apprends-nous, bon Seigneur, à te servir comme tu le mérites :
+à donner sans compter,
+à combattre sans souci des blessures,
+à peiner sans chercher le repos,
+à travailler sans demander d’autre récompense
+que de savoir que nous faisons ta volonté. Amen.
+
+@ st-francis-peace c80e1af6
+t: Fais de moi un instrument de ta paix
+src: Anonyme ; imprimée pour la première fois en France en 1912, longtemps attribuée à François d’Assise
+x:
+Seigneur, fais de moi un instrument de ta paix :
+là où est la haine, que je mette l’amour ;
+là où est l’offense, le pardon ;
+là où est le doute, la foi ;
+là où est le désespoir, l’espérance ;
+là où sont les ténèbres, la lumière ;
+là où est la tristesse, la joie.
+
+Ô divin Maître, fais que je ne cherche pas tant
+à être consolé qu’à consoler,
+à être compris qu’à comprendre,
+à être aimé qu’à aimer.
+Car c’est en donnant que l’on reçoit,
+c’est en pardonnant que l’on est pardonné,
+et c’est en mourant que l’on naît à la vie éternelle. Amen.
+
+@ aquinas-study 902a88e1
+t: Avant l’étude
+src: Thomas d’Aquin (1225–1274), abrégée
+x:
+Créateur de toutes choses, vraie source de lumière et de sagesse, principe suprême de tout être,
+daigne faire pénétrer un rayon de ta clarté dans les ténèbres de mon intelligence,
+et éloigne de moi la double obscurité dans laquelle je suis né,
+celle du péché et celle de l’ignorance.
+Donne-moi la finesse pour comprendre, la mémoire pour retenir,
+et la capacité de saisir les choses avec justesse et en profondeur.
+Marque le commencement, dirige le progrès, aide à l’achèvement ;
+par le Christ notre Seigneur. Amen.
+
+@ teresa-bookmark 2bcbb182
+t: Que rien ne te trouble
+src: Thérèse d’Avila (1515–1582), trouvée dans son bréviaire ; en anglais dans la traduction de Henry Wadsworth Longfellow
+x:
+Que rien ne te trouble,
+que rien ne t’effraie ;
+tout passe ;
+Dieu ne change pas ;
+la patience
+obtient tout ;
+celui qui possède Dieu
+ne manque de rien :
+Dieu seul suffit.
+
+@ newman-lead-kindly-light 75a51182
+t: Conduis-moi, douce lumière
+src: John Henry Newman (1833), première strophe
+n: Newman l’écrivit quand il était encore anglican, son bateau immobilisé en mer faute de vent ; il devint plus tard catholique.
+x:
+Conduis-moi, douce lumière, dans les ténèbres qui m’entourent,
+conduis-moi toujours plus avant !
+La nuit est noire, et je suis loin de chez moi ;
+conduis-moi toujours plus avant !
+Garde mes pas ; je ne demande pas à voir
+le lointain paysage : un seul pas me suffit.
+
+@ newman-evening 0809a72c
+t: Jusqu’à ce que les ombres s’allongent
+src: John Henry Newman, sermon « Sagesse et innocence » (1843)
+x:
+Qu’il nous soutienne tout au long du jour,
+jusqu’à ce que les ombres s’allongent et que vienne le soir,
+que le monde affairé se taise,
+que la fièvre de la vie soit passée et notre travail achevé.
+Alors, dans sa miséricorde, qu’il nous donne un abri sûr,
+un saint repos, et la paix enfin. Amen.
+
+@ collect-for-grace a42db93a
+t: Collecte pour la grâce (matin)
+src: Livre de la prière commune (1662), Prière du matin
+x:
+Seigneur, notre Père céleste, Dieu tout-puissant et éternel,
+qui nous as conduits sains et saufs au commencement de ce jour :
+défends-nous en ce jour par ta puissance,
+et accorde qu’aujourd’hui nous ne tombions dans aucun péché et ne courions aucun danger,
+mais que toutes nos actions soient réglées par ta conduite,
+pour faire toujours ce qui est juste à tes yeux ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ collect-for-peace-morning 9da5c778
+t: Collecte pour la paix (matin)
+src: Livre de la prière commune (1662), Prière du matin ; d’après le Sacramentaire gélasien
+x:
+Ô Dieu, auteur de la paix et ami de la concorde,
+toi que connaître est notre vie éternelle,
+toi que servir est la parfaite liberté :
+défends-nous, tes humbles serviteurs, dans tous les assauts de nos ennemis,
+afin que, nous fiant pleinement à ta protection,
+nous ne craignions la puissance d’aucun adversaire ;
+par la force de Jésus-Christ notre Seigneur. Amen.
+
+@ collect-for-peace-evening bf733a98
+t: Collecte pour la paix (soir)
+src: Livre de la prière commune (1662), Prière du soir ; d’après le Sacramentaire gélasien
+x:
+Ô Dieu, de qui procèdent tous les saints désirs, tous les bons conseils et toutes les œuvres justes :
+donne à tes serviteurs la paix que le monde ne peut donner,
+afin que nos cœurs soient disposés à obéir à tes commandements,
+et que, protégés par toi de la crainte de nos ennemis,
+nous passions notre temps dans le repos et la tranquillité ;
+par les mérites de Jésus-Christ notre Sauveur. Amen.
+
+@ lighten-our-darkness 519630b2
+t: Éclaire nos ténèbres
+src: Livre de la prière commune (1662), Prière du soir : la collecte pour demander secours contre tous les périls
+x:
+Éclaire nos ténèbres, nous t’en supplions, Seigneur ;
+et, dans ta grande miséricorde, défends-nous de tous les périls et dangers de cette nuit ;
+pour l’amour de ton Fils unique, notre Sauveur Jésus-Christ. Amen.
+
+@ general-thanksgiving f31b366b
+t: L’Action de grâce générale
+src: Edward Reynolds ; Livre de la prière commune (1662)
+x:
+Dieu tout-puissant, Père de toutes miséricordes,
+nous, tes serviteurs indignes, te rendons très humblement et de tout cœur grâce
+pour toute ta bonté et ta tendresse envers nous et envers tous les hommes.
+Nous te bénissons pour notre création, notre conservation et tous les bienfaits de cette vie ;
+mais surtout pour ton amour inestimable dans la rédemption du monde par notre Seigneur Jésus-Christ,
+pour les moyens de grâce et pour l’espérance de la gloire.
+Et nous te supplions de nous donner le juste sentiment de toutes tes miséricordes,
+afin que nos cœurs soient sincèrement reconnaissants,
+et que nous proclamions ta louange, non seulement de nos lèvres, mais par nos vies,
+en nous donnant à ton service
+et en marchant devant toi dans la sainteté et la justice tous nos jours ;
+par Jésus-Christ notre Seigneur,
+à qui, avec toi et le Saint-Esprit, soient tout honneur et toute gloire, aux siècles des siècles. Amen.
+
+@ general-confession df6c568b
+t: La Confession générale
+src: Livre de la prière commune (1662), Prière du matin et du soir
+x:
+Père tout-puissant et très miséricordieux,
+nous nous sommes égarés et écartés de tes voies comme des brebis perdues.
+Nous avons trop suivi les desseins et les désirs de notre propre cœur.
+Nous avons offensé tes saintes lois.
+Nous avons omis ce que nous aurions dû faire,
+et nous avons fait ce que nous n’aurions pas dû faire,
+et il n’y a rien de sain en nous.
+Mais toi, Seigneur, aie pitié de nous, misérables pécheurs.
+Épargne, ô Dieu, ceux qui confessent leurs fautes.
+Relève ceux qui se repentent,
+selon tes promesses faites aux hommes en Jésus-Christ notre Seigneur.
+Et accorde-nous, ô Père très miséricordieux, pour l’amour de lui,
+de mener désormais une vie pieuse, juste et sobre,
+à la gloire de ton saint Nom. Amen.
+
+@ collect-for-purity 6f15d118
+t: Collecte pour la pureté
+src: Livre de la prière commune (1662), Sainte Cène ; d’après le rite de Sarum du XIe siècle
+x:
+Dieu tout-puissant, devant qui tous les cœurs sont ouverts, tous les désirs connus,
+et à qui aucun secret n’est caché :
+purifie les pensées de nos cœurs par l’inspiration de ton Saint-Esprit,
+afin que nous t’aimions parfaitement et que nous glorifiions dignement ton saint Nom ;
+par le Christ notre Seigneur. Amen.
+
+@ humble-access f1bf2260
+t: La Prière d’humble accès
+src: Thomas Cranmer ; Livre de la prière commune (1662)
+x:
+Nous n’osons pas venir à cette table qui est la tienne, Seigneur miséricordieux,
+en nous fiant à notre propre justice, mais à tes nombreuses et grandes miséricordes.
+Nous ne sommes pas même dignes de ramasser les miettes sous ta table.
+Mais tu es le même Seigneur, dont le propre est d’avoir toujours pitié :
+accorde-nous donc, Seigneur plein de grâce,
+de manger la chair de ton Fils bien-aimé Jésus-Christ et de boire son sang de telle sorte
+que nos corps pécheurs soient purifiés par son corps,
+et nos âmes lavées par son sang très précieux,
+et que nous demeurions à jamais en lui, et lui en nous. Amen.
+
+@ chrysostom-prayer 43226f2d
+t: Une prière de saint Jean Chrysostome
+src: Livre de la prière commune (1662) ; d’après la liturgie byzantine
+x:
+Dieu tout-puissant, qui nous as donné la grâce de t’adresser en ce moment, d’un même cœur, nos prières communes,
+et qui promets que, lorsque deux ou trois sont réunis en ton Nom, tu leur accorderas ce qu’ils demandent :
+accomplis maintenant, Seigneur, les désirs et les demandes de tes serviteurs, selon ce qui leur est le plus utile,
+nous donnant en ce monde la connaissance de ta vérité,
+et dans le monde à venir la vie éternelle. Amen.
+
+@ fountain-of-wisdom 35501746
+t: La source de toute sagesse
+src: Livre de la prière commune (1662), collectes après l’offertoire
+x:
+Dieu tout-puissant, source de toute sagesse,
+qui connais nos besoins avant que nous demandions, et notre ignorance quand nous demandons :
+nous te supplions d’avoir compassion de nos faiblesses ;
+et ce que, à cause de notre indignité, nous n’osons pas,
+et, à cause de notre aveuglement, nous ne savons pas demander,
+daigne nous l’accorder, par les mérites de ton Fils Jésus-Christ notre Seigneur. Amen.
+
+@ hear-petitions d56019e9
+t: Pour que nos prières soient exaucées
+src: Livre de la prière commune (1662), collectes après l’offertoire
+x:
+Dieu tout-puissant, qui as promis d’entendre les demandes de ceux qui prient au Nom de ton Fils :
+nous te supplions d’incliner avec miséricorde ton oreille vers nous, qui t’avons maintenant adressé nos prières et nos supplications ;
+et accorde que ce que nous t’avons demandé avec foi, selon ta volonté,
+nous l’obtenions réellement, pour le soulagement de nos besoins
+et pour la manifestation de ta gloire ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ prevent-us 0b7a0bc5
+t: Dirige-nous, Seigneur
+src: Livre de la prière commune (1662), collectes après l’offertoire
+n: La forme anglaise ancienne commence par « Prevent us, O Lord » : prevent voulait dire « aller devant » (comme « prévenir » en français).
+x:
+Dirige-nous, Seigneur, dans toutes nos actions par ta faveur pleine de grâce,
+et fais-nous avancer par ton secours continuel,
+afin que, dans toutes nos œuvres commencées, poursuivies et achevées en toi,
+nous glorifiions ton saint Nom,
+et qu’enfin, par ta miséricorde, nous obtenions la vie éternelle ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ blessed-lord-scripture 41d6ff0f
+t: Lire, noter, apprendre
+src: Thomas Cranmer ; Livre de la prière commune (1549), deuxième dimanche de l’Avent
+x:
+Seigneur béni, qui as fait écrire toutes les saintes Écritures pour notre instruction :
+accorde-nous de les entendre, de les lire, de les noter, de les apprendre et de les assimiler intérieurement de telle sorte
+que, par la patience et le réconfort de ta sainte Parole,
+nous embrassions et gardions toujours la bienheureuse espérance de la vie éternelle,
+que tu nous as donnée en notre Sauveur Jésus-Christ. Amen.
+
+@ visitation-sick 114dae8d
+t: Pour un malade
+src: Livre de la prière commune (1662), la Visite des malades
+x:
+Seigneur, regarde du haut du ciel, vois, visite et soulage ton serviteur que voici.
+Regarde-le avec les yeux de ta miséricorde,
+donne-lui le réconfort et une ferme confiance en toi,
+défends-le du danger de l’ennemi,
+et garde-le dans une paix et une sécurité constantes ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ father-of-mercies-sick 0d6c232b
+t: Pour les malades : Père des miséricordes
+src: Livre de la prière commune (1928)
+x:
+Père des miséricordes et Dieu de toute consolation, notre seul secours au temps du besoin :
+nous te supplions humblement de regarder, de visiter et de soulager ton serviteur malade N., pour qui l’on demande nos prières.
+Regarde-le avec les yeux de ta miséricorde ;
+console-le par le sentiment de ta bonté ;
+préserve-le des tentations de l’ennemi ;
+et donne-lui la patience dans son épreuve.
+Au temps que tu jugeras bon, rends-lui la santé,
+et donne-lui de passer le reste de sa vie dans ta crainte et pour ta gloire ;
+et accorde qu’enfin il demeure avec toi dans la vie éternelle ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ sick-child 69f90a64
+t: Pour un enfant malade
+src: Livre de la prière commune (1979, domaine public)
+x:
+Père céleste, veille avec nous sur ton enfant N.,
+et accorde-lui de retrouver cette parfaite santé
+que toi seul peux donner ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ keep-watch b4ce9b11
+t: Veille, Seigneur
+src: Livre de la prière commune (1979, domaine public), Complies ; d’après Augustin
+x:
+Veille, Seigneur, avec ceux qui travaillent, qui veillent ou qui pleurent cette nuit,
+et confie à tes anges ceux qui dorment.
+Soigne les malades, Seigneur Christ ; donne le repos à ceux qui sont las,
+bénis les mourants, apaise ceux qui souffrent, prends pitié des affligés,
+protège ceux qui sont dans la joie ; et tout cela pour l’amour de toi. Amen.
+
+@ be-present c7a68d85
+t: Sois présent, Dieu de miséricorde
+src: Livre de la prière commune (1979, domaine public), Complies
+x:
+Sois présent, Dieu de miséricorde, et protège-nous pendant les heures de cette nuit,
+afin que nous, fatigués par les changements et les hasards de cette vie,
+nous reposions en ton éternelle immuabilité ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ visit-this-place 9374842a
+t: Visite cette maison, Seigneur
+src: Livre de la prière commune (1979, domaine public), Complies
+x:
+Visite, Seigneur, ce lieu, et éloigne-en tous les pièges de l’ennemi ;
+que tes saints anges y demeurent avec nous pour nous garder dans la paix ;
+et que ta bénédiction soit toujours sur nous ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ guide-us-waking 1e8348ef
+t: Sauve-nous, Seigneur, quand nous veillons
+src: Antienne du Cantique de Syméon aux Complies
+x:
+Guide-nous, Seigneur, quand nous veillons, et garde-nous quand nous dormons,
+afin qu’éveillés nous veillions avec le Christ
+et qu’endormis nous reposions en paix.
+
+@ noonday d1028c81
+t: À midi : Sauveur béni
+src: Livre de la prière commune (1979, domaine public), Prière de midi
+x:
+Sauveur béni, à cette heure tu étais suspendu à la croix,
+étendant tes bras pleins d’amour :
+accorde que tous les peuples de la terre se tournent vers toi et soient sauvés ;
+à cause de ta tendre miséricorde. Amen.
+
+@ quiet-confidence eeab3a9c
+t: Pour une confiance tranquille
+src: Livre de la prière commune (1928), d’après Ésaïe 30:15 et le Psaume 46:10
+x:
+Dieu de paix, qui nous as appris que c’est dans la conversion et le repos que nous serons sauvés,
+et que dans le calme et la confiance sera notre force :
+par la puissance de ton Esprit, élève-nous, nous t’en prions, jusqu’en ta présence,
+où nous puissions nous arrêter et reconnaître que tu es Dieu ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ self-dedication 20d194f4
+t: Prière d’offrande de soi
+src: Livre de la prière commune (1928)
+x:
+Dieu tout-puissant et éternel, attire si bien nos cœurs vers toi,
+guide si bien nos esprits, remplis si bien nos imaginations, gouverne si bien nos volontés,
+que nous soyons entièrement à toi, totalement consacrés à toi ;
+puis sers-toi de nous, nous t’en prions, comme tu le veux,
+et toujours pour ta gloire et le bien de ton peuple ;
+par notre Seigneur et Sauveur Jésus-Christ. Amen.
+
+@ for-families 1f2dd585
+t: Pour les familles
+src: Livre de la prière commune (1928)
+x:
+Dieu tout-puissant, notre Père céleste, qui donnes une famille à ceux qui sont seuls :
+nous confions à tes soins constants les foyers où habite ton peuple.
+Éloigne d’eux, nous t’en supplions, toute racine d’amertume,
+le désir de la vaine gloire et l’orgueil de la vie.
+Remplis-les de foi, de vertu, de connaissance, de tempérance, de patience et de piété.
+Unis dans une affection constante ceux qui, par le saint mariage, sont devenus une seule chair.
+Tourne le cœur des parents vers les enfants, et le cœur des enfants vers les parents ;
+et allume ainsi entre nous tous une charité fervente,
+afin que nous ayons toujours les uns pour les autres une tendre affection ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ care-of-children bce09c5d
+t: Pour l’éducation des enfants
+src: Livre de la prière commune (1979, domaine public)
+x:
+Dieu tout-puissant, Père céleste, tu nous as bénis en nous donnant la joie et la charge d’enfants :
+donne-nous une force paisible et une sagesse patiente pour les élever,
+afin que nous leur apprenions à aimer tout ce qui est juste, vrai et bon,
+à l’exemple de notre Sauveur Jésus-Christ. Amen.
+
+@ those-we-love 00b67eb6
+t: Pour ceux que nous aimons
+src: Livre de la prière commune (1928)
+x:
+Dieu tout-puissant, nous confions tous ceux qui nous sont chers à tes soins et à ton amour qui ne faillissent jamais,
+pour cette vie et pour la vie à venir,
+sachant que tu fais pour eux des choses meilleures que tout ce que nous pouvons désirer ou demander ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ travellers b3ff4bb3
+t: Pour les voyageurs
+src: Livre de la prière commune (1979, domaine public)
+x:
+Ô Dieu, notre Père céleste, dont la gloire remplit toute la création,
+et dont nous trouvons la présence partout où nous allons :
+garde ceux qui voyagent ;
+entoure-les de tes soins pleins d’amour ;
+protège-les de tout danger ;
+et conduis-les sains et saufs au terme de leur voyage ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ those-who-mourn cd9852e3
+t: Pour ceux qui sont dans le deuil
+src: Livre de la prière commune (1979, domaine public)
+x:
+Dieu tout-puissant, Père des miséricordes et source de tout réconfort :
+sois bienveillant, nous t’en prions, envers tous ceux qui pleurent,
+afin que, se déchargeant sur toi de tous leurs soucis,
+ils connaissent la consolation de ton amour ;
+par Jésus-Christ notre Seigneur. Amen.
+
+@ te-deum 4fde667c
+t: À toi Dieu, notre louange (Te Deum)
+src: Hymne latine du IVe siècle, rattachée par la tradition à Ambroise et à Augustin ; d’après la traduction anglaise du Livre de la prière commune
+x:
+Nous te louons, ô Dieu : nous te reconnaissons pour le Seigneur.
+Toute la terre t’adore : Père éternel.
+Tous les anges chantent ta gloire : les cieux et toutes les puissances.
+Les chérubins et les séraphins : te proclament sans cesse :
+Saint, Saint, Saint : le Seigneur, Dieu de l’univers ;
+le ciel et la terre sont remplis : de la majesté de ta gloire.
+Le chœur glorieux des apôtres : te loue.
+L’assemblée vénérable des prophètes : te loue.
+La noble armée des martyrs : te loue.
+Par toute la terre, la sainte Église : te reconnaît :
+Père : d’une majesté infinie ;
+ton Fils unique et véritable : digne d’adoration ;
+et le Saint-Esprit : le Consolateur.
+C’est toi, ô Christ : le Roi de gloire.
+Tu es le Fils éternel : du Père.
+Pour délivrer l’homme : tu n’as pas craint le sein de la Vierge.
+Vainqueur de l’aiguillon de la mort : tu as ouvert aux croyants le royaume des cieux.
+Tu sièges à la droite de Dieu : dans la gloire du Père.
+Nous croyons que tu viendras : pour être notre juge.
+Nous t’en prions, viens en aide à tes serviteurs : que tu as rachetés par ton sang précieux.
+Fais qu’ils soient comptés parmi tes saints : dans la gloire éternelle.
+Seigneur, sauve ton peuple : et bénis ton héritage.
+Conduis-les : et élève-les pour toujours.
+Chaque jour : nous te bénissons ;
+et nous louons ton Nom : à jamais et pour les siècles des siècles.
+Daigne, Seigneur : nous garder en ce jour sans péché.
+Seigneur, aie pitié de nous : aie pitié de nous.
+Seigneur, que ta miséricorde soit sur nous : comme notre espérance est en toi.
+En toi, Seigneur, j’ai espéré : que je ne sois jamais confondu.
+
+@ gloria c2009837
+t: Gloire à Dieu au plus haut des cieux (Gloria in excelsis)
+src: Hymne grecque du IVe siècle, d’après Luc 2:14 ; d’après la traduction anglaise du Livre de la prière commune (1662)
+x:
+Gloire à Dieu au plus haut des cieux, et paix sur la terre, bienveillance envers les hommes.
+Nous te louons, nous te bénissons, nous t’adorons, nous te glorifions,
+nous te rendons grâce pour ton immense gloire,
+Seigneur Dieu, Roi du ciel, Dieu le Père tout-puissant.
+
+Seigneur, Fils unique, Jésus-Christ ;
+Seigneur Dieu, Agneau de Dieu, le Fils du Père,
+toi qui enlèves les péchés du monde, aie pitié de nous.
+Toi qui enlèves les péchés du monde, aie pitié de nous.
+Toi qui enlèves les péchés du monde, reçois notre prière.
+Toi qui es assis à la droite de Dieu le Père, aie pitié de nous.
+
+Car toi seul es saint, toi seul es Seigneur,
+toi seul, ô Christ, avec le Saint-Esprit,
+es le Très-Haut dans la gloire de Dieu le Père. Amen.
+
+@ the-grace 98806755
+t: La grâce
+src: 2 Corinthiens 13:14, telle qu’elle est dite à la fin de la Prière du matin et du soir
+x:
+Que la grâce de notre Seigneur Jésus-Christ, l’amour de Dieu et la communion du Saint-Esprit soient avec nous tous, à jamais. Amen.
+
+@ doxology-ken be5c02a5
+t: Louez Dieu, source de toute bénédiction
+src: Thomas Ken (1674), la dernière strophe de ses hymnes du matin et du soir
+x:
+Louez Dieu, source de toute bénédiction ;
+louez-le, créatures d’ici-bas ;
+louez-le là-haut, armées célestes ;
+louez le Père, le Fils et le Saint-Esprit. Amen.
+
+@ richard-chichester f174b6c4
+t: Jour après jour
+src: Richard de Chichester (1197–1253), dite sur son lit de mort
+x:
+Grâces te soient rendues, mon Seigneur Jésus-Christ,
+pour tous les bienfaits que tu m’as accordés,
+pour toutes les souffrances et les outrages que tu as supportés pour moi.
+Ô Rédempteur très miséricordieux, Ami et Frère,
+que je te connaisse plus clairement,
+que je t’aime plus tendrement,
+et que je te suive de plus près,
+jour après jour. Amen.
+
+@ luther-morning fae3b0df
+t: La prière du matin de Luther
+src: Martin Luther, Petit Catéchisme (1529)
+n: Luther ajoute : « Et puis va joyeusement à ton travail, en chantant un cantique. »
+x:
+Je te rends grâce, mon Père céleste, par Jésus-Christ, ton Fils bien-aimé,
+de ce que tu m’as gardé cette nuit de tout mal et de tout danger ;
+et je te prie de me garder aussi ce jour du péché et de tout mal,
+afin que toutes mes actions et toute ma vie te soient agréables.
+Car je me remets entre tes mains, moi-même, mon corps et mon âme, et toutes choses.
+Que ton saint ange soit avec moi, afin que le malin ennemi n’ait aucun pouvoir sur moi. Amen.
+
+@ luther-evening 5aa15303
+t: La prière du soir de Luther
+src: Martin Luther, Petit Catéchisme (1529)
+n: Luther ajoute : « Et puis endors-toi aussitôt et de bon cœur. »
+x:
+Je te rends grâce, mon Père céleste, par Jésus-Christ, ton Fils bien-aimé,
+de ce que tu m’as gardé ce jour avec bonté ;
+et je te prie de me pardonner tous mes péchés, en quoi j’ai mal agi,
+et de me garder avec bonté cette nuit.
+Car je me remets entre tes mains, moi-même, mon corps et mon âme, et toutes choses.
+Que ton saint ange soit avec moi, afin que le malin ennemi n’ait aucun pouvoir sur moi. Amen.
+
+@ luther-table 8a6cca11
+t: La prière de table de Luther
+src: Martin Luther, Petit Catéchisme (1529), avec le Psaume 145:15–16
+x:
+Les yeux de tous espèrent en toi, Seigneur,
+et tu leur donnes leur nourriture en son temps.
+Tu ouvres ta main, et tu rassasies à souhait tout ce qui vit.
+
+Seigneur Dieu, Père céleste, bénis-nous, ainsi que ces dons
+que nous recevons de ta bonté généreuse,
+par Jésus-Christ notre Seigneur. Amen.
+
+@ come-lord-jesus f1465a33
+t: Viens, Seigneur Jésus, sois notre hôte
+src: Bénédicité protestant allemand, très répandu chez les luthériens et les moraves
+x:
+Viens, Seigneur Jésus, sois notre hôte,
+et bénis les dons que tu nous donnes. Amen.
+
+@ god-is-great 99825800
+t: Dieu est grand, Dieu est bon
+src: Bénédicité traditionnel des enfants, États-Unis
+x:
+Dieu est grand, Dieu est bon,
+et nous le remercions pour ce repas.
+De ses mains nous sommes tous nourris ;
+donne-nous, Seigneur, notre pain de ce jour. Amen.
+
+@ now-i-lay-me 84c8c7a0
+t: Je me couche pour dormir
+src: The New England Primer (XVIIIe siècle)
+x:
+Je me couche pour dormir,
+je prie le Seigneur de garder mon âme ;
+si je mourais avant de m’éveiller,
+je prie le Seigneur de prendre mon âme. Amen.
+
+@ calvin-scripture eb6d7389
+t: Avant de lire l’Écriture : éclaire nos esprits
+src: D’après la prière d’illumination de Jean Calvin dans la liturgie de Genève
+x:
+Seigneur, Père céleste, en qui est la plénitude de la lumière et de la sagesse :
+éclaire nos esprits par ton Saint-Esprit,
+et donne-nous la grâce de recevoir ta Parole avec révérence et humilité,
+sans lesquelles nul ne peut comprendre ta vérité ;
+pour l’amour du Christ. Amen.
+
+@ wesley-covenant 91b6724b
+t: La prière de l’alliance
+src: Le culte de l’Alliance méthodiste, forme traditionnelle ; d’après des paroles de Richard Alleine reprises par John Wesley en 1755
+x:
+Je ne m’appartiens plus, je suis à toi.
+Mets-moi où tu veux, place-moi avec qui tu veux.
+Fais-moi agir, fais-moi souffrir.
+Que je sois employé pour toi ou mis de côté pour toi,
+élevé pour toi ou abaissé pour toi.
+Que je sois comblé, que je sois vide.
+Que j’aie tout, que je n’aie rien.
+Je remets librement et de tout cœur toutes choses à ton bon plaisir et à ta disposition.
+Et maintenant, Dieu glorieux et béni, Père, Fils et Saint-Esprit,
+tu es à moi, et je suis à toi. Qu’il en soit ainsi.
+Et l’alliance que j’ai conclue sur la terre,
+qu’elle soit ratifiée dans le ciel. Amen.
+
+@ didache 39fe0473
+t: Comme ce pain était dispersé
+src: La Didachè 9 (fin du Ier siècle) ; d’après la traduction anglaise de J. B. Lightfoot
+x:
+Nous te rendons grâce, notre Père, pour la vie et la connaissance que tu nous as fait connaître par Jésus, ton Fils ;
+à toi la gloire pour les siècles des siècles.
+
+Comme ce pain rompu était dispersé sur les montagnes et, rassemblé, est devenu un,
+qu’ainsi ton Église soit rassemblée des extrémités de la terre dans ton royaume ;
+car à toi sont la gloire et la puissance par Jésus-Christ pour les siècles des siècles.
+
+@ clement-rome 325a9b70
+t: Sois notre aide et notre secours
+src: Clément de Rome, Première lettre aux Corinthiens 59 (v. 96) ; d’après la traduction anglaise de J. B. Lightfoot
+x:
+Nous te supplions, Seigneur et Maître, d’être notre aide et notre secours.
+Sauve ceux d’entre nous qui sont dans la détresse ;
+aie pitié des humbles ; relève ceux qui sont tombés ;
+montre-toi à ceux qui sont dans le besoin ; guéris les impies ;
+ramène ceux de ton peuple qui s’égarent ;
+nourris ceux qui ont faim ; délivre nos prisonniers ;
+redresse les faibles ; console les cœurs abattus.
+Que toutes les nations sachent que toi seul es Dieu,
+que Jésus-Christ est ton Fils,
+et que nous sommes ton peuple et les brebis de ton pâturage.
+
+@ phos-hilaron 32f9979d
+t: Lumière joyeuse (Phos hilaron)
+src: Hymne grecque de l’allumage des lampes, IIIe siècle ou plus ancienne ; en anglais dans la traduction de John Keble (1834)
+x:
+Lumière joyeuse de la sainte gloire
+du Père immortel, céleste et bienheureux,
+Saint des saints, Jésus-Christ notre Seigneur !
+
+Parvenus à l’heure où le soleil se couche,
+voyant briller autour de nous les lumières du soir,
+nous chantons le Père, le Fils et le divin Esprit Saint.
+
+Tu es digne en tout temps d’être chanté
+par des voix pures,
+Fils de notre Dieu, toi seul qui donnes la vie ;
+c’est pourquoi le monde entier, Seigneur, proclame ta gloire.
+
+@ sub-tuum 8e2a396c
+t: Sous l’abri de ta miséricorde (Sub tuum praesidium)
+src: La plus ancienne prière à Marie que l’on connaisse, sur un papyrus égyptien du IIIe ou du IVe siècle
+x:
+Sous l’abri de ta miséricorde nous nous réfugions, sainte Mère de Dieu ;
+ne méprise pas nos prières quand nous sommes dans l’épreuve,
+mais de tous les dangers délivre-nous toujours,
+Vierge glorieuse et bénie. Amen.
+
+@ augustine-restless dc7b9394
+t: Notre cœur est sans repos
+src: Augustin d’Hippone, Confessions 1.1 (v. 397) ; en anglais dans la traduction de E. B. Pusey
+x:
+Tu es grand, Seigneur, et digne de toute louange ;
+grande est ta puissance, et ta sagesse est sans mesure.
+Et l’homme veut te louer, lui, une parcelle de ta création. …
+C’est toi qui nous pousses à trouver notre joie dans ta louange,
+car tu nous as faits pour toi,
+et notre cœur est sans repos tant qu’il ne repose pas en toi.
+
+@ augustine-breathe bdddd2bf
+t: Souffle en moi, Esprit Saint
+src: Attribuée à Augustin d’Hippone (354–430)
+x:
+Souffle en moi, Esprit Saint, pour que toutes mes pensées soient saintes.
+Agis en moi, Esprit Saint, pour que mon travail aussi soit saint.
+Attire mon cœur, Esprit Saint, pour que je n’aime que ce qui est saint.
+Fortifie-moi, Esprit Saint, pour que je défende tout ce qui est saint.
+Garde-moi donc, Esprit Saint, pour que je sois toujours saint. Amen.
+
+@ breastplate 9f81390c
+t: Christ avec moi (la Cuirasse de saint Patrick)
+src: La Lorica de saint Patrick (vieil irlandais, VIIIe siècle ou plus ancienne) ; version anglaise en vers de Cecil Frances Alexander (1889)
+x:
+Christ avec moi, Christ en moi,
+Christ derrière moi, Christ devant moi,
+Christ à mes côtés, Christ pour me gagner,
+Christ pour me consoler et me relever.
+Christ au-dessous de moi, Christ au-dessus de moi,
+Christ dans le calme, Christ dans le danger,
+Christ dans le cœur de tous ceux qui m’aiment,
+Christ dans la bouche de l’ami et de l’étranger.
+
+@ lie-down-with-god a555508b
+t: Je me couche cette nuit avec Dieu
+src: Carmina Gadelica, recueillis dans les Highlands d’Écosse par Alexander Carmichael (1900)
+x:
+Je me couche cette nuit avec Dieu,
+et Dieu se couchera avec moi ;
+je me couche cette nuit avec le Christ,
+et le Christ se couchera avec moi ;
+je me couche cette nuit avec l’Esprit,
+et l’Esprit se couchera avec moi ;
+Dieu et le Christ et l’Esprit,
+qu’ils reposent avec moi.
+
+@ deep-peace af78b846
+t: Paix profonde
+src: William Sharp (« Fiona Macleod », mort en 1905), d’après une rune gaélique
+x:
+Paix profonde de la vague qui court, pour toi.
+Paix profonde de l’air qui passe, pour toi.
+Paix profonde de la terre tranquille, pour toi.
+Paix profonde des étoiles qui brillent, pour toi.
+Paix profonde du Fils de la Paix, pour toi.
+
+@ nerses 314216e9
+t: Je confesse avec foi
+src: Nersès le Gracieux (Nerses Shnorhali, 1102–1173), Église arménienne ; la première de ses 24 prières
+x:
+Je confesse avec foi et je t’adore, ô Père, Fils et Saint-Esprit,
+nature incréée et immortelle,
+créateur des anges, des hommes et de tout ce qui existe.
+Aie pitié de tes créatures, et de moi, grand pécheur.
+
+@ coptic-thanksgiving 0827773a
+t: La prière d’action de grâce
+src: Église copte orthodoxe, l’ouverture de chaque heure de l’Agpeya
+x:
+Rendons grâce au Dieu bienfaisant et miséricordieux,
+le Père de notre Seigneur, Dieu et Sauveur Jésus-Christ,
+car il nous a couverts, aidés, gardés,
+accueillis auprès de lui, épargnés, soutenus,
+et conduits jusqu’à cette heure.
+

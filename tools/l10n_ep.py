@@ -228,7 +228,7 @@ def main():
         if miss: sys.exit('l10n_ep: not found in %s: %s' % (ed, miss))
         os.makedirs(os.path.join(SRC, 'bible'), exist_ok=True)
         with open(os.path.join(SRC, 'bible', ed + '.txt'), 'w', encoding='utf-8') as o:
-            o.write('# %s (%s), public domain: the verses quoted in the translated episodes and the verses of the day, made by tools/l10n_ep.py --verses\n' % BIBLES[ed])
+            o.write('# %s (%s), public domain: the verses quoted in the translated episodes, the verses of the day and the prayers from the Bible, made by tools/l10n_ep.py --verses\n' % BIBLES[ed])
             for k in sorted(have): o.write('%s | %s\n' % (k, have[k]))
         print('kept', len(have), 'verses of', ed); return
     if '--en' in sys.argv:

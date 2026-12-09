@@ -20,9 +20,19 @@ content/l10n/<lang>.txt has three sections, fields separated by " | ":
                 must be translated again; every year in the English must be in the translation)
   ## books      book id | name   (the Bible's books, named as in the language's public-domain Bible)
 
-The verse of the day (src/data/VOTD.json) is given in each language's public-domain Bible (LANG_BIBLE in tools/l10n_ep.py),
+The verse of the day (src/data/VOTD.json) and the prayers taken from the Bible (src/data/PRAYERS.json) are given in each language's public-domain Bible (LANG_BIBLE in tools/l10n_ep.py),
 word for word from content/l10n/ep/bible/<edition>.txt; the check fails if a verse or a book name is missing. Louis Segond
 numbers some chapters differently from the English Bibles (the Psalms' titles are verses there): VERS moves those verses.
+
+The other prayers (those with their own text in PRAYERS.json) are our translation, made with AI help, in
+content/l10n/prayers/<lang>.txt:
+  @ id fingerprint      the fingerprint is of the English title, source, note and text, so a changed prayer must be
+  t: title              translated again
+  src: source
+  n: note               (only where the English has one)
+  x:
+  the text, line for line as the English: the same number of lines, the same blank lines, and "V. ", "R. ", "[", "]"
+  and "N." where the English has them; every number in the English must be in the translation.
 """
 import hashlib, json, os, re, sys
 from l10n_ep import BIBLES, LANG_BIBLE, verses
@@ -47,17 +57,77 @@ def english():
 VERS = {'lsg1910': {('PSA', c): 1 for c in (3, 4, 5, 8, 9, 18, 19, 20, 30, 31, 34, 36, 40, 42, 46, 55, 56, 57, 61, 62, 63, 65, 68, 84, 89, 92)}}
 VERS['lsg1910'].update({('PSA', 51): 2, ('ECC', 12): 2, ('ISA', 9): -1, ('ISA', 64): -1, ('JON', 2): 1, ('2CO', 13): -1})
 
-def votd(lang, books):
-    """The verses of the day in the language's public-domain Bible: [reference, text], in the order of VOTD.json."""
-    ed = LANG_BIBLE[lang]; have, out = verses(ed), []
-    for x in json.load(open(os.path.join(ROOT, 'src', 'data', 'VOTD.json'), encoding='utf-8')):
-        m = re.fullmatch(r'.+ (\d+):(\d+)(?:-(\d+))?', x['r']); c, a = int(m.group(1)), int(m.group(2)); z = int(m.group(3) or a)
-        d = VERS.get(ed, {}).get((x['b'], c), 0); ks = ['%s %d:%d' % (x['b'], c, v + d) for v in range(a, z + 1)]
-        miss = [k for k in ks if k not in have]
-        if miss: sys.exit('l10n: %s: the verse of the day %s is not in content/l10n/ep/bible/%s.txt (%s)' % (lang, x['r'], ed, miss))
-        if x['b'] not in books: sys.exit('l10n: %s: no name for the book %s' % (lang, x['b']))
-        out.append(['%s %d:%d%s' % (books[x['b']][0], c, a + d, '-%d' % (z + d) if z > a else ''), ' '.join(have[k] for k in ks)])
-    return {'ed': BIBLES[ed][0], 'v': out}
+def wanted():
+    """Every Bible passage given in the reader's language, as (what, book, chapter, first verse, last verse): the verses of
+    the day (what = their index in VOTD.json) and the prayers taken from the Bible (what = the prayer's id, PRAYERS.json)."""
+    V = json.load(open(os.path.join(ROOT, 'src', 'data', 'VOTD.json'), encoding='utf-8'))
+    P = json.load(open(os.path.join(ROOT, 'src', 'data', 'PRAYERS.json'), encoding='utf-8'))['list']
+    name = {re.sub(r' \d+:.*', '', x['r']): x['b'] for x in V}; name['Psalm'] = 'PSA'
+    out = []
+    for k, x in enumerate(V):
+        m = re.fullmatch(r'.+ (\d+):(\d+)(?:-(\d+))?', x['r']); out.append((k, x['b'], int(m.group(1)), int(m.group(2)), int(m.group(3) or m.group(2))))
+    for x in P:
+        if not x.get('r'): continue
+        m = re.fullmatch(r'(.+) (\d+):(\d+)(?:-(\d+))?', x['r'])
+        if not m or m.group(1) not in name: sys.exit('l10n: the prayer %s cites %s, a book not named in VOTD.json' % (x['id'], x['r']))
+        out.append((x['id'], name[m.group(1)], int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3))))
+    return out
+
+def refs(ed, b, c, a, z):
+    """The verse keys of a passage in the edition's own numbering, and the shift applied."""
+    d = VERS.get(ed, {}).get((b, c), 0); return ['%s %d:%d' % (b, c, v + d) for v in range(a, z + 1)], d
+
+def bible(lang, books):
+    """The verses of the day and the Bible prayers in the language's public-domain Bible, word for word:
+    {ed: its name, v: [[reference, text]] in the order of VOTD.json, pr: {prayer id: [reference, text]}}."""
+    ed = LANG_BIBLE[lang]; have, v, pr = verses(ed), [], {}
+    for what, b, c, a, z in wanted():
+        ks, d = refs(ed, b, c, a, z); miss = [k for k in ks if k not in have]
+        if miss: sys.exit('l10n: %s: %s %d:%d is not in content/l10n/ep/bible/%s.txt (%s)' % (lang, b, c, a, ed, miss))
+        if b not in books: sys.exit('l10n: %s: no name for the book %s' % (lang, b))
+        x = ['%s %d:%d%s' % (books[b][0], c, a + d, '-%d' % (z + d) if z > a else ''), ' '.join(have[k] for k in ks)]
+        if isinstance(what, int): v.append(x)
+        else: pr[what] = x
+    return {'ed': BIBLES[ed][0], 'v': v, 'pr': pr}
+
+def prayers(lang):
+    """Our translation of the prayers that have their own text: {id: [title, source, note, text]} (see above)."""
+    f = os.path.join(SRC, 'prayers', lang + '.txt')
+    if not os.path.exists(f): return {}
+    P = {x['id']: x for x in json.load(open(os.path.join(ROOT, 'src', 'data', 'PRAYERS.json'), encoding='utf-8'))['list'] if x.get('x')}
+    out, cur, key = {}, None, None
+    for n, line in enumerate(open(f, encoding='utf-8').read().split('\n'), 1):
+        if line.startswith('@ '):
+            i, h = line[2:].split(); cur = out[i] = {'ln': n, 'h': h, 'x': []}; key = None; continue
+        if cur is None or line.startswith('# ') and key != 'x': continue
+        m = re.match(r'(t|src|n|x):\s?(.*)$', line) if key != 'x' else None   # the text runs to the next "@ "
+        if m:
+            key = m.group(1)
+            if key != 'x': cur[key] = m.group(2)
+            continue
+        if key == 'x': cur['x'].append(line)
+    res = {}
+    for i, y in out.items():
+        e = P.get(i)
+        if not e: sys.exit('l10n: %s: prayers.txt line %d: no prayer %s with its own text' % (lang, y['ln'], i))
+        if y['h'] != fp('\n'.join([e['t'], e.get('src', ''), e.get('n', ''), e['x']])):
+            sys.exit('l10n: %s: the prayer %s has changed in English since it was translated' % (lang, i))
+        x = '\n'.join(y['x']).strip('\n'); a, b = e['x'].split('\n'), x.split('\n')
+        if not y.get('t') or not y.get('src') or bool(e.get('n')) != bool(y.get('n')):
+            sys.exit('l10n: %s: the prayer %s needs a title, a source%s' % (lang, i, ' and a note' if e.get('n') else ' and no note'))
+        if len(a) != len(b): sys.exit('l10n: %s: the prayer %s has %d lines, the English %d' % (lang, i, len(b), len(a)))
+        for k, (u, v) in enumerate(zip(a, b)):
+            for mk in ('V. ', 'R. '):
+                if u.startswith(mk) != v.startswith(mk): sys.exit('l10n: %s: prayer %s line %d: "%s" where the English has it or not' % (lang, i, k + 1, mk.strip()))
+            if (u == '') != (v == '') or u.startswith('[') != v.startswith('[') or u.endswith(']') != v.endswith(']') or u.count('N.') != v.count('N.'):
+                sys.exit('l10n: %s: prayer %s line %d does not keep the shape of the English: %s / %s' % (lang, i, k + 1, v, u))
+        for en, tr in ((e['x'], x), (e['src'], y['src'])):
+            have = re.findall(r'\d+', tr)
+            for num in re.findall(r'(?<!\w)\d+(?!\w)', en):
+                if num not in have: sys.exit('l10n: %s: the prayer %s has lost the number %s' % (lang, i, num))
+                have.remove(num)
+        res[i] = [y['t'], y['src'], y.get('n') or '', x]
+    return res
 
 def fp(text): return hashlib.sha1(text.encode('utf-8')).hexdigest()[:8]
 
@@ -104,7 +174,8 @@ def build(lang):
             'ep': {k: t['episodes'][k] for k in EP}, 'se': {k: t['seasons'][k] for k in SE},
             'pe': {k: t['people'][k] for k in PE if k in t['people']},
             'otd': {x: t['days'][fp(x)][0] for x in OT if fp(x) in t['days']},
-            'votd': votd(lang, t['books']) if t['books'] else None,
+            'votd': bible(lang, t['books']) if t['books'] else None,
+            'prx': prayers(lang),
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 

@@ -303,6 +303,7 @@ window.HCCBible = {go: go,
   label: function(b, c, v, v2){ var tail = v ? ":" + v + (v2 && v2 !== v ? "\u2013" + v2 : "") : ""; try{ return shortName(qEd(b), b) + " " + c + tail; }catch(e){ return b + " " + c + tail; } },
   /* the Daily Office Lectionary (site/bible/lect.js), loaded on first use; cb(LECT or null) (Evening Prayer, js/office.js) */
   lect: function(cb){ script("bible/lect.js", function(){ return !!LECT; }, function(ok){ cb(ok ? LECT : null); }); },
+  chosen: function(){ return defEd(); },   /* the edition the reader chose in Settings, or "" */
   text: function(r, cb){ try{ var ed = qEd(r.b), ch = xchap(ed, r.b, r.c), src = srcOf(ed, r.b); if(!src) return cb(null);
     load(src, r.b, function(d){ var t = (chapter(d, ch) || []).filter(function(x){ return x[0] >= r.v && x[0] <= (r.v2 || r.v); }).map(function(x){ return x[1]; }).join(" ").replace(/\s+/g, " ").trim();
       cb(t ? {text: t, ed: ED[ed].short, label: shortName(ed, r.b) + " " + r.c + ":" + r.v + (r.v2 && r.v2 !== r.v ? "\u2013" + r.v2 : "")} : null); }); }catch(e){ cb(null); } },

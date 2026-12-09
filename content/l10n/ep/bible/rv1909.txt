@@ -1,7 +1,8 @@
-# Reina-Valera 1909 (ebible.org spaRV1909), public domain: the verses quoted in the translated episodes and the verses of the day, made by tools/l10n_ep.py --verses
+# Reina-Valera 1909 (ebible.org spaRV1909), public domain: the verses quoted in the translated episodes, the verses of the day and the prayers from the Bible, made by tools/l10n_ep.py --verses
 1CH 16:11 | Buscad á Jehová y su fortaleza; buscad su rostro continuamente.
 1CH 16:34 | Celebrad á Jehová, porque es bueno; porque su misericordia es eterna.
 1CH 29:11 | Tuya es, oh Jehová, la magnificencia, y el poder, y la gloria, la victoria, y el honor; porque todas las cosas que están en los cielos y en la tierra [son tuyas]. Tuyo, oh Jehová, es el reino, y la altura sobre todos [los que están] por cabeza.
+1CH 4:10 | E invocó Jabes al Dios de Israel, diciendo: ¡Oh si me dieras bendición, y ensancharas mi término, y si tu mano fuera conmigo, y me libraras de mal, que no me dañe! E hizo Dios que le viniese lo que pidió.
 1CO 10:13 | No os ha tomado tentación, sino humana: mas fiel es Dios, que no os dejará ser tentados más de lo que podéis [llevar]; antes dará también juntamente con la tentación la salida, para que podáis aguantar.
 1CO 10:31 | Si pues coméis, ó bebéis, ó hacéis otra cosa, haced[lo] todo á gloria de Dios.
 1CO 12:27 | Pues vosotros sois el cuerpo de Cristo, y miembros en parte.
@@ -42,6 +43,9 @@
 1JO 5:14 | Y esta es la confianza que tenemos en él, que si demandáremos alguna cosa conforme á su voluntad, él nos oye.
 1JO 5:4 | Porque todo aquello que es nacido de Dios vence al mundo: y esta es la victoria que vence al mundo, nuestra fe.
 1KI 19:12 | Y tras el terremoto un fuego: mas Jehová no estaba en el fuego. Y tras el fuego un silbo apacible y delicado.
+1KI 3:7 | Ahora pues, Jehová Dios mío, tú has puesto á mí tu siervo por rey en lugar de David mi padre: y yo soy mozo pequeño, que no sé cómo entrar ni salir.
+1KI 3:8 | Y tu siervo está en medio de tu pueblo al cual tú escogiste; un pueblo grande, que no se puede contar ni numerar por su multitud.
+1KI 3:9 | Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?
 1KI 8:23 | Dijo: Jehová Dios de Israel, no hay Dios como tú, ni arriba en los cielos ni abajo en la tierra, que guardas el pacto y la misericordia á tus siervos, los que andan delante de ti de todo su corazón;
 1KI 8:56 | Bendito sea Jehová, que ha dado reposo á su pueblo Israel, conforme á todo lo que él había dicho; ninguna palabra de todas sus promesas que expresó por Moisés su siervo, ha faltado.
 1PE 1:24 | Porque Toda carne es como la hierba, y toda la gloria del hombre como la flor de la hierba: secóse la hierba, y la flor se cayó;
@@ -59,7 +63,16 @@
 1SA 12:24 | Solamente temed á Jehová, y servidle de verdad con todo vuestro corazón, porque considerad cuán grandes cosas ha hecho con vosotros.
 1SA 16:7 | Y Jehová respondió á Samuel: No mires á su parecer, ni á lo grande de su estatura, porque yo lo desecho; porque [Jehová mira] no lo que el hombre mira; pues que el hombre mira [lo que está] delante de sus ojos, mas Jehová mira el corazón.
 1SA 17:47 | Y sabrá toda esta congregación que Jehová no salva con espada y lanza; porque de Jehová es la guerra, y él os entregará en nuestras manos.
+1SA 2:1 | Y ANNA oró y dijo: mi corazón se regocija en Jehová, mi cuerno es ensalzado en Jehová; mi boca se ensanchó sobre mis enemigos, por cuanto me alegré en tu salud.
+1SA 2:10 | Delante de Jehová serán quebrantados sus adversarios, y sobre ellos tronará desde los cielos: Jehová juzgará los términos de la tierra, y dará fortaleza á su Rey, y ensalzará el cuerno de su Mesías.
 1SA 2:2 | No hay santo como Jehová: porque no hay ninguno fuera de ti; y no hay refugio como el Dios nuestro.
+1SA 2:3 | No multipliquéis hablando grandezas, altanerías; cesen las palabras arrogantes de vuestra boca; porque el Dios de todo saber es Jehová, y á él toca el pesar las acciones.
+1SA 2:4 | Los arcos de los fuertes fueron quebrados, y los flacos se ciñeron de fortaleza.
+1SA 2:5 | Los hartos se alquilaron por pan: y cesaron los hambrientos: hasta parir siete la estéril, y la que tenía muchos hijos enfermó.
+1SA 2:6 | Jehová mata, y él da vida: él hace descender al sepulcro, y hace subir.
+1SA 2:7 | Jehová empobrece, y él enriquece: abate, y ensalza.
+1SA 2:8 | El levanta del polvo al pobre, y al menesteroso ensalza del estiércol, para asentarlo con los príncipes; y hace que tengan por heredad asiento de honra: porque de Jehová son las columnas de la tierra, y él asentó sobre ellas el mundo.
+1SA 2:9 | El guarda los pies de sus santos, mas los impíos perecen en tinieblas; porque nadie será fuerte por [su] fuerza.
 1SA 3:10 | Y vino Jehová, y paróse, y llamó como las otras veces: ¡Samuel, Samuel! Entonces Samuel dijo: Habla, que tu siervo oye.
 1TH 4:16 | Porque el mismo Señor con aclamación, con voz de arcángel, y con trompeta de Dios, descenderá del cielo; y los muertos en Cristo resucitarán primero:
 1TH 4:17 | Luego nosotros, los que vivimos, los que quedamos, juntamente con ellos seremos arrebatados en las nubes á recibir al Señor en el aire, y así estaremos siempre con el Señor.
@@ -121,11 +134,15 @@ ACT 2:42 | Y perseveraban en la doctrina de los apóstoles, y en la comunión, y
 ACT 3:19 | Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,
 ACT 4:12 | Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.
 AMO 5:24 | Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.
+COL 1:10 | Para que andéis como es digno del Señor, agradándo[le] en todo, fructificando en toda buena obra, y creciendo en el conocimiento de Dios:
+COL 1:11 | Corroborados de toda fortaleza, conforme á la potencia de su gloria, para toda tolerancia y largura de ánimo con gozo;
+COL 1:12 | Dando gracias al Padre que nos hizo aptos para participar de la suerte de los santos en luz:
 COL 1:13 | Que nos ha librado de la potestad de las tinieblas, y trasladado al reino de su amado Hijo;
 COL 1:14 | En el cual tenemos redención por su sangre, la remisión de pecados:
 COL 1:15 | El cual es la imagen del Dios invisible, el primogénito de toda criatura.
 COL 1:16 | Porque por él fueron criadas todas las cosas que [están] en los cielos, y que [están] en la tierra, visibles é invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fué criado por él y para él.
 COL 1:17 | Y él es antes de todas las cosas, y por él todas las cosas subsisten:
+COL 1:9 | Por lo cual también nosotros, desde el día que [lo] oímos, no cesamos de orar por vosotros, y de pedir que seáis llenos del conocimiento de su voluntad, en toda sabiduría y espiritual inteligencia;
 COL 2:6 | Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él:
 COL 2:7 | Arraigados y sobreedificados en él, y confirmados en la fe, así como habéis aprendido, creciendo en ella con hacimiento de gracias.
 COL 3:12 | Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;
@@ -159,13 +176,21 @@ ECC 3:1 | PARA todas las cosas hay sazón, y todo lo que se quiere debajo del ci
 ECC 3:11 | Todo lo hizo hermoso en su tiempo: y aun el mundo dió en su corazón, de tal manera que no alcance el hombre la obra de Dios desde el principio hasta el cabo.
 ECC 4:10 | Porque si cayeren, el uno levantará á su compañero: mas ¡ay del solo! que cuando cayere, no habrá segundo que lo levante.
 ECC 4:9 | Mejores son dos que uno; porque tienen mejor paga de su trabajo.
+EPH 1:16 | No ceso de dar gracias por vosotros, haciendo memoria de vosotros en mis oraciones;
+EPH 1:17 | Que el Dios del Señor nuestro Jesucristo, el Padre de gloria, os dé espíritu de sabiduría y de revelación para su conocimiento;
+EPH 1:18 | Alumbrando los ojos de vuestro entendimiento, para que sepáis cuál sea la esperanza de su vocación, y cuáles las riquezas de la gloria de su herencia en los santos,
+EPH 1:19 | Y cuál aquella supereminente grandeza de su poder para con nosotros los que creemos, por la operación de la potencia de su fortaleza,
 EPH 1:3 | Bendito el Dios y Padre del Señor nuestro Jesucristo, el cual nos bendijo con toda bendición espiritual en [lugares] celestiales en Cristo:
 EPH 1:7 | En el cual tenemos redención por su sangre, la remisión de pecados por las riquezas de su gracia,
 EPH 2:10 | Porque somos hechura suya, criados en Cristo Jesús para buenas obras, las cuales Dios preparó para que anduviésemos en ellas.
 EPH 2:8 | Porque por gracia sois salvos por la fe; y esto no de vosotros, [pues es] don de Dios:
 EPH 2:9 | No por obras, para que nadie se gloríe.
+EPH 3:14 | Por esta causa doblo mis rodillas al Padre de nuestro Señor Jesucristo,
+EPH 3:15 | Del cual es nombrada toda la parentela en los cielos y en la tierra,
 EPH 3:16 | Que os dé, conforme á las riquezas de su gloria, el ser corroborados con potencia en el hombre interior por su Espíritu.
 EPH 3:17 | Que habite Cristo por la fe en vuestros corazones; para que, arraigados y fundados en amor,
+EPH 3:18 | Podáis bien comprender con todos los santos cuál sea la anchura y la longura y la profundidad y la altura,
+EPH 3:19 | Y conocer el amor de Cristo, que excede á todo conocimiento, para que seáis llenos de toda la plenitud de Dios.
 EPH 3:20 | Y á Aquel que es poderoso para hacer todas las cosas mucho más abundantemente de lo que pedimos ó entendemos, por la potencia que obra en nosotros,
 EPH 3:21 | A él [sea] gloria en la iglesia por Cristo Jesús, por todas edades del siglo de los siglos. Amén.
 EPH 4:2 | Con toda humildad y mansedumbre, con paciencia soportando los unos á los otros en amor;
@@ -229,6 +254,8 @@ HEB 11:6 | Empero sin fe es imposible agradar á Dios; porque es menester que el
 HEB 12:1 | POR tanto nosotros también, teniendo en derredor nuestro una tan grande nube de testigos, dejando todo el peso del pecado que nos rodea, corramos con paciencia la carrera que nos es propuesta,
 HEB 12:11 | Es verdad que ningún castigo al presente parece ser [causa] de gozo, sino de tristeza; mas después da fruto apacible de justicia á los que en él son ejercitados.
 HEB 12:2 | Puestos los ojos en al autor y consumador de la fe, [en] Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios.
+HEB 13:20 | Y el Dios de paz que sacó de los muertos á nuestro Señor Jesucristo, el gran pastor de las ovejas, por la sangre del testamento eterno,
+HEB 13:21 | Os haga aptos en toda obra buena para que hagáis su voluntad, haciendo él en vosotros lo que es agradable delante de él por Jesucristo: al cual [sea] gloria por los siglos de los siglos. Amén.
 HEB 13:5 | Sean las costumbres vuestras sin avaricia; contentos de lo presente; porque él dijo: No te desampararé, ni te dejaré.
 HEB 13:8 | Jesucristo [es] el mismo ayer, y hoy, y por los siglos.
 HEB 2:18 | Porque en cuanto él mismo padeció siendo tentado, es poderoso para socorrer á los que son tentados.
@@ -302,6 +329,9 @@ JAM 2:17 | Así también la fe, si no tuviere obras, es muerta en sí misma.
 JAM 4:10 | Humillaos delante del Señor, y él os ensalzará.
 JAM 4:7 | Someteos pues á Dios; resistid al diablo, y de vosotros huirá.
 JAM 4:8 | Allegaos á Dios, y él se allegará á vosotros. Pecadores, limpiad las manos; y vosotros de doblado ánimo, purificad los corazones.
+JAM 5:13 | ¿Está alguno entre vosotros afligido? haga oración. ¿Está alguno alegre? cante salmos.
+JAM 5:14 | ¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.
+JAM 5:15 | Y la oración de fe salvará al enfermo, y el Señor lo levantará; y si estuviere en pecados, le serán perdonados.
 JAM 5:16 | Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.
 JDG 6:12 | Y el ángel de Jehová se le apareció, y díjole: Jehová es contigo, varón esforzado.
 JER 10:6 | No hay semejante á ti, oh Jehová; grande tú, y grande tu nombre en fortaleza.
@@ -348,13 +378,17 @@ JOH 15:5 | Yo soy la vid, vosotros los pámpanos: el que está en mí, y yo en �
 JOH 15:9 | Como el Padre me amó, también yo os he amado: estad en mi amor.
 JOH 16:14 | El me glorificará: porque tomará de lo mío, y os [lo] hará saber.
 JOH 16:33 | Estas cosas os he hablado, para que en mí tengáis paz. En el mundo tendréis aflicción: mas confiad, yo he vencido al mundo.
+JOH 17:20 | Mas no ruego solamente por éstos, sino también por los que han de creer en mí por la palabra de ellos.
 JOH 17:21 | Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.
+JOH 17:22 | Y yo, la gloria que me diste les he dado; para que sean una cosa, como también nosotros somos una cosa.
+JOH 17:23 | Yo en ellos, y tú en mí, para que sean consumadamente una cosa; que el mundo conozca que tú me enviaste, y que los has amado, como también á mí me has amado.
 JOH 17:3 | Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.
 JOH 1:1 | EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.
 JOH 1:12 | Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:
 JOH 1:14 | Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.
 JOH 1:29 | El siguiente día ve Juan á Jesús que venía á él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo.
 JOH 1:5 | Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.
+JOH 20:28 | Entonces Tomás respondió, y díjole: ¡Señor mío, y Dios mío!
 JOH 20:29 | Dícele Jesús: Porque me has visto, Tomás, creiste: bienaventurados los que no vieron y creyeron.
 JOH 20:31 | Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.
 JOH 21:17 | Dícele la tercera vez: Simón, [hijo] de Jonás, ¿me amas? Entristecióse Pedro de que le dijese la tercera vez: ¿Me amas? y dícele: Señor, tú sabes todas las cosas; tú sabes que te amo. Dícele Jesús: Apacienta mis ovejas.
@@ -389,11 +423,30 @@ LUK 12:7 | Y aun los cabellos de vuestra cabeza están todos contados. No temái
 LUK 14:23 | Y dijo el señor al siervo: Ve por los caminos y por los vallados, y fuérza[los] á entrar, para que se llene mi casa.
 LUK 15:20 | Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.
 LUK 15:7 | Os digo, que así habrá [más] gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.
+LUK 18:13 | Mas el publicano estando lejos no quería ni aun alzar los ojos al cielo, sino que hería su pecho, diciendo: Dios, sé propicio á mí pecador.
 LUK 18:27 | Y él [les] dijo: Lo que es imposible para con los hombres, posible es para Dios.
 LUK 19:10 | Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.
 LUK 1:37 | Porque ninguna cosa es imposible para Dios.
 LUK 1:46 | Entonces María dijo: engrandece mi alma al Señor;
 LUK 1:47 | Y mi espíritu se alegró en Dios mi Salvador.
+LUK 1:48 | Porque ha mirado á la bajeza de su criada; porque he aquí, desde ahora me dirán bienaventurada todas las generaciones.
+LUK 1:49 | Porque me ha hecho grandes cosas el Poderoso; y santo es su nombre.
+LUK 1:50 | Y su misericordia de generación á generación á los que le temen.
+LUK 1:51 | Hizo valentía con su brazo: esparció los soberbios del pensamiento de su corazón.
+LUK 1:52 | Quitó los poderosos de los tronos, y levantó á los humildes.
+LUK 1:53 | A los hambrientos hinchió de bienes; y á los ricos envió vacíos.
+LUK 1:54 | Recibió á Israel su siervo, acordándose de la misericordia,
+LUK 1:55 | Como habló á nuestros padres á Abraham y á su simiente para siempre.
+LUK 1:68 | Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo,
+LUK 1:69 | Y nos alzó un cuerno de salvación en la casa de David su siervo,
+LUK 1:70 | Como habló por boca de sus santos profetas que fueron desde el principio:
+LUK 1:71 | Salvación de nuestros enemigos, y de mano de todos los que nos aborrecieron;
+LUK 1:72 | Para hacer misericordia con nuestros padres, y acordándose de su santo pacto;
+LUK 1:73 | Del juramento que juró á Abraham nuestro padre, que nos había de dar,
+LUK 1:74 | Que sin temor librados de nuestros enemigos, le serviríamos
+LUK 1:75 | En santidad y en justicia delante de él, todos los días nuestros.
+LUK 1:76 | Y tú, niño, profeta del Altísimo serás llamado; porque irás ante la faz del Señor, para aparejar sus caminos;
+LUK 1:77 | Dando conocimiento de salud á su pueblo, para remisión de sus pecados,
 LUK 1:78 | Por las entrañas de misericordia de nuestro Dios, con que nos visitó de lo alto el Oriente,
 LUK 1:79 | Para dar luz á los que habitan en tinieblas y en sombra de muerte; para encaminar nuestros pies por camino de paz.
 LUK 22:42 | Diciendo: Padre, si quieres, pasa este vaso de mí; empero no se haga mi voluntad, sino la tuya.
@@ -405,6 +458,10 @@ LUK 2:10 | Mas el ángel les dijo: No temáis; porque he aquí os doy nuevas de 
 LUK 2:11 | Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor.
 LUK 2:14 | Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.
 LUK 2:2 | Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.
+LUK 2:29 | Ahora despides, Señor, á tu siervo, conforme á tu palabra, en paz;
+LUK 2:30 | Porque han visto mis ojos tu salvación,
+LUK 2:31 | La cual has aparejado en presencia de todos los pueblos;
+LUK 2:32 | Luz para ser revelada á los Gentiles, y la gloria de tu pueblo Israel.
 LUK 4:18 | El Espíritu del Señor es sobre mí, por cuanto me ha ungido para dar buenas nuevas á los pobres: me ha enviado para sanar á los quebrantados de corazón; para pregonar á los cautivos libertad, y á los ciegos vista; para poner en libertad á los quebrantados:
 LUK 6:27 | Mas á vosotros los que oís, digo: Amad á vuestros enemigos, haced bien á los que os aborrecen;
 LUK 6:28 | Bendecid á los que os maldicen, y orad por los que os calumnian.
@@ -424,6 +481,7 @@ MAR 16:6 | Mas él les dice: No os asustéis: buscáis á Jesús Nazareno, el qu
 MAR 1:15 | Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.
 MAR 8:36 | Porque ¿qué aprovechará al hombre, si granjeare todo el mundo, y pierde su alma?
 MAR 9:23 | Y Jesús le dijo: Si puedes creer, al que cree todo es posible.
+MAR 9:24 | Y luego el padre del muchacho dijo clamando: Creo, ayuda mi incredulidad.
 MAT 10:29 | ¿No se venden dos pajarillos por un cuarto? Con todo, ni uno de ellos cae á tierra sin vuestro Padre.
 MAT 10:30 | Pues aun vuestros cabellos están todos contados.
 MAT 10:31 | Así que, no temáis: más valéis vosotros que muchos pajarillos.
@@ -532,15 +590,23 @@ PRO 3:6 | Reconócelo en todos tus caminos, y él enderezará tus veredas.
 PRO 3:9 | Honra á Jehová de tu sustancia, y de las primicias de todos tus frutos;
 PRO 4:23 | Sobre toda cosa guardada guarda tu corazón; porque de él mana la vida.
 PRO 9:10 | El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.
+PSA 100:1 | Salmo de alabanza. CANTAD alegres á Dios, [habitantes de] toda la tierra.
+PSA 100:2 | Servid á Jehová con alegría: venid ante su acatamiento con regocijo.
+PSA 100:3 | Reconoced que Jehová él es Dios: él nos hizo, y no nosotros á nosotros mismos; pueblo suyo somos, y ovejas de su prado.
 PSA 100:4 | Entrad por sus puertas con reconocimiento, por sus atrios con alabanza: alabadle, bendecid su nombre.
 PSA 100:5 | Porque Jehová es bueno: para siempre [es] su misericordia, y su verdad por todas las generaciones.
 PSA 103:1 | Salmo de David. BENDICE, alma mía, á Jehová; y [bendigan] todas mis entrañas su santo nombre.
 PSA 103:12 | Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.
 PSA 103:2 | Bendice, alma mía á Jehová, y no olvides ninguno de sus beneficios.
+PSA 103:3 | El es quien perdona todas tus iniquidades, el que sana todas tus dolencias;
+PSA 103:4 | El que rescata del hoyo tu vida, el que te corona de favores y misericordias;
+PSA 103:5 | El que sacia de bien tu boca [de modo] que te rejuvenezcas como el águila.
 PSA 105:4 | Buscad á Jehová, y su fortaleza: buscad siempre su rostro.
 PSA 107:1 | ALABAD á Jehová, porque es bueno; porque para siempre [es] su misericordia.
 PSA 107:9 | Porque sació al alma menesterosa, y llenó de bien al alma hambrienta.
 PSA 112:7 | De mala fama no tendrá temor: su corazón está apercibido, confiado en Jehová.
+PSA 113:1 | Aleluya. ALABAD, siervos de Jehová, alabad el nombre de Jehová.
+PSA 113:2 | Sea el nombre de Jehová bendito, desde ahora y para siempre.
 PSA 113:3 | Desde el nacimiento del sol hasta donde se pone, sea alabado el nombre de Jehová.
 PSA 115:1 | NO á nosotros, oh Jehová, no á nosotros, sino á tu nombre da gloria; por tu misericordia, por tu verdad.
 PSA 116:1 | AMO á Jehová, pues ha oído mi voz y mis súplicas.
@@ -550,22 +616,38 @@ PSA 118:24 | Este es el día que hizo Jehová: nos gozaremos y alegraremos en é
 PSA 119:105 | NUN. Lámpara es á mis pies tu palabra, y lumbrera á mi camino.
 PSA 119:11 | En mi corazón he guardado tus dichos, para no pecar contra ti.
 PSA 119:114 | Mi escondedero y mi escudo eres tú: en tu palabra he esperado.
+PSA 119:18 | Abre mis ojos, y miraré las maravillas de tu ley.
 PSA 119:9 | BETH ¿Con qué limpiará el joven su camino? Con guardar tu palabra.
 PSA 121:1 | Cántico gradual. ALZARÉ mis ojos á los montes, de donde vendrá mi socorro.
 PSA 121:2 | Mi socorro [viene] de Jehová, que hizo los cielos y la tierra.
+PSA 121:3 | No dará tu pie al resbaladero; ni se dormirá el que te guarda.
+PSA 121:4 | He aquí, no se adormecerá ni dormirá el que guarda á Israel.
+PSA 121:5 | Jehová es tu guardador: Jehová es tu sombra á tu mano derecha.
+PSA 121:6 | El sol no te fatigará de día, ni la luna de noche.
 PSA 121:7 | Jehová te guardará de todo mal: él guardará tu alma.
 PSA 121:8 | Jehová guardará tu salida y tu entrada, desde ahora y para siempre.
 PSA 126:5 | Los que sembraron con lágrimas, con regocijo segarán.
 PSA 127:1 | Cántico gradual: para Salomón. SI Jehová no edificare la casa, en vano trabajan los que la edifican: si Jehová no guardare la ciudad, en vano vela la guarda.
+PSA 130:1 | Cántico gradual. DE los profundos, oh Jehová, á ti clamo.
+PSA 130:2 | Señor, oye mi voz; estén atentos tus oídos á la voz de mi súplica.
+PSA 130:3 | JAH, si mirares á los pecados, ¿quién, oh Señor, podrá mantenerse?
+PSA 130:4 | Empero hay perdón cerca de ti, para que seas temido.
 PSA 130:5 | Esperé yo á Jehová, esperó mi alma; en su palabra he esperado.
+PSA 130:6 | Mi alma [espera] á Jehová [más que] los centinelas á la mañana, [más que] los vigilantes á la mañana.
+PSA 130:7 | Espere Israel á Jehová; porque en Jehová hay misericordia, y abundante redención con él.
+PSA 130:8 | Y él redimirá á Israel de todos sus pecados.
 PSA 133:1 | Cántico gradual: de David. ¡MIRAD cuán bueno y cuán delicioso es habitar los hermanos igualmente en uno!
 PSA 136:1 | ALABAD á Jehová, porque es bueno; porque para siempre [es] su misericordia.
 PSA 138:8 | Jehová cumplirá por mí: tu misericordia, oh Jehová, [es] para siempre; no dejarás la obra de tus manos.
+PSA 139:10 | Aun allí me guiará tu mano, y me asirá tu diestra.
 PSA 139:13 | Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.
 PSA 139:14 | Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.
 PSA 139:23 | Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:
 PSA 139:24 | Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.
 PSA 139:7 | ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?
+PSA 139:8 | Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.
+PSA 139:9 | Si tomare las alas del alba, y habitare en el extremo de la mar,
+PSA 141:2 | Sea enderezada mi oración delante de ti como un perfume, el don de mis manos como la ofrenda de la tarde.
 PSA 141:3 | Pon, oh Jehová, guarda á mi boca: guarda la puerta de mis labios.
 PSA 143:8 | Hazme oir por la mañana tu misericordia, porque en ti he confiado: hazme saber el camino por donde ande, porque á ti he alzado mi alma.
 PSA 144:15 | Bienaventurado el pueblo que tiene esto: bienaventurado el pueblo cuyo Dios es Jehová.
@@ -573,6 +655,11 @@ PSA 145:18 | Cercano está Jehová á todos los que le invocan, á todos los que
 PSA 145:8 | Clemente y misericordioso es Jehová, lento para la ira, y grande en misericordia.
 PSA 146:5 | Bienaventurado aquel en cuya ayuda es el Dios de Jacob, cuya esperanza es en Jehová su Dios:
 PSA 147:3 | El sana á los quebrantados de corazón, y liga sus heridas.
+PSA 150:1 | Aleluya. ALABAD á Dios en su santuario: alabadle en la extensión de su fortaleza.
+PSA 150:2 | Alabadle por sus proezas: alabadle conforme á la muchedumbre de su grandeza.
+PSA 150:3 | Alabadle á son de bocina: alabadle con salterio y arpa.
+PSA 150:4 | Alabadle con adufe y flauta: alabadle con cuerdas y órgano.
+PSA 150:5 | Alabadle con címbalos resonantes: alabadle con címbalos de júbilo.
 PSA 150:6 | Todo lo que respira alabe á JAH. Aleluya.
 PSA 16:11 | Me mostrarás la senda de la vida: hartura de alegrías hay con tu rostro; deleites en tu diestra para siempre.
 PSA 16:8 | A Jehová he puesto siempre delante de mí: porque está á mi diestra no seré conmovido.
@@ -588,10 +675,13 @@ PSA 23:1 | Salmo de David. JEHOVÁ es mi pastor; nada me faltará.
 PSA 23:2 | En lugares de delicados pastos me hará yacer: junto á aguas de reposo me pastoreará.
 PSA 23:3 | Confortará mi alma; guiaráme por sendas de justicia por amor de su nombre.
 PSA 23:4 | Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán aliento.
+PSA 23:5 | Aderezarás mesa delante de mí, en presencia de mis angustiadores: ungiste mi cabeza con aceite: mi copa está rebosando.
 PSA 23:6 | Ciertamente el bien y la misericordia me seguirán todos los días de mi vida: y en la casa de Jehová moraré por largos días.
 PSA 24:1 | Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.
 PSA 25:4 | Muéstrame, oh Jehová, tus caminos; enséñame tus sendas.
 PSA 25:5 | Encamíname en tu verdad, y enséñame; porque tú eres el Dios de mi salud: en ti he esperado todo el día.
+PSA 25:6 | Acuérdate, oh Jehová, de tus conmiseraciones y de tus misericordias, que son perpetuas.
+PSA 25:7 | De los pecados de mi mocedad, y de mis rebeliones, no te acuerdes; conforme á tu misericordia acuérdate de mí, por tu bondad, oh Jehová.
 PSA 27:1 | Salmo de David. JEHOVÁ es mi luz y mi salvación: ¿de quién temeré? Jehová es la fortaleza de mi vida: ¿de quién he de atemorizarme?
 PSA 27:14 | Aguarda á Jehová; esfuérzate, y aliéntese tu corazón: sí, espera á Jehová.
 PSA 27:4 | Una cosa he demandado á Jehová, ésta buscaré: que esté yo en la casa de Jehová todos los días de mi vida, para contemplar la hermosura de Jehová, y para inquirir en su templo.
@@ -614,12 +704,32 @@ PSA 42:1 | Al Músico principal: Masquil á los hijos de Coré. COMO el ciervo b
 PSA 42:11 | ¿Por qué te abates, oh alma mía, y por qué te conturbas en mí? Espera á Dios; porque aun le tengo de alabar; [es él] salvamento delante de mí, y el Dios mío.
 PSA 46:1 | Al Músico principal: de los hijos de Coré: Salmo sobre Alamoth. DIOS es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.
 PSA 46:10 | Estad quietos, y conoced que yo soy Dios: ensalzado he de ser entre las gentes, ensalzado seré en la tierra.
+PSA 46:11 | Jehová de los ejércitos es con nosotros; nuestro refugio es el Dios de Jacob. (Selah.)
+PSA 46:2 | Por tanto no temeremos aunque la tierra sea removida; aunque se traspasen los montes al corazón de la mar.
+PSA 46:3 | Bramarán, turbaránse sus aguas; temblarán los montes á causa de su braveza. (Selah.)
+PSA 46:4 | Del río sus conductos alegrarán la ciudad de Dios, el santuario de las tiendas del Altísimo.
 PSA 46:5 | Dios está en medio de ella; no será conmovida: Dios la ayudará al clarear la mañana.
+PSA 46:6 | Bramaron las gentes, titubearon los reinos; dió él su voz, derritióse la tierra.
+PSA 46:7 | Jehová de los ejércitos es con nosotros; nuestro refugio es el Dios de Jacob. (Selah.)
+PSA 46:8 | Venid, ved las obras de Jehová, que ha puesto asolamientos en la tierra.
+PSA 46:9 | Que hace cesar las guerras hasta los fines de la tierra: que quiebra el arco, corta la lanza, y quema los carros en el fuego.
 PSA 4:1 | Al Músico principal: sobre Neginoth: Salmo de David. RESPÓNDEME cuando clamo, oh Dios de mi justicia: [estando] en angustia, tú me hiciste ensanchar: ten misericordia de mí, y oye mi oración.
 PSA 4:8 | En paz me acostaré, y asimismo dormiré; porque solo tú, Jehová, me harás estar confiado.
 PSA 50:15 | E invócame en el día de la angustia: te libraré, y tú me honrarás.
+PSA 51:1 | Al Músico principal: Salmo de David, cuando después que entró á Bathsebah, vino á él Nathán el profeta. TEN piedad de mí, oh Dios, conforme á tu misericordia: conforme á la multitud de tus piedades borra mis rebeliones.
 PSA 51:10 | Crea en mí, oh Dios, un corazón limpio; y renueva un espíritu recto dentro de mí.
+PSA 51:11 | No me eches de delante de ti; y no quites de mí tu santo espíritu.
 PSA 51:12 | Vuélveme el gozo de tu salud; y el espíritu libre me sustente.
+PSA 51:2 | Lávame más y más de mi maldad, y límpiame de mi pecado.
+PSA 51:3 | Porque yo reconozco mis rebeliones; y mi pecado está siempre delante de mí.
+PSA 51:4 | A ti, á ti solo he pecado, y he hecho lo malo delante de tus ojos: porque seas reconocido justo en tu palabra, y tenido por puro en tu juicio.
+PSA 51:5 | He aquí, en maldad he sido formado, y en pecado me concibió mi madre.
+PSA 51:6 | He aquí, tú amas la verdad en lo íntimo: y en lo secreto me has hecho comprender sabiduría.
+PSA 51:7 | Purifícame con hisopo, y seré limpio: lávame, y seré emblanquecido más que la nieve.
+PSA 51:8 | Hazme oir gozo y alegría; y se recrearán los huesos que has abatido.
+PSA 51:9 | Esconde tu rostro de mis pecados, y borra todas mis maldades.
+PSA 55:16 | Yo á Dios clamaré; y Jehová me salvará.
+PSA 55:17 | Tarde y mañana y á medio día oraré y clamaré; y él oirá mi voz.
 PSA 55:22 | Echa sobre Jehová tu carga, y él te sustentará; no dejará para siempre caído al justo.
 PSA 56:3 | En el día que temo, yo en ti confío.
 PSA 57:10 | Porque grande es hasta los cielos tu misericordia, y hasta las nubes tu verdad.
@@ -641,10 +751,15 @@ PSA 89:1 | Masquil de Ethán Ezrahita. LAS misericordias de Jehová cantaré per
 PSA 8:3 | Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:
 PSA 8:4 | [Digo]: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?
 PSA 90:12 | Enséñanos de tal modo á contar nuestros días, que traigamos al corazón sabiduría.
+PSA 90:17 | Y sea la luz de Jehová nuestro Dios sobre nosotros: y ordena en nosotros la obra de nuestras manos, la obra de nuestras manos confirma.
 PSA 90:2 | Antes que naciesen los montes, y formases la tierra y el mundo, y desde el siglo y hasta el siglo, tú eres Dios.
 PSA 91:1 | EL que habita al abrigo del Altísimo, morará bajo la sombra del Omnipotente.
 PSA 91:11 | Pues que á sus ángeles mandará acerca de ti, que te guarden en todos tus caminos.
 PSA 91:2 | Diré yo á Jehová: Esperanza mía, y castillo mío; mi Dios, en él confiaré.
+PSA 91:3 | Y él te librará del lazo del cazador: de la peste destruidora.
+PSA 91:4 | Con sus plumas te cubrirá, y debajo de sus alas estarás seguro: escudo y adarga es su verdad.
+PSA 91:5 | No tendrás temor de espanto nocturno, ni de saeta que vuele de día;
+PSA 91:6 | Ni de pestilencia que ande en oscuridad, ni de mortandad que en medio del día destruya.
 PSA 92:1 | Salmo: Canción para el día del Sábado. BUENO es alabar á Jehová, y cantar salmos á tu nombre, oh Altísimo;
 PSA 92:2 | Anunciar por la mañana tu misericordia, y tu verdad en las noches,
 PSA 94:19 | En la multitud de mis pensamientos dentro de mí, tus consolaciones alegraban mi alma.
@@ -693,6 +808,7 @@ ROM 6:4 | Porque somos sepultados juntamente con él á muerte por el bautismo; 
 ROM 8:1 | AHORA pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme á la carne, mas conforme al espíritu.
 ROM 8:18 | Porque tengo por cierto que lo que en este tiempo se padece, no es de comparar con la gloria venidera que en nosotros ha de ser manifestada.
 ROM 8:26 | Y asimismo también el Espíritu ayuda nuestra flaqueza: porque qué hemos de pedir como conviene, no lo sabemos; sino que el mismo Espíritu pide por nosotros con gemidos indecibles.
+ROM 8:27 | Mas el que escudriña los corazones, sabe cuál es el intento del Espíritu, porque conforme á [la voluntad de] Dios, demanda por los santos.
 ROM 8:28 | Y sabemos que á los que á Dios aman, todas las cosas les ayudan á bien, [es á saber], á los que conforme al propósito son llamados.
 ROM 8:31 | ¿Pues qué diremos á esto? Si Dios por nosotros, ¿quién contra nosotros?
 ROM 8:38 | Por lo cual estoy cierto que ni la muerte, ni la vida, ni ángeles, ni principados, ni potestades, ni lo presente, ni lo por venir,
