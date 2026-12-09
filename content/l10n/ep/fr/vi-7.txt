@@ -1,0 +1,53 @@
+# vi-7 · français · traduit de l’anglais avec l’aide de l’IA
+@ aaa65fd2
+A. Contexte historique
+@ 650f3edc
+L’iconoclasme byzantin : la politique impériale contre les images religieuses, datée par convention de Léon III (à partir de 726/730) et menée à coup sûr par Constantin V. Le concile de Hiéreia de Constantin V (754) condamna les images. Après sa mort, l’impératrice Irène, régente pour son fils Constantin VI, renversa cette politique. Une première tentative de tenir un concile à Constantinople (786) fut dispersée par des soldats iconoclastes. Récit au <a href="#viii-3">vol. VIII, ch. 3</a>.
+@ 6c503800
+B. Participants
+@ 8a5f37a2
+Environ 350 évêques, avec de nombreux moines. Présidé par le patriarche Taraise, ancien haut fonctionnaire laïc. Des légats du pape Hadrien Ier y assistèrent, ainsi que deux moines prétendant représenter les patriarches orientaux sous domination islamique, dont les lettres de créance étaient douteuses.
+@ 04f2d040
+C. Contexte politique
+@ 179498fa
+La régence d’Irène ; l’épuration des officiers iconoclastes ; les efforts byzantins pour améliorer les relations avec Rome. L’exclusion des Francs du processus nourrit plus tard la réaction hostile de Charlemagne.
+@ c058b5e5
+D. Questions théologiques
+@ b3de6131
+Si les images du Christ, de Marie et des saints sont idolâtriques. Si une image du Christ divise ses natures (en ne représentant que l’humanité) ou les confond (en prétendant représenter la divinité), comme l’avait soutenu Hiéreia. Si les images peuvent être vénérées.
+@ 3036021b
+E. Arguments en présence
+@ b954e871
+<strong>Iconoclastes :</strong> l’interdiction des images dans le Décalogue (Ex 20,4) ; la seule vraie image du Christ est l’eucharistie ; les images ne peuvent représenter la divinité. <strong>Iconophiles</strong> (Jean Damascène, le patriarche Germain, plus tard Théodore Studite et Nicéphore) : l’incarnation a rendu visible le Dieu invisible, si bien que refuser de représenter le Christ revient à nier l’incarnation. Les images représentent la personne (hypostase), non une nature. La vénération rendue aux images passe à leur prototype (Basile, Q10). La vénération (<em>proskynèsis</em>) est distincte de l’adoration (<em>latreia</em>), due à Dieu seul.
+@ 453e04da
+F. Décisions
+@ 4ebf018e
+Une définition rétablissant les images et leur vénération. Vingt-deux canons, dont le canon 7, qui exige des reliques pour la consécration des églises. Condamnation de Hiéreia.
+@ ff2d6b8c
+G. Réception
+@ 2ac8e44b
+L’iconoclasme reprit à Byzance (815–843). La restauration décisive eut lieu le 11 mars 843, toujours célébrée comme le « Triomphe de l’Orthodoxie » le premier dimanche du Carême. Rome accepta le concile. Les Francs, travaillant sur une traduction latine défectueuse qui semblait exiger d’adorer les images comme la Trinité, le rejetèrent dans l’<em>Opus Caroli regis</em> (Libri Carolini) et au concile de Francfort (794). L’Occident ne le compta que progressivement comme septième concile œcuménique, vers la fin du IXe siècle. La plupart des traditions protestantes rejettent ses décisions sur les images.
+@ 598872ab
+H. Conséquences
+@ 09827ec4
+Il fixa la théologie de l’icône, centrale pour l’identité orthodoxe. Il révéla la différence de culture religieuse entre Byzance et l’Occident franc. Avec le Filioque, il fournit un thème à la polémique carolingienne contre les « Grecs ».
+@ 45c9a0c6
+I. Sources primaires
+@ a80b35e9 q
+<blockquote class="src" data-q="Q35"><p>Car l’honneur rendu à l’image passe à ce que l’image représente, et celui qui vénère l’image vénère en elle le sujet représenté.</p><cite>Nicée II, Décret (Définition) du concile. Traduit par nous de la version anglaise de Percival, NPNF II/14 (1900), vérifiée. <a class="qreg T" href="#reg-Q35" title="Vérifiée sur le texte de l’édition">Q35 · vérifiée</a></cite></blockquote><div class="afterq"><button type="button" class="txtbtn" data-doc="nicaea2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 10.5h6"/></svg><span>Lire le texte intégral (en anglais) : Définition de Nicée II sur les icônes</span></button></div>
+@ a663a886
+J. Controverses historiques
+@ b2556546
+Quand l’iconoclasme commença, et dans quelle mesure Léon III fut un iconoclaste actif. Leslie Brubaker et John Haldon soutiennent que la plupart des témoignages narratifs sur les années 720–730 proviennent d’auteurs iconophiles plus tardifs et ne sont pas fiables.<sup class="fn"><a id="fnr-vi-7-1" href="#fn-vi-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> La représentativité des délégués « orientaux ». La nature exacte du malentendu franc.<sup class="fn"><a id="fnr-vi-7-2" href="#fn-vi-7-2" aria-label="Note 2">2</a></sup>
+@ 99e6a826
+K. Héritage
+@ 96b76444
+Le dernier concile reconnu comme œcuménique à la fois par l’Église catholique et par l’Église orthodoxe. Un moment charnière de l’histoire de l’art chrétien.
+@ 8ec7f109
+Où se passe cet épisode
+@ 5b096c54
+La saison 6 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ a850002d
+Nicée II défend les icônes et les images, et explique pourquoi les églises orthodoxes et catholiques ont l’aspect qu’elles ont.
