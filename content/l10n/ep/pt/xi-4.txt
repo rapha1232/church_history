@@ -1,0 +1,41 @@
+# xi-4 · português · traduzido do inglês com ajuda de IA
+@ a1e3815a
+O termo "Reforma radical" de George H. Williams (1962) agrupa movimentos muito diferentes que rejeitaram tanto o modelo católico como o protestante magisterial de relação entre Igreja e Estado.<sup class="fn"><a id="fnr-xi-4-1" href="#fn-xi-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ d7a8f6ae
+<strong>Irmãos suíços.</strong> A 21 de janeiro de 1525, em Zurique, Conrado Grebel batizou Jorge Blaurock, e outros seguiram-se: crentes adultos que se batizavam uns aos outros em desafio a Zuínglio e ao conselho. Félix Manz foi afogado pelas autoridades de Zurique em janeiro de 1527, o primeiro anabatista executado por protestantes. A <strong>Confissão de Schleitheim</strong> (fevereiro de 1527), redigida por Miguel Sattler (queimado em maio de 1527 pelas autoridades católicas), estabelecia o batismo de crentes, a disciplina eclesiástica (a exclusão), a separação do mundo, a recusa da espada e do juramento, e um pastor escolhido pela congregação.<sup class="fn"><a id="fnr-xi-4-2" href="#fn-xi-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 5dc9a88c
+<strong>Radicais apocalípticos.</strong> Tomás Müntzer, executado depois da guerra dos camponeses em 1525. O reino anabatista de Münster (1534–35), que introduziu a poligamia e foi esmagado. Münster foi usado durante séculos para desacreditar todos os <button type="button" class="gl" data-term="anabaptists">anabatistas</button>.<sup class="fn"><a id="fnr-xi-4-3" href="#fn-xi-4-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ eb70e300
+<strong>Menno Simons</strong> (1496–1561), antigo padre, reuniu os anabatistas pacíficos dos Países Baixos e do norte da Alemanha, mais tarde chamados menonitas. Os <strong>huteritas</strong> praticavam a comunhão de bens na Morávia. Os amish separaram-se dos Irmãos suíços em 1693.
+@ 704dca01
+<strong>Espiritualistas e antitrinitários.</strong> Sebastian Franck e Caspar Schwenckfeld; Miguel Servet; Fausto Socino e os Irmãos polacos (o Catecismo racoviano, 1605); a igreja unitária da Transilvânia, ao abrigo do Édito de Torda (1568).
+@ 5640fc9b
+Milhares de anabatistas foram executados por autoridades católicas e protestantes no século XVI. O <em>Espelho dos mártires</em> (1660) preservou a sua memória.<sup class="fn"><a id="fnr-xi-4-4" href="#fn-xi-4-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Em 2010 a Federação Luterana Mundial pediu formalmente perdão aos menonitas pela perseguição luterana aos anabatistas.<sup class="fn"><a id="fnr-xi-4-5" href="#fn-xi-4-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> A ênfase anabatista na pertença voluntária à Igreja e na liberdade religiosa tornou-se influente nas tradições batista, quacre e das igrejas livres posteriores.
+@ dbba3500
+Em profundidade
+@ 47fd16d2
+A Reforma radical na sua variedade
+@ 22cd56fa
+Os primeiros batismos de adultos da época da Reforma tiveram lugar em Zurique a 21 de janeiro de 1525, quando Conrado Grebel batizou Jorge Blaurock, que depois batizou outros. Antigos aliados de Zuínglio tinham concluído que a Igreja devia ser formada apenas por crentes que escolhessem o batismo. O conselho de Zurique tornou o rebatismo punível, e Félix Manz foi afogado no Limmat em 1527, o primeiro anabatista executado por protestantes.
+@ 5ed12aaf
+A Confissão de Schleitheim (1527), redigida sob a orientação de Miguel Sattler, estabelecia sete artigos: o batismo de crentes, a exclusão (disciplina eclesiástica), a fração do pão entre os batizados, a separação do mundo, os pastores escolhidos pela congregação, a recusa da espada e a recusa do juramento. Sattler foi executado nesse mesmo ano pelas autoridades católicas em Rottenburg.
+@ 8ebe7c95
+Um episódio muito diferente foi o reino anabatista de Münster (1534–1535), onde líderes <button type="button" class="gl" data-term="apocalyptic">apocalípticos</button> tomaram a cidade, introduziram a comunhão de bens e a poligamia, e foram esmagados por um cerco. Münster fez de "anabatista" sinónimo de sedição. O antigo padre Menno Simons (m. 1561) reagrupou os anabatistas pacíficos dos Países Baixos e do norte da Alemanha, que se tornaram os menonitas. Os huteritas da Morávia praticavam a comunhão de bens. Os amish separaram-se dos menonitas suíços em 1693.
+@ 012292fc
+A Reforma radical incluiu também espiritualistas, como Caspar Schwenckfeld e Sebastian Franck, que desvalorizavam os sacramentos exteriores, e antitrinitários, como os socinianos da Polónia (Catecismo racoviano, 1605). Todos foram perseguidos tanto por católicos como por protestantes; milhares de anabatistas foram executados no século XVI. As suas convicções sobre a pertença voluntária e a separação entre Igreja e Estado passaram mais tarde às tradições batista e das igrejas livres.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 6169496b
+As convicções anabatistas sobre o batismo de crentes, o pacifismo e a separação entre Igreja e Estado continuam vivas nas igrejas batistas, menonitas e livres.
+@ efa0357b
+Ideias principais
+@ b413f4b0
+O termo &quot;Reforma radical&quot; de George H. Williams (1962) agrupa movimentos muito diferentes que rejeitaram tanto o modelo católico como o protestante magisterial de relação entre Igreja e Estado.
+@ bac7c30e
+Milhares de anabatistas foram executados por autoridades católicas e protestantes no século XVI.
+@ 87463867
+A temporada 11 num relance

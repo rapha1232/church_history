@@ -1,0 +1,51 @@
+# x-8 · français · traduit de l’anglais avec l’aide de l’IA
+@ be247c3c
+Architecture et art en Occident
+@ 4c1ba759
+Les églises romanes, aux murs épais et aux arcs en plein cintre (XIe–XIIe s.), cédèrent la place au gothique. Le chœur reconstruit par l’abbé Suger à Saint-Denis (consacré en 1144) en est d’ordinaire tenu pour le commencement. Les voûtes d’ogives, les arcs brisés et les arcs-boutants permirent des cathédrales hautes et lumineuses comme Chartres, Amiens et Cologne. Leurs vitraux et leurs sculptures présentaient l’histoire biblique à ceux qui les regardaient. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Giotto (m. 1337) puis les artistes de la Renaissance transformèrent la peinture religieuse. Le mécénat de l’Église fut au cœur de la Renaissance elle-même.
+@ 0318bbe6
+<b>Saint-Sauveur-in-Chora</b> — Église orthodoxe grecque médiévale d’Istanbul, utilisée le plus souvent comme mosquée depuis le XVIe siècle.
+@ 5a146fb1
+Byzance, 1081–1453
+@ 6c49ed20
+Sous les empereurs Comnènes (1081–1185), Byzance se redressa, et l’Église condamna le philosophe Jean Italos (1082) pour un usage excessif de Platon. Après 1204 et la restauration de 1261, l’empire se réduisit face aux Ottomans. L’Église n’en fleurit pas moins sur des points essentiels <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> :
+@ 11cd9b38
+<strong>Le mont Athos</strong> (la Grande Laure fut fondée en 963) devint le centre du monachisme orthodoxe.<sup class="fn"><a id="fnr-x-8-1" href="#fn-x-8-1" aria-label="Note 1">1</a></sup>
+@ c68bf702
+<strong>Le mouvement hésychaste</strong> et Grégoire Palamas (<a href="#ix-4">IX.4</a>) façonnèrent la spiritualité orthodoxe, y compris la prière de Jésus, recueillie plus tard dans la <em>Philocalie</em> (1782).<sup class="fn"><a id="fnr-x-8-2" href="#fn-x-8-2" aria-label="Note 2">2</a></sup>
+@ 1949fda7
+L’art byzantin tardif, comme les mosaïques et les fresques du monastère de Chora (v. 1315–21), témoigne de la « renaissance paléologue ».
+@ 9fce48a6
+Des savants byzantins, dont Bessarion et Gémiste Pléthon, apportèrent le savoir grec en Italie autour du concile de Florence. La bibliothèque de Bessarion fut à l’origine de la Marciana de Venise.<sup class="fn"><a id="fnr-x-8-3" href="#fn-x-8-3" aria-label="Note 3">3</a></sup>
+@ 93d32c67
+La chute de Constantinople (1453) plaça le Patriarcat œcuménique sous domination ottomane (<a href="#xiii-3">XIII.3</a>).
+@ dbba3500
+En profondeur
+@ 88d1d0c7
+Les derniers siècles de Byzance
+@ 815d25f0
+Les empereurs Comnènes (1081–1185) restaurèrent la puissance byzantine pour un siècle, mais firent aussi entrer dans l’empire des Occidentaux, mercenaires et marchands vénitiens, dont les privilèges suscitèrent du ressentiment. En 1182, les Latins de Constantinople furent massacrés. Le sac de 1204 et l’Empire latin (1204–1261) morcelèrent les terres byzantines ; des États grecs successeurs survécurent à Nicée, en Épire et à Trébizonde, et Nicée reprit Constantinople en 1261.
+@ cfd8d71b
+L’État paléologue restauré était petit et pauvre, mais sa culture s’épanouit. Les mosaïques et les fresques du monastère de Chora (Kariye) à Constantinople datent d’environ 1315–1321. Le mont Athos était le centre spirituel de l’orthodoxie, en lien avec des monastères de Serbie, de Bulgarie et de la Rus’.
+@ 4a0f72b0
+La controverse hésychaste (IX.4) fut tranchée en faveur de Grégoire Palamas par des conciles de 1341–1351. Palamas distinguait l’essence de Dieu, inconnaissable, de ses <button type="button" class="gl" data-term="energies">énergies</button> incréées, auxquelles les humains peuvent réellement participer, si bien que les moines qui voyaient la « lumière du Thabor » voyaient Dieu lui-même. Cette distinction devint caractéristique de la théologie orthodoxe et reste discutée dans le dialogue avec l’Occident.
+@ 2ec8ab66
+Les efforts impériaux pour obtenir une aide militaire occidentale par l’union des Églises, à Lyon (1274) et à Florence (1439), se heurtèrent à une forte résistance du clergé et du peuple. Constantinople tomba aux mains de Mehmed II le 29 mai 1453. La dernière liturgie à Sainte-Sophie fut célébrée la veille au soir ; l’église devint une mosquée.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 6038649e
+Les cathédrales et les icônes restent parmi les lieux les plus visités au monde et enseignent encore la foi par le regard.
+@ efa0357b
+À retenir
+@ 28837d49
+<b>Architecture et art en Occident.</b> Les églises romanes, aux murs épais et aux arcs en plein cintre (XIe–XIIe s.), cédèrent la place au gothique.
+@ 7c0d1963
+<b>Byzance, 1081–1453.</b> Sous les empereurs Comnènes (1081–1185), Byzance se redressa, et l’Église condamna le philosophe Jean Italos (1082) pour un usage excessif de Platon.
+@ eaf23230
+La chute de Constantinople (1453) plaça le Patriarcat œcuménique sous domination ottomane (XIII.3).
+@ abb2dd29
+La saison 10 en un coup d’œil

@@ -1,0 +1,55 @@
+# xi-5 · português · traduzido do inglês com ajuda de IA
+@ f770562b
+A Reforma inglesa começou como um ato de Estado. Henrique VIII procurava a anulação do seu casamento com Catarina de Aragão, e Clemente VII, sob pressão do sobrinho de Catarina, Carlos V, não a quis conceder. Henrique rompeu com Roma.<sup class="fn"><a id="fnr-xi-5-1" href="#fn-xi-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 1f03ae78
+<strong>Henrique VIII.</strong> O Ato de <button type="button" class="gl" data-term="supremacy">Supremacia</button> (1534) fez do rei a Cabeça Suprema da Igreja de Inglaterra. Tomás More e João Fisher foram executados (1535). Os mosteiros foram dissolvidos (1536–1540). A Bíblia inglesa foi autorizada (a Grande Bíblia, 1539), muito dependente de William Tyndale, executado em 1536 perto de Bruxelas. A doutrina do próprio Henrique manteve-se em grande parte católica (os Seis Artigos, 1539).
+@ 806ddc89
+<strong>Eduardo VI</strong> (1547–53). O arcebispo Tomás Cranmer introduziu o Livro de Oração Comum (1549; uma revisão mais protestante em 1552) e os Quarenta e Dois Artigos (1553).
+@ 688cdd67
+<strong>Maria I</strong> (1553–58) restaurou o catolicismo. Cerca de 280–290 protestantes foram queimados, entre eles Cranmer (1556), recordados nos <em>Atos e monumentos</em> de John Foxe (1563).
+@ 8b8d8e97
+<strong>Isabel I.</strong> O Acordo isabelino (1559) restabeleceu a supremacia real (como "Governadora Suprema") e um Livro de Oração revisto. Os <strong>Trinta e Nove Artigos</strong> (1563; confirmados pelo Parlamento em 1571) definiram a doutrina. Depois da excomunhão papal de Isabel (1570), os padres católicos foram executados como traidores: cerca de 180 católicos no seu reinado, segundo as estimativas correntes.<sup class="fn"><a id="fnr-xi-5-2" href="#fn-xi-5-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 72578c80 q
+Somos tidos por justos diante de Deus apenas pelo mérito de nosso Senhor e Salvador Jesus Cristo, pela fé, e não pelas nossas próprias obras ou merecimentos…
+@ 837c0a40 q
+O artigo VI afirma que "a Sagrada Escritura contém todas as coisas necessárias à salvação". O artigo XXI diz que os concílios gerais "podem errar, e algumas vezes erraram".<sup class="fn"><a id="fnr-xi-5-3" href="#fn-xi-5-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 37068c73
+Desenvolvimentos posteriores:
+@ 2118524a
+Os <strong>puritanos</strong> procuraram uma reforma mais profunda. Alguns separaram-se, entre eles os primeiros batistas ingleses: John Smyth em Amesterdão (1609) e Thomas Helwys em Londres (1612).
+@ 9cc174ca
+<strong>Guerra civil e Restauração.</strong> As guerras civis trouxeram ordens eclesiásticas presbiterianas e independentes (décadas de 1640–50). A Restauração (1660) e o Livro de Oração de 1662 restabeleceram o episcopado e expulsaram cerca de 2000 ministros não conformistas.
+@ 8c894064
+<strong>Identidade anglicana.</strong> A sua identidade própria, chamada "via media" por autores posteriores como Newman, foi articulada por Richard Hooker (<em>Leis da política eclesiástica</em>, década de 1590). Tornou-se uma Comunhão mundial através da expansão colonial e missionária (<a href="#p3-profiles">parte III</a>). <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ c1b8eab1
+Os historiadores revisionistas (Christopher Haigh, Eamon Duffy) defendem que a Reforma inglesa foi imposta de cima a uma população maioritariamente católica. Outros (A. G. Dickens) sublinharam o entusiasmo protestante popular.<sup class="fn"><a id="fnr-xi-5-4" href="#fn-xi-5-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ dbba3500
+Em profundidade
+@ 815ebaa2
+Porque é que a Reforma inglesa é singular
+@ 74174e36
+A rutura de Henrique VIII com Roma nasceu do seu desejo de anular o casamento com Catarina de Aragão. Uma série de leis cortou os recursos e os pagamentos a Roma, e o Ato de Supremacia (1534) declarou o rei Cabeça Suprema da Igreja de Inglaterra. Os mosteiros foram dissolvidos entre 1536 e 1540, e as suas terras vendidas. A posição doutrinal de Henrique manteve-se em grande parte católica; os Seis Artigos (1539) afirmaram a <button type="button" class="gl" data-term="transubstantiation">transubstanciação</button> e o celibato clerical.
+@ df6c35d1
+Sob Eduardo VI (1547–1553), o arcebispo Tomás Cranmer orientou a Igreja num sentido protestante com o Livro de Oração Comum (1549, mais reformado em 1552) e os Quarenta e Dois Artigos (1553). Maria I (1553–1558) restaurou a autoridade papal; cerca de 280 protestantes foram queimados, entre eles Cranmer.
+@ 81876d84
+O acordo de Isabel I (1559) restabeleceu a supremacia real (agora como "Governadora Suprema") e um Livro de Oração revisto. Os Trinta e Nove Artigos (1563, texto inglês de 1571) expuseram uma doutrina moderadamente reformada (ver o texto completo). A Igreja manteve bispos, catedrais, paramentos e um calendário litúrgico, o que a deixou exposta à pressão dos <button type="button" class="gl" data-term="puritans">puritanos</button>, que queriam mais reforma, e dos católicos, que depois da excomunhão papal de Isabel em 1570 foram tratados como potenciais traidores.
+@ a72a0a35
+As Leis da política eclesiástica de Richard Hooker (1594–1597) defenderam o acordo pela Escritura, pela tradição e pela razão. A ideia de que o anglicanismo é um "caminho do meio" (via media) entre Roma e Genebra é em grande parte uma interpretação posterior, sobretudo do século XIX; a Igreja isabelina via-se como parte do mundo protestante reformado.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 9b15120c
+A Comunhão anglicana, com cerca de 85 milhões de membros, nasceu deste acordo e ainda debate a sua identidade.
+@ efa0357b
+Ideias principais
+@ 328a6009
+A Reforma inglesa começou como um ato de Estado. Henrique VIII procurava a anulação do seu casamento com Catarina de Aragão, e Clemente VII, sob pressão do sobrinho de Catarina, Carlos V, não a quis conceder.
+@ 6ff47171 q
+O artigo VI afirma que &quot;a Sagrada Escritura contém todas as coisas necessárias à salvação&quot;.
+@ fba1347b
+Os historiadores revisionistas (Christopher Haigh, Eamon Duffy) defendem que a Reforma inglesa foi imposta de cima a uma população maioritariamente católica.
+@ 87463867
+A temporada 11 num relance

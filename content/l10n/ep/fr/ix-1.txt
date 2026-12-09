@@ -1,0 +1,51 @@
+# ix-1 · français · traduit de l’anglais avec l’aide de l’IA
+@ eed1e281
+Une rupture silencieuse ?
+@ c98db8df
+Une Église montrait qu’elle était en communion avec une autre en commémorant l’évêque de celle-ci dans les <button type="button" class="gl" data-term="diptychs">diptyques</button>, les listes de noms lues à l’<button type="button" class="gl" data-term="eucharist">eucharistie</button>. Les sources byzantines rapportent que le nom du pape cessa d’être commémoré à Constantinople vers 1009, sous le pape Serge IV. Une explication avancée est que sa lettre d’intronisation contenait le <button type="button" class="gl" data-term="filioque">Filioque</button>. Les témoignages sont tardifs et minces, et l’on ne sait s’il s’agit d’une rupture délibérée ou d’une négligence.<sup class="fn"><a id="fnr-ix-1-1" href="#fn-ix-1-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Preuves : Incertain">Incertain</button> Dans les années 1020, le <button type="button" class="gl" data-term="patriarch">patriarche</button> Eustathe et le pape Jean XIX discutèrent une formule reconnaissant l’autonomie de Constantinople dans sa sphère. Les négociations échouèrent face à la protestation réformatrice en Occident. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 68829c9d
+<b>Michel Ier Cérulaire</b> — Intronisation du patriarche Michel Cérulaire
+@ 072ee3da
+La papauté réformatrice
+@ 334650e0 q
+À partir de 1046, une série de papes soutenus par les Allemands entreprit un programme de réforme. Il visait la simonie (l’achat des charges ecclésiastiques) et le mariage des clercs. Son but était la « liberté de l’Église » face au contrôle laïque. Le mouvement porte le nom de son plus grand représentant, Grégoire VII (1073–1085). Léon IX (1049–1054) en fut la première grande figure. Il voyagea beaucoup et tint des synodes. Son plus proche conseiller était Humbert de Silva Candida, cardinal lorrain savant et combatif. Les réformateurs avaient une idée exaltée de l’autorité romaine, nourrie en partie de faux comme la <em>Donation de Constantin</em> et les décrétales pseudo-isidoriennes. Ils tendaient à voir les différences orientales, comme les prêtres mariés, comme des abus à corriger.<sup class="fn"><a id="fnr-ix-1-2" href="#fn-ix-1-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ be1736b3
+L’Italie du Sud
+@ c027ff96
+Byzance gouvernait encore les Pouilles et la Calabre, où des communautés de rite grec et de rite latin vivaient côte à côte. Des aventuriers normands se taillaient des seigneuries aux dépens de Byzance comme des princes lombards locaux. Léon IX s’allia contre eux avec le gouverneur byzantin Argyros. Le 18 juin 1053, à Civitate, les Normands anéantirent l’armée pontificale et capturèrent le pape. Léon fut retenu à Bénévent jusqu’en mars 1054 et mourut à Rome le 19 avril 1054. Entre-temps, la papauté réformatrice introduisait des pratiques latines, dont les <button type="button" class="gl" data-term="azymes">azymes</button> et le célibat, dans les communautés grecques de l’Italie du Sud. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ d19887ad
+<b>Humbert de Silva Candida</b> — Le cardinal Humbert en dispute avec le patriarche Cérulaire, 1054
+@ cb9a2834
+Michel Cérulaire et Léon d’Ohrid
+@ facf5874 q
+Michel Cérulaire, patriarche de 1043 à 1058, était un aristocrate énergique. Il aurait fermé les églises de rite latin de Constantinople, probablement en 1052–53, en réaction à la latinisation de l’Italie du Sud. En 1053, Léon, archevêque d’Ohrid, écrivit une lettre, probablement à l’instigation de Cérulaire, à Jean, évêque de Trani dans les Pouilles, adressée à « tous les évêques des Francs et au très révérend pape ». Elle attaquait l’usage latin du pain azyme et le jeûne du samedi comme des pratiques juives. Humbert la traduisit en latin et rédigea de vives réponses. Cérulaire et l’empereur Constantin IX, qui avait besoin du soutien pontifical contre les Normands, envoyèrent alors à Rome des lettres conciliantes. Léon IX répondit en envoyant une légation.<sup class="fn"><a id="fnr-ix-1-3" href="#fn-ix-1-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ d8b8afe8
+Normands, azymes et papes réformateurs
+@ 5849d066
+Dans les années 1040, des aventuriers normands conquirent une grande partie de l’Italie du Sud, où les Églises de langue grecque relevaient depuis longtemps de Constantinople. Le pape Léon IX, réformateur alsacien, mena une armée contre eux et fut vaincu et capturé à Civitate en juin 1053. Le pape et l’empereur byzantin avaient désormais des raisons de coopérer contre les Normands.
+@ 60da9dd5
+Les questions ecclésiastiques tiraient en sens inverse. Tandis que les Normands et les papes réformateurs imposaient les coutumes latines dans le Sud, le patriarche Michel Cérulaire ferma les églises latines de Constantinople. En 1053, l’archevêque Léon d’Ohrid écrivit une lettre attaquant les pratiques latines, surtout l’usage du pain sans levain (azymes) dans l’eucharistie, que les Grecs jugeaient juif, et le jeûne du samedi.
+@ 48f870af
+La papauté réformatrice, à partir de Léon IX, insista avec une énergie nouvelle sur l’autorité de Rome sur toute l’Église. Le cardinal Humbert de Silva Candida, conseiller de Léon, écrivit de vives réponses pour défendre les coutumes latines et la <button type="button" class="gl" data-term="primacy">primauté</button> romaine. Chaque camp tenait sa propre coutume liturgique pour la norme et celle de l’autre pour une erreur.
+@ 4d9f3eb3
+Léon IX envoya Humbert à Constantinople en 1054 pour négocier. L’échec de la mission produisit les fameuses excommunications, mais le conflit sur le pain, le Filioque et l’autorité couvait depuis des décennies.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ caad3603
+La réforme grégorienne et la politique normande montrent comment la réforme de l’Église peut aggraver les divisions.
+@ efa0357b
+À retenir
+@ 5ea9d6ce
+<b>Une rupture silencieuse.</b> Une Église montrait qu’elle était en communion avec une autre en commémorant l’évêque de celle-ci dans les diptyques, les listes de noms lues à l’eucharistie.
+@ fc321079
+<b>La papauté réformatrice.</b> À partir de 1046, une série de papes soutenus par les Allemands entreprit un programme de réforme.
+@ 8e336b3e
+<b>L’Italie du Sud.</b> Byzance gouvernait encore les Pouilles et la Calabre, où des communautés de rite grec et de rite latin vivaient côte à côte.
+@ 136add65
+La saison 9 en un coup d’œil

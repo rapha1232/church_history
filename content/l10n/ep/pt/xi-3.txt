@@ -1,0 +1,59 @@
+# xi-3 · português · traduzido do inglês com ajuda de IA
+@ 68d2c04f b=bpm:MAT.26.26
+<strong>Ulrico Zuínglio</strong> (1484–1531) começou a pregar o Evangelho de Mateus do princípio ao fim em Zurique em 1519. Depois das disputas públicas de 1523, o conselho da cidade aboliu a missa (1525), retirou as imagens e dissolveu os mosteiros. Zuínglio defendia que a Ceia do Senhor é um memorial em que Cristo está espiritualmente presente para a fé, e que o "é" de "isto é o meu corpo" quer dizer "significa". No colóquio de Marburgo (outubro de 1529), Lutero e Zuínglio concordaram em catorze de quinze artigos, mas não na Ceia. Zuínglio morreu na batalha de Kappel (1531). Henrique Bullinger continuou a sua obra.<sup class="fn"><a id="fnr-xi-3-1" href="#fn-xi-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ f822ee6e
+<strong>João Calvino</strong> (1509–1564), jurista humanista francês, publicou a <em>Instituição da religião cristã</em> em 1536 e ampliou-a até à edição latina definitiva de 1559.
+@ 9149523c q
+A nossa sabedoria, na medida em que deve ser tida por verdadeira e sólida sabedoria, consiste quase inteiramente em duas partes: o conhecimento de Deus e o de nós mesmos.
+@ 67683f9f
+Calvino foi ministro em Genebra em 1536–38 e de novo de 1541 até à morte. Ali instituiu um consistório de ministros e anciãos para vigiar os costumes, e uma academia (1559) que formou pastores para França e outros lugares. Genebra executou também o antitrinitário Miguel Servet (1553), com o apoio de Calvino à acusação.<sup class="fn"><a id="fnr-xi-3-2" href="#fn-xi-3-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> A teologia eucarística de Calvino ensinava que os crentes se alimentam verdadeiramente do corpo de Cristo pelo poder do Espírito. Procurava um caminho intermédio e levou a um acordo com Zurique (<em>Consensus Tigurinus</em>, 1549).<sup class="fn"><a id="fnr-xi-3-3" href="#fn-xi-3-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ f7e187c0
+Expansão e confissões
+@ 7f6d97bd
+A tradição reformada era internacional, e foi moldada por confissões mais do que por um único fundador. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 6d0894f2
+<strong>França:</strong> a Confissão galicana (1559). Os huguenotes enfrentaram as guerras de religião e o massacre de São Bartolomeu (1572). O Édito de Nantes (1598) concedeu-lhes tolerância até à sua revogação em 1685.
+@ 39d0a445
+<strong>Escócia:</strong> a reforma de John Knox produziu a Confissão escocesa (1560) e uma igreja presbiteriana.
+@ 8e7338b9
+<strong>Países Baixos:</strong> a Confissão belga (1561).
+@ 30436909
+<strong>O Palatinado:</strong> o Catecismo de Heidelberg (1563).
+@ 090f2cbf
+<strong>Suíça:</strong> a Segunda Confissão helvética (1566).
+@ 4a5fffbc
+A Hungria, a Polónia e a Transilvânia também tiveram igrejas reformadas importantes.
+@ a4e04ac8
+O <button type="button" class="gl" data-term="synod">sínodo</button> internacional de Dort (1618–19) rejeitou os remonstrantes (seguidores de Armínio) e definiu cinco pontos sobre a predestinação e a graça, mais tarde resumidos (em inglês, a partir do século XX) pelo acrónimo "TULIP". A <strong>Confissão de Westminster</strong> (1646) tornou-se a norma do presbiterianismo de língua inglesa.<sup class="fn"><a id="fnr-xi-3-4" href="#fn-xi-3-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dbba3500
+Em profundidade
+@ 783091f3
+<b>Ulrico Zuínglio</b> — Retrato de Ulrico Zuínglio, c. 1531
+@ b7322891
+A forma da tradição reformada
+@ 056ccf31
+Em Zurique, Ulrico Zuínglio começou a pregar o Evangelho de Mateus do princípio ao fim em 1519. As disputas públicas de 1523 levaram o conselho da cidade a adotar a reforma; as imagens foram retiradas e em 1525 a missa foi substituída por uma simples Ceia do Senhor. O colóquio de Marburgo (1529) entre Lutero e Zuínglio concordou em catorze de quinze artigos, mas não na presença de Cristo na Ceia. Zuínglio morreu na batalha de Kappel em 1531; sucedeu-lhe Henrique Bullinger.
+@ 987621f0
+João Calvino, humanista francês formado em direito, publicou a primeira edição da Instituição da religião cristã em 1536 e ampliou-a até à edição definitiva de 1559. Fixou-se em Genebra em 1536, foi expulso em 1538 e regressou em 1541 com as suas Ordenanças eclesiásticas, que instituíram quatro ministérios (pastores, doutores, anciãos e diáconos) e um consistório para vigiar os costumes. A execução do antitrinitário Miguel Servet em 1553, com o apoio de outras igrejas suíças, continua a ser o episódio mais criticado da sua carreira.
+@ e14f9614
+Calvino e Bullinger chegaram a uma declaração comum sobre a Ceia do Senhor, o Consensus Tigurinus (1549), que ajudou a unir o protestantismo suíço. O movimento reformado espalhou-se depois através de confissões escritas para cada igreja nacional: a Confissão francesa (1559), a Confissão escocesa (1560), a Confissão belga (1561), o Catecismo de Heidelberg (1563), a Segunda Confissão helvética (1566) e, mais tarde, os Cânones de Dort (1619) e a Confissão de Westminster (1647). Os textos completos de várias delas estão na biblioteca de textos desta edição.
+@ 322c53f1
+A teologia reformada é muitas vezes reduzida à predestinação. Na verdade, os seus traços distintivos incluem a soberania da graça de Deus, uma forte ênfase na aliança, o princípio regulador do culto (apenas o que a Escritura ordena), uma presença espiritual de Cristo na Ceia e a disciplina eclesiástica exercida por anciãos eleitos.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 8ee4328f
+As igrejas reformadas e presbiterianas, e a ideia de uma comunidade unida por uma aliança, influenciaram a democracia e a educação em todo o mundo.
+@ efa0357b
+Ideias principais
+@ 91a3fe4a
+<b>Expansão e confissões.</b> A tradição reformada era internacional, e foi moldada por confissões mais do que por um único fundador.
+@ 6899ca3c
+Ulrico Zuínglio (1484–1531) começou a pregar o Evangelho de Mateus do princípio ao fim em Zurique em 1519.
+@ 372281bf
+João Calvino (1509–1564), jurista humanista francês, publicou a Instituição da religião cristã em 1536 e ampliou-a até à edição latina definitiva de 1559.
+@ 87463867
+A temporada 11 num relance

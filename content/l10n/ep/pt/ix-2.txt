@@ -1,0 +1,63 @@
+# ix-2 · português · traduzido do inglês com ajuda de IA
+@ 235c7b52
+Os legados eram o cardeal Humberto, Frederico de Lorena (chanceler da Igreja romana, mais tarde papa Estêvão IX) e o arcebispo Pedro de Amalfi. Chegaram a Constantinopla em abril de 1054. As suas cartas, redigidas por Humberto, exigiam que o <button type="button" class="gl" data-term="patriarch">patriarca</button> se submetesse a Roma e negavam-lhe o título de "ecuménico". O imperador recebeu-os com honras. Cerulário recusou tratar com eles, pondo em causa as suas credenciais. Suspeitava de conluio entre eles e Argiro, seu inimigo. Humberto debateu publicamente com o monge Niceta Estetato, que retratou o seu tratado contra os latinos sob pressão imperial. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ faf16c69
+16 de julho de 1054
+@ 943bfd35
+No sábado, 16 de julho de 1054, quando a liturgia da tarde ia começar, os legados entraram em Santa Sofia e depuseram uma bula de excomunhão sobre o altar. Depois saíram, sacudindo o pó dos pés. A bula, escrita por Humberto, excomungava Miguel Cerulário, Leão de Ócrida, o funcionário patriarcal Constantino e os seus seguidores. Elogiava o imperador e os cidadãos de Constantinopla como ortodoxos. Entre as suas acusações, comparava os gregos a uma série de hereges antigos. Acusava-os também de terem <em>retirado</em> o <button type="button" class="gl" data-term="filioque">Filioque</button> do credo, invertendo a história real.<sup class="fn"><a id="fnr-ix-2-1" href="#fn-ix-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ ccce7310
+Leão IX tinha morrido três meses antes. Alguns canonistas defenderam que o mandato dos legados caducou com a sua morte, de modo que a excomunhão era de validade duvidosa. Em 1054 ainda não fora eleito sucessor (Vítor II assumiu o cargo em 1055). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 951e36bc
+<b>Santa Sofia</b> — Mesquita e antiga igreja em Istambul, Turquia
+@ edd333d7
+A resposta do patriarca
+@ a1d95932
+Depois de falhar uma tentativa de chamar os legados para uma reunião, rebentaram tumultos. O imperador deixou Cerulário agir. Um <button type="button" class="gl" data-term="synod">sínodo</button> em Constantinopla (com um documento datado de 20/24 de julho) anatematizou os autores da bula e quem os ajudara, e mandou queimar a bula. Não anatematizou o papa nem a Igreja latina.<sup class="fn"><a id="fnr-ix-2-2" href="#fn-ix-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 40f9e2a4
+O que foi excomungado, e o que não foi
+@ 5b39a6b3
+Ambas as sentenças visavam <strong>pessoas</strong>, não Igrejas.
+@ 386f32c3
+Nenhum dos lados declarou herética a outra Igreja no seu conjunto. Nenhum exigiu aos outros patriarcas que rompessem a comunhão.
+@ 5ab73bf2
+O patriarca Pedro III de Antioquia, consultado por Cerulário, aconselhou moderação. Escreveu que os latinos eram irmãos, que a maioria dos seus costumes era tolerável e que só o Filioque era grave.
+@ ccd19849
+Os contemporâneos no Ocidente prestaram pouca atenção ao episódio. Muitos cronistas bizantinos não o mencionam.
+@ ca4d75a2
+A declaração conjunta de 1965 (<a href="#ix-5">cap. 5</a>) reconheceu-o. Descreveu as sentenças como dirigidas contra pessoas e sem intenção de romper a comunhão eclesiástica entre as sés. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ efa0357b
+Ideias principais
+@ d5370772
+1054 foi uma troca de excomunhões pessoais entre um legado papal e um patriarca. O papa que enviou o legado já tinha morrido, e o patriarca não anatematizou a Igreja latina.
+@ d94d61e2
+Só mais tarde se tornou simbolicamente decisivo, quando foi lembrado como o início de um cisma que os acontecimentos posteriores tornaram real.
+@ dbba3500
+Em profundidade
+@ 5f323e6e
+16 de julho de 1054: o que aconteceu e o que significou
+@ 68308b05
+A delegação papal era chefiada pelo cardeal Humberto, com Frederico de Lorena (mais tarde papa Estêvão IX) e o arcebispo Pedro de Amalfi. O imperador Constantino IX recebeu-os calorosamente, mas o patriarca Miguel Cerulário recusou tratar com eles. O papa Leão IX morreu em abril de 1054, o que possivelmente pôs fim à autoridade dos legados, mas estes ficaram.
+@ 83961b11
+No sábado, 16 de julho de 1054, os legados depuseram sobre o altar de Santa Sofia, durante a liturgia, uma bula de excomunhão contra Cerulário e os seus partidários. O texto acusava-os de muitos erros, incluindo, ironicamente, terem retirado o Filioque do credo.
+@ 9ba75f60
+A 24 de julho um sínodo patriarcal condenou a bula e anatematizou os legados que a tinham escrito, não o papa nem a Igreja latina no seu conjunto. Nenhum dos lados excomungou a outra igreja. Os contemporâneos não viram 1054 como uma rutura definitiva; os contactos, as negociações e até a comunhão continuaram em muitos lugares.
+@ e9bf0a91 q
+A 7 de dezembro de 1965 o papa Paulo VI e o patriarca Atenágoras I declararam que "lamentam" e "entregam ao esquecimento" as excomunhões de 1054. O gesto removeu um símbolo, mas as questões de fundo sobre a autoridade e a doutrina permanecem.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ c638fef5
+Os anátemas de 1054 foram levantados em 1965 pelo papa Paulo VI e pelo patriarca Atenágoras, um gesto repetido em encontros posteriores.
+@ efa0357b
+Ideias principais
+@ 7a010f9c
+<b>16 de julho de 1054.</b> No sábado, 16 de julho de 1054, quando a liturgia da tarde ia começar, os legados entraram em Santa Sofia e depuseram uma bula de excomunhão sobre o altar.
+@ 986520e1
+<b>A resposta do patriarca.</b> Depois de falhar uma tentativa de chamar os legados para uma reunião, rebentaram tumultos.
+@ 8bfd3f47
+<b>O que foi excomungado, e o que não foi.</b> Ambas as sentenças visavam pessoas, não Igrejas.
+@ 136add65
+A temporada 9 num relance

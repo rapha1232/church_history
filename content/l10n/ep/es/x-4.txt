@@ -1,0 +1,53 @@
+# x-4 · español · traducido del inglés con ayuda de IA
+@ f15ed48b
+El llamamiento de Urbano II en Clermont (1095) puso en marcha la Primera Cruzada. Los cruzados tomaron Jerusalén en julio de 1099 con una matanza de sus habitantes musulmanes y judíos que describen las propias fuentes latinas.<sup class="fn"><a id="fnr-x-4-1" href="#fn-x-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Los estados cruzados duraron hasta la caída de Acre en 1291. La idea de cruzada se extendió contra los musulmanes de España (la <em>Reconquista</em>, completada con la caída de Granada en 1492), contra los paganos del Báltico, contra los herejes (la cruzada albigense, 1209–1229) y contra los enemigos políticos de los papas. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Los historiadores discrepan sobre los motivos de los cruzados. La devoción religiosa, la <button type="button" class="gl" data-term="indulgence">indulgencia</button> penitencial, la tierra y las estrategias familiares influyeron, con distinto peso según las personas.<sup class="fn"><a id="fnr-x-4-2" href="#fn-x-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> El saqueo de Constantinopla por la Cuarta Cruzada se trata en <a href="#ix-3">IX.3</a>.
+@ fe931385
+<strong>Órdenes militares.</strong> Los templarios (h. 1119), los hospitalarios y los caballeros teutónicos unían los votos monásticos con la guerra. Los templarios fueron arrestados en Francia en 1307 por acusaciones arrancadas bajo tortura, y Clemente V suprimió la orden en 1312, en el concilio de Vienne, bajo presión de Felipe IV. La mayoría de los historiadores considera infundadas las acusaciones de herejía.<sup class="fn"><a id="fnr-x-4-3" href="#fn-x-4-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 408ebab1
+Los judíos en la cristiandad medieval
+@ 7c70bc9c
+La Primera Cruzada comenzó con matanzas de comunidades judías en Renania (1096), que algunos obispos intentaron detener.<sup class="fn"><a id="fnr-x-4-4" href="#fn-x-4-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Siguieron otras medidas:
+@ 8c166308
+Letrán IV (1215), canon 68, obligó a judíos y musulmanes a llevar una vestimenta distintiva.
+@ 81bf8f07
+Se difundieron las calumnias de asesinato ritual y de profanación de la hostia, a menudo rechazadas por papas y obispos, pero también explotadas.
+@ a649f4c9
+Los judíos fueron expulsados de Inglaterra (1290), Francia (1306 y después) y España (1492).
+@ 48c68891
+La enseñanza de Agustín de que los judíos debían ser preservados como "testigos" sustentó una política papal de protección (<em>Sicut Iudaeis</em>, desde h. 1120) que coexistió con la degradación. Véase también la parte IV, <a href="#p4-h">estudio H</a>. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 8dcc4064
+<b>Asedio de Jerusalén (1099)</b> — En francés: Prise de Jérusalem, 15 juillet 1099. La toma de Jerusalén por los cruzados, 15 de julio de 1099
+@ 765ee895
+Cristianos y musulmanes
+@ 2500b272
+Las relaciones entre musulmanes y cristianos incluyeron guerra, comercio, traducción y debate. Pedro el Venerable, de Cluny, encargó el primer Corán latino (1143). Francisco de Asís se encontró con el sultán al-Kamil en Damieta (1219). Ramon Llull (m. h. 1316) promovió el estudio del árabe para la misión. En Oriente, los cristianos que vivían bajo dominio musulmán fueron mayoría en algunas regiones hasta aproximadamente los siglos IX a XIV. La cronología de su conversión al islam es discutida (<a href="#p4-g">parte IV, estudio G</a>). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ dbba3500
+En profundidad
+@ 6af35e23
+Las cruzadas y sus víctimas
+@ be827462
+El llamamiento de Urbano II en Clermont, en noviembre de 1095, respondía a una petición bizantina de ayuda contra los turcos selyúcidas, pero él lo presentó como una peregrinación armada para liberar Jerusalén, con remisión de la penitencia para los participantes. La Primera Cruzada tomó Jerusalén en julio de 1099 con una matanza de musulmanes y judíos. Se fundaron cuatro estados cruzados. Las órdenes militares unían votos monásticos y combate: los templarios (h. 1119) y los hospitalarios, en su origen un hospicio en Jerusalén.
+@ b923ae00
+Las cruzadas posteriores no repitieron el éxito. Edesa cayó en 1144, la Segunda Cruzada (1147–1149) fracasó, Saladino recuperó Jerusalén tras la batalla de Hattin (1187) y la Tercera Cruzada (1189–1192) solo recobró la costa. La Cuarta Cruzada se desvió hacia Constantinopla en 1204 (IX.3). Acre, la última gran ciudad cruzada, cayó en 1291.
+@ 979425b0
+La idea de cruzada se dirigió también contra otros objetivos: la Reconquista en España, los pueblos paganos del Báltico, los cátaros del sur de Francia (la cruzada albigense desde 1209) y los enemigos políticos del papado en Italia.
+@ 00cfce78
+Para los judíos europeos, las cruzadas trajeron matanzas, empezando en las ciudades renanas de Espira, Worms y Maguncia en 1096 a manos de bandas de cruzados, pese a los esfuerzos de algunos obispos por protegerlos. El siglo XIII añadió el libelo de sangre, las acusaciones de profanación de la hostia, la vestimenta distintiva exigida por Letrán IV (1215), las quemas del Talmud (París, 1242) y las expulsiones de Inglaterra (1290), Francia (1306) y España (1492).
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 2a66af9d
+Las cruzadas siguen siendo un punto doloroso en las relaciones entre cristianos y musulmanes y en la memoria cristiana de la violencia ejercida en nombre de la fe.
+@ efa0357b
+Lo esencial
+@ e7e2e3a9
+<b>Los judíos en la cristiandad medieval.</b> La Primera Cruzada comenzó con matanzas de comunidades judías en Renania (1096), que algunos obispos intentaron detener.
+@ 0fb8d5cc
+<b>Cristianos y musulmanes.</b> Las relaciones entre musulmanes y cristianos incluyeron guerra, comercio, traducción y debate.
+@ 7e4dfb6e
+El llamamiento de Urbano II en Clermont (1095) puso en marcha la Primera Cruzada.
+@ abb2dd29
+La temporada 10 de un vistazo

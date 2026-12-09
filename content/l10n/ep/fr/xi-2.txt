@@ -1,0 +1,49 @@
+# xi-2 · français · traduit de l’anglais avec l’aide de l’IA
+@ 5f6584a6
+Martin Luther (1483–1546), moine augustin et professeur de Bible à Wittenberg, en vint à comprendre la « justice de Dieu » (Romains 1:17) comme un don reçu par la foi, et non comme une norme à atteindre. Il décrivit plus tard cela comme une découverte soudaine. Les historiens débattent pour savoir si elle eut lieu v. 1513–15 ou v. 1518–19.<sup class="fn"><a id="fnr-xi-2-1" href="#fn-xi-2-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 24bf4df7
+Les quatre-vingt-quinze thèses (1517)
+@ cf4ae926
+Le 31 octobre 1517, Luther envoya sa <em>Dispute sur la puissance des indulgences</em> à l’archevêque Albert. Le célèbre affichage sur la porte de l’église du château n’est rapporté pour la première fois qu’après sa mort, par Melanchthon. Erwin Iserloh (1961) en a contesté l’historicité, qui reste débattue.<sup class="fn"><a id="fnr-xi-2-2" href="#fn-xi-2-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ c529c68d
+Dominus et magister noster Iesus Christus dicendo ‘Penitentiam agite &amp;c.’ omnem vitam fidelium penitentiam esse voluit.
+@ baacfc1b q
+« Notre Seigneur et Maître Jésus-Christ, en disant ‘Faites pénitence’, a voulu que toute la vie des fidèles soit pénitence. »
+@ dbe0a60b
+Hominem predicant, qui statim ut iactus nummus in cistam tinnierit evolare dicunt animam.
+@ ed795789 q
+« Ils prêchent une doctrine humaine, ceux qui disent que, dès que la pièce tinte dans le coffre, l’âme s’envole [du purgatoire]. »
+@ 0d092737
+<b>Les quatre-vingt-quinze thèses</b> — Amore et studio elucidande veritatis
+@ 08a44ca7
+La rupture (1518–1521)
+@ 2b71c9cb
+<strong>1519, Leipzig.</strong> Dans la dispute avec Johann Eck, Luther affirma que papes et conciles pouvaient errer, et défendit certains enseignements de Hus.
+@ 224563ec
+<strong>1520.</strong> Trois traités programmatiques : <em>À la noblesse chrétienne</em> (le sacerdoce de tous les croyants), <em>La captivité babylonienne de l’Église</em> (qui ramenait les sacrements au baptême, à la Cène et, à titre provisoire, à la pénitence) et <em>De la liberté du chrétien</em>. La bulle <em>Exsurge Domine</em> du pape Léon X (15 juin 1520) condamna 41 propositions ; Luther la brûla.
+@ 2e3f4c6f
+<strong>3 janvier 1521.</strong> Excommunication (<em>Decet Romanum Pontificem</em>).
+@ 80cda664 q
+<strong>Avril 1521, diète de Worms.</strong> Luther refusa de se rétracter à moins d’être convaincu « par l’Écriture ou par une raison évidente ». Les mots « Me voici, je ne puis faire autrement » figurent dans les premières versions imprimées, mais leur authenticité est incertaine. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> L’édit de Worms le mit au ban de l’Empire. Frédéric le Sage le fit cacher à la Wartbourg, où il traduisit le Nouveau Testament en allemand (septembre 1522 ; la Bible complète parut en 1534).
+@ 3e4ee6d7
+Bâtir une Église
+@ a5abda22
+Luther s’opposa à la fois aux réformateurs radicaux et à la guerre des Paysans (1524–25). Son violent écrit contre les insurgés nuisit à sa réputation parmi les pauvres.<sup class="fn"><a id="fnr-xi-2-3" href="#fn-xi-2-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> La réforme luthérienne fut mise en œuvre par les princes et les villes au moyen d’ordonnances ecclésiastiques, de visites et des catéchismes de Luther (1529). Philippe Melanchthon rédigea la <strong>Confession d’Augsbourg</strong>, présentée à Charles Quint le 25 juin 1530. Elle demeure la confession qui définit le luthéranisme. Les « protestants » tirèrent leur nom de la Protestation de Spire (1529). Après la guerre (la guerre de Smalkalde, 1546–47), la <strong>paix d’Augsbourg</strong> (1555) reconnut le luthéranisme dans l’Empire selon le principe plus tard résumé par <em>cuius regio, eius religio</em> : le souverain décide de la religion du territoire. Les chrétiens réformés et anabaptistes en furent exclus. Les controverses internes au luthéranisme furent réglées par la Formule de Concorde (1577), et le <em>Livre de Concorde</em> (1580) rassembla les confessions. Le luthéranisme devint la religion établie de la Scandinavie.<sup class="fn"><a id="fnr-xi-2-4" href="#fn-xi-2-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 690bc475
+Les derniers écrits de Luther contre les Juifs (1543), avec leur appel à brûler les synagogues, sont une grave tache sur son héritage. Les Églises luthériennes les ont formellement répudiés, par exemple l’Église évangélique luthérienne en Amérique en 1994. Ils sont examinés dans la partie IV, <a href="#p4-h">étude H</a>.<sup class="fn"><a id="fnr-xi-2-5" href="#fn-xi-2-5" aria-label="Note 5">5</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 54847118
+Les Églises luthériennes comptent environ 75 millions de fidèles ; catholiques et luthériens ont commémoré ensemble en 2017 les 500 ans de la Réforme.
+@ efa0357b
+À retenir
+@ 4132f9e8
+<b>Les quatre-vingt-quinze thèses (1517).</b> Le 31 octobre 1517, Luther envoya sa Dispute sur la puissance des indulgences à l’archevêque Albert.
+@ cbeb3ab3
+<b>Bâtir une Église.</b> Luther s’opposa à la fois aux réformateurs radicaux et à la guerre des Paysans (1524–25).
+@ 18c2542f
+Martin Luther (1483–1546), moine augustin et professeur de Bible à Wittenberg, en vint à comprendre la « justice de Dieu » (Romains 1:17) comme un don reçu par la foi, et non comme une norme à atteindre.
+@ 87463867
+La saison 11 en un coup d’œil
