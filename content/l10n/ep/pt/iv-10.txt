@@ -1,0 +1,45 @@
+# iv-10 · português · traduzido do inglês com ajuda de IA
+@ 08bcca1e
+À medida que o cristianismo se tornava a religião dos poderosos, cresceu nas suas margens um movimento de retiro ascético.
+@ 9d376878 q
+À medida que o cristianismo se tornava a religião dos poderosos, cresceu nas suas margens um movimento de retiro ascético. Tornou-se uma das suas instituições definidoras. O monaquismo tinha antecedentes: os "filhos e filhas da aliança" celibatários (<em>bnay qyāmā</em>) do cristianismo siríaco, as virgens e viúvas ascetas das cidades e os terapeutas judeus descritos por Fílon. Mas foi no século IV que ganhou formas reconhecíveis. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ b074f138
+<strong>Vida anacorética (solitária).</strong> A <em>Vida de Antão</em>, atribuída a Atanásio e escrita c. 357–362, apresentou Antão do Egito (c. 251–356) como o eremita modelo. As suas traduções latinas espalharam o ideal no Ocidente e ajudaram a desencadear a conversão de Agostinho (<em>Confissões</em> 8.6). Discute-se quanto a <em>Vida</em> reflete o programa do próprio Atanásio, por exemplo ao mostrar Antão como aliado leal do bispo.<sup class="fn"><a id="fnr-iv-10-1" href="#fn-iv-10-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ f59d9f5f
+<strong>Vida cenobítica (comunitária).</strong> Pacómio (c. 292–348) fundou mosteiros comunitários no Alto Egito a partir da década de 320, com uma regra escrita, trabalho em comum e obediência a um superior. À sua morte formavam uma federação de vários milhares de monges e monjas.<sup class="fn"><a id="fnr-iv-10-2" href="#fn-iv-10-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ b3e52e21
+<strong>Povoamentos semianacoréticos</strong> em Nítria, Kellia e Scete (Wadi al-Natrun), cujos ditos foram reunidos nos <em>Apophthegmata Patrum</em>.
+@ 67ba290f
+<strong>Basílio de Cesareia</strong> integrou as comunidades ascéticas na vida da Igreja local, incluindo o cuidado dos pobres e dos doentes, através do seu <em>Asketikon</em>. Continua a ser a base do monaquismo de rito bizantino.
+@ 85934562
+<strong>O ascetismo sírio</strong> desenvolveu formas espetaculares, como Simeão Estilita (m. 459) na sua coluna perto de Antioquia, e laços fortes com a poesia e a teologia siríacas (Efrém, m. 373).
+@ b40832c0
+<strong>No Ocidente</strong>, Martinho de Tours, João Cassiano (Marselha, c. 415), Lérins e mais tarde Bento de Núrsia (séc. VI) adaptaram os modelos orientais.
+@ 54c8a83f
+Os monges tornaram-se uma força na política eclesiástica. Os monges egípcios, com Shenute e outros, agiram contra os templos pagãos.
+@ 3383d8bc
+Os monges tornaram-se uma força na política eclesiástica. Os monges egípcios, com Shenute e outros, agiram contra os templos pagãos. O arquimandrita Eutiques em Constantinopla, o monge sírio Barsauma em Éfeso em 449 e a resistência monástica palestiniana depois de 451 mostram que as controvérsias do século V se travaram tanto nos mosteiros como nos concílios. Por isso o cânone 4 de Calcedónia colocou os monges sob a supervisão do bispo local.<sup class="fn"><a id="fnr-iv-10-3" href="#fn-iv-10-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ dbba3500
+Em profundidade
+@ 032e68b5
+Do deserto à Regra de Bento
+@ 03563b26
+O monaquismo assumiu duas formas iniciais no Egito. Antão (c. 251–356) foi para o deserto como solitário; a Vida de Antão de Atanásio (c. 360) tornou-o famoso em todo o império e inspirou muitos, incluindo, segundo as suas Confissões, Agostinho. Pacómio (c. 292–346) fundou mosteiros comunitários (cenobíticos) no Alto Egito a partir de cerca de 320, com uma regra escrita, trabalho em comum e obediência a um superior. Entre estes ficavam os povoamentos semieremíticos de Nítria e Scete, cujo ensino sobrevive nos Ditos dos Padres do Deserto (Apophthegmata Patrum).
+@ 2cd9e06b q
+Na Ásia Menor, Basílio de Cesareia deu ao monaquismo um lugar dentro da vida da Igreja: as suas regras sublinhavam a comunidade, o serviço aos pobres e a obediência à Escritura, e o mosteiro de Basílio incluía um hospital. Evágrio Pôntico sistematizou o ensino do deserto sobre a oração e sobre os oito &#x27;maus pensamentos&#x27;, antepassado dos sete pecados capitais. Na Síria surgiram formas mais extremas, como Simeão Estilita na sua coluna (desde c. 423).
+@ 63a50352
+João Cassiano levou o ensino egípcio a Marselha por volta de 415 e escreveu as Instituições e as Conferências. Martinho de Tours fundou mosteiros na Gália, e na Irlanda os mosteiros tornaram-se a estrutura principal da Igreja. A Regra de Bento de Núrsia (década de 530), baseada numa Regra do Mestre anónima anterior, combinava oração, trabalho e leitura numa comunidade equilibrada sob um abade. Graças ao patrocínio carolíngio tornou-se a regra comum do monaquismo ocidental.
+@ 1498f98e
+Os monges tiveram um grande papel nas controvérsias posteriores, como apoiantes de Cirilo em Éfeso, de Eutiques e dos seus adversários, e dos ícones no século VIII. Os bispos vinham cada vez mais dos mosteiros, sobretudo no Oriente, onde os bispos têm de ser celibatários.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 6b02eebd
+Os mosteiros e a regra de vida que produziram ainda moldam a espiritualidade, os retiros e o ofício diário em muitas Igrejas.
+@ efa0357b
+Ideias principais
+@ 770c9dc9
+A temporada 4 num relance

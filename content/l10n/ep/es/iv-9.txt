@@ -1,0 +1,45 @@
+# iv-9 · español · traducido del inglés con ayuda de IA
+@ ea1a1d04
+El emperador <button type="button" class="gl" data-term="homoian">homeo</button> Valente murió en la batalla de Adrianópolis contra los godos (9 de agosto de 378). Graciano nombró a Teodosio, un cristiano niceno de Hispania, para gobernar Oriente. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 3da43b60
+Cunctos populos (380)
+@ f093b6e2 q
+El 27 o 28 de febrero de 380, en Tesalónica, Teodosio, con sus coemperadores Graciano y Valentiniano II, promulgó la ley que más tarde encabezaría el libro religioso del Código Teodosiano. Ordenaba a todos los pueblos bajo el gobierno imperial seguir la religión que "el divino apóstol Pedro transmitió a los romanos". Identificaba esa fe nombrando como modelos a dos obispos vivos, Dámaso de Roma y Pedro de Alejandría, y declaraba que solo quienes la profesaran podían llamarse "cristianos católicos"; los demás eran herejes "dementes e insensatos", expuestos al castigo divino e imperial.<sup class="fn"><a id="fnr-iv-9-1" href="#fn-iv-9-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ da815b50
+Esta ley, y no nada de lo que hizo Constantino, es la mejor candidata al momento en que el cristianismo niceno se convirtió en la religión oficial del Estado romano. Leyes posteriores excluyeron a los no nicenos de los edificios eclesiásticos (381) y prohibieron el sacrificio pagano público y el culto de los templos (391–392).<sup class="fn"><a id="fnr-iv-9-2" href="#fn-iv-9-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> La aplicación fue desigual. Los cultos paganos, las comunidades judías y los grupos cristianos disidentes persistieron, pero el marco jurídico de un imperio cristiano estaba ya en pie.
+@ 37862903
+<b>Primer concilio de Constantinopla</b> — Homilías de Gregorio de Nacianzo (BnF MS grec 510), folio 355. Primer concilio ecuménico de Constantinopla (381)
+@ 1e924a36
+El concilio de Constantinopla (381)
+@ b6314ab0
+Teodosio convocó a unos 150 obispos orientales a su capital en mayo de 381. No asistió ningún obispo occidental, y Roma no estuvo representada. El concilio lo presidió primero Melecio de Antioquía, que murió durante las sesiones, y después Gregorio de Nacianzo. Gregorio dimitió en medio de disputas sobre la sucesión de Antioquía y sobre su propio nombramiento como obispo de Constantinopla. En su lugar fue elegido Nectario, un senador aún no bautizado. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 2698d1e9
+El concilio reafirmó Nicea y condenó a homeos, anomeos, <button type="button" class="gl" data-term="pneumatomachians">pneumatómacos</button> y apolinaristas. Se asocia a un credo ampliado, el credo "niceno-constantinopolitano", cuyo artículo sobre el Espíritu dice:
+@ 7051943f q
+Y creemos en el Espíritu Santo, Señor y dador de vida, que procede del Padre, que con el Padre y el Hijo juntamente es adorado y glorificado, que habló por los profetas.
+@ 16546fd6 q
+El texto está atestiguado por primera vez en las actas de Calcedonia (451), donde se leyó como el credo "de los 150 padres". Ningún documento de 381 lo conserva. J. N. D. Kelly examinó las teorías. Una es que el concilio respaldó un credo local ya existente, quizá de Jerusalén o de Constantinopla; otra, que el credo formaba parte del "tomo" perdido del concilio. Concluyó que el concilio probablemente lo adoptó, en relación con el bautismo y la instalación de Nectario. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 80b1f11b
+Lo cierto es que desde 451 este credo pasó a ser el credo común de las Iglesias griega y latina. Con el añadido occidental posterior del <button type="button" class="gl" data-term="filioque">Filioque</button>, es el credo que se recita hoy en la mayoría de las Iglesias. Las Iglesias ortodoxas orientales también lo usan. La Iglesia del Oriente tiene su propio credo histórico, pero también reconoce los concilios de 325 y 381.<sup class="fn"><a id="fnr-iv-9-3" href="#fn-iv-9-3" aria-label="Nota 3">3</a></sup>
+@ 12753a11
+El canon 3 del concilio tuvo consecuencias duraderas para la política eclesiástica:
+@ f4e79783 q
+El obispo de Constantinopla, sin embargo, tendrá la prerrogativa de honor después del obispo de Roma, porque Constantinopla es la nueva Roma.
+@ 02a608a0
+Roma no aceptó los cánones de 381 durante siglos. Objetaba el principio de que el rango de una sede dependiera de la condición política de su ciudad y no de su fundación apostólica. Véase <a href="#vii-3">vol. VII, cap. 3</a>.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 11996919
+El credo de 381 es el que se usa en la liturgia, y el Filioque que se le añadió más tarde todavía divide a Oriente y Occidente.
+@ efa0357b
+Lo esencial
+@ d88b14d8
+<b>Cunctos populos (380).</b> El 27 o 28 de febrero de 380, en Tesalónica, Teodosio, con sus coemperadores Graciano y Valentiniano II, promulgó la ley que más tarde encabezaría el libro religioso del Código Teodosiano.
+@ 0348ae4c
+<b>El concilio de Constantinopla (381).</b> Teodosio convocó a unos 150 obispos orientales a su capital en mayo de 381.
+@ b7bc00f6
+El emperador Valente murió en la batalla de Adrianópolis contra los godos (9 de agosto de 378).
+@ 770c9dc9
+La temporada 4 de un vistazo

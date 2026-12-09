@@ -1,0 +1,64 @@
+# iv-11 · português · traduzido do inglês com ajuda de IA
+@ 81cb551a
+Duas tradições
+@ c0da5a37
+Uma vez resolvida a plena divindade do Filho, a questão passou a ser como Deus e um ser humano completo se unem no único Cristo. Tinham-se formado duas grandes tradições. Os manuais modernos chamam-lhes "alexandrina" e "antioquena", rótulos que simplificam em excesso a diversidade real dentro de cada uma.<sup class="fn"><a id="fnr-iv-11-1" href="#fn-iv-11-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ e506e016
+<b>Nestório</b> — &quot;Portret van Nestorius&quot;
+@ 311e83fa
+A disputa sobre a Theotokos
+@ d4c5e1d1
+Nestório, monge e pregador de Antioquia, tornou-se bispo de Constantinopla em abril de 428. Sócrates, historiador leigo da capital que não lhe era hostil, conta como começou a controvérsia:
+@ 05ad644d q
+Este Anastácio, pregando um dia na igreja, disse: ‘Que ninguém chame a Maria Theotocos, pois Maria não era senão uma mulher, e é impossível que Deus nasça de uma mulher.’ Estas palavras causaram grande alvoroço…
+@ f8094758
+Nestório apoiou o seu capelão. Propôs <em>Christotokos</em> ("mãe de Cristo") como mais exato, ou aceitava <button type="button" class="gl" data-term="theotokos">Theotokos</button> só se acompanhado de <em>anthropotokos</em> ("mãe de um ser humano"). Para os seus adversários, isto implicava que aquele que nasceu de Maria não era o próprio Deus Verbo, mas um homem unido a ele: na prática, dois filhos. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ b8964bb0
+A campanha de Cirilo
+@ c4fb366a
+Cirilo de Alexandria (bispo 412–444) respondeu com cartas aos monges egípcios, a Nestório e à corte imperial, e obteve o apoio de Celestino de Roma. Um <button type="button" class="gl" data-term="synod">sínodo</button> romano condenou Nestório em agosto de 430. A <em>Terceira carta</em> de Cirilo a Nestório (novembro de 430) juntava doze anátemas para Nestório assinar:
+@ 2821734d q b=bpm:JOH.1.14
+Se alguém não confessa que o Emanuel é verdadeiro Deus, e que por isso a santa Virgem é Mãe de Deus (Theotokos), visto que deu à luz segundo a carne o Verbo de Deus feito carne [como está escrito: “O Verbo se fez carne”], seja <button type="button" class="gl" data-term="anathema">anátema</button>.
+@ be09c2e7 q
+Os anátemas, com a sua linguagem de "união natural" ou "união hipostática" e a afirmação de que "o Verbo de Deus sofreu na carne", alarmaram os teólogos antioquenos, entre eles João de Antioquia e Teodoreto. Pareciam-lhes apolinaristas.<sup class="fn"><a id="fnr-iv-11-2" href="#fn-iv-11-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ ec825fc5
+<b>Concílio de Éfeso</b> — Pormenor do mosaico da basílica de Fourvière em Lyon (parte direita)
+@ d144f7eb
+Éfeso, 431
+@ 1483fa6d
+Teodósio II convocou um concílio para Éfeso no Pentecostes de 431. O que se seguiu foi menos um concílio único do que assembleias rivais:
+@ 90d4f447 q
+<strong>22 de junho.</strong> Cirilo abriu o concílio antes da chegada de João de Antioquia e dos bispos sírios, apesar dos protestos do comissário imperial Candidiano e de uns 68 bispos. Nestório recusou-se a comparecer. Num só dia a assembleia examinou a sua doutrina e depô-lo.
+<blockquote class="src" data-q="Q15"><p>…chegámos, com muitas lágrimas, a esta dolorosa sentença contra ele: que nosso Senhor Jesus Cristo, a quem ele blasfemou, decreta pelo santo sínodo que Nestório seja excluído da dignidade episcopal e de toda a comunhão sacerdotal.</p><cite>Concílio de Éfeso, Decreto contra Nestório (22 de junho de 431). Traduzido por nós da versão inglesa de Percival, NPNF II/14, conferida. <a class="qreg T" href="#reg-Q15" title="Conferida com o texto da edição">Q15 · conferida</a></cite></blockquote>
+@ 6a1bcad8
+<strong>26 de junho.</strong> Chegou João de Antioquia e reuniu um contrassínodo de uns 43 bispos que depôs Cirilo e Mémnon de Éfeso.
+@ 2a73b4a2
+<strong>Julho.</strong> Chegaram os legados romanos e aprovaram o concílio de Cirilo.
+@ 8df90171 q
+<strong>Depois.</strong> O imperador começou por confirmar ambas as séries de deposições e prendeu Cirilo, Mémnon e Nestório. Por fim aceitou o concílio de Cirilo. Fontes contemporâneas sugerem que os agentes de Cirilo agiram na corte e distribuíram generosas "bênçãos" (presentes). Nestório foi mandado de volta para o seu mosteiro perto de Antioquia e mais tarde exilado no Egito, onde morreu depois de 450.<sup class="fn"><a id="fnr-iv-11-3" href="#fn-iv-11-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ d7920aae q
+O cânone 7 do concílio (aprovado numa sessão posterior) proibiu compor "uma fé diferente" da de Niceia. Seria citado contra todas as tentativas posteriores de uma nova definição, incluindo a de Calcedónia (<a href="#vi-3">vol. VI, Éfeso</a>).
+@ 0294f9f8
+A Fórmula de união (433)
+@ 62d428c3
+Sob pressão imperial, Cirilo e João reconciliaram-se em 433. João aceitou a deposição de Nestório. Cirilo aceitou uma confissão de fé redigida pelos antioquenos, provavelmente por Teodoreto, que falava de duas naturezas:
+@ 384e58f7 q
+…consubstancial ao Pai segundo a divindade, e consubstancial a nós segundo a humanidade; pois deu-se uma união de duas naturezas. Por isso confessamos um só Cristo, um só Filho, um só Senhor. Segundo este entendimento da união sem mistura, confessamos que a santa Virgem é Mãe de Deus…
+@ a745c848 q
+Muitos dos próprios apoiantes de Cirilo acharam que ele tinha cedido demasiado. A leitura que os seus seguidores fizeram da sua obra, e sobretudo a sua fórmula "uma só natureza encarnada do Deus Verbo" (<em>mia physis tou theou logou sesarkōmenē</em>), que ele julgava ser de Atanásio mas que na verdade provinha de Apolinário, tornar-se-ia o ponto de união depois de Calcedónia (<a href="#v-2">vol. V, cap. 2</a>).<sup class="fn"><a id="fnr-iv-11-4" href="#fn-iv-11-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 12e06b28
+Católicos e ortodoxos ainda chamam a Maria “Theotokos”; o debate marcou a separação da Igreja do Oriente.
+@ efa0357b
+Ideias principais
+@ c1099b8b
+<b>Duas tradições.</b> Uma vez resolvida a plena divindade do Filho, a questão passou a ser como Deus e um ser humano completo se unem no único Cristo.
+@ fe725b90
+<b>A disputa sobre a Theotokos.</b> Nestório, monge e pregador de Antioquia, tornou-se bispo de Constantinopla em abril de 428.
+@ 61df8924
+<b>A campanha de Cirilo.</b> Cirilo de Alexandria (bispo 412–444) respondeu com cartas aos monges egípcios, a Nestório e à corte imperial, e obteve o apoio de Celestino de Roma.
+@ 770c9dc9
+A temporada 4 num relance
