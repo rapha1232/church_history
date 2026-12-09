@@ -1,4 +1,6 @@
 # ref-buildings · português · traduzido do inglês com ajuda de IA
+@ title 10c78c37
+Os edifícios da Igreja e a liturgia
 @ 3a522eae
 Referência · Culto
 @ 8aeb1798
@@ -34,6 +36,168 @@ A Reforma mudou estes espaços. As igrejas luteranas mantiveram, na maioria, os 
 A eucaristia comparada
 @ c2c8957d
 Todas as liturgias antigas têm as mesmas duas partes, já visíveis na descrição que Justino Mártir faz do culto dominical em Roma por volta de 155 (<em>Primeira Apologia</em> 67): as leituras e a pregação; depois, a oração de ação de graças sobre o pão e o vinho, e a comunhão. A tabela segue a forma dominical habitual de cada rito hoje. As linhas alinham-se por função, por isso uma célula fica vazia quando um rito não tem equivalente nesse ponto.
+@ be7a3910
+A ordem da Eucaristia em quatro tradições
+@ 88be9d62
+Parte
+@ e51bfe86
+Missa romana<small>Missal de Paulo VI, 1970</small>
+@ 13065053
+Divina Liturgia bizantina<small>de São João Crisóstomo</small>
+@ 31c47e73
+Qurbono maronita<small>Missal maronita</small>
+@ dacc305a
+Santa Comunhão anglicana<small>Common Worship, 2000</small>
+@ fccc6193
+Antes do ofício
+@ b099795e
+Orações ao paramentar-se na sacristia
+@ 2582f725
+<b>Proscomídia</b>: o sacerdote corta o Cordeiro da prósfora levedada e dispõe partículas pela Mãe de Deus e pelos santos
+@ 586569e6
+Preparação das oferendas
+@ da39a3ee
+
+@ f0acc036
+Reunião
+@ 7b7faca1
+Cântico de entrada, sinal da cruz, saudação
+@ 76a8dc35 q
+«Bendito é o Reino»; a Grande Ladainha; três antífonas
+@ 4f507d7e
+Hino de entrada e oração inicial
+@ 449b762a
+Saudação; coleta pela pureza
+@ 2ce8ef21
+Penitência
+@ 8acf5d63
+Ato penitencial; Kyrie eleison
+@ 5b3d3cd8
+(dentro das ladainhas)
+@ f9ffe71e
+<b>Hoosoyo</b>, a oração do perdão com incenso: Proemion, Sedro, Qolo e Etro
+@ 854682c3
+Confissão e absolvição; Kyrie
+@ b086be7d
+Hino
+@ 53a11811
+Glória (aos domingos fora do Advento e da Quaresma)
+@ 8dff9c81 q
+Pequena Entrada com o Evangeliário; <b>Triságio</b>: «Santo Deus, Santo Forte, Santo Imortal, tende piedade de nós»
+@ dbebf3c9
+<b>Triságio</b>, cantado em siríaco (<i>Qadishat Aloho</i>)
+@ 90e9167d
+Glória
+@ db2dd8d9
+Leituras
+@ e8c283ef
+Antigo Testamento, salmo responsorial, Novo Testamento, aclamação do Evangelho, Evangelho
+@ 9309ce8f
+Proquímeno, Epístola, Aleluia, Evangelho
+@ e8baf074
+<i>Mazmooro</i> (salmo), Epístola, Aleluia, Evangelho
+@ 0fd9132f
+Antigo Testamento, salmo, Novo Testamento, Evangelho
+@ 2f6b69b7
+Pregação
+@ 707b225c
+Homilia
+@ 707b225c
+Homilia
+@ 707b225c
+Homilia
+@ 476b785c
+Sermão
+@ 0ea3594a
+Credo
+@ 97d60cb3
+Credo niceno
+@ 702f2b8b
+(depois da paz, mais abaixo)
+@ 54409faa
+(depois da transladação dos dons, mais abaixo)
+@ 97d60cb3
+Credo niceno
+@ 225fd3d7
+Intercessões
+@ b7d66432
+Oração universal
+@ 6fb0251d
+Ladainhas de súplica fervorosa e pelos catecúmenos
+@ faf7d87d
+(dentro do Hoosoyo e da anáfora)
+@ e5588ea6
+Orações de intercessão
+@ 39470e6a
+Paz
+@ 844e3d4c
+(antes da comunhão, mais abaixo)
+@ da39a3ee
+
+@ da39a3ee
+
+@ bcbbc342
+A paz
+@ 3b2c3fdb
+Dons
+@ 806b6aaf
+Preparação dos dons
+@ 88912fcc
+<b>Grande Entrada</b> com o Hino querúbico; a paz; o Credo
+@ ec4b45da
+Transladação dos dons; o Credo; a paz no início da anáfora
+@ fbf6febd
+Preparação da mesa
+@ 9c8b460c
+Oração eucarística
+@ 84118b87
+Uma das orações eucarísticas (a I é o antigo Cânone romano); o Espírito é invocado <b>antes</b> das palavras de Cristo
+@ 9113e513
+Anáfora de São João Crisóstomo (de São Basílio dez dias por ano); o Espírito é invocado <b>depois</b> das palavras de Cristo (epiclese)
+@ 463fdf3c
+Uma de várias anáforas siríacas, como a dos Doze Apóstolos ou a antiga Terceira Anáfora de São Pedro (<i>Sharar</i>); as palavras da instituição são muitas vezes cantadas em siríaco
+@ 11ca91ae
+Uma das oito orações eucarísticas (A–H)
+@ 54017b59
+Comunhão
+@ bd16617d
+Pai-Nosso; rito da paz; Cordeiro de Deus; comunhão, normalmente sob a espécie do pão
+@ 91e39135 q
+Pai-Nosso; «As coisas santas para os santos»; comunhão com colher, o pão no vinho
+@ 2535a2b9
+Pai-Nosso; fração; comunhão, normalmente por intinção
+@ c02b15c9
+Pai-Nosso; fração do pão; comunhão sob as duas espécies
+@ ceafde86
+Envio
+@ 5f507dee
+Bênção e despedida
+@ 5ae0c838
+Despedida; o pão bento (antídoron) é dado a todos
+@ aac661df
+Bênção final e despedida
+@ 5f507dee
+Bênção e despedida
+@ c61eb5df
+Pão
+@ e6eb96f0
+Ázimo
+@ b10b4f77
+Levedado
+@ 0606cd08
+Ázimo, desde a Idade Média
+@ a601c3f6
+Qualquer dos dois; as hóstias são comuns
+@ 89b86ab0
+Língua
+@ 170acfbd
+Latim ou a língua local
+@ 114f516e
+Grego, eslavo eclesiástico, árabe ou a língua local
+@ f7004a67
+Árabe com siríaco; a língua local no estrangeiro
+@ bd6321c6
+Inglês ou a língua local
 @ 32f257ef
 A coluna maronita segue o missal maronita usado no Líbano e na diáspora; foi revisto depois do Vaticano II para restaurar elementos siríacos que tinham sido latinizados, e a prática paroquial varia. As disputas sobre o pão levedado e ázimo, o Filioque e o lugar da epiclese são tratadas em <a href="#viii-4">Costumes, disciplina e liturgia</a> e <a href="#ix-6">A doutrina católica e a ortodoxa comparadas</a>.
 @ 9b97bbd0

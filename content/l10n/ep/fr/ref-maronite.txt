@@ -1,4 +1,6 @@
 # ref-maronite · français · traduit de l’anglais avec l’aide de l’IA
+@ title 00d69ad7
+La liturgie maronite
 @ 3a522eae
 Référence · Culte
 @ 57c841bd
@@ -85,6 +87,42 @@ Lisez les poèmes de saint Éphrem et d’Aphraate dans la <a href="#ref-texts">
 L’année liturgique
 @ aedee205
 L’année maronite commence début novembre avec le dimanche de la Consécration de l’Église et parcourt huit temps. Les dates ci-dessous sont celles de cette année.
+@ 62255f56
+Temps
+@ 791236e2
+Ce qu’il célèbre
+@ c63ade2d
+L’Église
+@ bc937cb4
+La Consécration et le Renouvellement de l’Église : l’année s’ouvre sur l’Église, épouse du Christ.
+@ 0bfd20f7
+La glorieuse Nativité
+@ f3a61221
+Six dimanches des Annonces (à Zacharie, à Marie, la Visitation, la Naissance de Jean, la Révélation à Joseph, la Généalogie), puis Noël et ses dimanches.
+@ c72126c9
+La glorieuse Épiphanie
+@ fc483760
+Le baptême du Christ le 6 janvier et ses dimanches, puis trois dimanches de mémoire : des Prêtres, des Justes et des Droits, et des Fidèles défunts.
+@ 01ea4947
+Le Grand Carême
+@ 80890f0a
+Depuis le dimanche de Cana, avec les cendres le lundi suivant : les guérisons du lépreux, de la femme hémorroïsse, du paralytique et de l’aveugle, et le fils prodigue.
+@ 93ad5cd9
+La Passion
+@ b183e356
+Du dimanche des Hosanna au Samedi saint ; le Vendredi saint, l’adoration de la Croix et l’ensevelissement du Christ.
+@ b2c05daf
+La glorieuse Résurrection
+@ 285e27d2
+Cinquante jours depuis Pâques, avec le dimanche nouveau, l’Ascension et Notre-Dame du Liban en mai.
+@ 0987b9c7
+La glorieuse Pentecôte
+@ 4153aeba
+De la Pentecôte et du dimanche de la Trinité à travers l’été, avec Pierre et Paul, saint Charbel et l’Assomption.
+@ 4bb25dac
+La Sainte Croix
+@ e195c36f
+Du 14 septembre, dans l’attente du second avènement du Christ, jusqu’au dimanche du Christ Roi.
 @ 3b91a3e3
 Fêtes de l’Église maronite
 @ bc5d79e1

@@ -1,0 +1,195 @@
+# ref-controversies · français · traduit de l’anglais avec l’aide de l’IA
+@ title 7caf17cf
+Index des controverses
+@ db1c7845
+Référence
+@ 775a5a1e
+Controverse
+@ 842b7b5d
+Dates
+@ 002ff598
+Question
+@ f97a4f54
+Conciles
+@ d3f06106
+Issue
+@ 1a7356ca
+<a href="#iv-4">Donatiste</a>
+@ 9b79e7a5
+311–411+
+@ 125ffee9
+Validité des sacrements donnés par des clercs indignes ; la sainteté de l’Église
+@ ec25669b
+Rome 313 ; Arles 314 ; Carthage 411
+@ 9f470811
+Donatistes proscrits ; théologie augustinienne de l’Église et des sacrements
+@ 62fd878b
+<a href="#iv-5">Arienne</a>
+@ b7d90e62
+v. 318–381
+@ 75cde20c
+Le Fils est-il éternel et de même substance que le Père ?
+@ e2c1a2a0
+Nicée 325 ; Constantinople 381
+@ 25e1b750
+Orthodoxie nicéenne ; le christianisme homéen subsista chez les peuples germaniques jusque vers 589
+@ c47ba59a
+<a href="#iv-1">Mélitienne</a>
+@ 747c2eb9
+306–IVe s.
+@ 0ed9b895
+Réadmission des lapsi ; juridiction épiscopale en Égypte
+@ fb8f252a
+Nicée 325
+@ bc305ee1
+Règlement de compromis
+@ a4f53d30
+<a href="#iv-8">Pneumatomaque</a>
+@ 1adcd84f
+v. 360–381
+@ c2bd4ea7
+Divinité du Saint-Esprit
+@ abf532d9
+Constantinople 381
+@ 7eadaa1e
+Symbole de 381
+@ 4336ef7d
+<a href="#iv-8">Apollinariste</a>
+@ 1adcd84f
+v. 360–381
+@ c68838ab
+Le Christ avait-il un esprit humain ?
+@ 4b921097
+Rome 377 ; Constantinople 381
+@ d43758ad
+Condamnée
+@ b93412e3
+<a href="#iv-11">Nestorienne</a>
+@ 672a3c32
+428–433
+@ bac09c33
+Unité du Christ ; Theotokos
+@ 0906e242
+Éphèse 431
+@ 179b8ca8
+Nestorius déposé ; Formule d’union ; éloignement de l’Église de l’Orient
+@ f30af103
+<a href="#iv-12">Eutychienne</a>
+@ 5e822e71
+448–451
+@ c8adca73
+Deux natures après l’union ?
+@ be7d9857
+Constantinople 448 ; Éphèse 449 ; Chalcédoine 451
+@ f8ee74a1
+Définition de Chalcédoine
+@ 587c6535
+<a href="#v-2">Chalcédoniens / miaphysites</a>
+@ c6ec7943
+451–VIe s.
+@ 5626d40a
+« En deux natures » ou « une seule nature incarnée » ?
+@ 7cf86934
+Chalcédoine ; Hénotique 482 ; Constantinople 553
+@ 50534128
+Séparation des orthodoxes orientaux ; dialogues modernes
+@ 0a0ffe3c
+<a href="#v-2">Schisme acacien</a>
+@ ad4c0102
+484–519
+@ 2d53cb4b
+Compromis impérial et autorité pontificale
+@ 1b93795b
+—
+@ 925cf6e6
+Formule d’Hormisdas
+@ 033aa2a1
+<a href="#vi-5">Trois Chapitres</a>
+@ ad010bf9
+543–v. 700
+@ 94c0ab81
+Condamner des maîtres morts reçus à Chalcédoine
+@ 75322637
+Constantinople 553
+@ eba5b678
+Schisme occidental d’Aquilée
+@ 71bf1902
+<a href="#vi-5">Origéniste</a>
+@ 31e2cc6b
+IVe–VIe s.
+@ d74192e5
+Préexistence des âmes ; restauration universelle
+@ 6c56850d
+Constantinople 543, 553
+@ d43758ad
+Condamnée
+@ 5970edf7
+<a href="#vi-6">Monothélite</a>
+@ 0bec1f5e
+633–681
+@ 0c69a829
+Une ou deux volontés et opérations dans le Christ ?
+@ acf7d760
+Latran 649 ; Constantinople 680–81
+@ febb7552
+Dyothélisme ; Honorius condamné
+@ 3955add0
+<a href="#viii-3">Iconoclaste</a>
+@ 52eee124
+v. 726/730–843
+@ b981c4c0
+Légitimité des images et de leur vénération
+@ d34fa20b
+Hiéreia 754 ; Nicée 787 ; Francfort 794
+@ 3567c5d3
+Triomphe de l’Orthodoxie 843
+@ 915e7739
+<a href="#viii-5">Filioque</a>
+@ 784bcdbd
+589–aujourd’hui
+@ 64dba95e
+Procession de l’Esprit ; modification du Symbole
+@ 5a733605
+Tolède 589 ; Aix-la-Chapelle 809 ; Lyon 1274 ; Florence 1439
+@ 40fc3802
+Non résolue ; en dialogue
+@ 6cc7e66a
+<a href="#viii-6">Photienne</a>
+@ 10bcda9e
+858–886
+@ d267a2a7
+Légitimité patriarcale ; Bulgarie ; autorité pontificale
+@ 8556a4af
+861 ; 863 ; 867 ; 869–70 ; 879–80
+@ da10897e
+Photius rétabli et réconcilié
+@ 33d308d9
+<a href="#viii-4">Azymes</a>
+@ 9017c5db
+1053–1439
+@ 4efd7c80
+Pain eucharistique levé ou sans levain
+@ e2a3a5ce
+Florence 1439
+@ c753684c
+Les deux déclarés valides
+@ d2059531
+<a href="#ix-4">Hésychaste</a>
+@ 498da82f
+1337–1351
+@ 27c1e71f
+Essence et énergies ; connaissance de Dieu
+@ 171368f9
+Constantinople 1341–51
+@ ddbf2ce0
+Palamisme affirmé dans l’orthodoxie
+@ f6d62522
+<a href="#vii-6">Primauté</a>
+@ 3ff12139
+IIe s.–aujourd’hui
+@ 60326533
+Autorité de l’évêque de Rome
+@ fcad00c0
+Sardique ; Chalcédoine, canon 28 ; Vatican I
+@ 40fc3802
+Non résolue ; en dialogue

@@ -27,8 +27,12 @@ function draw(){
     /* this year's season dates in the table */
     var first = {}; days.forEach(function(x, n){ if(!n || x.season !== days[n - 1].season){ (first[x.season] = first[x.season] || []).push(x.d); } });
     var rows = document.querySelectorAll("#mrYear tbody tr"), names = ["Season of the Church", "Season of the Glorious Birth of Our Lord", "Season of the Glorious Epiphany", "Season of Great Lent", "Week of the Passion", "Season of the Glorious Resurrection", "Season of Glorious Pentecost", "Season of the Holy Cross"];
-    var th = $("#mrYear thead tr"); if(th && th.children.length === 2) th.insertAdjacentHTML("beforeend", '<th scope="col">'+now.getFullYear()+'</th>');
-    rows.forEach(function(r, n){ var ds = first[names[n]] || [], c = r.querySelector(".mr-when") || r.appendChild(document.createElement("td")); c.className = "mr-when"; c.textContent = ds.map(function(d){ return "from " + d.getDate() + "\u00a0" + MON[d.getMonth()]; }).join(", "); });
+    /* the column the script adds is marked l10n-skip, so the table's own cells still match their translation (js/l10n.js);
+       its dates are written in the reader's language */
+    var th = $("#mrYear thead tr"); if(th && th.children.length === 2) th.insertAdjacentHTML("beforeend", '<th scope="col" class="l10n-skip">'+now.getFullYear()+'</th>');
+    var lg = window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en", loc = {es: "es", pt: "pt-PT", fr: "fr", ar: "ar-LB-u-nu-latn"}[lg];
+    var from = function(d){ var x = loc ? d.toLocaleDateString(loc, {day: "numeric", month: "long"}) : d.getDate() + "\u00a0" + MON[d.getMonth()]; return loc && HCCSettings.t ? HCCSettings.t("from {d}").replace("{d}", x) : "from " + x; };
+    rows.forEach(function(r, n){ var ds = first[names[n]] || [], c = r.querySelector(".mr-when") || r.appendChild(document.createElement("td")); c.className = "mr-when l10n-skip"; c.textContent = ds.map(from).join(", "); });
   });
 }
 function route(){ if(location.hash.indexOf("#ref-maronite") === 0 || location.hash.indexOf("#mr-") === 0) setTimeout(draw, 60); }

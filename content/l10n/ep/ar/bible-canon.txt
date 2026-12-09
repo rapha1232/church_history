@@ -1,4 +1,6 @@
 # bible-canon · العربية · مترجم من الإنجليزية بمساعدة الذكاء الاصطناعي
+@ title aa668d91
+كيف تكوّن القانون
 @ 0094c4ba
 المكتبة · الكتاب المقدس
 @ fad80993
@@ -49,3 +51,751 @@
 الأسفار موضع الخلاف، قائمةً قائمة
 @ e5543b4b
 Y = في القانون · R = يُقرأ لكنه غير قانوني · D = موضع خلاف أو موضوع جانبًا · N = مستبعد · «·» = غير مذكور. انقر على صف لترى المصدر.
+@ a1fffaaa
+القائمة
+@ cb992065
+العبرانيين
+@ ef547bad
+يعقوب
+@ 3ac3d78a
+2 بطرس
+@ ccd7e5aa
+2 يوحنا
+@ 01696e72
+3 يوحنا
+@ ae6248d3
+يهوذا
+@ a7acb6fa
+الرؤيا
+@ 939cefdc
+الراعي لهرماس
+@ d9e86462
+رسالة برنابا
+@ ba3ba8f4
+الديداخي
+@ f75c0254
+طوبيا
+@ f08c55b8
+يهوديت
+@ 1beacde9
+الحكمة
+@ 46c7ff17
+يشوع بن سيراخ
+@ 97b1be08
+باروخ
+@ 97b1306b
+المكابيين
+@ be69cca2
+ميليتون أسقف ساردس <small>نحو 150</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 85375f8a
+القطعة الموراتورية <small>نحو 180</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 3e82f816
+أوريجانوس <small>نحو 240</small>
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ de537666
+أوسابيوس، التاريخ الكنسي 3.25 <small>نحو 325</small>
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 718465a6
+كيرلس الأورشليمي <small>نحو 350</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ b51a6073
+N
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 33e9b8a4
+مجمع اللاذقية (القانون 60) <small>نحو 363</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ b51a6073
+N
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 5d13d694
+أثناسيوس، الرسالة الفصحية 39 <small>نحو 367</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ abb8a098
+مجمع روما (داماسوس) <small>نحو 382</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 922975f3
+إيرونيموس، مقدمة سفر الملوك <small>نحو 391</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ fbe5468d
+مجمعا هيبو (393) وقرطاجة (397، 419) <small>نحو 397</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 6ec7cae1
+إينوسنت الأول إلى إكسوبيريوس <small>405</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 0409127f
+مجمع ترولو (الخامس-السادس) <small>692</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ cf2e5ddf
+يوحنا الدمشقي <small>730</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ a0d526cc
+مجمع فلورنسا <small>1442</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 70744a64
+كتاب لوثر المقدس <small>1534</small>
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 146eb7f7
+المجمع التريدنتيني <small>1546</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ b9a1bc93
+المواد التسع والثلاثون (المادة السادسة) <small>1571</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 894d36ef
+اعتراف وستمنستر <small>1646</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ 544c0468
+مجمع أورشليم <small>1672</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 8c11c988
+جمعية الكتاب المقدس البريطانية والأجنبية <small>1826</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ 3992de29
+الكنيسة الأرثوذكسية الإثيوبية التوحيدية <small>1900</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y

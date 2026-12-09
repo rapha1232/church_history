@@ -1,10 +1,268 @@
 # ref-councils · français · traduit de l’anglais avec l’aide de l’IA
+@ title 6670a710
+Tableau et encyclopédie des conciles
 @ db1c7845
 Référence
 @ bf20bb0c
 Quelles traditions reconnaissent quels conciles. « Reconnaissance » désigne ici l’acceptation formelle comme œcuménique ou faisant autorité. Elle se distingue d’un accord théologique plus large : les Églises luthériennes, réformées et anglicanes, par exemple, affirment souvent la doctrine des quatre premiers conciles sans attribuer l’infaillibilité aux conciles. Choisissez une tradition pour mettre sa colonne en évidence. Le nom de chaque concile renvoie à son analyse complète.
 @ 5d519f46
 <span class="rec e">✓</span> Œcuménique / faisant autorité <span class="rec r">≈</span> Reçu en partie ou avec réserves <span class="rec x">✕</span> Rejeté <span class="rec n">—</span> Non partie / non compté
+@ ec9b1fff
+Concile
+@ eb9a4bc1
+Date
+@ 32096c2e
+C
+@ d08997d1
+EO
+@ a96e088c
+OO
+@ a83f45c7
+ACE
+@ 511993d3
+P
+@ 70440046
+Notes
+@ 7369d367
+<a href="#vi-1">Nicée I</a>
+@ 4551b2d5
+325
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 356040bb
+Reçu universellement ; les confessions protestantes affirment son symbole (elles n’attribuent pas l’infaillibilité aux conciles).
+@ feb60028
+<a href="#vi-2">Constantinople I</a>
+@ 00f7eea0
+381
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 8323d3b2
+Rome accepta sa doctrine, mais non le canon 3, jusqu’à l’époque médiévale.
+@ 482059da
+<a href="#vi-3">Éphèse</a>
+@ 6c0ac76c
+431
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 35bc0c25
+Rejeté par l’Église de l’Orient (condamnation de Nestorius) ; la déclaration de 1994 traite de la christologie.
+@ 90baf578
+<a href="#vi-other">Éphèse II</a>
+@ 5fd7e33e
+449
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 74026fde
+Les orthodoxes orientaux, qui rejettent la condamnation de Dioscore, ne le comptent pas comme œcuménique.
+@ d4bff2b8
+<a href="#vi-4">Chalcédoine</a>
+@ 9d4650d4
+451
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 705ef992
+Rome rejeta le canon 28. La plupart des confessions luthériennes, réformées et anglicanes affirment sa christologie.
+@ d05175f6
+<a href="#vi-5">Constantinople II</a>
+@ 53e56691
+553
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 84e0885f
+<span class="rec r" title="Reçu en partie ou avec réserves">≈</span>
+@ 125f1f49
+Condamna Théodore de Mopsueste. Beaucoup d’anglicans et certains luthériens n’acceptent que les quatre premiers ; d’autres, six.
+@ 880ee4cc
+<a href="#vi-6">Constantinople III</a>
+@ b68eba6e
+680–681
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 84e0885f
+<span class="rec r" title="Reçu en partie ou avec réserves">≈</span>
+@ c35fa806
+La doctrine des deux volontés est largement affirmée par les théologiens protestants.
+@ 1de4fc6f
+<a href="#vi-other">Quinisexte (in Trullo)</a>
+@ 1d52a178
+691–692
+@ 84e0885f
+<span class="rec r" title="Reçu en partie ou avec réserves">≈</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 53c9a857
+Les orthodoxes tiennent ses canons pour ceux des Ve et VIe conciles ; Rome ne les accepta qu’en partie.
+@ adbf36b4
+<a href="#vi-7">Nicée II</a>
+@ e00988f4
+787
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ a4387532
+La plupart des traditions protestantes rejettent son enseignement sur la vénération des images.
+@ af98c107
+<a href="#vi-other">Constantinople IV</a>
+@ 52272b4f
+869–870
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 82736003
+Les catholiques le comptent comme le huitième concile œcuménique (depuis la fin du XIe siècle).
+@ 0aadc0b8
+<a href="#vi-other">Constantinople</a>
+@ 6c1708c9
+879–880
+@ 84e0885f
+<span class="rec r" title="Reçu en partie ou avec réserves">≈</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 4193976d
+Certains orthodoxes l’appellent le « huitième concile œcuménique » ; il n’a pas été proclamé formellement comme tel.
+@ d647f408
+<a href="#ix-4">Conciles hésychastes</a>
+@ 95a14e49
+1341–1351
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 697cf9c9
+Faisant autorité pour l’orthodoxie ; parfois appelé neuvième concile œcuménique.
+@ dbab036d
+<a href="#ix-3">Latran IV</a>
+@ 3f15b995
+1215
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ ac6bb347
+Concile œcuménique catholique ; canons 4–5 sur les Grecs et les patriarcats.
+@ 49058efd
+<a href="#ix-4">Lyon II</a>
+@ bf5ce6bc
+1274
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 3eab1f0d
+Union répudiée à Byzance (1282 ; Blachernes 1285).
+@ 6b3dbe07
+<a href="#ix-4">Ferrare-Florence</a>
+@ 6ae30a2d
+1438–1445
+@ 78e7c58d
+<span class="rec e" title="Œcuménique / faisant autorité">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ 52f6c01c
+<span class="rec n" title="Non partie / non compté">—</span>
+@ 6279c86c
+<span class="rec x" title="Rejeté">✕</span>
+@ fa2409fd
+L’union avec les Grecs (1439), les Arméniens (1439) et les Coptes (1442) ne fut pas reçue par ces Églises.
 @ 60b5ac4d
 C = catholique ; EO = orthodoxe (byzantine) ; OO = orthodoxes orientales (non chalcédoniennes) ; ACE = Église assyrienne de l’Orient ; P = traditions luthérienne, réformée et anglicane (qui varient en leur sein). L’Église catholique compte 21 conciles œcuméniques en tout ; ceux qui suivent Florence sont hors de la période de cette édition.
 @ 13d421d7

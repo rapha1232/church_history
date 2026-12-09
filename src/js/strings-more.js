@@ -99,6 +99,8 @@ HCCSettings.add({
 "Why the dates differ": ["Por qué difieren las fechas", "Porque diferem as datas", "Pourquoi les dates diffèrent", "لماذا تختلف التواريخ"],
 "The coming years": ["Los próximos años", "Os próximos anos", "Les années à venir", "السنوات القادمة"],
 "History": ["Historia", "História", "Histoire", "التاريخ"],
+/* the Maronite year (js/maronite.js): when each season begins this year */
+"from {d}": ["desde el {d}", "a partir de {d}", "à partir du {d}", "من {d}"],
 /* finding things */
 "Everything in the app": ["Todo lo que hay en la app", "Tudo o que há na app", "Tout ce qu’il y a dans l’app", "كل ما في التطبيق"],
 "Pages and tools": ["Páginas y herramientas", "Páginas e ferramentas", "Pages et outils", "الصفحات والأدوات"],

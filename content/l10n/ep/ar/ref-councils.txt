@@ -1,10 +1,268 @@
 # ref-councils · العربية · مترجم من الإنجليزية بمساعدة الذكاء الاصطناعي
+@ title 6670a710
+جدول المجامع وموسوعتها
 @ db1c7845
 مرجع
 @ bf20bb0c
 أيّ التقاليد تعترف بأيّ المجامع. و«الاعتراف» هنا يعني القبول الرسمي للمجمع بوصفه مسكونيًا أو ذا سلطة. وهو يختلف عن الاتفاق اللاهوتي الأوسع: فالكنائس اللوثرية والمُصلَحة والأنغليكانية، مثلًا، كثيرًا ما تؤكّد عقيدة المجامع الأربعة الأولى من غير أن تنسب العصمة إلى المجامع. اختر تقليدًا لإبراز عموده. واسم كل مجمع يحيل إلى تحليله الكامل.
 @ 5d519f46
 <span class="rec e">✓</span> مسكوني / ذو سلطة <span class="rec r">≈</span> مقبول جزئيًا أو بتحفّظ <span class="rec x">✕</span> مرفوض <span class="rec n">—</span> ليس طرفًا / لا يُحتسب
+@ ec9b1fff
+المجمع
+@ eb9a4bc1
+التاريخ
+@ 32096c2e
+C
+@ d08997d1
+EO
+@ a96e088c
+OO
+@ a83f45c7
+ACE
+@ 511993d3
+P
+@ 70440046
+ملاحظات
+@ 7369d367
+<a href="#vi-1">نيقية الأول</a>
+@ 4551b2d5
+325
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 356040bb
+مقبول عالميًّا؛ وتؤكد الاعترافات البروتستانتية قانون إيمانه (من دون أن تنسب العصمة إلى المجامع).
+@ feb60028
+<a href="#vi-2">القسطنطينية الأول</a>
+@ 00f7eea0
+381
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 8323d3b2
+قبلت روما عقيدته، لا القانون 3، حتى العصر الوسيط.
+@ 482059da
+<a href="#vi-3">أفسس</a>
+@ 6c0ac76c
+431
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 35bc0c25
+رفضته كنيسة المشرق (إدانة نسطوريوس)؛ ويتناول إعلان 1994 مسألة الكريستولوجيا.
+@ 90baf578
+<a href="#vi-other">أفسس الثاني</a>
+@ 5fd7e33e
+449
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 74026fde
+الكنائس الأرثوذكسية المشرقية، التي ترفض إدانة ديوسقوروس، لا تعدّه مسكونيًّا.
+@ d4bff2b8
+<a href="#vi-4">خلقيدونية</a>
+@ 9d4650d4
+451
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 705ef992
+رفضت روما القانون 28. وتؤكد معظم الاعترافات اللوثرية والمصلحة والأنغليكانية كريستولوجيته.
+@ d05175f6
+<a href="#vi-5">القسطنطينية الثاني</a>
+@ 53e56691
+553
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 84e0885f
+<span class="rec r" title="مقبول جزئيًا أو بتحفّظ">≈</span>
+@ 125f1f49
+أدان ثيودوروس المصيصي. ويقبل كثير من الأنغليكان وبعض اللوثريين المجامع الأربعة الأولى فقط؛ وآخرون ستة.
+@ 880ee4cc
+<a href="#vi-6">القسطنطينية الثالث</a>
+@ b68eba6e
+680–681
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 84e0885f
+<span class="rec r" title="مقبول جزئيًا أو بتحفّظ">≈</span>
+@ c35fa806
+يؤكد اللاهوتيون البروتستانت على نطاق واسع عقيدة المشيئتين.
+@ 1de4fc6f
+<a href="#vi-other">المجمع الخامس-السادس (ترولو)</a>
+@ 1d52a178
+691–692
+@ 84e0885f
+<span class="rec r" title="مقبول جزئيًا أو بتحفّظ">≈</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 53c9a857
+يعامل الأرثوذكس قوانينه على أنها قوانين المجمعين الخامس والسادس؛ ولم تقبلها روما إلا جزئيًّا.
+@ adbf36b4
+<a href="#vi-7">نيقية الثاني</a>
+@ e00988f4
+787
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ a4387532
+ترفض معظم التقاليد البروتستانتية تعليمه في إكرام الصور.
+@ af98c107
+<a href="#vi-other">القسطنطينية الرابع</a>
+@ 52272b4f
+869–870
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 82736003
+يعدّه الكاثوليك المجمع المسكوني الثامن (منذ أواخر القرن الحادي عشر).
+@ 0aadc0b8
+<a href="#vi-other">القسطنطينية</a>
+@ 6c1708c9
+879–880
+@ 84e0885f
+<span class="rec r" title="مقبول جزئيًا أو بتحفّظ">≈</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 4193976d
+يسمّيه بعض الأرثوذكس «المجمع المسكوني الثامن»؛ ولم يُعلَن رسميًّا على هذا النحو.
+@ d647f408
+<a href="#ix-4">المجامع الهدوئية</a>
+@ 95a14e49
+1341–1351
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 697cf9c9
+ذو سلطة في الأرثوذكسية؛ ويُسمّى أحيانًا المجمع المسكوني التاسع.
+@ dbab036d
+<a href="#ix-3">لاتران الرابع</a>
+@ 3f15b995
+1215
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ ac6bb347
+مجمع مسكوني كاثوليكي؛ القانونان 4–5 في اليونانيين والبطريركيات.
+@ 49058efd
+<a href="#ix-4">ليون الثاني</a>
+@ bf5ce6bc
+1274
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 3eab1f0d
+رُفض الاتحاد في بيزنطة (1282؛ بلاخيرنا 1285).
+@ 6b3dbe07
+<a href="#ix-4">فيرارا-فلورنسا</a>
+@ 6ae30a2d
+1438–1445
+@ 78e7c58d
+<span class="rec e" title="مسكوني / ذو سلطة">✓</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ 52f6c01c
+<span class="rec n" title="ليس طرفًا / لا يُحتسب">—</span>
+@ 6279c86c
+<span class="rec x" title="مرفوض">✕</span>
+@ fa2409fd
+لم تقبل تلك الكنائس الاتحاد مع اليونانيين (1439) والأرمن (1439) والأقباط (1442).
 @ 60b5ac4d
 C = الكاثوليكية؛ EO = الأرثوذكسية الشرقية (البيزنطية)؛ OO = الأرثوذكسية المشرقية (اللاخلقيدونية)؛ ACE = كنيسة المشرق الآشورية؛ P = التقاليد اللوثرية والمُصلَحة والأنغليكانية (وهي متفاوتة في داخلها). تحتسب الكنيسة الكاثوليكية 21 مجمعًا مسكونيًا في المجموع؛ وما بعد فلورنسا يقع خارج حقبة هذه الطبعة.
 @ 13d421d7

@@ -1,4 +1,6 @@
 # ref-maronite · português · traduzido do inglês com ajuda de IA
+@ title 00d69ad7
+A liturgia maronita
 @ 3a522eae
 Referência · Culto
 @ 57c841bd
@@ -85,6 +87,42 @@ Leia os poemas de santo Efrém e de Afraates na <a href="#ref-texts">biblioteca 
 O ano litúrgico
 @ aedee205
 O ano maronita começa no início de novembro com o domingo da Consagração da Igreja e percorre oito tempos. As datas abaixo são as deste ano.
+@ 62255f56
+Tempo
+@ 791236e2
+O que celebra
+@ c63ade2d
+A Igreja
+@ bc937cb4
+A Consagração e a Renovação da Igreja: o ano abre com a Igreja como esposa de Cristo.
+@ 0bfd20f7
+O glorioso Nascimento
+@ f3a61221
+Seis domingos dos Anúncios (a Zacarias, a Maria, a Visitação, o Nascimento de João, a Revelação a José, a Genealogia), depois o Natal e os seus domingos.
+@ c72126c9
+A gloriosa Epifania
+@ fc483760
+O batismo de Cristo a 6 de janeiro e os seus domingos; depois três domingos de memória: dos Sacerdotes, dos Justos e Retos e dos Fiéis Defuntos.
+@ 01ea4947
+A Grande Quaresma
+@ 80890f0a
+Desde o domingo de Caná, com as cinzas na segunda-feira seguinte: as curas do leproso, da mulher com um fluxo de sangue, do paralítico e do cego, e o filho pródigo.
+@ 93ad5cd9
+A Paixão
+@ b183e356
+Do Domingo de Hosana ao Sábado Santo; na Sexta-Feira Santa, a adoração da cruz e o sepultamento de Cristo.
+@ b2c05daf
+A gloriosa Ressurreição
+@ 285e27d2
+Cinquenta dias desde a Páscoa, com o Domingo Novo, a Ascensão e Nossa Senhora do Líbano em maio.
+@ 0987b9c7
+O glorioso Pentecostes
+@ 4153aeba
+Desde o Pentecostes e o domingo da Trindade durante o verão, com Pedro e Paulo, São Charbel e a Assunção.
+@ 4bb25dac
+A Santa Cruz
+@ e195c36f
+Desde 14 de setembro, olhando para a segunda vinda de Cristo, até ao domingo de Cristo Rei.
 @ 3b91a3e3
 Festas da Igreja maronita
 @ bc5d79e1

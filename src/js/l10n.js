@@ -132,7 +132,8 @@ function episode(a){
 }
 /* ---------- whole episodes (tools/l10n_ep.py): the same blocks, in document order, as the build picks ---------- */
 var EPL = {}, EPWAIT = {}, BLK = "p, h3, h4, li, figcaption, dt, dd", NOT = ".coldopen, .cast, .strip, .notes, .quick, .upnext, .l10n-sum, .dv-further, .l10n-skip";
-function blocks(a){ return $$(BLK, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(BLK)); }); }
+/* a page marked data-l10n-cells also has its table cells translated, as blocks of their own (tools/l10n_ep.py) */
+function blocks(a){ var k = a.hasAttribute("data-l10n-cells") ? BLK + ", th, td, caption" : BLK; return $$(k, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(k)); }); }
 window.__L10NEP = function(d){ var k = d.lang + "/" + d.id; EPL[k] = d; (EPWAIT[k] || []).forEach(function(f){ f(d); }); EPWAIT[k] = []; };
 function epLoad(lang, id, cb){
   var k = lang + "/" + id; if(EPL[k]) return cb(EPL[k]); (EPWAIT[k] = EPWAIT[k] || []).push(cb); if(EPWAIT[k].length > 1) return;
@@ -151,6 +152,8 @@ function whole(a){
       b.innerHTML = d.b[i] + (d.q.indexOf(i) >= 0 ? " " + en : "") + bibNote(d, i, lang);
       b.setAttribute("lang", lang); if(lang === "ar") b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
     });
+    var h2 = d.t && a.querySelector(":scope > h2");   /* a reference page's title, where its file gives one */
+    if(h2){ if(!ORIG.has(h2)) ORIG.set(h2, h2.innerHTML); h2.innerHTML = d.t; h2.setAttribute("lang", lang); if(lang === "ar") h2.setAttribute("dir", "rtl"); else h2.removeAttribute("dir"); }
     a.dataset.l10n = lang;
     var note = $(":scope > .l10n-sum .l10n-note", a);
     if(!note && !a.dataset.ep){   /* a reference page translated whole: say so at the top, as an episode does */
@@ -164,7 +167,7 @@ function whole(a){
 function bibNote(d, i, lang){ return d.bib[i] ? ' <small class="l10n-bib">' + esc(EPW[lang][3] + " " + d.bib[i]) + '</small>' : ""; }   /* which public-domain Bible the quotation is from */
 function unwhole(){
   $$("article[data-l10n]").forEach(function(a){
-    blocks(a).forEach(function(b){ if(ORIG.has(b)){ b.innerHTML = ORIG.get(b); b.removeAttribute("lang"); b.removeAttribute("dir"); } });
+    blocks(a).concat($$(":scope > h2", a)).forEach(function(b){ if(ORIG.has(b)){ b.innerHTML = ORIG.get(b); b.removeAttribute("lang"); b.removeAttribute("dir"); } });
     delete a.dataset.l10n;
   });
 }

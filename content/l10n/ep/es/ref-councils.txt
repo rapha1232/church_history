@@ -1,10 +1,268 @@
 # ref-councils · español · traducido del inglés con ayuda de IA
+@ title 6670a710
+Tabla y enciclopedia de los concilios
 @ db1c7845
 Referencia
 @ bf20bb0c
 Qué tradiciones reconocen qué concilios. «Reconocimiento» significa aquí la aceptación formal como ecuménico o con autoridad. Es distinto de un acuerdo teológico más amplio: las Iglesias luteranas, reformadas y anglicanas, por ejemplo, suelen afirmar la doctrina de los cuatro primeros concilios sin atribuir infalibilidad a los concilios. Elija una tradición para resaltar su columna. El nombre de cada concilio enlaza con su análisis completo.
 @ 5d519f46
 <span class="rec e">✓</span> Ecuménico / con autoridad <span class="rec r">≈</span> Recibido en parte o con reservas <span class="rec x">✕</span> Rechazado <span class="rec n">—</span> No fue parte / no se cuenta
+@ ec9b1fff
+Concilio
+@ eb9a4bc1
+Fecha
+@ 32096c2e
+C
+@ d08997d1
+EO
+@ a96e088c
+OO
+@ a83f45c7
+ACE
+@ 511993d3
+P
+@ 70440046
+Notas
+@ 7369d367
+<a href="#vi-1">Nicea I</a>
+@ 4551b2d5
+325
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 356040bb
+Aceptado universalmente; las confesiones protestantes afirman su credo (no atribuyen infalibilidad a los concilios).
+@ feb60028
+<a href="#vi-2">Constantinopla I</a>
+@ 00f7eea0
+381
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 8323d3b2
+Roma aceptó su doctrina, pero no el canon 3, hasta la época medieval.
+@ 482059da
+<a href="#vi-3">Éfeso</a>
+@ 6c0ac76c
+431
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 35bc0c25
+Rechazado por la Iglesia del Oriente (condena de Nestorio); la declaración de 1994 aborda la cristología.
+@ 90baf578
+<a href="#vi-other">Éfeso II</a>
+@ 5fd7e33e
+449
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 74026fde
+Los ortodoxos orientales, que rechazan la condena de Dióscoro, no lo cuentan como ecuménico.
+@ d4bff2b8
+<a href="#vi-4">Calcedonia</a>
+@ 9d4650d4
+451
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 705ef992
+Roma rechazó el canon 28. La mayoría de las confesiones luteranas, reformadas y anglicanas afirman su cristología.
+@ d05175f6
+<a href="#vi-5">Constantinopla II</a>
+@ 53e56691
+553
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 84e0885f
+<span class="rec r" title="Recibido en parte o con reservas">≈</span>
+@ 125f1f49
+Condenó a Teodoro de Mopsuestia. Muchos anglicanos y algunos luteranos aceptan solo los cuatro primeros; otros, seis.
+@ 880ee4cc
+<a href="#vi-6">Constantinopla III</a>
+@ b68eba6e
+680–681
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 84e0885f
+<span class="rec r" title="Recibido en parte o con reservas">≈</span>
+@ c35fa806
+La doctrina de las dos voluntades es ampliamente afirmada por los teólogos protestantes.
+@ 1de4fc6f
+<a href="#vi-other">Quinisexto (Trullo)</a>
+@ 1d52a178
+691–692
+@ 84e0885f
+<span class="rec r" title="Recibido en parte o con reservas">≈</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 53c9a857
+Los ortodoxos tratan sus cánones como los de los concilios V y VI; Roma los aceptó solo en parte.
+@ adbf36b4
+<a href="#vi-7">Nicea II</a>
+@ e00988f4
+787
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ a4387532
+La mayoría de las tradiciones protestantes rechazan su enseñanza sobre la veneración de las imágenes.
+@ af98c107
+<a href="#vi-other">Constantinopla IV</a>
+@ 52272b4f
+869–870
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 82736003
+Los católicos lo cuentan como el octavo concilio ecuménico (desde finales del siglo XI).
+@ 0aadc0b8
+<a href="#vi-other">Constantinopla</a>
+@ 6c1708c9
+879–880
+@ 84e0885f
+<span class="rec r" title="Recibido en parte o con reservas">≈</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 4193976d
+Algunos ortodoxos lo llaman el «octavo concilio ecuménico»; no ha sido proclamado formalmente como tal.
+@ d647f408
+<a href="#ix-4">Concilios hesicastas</a>
+@ 95a14e49
+1341–1351
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 697cf9c9
+Con autoridad para la ortodoxia; a veces llamado noveno concilio ecuménico.
+@ dbab036d
+<a href="#ix-3">Letrán IV</a>
+@ 3f15b995
+1215
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ ac6bb347
+Concilio ecuménico católico; cánones 4–5 sobre los griegos y los patriarcados.
+@ 49058efd
+<a href="#ix-4">Lyon II</a>
+@ bf5ce6bc
+1274
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 3eab1f0d
+Unión repudiada en Bizancio (1282; Blaquernas 1285).
+@ 6b3dbe07
+<a href="#ix-4">Ferrara-Florencia</a>
+@ 6ae30a2d
+1438–1445
+@ 78e7c58d
+<span class="rec e" title="Ecuménico / con autoridad">✓</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ 52f6c01c
+<span class="rec n" title="No fue parte / no se cuenta">—</span>
+@ 6279c86c
+<span class="rec x" title="Rechazado">✕</span>
+@ fa2409fd
+La unión con los griegos (1439), los armenios (1439) y los coptos (1442) no fue recibida por esas Iglesias.
 @ 60b5ac4d
 C = católica; EO = ortodoxa oriental (bizantina); OO = ortodoxas orientales (no calcedonianas); ACE = Iglesia Asiria del Oriente; P = tradiciones luterana, reformada y anglicana (que varían internamente). La Iglesia católica cuenta 21 concilios ecuménicos en total; los posteriores a Florencia quedan fuera del periodo de esta edición.
 @ 13d421d7

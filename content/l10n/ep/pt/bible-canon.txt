@@ -1,4 +1,6 @@
 # bible-canon · português · traduzido do inglês com ajuda de IA
+@ title aa668d91
+Como se formou o cânone
 @ 0094c4ba
 Biblioteca · Escritura
 @ fad80993
@@ -49,3 +51,751 @@ Nenhum concílio dos primeiros séculos impôs uma lista vinda do nada: as Igrej
 Os livros contestados, lista a lista
 @ e5543b4b
 Y = no cânone · R = para ler, mas não canónico · D = contestado ou posto à parte · N = excluído · «·» = não mencionado. Toque numa linha para ver a fonte.
+@ a1fffaaa
+Lista
+@ cb992065
+Hebreus
+@ ef547bad
+Tiago
+@ 3ac3d78a
+2 Pedro
+@ ccd7e5aa
+2 João
+@ 01696e72
+3 João
+@ ae6248d3
+Judas
+@ a7acb6fa
+Apocalipse
+@ 939cefdc
+O Pastor de Hermas
+@ d9e86462
+Epístola de Barnabé
+@ ba3ba8f4
+Didaqué
+@ f75c0254
+Tobias
+@ f08c55b8
+Judite
+@ 1beacde9
+Sabedoria
+@ 46c7ff17
+Eclesiástico
+@ 97b1be08
+Baruc
+@ 97b1306b
+Macabeus
+@ be69cca2
+Melitão de Sardes <small>c. 150</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 85375f8a
+Fragmento muratoriano <small>c. 180</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 3e82f816
+Orígenes <small>c. 240</small>
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ de537666
+Eusébio, História Eclesiástica 3.25 <small>c. 325</small>
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 718465a6
+Cirilo de Jerusalém <small>c. 350</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ b51a6073
+N
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 33e9b8a4
+Concílio de Laodiceia (cânone 60) <small>c. 363</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ b51a6073
+N
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 5d13d694
+Atanásio, Carta festal 39 <small>c. 367</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ abb8a098
+Concílio de Roma (Dâmaso) <small>c. 382</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 922975f3
+Jerónimo, Prólogo a Reis <small>c. 391</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ fbe5468d
+Concílios de Hipona (393) e Cartago (397, 419) <small>c. 397</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 6ec7cae1
+Inocêncio I a Exupério <small>405</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 0409127f
+Concílio in Trullo (Quinissexto) <small>692</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ cf2e5ddf
+João Damasceno <small>730</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ a0d526cc
+Concílio de Florença <small>1442</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 70744a64
+A Bíblia de Lutero <small>1534</small>
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 50c9e8d5
+D
+@ 50c9e8d5
+D
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 146eb7f7
+Concílio de Trento <small>1546</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ b9a1bc93
+Trinta e Nove Artigos (art. VI) <small>1571</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 06576556
+R
+@ 894d36ef
+Confissão de Westminster <small>1646</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ 544c0468
+Sínodo de Jerusalém <small>1672</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 8c11c988
+Sociedade Bíblica Britânica e Estrangeira <small>1826</small>
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ b51a6073
+N
+@ 3992de29
+Igreja Ortodoxa Etíope Tewahedo <small>1900</small>
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 1fdf0d90
+·
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
+@ 23eb4d3f
+Y
