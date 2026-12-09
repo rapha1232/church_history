@@ -231,7 +231,7 @@ function pick(e, box, page){
   if(act.quote != null){
     location.hash = "home";
     setTimeout(function(){ var box = $(".qotd"), qq = (X.quotes||[])[act.quote]; if(!box || !qq) return;
-      $(".qbody", box).innerHTML = '<blockquote>'+esc(qq.q)+'</blockquote><p class="qa"><b>'+esc(qq.a)+'</b>'+(qq.d?' ('+esc(qq.d)+')':'')+' · <i>'+esc(qq.w)+'</i>'+(qq.c?', '+esc(qq.c):'')+'<br><small>'+esc(qq.s)+' (public domain)</small></p>';
+      if(window.HCCQuoteShow) HCCQuoteShow(act.quote); else $(".qbody", box).innerHTML = '<blockquote>'+esc(qq.q)+'</blockquote><p class="qa"><b>'+esc(qq.a)+'</b>'+(qq.d?' ('+esc(qq.d)+')':'')+' · <i>'+esc(qq.w)+'</i>'+(qq.c?', '+esc(qq.c):'')+'<br><small>'+esc(qq.s)+' (public domain)</small></p>';
       flash(box); }, 450);
   }
 }

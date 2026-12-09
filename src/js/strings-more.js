@@ -709,5 +709,14 @@ HCCSettings.add({
 "People and things you are praying for. Mark a prayer answered to keep a record of it. Your list stays on this device and is included in the backup.": ["Las personas y las cosas por las que reza. Marque una oración como escuchada para guardar constancia. Su lista se queda en este dispositivo y se incluye en la copia de seguridad.", "As pessoas e as coisas por que reza. Marque uma oração como atendida para guardar registo. A sua lista fica neste dispositivo e é incluída na cópia de segurança.", "Les personnes et les choses pour lesquelles vous priez. Marquez une prière comme exaucée pour en garder trace. Votre liste reste sur cet appareil et est incluse dans la sauvegarde.", "الأشخاص والأمور التي تصلّي من أجلها. ضع علامة «مستجابة» على صلاة لتحتفظ بسجلّها. تبقى قائمتك على هذا الجهاز وتُضمَّن في النسخة الاحتياطية."],
 "Praying for": ["Rezando por", "Rezando por", "Je prie pour", "أصلّي من أجل"],
 "Prayer beads": ["Cuentas de oración", "Contas de oração", "Chapelet et chotki", "المسبحة"],
+"(public domain)": ["(dominio público)", "(domínio público)", "(domaine public)", "(في الملك العام)"],
+"our translation, made with AI help": ["traducción nuestra, hecha con ayuda de IA", "tradução nossa, feita com ajuda de IA", "notre traduction, faite avec l’aide de l’IA", "ترجمتنا بمساعدة الذكاء الاصطناعي"],
+"Sources": ["Fuentes", "Fontes", "Sources", "المصادر"],
+"Documents in the library": ["Documentos en la biblioteca", "Documentos na biblioteca", "Documents dans la bibliothèque", "وثائق في المكتبة"],
+"Scripture cited": ["Escritura citada", "Escritura citada", "Écriture citée", "الكتاب المقدس المستشهد به"],
+"In their own words": ["En sus propias palabras", "Nas suas próprias palavras", "Dans leurs propres mots", "بكلماتهم"],
+"Notes and references": ["Notas y referencias", "Notas e referências", "Notes et références", "ملاحظات ومراجع"],
+"No sources are listed for this page.": ["No se indican fuentes para esta página.", "Não há fontes indicadas para esta página.", "Aucune source n’est indiquée pour cette page.", "لا توجد مصادر مذكورة لهذه الصفحة."],
+"Full texts are given where the library holds them (creeds, confessions, conciliar definitions); other works are cited in the notes.": ["Se dan los textos completos cuando la biblioteca los tiene (credos, confesiones, definiciones conciliares); las demás obras se citan en las notas.", "Os textos completos são dados quando a biblioteca os tem (credos, confissões, definições conciliares); as outras obras são citadas nas notas.", "Les textes complets sont donnés quand la bibliothèque les contient (credo, confessions, définitions conciliaires) ; les autres œuvres sont citées dans les notes.", "تُعطى النصوص الكاملة حيث تحتويها المكتبة (قوانين الإيمان، والاعترافات، والتحديدات المجمعية)؛ أما الأعمال الأخرى فيُستشهد بها في الملاحظات."],
 });
 })();

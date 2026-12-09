@@ -356,18 +356,36 @@ document.addEventListener("click", function(e){ var g = e.target.closest("[data-
 /* ---------- quote of the day ---------- */
 var Q = X.quotes || [];
 function dayIndex(){ var d = new Date(), a = Date.UTC(2026,0,1), b = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); return ((Math.floor((b-a)/864e5) % Q.length) + Q.length) % Q.length; }
-function qhtml(q){ return '<blockquote>'+esc(q.q)+'</blockquote><p class="qa"><b>'+esc(q.a)+'</b>'+(q.d?' ('+esc(q.d)+')':'')+' · <i>'+esc(q.w)+'</i>'+(q.c?', '+esc(q.c):'')+'<br><small>'+esc(q.s)+' (public domain)</small></p>'; }
+/* in another language: our translation of the quote (content/l10n/quotes, made with AI help); "EN" shows the English */
+var QEN = false;
+function qT(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
+function qview(k){
+  var q = Q[k], L = window.HCCL10N, t = L && L.quotes ? L.quotes()[k] : 0;
+  if(!t || QEN) return {q: q.q, a: q.a, d: q.d, w: q.w, c: q.c, s: q.s, l: "en", tr: !!t};
+  var D = {es: ["h.", "m."], pt: ["c.", "m."], fr: ["v.", "m."], ar: ["نحو", "ت."]}[L.lang()] || ["c.", "d."];   /* circa, died */
+  return {q: t[0], a: t[1], d: q.d && q.d.replace(/^c\. /, D[0] + " ").replace(/^d\. /, D[1] + " "), w: t[2], c: t[3], s: q.s, l: L.lang(), tr: true};
+}
+window.HCCQuoteView = qview;   /* the episode Sources drawer shows quotes the same way */
+function qhtml(k){
+  var q = qview(k), w = q.tr && window.HCCL10N && HCCL10N.words ? HCCL10N.words() : null, ar = q.l === "ar" ? ' dir="rtl"' : "";
+  return '<blockquote lang="'+q.l+'"'+ar+'>'+esc(q.q)+'</blockquote><p class="qa"><b>'+esc(q.a)+'</b>'+(q.d?' ('+esc(q.d)+')':'')+' · <i>'+esc(q.w)+'</i>'+(q.c?(q.l === "ar" ? "، " : ", ")+esc(q.c):'')+'<br><small><span lang="en">'+esc(q.s)+'</span> '+esc(qT("(public domain)"))+(q.tr && !QEN ? ' · '+esc(qT("our translation, made with AI help")) : "")+'</small>'+
+    (w ? ' <button type="button" class="l10n-en" data-q="en" aria-pressed="'+QEN+'" lang="'+(QEN ? HCCL10N.lang() : "en")+'">'+esc(QEN ? w[2] : w[1])+'</button>' : "")+'</p>';
+}
 function mountQuote(){
   var sh = $(".shelves"); if(!sh || $(".qotd") || !Q.length) return;
   var k = dayIndex(), box = document.createElement("section"); box.className = "qotd"; box.setAttribute("aria-label","Quote of the day");
-  box.innerHTML = '<p class="shelf-h">Quote of the day</p><div class="qbody">'+qhtml(Q[k])+'</div><div class="qbtns"><button type="button" class="btn-sm" data-q="next">Another</button><button type="button" class="btn-sm" data-q="copy">Copy</button></div>' + (APP ? appSettings() : "");
+  box.innerHTML = '<p class="shelf-h">Quote of the day</p><div class="qbody">'+qhtml(k)+'</div><div class="qbtns"><button type="button" class="btn-sm" data-q="next">Another</button><button type="button" class="btn-sm" data-q="copy">Copy</button></div>' + (APP ? appSettings() : "");
   sh.insertBefore(box, sh.firstChild);
   box.addEventListener("click", function(e){
     var b = e.target.closest("[data-q]"); if(!b) return;
-    if(b.dataset.q === "next"){ box.classList.add("swap"); setTimeout(function(){ k = Math.floor(Math.random()*Q.length); $(".qbody", box).innerHTML = qhtml(Q[k]); box.classList.remove("swap"); }, reduce?0:300); haptic("tick"); }
-    if(b.dataset.q === "copy"){ var q = Q[k]; try{ navigator.clipboard.writeText("“"+q.q+"” — "+q.a+", "+q.w+(q.c?", "+q.c:"")); b.textContent = "Copied"; setTimeout(function(){ b.textContent = "Copy"; }, 1500); }catch(err){} }
+    if(b.dataset.q === "next"){ box.classList.add("swap"); setTimeout(function(){ k = Math.floor(Math.random()*Q.length); $(".qbody", box).innerHTML = qhtml(k); box.classList.remove("swap"); }, reduce?0:300); haptic("tick"); }
+    if(b.dataset.q === "en"){ QEN = !QEN; $(".qbody", box).innerHTML = qhtml(k); var f = $('[data-q="en"]', box); if(f) f.focus(); return; }
+    if(b.dataset.q === "copy"){ var q = qview(k); try{ navigator.clipboard.writeText("“"+q.q+"” — "+q.a+", "+q.w+(q.c?", "+q.c:"")); b.textContent = "Copied"; setTimeout(function(){ b.textContent = "Copy"; }, 1500); }catch(err){} }
   });
   if(APP) wireSettings(box);
+  var redraw = function(){ QEN = false; var qb = $(".qbody", box); if(qb) qb.innerHTML = qhtml(k); };
+  addEventListener("hcc:l10n", redraw); addEventListener("hcc:lang", redraw);
+  window.HCCQuoteShow = function(i){ if(!Q[i]) return; k = i; redraw(); };   /* search opens a quote here */
 }
 function appSettings(){
   return '<div class="setrow"><label for="qdOn">Daily quote notification</label><input type="checkbox" class="switch" id="qdOn"></div><div class="setrow"><label for="qdAt">Time</label><input type="time" id="qdAt" value="08:00"></div>'+

@@ -1,0 +1,964 @@
+# A nossa tradução das citações do dia (feita com ajuda de IA). Built by tools/l10n.py; see its docstring.
+
+## names
+John Chrysostom | João Crisóstomo
+Augustine of Hippo | Agostinho de Hipona
+Cyprian of Carthage | Cipriano de Cartago
+Basil of Caesarea | Basílio de Cesareia
+Clement of Alexandria | Clemente de Alexandria
+John of Damascus | João Damasceno
+Leo the Great | Leão Magno
+Lactantius | Lactâncio
+Jerome | Jerónimo
+Ambrose of Milan | Ambrósio de Milão
+John Cassian | João Cassiano
+Gregory the Great | Gregório Magno
+Gregory of Nazianzus | Gregório de Nazianzo
+Ephrem the Syrian | Efrém, o Sírio
+Cyril of Jerusalem | Cirilo de Jerusalém
+Clement of Rome | Clemente de Roma
+Aphrahat | Afraates
+Ignatius of Antioch | Inácio de Antioquia
+Hilary of Poitiers | Hilário de Poitiers
+Origen | Orígenes
+Athanasius of Alexandria | Atanásio de Alexandria
+Gregory of Nyssa | Gregório de Nissa
+Tertullian | Tertuliano
+Irenaeus of Lyon | Ireneu de Lyon
+Epistle to Diognetus | Epístola a Diogneto
+Justin Martyr | Justino Mártir
+Polycarp of Smyrna | Policarpo de Esmirna
+Vincent of Lérins | Vicente de Lérins
+Sulpicius Severus | Sulpício Severo
+Homilies on the Statues | Homilias sobre as estátuas
+Enchiridion | Enquirídio
+Homilies on Acts | Homilias sobre os Atos
+On Patience | Sobre a paciência
+Epistles | Epístolas
+Letters | Cartas
+To the Senate of Samosata | Ao senado de Samósata
+Stromata | Stromata
+Confessions | Confissões
+The Instructor | O Pedagogo
+An Exact Exposition of the Orthodox Faith | Exposição exata da fé ortodoxa
+Concerning Providence | Sobre a providência
+Tractates on the Gospel of John | Tratados sobre o Evangelho de João
+On the Unity of the Church | Sobre a unidade da Igreja
+Expositions on the Psalms | Comentários aos Salmos
+Sermons | Sermões
+The Divine Institutes | As instituições divinas
+The Epitome of the Divine Institutes | Epítome das instituições divinas
+Soliloquies | Solilóquios
+Concerning Virgins | Sobre as virgens
+Conferences | Conferências
+Concerning Repentance | Sobre a penitência
+Pastoral Rule | Regra pastoral
+The Book of Pastoral Rule | O livro da regra pastoral
+Orations | Discursos
+The Oration on Holy Baptism | Discurso sobre o santo batismo
+Homilies on 2 Timothy | Homilias sobre 2 Timóteo
+Three Homilies | Três homilias
+Homilies on the First Epistle of John | Homilias sobre a Primeira Epístola de João
+Homilies on Philippians | Homilias sobre Filipenses
+Catechetical Lectures | Catequeses
+First Epistle to the Corinthians | Primeira carta aos Coríntios
+Immense is this | Imensa é esta…
+Sermons on New Testament Lessons | Sermões sobre leituras do Novo Testamento
+Homilies on Ephesians | Homilias sobre Efésios
+Demonstrations | Demonstrações
+An Address to Demetrianus | A Demetriano
+Of Monks | Sobre os monges
+Homilies on 1 Timothy | Homilias sobre 1 Timóteo
+To Bosporius | A Bospório
+Bishop of Colonia | bispo de Colónia
+Homilies on Matthew | Homilias sobre Mateus
+Institutes | Instituições
+Epistle to the Ephesians | Carta aos Efésios
+The glory of the | A glória do…
+On the Trinity | Sobre a Trindade
+On the Holy Trinity | Sobre a Santíssima Trindade
+On the Duties of the Clergy | Sobre os deveres dos clérigos
+De Trinitate or On the Trinity | De Trinitate ou Sobre a Trindade
+Against Celsus | Contra Celso
+The City of God | A cidade de Deus
+On the Holy Spirit | Sobre o Espírito Santo
+On the Incarnation | Sobre a encarnação
+On the Incarnation of the Word | Sobre a encarnação do Verbo
+On Works and Alms | Sobre as obras e a esmola
+Nineteen Hymns on the Nativity | Dezanove hinos sobre a Natividade
+On the Mortality | Sobre a mortalidade
+On Virginity | Sobre a virgindade
+Apology | Apologia
+Homilies on Hebrews | Homilias sobre Hebreus
+On the Lapsed | Sobre os caídos
+Against Heresies | Contra as heresias
+Proof that God did not | Prova de que Deus não…
+To Patrophilus | A Patrófilo
+bishop of Ægæ | bispo de Egas
+On Admonition and Repentance | Sobre a admoestação e a penitência
+On the Arrival of the Egyptians | Sobre a chegada dos egípcios
+Life of Antony | Vida de Antão
+Vita Antoni.) | Vita Antoni.)
+God showed himself | Deus mostrou-se
+Homilies on Titus | Homilias sobre Tito
+The relation of | A relação de…
+On the Advantage of Patience | Sobre o bem da paciência
+First Apology | Primeira apologia
+The demons misrepresent | Os demónios deturpam…
+To Ascholius | A Ascólio
+bishop of Thessalonica | bispo de Tessalónica
+Epistle to the Magnesians | Carta aos Magnésios
+Preserve harmony | Conservai a concórdia
+To a Widow | A uma viúva
+Homilies on the Corinthians | Homilias sobre as cartas aos Coríntios
+Homilies on Romans | Homilias sobre Romanos
+On the Lord's Prayer | Sobre o Pai-Nosso
+Homilies on John | Homilias sobre João
+On Eating | Sobre o comer
+Exhortation to the Heathen | Exortação aos pagãos
+Admonition to the Young | Exortação aos jovens
+On Repentance | Sobre a penitência
+On Christian Doctrine | Sobre a doutrina cristã
+On the Priesthood | Sobre o sacerdócio
+On the Dress of Virgins | Sobre o vestuário das virgens
+Gimel | Guímel
+To the wife of Nectarius | À esposa de Nectário
+On the Mysteries | Sobre os mistérios
+Epistle to the Philippians | Carta aos Filipenses
+Exhortation to various | Exortação a diversas…
+Let the members of | Que os membros de…
+Who Is the Rich Man That Shall Be Saved? | Que rico se salvará?
+Elucidations | Esclarecimentos
+Let us admonish and | Admoestemo-nos e…
+To Chilo | A Quílon
+his disciple | seu discípulo
+Homilies on Colossians | Homilias sobre Colossenses
+Basil to Gregory | Basílio a Gregório
+On the words | Sobre as palavras
+Crucified and Buried | Crucificado e sepultado
+First Lecture on the Mysteries | Primeira catequese mistagógica
+Commonitory | Comonitório
+Against The Arians | Contra os arianos
+and Concerning Himself | e sobre si mesmo
+Let us also draw near | Aproximemo-nos também…
+Our Lord’s Sermon on the Mount | O sermão da montanha de nosso Senhor
+Let us do those things | Façamos aquilo…
+The Nisibene Hymns | Hinos nisibenos
+The order of ministers | A ordem dos ministros
+Against the Heathen | Contra os pagãos
+Contra Gentes | Contra Gentes
+Against the Heathen.) | Contra os pagãos.)
+To Sophronius | A Sofrónio
+the bishop | o bispo
+We must adhere to those | Devemos unir-nos aos que…
+An exhortation to | Exortação a…
+On Jealousy and Envy | Sobre o ciúme e a inveja
+Homilies on Philemon | Homilias sobre Filémon
+On the Catechising of the Uninstructed | Sobre a catequese dos principiantes
+To Eustathius the Physician | A Eustácio, o médico
+To a fallen virgin | A uma virgem caída
+Of wisdom and foolishness | Sobre a sabedoria e a insensatez
+To Atarbius | A Atárbio
+Let us obey God | Obedeçamos a Deus
+To Antiochus | A Antíoco
+Perfect knowledge | O conhecimento perfeito
+Concerning Prescience and Predestination | Sobre a presciência e a predestinação
+On the Ten Points of Doctrine | Sobre os dez pontos da doutrina
+Concerning our Lord's Praying | Sobre a oração de nosso Senhor
+Epistle to the Romans | Carta aos Romanos
+Allow me to fall a prey | Deixai-me ser presa…
+To the monks harassed by the Arians | Aos monges perseguidos pelos arianos
+Continuation of the Discourse on the Holy Ghost | Continuação do discurso sobre o Espírito Santo
+Without address.  Commendatory | Sem destinatário. De recomendação
+To the heretic Simplicia | À herege Simplícia
+Life of St Martin | Vida de São Martinho
+On the Life of St. Martin | Sobre a vida de São Martinho
+Deviations of heretics | Os desvios dos hereges
+On Baptism | Sobre o batismo
+
+## words
+Chapter | capítulo
+Chap | cap
+Book | livro
+Homily | homilia
+Letter | carta
+Sermon | sermão
+Tractate | tratado
+Division | divisão
+Oration | discurso
+Hymn | hino
+Section | secção
+Sections | secções
+Part | parte
+Conference | conferência
+Epistle | epístola
+Psalm | Salmo
+Lecture | catequese
+Demonstration | demonstração
+on | sobre
+John | João
+Timothy | Timóteo
+by | por
+and | e
+
+## quotes
+0f139c6d | Luta tu também até à morte pela verdade, e Deus lutará por ti!
+920cbf18 | Devemos entender, pois, que os méritos do homem são eles próprios dom de Deus, de modo que, quando alcançam a recompensa da vida eterna, não é senão graça dada por graça.
+d683724f | Deus não procura mais do que uma ocasião da nossa parte, e derrama dos seus celeiros as suas bênçãos.
+835b5014 | Clamemos, pois, com o espírito da caridade, e até chegarmos à herança em que permaneceremos para sempre, sejamos pacientes no sofrimento pelo amor que convém aos filhos livres, não pelo temor que convém aos escravos.
+e36c06b3 | Concedemos a paz, não para o descanso, mas para o campo de batalha.
+c0f79eec | Para todos os que se esforçam deveras por algum bem, a aflição que suportam pela sua esperança em Deus é como a fornalha para o ouro.
+43ab5c52 | Deus, que é Pai e bom por essência e o mostra nos factos, permanece imutável na mesma bondade.
+13ce4de2 | Senhor meu Deus, a quem devo todo o serviço humilde e simples, com que subtis sugestões me leva o inimigo a pedir-te algum sinal!
+16e5ac4b | Ó coro da paz, gerado por Cristo, ó povo casto, cantemos juntos ao Deus da paz.
+d2b6e4f1 | Deus é, pois, Criador e Provedor, e o seu poder de criar, de conservar e de prover não é outra coisa senão a sua boa vontade.
+cc728a96 | Do mesmo modo, pois, também nós, arrependidos dos nossos pecados, renunciando às nossas iniquidades, purificados pelo batismo, voltamos depressa à luz eterna, filhos para o Pai.
+20178d57 | Não se alegrem os homens com uma descendência temporal, mas exultem se em espírito estão unidos a Deus.
+afed3d1d | Deus é um, e Cristo é um, e a sua Igreja é una, e a fé é una, e o povo está unido na unidade sólida de um corpo pelo cimento da concórdia.
+1fe97b8e | Há que implorar a misericórdia de Deus, para que dê entendimento para condenar estas coisas, vontade para fugir delas e misericórdia para as perdoar.
+fa12d4cf | Lembra-te de que foste resgatado do poder das trevas e trazido para a luz e o reino de Deus.
+98546668 | Nós falamos com evidente maior exatidão quando dizemos que um é o caminho da vida e o outro o da morte.
+bfe6aee4 | Não vejo nada, além da alma, exceto Deus, em que creia que exista o entendimento.
+38714313 | Dirige o corpo e a mente para o Senhor, vence a ira com a paciência, ama o conhecimento da Escritura, e já não amarás os pecados da carne.
+9015883f | Dá esmola, resgata os teus pecados, que o pobre se alegre com a tua generosidade, para que também tu te alegres com a graça de Deus.
+22646174 | Anuncia-se o justo juízo de Deus contra o pecado para que o evitemos com obras de misericórdia e de amor.
+fb9f55a3 | Eu, pois, ó meu Louvor e minha Vida, Deus do meu coração, pondo por um momento de lado as suas boas obras, pelas quais te dou graças com alegria, suplico-te agora pelos pecados da minha mãe.
+ba00cf8d | Desejo e temo ao mesmo tempo morrer, porque não encontro a morte, mas procuro-a.
+962aea9f | Cristo não obriga ninguém, pela imposição de um mandamento, a esses altos cumes do bem, mas estimula-os pelo poder do livre-arbítrio e anima-os com sábios conselhos e com o desejo da perfeição.
+2332d2ef | Celebremos, pois, a festa com bons alimentos, fazendo penitência e ao mesmo tempo alegres na nossa redenção, porque nenhum alimento é mais doce do que a bondade e a mansidão.
+abfbdd72 | Quem aflige o seu corpo mas abandona a concórdia louva a Deus com o tamboril, mas não o louva com o coro.
+447aa2b1 | Nada é grande aos olhos de Deus senão aquilo que também o pobre pode dar, para que também aqui o pobre não fique para trás, pois não pode competir com o rico.
+e17e2bb2 | Não nos desprezemos, pois, uns aos outros, porque é má escola a que nos ensina a desprezar a Deus.
+6f2ac588 | Nosso Senhor lançou esta palavra como uma flecha, e pôs na sua ponta, como farpa, a reconciliação.
+6b9297e4 | O matrimónio não teria sido venerável se não tivesse dado a Deus e à vida um fruto virgem.
+8492f704 | O Senhor derramou o seu sangue por nós, resgatou-nos, mudou a nossa esperança.
+7b910cca | Derramemos lágrimas que sejam sementes de grande alegria, e não riamos com aquele riso que nos traz o ranger de dentes.
+fc7bbbf1 | Estando na terra, estás no céu, se amas a Deus.
+ebbc27e7 | Corrige a tua razão para a piedade, submete-te aos mandamentos de Deus, e nenhum destes membros pecará ao agir e servir nos usos para que foram feitos.
+1a194fd6 | Vida na imortalidade, esplendor na justiça, verdade na confiança plena, fé na segurança, domínio de si na santidade!
+b5aa3bfc | Ouçamos, para que os pecadores não desesperem, para que não deixem de orar a Deus por não estarem sem pecado.
+023ddce0 | Pela rejeição obstinada da graça de Deus, os homens convertem a sua misericórdia em rigor e severidade.
+82186d01 | A paz, vínculo de uma sociedade santa, união espiritual, edifício de pedras vivas.
+57a3cca6 | O jejum do ouvido consiste em recusar receber maledicências e calúnias.
+f92cb5dc | Não temas quando estiveres em apuros, como se o Senhor não estivesse contigo.
+c528d9f4 | Cristo é aquela santificação sem a qual ninguém verá a face de Deus.
+15bdc13c | Todo o homem mau ou vive para ser corrigido, ou vive para que por ele se exercite um homem bom.
+6e3fc4c4 | Nada há mais nobre do que sofrer qualquer mal por amor de Cristo.
+f42f05cc | Aprendei, pois, irmãos, a procurar a vida eterna, onde não suportareis tudo isto, mas reinareis com Deus para sempre.
+093bc253 | Os retos, os justos, os bons e os sábios não temem nem tremem diante da morte, por causa da grande esperança que têm diante de si.
+b2d628ef | Toda a alma que se sabe privada de todo o auxílio, exceto o de Deus somente, é viúva.
+506083f9 | Armemo-nos, amados irmãos, com todas as nossas forças, e preparemo-nos para a luta com uma mente incorrupta, com uma fé sã, com uma coragem dedicada.
+23b20f41 | O desejo de ser temido e amado pelos homens, sem outro fim senão sentir nisso uma alegria que não é alegria, é uma vida miserável e uma ostentação indecorosa.
+e77c9fff | Não olhemos para o que fica para trás, para onde o diabo nos chama, mas para o que está adiante, para onde Cristo nos chama.
+a2396ed7 | Em vão se desgasta o corpo com a abstinência, se a mente, entregue a paixões desordenadas, se dissipa nos vícios.
+5c35496e | O caminho para a misericórdia de Deus está aberto, e o acesso é fácil para os que procuram e alcançam a verdade.
+fc2ce43d | Manda-se-nos não pagar o mal com o mal, mas vencer o mal com o bem, fartar-nos de injúrias e oferecer a outra face a quem nos bate.
+a00261f3 | A virtude do corpo consiste, pois, nisto: na sua submissão à alma, uma vez que a carne por si mesma não é nem boa nem má.
+886a2a91 | Haja paz entre nós, para que sejamos chamados irmãos de Cristo.
+30a20ef7 | Os desejos são espinhos, e assim como quem toca em espinhos fere a mão e se faz chagas, assim quem cai nestas concupiscências será ferido por elas e trespassará a sua alma de dores.
+5fd17911 | Retirar-me-ei para Deus, o único que é puro e sem engano.
+7f99c725 | O homem que subiu às alturas já não admirará coisa alguma dos assuntos desta vida.
+47ab911a | Confiamos, pois, sem temor na palavra daquele que não pode enganar.
+e45080fc | Não temas, pois, que a tua honra seja rebaixada se te humilhares, porque assim a tua glória se eleva mais, assim se torna maior.
+c22233b0 | Não teremos de temer nenhum inimigo de fora, se o que está dentro for vencido e submetido ao espírito.
+ccbe4a00 | Onde há temor, há zelo em dar esmola, intensidade na oração, lágrimas quentes e frequentes, e gemidos cheios de compunção.
+e5c62299 | Devemos ter cuidado, porém, para que ninguém suponha que os pecados graves, como os que cometem os que não herdarão o reino de Deus, possam ser cometidos todos os dias e expiados todos os dias com esmolas.
+f8cf7828 | Seja o meu espírito tido por nada por amor da cruz, que é pedra de tropeço para os que não creem, mas para nós salvação e vida eterna.
+c85307f2 | Devemos encontrar, pois, aquilo que com propriedade se pode chamar imagem de Deus, não no ter, contemplar e amar aquela fé que não existirá sempre, mas naquilo que existirá sempre.
+7d9d3291 | Devemos manter certa ordem na vida, de modo que se ponha o fundamento com os nossos primeiros sentimentos de modéstia, pois esta é amiga e aliada da serenidade da alma.
+acdd8555 | Deus veio humildemente, para curar o homem de tão grande ferida de soberba.
+88557442 | O corpo, por si mesmo, não tem outras lágrimas senão as que derrama por ordem da alma aflita.
+cacdca2a | Cristo deu-nos, pois, um mandamento novo: que nos amemos uns aos outros, como também ele nos amou.
+f3614f46 | Deus, o Verbo, foi enviado, de facto, como médico para os pecadores, mas como mestre dos mistérios divinos para os que já são puros e não pecam mais.
+bdb90e08 | Atende ao vínculo da tua paz, atende à promessa da tua vida.
+e8415d8d | Escondamos, pois, também nós a nossa vida a exemplo de Cristo, fujamos da jactância, não desejemos ser conhecidos.
+981ff33e | O soldado de Cristo avança na boa fama e na má, uma à direita e a outra à esquerda.
+c986bd74 | Que toda a alegria seja da esperança futura, e todo o desejo, da vida eterna.
+f0042a65 | Deus deu a sabedoria a todos por igual, para que possam investigar o que não ouviram e pesar o que ouviram.
+e83dfec5 | Que a fé esteja contigo, e Deus estará contigo na tua aflição.
+7a9c4ad0 | A perseguição não diminui a Igreja, antes a aumenta, e o campo do Senhor cobre-se de uma colheita cada vez mais rica, enquanto os grãos, que caem um a um, brotam e se multiplicam a cem por um.
+d9c0fafc | Manda-se-nos amar este bem com todo o nosso coração, com toda a nossa alma, com todas as nossas forças.
+cff62cdf | A ira luta contra a mansidão, o amor ao dinheiro contra o seu desprezo, a inveja contra a bondade de coração.
+662b3c80 | Clamemos enquanto somos pobres, até sermos enriquecidos com aquela herança.
+2125ef28 | Ao corpo morto que se veste com um traje florido isso de nada aproveita, e quando um corpo viçoso reveste uma alma morta, à alma de nada aproveita.
+1bdcc0dc | Os corpos celestes não exercem domínio uns sobre os outros, porque a ambição não os move, mas todos se inclinam diante de Deus e lhe prestam igualmente o temor que lhe é devido como Senhor e a glória que lhe cabe como Criador.
+f0278214 | Caímos na corrupção e precisamos de ser restaurados à graça da imagem de Deus.
+e66d93c1 | Que ninguém, pois, caríssimos, se lisonjeie com os méritos de uma vida boa se lhe faltarem as obras de caridade, nem confie na pureza do seu corpo se não estiver limpo pela purificação da esmola.
+0c7dc8df | Consideremos, amados irmãos, o que fazia a comunidade dos crentes no tempo dos apóstolos, quando, nos primeiros começos, a alma florescia com maiores virtudes, quando a fé dos crentes ardia com o calor de uma fé ainda nova.
+8f6b5848 | Oramos quando renunciamos a este mundo e prometemos que, mortos para todas as obras mundanas e para a vida deste mundo, serviremos o Senhor com pleno propósito de coração.
+3445668d | Louvemos aquela Voz cuja glória é cantada com o nosso alaúde, e o seu poder com a nossa harpa.
+12b9c36d | Devemos lembrar-nos de que não havemos de fazer a nossa própria vontade, mas a de Deus, conforme o que nosso Senhor nos mandou pedir cada dia na oração.
+97672ae6 | Também no curso normal das coisas, fazer um benefício aos pobres é mais proveitoso do que fazê-lo aos ricos.
+41c01494 | Que o olho esteja são, e aquela luz será uma alegria; se não estiver são, não será senão um tormento.
+fbf03730 | O maldizente come a carne do seu irmão e morde o corpo do seu próximo.
+9f84a7b3 | Eu te invoco, meu Deus, minha misericórdia, que me fizeste e não te esqueceste de mim, embora eu me esquecesse de ti.
+a614bf0b | O Senhor chorou pela queda de Jerusalém, e não o teria feito se não a amasse.
+d693c7a2 | Crer, pois, que Jesus Cristo é o Filho de Deus é a verdadeira salvação, é o serviço agradável de uma fé sem fingimento.
+f4a15d96 | Que a alma fraterna ame em mim o que tu ensinas que deve ser amado, e lamente em mim o que tu ensinas que deve ser lamentado.
+69235f0b | A justiça será a nossa regra de retidão, guardando-nos de tropeçar em palavra ou em obra, e guiando-nos no uso das faculdades da nossa alma, bem como na devida consideração por cada pessoa que encontramos.
+1d24af98 | Amemo-nos, pois, também nós uns aos outros de tal modo que, quanto possível, pela solicitude do nosso amor nos ganhemos mutuamente para ter Deus dentro de nós.
+8ba410e1 | A natureza lança um véu de temor ou de vergonha sobre todo o mal.
+14e562d2 | Serve a Deus com lágrimas, para que possas lavar os teus pecados.
+50cf480e | Toda a nossa tarefa nesta vida, irmãos, é curar este olho do coração com o qual Deus pode ser visto.
+4deddb8b | Sendo o Instrutor prático e não teórico, o seu fim é melhorar a alma, não ensiná-la, e formá-la para uma vida virtuosa, não para uma vida intelectual.
+d11d26bd | Rivalizai uns com os outros na oração com santa emulação, com um só coração, pois não lutais uns contra os outros, mas contra o diabo, que é o inimigo comum de todos os santos.
+87336d2c | Voltemo-nos para o Senhor de todo o coração e, exprimindo com verdadeira dor o nosso arrependimento pelo pecado, imploremos a misericórdia de Deus.
+0e936209 | Batamos, e o porteiro, que é Cristo, estará aqui para se revelar.
+3914e559 | De tudo isto é evidente que Deus não buscava deles sacrifícios e holocaustos, mas fé, obediência e justiça, por causa da sua salvação.
+a3a3f8c7 | Nada é tão odioso a Deus como uma mente impudica e uma alma impura.
+db89e399 | Nunca as coisas do céu se calaram nos louvores do seu Criador, nunca as da terra deixaram de louvar a Deus.
+ab97b868 | A caridade parecia uma simples palavra vistosa, servindo de adorno a quem a usava, enquanto tal sentimento não se encontrava realmente no coração do homem.
+184d3588 | Mantenhamo-nos, pois, no caminho reto, que é Cristo, e, com ele como guia e salvador, desviemos o coração e a mente dos ciclos irreais e vãos dos ímpios.
+c0068c96 | Um bom amigo na tribulação dá-se a conhecer a quem o ama.
+44115573 | Quem deseja, pois, escapar ao castigo eterno, não seja apenas batizado, mas também justificado em Cristo, e assim passe verdadeiramente do diabo para Cristo.
+4ee12525 | A pecadora não precisou de suplicar a nosso Senhor com os lábios, porque cria que ele conhecia, como Deus, as súplicas escondidas nas suas lágrimas.
+9993e2c7 | À tua graça o atribuo, e à tua misericórdia, que tenhas derretido o meu pecado como se fosse gelo.
+f12ad3e7 | Não desprezemos, peço-vos, a tal ponto a nossa própria segurança; temamos a Deus como tememos o homem.
+2c964d8a | Também eu sou imagem de Deus, da glória celeste, ainda que esteja posto na terra.
+975e30fa | A vontade de Deus é por vezes que estejas são, por vezes que estejas doente.
+4a5887b3 | Para mim nada é mais temível do que não temer as ameaças que o Senhor dirigiu contra os que blasfemam contra o Espírito.
+1c47353a | O amor não te podia ser recomendado com mais força do que sendo chamado Deus.
+7e3cbdf0 | Consideremos na nossa alma que o Senhor está connosco, ele que pôs em fuga os espíritos maus e quebrou o seu poder.
+dede9ae9 | Que se tornem corpo de Cristo, se querem viver do Espírito de Cristo.
+04394e17 | Paciente foi, pois, Deus quando o homem caiu em falta, prevendo a vitória que lhe seria concedida por meio do Verbo.
+10beebba | Ao mesmo tempo há um estímulo à humildade e uma esperança para o futuro.
+e570b1c2 | A alma invisível é guardada pelo corpo visível, e os cristãos são de facto conhecidos como estando no mundo, mas a sua piedade permanece invisível.
+c07b3f54 | Não nos admiremos, pois, de que Deus o tenha feito, mas amemo-lo porque o fez no meio de nós e para a nossa restauração.
+5d991a6b | O pecado trouxe ao mundo a morte e a dor, e ambas tendem à sua cura.
+31e0ee4e | O amor de Deus e o temor do inferno quebrarão facilmente tais laços.
+1afd616b | Cristo houve por bem chamar aos nossos sofrimentos pelo nome da Cruz.
+d3b82672 | Quem quiser ouvir a doutrina, limpe o campo da sua vontade, para que a boa semente não caia entre os espinhos das vãs indagações.
+9a9a74bd | Acautela-te, pois, para não fechares a ti mesmo o perdão de Deus pelos teus gravíssimos pecados, por causa dos pecados leves e triviais cometidos contra ti.
+87f67758 | Consideremos que nos é proposta a grande empresa da misericórdia; perdoemos as ofensas que nos fazem, para que também nós alcancemos o perdão, e pela bondade acumulemos um tesouro de bondade.
+261eeef4 | O diabo suportou com impaciência que o homem fosse feito à imagem de Deus.
+dccf83c8 | Dele saíam palavras breves e concisas, pois não era um sofista, mas a sua palavra era o poder de Deus.
+c473b18a | O temor parece próprio dos fracos, mas o Senhor é o apoio dos que o temem.
+6c156e51 | Oramos em segredo quando, do coração e com mente fervorosa, revelamos as nossas súplicas só a Deus, de modo que nenhum poder hostil consiga sequer descobrir o carácter da nossa súplica.
+fa1fdd36 | A paz presente deve, pois, ser tida como algo que se ama e ao mesmo tempo se tem em pouco, não aconteça que, amada sem medida, a mente de quem a ama seja apanhada em falta.
+2f0b83a9 | Comamos, pois, o pão da sabedoria e saciemo-nos da palavra de Deus.
+03b11d94 | Suplico-vos, pois, pela misericórdia de Cristo, que me perdoeis naquilo em que vos ofendi, e não pagueis mal com mal ofendendo-me por vossa vez.
+52804c4c | Guardemo-nos da abundância deste vinho, porque, quando a carne se embriaga, a mente vacila, o coração hesita, o coração é levado de um lado para o outro.
+b4589766 | Deus é bom, e belo, e bem-aventurado, e isso no grau melhor e mais belo.
+4b299929 | Deus, a quem nos confiámos, sem dúvida nos prestará auxílio e nos livrará destes apertos, contanto que creiamos e lhe supliquemos com toda a devoção.
+8a36647e | Consideremos e guardemos no coração que, enquanto o Senhor está connosco, os nossos inimigos não nos podem fazer mal.
+514ce525 | Que se veja, que se prove a si mesmo diante dos olhos de Deus, que veja se há nele amor à paz e à unidade, amor à Igreja que está espalhada por toda a terra.
+6a6669e1 | Sim, porque uma palavra das divinas Escrituras, feita ressoar ao ouvido, amolece mais do que o fogo a alma endurecida e torna-a apta para todo o bem.
+85ff4d8b | Irmãos, nunca me sacio de falar da caridade em nome do Senhor.
+c91ff486 | Alegremo-nos no Senhor, caríssimos, e regozijemo-nos com alegria espiritual, porque amanheceu para nós o dia da redenção sempre nova, da antiga preparação, da felicidade eterna.
+6d23ad53 | Mas todos os que sabem amar no espírito não precisam da carne para fomentar o afeto, antes são levados à comunhão espiritual na comunidade da fé.
+6a32dc89 | Amemo-nos, pois, todos uns aos outros em concórdia, e que ninguém olhe para o seu próximo segundo a carne, mas em Cristo Jesus.
+a6cd849c | Em verdade, os sensuais são dignos de lágrimas, pois engordam o que os envolve, quero dizer o corpo, e não cuidam da alma que há de prestar contas.
+8a02f8bd | Que a tua alma ressuscite da iniquidade por aquilo que é Deus, o teu corpo da corrupção por aquilo que é homem.
+a050a02b | A oração é uma arma poderosa, se for feita com a disposição conveniente.
+b7a97d53 | A Igreja é amada por causa do próximo, mas Deus por causa de Deus.
+92089cc2 | Guarda o seu temor no teu coração e alista todos para se unirem a ti nas tuas orações, pois grande é o auxílio dos que conseguem mover Deus pela sua insistência.
+2f0919ba | Domina a tua própria vontade, e nada de mau sairá de nenhum dos teus membros.
+7fdf9a7a | Conservemos, pois, a modéstia e aquela moderação que acrescenta beleza a toda a vida.
+59954f0f | Humilha, pois, também tu o teu coração, para que atraias Deus a ti.
+4580d620 | Cristo é, pois, o Filho unigénito de Deus e o Criador do mundo.
+83ffe0a7 | A oração, dirigida com pureza de um coração fiel, sobe como incenso de um altar santificado.
+d72bf661 | A fé, pois, e o conhecimento da verdade tornam a alma que os escolhe sempre uniforme e serena.
+51e2fc9e | Pergunta-te, pois, quanto progrediste na caridade, e o que o teu coração te responder, para que conheças a medida do teu progresso.
+f2076214 | Numa palavra, o cristão caracteriza-se pela compostura, a tranquilidade, a calma e a paz.
+37689f09 | Expulsa do teu coração os maus pensamentos, sê como Deus te fez, e antes darás graças ao teu Criador.
+174d273a | Assim poderíamos expulsar dos nossos corações esta paixão tão nociva, de modo que, pela meditação espiritual, mantenhamos a mente sempre ocupada com a esperança do futuro e a contemplação da bem-aventurança prometida.
+c8c27f77 | Ó glória inefável da Paixão, na qual estão contidos o tribunal do Senhor, o juízo do mundo e o poder do Crucificado!
+0f9082d4 | Estejamos apenas de acordo com o nosso próprio coração, e a Sagrada Escritura em parte alguma estará em desacordo consigo mesma.
+218501da | Devemos também repetir especialmente o Credo, como selo sobre os nossos corações, todos os dias, antes do amanhecer, e recorrer a ele em pensamento sempre que temermos alguma coisa.
+3505d22f | Inquietava-me no espírito, impacientíssimo comigo mesmo por não entrar na tua vontade e na tua aliança, ó meu Deus, na qual todos os meus ossos me clamavam que entrasse, exaltando-a até ao céu.
+9703e19d | Não nos enganemos, pois, nem procuremos por todos os meios a vida cómoda.
+abf4f69d | Amamos, pois, a Deus pelo que ele é em si mesmo, e a nós e ao nosso próximo por causa dele.
+8b311217 | Uma dieta frugal e temperada é boa para o corpo e para a alma.
+2b091c24 | Quem não tem caridade, pois, nega que Cristo veio na carne.
+dbc91855 | Depois deve tomar-se o jugo da obediência e da sujeição com simplicidade de coração, sem fingimento algum, de modo que, fora das ordens do abade, nenhuma vontade própria viva em nós.
+9f0311bd | Despojemo-nos das fantasias, libertemo-nos dos sonhos desta vida presente, deixemos o seu sono profundo e vistamo-nos da virtude como de uma veste.
+8a151fb3 | Deus introduziu a nossa raça na comunhão comunicando primeiro o que era seu, quando deu o seu próprio Verbo, comum a todos, e fez todas as coisas para todos.
+0e4f93b5 | Devemos ter cuidado para não fecharmos nos nossos cofres o bem-estar dos necessitados, nem sepultarmos, como num sepulcro, a vida dos pobres.
+b9add229 | Quem quiser ser sábio e feliz, ouça a voz de Deus, aprenda a justiça, compreenda o mistério do seu nascimento, despreze as coisas humanas, abrace as divinas, para alcançar aquele bem supremo para o qual nasceu.
+41267b74 | Ainda assim, com tranquilidade de coração, devem reconhecer a Deus como autor de todos os seus dons.
+f926d281 | Num caso trai-se a verdade; no outro comete-se o pecado de mentir.
+619fa8bd | Cristo, só por quem se opera a verdadeira purificação da alma.
+e1e696c8 | Esteja Deus diante dos nossos olhos, no nosso coração, com cuja ajuda interior podemos vencer a dor da nossa carne e os tormentos aplicados ao nosso corpo.
+d31a1ff3 | Exercitemo-nos no amor de Deus e do próximo, para voltarmos à caridade.
+2fb2348b | Recriados e renascidos do Espírito pela misericórdia de Deus, imitemos o que um dia seremos.
+72cd2d39 | O orvalho do céu e o jejum severo apagam numa jovem a chama da paixão e fazem que a sua alma, mesmo na morada terrena, viva a vida angélica.
+e1cba79f | Deus mandou também que, se alguma vez dermos um banquete, convidemos para ele os que não nos podem convidar por sua vez e assim recompensar-nos, para que nenhuma ação da nossa vida fique sem o exercício da misericórdia.
+bb7bb9b3 | A luz não é útil a si mesma, nem o fermento, nem o sal, mas mostram a sua utilidade para com os outros; assim nos é pedido que façamos o bem, não só a nós mesmos, mas aos outros.
+7c99c9a6 | Tem amor, com o qual, como com cola, a tua alma fique colada atrás de Deus.
+2244f1b1 | Não é pequeno o poder das lágrimas da viúva: é capaz de abrir o próprio céu.
+30c96966 | Não julgues a coisa pelo gosto, mas pela fé, plenamente seguro e sem dúvida de que te foi concedido o Corpo e o Sangue de Cristo.
+b20a4bbe | O amor, pois, é algo puro e digno de Deus, e a sua obra é a comunicação.
+ebc1b73d | Quem se esforça, pois, por alcançar a perfeição do ensino evangélico, esse, vivendo sob a graça, não é oprimido pelo domínio do pecado, pois estar sob a graça é fazer o que a graça manda.
+81c1bfeb | Precisamos de muita penitência, amados, de muita oração, de muita paciência, de muita perseverança, para podermos alcançar os bens que nos foram prometidos.
+9fb3c43f | Arrependamo-nos, pois, e passemos da ignorância ao conhecimento, da insensatez à sabedoria, da devassidão ao domínio de si, da injustiça à justiça, da impiedade a Deus.
+5298de12 | O peito deve ser limpo de toda a mancha, para que seja templo de Deus, que não é iluminado pelo brilho do ouro ou do marfim, mas pelo esplendor da fé e da pureza.
+3b12b485 | O homem bom, pois, nunca pode estar em apuros enquanto conservar intacta a sua confissão para com Deus.
+de2648cd | Ama o que Deus fez; não ames o que o próprio homem fez.
+061ca297 | O povo fez um bezerro, e contudo Deus não deixou de mostrar a sua bondade.
+bc9e46ef | Ó fiel de vida solitária e praticante da verdadeira religião, aprende as lições da conduta evangélica, do domínio do corpo, do espírito manso, da pureza de mente, da destruição do orgulho.
+5c70f66c | Odeia o pecado e a iniquidade, para que te unas a Deus, que os odeia tal como tu.
+89606839 | Na verdade, um espírito que perdoa tem muitas vezes grande poder salvador, refreando o malfeitor pela vergonha e trazendo-o de volta do temor ao amor, um estado de alma muito mais seguro.
+73a34262 | De agora em diante só a ti amo, só a ti sigo, só a ti busco, só a ti estou pronto a servir, porque só tu és Senhor por justo título; do teu domínio desejo ser.
+a666f160 | Empresta-me os olhos da alma, e mostrar-te-ei a nudez da alma.
+d2f0bff6 | Conforma a tua alma à postura do teu rosto e do teu corpo.
+aac01c61 | Deus deu-nos no princípio uma vida livre de cuidados e isenta de trabalho.
+0141b77b | Rezemos a sua oração com pureza, para que tenha acesso ao Senhor da Majestade.
+5934db42 | Pensai, examinai, interrogai os vossos corações, joeirai as vossas consciências, vede se pode haver pecados que não sejam ou de desejo ou de temor.
+b271057c | A oração, o jejum e a esmola são os três deveres que abrangem a vida do cristão.
+8a779bfa | Tendo já começado a desejar a vinda de Cristo, a alma casta que deseja o abraço do Esposo renuncia ao adúltero e torna-se virgem por dentro pela fé, pela esperança e pela caridade.
+96a28051 | Toda a virtude é coisa boa, mas sobretudo a brandura e a mansidão.
+80f00477 | Seja ofício do amor apascentar o rebanho do Senhor, se foi sinal do temor negar o Pastor.
+07f2a8ed | Haja, pois, dois caminhos de vida santíssima: que um assegure o bem de quem o pratica, e o outro também o do seu próximo.
+953c9841 | Que ninguém seja menos bom por Deus ser mais bom, repetindo o seu pecado tantas vezes quantas é perdoado.
+c5b72b94 | Em todos estes livros, os que temem a Deus e são de disposição mansa e piedosa buscam a vontade de Deus.
+fc7a620e | A alma do sacerdote deve brilhar como uma luz que resplandece sobre o mundo inteiro.
+298b0e8a | Ponhamos o melhor da nossa atenção e, com a ajuda do Senhor, busquemos a Deus.
+f9285040 | Pelo contrário, se te é indiferente a virtude da alma, ainda que fosses o mais poderoso dos homens, serás facilmente vencido por todos os que te assaltarem.
+6463ffcb | Os bens do homem multiplicam-se, de facto, por estes meios injustos e miseráveis, mas a riqueza da alma decai, porque a usura do dinheiro é a morte da alma.
+0fe09452 | Só as coisas que pertencem à virtude e ao Espírito permaneceram em vós para glória.
+be67463b | Nada direi sobre a minha saúde até ter visto aquela Beleza.
+ad253239 | O orgulho opõe-se à humildade, e por ele Satanás perdeu a sua eminência de arcanjo.
+0d02b702 | Deixai-me dizer, porém, que a fonte destes males é o orgulho e o desejo dos louvores dos homens, que também produz frequentemente a hipocrisia.
+64c7cd18 | Que a tua língua não conheça outro tema senão Cristo, que não passe pelos teus lábios nenhum som que não seja santo, e que as tuas palavras reproduzam sempre aquela doçura de que a tua avó e a tua mãe te deram exemplo.
+90c726fc | Lembra-te de que entre os preceitos do Senhor não há nenhum mais difícil e mais digno de admiração do que o de cada um amar os seus inimigos.
+3d5c2295 | Não sabemos escolher o que é bom para as nossas almas, nem fixar os limites da vida do homem.
+ae560e5d | Acompanha com caridade o defunto, com dor e com ofertas, e reza para que tenha descanso no lugar oculto para onde vai.
+f414596a | Deus fez-te amigo e concedeu-te todos os seus bens, para que procedas como amigo.
+798c0cc8 | Fujamos todos para Cristo e apelemos contra o pecado a Deus como nosso libertador.
+d7d5bff5 | A restauração à imagem divina em que fomos feitos só é possível imitando a vontade de Deus.
+4cffb27c | Deus não permita que assim seja aquela outra vida, onde a própria verdade é a vida da alma, onde ninguém engana e ninguém é enganado.
+23bec909 | No amor de Deus não há excesso, mas no amor do mundo tudo é nocivo.
+b3548be1 | Deus, o Bom e Belo, em quem, de quem e por quem são boas e belas todas as coisas que em algum lugar são boas e belas.
+ea4baf67 | Arrancar algo a um amigo é roubo, mas defraudar a Igreja é sacrilégio.
+0f7e28c8 | O Senhor do mundo, que oferece um Reino eterno, não busca um temporal.
+3a166764 | Somos castigados também pelo chicote da nossa própria voz, quando dizemos coisas pelas quais a nossa alma é ferida de morte e a nossa mente gravemente magoada.
+adc19be8 | A modéstia cristã exige por vezes calar até diante dos amigos e cultivar em paz a humildade, quando renovar uma antiga amizade nos exporia à acusação de procurar o nosso próprio interesse.
+47acb0ec | Devo ser sepultado com Cristo, ressuscitar com Cristo, ser co-herdeiro com Cristo, tornar-me filho de Deus, mais ainda, o próprio Deus.
+8d80945a | Do mesmo modo, quando derramam lágrimas por ti, é Cristo quem sofre, Cristo quem roga ao Pai misericórdia.
+d2b1a697 | Que não fique preso o teu amor, pelo qual podes abrir caminho até Deus e unir-te àquele que te criou.
+c4d2d29f | Que o coração confesse por dentro o que a boca pronuncia; que a alma sinta o que a voz diz.
+c8ec11b8 | A fé é um bem interior e, sem esquadrinhar a Deus, confessa a sua existência e glorifica-o como existente.
+c0dfccfa | Receba-nos a água que abre o céu, protege os fracos, esconde a morte, faz mártires.
+6a8e2501 | Que a arte receba a sua parte de louvor, mas que não engane o homem fazendo-se passar pela verdade.
+c5caffe5 | Sim, nenhuma tiara cravejada de joias cingida à cabeça a reveste de tanta glória como uma cadeia de ferro por amor de Cristo.
+ce9911d3 | Que a fragilidade humana ceda, pois, diante da glória de Deus, e se reconheça sempre incapaz de desdobrar as suas obras de misericórdia.
+933f0c32 | Sempre que há ódio na tua alma, grande é a paz do Enganador.
+41ea01b7 | Amados, Deus, que ama o homem e é benfeitor, faz e dispõe todas as coisas para que brilhemos na virtude, como quem deseja que sejamos bem aprovados por ele.
+ed679d45 | Orai também pelos reis, pelos potentados e pelos príncipes, e pelos que vos perseguem e odeiam, e pelos inimigos da cruz, para que o vosso fruto seja manifesto a todos e sejais perfeitos nele.
+f7d0d45a | Deus não quer que escutemos com descuido as palavras e sentenças contidas nas Escrituras, mas com muita atenção.
+0002078b | Que o sábio mostre a sua sabedoria, não com palavras, mas com boas obras.
+c4531be4 | Não nos aflijamos, pois, amados, nem desanimemos por causa da tribulação presente, mas admiremos o plano bem traçado da sabedoria de Deus.
+e54f6d82 | O amor do mundo não se harmoniza com o amor de Deus, nem entra na aliança dos filhos de Deus quem não quer separar-se dos filhos desta geração.
+e63cce64 | Subimos ao céu se pensamos em Deus, que pôs no coração degraus para subir.
+a7c0ede0 | Por todos os lados, pois, estamos obrigados ao dever de exercitar a paciência, venha de onde vier a repreensão do Senhor que merecemos, seja pelos nossos próprios erros, seja pelas ciladas do Maligno.
+53a0fea8 | O espírito fiel e religioso deve, pois, desejar as coisas celestes e, ávido das promessas divinas, elevar-se ao amor do Bem incorruptível e à esperança da Luz verdadeira.
+720661ce | Deus morreu para que, por uma espécie de contrato celeste, se fizesse uma troca, e o homem não visse a morte.
+db1a38b4 | A misericórdia em Deus não diminui o poder, nem a reconciliação da criatura que ele ama é uma diminuição da glória eterna.
+d0f59391 | Nosso Senhor Jesus Cristo, querendo quebrar a cerviz dos soberbos, não procurou o pescador por meio do orador, mas por meio do pescador ganhou o imperador.
+c2bbc7d9 | A mesma obra apresenta, pois, uma diferença, conforme é feita por temor ou realizada por amor, e conforme é operada pela fé ou pelo conhecimento.
+b873ceff | Somos um corpo unido como tal por uma profissão religiosa comum, pela unidade de disciplina e pelo vínculo de uma esperança comum.
+eb210814 | Nada servirá tanto para dividir a Igreja como o amor ao poder.
+665b54da | Lembra-te da morte e não te encolerizes, para que a tua paz não seja forçada.
+3322a22d | Para quem tem entendimento e ama o Senhor como convém amá-lo, haverá maior consolo em ser castigado depois de ter provocado alguém tão amoroso do que em não o ser.
+44ef53dd | Teremos Deus como objeto comum da nossa visão, Deus como nossa posse comum, Deus como nossa paz comum.
+b6bf3b51 | Ir ao mosteiro de um homem santo é passar, por assim dizer, da terra para o céu.
+b02fa7e9 | Sei também que com todo o zelo do amor devemos procurar o bem do nosso próximo, para que empregue retamente a vida presente e assim alcance a vida eterna.
+9bad4d5b | Façamos, pois, tudo o que pudermos para ter connosco o Espírito Santo, e tratemos com muita honra aqueles em cujas mãos foi confiada a sua ação.
+1aebeef5 | Nunca se operariam por nós coisas tais e tão grandes se, pela morte do corpo, a vida da alma fosse destruída.
+2184e0a8 | Os prósperos devem mostrar a sua gratidão a Deus pela generosidade para com os pobres e necessitados.
+0ad62fa2 | Empresta ali onde o teu retorno não pode ser a morte, mas a vida em vez da morte.
+89dbdd9a | Amar-te-ei, Senhor, e dar-te-ei graças, e confessarei o teu nome, porque afastaste de mim estas minhas ações tão más e nefandas.
+87751b7c | Tornemos, pois, bela a nossa alma, se de facto queremos ser ricos.
+2f82272f | Elevar-me-ei acima daquela minha faculdade pela qual me prendo ao corpo e encho de vida toda a sua estrutura.
+e367a7a9 | Todo o cristão, com a aprovação dos seus superiores, deve fazer tudo com razão e segurança, até o comer e o beber, como feito para a glória de Deus.
+1ac50b30 | Todas as coisas louvam a Deus, mas só as coisas que Deus fez.
+e32fb288 | Daí entendemos que somos objeto da atenção de Deus, uma vez que ele se ira quando pecamos.
+cec0109a | O reino de Cristo foi estabelecido em grande fraqueza, para que nada faltasse à glória da sua obra pelo Espírito no seu triunfo sobre as trevas do mundo.
+38c5e9bf | Dá força à nossa vontade, para que não nos afundemos no pecado!
+3ff38c58 | Que não clamem contra mim aqueles a quem já não temo, enquanto te confesso, meu Deus, o que a minha alma deseja, e consinto em repreender os meus maus caminhos para amar os teus bons caminhos.
+4a1a7ff5 | Se a paixão nos inquieta, se a concupiscência nos inquieta, façamos violência à nossa natureza, tornemo-nos mais mansos, trabalhemos um pouco, para descansarmos para sempre.
+a94082fa | Do mesmo modo, aquilo a que se chama vícios na alma não passa de privações do bem natural.
+a67dee11 | Deus, na sua bondade, trouxe do nada à existência o que existe, e tem presciência do que existirá no futuro.
+0eb7b5ce | Uma boca que não sabe jurar depressa saberá ocupar Deus com orações e desferir no diabo um golpe mortal.
+f9526f9a | Oferece antes a Deus aquilo que nenhum inimigo pode levar nem nenhum tirano tirar-te, o que descerá contigo ao túmulo, mais ainda, até ao reino dos céus e aos encantos do paraíso.
+a16050c4 | Tirano cruel é na verdade o amor ao ouro, e terrível em pôr a alma fora de si.
+27405e8d | Que o mesmo tenha lugar na mente dos cristãos, e encontrarás um temor que o amor lança fora, e outro temor, casto, que permanece para sempre.
+c69bea90 | Não é, pois, dar dinheiro, mas dá-lo por misericórdia, o que constitui a esmola.
+6ed12786 | Olha antes para o céu, para cuja contemplação Deus teu Criador te levantou.
+9dfc8a94 | Não procures, pois, tudo de uma vez, mas suavemente e pouco a pouco sobe esta escada que te conduz ao céu.
+abed376c | Durante o tempo que medeia entre a morte do homem e a ressurreição final, a alma habita num retiro oculto, onde goza de descanso ou sofre aflição na exata medida do mérito que ganhou com a vida que levou na terra.
+c2aa14e3 | Um pobre que rouba a outro mais pobre não hesitaria em roubar o rico se pudesse.
+1ef89e98 | Nenhum estado é tão ditoso como aquele em que se está livre do pecado, cheio de inocência e plenamente provido da graça de Deus.
+d34987af | Oremos, pois, também pelos que caíram em algum pecado, para que lhes sejam dadas mansidão e humildade, de modo que se submetam, não a nós, mas à vontade de Deus.
+99270d67 | O pobre de Deus é, pois, pobre de espírito, não de bolsa.
+9d635b57 | Ó acontecimento estranho e espantoso: a sentença que ameaçava com a morte deu à luz a vida!
+3edcdc7f | A Cruz é o sinal da humildade, mas ele, por excesso de orgulho, não reconhece aquilo com que poderia curar-se o inchaço da sua alma.
+9853d97a | Ouvi muitos discursos bons para a alma, mas não consegui descobrir em nenhum dos mestres que a sua vida fosse digna das suas palavras.
+89426309 | Ai, ai! Diz-me pela tua compaixão, Senhor meu Deus, o que és tu para mim.
+85672a53 | Grande é na verdade a fortaleza necessária para levar o nome de Cristo, sustentá-lo bem e carregar a Cruz.
+affe0227 | Senhor nosso Deus, à sombra das tuas asas esperemos; defende-nos e leva-nos.
+c9ff2ec3 | O Senhor levanta o fraco e dá-lhe a graça segundo a sua necessidade.
+72aa90c9 | Ai de mim, que os majestosos usos da Igreja se tornaram meras formas de coisas, e não uma verdade!
+8bf2690d | O teu rosto foi velado para que a tua mente fique doravante livre, não aconteça que o olho, vagueando, faça vaguear também o coração.
+744a8e21 | Submeter o corpo é continência, e também manter sujeitos os maus pensamentos sempre que a alma é perturbada por alguma fantasia falsa e má, e o coração se distrai com vãos cuidados.
+0f058dc4 | A Misericórdia convida-te, a Salvação bate à porta, a Vida chama-te de novo à vida.
+ac3c1984 | Também as orações, depois da leitura, encontram a alma mais fresca e mais vivamente movida pelo amor a Deus.
+f35c5f65 | Não nos envergonhemos, pois, da Cruz do nosso Salvador, mas antes gloriemo-nos nela.
+5ceb1f49 | Não nos aflijamos, pois, amados, pelo medo dos nossos governantes, mas demos graças a Deus porque afastou a nossa indolência e nos tornou mais diligentes.
+5690c0d4 | Esperemos, pois, a Misericórdia, mas a que está nos céus.
+d1c17b16 | Todo o pecado, pois, de qualquer espécie, está incluído nas obras do diabo.
+312462e5 | Deus por natureza não pode pecar, mas quem participa de Deus recebe de Deus esta incapacidade.
+a845115b | A única esperança da nossa vocação nunca é alcançada, pois, se não corrermos para ela com um ânimo unido ao dos nossos próximos.
+0a68bad0 | Tivemos poder, sendo bons, para nos tornarmos maus, e teremos poder, sendo maus, para nos tornarmos bons.
+90300c4a | Peço-vos, pois, igualmente que não procureis a riqueza e a abundância, mas uma boa disposição e a mansidão.
+01194923 | O único objeto de que se deve gozar é o Deus trino, que é o nosso sumo bem e a nossa verdadeira felicidade.
+a2d356fd | Só as virtudes da alma são propriamente nossas, como a esmola e a caridade.
+bd20beef | Não tenho nome a dar aos três senão o Pai, o Filho e o Espírito Santo, um só Deus, um só Todo-Poderoso.
+25f1dd99 | O próprio Cristo levou o ladrão da cruz para o paraíso e, para mostrar que o arrependimento nunca é tardio, transformou a morte de um assassino num martírio.
+43f1f6ee | Usa bem a saúde do corpo, em vista da saúde da alma.
+3ee97149 | Isto é, a fé já o encontrou, mas a esperança ainda o procura.
+93217dd9 | Guarda a tua própria alma, para não seres apanhado, a fim de que, permanecendo na esperança, te tornes herdeiro da salvação eterna.
+88edad13 | Sê justo e bom, e a justiça que procuras seguir-te-á por si mesma.
+101ac8e7 | Que o povo de Deus reconheça, pois, que é uma nova criação em Cristo, e compreenda com toda a vigilância por quem foi adotado e a quem adotou.
+3e338394 | Estejamos sempre em humildade de coração, e que a nossa alegria esteja com ele.
+761bb661 | Não desesperemos, pois; antes, tendo tantos motivos e boas esperanças, ainda que pequemos todos os dias, aproximemo-nos dele suplicando, rogando, pedindo o perdão dos nossos pecados.
+71bd8b30 | O pecador tem de lamentar-se de si mesmo antes de receber o perdão, porque o tempo do arrependimento coincide com o do perigo e do temor.
+3afb7e31 | Os favores de Deus excedem tanto a esperança e a expectativa humanas que muitas vezes não são acreditados.
+2fc93256 | O crescimento da religião na alma deve ser semelhante ao crescimento do corpo, que, embora com o passar dos anos se desenvolva e atinja a sua plena estatura, continua a ser o mesmo.
+302d155c | Cremos, esperamos, e pela nossa fé e esperança unimo-nos no vínculo da caridade.
+ef2d769b | Que o teu bem venha daquele de quem, ao afastar-te, causaste o teu mal.
+4a0a2f33 | Prefiro morrer praticando o bem a viver no mal.
+867b1283 | As minhas boas obras são disposições tuas e dons teus; as minhas más obras são delitos meus e juízos teus.
+896df050 | Escapando de tudo isto, a alma olha no seu último suspiro para uma só coisa: partir na graça de Deus.
+59c7fb94 | Ninguém, pois, podia conceder a incorrupção senão aquele que tinha feito; ninguém restaurar a semelhança de Deus senão a sua própria Imagem; ninguém vivificar senão a Vida; ninguém ensinar senão o Verbo.
+5d460c8f | Contra ciladas como estas, ora, para que não percas a tua herança celeste, para que não percas Cristo teu co-herdeiro, pois estás destinado a viver para sempre com aquele que te fez herdeiro.
+9d7c5d65 | O Deus da paz e Mestre da concórdia, que ensinou a unidade, quis que um orasse assim por todos, tal como ele mesmo nos levou a todos em um.
+297d4e23 | A tua morte vem da tristeza desta vida; vives na esperança de uma vida futura.
+0d2d5a33 | Basta-me como toda a recompensa sofrer o mal por amor de Cristo.
+c3da294c | Que se lembre, pois, do seu Deus, à imagem de quem foi feita, e que o compreenda e o ame.
+b8116399 | Que todos os atos de quem ama os homens sejam amorosos, como foram todos os sofrimentos de Cristo, aos quais nada poderíamos acrescentar de maior do que isto: tendo Deus morrido por nós, recusarmo-nos a perdoar até as mais pequenas ofensas dos nossos semelhantes.
+e0b4c4e2 | A disciplina da caridade, meus irmãos, a sua força, as suas flores, o seu fruto, a sua beleza, o seu agrado, o seu alimento, a sua bebida, o seu manjar, o seu abraço, não conhece saciedade.
+35f395be | Não temais, pois, se a vossa carne for consumida: a alma não se consome.
+6662a9ff | O anjo revela, manifesta e assegura que as nossas súplicas se tornam eficazes pela esmola, que a vida é resgatada dos perigos pela esmola, que as almas são libertadas da morte pela esmola.
+cf82f313 | O temor e o desejo, pois, se forem abatidos à terra, tornar-se-ão vícios, mas serão virtudes se forem referidos às coisas divinas.
+4e226ea1 | Devemos, pois, de acordo com o seu ensino e instrução, tender para isso e ser diligentes em jejuns, vigílias, orações e contrição de coração e de corpo, não aconteça que tudo isto se torne inútil por um ataque desta doença.
+c163fa87 | Sempre que alguém é justo, não por necessidade nem por temor ou esperança, mas por livre escolha, a isto se chama o caminho real, por onde anda a raça real.
+a1925c0a | Nós próprios não pedimos contas do que foi feito por necessidade e à força; muito menos Deus, tão cheio de misericórdia e bondade.
+ef75364e | A paz do corpo e da alma é a vida e a saúde bem ordenadas e harmoniosas do ser vivo.
+8f7ed82b | Vive em paz com todos os homens; considera com que disposição Deus te salva.
+7b5ed5b3 | Odiemo-nos a nós mesmos e amemos Cristo, como ele nos amou e se entregou por nós.
+2613d3b3 | Muitas vezes toma-se por bondade uma laxidão desordenada, e tem-se por virtude de zelo espiritual uma ira desenfreada.
+b17d2f74 | Não realizes o desejo da tua alma à margem da lei de Deus.
+3b2d2131 | Que não cessem as obras; busquemos a Deus; que não haja anseio ocioso.
+eef154aa | A saúde dos nossos corpos é uma grande coisa, mas a das nossas almas é tanto maior quanto a alma é melhor do que o corpo.
+8b422af1 | A alma está espalhada por todos os membros do corpo, e os cristãos estão dispersos por todas as cidades do mundo.
+5cae6acf | Oramos quando prometemos que, desprezando as honras do século e desdenhando as riquezas terrenas, nos uniremos ao Senhor com toda a dor de coração e humildade de espírito.
+c842ad3d | Deve dizer-se aos bem-dispostos que, quando contemplam as obras dos seus próximos, voltem ao seu próprio coração, e não presumam de ações que não são suas, nem louvem o bem enquanto se recusam a fazê-lo.
+a77db4b9 | Tal como o corpo, livre de febre, admite a força, assim a alma, se não estiver corrompida pelas paixões, admite a força.
+0ae5dea0 | No Evangelho o fariseu é rejeitado por causa do seu orgulho, e o publicano é aceite por causa da sua humildade.
+b785c6d9 | O homem belo é, pois, o que é justo, temperante e, numa palavra, bom, não o que é rico.
+6dc72686 | A quem Deus confiou muito, mais lhe pedirá.
+35ac2a3f | A virtude é uma vontade conforme a Deus e a Cristo na vida, retamente ordenada para a vida eterna.
+85290bee | Não devemos procurar o nosso tudo nesta vida, mas ter também esperança.
+02c419ab | Para a fé reverente, que confia sem reservas na omnipotência de Deus, os limites da fraqueza humana não são obstáculo.
+69da18b0 | Plantai na vossa alma este bem, e pouco a pouco sereis um paraíso de Deus, muito melhor do que aquele paraíso antigo.
+16592e9b | Aproximemo-nos, pois, dele com santidade de espírito, erguendo para ele mãos puras e sem mancha, amando o nosso Pai clemente e misericordioso, que nos fez participantes das bênçãos dos seus eleitos.
+2c8207d5 | Sê Deus para quem te confessa, sê Senhor para quem te serve, e sê Irmão para quem te ama, para os ganhares a todos!
+16ba1862 | Aflijamo-nos nesta vida passageira, para alcançarmos o descanso naquela que não tem fim.
+97977d30 | Sem hesitação alguma, pois, amemos os nossos inimigos, façamos o bem aos que nos odeiam e oremos pelos que nos perseguem.
+30b54a57 | Bendita, digo, seja a Igreja, que crê que em Cristo há duas substâncias verdadeiras e perfeitas, mas uma só Pessoa, de modo que nem a distinção das naturezas divide a unidade da Pessoa, nem a unidade da Pessoa confunde a distinção das substâncias.
+2bf85442 | O Verbo, uma vez que só a morte podia deter a praga, tomou um corpo mortal que, unido a ele, valesse por todos e, participando da sua imortalidade, detivesse a corrupção do género humano.
+48761dd2 | Entre todas as obras da misericórdia de Deus, caríssimos, que desde o princípio foram concedidas para a salvação dos homens, nenhuma é mais admirável nem mais sublime do que Cristo ter sido crucificado pelo mundo.
+cdd9731f | Distinguimos o Pai, o Filho e o Espírito Santo como três pessoas, mas unimo-los como uma só substância.
+90aa6ae1 | Ao passo que os pacientes, que preferem suportar o mal a cometê-lo por não o suportarem, tornam mais leve o que sofrem pela paciência e escapam ainda a males piores em que se afundariam pela impaciência.
+881c28a7 | Deus não formou a natureza do homem de tal modo que ele tenha qualquer necessidade de pecar, pois, se assim fosse, não existiria o castigo.
+95e68382 | Tenhamos, pois, esta disposição: saber que a atitude de procurar a verdade é mais segura do que a que presume conhecer o que desconhece.
+a2c3c0bc | As coisas que são boas para a alma são más para o corpo, a saber, fugir das riquezas, proibir-se os prazeres, desprezar a dor e a morte.
+58e6a2a9 | Repara com que fim Cristo te mandou amar os teus inimigos.
+e5d9f3dd | Algo de Cristo está em nós, e contudo Cristo está no céu, à direita de seu Pai.
+3a982045 | Escutemos, a ver se porventura ele consola, levanta, dá esperança, para que não desfaleçamos no caminho.
+4d747827 | Também a ti, pois, Deus deu, para que negocies em vista do céu.
+6267dcb9 | Baste o que foi dito acerca da caridade, sem a qual não pode haver em nós verdadeira paciência, porque nos bons é o amor de Deus que tudo suporta, como nos maus a cobiça do mundo.
+f79ba020 | Onde há esmola, o diabo não se atreve a aproximar-se, nem qualquer outra coisa má.
+25e89234 | Sempre que a mente se conhece e se ama a si mesma, o seu verbo une-se a ela pelo amor.
+421260d8 | Revistamo-nos de concórdia e humildade, exercitando sempre o domínio de nós mesmos, afastando-nos de toda a murmuração e maledicência, justificados pelas nossas obras e não pelas nossas palavras.
+ccad0dc9 | Com o corpo caminhamos na terra; com o coração habitamos no céu.
+e96e2637 | Deus, quanto mais indulgente e bom é sempre com afeto de Pai, tanto mais deve ser temido com a majestade de juiz.
+5c010395 | Ai da prosperidade deste mundo, uma e outra vez, pelo medo da desgraça e pela corrupção da alegria!
+3519f599 | Contigo fugirei, para ganhar em ti a Vida em todo o lugar.
+3d37061f | Olha para todas as coisas de modo a agradar a Deus e louvar o Criador.
+b6ec0c72 | Não temamos, pois, a morte; temamos só o pecado, e aflijamo-nos por causa dele.
+0333d8e0 | Mais aceite é o golpe da caridade do que a esmola do orgulho.
+d56f5d75 | Ama-a, pois, não tanto por ela como por Cristo.
+9f17c24d | Nós que nos reunimos, alimentemo-nos do banquete de Deus, e que a nossa alegria seja a sua palavra.
+92c50db9 | Não digamos no nosso coração uma palavra injusta que julguemos poder esconder no silêncio, porque ouve o que é dito em segredo aquele que fez as coisas secretas, conhece os segredos do coração e pôs dentro os sentimentos.
+18754a38 | Lembra-te por mim, meu Deus, só disto: que não me propus nenhum outro além de ti!
+38f5a9e6 | O corpo cego não abre agora os olhos por um milagre do Senhor, mas o coração cego abre os olhos à palavra do Senhor.
+5aa63e04 | Oremos, pois, amados irmãos, como Deus nosso Mestre nos ensinou.
+33f89890 | Nenhuma das coisas penosas desta vida presente pode cravar as suas presas naquela alma elevada que é verdadeiramente filosófica: nem a inimizade, nem as acusações, nem as calúnias, nem os perigos, nem as conspirações.
+57a61390 | Esperemos sempre com solicitude e cautela a vinda repentina do Senhor, para que, quando bater, a nossa fé esteja em vigília e receba do Senhor a recompensa da nossa vigilância.
+ee9e089e | Vendemo-nos pelo consentimento ao pecado; somos redimidos na fé da justiça.
+2ca575f5 | Em todo o caso, não teremos medo quando lutarmos pela Trindade com a ajuda da Trindade.
+5402fe26 | Santifica, pois, a tua alma, santifica o teu corpo, tendo estas coisas sempre no teu coração e na tua língua.
+7a760b6c | A nossa esperança, irmãos, não é deste tempo presente, nem deste mundo, nem está naquela felicidade com que se cegam os homens que esquecem Deus.
+82c1b7db | Um homem ri-se da morte, é alheio ao temor e ao tremor, não cobiça mais do que tem.
+8fbbce7e | Toda a concupiscência e todo o vaguear inconstante do coração são uma espécie de alimento para a alma, que a nutre de manjares nocivos, mas a deixa depois sem parte no pão celeste e no alimento verdadeiramente sólido.
+52e36da4 | Quem entende, pois, que está neste mundo despojado e desolado enquanto peregrina longe do seu Senhor, tem o cuidado de confiar a sua viuvez, por assim dizer, ao seu Deus como escudo, em oração contínua e fervorosíssima.
+a417988d | Ama a pureza de uma vida casta, porque Cristo é Filho de uma virgem.
+c91b0167 | Que Cristo vos dê a graça de escutar e calar, de entender e assim falar.
+7ab79201 | Pela mesma razão pela qual te foi concedido tão grande privilégio, por essa mesma razão perdoa ao teu próximo.
+de9db6f2 | Antes de mais, pois, é necessário que o temor de Deus nos leve a procurar o conhecimento da sua vontade: o que nos manda desejar e o que evitar.
+10b8b82f | Quem ama a morada que está no céu não se afadigue na construção de barro que há de cair.
+5e0aed89 | Cristo, pois, foi enviado por Deus, e os apóstolos por Cristo.
+65c68eba | A ascensão de Cristo deu-nos maiores privilégios e alegrias do que aqueles que o diabo nos tinha tirado.
+fcb6828a | A racionalidade e a ordem do universo provam que ele é obra da Razão ou Verbo de Deus.
+7dad64ff | A origem e a grandeza da paciência procedem de Deus como seu autor.
+11b78b12 | Sou um instrumento de Deus, um instrumento racional, um instrumento afinado e tangido por aquele hábil artista, o Espírito.
+90a9a748 | Na parte que permanece no céu está a felicidade dos anjos; na parte que peregrina neste mundo, a esperança dos justos.
+cf2e4d06 | Arrependamo-nos apenas de todo o coração, para podermos conter Deus de todo o coração.
+64c9a717 | Peço-vos, amados irmãos, que cada um confesse o seu próprio pecado enquanto quem pecou ainda está neste mundo, enquanto a sua confissão pode ser recebida, enquanto a satisfação e a remissão feitas pelos sacerdotes são agradáveis ao Senhor.
+4f21b8c2 | A esperança e a paciência hão de ser os bordões em que nos apoiamos sempre que estivermos cansados das provações do mundo.
+cf88f4d9 | Acrescento que os nossos corações são purificados pela fé, porque a visão de Deus nos é prometida como recompensa da fé.
+49f2743d | Tira a boa vontade do alcance dos homens, e é como se se tivesse retirado o sol do mundo.
+45b0ae0e | Do mesmo modo, na Igreja ou em qualquer âmbito da vida humana, quem quer parecer o que não é, é um hipócrita.
+4b1b4f7b | Afastai dos vossos corações todo o mau pensamento, e aquela idade de ouro voltará logo para vós, à qual não podeis chegar por nenhum outro meio senão começando a adorar o Deus verdadeiro.
+b7598958 | Permaneçamos, pois, irmãos, na esperança, entreguemo-nos e esperemos, para que o Deus de todos veja o nosso propósito, nos purifique dos nossos pecados, nos dê boas esperanças sobre o nosso estado e nos conceda o arrependimento que traz a salvação.
+caa1c3ff | Que a divina Escritura esteja sempre nas tuas mãos, e entrega-te tão frequentemente à oração que as setas de maus pensamentos que sempre assaltam os jovens encontrem nela um escudo que as repila.
+52e51b0a | Sê um cambista aprovado, retém o que é bom, abstém-te de toda a forma de mal.
+5f79cd6c | Não sejamos, peço-vos, não sejamos tão preguiçosos nem tão inertes; não troquemos a salvação de Deus por uma vida cómoda, mas negociemos com ela e aumentemo-la.
+5926246b | Nada falta naquela União suprema que abrange, no Pai, no Filho e no Espírito Santo, a infinitude no Eterno, a sua semelhança na sua Imagem expressa, o nosso gozo dele no Dom.
+1badf7b6 | A razão, pois, por que ele não vê a Deus é que não tem amor.
+9d2263b3 | Nada há agora mais raro do que o trato espiritual com um irmão, uma palavra de paz e uma comunhão espiritual como a que encontrei em ti.
+f9926d3e | Depois da queda, porém, era necessário um exercício mais abundante da misericórdia de Deus, porque a própria vontade tinha de ser libertada da escravidão em que a mantinham o pecado e a morte.
+8b12082a | Ocupa-te dos assuntos de Deus, e ele cuidará dos teus!
+3578cbb0 | Devemos entender, pois, que quem ama já tem o Espírito Santo e, pelo que tem, torna-se digno de uma posse mais plena, para que, tendo mais, ame mais.
+120d9abe | Sabe-se que o jejum excessivo não só mina a constância da alma, mas também enfraquece a força das orações por puro cansaço do corpo.
+95a1216c | Clamarei com confiança a partir do teu oráculo: Quão maravilhosas são as tuas obras, Senhor; todas as fizeste com sabedoria!
+b4e188b9 | Tudo depende, de facto, de Deus, mas não de modo que o nosso livre-arbítrio seja impedido.
+6885f370 | Deus, para quem a fé nos desperta, a esperança nos eleva e com quem o amor nos une.
+be30ddab | A Igreja de Cristo foi fundada derramando o seu próprio sangue, não o dos outros; suportando ultrajes, não os infligindo.
+5e430a3f | Unamo-nos, pois, aos que cultivam a paz com piedade, e não aos que hipocritamente dizem desejá-la.
+300c1e8c | Tenhamos apenas a nossa alma em boa ordem, e não haverá dano de fora.
+9931f4b6 | Sê pobre em espírito, contrito e tremente diante da palavra de Deus, e tu mesmo serás feito aquilo que procuras.
+baae2287 | Fixemos o olhar no sangue de Cristo, e vejamos quão precioso é para Deus esse sangue que, derramado pela nossa salvação, ofereceu ao mundo inteiro a graça do arrependimento.
+19979e0a | Pensa no reino celeste, no qual o Senhor não admite senão os que são de um só coração e uma só alma.
+5da6a79d | Grande bem nos teria feito isto, se tivéssemos invocado Deus só quando devíamos e para aquilo que devíamos.
+2b2da142 | Nenhuma pessoa sensata decidirá contra a razão, nenhum cristão contra as Escrituras, nenhuma pessoa pacífica contra a Igreja.
+ecb1a0a1 | Deus, porém, cheio de amor ao homem, condescende até com isto e, se assim fizermos, promete-nos muitos bens.
+d1bf55fc | Recordarei agora as minhas torpezas passadas e as corrupções carnais da minha alma, não porque as ame, mas para te amar a ti, meu Deus.
+c03ce69e | Renunciemos à paixão pelas riquezas, à ânsia de glória, suplicando a Deus que estenda a sua mão e levante os nossos membros caídos.
+279f2eed | Hoje o Verbo de Deus apareceu revestido de carne, e aquilo que nunca tinha sido visível a olhos humanos começou a ser também tangível às nossas mãos.
+394df356 | O pecado trouxe-nos estas duas coisas: a tristeza e a morte.
+b3519b07 | Fecha, pois, ao diabo a porta do temor e do desejo; abre-a a Cristo.
+e04a90a6 | O homem nada tem que não venha de Deus; por isso não será altivo.
+aa7a73cb | Não queiras parecer muito devota nem mais humilde do que o necessário, não aconteça que procures a glória fugindo dela.
+e7ccecb2 | Não pedimos aos pobres tal ou tal número de talentos de ouro; isso pedimo-lo aos ricos.
+571b95e5 | Que o sábio, pois, mostre a sua sabedoria não só em palavras, mas em boas obras.
+10d387c2 | O reino dos céus, o descanso eterno, a glória juntamente com Cristo, a herança, a fraternidade, dez mil bens que é impossível nomear.
+60ed8a78 | Glória a ti, que puseste a tua cruz como ponte sobre a morte, para que as almas passassem por ela da morada dos mortos para a morada da vida!
+f7b71d3f | Também a misericórdia é coisa boa, porque torna os homens perfeitos, na medida em que imita o Pai perfeito.
+fe6a215d | A nossa única esperança, a nossa única confiança, a nossa única promessa segura é a tua misericórdia.
+c32b7344 | Não fosse a nossa fé em Cristo elevar-nos ao céu e prometer a eternidade às nossas almas, as condições físicas da vida são as mesmas para nós e para os animais.
+b111f196 | Que cada um se examine enquanto é tempo, e veja onde está, e ou persevere no bem ou se afaste do mal.
+5a95c3f6 | Considero mais desejável sofrer o mal por Cristo do que receber honra das mãos de Cristo.
+4e9fe6fa | As tribulações do meu coração multiplicaram-se pela abundância da iniquidade e pelo arrefecimento do amor.
+ba09dba6 | A alma do homem é, como todos reconhecem, a parte melhor do homem, e o corpo a inferior.
+cf1ef5c2 | Sejamos humildes e mansos, para herdarmos a terra da vida.
+8d56b6e5 | Agora amamos a Deus pela fé; então amá-lo-emos pela visão.
+76bb7cc7 | As armas do justo são a sabedoria espiritual, a temperança, a paciência e o desprezo de todas as coisas presentes.
+261293b2 | A tua alma obedece a Deus que nela está sentado, e ela própria manda nos membros.
+bcbd6487 | Não devemos apresentar a falsidade como verdade, nem esconder a verdade nas trevas, nem encher a mente de assuntos ociosos, emaranhados ou duvidosos.
+fec58afc | Estendamos, pois, a nossa mente para o céu, deixemo-nos prender por esse desejo, revistamo-nos de fogo espiritual, cinjamo-nos da sua chama.
+a8f35400 | O teu coração está torto e a tua vontade pervertida quando a tua vontade vai por um lado e a vontade de Deus por outro.
+2e21c8e2 | Fiquemos, pois, tomados de assombro diante deste amor tão grande de Cristo.
+b49533f4 | Ninguém, pois, espere obter diante de Deus, depois de morto, o mérito que descuidou de assegurar aqui.
+8c3b502d | Podemos dizer com ousadia que os homens que aspiram a coisas melhores têm, quando oram a Deus, dezenas de milhares de potências sagradas do seu lado.
+a1f9a31b | Além disso, todo o homem tem esperança na sua própria consciência na medida em que percebe que chegou ao amor e ao conhecimento de Deus e do seu próximo.
+ac09141b | Precisamos, pois, de fortaleza de alma, e então nada parecerá penoso; mas se a nossa alma é fraca, encontramos em tudo motivo de queixa.
+03e54d19 | Eu tremia de medo e ardia de esperança alternadamente, e alegrava-me na tua misericórdia, ó Pai.
+f1ddeac8 | Deus quis que olhássemos para o céu, e sem dúvida não sem razão.
+b6618475 | Devemos na verdade confessar que Deus é belíssimo, e com uma beleza que, embora transcenda a nossa compreensão, se impõe à nossa perceção.
+e195d8d2 | Estende a tua caridade por toda a terra se queres amar Cristo, porque os membros de Cristo estão por toda a terra.
+c24735ac | Deus não é, pois, vivificado como os corpos pela ação de uma alma que nele habita, mas ele mesmo é a sua própria vida.
+90044585 | Exclui o mau amor do mundo, para que sejas cheio do amor de Deus.
+5d62cac5 | O sofrimento que a mente despreza no seu desejo de glória, o corpo não o sente enquanto a alma o vigoriza.
+4269599a | Recebe tudo o que te sobrevier, suporta na dor e tem paciência na tua humildade.
+4929d123 | Deus deu-nos um corpo de terra para que o levemos connosco para o céu, não para que arrastemos com ele a nossa alma para a terra.
+610247a0 | A alma perturba-se; a alma passa por cima das coisas que hão de passar, até desprezar as coisas terrenas e desejar as eternas.
+dfacf6ad | Não ames a conversa vã, porque a conversa proveitosa para a alma e para o corpo alivia o peso do teu trabalho.
+1df5f5e4 | Aqueles que vires amar estas coisas, une-te a eles, para que por Cristo, que se fez homem a fim de ser Mediador entre Deus e os homens, sejas reconciliado com Deus.
+b527fb47 | Que nenhuma injúria saia da nossa boca, com a qual oramos a Deus.
+8f65801b | Mamon manda-nos ser inimigos de todos os homens; Cristo, pelo contrário, abraçá-los e amá-los a todos.
+28230d7f | A confissão nem sempre é confissão de pecados; também o louvor de Deus se derrama na devoção da confissão.
+e621a809 | Honramos o Pai quando admiramos o seu Filho, o Verbo, a Sabedoria, a Verdade, a Justiça, e tudo o que a Escritura diz que é o Filho de tão grande Pai.
+600bc934 | O teólogo eloquente, quando insiste numa verdade prática, não deve só ensinar para instruir e agradar para manter a atenção, mas também mover o ânimo para submeter a vontade.
+23a0c1ce | Tem sempre os olhos fixos na grande recompensa da paciência, prometida por nosso Senhor Jesus Cristo como paga das obras desta vida.
+219cde50 | Uma coisa é louvar quem fala bem, outra é louvar Aquele que diz a verdade.
+4a124716 | Se perceberes que o teu coração incha, sela o teu peito pondo sobre ele a cruz.
+716bd3f3 | Que a vida dos padres seja, pois, para nós um espelho de virtude, não uma mera coleção de atos sagazes e engenhosos.
+8894aa3f | Que a língua que tocou o Corpo do Senhor não profira nada ofensivo; que se conserve pura; que não se levem maldições sobre ela.
+d28a27df | Nós, cristãos, seremos gloriosos juntamente com Cristo, abençoados por Deus Pai, sempre alegres com delícias perpétuas na presença de Deus e dando sempre graças a Deus.
+ce52fa8e | Considerando a dissolução da alma e do corpo como libertação de todo o mal, aguarda aquele gozo dos bens eternos em que participam todos os santos.
+72421af0 | A morte da alma, pois, dá-se quando Deus a abandona, como a morte do corpo quando a alma o abandona.
+b9e4323e | Honremos o espírito de Cristo, para recebermos dele a graça.
+d94d6e5e | Nada torna tanto um homem amigo como uma língua amável, uma boca que diz coisas boas, uma alma livre de presunção, o desprezo da vanglória e o desdém pelas honras.
+4bda4002 | Chamemos casa ao corpo, e ao espírito chamemos habitante da casa.
+7e73ac82 | Eu chamaria verdadeiro prazer àquele em que a alma não é afetada pela paixão, nem agitada nem dominada pelo corpo.
+85b581b1 | A chama do amor não a apagam as ondas do mundo nem as torrentes da tentação.
+02692984 | Coisa terrível é o pecado, terrível e ruína da alma; e o mal, muitas vezes, pelo seu excesso, transbordou e atacou também os corpos dos homens.
+58079ef1 | Não como um mestre que fala aos seus alunos, nem como um senhor aos seus criados, nem como Deus aos homens, mas como um pai admoesta o Senhor suavemente os seus filhos.
+2cce216e | Escutemos os oráculos de Deus com temor, com temor e muito tremor.
+bf9c8d81 | Longe de um servo de Cristo tal mancha: que a paciência preparada para tentações maiores o abandone nas frívolas.
+7464a341 | Que a luz das tuas boas obras brilhe diante dos homens, e que Cristo não seja blasfemado por tua causa.
+ce02b6aa | Amemo-nos, pois, uns aos outros, uma vez que deste modo amaremos também a Deus, que nos ama.
+23c949f0 | O amor eleva-nos até lá, e o teu bom Espírito levanta a nossa baixeza das portas da morte.
+f987c867 | Para os amantes da verdade nada pode antepor-se a Deus e à esperança nele.
+c856d3b2 | Deus reserva-te o que não quer dar-te depressa, para que aprendas a ansiar com grande desejo pelas grandes coisas.
+ec70f2da | Com efeito, o sacerdote manda a todos naquela hora deixar todos os cuidados desta vida e as preocupações domésticas, e ter o coração no céu com o Deus misericordioso.
+45650dba | Sendo, pois, porção do Santo, façamos tudo o que pertence à santidade, evitando toda a maledicência, todo o abraço abominável e impuro, toda a embriaguez, toda a ânsia de novidades, toda a concupiscência abominável, o detestável adultério e a execrável soberba.
+9c23fa03 | Ninguém pode apagar do céu o decreto divino; ninguém pode apagar da terra a Igreja de Deus.
+f2034c71 | Deus quis que esta fosse a natureza do homem: que desejasse e ansiasse por duas coisas, a religião e a sabedoria.
+f409980e | A parte principal do nosso progresso e da nossa paz interior não deve depender da vontade de outrem, que de modo algum pode estar sujeita à nossa autoridade, mas está antes em nosso próprio poder.
+37a501c9 | Afirmo não só que Deus é misericordioso, mas que nada pode ser mais misericordioso do que ele, e que ordena todas as coisas que nos dizem respeito para o nosso bem.
+d48fe601 | Volta apenas, e enquanto ainda estiveres longe, ele correrá, lançar-se-á ao teu pescoço e, já purificado pelo arrependimento, envolver-te-á em abraços de amor.
+6012b27c | Por causa desta relação de fraternidade, Deus ensina-nos a nunca fazer o mal, mas sempre o bem.
+e1ce9aec | Sabendo, pois, estas coisas, despertemos, glorifiquemos a Deus, não só pela nossa fé, mas também pela nossa vida, pois de outro modo não seria glória, mas blasfémia.
+feb98688 | Quem prestar mesmo uma atenção moderada aos assuntos humanos e à nossa natureza comum reconhecerá que, se não há homem que não queira estar alegre, também não há ninguém que não queira ter paz.
+0cece1f6 | O louvor, o ódio e o amor baseados na beleza física são próprios de almas não disciplinadas.
+339f11a5 | Escuta para te confirmares na esperança, para tua segurança, se te sabes entre os membros de Cristo.
+6c1e7e22 | Em suma, nunca teria havido ninguém que desprezasse esta vida, por breve que seja, ou enfrentasse a morte, se não fosse pela esperança de uma vida mais longa.
+ab755dca | Sempre que pecamos fugimos de Deus, somos como fugitivos, partimos para uma terra estrangeira, como aquele que consumiu os bens paternos e partiu para uma terra estrangeira, que desbaratou toda a fortuna de seu pai e viveu na miséria.
+5be6d5d9 | Conheço casos em que a recuperação do corpo não foi senão o prelúdio da doença da alma.
+33591aa9 | Uma vez que gozamos, pois, de tão grande graça, esforcemo-nos por mostrar uma virtude de vida digna dela e por ter em grande conta a esmola.
+f764e1e0 | Quem quiser fazer a paz será um dos filhos de Deus.
+457fd9ac | A nossa direção na instrução e na disciplina é ofício do Verbo, de quem aprendemos a frugalidade e a humildade, e tudo o que pertence ao amor da verdade, ao amor do homem e ao amor da excelência.
+b15628b2 | A beleza de Basílio era a virtude; a sua grandeza, a teologia; o seu curso, o movimento perpétuo que pelas suas ascensões chegava até Deus; e o seu poder, a sementeira e distribuição da Palavra.
+c7a068fd | Por vezes Deus castiga neste mundo pelo seu pecado aquele a quem perdoa no mundo vindouro.
+f5a38c05 | Que a morte não nos aterrorize nem a dor nos vença, de modo que se conservem inabaláveis o vigor da nossa mente e a constância.
+eaff1d30 | Uma era uma lei de temor; a outra é uma lei de amor.
+e917a002 | Em todo o tempo ora e suplica para que o nosso amor continue verdadeiro.
+0c4b5a16 | Derrubada assim a tirania da concupiscência, reina a caridade pelas suas leis sumamente justas do amor a Deus por si mesmo, e do amor a si mesmo e ao próximo por Deus.
+d3246721 | Devemos, pois, como convém, ao investigar a natureza do corpo e a essência da alma, compreender o fim de cada um, e não ter a morte por um mal.
+8853f301 | Que ninguém tema gastar com os pobres; que ninguém pense que quem recebe é aquele cuja mão vê.
+55d4cbc9 | Aprendamos, pois, quem são estes, e tenhamo-los por bem-aventurados, considerando que felicidades gozarão então, de que luz e glória participarão então.
+c91608de | O nosso único ganho é estarmos assim unidos no amor de Cristo.
+35f86e90 | Sejamos, pois, temperantes, e não deitemos toda a culpa ao corpo, mas à mente má.
+aef5501c | Também Cristo Senhor, que morreu por todos, se afligirá por o preço do seu sangue ter sido pago em vão.
+6750499e | As tuas primeiras palavras refletem a humildade de Cristo, que salvou os homens não com trovões e relâmpagos, mas como um bebé que chora na manjedoura e como um sofredor silencioso na cruz.
+60c348f6 | Na nossa natureza, pois, o Senhor tremeu com o nosso temor, para revestir plenamente a nossa fraqueza e a nossa fragilidade com a plenitude da sua própria força.
+21309a23 | Quem ama retamente o seu próximo deve, pois, exortá-lo a que também ele ame a Deus de todo o coração, de toda a alma e de toda a mente.
+4fedb017 | Separar-se da união com os irmãos não é sinal de quem caminha no amor, nem cumprimento do mandamento de Cristo.
+1a29902c | A oração, pois, pode ser proferida sem a voz, concentrando toda a natureza espiritual interior na expressão da mente, numa volta sem distrações para Deus.
+1e8db27b | Perdoemo-nos, pois, uns aos outros as faltas, e oremos pelas faltas uns dos outros, e assim, de certo modo, lavaremos os pés uns aos outros.
+f283e116 | Não amamos a Deus tanto, não, nem de longe, quanto eles amam o ouro.
+df5e0c77 | Não temais, pois, que tentemos levar inocentes à morte, quando na verdade nem sequer desejamos que os culpados sofram o castigo que merecem, movidos por aquela misericórdia que, unida à verdade, amamos em Cristo.
+d15b3272 | A guerra feita contra alguém também se termina facilmente, mas a que está na alma continua até à morte.
+e5a165f7 | Tenham cuidado, pois, os que amam a sua mansidão no Senhor, e temam a sua verdade.
+b4c08c17 | Uma vida feliz é o fruto do presente, e a vida eterna é a esperança do futuro.
+a93a54be | Vinde, façamos do nosso amor o grande turíbulo da comunidade, e ofereçamos nele como incenso os nossos hinos e as nossas orações Àquele que fez da sua cruz um turíbulo para a Divindade e ofereceu a partir dela por todos nós.
+13ff37da | A crença na ressurreição de nosso Senhor de entre os mortos e na sua ascensão ao céu fortaleceu a nossa fé acrescentando-lhe um grande contraforte de esperança.
+ab2777e4 | Tem uma fé que habite dentro, uma esperança firme, uma sandália forte, para que passes pelo inimigo e entres na presença do teu Senhor.
+b08da424 | Purifica a tua mente e endireita o teu juízo, e então serás bom.
+e5bca598 | Quem pede perdão ao seu Senhor perdoe também ao seu devedor.
+5e5e1547 | Quanto mais as pessoas virem o teu zelo em mostrar misericórdia, mais te amarão.
+33769d79 | Ofendamos antes esses homens néscios, irrefletidos e enfatuados, que se gloriam na soberba da sua palavra, do que a Deus.
+28928e98 | Emprega as tuas mãos no trabalho, e que o teu coração medite na oração.
+aeeb9cc4 | Devemos, pois, estar preparados para tudo: até para a morte, para o martírio, para uma vida de virgindade, ou para tudo isso.
+a2316cb2 | Abre o teu peito a um amigo, para que te seja fiel e recebas dele a delícia da tua vida.
+6bcdc7f4 | Não se requer, pois, só coragem nem sabedoria, mas também esta virtude: refiro-me à humildade e à simplicidade.
+cdcf1c9a | Em cada obra e cada palavra tem diante dos olhos o juízo de Cristo, para que cada ação, referida àquele exame exato e temível, te traga glória no dia da retribuição, quando receberes louvor de toda a criação.
+7daeb2e8 | Deitemos, pois, azeite nestas lâmpadas, para que a chama se eleve e apareça uma luz abundante.
+dcb5ff29 | O orgulho do diabo foi, pois, ocasião da nossa perdição, e a humildade de Deus revelou-se o argumento da nossa redenção.
+3889e1e4 | Que Cristo te levante pelo que é homem, te conduza pelo que é Deus-homem e te guie até ao que é Deus.
+4e815b2e | Semeemos com lágrimas para colhermos com alegria; mostremo-nos homens de Nínive, não de Sodoma.
+c9901477 | A mente, pois, presa pela escravidão do temor, não conhece a graça da liberdade.
+845827e6 | A amargura não pode subsistir nem associar-se com a doçura, nem a escuridão com a luz, nem a chuva com o céu limpo, nem a batalha com a paz, nem a esterilidade com a fecundidade, nem a seca com as nascentes, nem a tempestade com a calma.
+3db43459 | Devemos crer na palavra de Deus acerca de si mesmo, e aceitar com humildade a compreensão que ele se digne dar-nos.
+cb8ffdc2 | Ensina-lhe que não há nada na vida a temer, a não ser ofender a Deus.
+438eb578 | Não que a morte, que antes era um mal, se tenha tornado algo bom, mas Deus concedeu à fé esta graça: que a morte, reconhecida como contrária à vida, se torne o instrumento pelo qual se alcança a vida.
+565fc1c8 | Devemos, pois, a meu ver, recorrer à palavra de salvação não por medo do castigo nem por promessa de um prémio, mas pelo próprio bem.
+bd2e7da7 | Tendo, pois, como regra a própria verdade e o testemunho acerca de Deus claramente posto diante de nós, não devemos, correndo atrás de numerosas e diversas respostas às questões, rejeitar o conhecimento firme e verdadeiro de Deus.
+24a15471 | Deus, a Luz inteligível, em quem, de quem e por quem brilham inteligivelmente todas as coisas que em algum lugar brilham inteligivelmente.
+6a6d65ab | Ora constantemente e, inclinando o corpo, eleva a tua mente ao Senhor.
+34571917 | Que cada um examine, pois, o seu coração, e veja que fé ali guarda.
+1a0daefa | Põe o teu coração nos ganhos que se devem à misericórdia, e negoceia com bens eternos.
+924dad7a | Os dons de Deus são em parte temporais e terrenos, em parte eternos e celestes.
+f2c35649 | Atrevo-me a afirmar que a quem purificou todas as potências do seu ser de toda a forma de vício se tornará visível a Beleza essencial, fonte de toda a beleza e de todo o bem.
+c01c0b3b | Devemos manter a justiça, amar a fé, esperar em Deus, amar a Deus e amar também o nosso próximo.
+61769d99 | Ó Luz eterna, que dás luz aos que estão nas trevas!
+4843063c | Grande é, pois, o poder do arrependimento, se pelo menos nos torna como a neve e nos branqueia como a lã, ainda que o pecado se tenha antes apoderado das nossas almas e as tenha tingido.
+920d4831 | Reina pela Cruz de Cristo, se hás de reinar pelo madeiro.
+5fe02246 | Expulsa antes do reino da tua alma a semelhança do diabo, e levanta a semelhança de Cristo.
+54e379e5 | Também o nosso amor, procedendo de nós e voltando a nós, bastaria para tornar feliz a nossa vida, e não precisaria de nenhum gozo alheio.
+e362d364 | O poder transcendente da graça de Deus, caríssimos, está a realizar cada dia nos corações cristãos a transferência de todo o nosso desejo das coisas terrenas para as celestes.
+aa01d6ac | Que ninguém diga: «Não adoro Cristo, mas adoro Deus seu Pai».
+4751d41b | Continuemos, pois, a manter estas doutrinas com rigor e a atrair para nós o amor de Deus.
+cb6f7b1c | Demos antes graças ao Senhor nosso Deus porque quis que o último dia desta vida seja ao mesmo tempo próximo e incerto.
+aec92731 | Não te proíbo de desejar a glória, mas quereria que fosse a verdadeira glória, a que procede de Deus.
+9580149a | A caridade não se prova perfeita de outro modo senão quando alguém começou a desejar aquele dia.
+577e4ad6 | O homem sente o castigo da adversidade mundana quando toda a sua alegria e a sua glória estão no mundo.
+23609884 | Grande é, pois, o benefício dos mandamentos, se ao livre-arbítrio é concedida tanta liberdade que a graça de Deus seja mais abundantemente honrada.
+3ad4c6a5 | A beleza visível não está escondida, mas a que não se vê é visível para Deus.
+887aa2a8 | Voltarei a mim mesmo, guardar-me-ei para mim, invocarei o meu Deus.
+25fd81e7 | Paga o mal com o bem, para que o tornes até teu devedor e alcances uma vitória gloriosa.
+7665892a | Sê rico, pois, mas para com os pobres, para que, assim como partilham a tua natureza, partilhem também os teus bens.
+4e452b4a | Amemos a Deus, peço-vos, com afeto sincero, não por medo do inferno, mas por desejo do reino.
+be3e8842 | A morte não despreza o pobre, nem a sua alma desdenha quem nada tem.
+a7afb83a | Toma, pois, primeiro, como fundamento indestrutível, a Cruz, e edifica sobre ela os demais artigos da fé.
+81878588 | Glória ao Espiritual, que quis ter um Corpo, para que nele se sentisse o seu poder e pudesse por esse Corpo mostrar misericórdia aos corpos dos seus!
+e55166c8 | Que passem todos os pensamentos carnais e mundanos, e que a alma não pense naquele momento em nada senão no objeto da sua oração.
+edef6a13 | Não pensemos, pois, nas coisas mundanas, nem procuremos aqui a nossa recompensa, nem sejamos tão mesquinhos.
+868f88e9 | Nenhuma mente terrena pode definir Deus; nenhum entendimento pode penetrar com a sua perceção até sondar a profundidade da sua sabedoria.
+82140163 | Tem presente também que a virtude é um dom de Deus implantado na nossa natureza, e que ele mesmo é a fonte e a causa de todo o bem, e que sem a sua cooperação e ajuda não podemos querer nem fazer nenhum bem.
+c9fef82c | Tem cuidado apenas para que, assim como pela tua purificação te tornaste objeto de inimizade para o Maligno, não te tornes de novo pelo pecado objeto de compaixão.
+87db272f | Quem julga, pois, que entende as Sagradas Escrituras, ou alguma parte delas, mas lhes dá uma interpretação que não tende a edificar este duplo amor a Deus e ao próximo, ainda não as entende como deve.
+d7b4d71c | Oramos de porta fechada quando, de lábios fechados e em completo silêncio, oramos àquele que perscruta não as palavras mas os corações.
+b6d2cd11 | Os dons de Deus, pois, devemos usá-los com propriedade e sabedoria, não aconteça que a matéria para a boa obra se torne ocasião de pecado.
+e8ecb809 | Chamamos ao martírio perfeição, não porque o homem chega ao fim da sua vida como os outros, mas porque mostrou a obra perfeita do amor.
+143bfc2d | Devemos desejar, porém, que todos se unam a nós no amor a Deus, e que toda a ajuda que lhes damos ou recebemos deles tenda para esse único fim.
+96b4a533 | Precisávamos de um Deus encarnado, de um Deus entregue à morte, para que nós vivêssemos.
+b8fa2f77 | O vício imita a virtude, e o joio esforça-se por passar por trigo, crescendo semelhante ao trigo na aparência, mas os bons juízes descobrem-no pelo sabor.
+d6014f2d | A obra do Filho de Deus foi perdoar aos seus inimigos, orar pelos que o crucificaram, derramar o seu sangue pelos que o odiavam.
+22f1e1dc | A caridade é o vínculo da fraternidade, o fundamento da paz, o esteio e a segurança da unidade; é maior do que a esperança e a fé, supera as boas obras e os martírios, permanecerá sempre connosco, eterna com Deus no reino dos céus.
+64a46d44 | Que a tua consciência te dê testemunho de que o teu amor é de Deus.
+d5a1d23b | Considerando estas coisas, amados irmãos, fortifiquemos com vigilância e coragem os nossos corações consagrados a Deus contra tal poder destruidor do mal.
+55b3cf19 | Brilha, pois, na tua vida, e não faças caso dos que falam mal de ti.
+2743bf0c | Bom é o sono do corpo, pelo qual se repara a saúde do corpo.
+35901834 | Que não vos humilhe, pois, o que agora se diz, mas que vos levante a esperança dos bens vindouros.
+92136a5a | Muito mais do que aos outros, e com razão, amará o homem, o mais nobre de todos os seres por ele criados, e um ser que ama a Deus.
+95d58108 | O facto de não vermos nem o que cremos nem o que esperamos é tudo o que a fé e a esperança têm em comum.
+f51f3759 | Não tenhas a pobreza por coisa a temer, e não será para ti motivo de temor.
+533a4314 | Deus não se acomoda ao teu coração; acomoda-te tu ao coração de Deus.
+6e98fee9 | A oração é uma elevação da mente a Deus ou um pedido a Deus do que convém.
+f4d0ad8d | Procuremos, pois, nesta imagem de Deus uma certa trindade de um tipo especial, com a ajuda daquele que nos fez à sua própria imagem.
+3163bb9e | Ó amor de Deus ao homem! Embora soubesse de antemão que nada aproveitariam, ele continua a fazer a sua parte.
+9b12546d | Desde o princípio, pois, isto foi inculcado como preceito de Jesus entre os seus ouvintes, que ensinava a desprezar a vida que a multidão procura com avidez, e a empenhar-se em viver a vida que se assemelha à de Deus.
+a998769f | Sou trigo de Deus, e que eu seja moído pelos dentes das feras, para ser encontrado pão puro de Cristo.
+0a678c03 | Numa palavra, se queres desejar a glória, deseja-a, mas que seja a glória imortal, porque se mostra num palco mais glorioso e traz maior proveito.
+c239852b | Não esperamos que assim nos aconteça, mas aguardamos um maior vigor da alma, que se fortalece à medida que a carne enfraquece.
+0b8b339b | Estende a vontade, estende-a quanto quiseres, sim, até ao próprio céu.
+78beae0e | Deus só nos tem em conta a partir do momento em que nascemos de novo em Cristo.
+39c03170 | Temíveis são na verdade os Mistérios da Igreja, temível na verdade é o Altar.
+5365669c | Levanta-te da tua morte para a tua vida, que é o teu Deus, e passa da morte para a vida eterna.
+77d14e80 | Glória àquela Voz que se fez Corpo, e à Palavra do Altíssimo que se fez Carne!
+4bb733ad | A alma, pois, desde que se livre das manchas do pecado, pode conhecer a Deus diretamente, refletindo a sua própria natureza racional o Verbo de Deus, à imagem do qual foi criada.
+6e11099b | Todos nós, pois, que pertencemos ao corpo de Cristo, não procuremos a nossa própria glória, para não cairmos nas ciladas do Anticristo.
+c1fddc44 | O arrependimento é o regresso do estado contrário à natureza ao estado natural, do diabo a Deus, por meio da disciplina e do esforço.
+dc8f6b30 | Transfiramo-nos, pois, para lá com a alma e a mente mesmo antes da ressurreição.
+bf26eb5e | A Verdade não engana, a Justiça não defrauda, a Virtude não engana.
+2817ab34 | Deus, que amou o mundo, deu o seu Filho unigénito como prova manifesta do seu amor.
+298b2a5f | Digna de quem chama Pai a Deus é a oração que nada pede antes da glória do seu Pai, mas tem tudo por secundário diante da obra de o louvar.
+52d1f381 | Não somos salvos pelos nomes, mas pela mente e pelo propósito, e pelo amor sincero ao nosso Criador.
+37606ade | Não desprezo a carne em que Cristo nasceu e ressuscitou, nem desdenho o barro que, cozido num vaso limpo, reina no céu.
+b6c32220 | O nosso Instrutor, o Verbo, cura, pois, as paixões contrárias à natureza da alma por meio de exortações.
+781d9e53 | Que não se misture na tua consciência o desejo do louvor humano quando, ao dar esmola, te esforças por cumprir um mandamento divino.
+621aaadb | Devemos seguir os caminhos do Senhor e vigiar os nossos próprios caminhos, não aconteça que nos levem ao pecado.
+e8d0e233 | O nascimento de Cristo é o nascimento da paz para a Igreja.
+57a3e594 | Arrebatemos, pois, o Reino dos céus, porque aqui arrebatar não é falta mas antes louvor, e a falta é não o arrebatar.
+2c5620a9 | Não atribuamos, pois, a glória a nós mesmos, mas à misericórdia daquele em cuja mão estamos nós e todas as nossas palavras.
+2d15d101 | Vejo muitos que participam do Corpo de Cristo levianamente e conforme calha, mais por costume e formalidade do que com reflexão e entendimento.
+67d489fa | Naquela vida eterna, onde esperamos viver para sempre, a santificação do nome de Deus, e o seu reino, e a sua vontade no nosso espírito e no nosso corpo, chegarão à perfeição e durarão para sempre.
+936316cd | O Corpo do Senhor discerne-se, pois, pela fé, e assim se toma e se recebe.
+a5fa493f | Quem obedeceu, pois, a todos estes preceitos celestes é adorador do Deus verdadeiro, cujos sacrifícios são a mansidão de espírito, uma vida inocente e as boas obras.
+e862c97e | A alma, materializada pelo esquecimento de Deus e absorta nas coisas terrenas, faz delas deuses.
+13284b21 | Bendito seja nosso Senhor, irmãos, que pôs nos nossos corações sabedoria e o entendimento dos seus segredos.
+f593ac9b | Que o temor de Deus seja para nós em lugar de uma cadeia de ferro.
+7e0da3b8 | Pedir frequentemente perdão por aquelas coisas em que muitas vezes transgredimos é, pois, aparência de arrependimento, não o próprio arrependimento.
+5db2a1cb | Conta, pois, os remédios que curam as tuas feridas, e aplica-os todos sem descanso: a humildade, a confissão, o esquecimento das ofensas, a ação de graças nas aflições, a misericórdia nas esmolas e nas obras, a perseverança na oração.
+b0e5681a | O nosso estado de paz, caríssimos, tem os seus perigos, e é vão que os que não resistem aos desejos viciosos se sintam seguros da liberdade que é privilégio da sua fé.
+993bd99d | Meu amigo, todo aquele que tem uma alma elevada tem uma só pátria, a Jerusalém celeste, na qual guardamos a nossa cidadania.
+131562b8 | O desejo de nos fazer mal está sempre ativo no tentador, mas ele ficará desarmado e impotente se não encontrar em nós nenhum ponto de apoio a partir do qual nos atacar.
+c75221e2 | A beleza que ali se observar não será senão como a mão que nos leva ao amor da Beleza suprema, cuja glória os céus e o firmamento anunciam, e cujo segredo toda a criação canta.
+bd50d495 | Uma vez que o homem caiu pela soberba, Deus restaurou-o pela humildade.
+7004f567 | Aprende a murmurar, não contra quem castiga, mas contra a tua própria vontade, que te fez pecar, e foste castigado.
+0e25e1ca | Inefáveis na verdade são as riquezas da bondade de Deus, e ultrapassam toda a medida.
+0f543b22 | Cristo é libertado do sepulcro; libertai-vos vós do laço do pecado.
+81afde13 | Considera que só podem chamar-se filhos de Deus os que promovem a paz, os que pelo nascimento celeste e pela lei divina são feitos um e correspondem à semelhança de Deus Pai e de Cristo.
+f9082246 | Nisto podemos assemelhar-nos a Deus: em mostrar misericórdia e compaixão.
+9fe9ffd3 | A felicidade na vida alcança-se vivendo virtuosamente, porque assim o cristão, desprezando a glória e o favor dos homens, deseja agradar só a Deus naquilo que faz.
+2c26a911 | Não devemos, pois, atribuir esta inclinação errante do nosso coração nem à natureza humana nem a Deus seu Criador.
+afd36e80 | Que nem o rico se envaideça nem o pobre desanime, mas que cada um se prepare apenas para receber o dom celeste.
+456afd75 | Ao escolher uma vida boa com os que temem o Senhor, escolheu uma boa provisão para a vida futura.
+11e6890c | Oremos, pois, para que doravante, com a revelação destes pensamentos e a retidão da doutrina, tenhamos também uma vida pura e um procedimento luminoso, uma vez que estas coisas de nada servem se não nos acompanharem as boas obras.
+bc49eeea | Ninguém que esteja perto do perigo está seguro por muito tempo, nem o servo de Deus poderá escapar ao diabo se se tiver enredado nas suas redes.
+b5dda34b | Não alimentemos, pois, o amor à vida presente além do necessário.
+f6dbc1e3 | Estreito e apertado é o caminho pelo qual entramos na vida, mas excelente e grande é a recompensa quando entramos na glória.
+46928c44 | A fúria do povo dirigiu-se contra Um, e a misericórdia de Cristo é para toda a humanidade.
+affc13fa | Quereria que do teu voto monástico tirasses não orgulho, mas temor.
+b89adac9 | A paz entre o homem e Deus é a obediência bem ordenada da fé à lei eterna.
+8584a0c6 | Grande sem dúvida foi a sua virtude, mas muito maior a misericórdia de Deus! E isto pode ver-se pela própria grandeza da ameaça.
+646fec13 | Certamente não pomos a virtude na beleza do corpo, embora reconheçamos uma certa graça, como quando a modéstia costuma cobrir o rosto com um rubor de vergonha e o torna mais agradável.
+61a994e6 | Lembra-te tu também da morte, ó sábio escriba, para que o teu coração não se ensoberbeça a ponto de esqueceres a sentença do juízo.
+2722d723 | Certamente aquela cidade não terá maior alegria do que a celebração da graça de Cristo, que nos redimiu com o seu sangue.
+c4bf7b77 | A alma que caiu nas mãos dos ladrões foi levada para casa aos ombros de Cristo.
+15773100 | Deus não permita que alguém se engane tanto que diga que um invejoso tem caridade.
+ae275160 | Deus pede sempre sacrifício, não, creio, porque precise dele, mas porque aceita uma mente piedosa e reta como sacrifício precioso.
+8d6be487 | Os tesouros maravilharam-se com o Senhor dos tesouros, quando na casa dos pobres crescia aquele que se fez pobre para enriquecer a todos.
+12a962b9 | A própria morte, que antes era o maior terror do homem, foi derrubada, e agora aquilo que antes era objeto de ódio e repugnância é preferido à vida.
+7e61ff78 | Feliz a alma, feliz a virgem em cujo coração não há lugar para outro amor senão o amor de Cristo.
+5dcca975 | Arrepende-te agora de teres sido obstinado contra Deus; arrepende-te de teres seguido os teus próprios maus caminhos.
+587bc86b | A consciência de cada homem dir-lhe-á que depende dele que imagem verá nela refletida: uma que o aflija pela sua deformidade ou uma que o alegre pela sua beleza.
+5c69db98 | Não digas, pois, que alguma coisa vem de ti mesmo, mas gloria-te em Deus em todas as coisas.
+56a1fddb | Desejamos ver a Deus, procuramo-lo, ardemos de desejo de o ver.
+5457571f | O trabalho fomenta a paciência, a mansidão apaga a ira, a bondade calca o ódio, os desejos impuros morrem pelas aspirações santas, a avareza é expulsa pela generosidade, e a riqueza pesada torna-se meio de obras virtuosas.
+50135e97 | Deus é rico quando são muitos os que gozam do seu reino.
+6236d1b9 | Devemos, pois, crer que nas coisas meramente humanas não há outro bem verdadeiro senão a só virtude da alma, que nos conduz com fé sincera às coisas divinas e nos faz aderir constantemente àquele bem imutável.
+36421f40 | A misericórdia quer que sejas misericordioso; a justiça, que sejas justo; para que o Criador se veja na sua criatura, e a imagem de Deus se reflita no espelho do coração humano, expressa pelos traços da imitação.
+7f8e0417 | O homem é ereto e contempla o céu com este fim: procurar a Deus.
+a75f066b | Ora com mais frequência, para que Deus te torne digno dos mistérios celestes e imortais.
+fcf9930c | Mantém elevado o teu coração, e ninguém te apertará no céu.
+4e7579f4 | Nunca houve nos seus lábios outra palavra senão Cristo, nem houve no seu coração outro sentimento senão a piedade, a paz e a terna misericórdia.
+6c0aa9bd | Chamo-te à minha alma, que tu preparas para te receber pelo desejo que lhe inspiras.
+7bb8d542 | Procura as coisas que são de Deus, e as que são do homem virão por si mesmas.
+de0dc905 | Pelo contrário, o coração humilde atrai Deus desde o céu, de modo que ele se lhe torna muito próximo.
+3cbe7c6d | A morte não faz aceção das pessoas honradas nem recebe suborno dos ricos.
+cf3f71b7 | Deus será todo o gozo e a satisfação daquela cidade santa que vive nele e dele, em sabedoria e bem-aventurança.
+36ff26a3 | Os impostores não nos fazem mal, antes nos fazem bem, se aplicarmos a nossa mente ao assunto.
+5dab30ef | Que o nosso coração, pois, irmãos, não deseje ser endireitado antes de ser reto.
+f0e6ca57 | Escutai, peço-vos, todos os que vos afadigais por esta vida, e arranjai livros que sejam remédios para a alma.
+9d1c13aa | O espírito, pois, ao submeter a carne, trabalha como que para destruir a paz mal fundada de um mau hábito e para produzir a verdadeira paz que brota de um bom hábito.
+b6e9dd5d | Entrega o assunto a Deus, e ele dispô-lo-á muito melhor do que possas desejar.
+7c6a0497 | A alma do homem, sendo intelectual, pode conhecer a Deus por si mesma, se for fiel à sua própria natureza.
+2d3afd8c | Não é a grandeza da nossa cidade, mas a virtude da alma, o nosso ornamento e a nossa defesa.
+54db0d7a | Pelo amor, pois, cumprem-se os mandamentos de não cometer adultério e de não cobiçar a mulher do próximo, outrora proibidos pelo temor.
+01a6bc90 | Em suma, que tenha sempre Deus consigo, consagrado no seu coração, uma vez que ele próprio é templo de Deus.
+3da63338 | Atendamos quanto pudermos e invoquemos a luz eterna, para que ilumine as nossas trevas e vejamos em nós, quanto nos é permitido, a imagem de Deus.
+28597748 | Sejamos constantes na oração, para passarmos ao largo do lugar onde habita o temor.
+a3e16635 | A nossa infância, que nos introduz nesta vida não com riso mas com lágrimas, parece predizer sem o saber os males que havemos de encontrar.
+97da737f | Repara como, quando alguém persevera na oração, quando alguém está na caridade, é então que o Espírito se aproxima.
+2f0d0a28 | Cristo aceita os sacrifícios feitos por ele segundo a boa vontade de quem os faz.
+a00a1ef0 | Irmãos, nunca nos saciaremos do louvor de Deus, do amor de Deus.
+8e41e4ba | A regra da verdade que mantemos é que há um só Deus todo-poderoso, que fez todas as coisas pelo seu Verbo, e formou e modelou do que não existia todas as coisas que existem.
+754a1676 | Deus não permita que aquele cuja morte não pôde ter fim tenha terminado o seu amor na morte.
+481d62c8 | Não passemos ao largo de ouvido surdo diante dos gemidos dos pobres, mas com pronta bondade concedamos a nossa misericórdia aos necessitados, para merecermos encontrar misericórdia no juízo.
+278cc1dc | Por vezes também o rico se revela pobre, e o pobre dá-lhe alguma coisa.
+0d22e786 | Voltemo-nos para todas as épocas passadas e aprendamos que, de geração em geração, o Senhor concedeu lugar de arrependimento a todos os que quisessem converter-se a ele.
+a7620e5c | O nosso coração é pequeno demais para ele; mais ainda, a nossa mente é fraca demais.
+42a47a37 | Noutras coisas há distinção entre pobre e rico, mas aqui o mais disposto é o mais rico.
+a9cd8cea | Mais refrescantes do que todo o orvalho, as lágrimas da noite descem sobre as nossas concupiscências e sobre todo o ardor e febre da alma, e não a deixam ser afetada desse modo.
+775ee9d0 | Prepara o teu próprio coração para receber a doutrina, para a comunhão nos santos mistérios.
+b1a2ae22 | Que a nossa luz brilhe em boas obras e resplandeça de tal modo que nos leve da noite deste mundo à luz do dia da claridade eterna.
+a785eb06 | Nunca fujamos, pois, da pobreza como de um mal, porque ela nos alcança o céu.
+695c18c9 | Corramos, pois, meus irmãos, corramos e amemos Cristo.
+6a25188a | Sei, Senhor Deus todo-poderoso, que te devo, como dever principal da minha vida, a consagração a ti de todas as minhas palavras e pensamentos.
+c3355fcc | Oramos quando prometemos manter sempre a mais perfeita pureza de corpo e uma paciência firme, ou quando fazemos voto de arrancar de todo do nosso coração as raízes da ira ou da tristeza que produz a morte.
+92709504 | Nunca deveríamos pensar em culpar a vontade, nem dizer que não era vontade ou que não devia chamar-se livre, quando desejamos de tal modo a felicidade que não só fugimos da miséria, mas nos é de todo impossível fazer outra coisa.
+8549db12 | As disciplinas que se lembram de Deus suportam-no, conservando a justiça com a religião, firmes na fé, humildes no temor, corajosas perante todo o sofrimento, mansas para suportar a ofensa, prontas a mostrar misericórdia, de um só ânimo e de um só coração na paz fraterna.
+7bbbe0ad | Oh, que me fale a Verdade, luz do meu coração, e não as minhas próprias trevas!
+c0c054f1 | Tal como quando um raio de sol cai sobre corpos brilhantes e transparentes, eles próprios se tornam resplandecentes e emitem de si um novo brilho, assim as almas em que habita o Espírito, iluminadas pelo Espírito, se tornam elas próprias espirituais e enviam a sua graça aos outros.
+a10dd0c3 | Muito pode a comunidade da Igreja se com alma dorida e espírito contrito elevarmos as nossas orações!
+2f79d904 | Tirai todo o obstáculo e tropeço, para que caminheis direitos para a vida eterna.
+254b1cae | A glória da fortaleza não assenta, pois, só na força do corpo ou dos braços, mas antes na coragem da alma.
+a3e4d900 | Grande ajuda para alcançar o que desejas são as vigílias, os jejuns, o dormir no chão, as orações, as lágrimas, a compaixão e a esmola para com os necessitados.
+30a83746 | O homem, pois, que com os olhos postos só em tal vida faz da virtude, que não tem limite que o homem possa traçar, o seu único tesouro, nunca consentirá em dobrar a sua alma a nenhum desses caminhos baixos que as multidões pisam.
+79676d46 | Sede, pois, pobres; estai entre os membros daquela viúva; que o vosso auxílio esteja só em Deus.
+90415e96 | O sumo bem que torna os homens felizes não pode existir, pois, senão naquela religião e doutrina a que está unida a esperança da imortalidade.
+a06f7959 | No acampamento celeste tanto a paz como a luta têm as suas próprias flores, com que o soldado de Cristo pode ser coroado para a glória.
+8b7f82d9 | Quem ama o leito do seu coração, faça nele algum bem.
+a2d023de | O próprio Senhor chorou sobre Jerusalém para que, uma vez que ela não queria chorar, obtivesse o perdão pelas lágrimas do Senhor.
+516fa25c | Aquilo a que se refere é a única vida verdadeira e feliz, na qual, imortais e incorruptíveis no corpo e no espírito, contemplaremos para sempre a alegria do Senhor.
+011bb731 | O verdadeiramente sábio não deveria fazer nem sequer isto, mas perdoar e remitir as ofensas, ainda que não fosse proposta aquela grande recompensa de receber em troca o perdão.
+1d8d4f5e | Somos todos espirituais se o Espírito de Deus habita em nós.
+74553133 | Feliz, pois, a pobreza que não está possuída pelo amor às coisas temporais nem procura aumentar com as riquezas do mundo, mas anseia por acumular bens celestes.
+9d652cc1 | Reunimo-nos como assembleia e congregação para que, oferecendo a Deus a oração como com força unida, lutemos com ele nas nossas súplicas.
+e3df8353 | Não devemos, pois, procurar a nossa paz no exterior, nem imaginar que a paciência de outrem possa servir de alguma coisa às faltas da nossa impaciência.
