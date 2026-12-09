@@ -1,0 +1,51 @@
+# vii-4 · español · traducido del inglés con ayuda de IA
+@ d27d72e3
+León I (440–461)
+@ 13ea365f q
+León Magno ofreció la formulación temprana más desarrollada del <button type="button" class="gl" data-term="primacy">primado</button> romano. En sus sermones en el aniversario de su consagración, Pedro habla y actúa en su sucesor. El obispo de Roma es el "indigno heredero" (<em>indignus heres</em>) de Pedro y ejerce el cuidado de todas las Iglesias. En una carta a su vicario en Tesalónica describió una estructura escalonada que culminaba en Roma:
+@ 7f47525b q
+…que algunos, nombrados en las ciudades mayores, asumieran una responsabilidad más amplia, por medio de los cuales el cuidado de la Iglesia universal convergiera hacia la única sede de Pedro, y nada en ninguna parte quedara separado de su Cabeza.
+@ 37719492
+Las pretensiones de León eran reales y de largo alcance. También se ejercieron sobre todo en Occidente y en el Ilírico. En Oriente su autoridad se reconocía principalmente cuando apoyaba la ortodoxia oriental, como con el Tomo, y se resistía cuando no, como con el canon 28. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 03bfa58d
+<b>Papa Gregorio I</b> — Detalle de una miniatura de Gregorio Magno escribiendo, inspirado por el Espíritu Santo en forma de paloma.
+@ 9e36ce14
+Gelasio y los "dos poderes" (494)
+@ 795d9aaa
+Durante el cisma acaciano, el papa Gelasio I escribió al emperador Anastasio I. Su carta llegó a ser el texto occidental fundacional sobre Iglesia y Estado:
+@ b54b9a7e
+Duo quippe sunt, imperator auguste, quibus principaliter mundus hic regitur: auctoritas sacrata pontificum et regalis potestas.
+@ 929429ac q
+"Dos son, augusto emperador, los poderes por los que principalmente se rige este mundo: la sagrada autoridad de los pontífices y el poder real."
+@ 0abfee18 q
+Gelasio distinguía la <em>auctoritas</em> (autoridad moral) de la <em>potestas</em> (poder ejecutivo). Insistía en que en las cosas sagradas el emperador debe someterse a los obispos, "y sobre todo al obispo de aquella sede que el Altísimo quiso que fuera preeminente". La teología política bizantina, en cambio, desarrolló el ideal de la <em>symphōnia</em> (armonía) entre sacerdocio e imperio, expuesto en el prefacio de la Novela 6 de Justiniano (535).<sup class="fn"><a id="fnr-vii-4-1" href="#fn-vii-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 31d0680b
+La Fórmula de Hormisdas (519)
+@ 0e27c6aa q
+Para poner fin al cisma acaciano, el <button type="button" class="gl" data-term="patriarch">patriarca</button> de Constantinopla Juan II (28 de marzo de 519), seguido por la mayoría de los obispos orientales, firmó una fórmula redactada por el papa Hormisdas.<sup class="fn"><a id="fnr-vii-4-2" href="#fn-vii-4-2" aria-label="Nota 2">2</a></sup> Afirmaba que en la Sede Apostólica "la religión católica se ha conservado siempre sin mancha", en alusión a Mateo 16,18. Los teólogos católicos, también en el Vaticano I, la citaron como un temprano reconocimiento oriental de la autoridad doctrinal romana. Los historiadores ortodoxos señalan que se firmó bajo presión imperial, que el patriarca Juan añadió una declaración sobre la unidad de las sedes de la antigua y la nueva Roma, y que no impidió la resistencia oriental posterior. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ caa1d1df
+<b>Papa Gelasio I</b> — San Gelasio I, papa, abadía agustina del Viejo Brno. Autor: Josef T. Rotter (h. 1760)
+@ 5c076cd5
+Gregorio Magno (590–604)
+@ b52753ea q
+Gregorio, antiguo prefecto de Roma y enviado papal en Constantinopla, administró una Roma devastada por la guerra y la peste. Envió la misión a los ingleses (597). Su <em>Regla pastoral</em> y sus <em>Diálogos</em> modelaron el cristianismo medieval. Se llamó a sí mismo <em>servus servorum Dei</em>, "siervo de los siervos de Dios". Protestó con fuerza contra el título de "patriarca ecuménico". Cuando Eulogio de Alejandría le aplicó a él mismo un título parecido, lo rechazó:
+@ 9fa45e36 q
+Fuera las palabras que hinchan la vanidad y hieren la caridad. … Porque mi honor es el honor de la Iglesia universal. Mi honor es el sólido vigor de mis hermanos.
+@ ed71efd9
+Los autores ortodoxos citan la protesta de Gregorio como prueba de que la antigua sede romana rechazaba la jurisdicción universal. Los autores católicos señalan que Gregorio ejerció también autoridad de apelación sobre obispos orientales en varios casos, escribió que no conocía a ningún obispo que no estuviera sujeto a la Sede Apostólica si se hallaba en él una falta, y objetó al título porque parecía negar su dignidad a los demás obispos, no porque Roma careciera de primado.<sup class="fn"><a id="fnr-vii-4-3" href="#fn-vii-4-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 5617532b
+La teoría papal de Dámaso a Gregorio es el trasfondo del Vaticano I y de las actuales reformas sinodales del papado.
+@ efa0357b
+Lo esencial
+@ d18d73e4
+<b>León I (440–461).</b> León Magno ofreció la formulación temprana más desarrollada del primado romano.
+@ 980ab44d
+<b>Gelasio y los "dos poderes" (494).</b> Durante el cisma acaciano, el papa Gelasio I escribió al emperador Anastasio I.
+@ 2c9bb678
+<b>La Fórmula de Hormisdas (519).</b> Para poner fin al cisma acaciano, el patriarca de Constantinopla Juan II (28 de marzo de 519), seguido por la mayoría de los obispos orientales, firmó una fórmula redactada por el papa Hormisdas.
+@ 1486dd7f
+La temporada 7 de un vistazo
