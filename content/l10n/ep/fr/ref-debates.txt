@@ -1,0 +1,1041 @@
+# ref-debates · français · traduit de l’anglais avec l’aide de l’IA
+@ title 6debf4e6
+Débats et incertitudes
+@ 53b642d6
+Référence · Comment le savons-nous ?
+@ 7b2c6410
+Tous les passages de la série marqués <b>Débattu</b> ou <b>Incertain</b>, réunis en un seul endroit, tels que le chapitre les donne, avec les notes qu’ils citent (en anglais). Touchez une étiquette n’importe où dans le texte pour voir les mêmes informations sur place.
+@ 0566e37b
+120 passages débattus et incertains dans 76 chapitres.
+@ bb28484d
+<a href="#i-1">L’ancien Israël et le Premier Temple</a>
+@ fd83da39
+Débattu
+@ e0ffcf25 q
+David et Salomon. L’inscription de Tel Dan (IXe siècle av. J.-C.) mentionne la « Maison de David », un indice solide qu’une dynastie se rattachait à David. L’étendue et la puissance du royaume de David et de Salomon sont parmi les questions les plus débattues de l’archéologie biblique. Les « minimalistes » y voient une modeste chefferie. D’autres, citant des découvertes comme Khirbet Qeiyafa, plaident pour un État ancien d’une certaine importance.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ dae783e5 q
+Les inscriptions et l’archéologie montrent que la religion d’Israël et de Juda était plus variée que ne l’approuvaient les auteurs bibliques. Des inscriptions de Kuntillet ‘Ajrud (v. 800 av. J.-C.) invoquent « Yahvé et son Ashéra ». La plupart des spécialistes estiment que le monothéisme strict, la croyance qu’un seul Dieu existe, s’est dégagé peu à peu. Il a été formulé le plus clairement pendant et après l’exil (p. ex. Isaïe 40–55). Il s’agit d’une reconstruction savante. Les lectures traditionnelles juives et chrétiennes voient la foi biblique comme révélée dès l’origine.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ b6c50153
+<a href="#i-2">L’exil, l’époque perse et le Second Temple</a>
+@ fd83da39
+Débattu
+@ 6f40b168
+Ve siècle av. J.-C. Esdras et Néhémie menèrent des réformes, imposant la loi et la séparation d’avec les peuples voisins. Les dates et l’ordre de leurs missions sont débattus.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 9e59976e
+<a href="#i-4">Le judaïsme du Second Temple : groupes, écritures, espérances</a>
+@ fd83da39
+Débattu
+@ 82d312d5
+Entre 1947 et 1956, quelque 900 manuscrits furent découverts dans des grottes près de Qumrân, au bord de la mer Morte. Ils comprennent les plus anciennes copies conservées de la Bible hébraïque, tous les livres sauf Esther étant représentés, ainsi que les règles et les écrits d’une communauté séparatiste qui se nommait le Yahad (« l’Union »). La plupart des spécialistes identifient cette communauté aux Esséniens, ou à une branche de ceux-ci. Une minorité conteste à la fois l’identification et le lien entre les grottes et le site. Les manuscrits montrent que le texte des Écritures restait fluide. Ils montrent aussi une communauté qui attendait la fin des temps, suivait un calendrier opposé à celui du Temple et attendait plus d’une figure messianique (un messie royal et un messie sacerdotal). Documenté
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 1dc115ba
+VanderKam 2010, chs. 4–6; Collins 2016, ch. 6.
+@ 682bac0f
+<a href="#i-5">Le monde gréco-romain</a>
+@ fd83da39
+Débattu
+@ 38472615
+Le culte impérial. Des honneurs rendus à Rome et à l’empereur, vivant ou divinisé, surtout dans les provinces orientales. Ses titres (sauveur, fils de dieu, seigneur, la « bonne nouvelle » de la naissance d’un empereur) recoupent le langage chrétien. Les spécialistes débattent de la mesure dans laquelle les premiers textes chrétiens opposèrent délibérément le Christ à l’empereur.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ a0d55235
+<a href="#i-6">La Judée et la Galilée au temps de Jésus</a>
+@ fd83da39
+Débattu
+@ cda6e5b3 q
+Ponce Pilate fut préfet de Judée d’env. 26 à 36 apr. J.-C. Une inscription dédicatoire découverte à Césarée maritime en 1961 confirme son nom et son titre ( praefectus Iudaeae ). Philon et Josèphe le dépeignent comme dur et provocateur. Documenté Le grand prêtre Caïphe exerça sa charge d’env. 18 à 36 apr. J.-C., un mandat d’une longueur inhabituelle qui suggère une étroite coopération avec Rome. Un ossuaire portant l’inscription « Joseph fils de Caïphe », découvert à Jérusalem en 1990, est largement mais non unanimement considéré comme le sien. Sous les préfets, l’aristocratie sacerdotale de Jérusalem gérait les affaires locales. Rome gardait le pouvoir d’exécuter.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 5fe9612d
+Philo, Embassy to Gaius 299–305; Josephus, Antiquities 18.3.1–2 and Jewish War 2.169–177. A 1961 inscription from Caesarea Maritima confirms his title as praefectus Iudaeae.
+@ fd83da39
+Débattu
+@ 9fa6e935 b=lsg1910:LUK.2.2
+Luc 2,1–2 rattache la naissance de Jésus à un recensement qui eut lieu « pendant que Quirinius était gouverneur de Syrie ». Josèphe date le recensement de la Judée sous Quirinius de 6 apr. J.-C., dix ans après la mort d’Hérode. Matthieu et Luc placent tous deux la naissance sous Hérode, donc avant 4 av. J.-C. Parmi les harmonisations proposées figurent un gouvernement antérieur de Quirinius ou une autre traduction du grec de Luc. Aucune n’a été généralement acceptée. La plupart des historiens concluent que la chronologie de Luc est confuse sur ce point. On situe d’ordinaire la naissance de Jésus vers 6–4 av. J.-C. L’ère chrétienne elle-même (av./apr. J.-C.) fut calculée par Denys le Petit au VIᵉ siècle et se trompe de quelques années.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 8683a18f
+Luke 2:1–2; Josephus, Antiquities 18.1.1 dates Quirinius&#x27; census to AD 6. See Schurer 1973, vol. 1, and Brown 1994.
+@ fd83da39
+Débattu
+@ 0018adc5
+La Galilée était une région majoritairement juive, faite de villages et de deux villes nouvelles bâties par Antipas, Sepphoris et Tibériade, où les Évangiles ne mentionnent jamais de visite de Jésus. L’archéologie à Nazareth, Capharnaüm et Magdala (dont une synagogue du Iᵉʳ siècle découverte en 2009) montre une vie villageoise juive pratiquante : vases de pierre pour la pureté rituelle et bassins d’immersion. Les spécialistes débattent de la situation économique des paysans galiléens et de la mesure dans laquelle l’urbanisation l’a aggravée.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ b032ed11
+<a href="#ii-1">Les sources sur Jésus</a>
+@ fd83da39
+Débattu
+@ d81faf7e q
+Les Évangiles. La plupart des spécialistes datent Marc d’env. 65–75, Matthieu et Luc d’env. 80–90, et Jean d’env. 90–110. Consensus savant Tous quatre étaient anonymes ; les titres « selon Matthieu », etc., sont attestés à partir du IIᵉ siècle. La tradition ancienne rapportée par Papias (env. 110–130) rattache Marc à Pierre : Marc, devenu l’interprète de Pierre, écrivit avec exactitude, mais sans ordre, tout ce dont il se souvenait de ce que le Christ avait dit ou fait. Papias, cité par Eusèbe, Histoire ecclésiastique 3.39.15. Traduit par nous de la version anglaise d’A. C. McGiffert, NPNF II/1 (1890). Q46 · vérifiée Le poids à accorder à cette tradition est débattu.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ bd087fda
+Metzger &amp; Ehrman 2005 ; on dating, see the standard introductions and Meier 1991, vol. 1.
+@ b1e05f60
+Papias in Eusebius, Church History 3.39.15–16 ( NPNF II/1).
+@ fd83da39
+Débattu
+@ 189edf38
+Le problème synoptique. Matthieu, Marc et Luc ont beaucoup de matière en commun, souvent mot pour mot. L’explication majoritaire est la « théorie des deux sources » : Matthieu et Luc ont utilisé indépendamment Marc et un recueil perdu de paroles (« Q »). Parmi les autres hypothèses figurent celle de Farrer (pas de Q ; Luc a utilisé Matthieu) et celle de Griesbach (Marc est le dernier).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 3e38e516
+Jean diffère par la chronologie (un ministère de deux à trois ans, un geste au Temple au début), le style et la théologie. Les spécialistes débattent de la mesure dans laquelle il conserve une tradition historique indépendante.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 8fc2a057
+Des évangiles non canoniques, comme l’ Évangile de Thomas, recueil de paroles conservé en entier en copte et en fragments grecs, on soutient parfois qu’ils conservent un matériau ancien. La plupart des spécialistes les datent d’après les Évangiles canoniques ou les en jugent dépendants.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 8f353779 q
+Le « Testimonium Flavianum » se lit dans tous les manuscrits grecs sous une forme qu’un auteur juif n’aurait guère écrite (« il était le Christ » ; « il leur apparut vivant de nouveau le troisième jour »). L’opinion majoritaire est que Josèphe écrivit une notice plus courte et neutre, que des copistes chrétiens ont ensuite amplifiée. Une version arabe du Xᵉ siècle citée par Agapius a été invoquée à l’appui de cette opinion. Une minorité tient tout le passage pour interpolé. Un second passage, accepté presque universellement, mentionne « le frère de Jésus, appelé Christ, dont le nom était Jacques » ( chap. 6 ).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 36971ddc
+Josephus, Antiquities 18.3.3 (the Testimonium Flavianum ) and 20.9.1 (James, the brother of Jesus) ( Josephus (Whiston) ). On authenticity, see Meier 1991, vol. 1, ch. 3.
+@ 9c51ad4b
+<a href="#ii-2">Jésus de Nazareth : ce que peuvent dire les historiens</a>
+@ fd83da39
+Débattu
+@ 2c8e8d77
+La reconstruction historique de Jésus recourt à des critères pour évaluer la matière des Évangiles. Les plus connus sont l’attestation multiple, l’embarras (ce que l’Église ancienne n’aurait pas inventé), la dissemblance, la cohérence et la plausibilité dans un cadre juif du Iᵉʳ siècle. Au cours des dernières décennies, plusieurs spécialistes ont jugé ces critères trop mécaniques et proposé des approches fondées sur la mémoire sociale. Trois « quêtes » successives du Jésus historique ont produit des portraits très différents : un prophète apocalyptique (Albert Schweitzer ; E. P. Sanders ; Dale Allison), un maître de sagesse et critique social (le Jesus Seminar ; J. D. Crossan), un prophète de la restauration d’Israël (N. T. Wright). Il existe néanmoins une large zone d’accord. Consensus savant
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 617c90d0
+Sanders 1993 ; Allison 2010, ch. 1 (critique of the criteria); Meier 1991.
+@ fd83da39
+Débattu
+@ fa4a05a7
+Debated. Most agree he spoke with distinctive authority and was executed as &quot;King of the Jews&quot;, a political charge.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 5bad2ab9
+Les quatre Évangiles placent la crucifixion un vendredi, à la Pâque. Les synoptiques font de la Cène un repas pascal (15 nisan). Jean place la mort le jour de la préparation (14 nisan), quand on immolait les agneaux pascals. Les calculs astronomiques du calendrier juif donnent comme dates les plus probables le 7 avril 30 ou le 3 avril 33, compte tenu du mandat de Pilate (26–36) et de celui de Caïphe (18–36). Les spécialistes sont partagés.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 627d3705
+<a href="#ii-3">La crucifixion et la foi en la résurrection</a>
+@ fd83da39
+Débattu
+@ 06a75f5f
+Au-delà, les positions divergent. Parmi les questions :
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 47f80f1f
+<a href="#ii-4">Jérusalem, Antioche et la question des païens</a>
+@ fd83da39
+Débattu
+@ c17bbed7
+Les spécialistes débattent pour savoir si ces récits décrivent la même réunion et si Paul connaissait le « décret apostolique ». La tradition chrétienne ultérieure vit dans Actes 15 le modèle d’un concile de l’Église ( vol. VI ).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ b6a77c84
+<a href="#ii-5">Paul : mission et lettres</a>
+@ fd83da39
+Débattu
+@ 89650fe1
+Contestées : 2 Thessaloniciens, Colossiens et Éphésiens. Les spécialistes sont partagés ; Éphésiens est le plus souvent jugée pseudépigraphe.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 28b72181
+On the disputed letters, see Metzger &amp; Ehrman 2005 and the standard New Testament introductions; Dunn 1998.
+@ fd83da39
+Débattu
+@ f309a379
+Les Pastorales (1–2 Timothée, Tite) sont attribuées par une majorité de spécialistes critiques à un disciple plus tardif. D’autres les défendent comme pauliniennes, et elles sont enseignées comme telles dans une grande partie de l’enseignement chrétien traditionnel.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 45031f50 b=lsg1910:GAL.2.16,1CO.12.27
+La théologie de Paul était centrée sur le Christ crucifié et ressuscité ; sur la justification par la foi, non par les « œuvres de la loi » ; sur l’Église comme « corps de Christ » ; sur l’Esprit ; et sur l’attente de la venue du Christ. Elle devint centrale pour toutes les traditions ultérieures. Elle fut lue de manières très diverses : par Augustin, par Luther et par la « Nouvelle perspective » sur Paul (à partir d’E. P. Sanders, 1977), qui a réexaminé ce que Paul entendait par « œuvres de la loi ».
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ cc02cfb4
+Sanders 1977 ; Dunn 1998.
+@ a2707e37
+<a href="#ii-6">La mort de Jacques, de Pierre et de Paul</a>
+@ fd83da39
+Débattu
+@ 472b108a q
+Jean. La tradition, attestée par Irénée, place Jean « le disciple du Seigneur » à Éphèse jusqu’au règne de Trajan. Ce Jean est-il le fils de Zébédée, l’auteur de l’Évangile, l’auteur de l’Apocalypse ou le « presbytre Jean » mentionné par Papias ? On en débattait déjà dans l’Antiquité (Eusèbe, HE 3.39).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ dcc9d31a
+<a href="#ii-7">La guerre, le Temple et la séparation des chemins</a>
+@ fd83da39
+Débattu
+@ b1545371
+La révolte juive contre Rome (66–73/74) s’acheva par la destruction de Jérusalem et du Temple par Titus en 70. Josèphe, qui changea de camp pendant la guerre, en est la source principale. Documenté Une tradition plus tardive (Eusèbe, HE 3.5) dit que les chrétiens de Jérusalem s’enfuirent à Pella, au-delà du Jourdain. Certains spécialistes doutent de ce récit.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 133a1fa2
+Josephus, Jewish War, books 2–7 ( Josephus (Whiston) ); Schurer 1973, vol. 1.
+@ 8803427e
+Eusebius, Church History 3.5.3; Epiphanius, Panarion 29.7 and On Weights and Measures 15.
+@ fd83da39
+Débattu
+@ 638e045d
+La recherche récente (par exemple Daniel Boyarin, et le volume The Ways that Never Parted, 2003) souligne un processus long et variable selon les régions. Les frontières furent tracées par les autorités chrétiennes et rabbiniques entre le IIᵉ et le IVᵉ siècle, et des groupes de « judéo-chrétiens » (ébionites, nazoréens) subsistèrent pendant des siècles.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 1d31c755
+Boyarin 2004 ; Becker &amp; Reed 2003.
+@ 6c3f43f7
+<a href="#ii-8">Culte et ministères dans les premières communautés</a>
+@ fd83da39
+Débattu
+@ 9eb3797e
+Prière, Écriture, hymnes et prophétie. D’éventuels fragments d’hymnes en Ph 2,6–11 et Col 1,15–20 montrent le Christ honoré dans le culte moins de vingt ans après sa mort. Des spécialistes comme Larry Hurtado et Richard Bauckham soutiennent que cette « dévotion au Christ » fut un développement précoce au sein du monothéisme juif.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 2018b810
+Hurtado 2003 ; Bauckham 2008.
+@ fd83da39
+Débattu
+@ dfe9f04d b=lsg1910:ROM.16.7
+Des femmes exerçaient des fonctions de direction. Phœbé est diakonos de l’Église de Cenchrées (Rm 16,1). Prisca est la collaboratrice de Paul. Junia est de ceux « qui jouissent d’une grande considération parmi les apôtres » (Rm 16,7). La plupart des spécialistes lisent aujourd’hui Junia comme un nom de femme (la Segond porte « Junias »), bien que le sens de l’expression soit débattu.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 069d8f59
+Romans 16:7. See Dunn 1998, and the textual discussion in Metzger &amp; Ehrman 2005.
+@ f71193f2
+<a href="#ii-9">Le Nouveau Testament : rédaction, transmission et canon</a>
+@ fd83da39
+Débattu
+@ 8afb30da
+Vers 140. Marcion de Sinope rejeta les Écritures juives et n’accepta qu’un Luc remanié et dix lettres pauliniennes. On lui attribue souvent d’avoir poussé les autres à définir le canon, ce que certains spécialistes jugent aujourd’hui exagéré.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ bca0df88
+Le fragment de Muratori. Une liste latine de livres du Nouveau Testament. On la date traditionnellement de la Rome de la fin du IIᵉ siècle, mais certains spécialistes (A. C. Sundberg, G. M. Hahneman) plaident pour l’Orient du IVᵉ siècle.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ ea034214
+Hahneman 1992 ; for the canon process generally, Metzger 1987.
+@ fd83da39
+Débattu
+@ cb0deca8
+Le P52 (un fragment de Jean) était traditionnellement daté d’env. 125–150. Des paléographes récents admettent une date plus tardive dans le IIᵉ siècle, voire au IIIᵉ.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 07b92c89
+Nongbri 2005 ; Metzger &amp; Ehrman 2005.
+@ f949f04b
+<a href="#iii-1">Les Pères apostoliques</a>
+@ fd83da39
+Débattu
+@ 22820a20
+« Catholique » ( katholikē ) signifie ici « entière » ou « universelle », et n’est pas encore un nom confessionnel ( Glossaire : catholique ). Le langage épiscopal vigoureux d’Ignace reflète peut-être son idéal plus que la réalité générale. Sa lettre aux Romains, fait notable, ne mentionne aucun évêque à Rome ( VII.1 ).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ fe901560
+Ignatius, Romans, inscription and 3.1 ( Holmes 2007 ). See Lampe 2003 and Brent 1995.
+@ 76fb482c
+<a href="#iii-2">Persécution et martyre (v. 100–311)</a>
+@ fd83da39
+Débattu
+@ 241ca082
+Il n’existe aucun total fiable. Les martyrologes ultérieurs ont multiplié les chiffres et inventé des récits. Les estimations modernes pour toute la période antérieure à Constantin vont de quelques milliers à quelques dizaines de milliers. Candida Moss (2013) a soutenu que beaucoup de récits de martyre étaient des inventions tardives et que la persécution systématique fut plus rare qu’on ne le suppose souvent. Ses critiques acceptent l’argument de critique des sources, mais soulignent la réalité et le traumatisme des persécutions de Dèce, de Valérien et de Dioclétien.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 03b4a437
+Moss 2013 ; Frend 1965 ; Lane Fox 1986, chs. 9–10.
+@ 0d9fcde8
+<a href="#iii-3">Les apologistes</a>
+@ fd83da39
+Débattu
+@ 4551c530
+On remarquera « celui qui préside » ( proestōs ), la personne qui dirige l’assemblée, par opposition au lecteur. Les spécialistes débattent pour savoir si Justin désigne un évêque au sens ultérieur.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 7657a239
+Justin, 1 Apology 65–67, which describes the president ( proestōs ) of the assembly. See Lampe 2003 and Bradshaw 2002.
+@ a774b221
+<a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ fd83da39
+Débattu
+@ d7d69c58
+Le christianisme du IIe siècle était divers. Plusieurs mouvements proposèrent des interprétations que la plupart des Églises finirent par rejeter. Ce rejet contribua à définir ce qui devint l’« orthodoxie ». Consensus savant La thèse influente de Walter Bauer (1934) soutenait que, dans certaines régions, l’« hérésie » avait souvent précédé l’« orthodoxie ». Elle a été vivement critiquée dans le détail, mais elle a changé la manière dont les historiens abordent la question.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ b55f0cc5
+Bauer 1971.
+@ fd83da39
+Débattu
+@ 3126c6f4
+La recherche récente se demande si « gnosticisme » désigne une religion cohérente. Michael A. Williams a proposé de « démanteler » cette catégorie (1996). Karen King a soutenu que le terme est une construction de la polémique moderne et ancienne (2003). D’autres, comme David Brakke, préfèrent parler d’une « école gnostique » précise. Cette édition emploie donc le terme avec prudence.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ a86db41c
+Williams 1996 ; King 2003 ; Brakke 2010.
+@ fd83da39
+Débattu
+@ bb10984f
+À partir des années 160–170, en Phrygie, le prophète Montan et les prophétesses Prisca (Priscille) et Maximilla proclamèrent de nouvelles révélations du Paraclet (l’Esprit Saint). Ils appelaient à un jeûne et une discipline rigoureux et à se tenir prêt au martyre. Des synodes d’Asie condamnèrent le mouvement. Ce fut probablement l’une des premières occasions de synodes d’évêques ( ch. 11 ). Tertullien rejoignit plus tard un parti rigoriste favorable à la Nouvelle Prophétie, mais on débat pour savoir s’il quitta formellement l’Église catholique. Le mouvement posa une question qui reviendrait : l’autorité de l’Esprit se trouve-t-elle dans la prophétie, ou dans l’Écriture et la charge épiscopale ?
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 78ea3a3a
+<a href="#iii-6">Tertullien, Clément et Origène</a>
+@ fd83da39
+Débattu
+@ 017173ea
+Alexandrie avait une tradition d’enseignement chrétien passée sous contrôle épiscopal vers 200. Son rapport avec l’évêque est débattu. Clément d’Alexandrie (v. 150–v. 215) présenta le christianisme comme la vraie gnōsis et la philosophie comme une préparation à l’Évangile.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 29084688
+Eusebius, Church History 6.3 and 6.19 ( NPNF II/1).
+@ 663da263
+<a href="#iii-7">Le monarchianisme et le Logos</a>
+@ fd83da39
+Débattu
+@ e64f35cb
+Face à l’une et l’autre, les théologiens élaborèrent une « théologie du Logos ». Le Verbe, distinct du Père, fut engendré pour la création et la révélation. Cela affirmait la distinction, mais plaçait souvent le Fils au-dessous du Père. À Rome, Hippolyte accusa de modalisme les évêques Zéphyrin et Calixte et semble avoir dirigé une communauté rivale. L’attribution des œuvres qui portent son nom, dont la Tradition apostolique, est aujourd’hui très débattue. Dans les années 260, l’« affaire des deux Denys », évêques de Rome et d’Alexandrie, montra que l’Orient et l’Occident avaient déjà des inquiétudes différentes : Rome craignait le trithéisme, Alexandrie le modalisme. Documenté
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ b35a6689
+Brent 1995 ; Bradshaw, Johnson &amp; Phillips 2002.
+@ 80133624
+Athanasius, On the Opinion of Dionysius ( NPNF II/4). See Hanson 1988.
+@ 0f811d38
+<a href="#iii-8">Ministères et culte : d’Ignace à Cyprien</a>
+@ fd83da39
+Débattu
+@ 3c4d2f86
+À la fin du IIe siècle, presque toutes les Églises que nous connaissons avaient un seul évêque, avec des presbytres et des diacres. Consensus savant La manière dont on y est arrivé est débattue. Trois explications ont été avancées :
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 31a804eb q
+Justin (v. 155) décrit l’Eucharistie comme une chose reçue « non comme un pain ordinaire ni une boisson ordinaire », mais comme « la chair et le sang de ce Jésus qui s’est fait chair » ( 1 Apol. 66 ; Q53). Le texte est cité dans les argumentations catholiques, orthodoxes et luthériennes en faveur de la présence réelle du Christ, et lu autrement par certains spécialistes réformés.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ ea1479bb
+L’initiation en vint à comprendre un long catéchuménat, la renonciation à Satan, la triple immersion accompagnée d’un interrogatoire sur le symbole de foi, l’onction et l’imposition des mains. Sa description la plus complète se trouve dans la Tradition apostolique, dont la date, l’origine et l’attribution à Hippolyte sont débattues.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 0afc1070
+Bradshaw 2002, chs. 4–5.
+@ 28a37a9c
+<a href="#iii-10">Au-delà des centres gréco-romains</a>
+@ fd83da39
+Débattu
+@ 70d2953d
+Conversion royale sous Tiridate III par l’œuvre de Grégoire l’Illuminateur, traditionnellement en 301, souvent datée vers 314 par les historiens. La Géorgie suivit dans les années 330 ( V.2 ).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 6facad0b
+<a href="#iii-11">L’organisation de l’Église avant 313</a>
+@ c6a14344
+Incertain
+@ 2b514b9d
+Taille. Vers 300, les chrétiens formaient peut-être un dixième de la population de l’empire, inégalement répartis. C’est une estimation, non un décompte ( IV.1 ).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ ddd1e09a
+Hopkins 1998 ; Stark 1996, ch. 1, whose model is debated.
+@ e690f0c5
+<a href="#iv-1">La Grande Persécution et sa fin (303–311)</a>
+@ c6a14344
+Incertain
+@ 814a8da0
+Vers 300, les chrétiens formaient une minorité importante dans l’Empire romain, plus nombreux dans l’Orient de langue grecque et en Afrique du Nord que dans l’Occident latin. Il est impossible de donner des chiffres précis. Les estimations souvent citées (environ 10 pour cent de la population, peut-être cinq à six millions de personnes) viennent de modélisations et non de décomptes, et doivent être prises comme des ordres de grandeur.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 1ca7e54c
+For the method and its limits, see Stark 1996, ch. 1, and the critical discussion in Hopkins 1998. These figures are estimates, not data.
+@ 77f21a4f
+<a href="#iv-2">La conversion de Constantin</a>
+@ fd83da39
+Débattu
+@ b9c313c8
+Les historiens s’accordent largement à dire qu’à la fin de 312 Constantin associait publiquement sa victoire au Dieu chrétien. Ils divergent sur la nature et la date de son évolution religieuse personnelle.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ a9f5e621
+Phénomènes naturels. Certains ont proposé qu’un halo solaire explique la vision décrite par Eusèbe. C’est une tentative spéculative d’expliquer un récit tardif, non un fait établi.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 6a7c0514
+<a href="#iv-5">Arius et le début de la controverse</a>
+@ fd83da39
+Débattu
+@ 32af0f7d
+Arius était un presbytre respecté, chargé de l’église de Baucalis à Alexandrie. Vers 318–321 (la date exacte est débattue), il entra en conflit avec son évêque, Alexandre, sur la manière de décrire la relation du Fils (le Verbe divin, Logos ) à Dieu le Père.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 93edaa85
+For the chronology, see Williams 1987, part I, and Hanson 1988, ch. 5. Older accounts date the outbreak to 318; several modern scholars prefer c. 321.
+@ bbee3f67
+<a href="#iv-9">Théodose, 380–381, et le règlement nicéen</a>
+@ fd83da39
+Débattu
+@ 07cf3a75 q
+Le texte est attesté pour la première fois dans les actes de Chalcédoine (451), où il fut lu comme le symbole « des 150 pères ». Aucun document de 381 ne le conserve. J. N. D. Kelly a passé en revue les hypothèses. L’une est que le concile approuva un symbole local existant, peut-être de Jérusalem ou de Constantinople ; une autre, que le symbole faisait partie du « tome » perdu du concile. Il conclut que le concile l’adopta probablement, en lien avec le baptême et l’installation de Nectaire.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ d07b007c
+<a href="#iv-10">L’essor du monachisme</a>
+@ fd83da39
+Débattu
+@ 869b641b
+Vie anachorétique (solitaire). La Vie d’Antoine, attribuée à Athanase et écrite vers 357–362, présenta Antoine d’Égypte (v. 251–356) comme l’ermite modèle. Ses traductions latines répandirent l’idéal en Occident et contribuèrent à la conversion d’Augustin ( Confessions 8.6). On débat de la part du programme propre d’Athanase dans la Vie, par exemple lorsqu’elle montre Antoine en allié fidèle de l’évêque.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ ce548268
+Harmless 2004, chs. 3–4.
+@ dab709a8
+<a href="#iv-12">D’Eutychès à Chalcédoine (448–451)</a>
+@ fd83da39
+Débattu
+@ 20900bdf q
+Théodose II convoqua un concile à Éphèse en août 449, présidé par Dioscore. Le Tome ne fut pas lu. Eutychès fut réhabilité. Flavien et d’autres évêques de premier plan tenants des « deux natures », dont Domnus d’Antioche, Ibas d’Édesse et Théodoret, furent déposés. Flavien mourut peu après. Des récits chalcédoniens ultérieurs disent qu’il mourut des coups reçus au concile ; les témoignages sont partisans et les détails débattus. Léon, dont le légat Hilaire s’échappa, dénonça l’assemblée. Dans une lettre à l’impératrice Pulchérie, il l’appela latrocinium, un « brigandage », et le nom est resté.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 6fe6e546
+Leo, Letter 95.2 (20 July 451): &quot;in illo Ephesino non iudicio, sed latrocinio&quot;. The Latin phrase was checked against the scan of the Ballerini edition (“non judicio, sed latrocinio”). The NPNF translation of this letter renders the sense differently and was checked only for context.
+@ fd83da39
+Débattu
+@ edb7cc7d q
+Les auteurs catholiques citent l’acclamation « Pierre a parlé par Léon » comme preuve d’une autorité doctrinale pontificale reconnue. Les orthodoxes et beaucoup d’autres savants soulignent sa nuance immédiate, « ainsi a enseigné Cyrille », et l’examen du Tome par le concile lui-même, comme signes que les évêques jugèrent la lettre de Léon sur son accord avec la tradition plutôt que de l’accepter par autorité. Les deux lectures s’appuient sur le même texte.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 06815af9 q
+L’expression « en deux natures » ( en dyo physesin ) est la leçon de la version latine et de la version connue des auteurs grecs ultérieurs. Certains ont soutenu que le projet initial portait « de deux natures » ( ek dyo physeōn ), formule que Dioscore aurait pu accepter, et qu’on la changea sur l’insistance des légats romains et de l’empereur. Les quatre adverbes, souvent appelés les « barrières chalcédoniennes », excluent à la fois la confusion des natures (« sans confusion, sans changement », contre Eutychès) et leur division (« sans division, sans séparation », contre Nestorius).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 9b48a43c
+<a href="#v-2">Les suites de Chalcédoine et les Églises orthodoxes orientales</a>
+@ fd83da39
+Débattu
+@ ebca7636
+La conversion royale de l’Arménie sous Tiridate et Grégoire l’Illuminateur est traditionnellement datée de 301. Beaucoup d’historiens préfèrent v. 314. L’Arménie n’envoya pas d’évêques à Chalcédoine : en 451, elle combattait la Perse à la bataille d’Avarayr. Les synodes arméniens de Dvin en 506 et vers 555 alignèrent l’Église sur l’ Hénotique, puis rejetèrent Chalcédoine, en partie par réaction contre l’influence de l’Église de l’Orient soutenue par la Perse. Le contenu exact et les dates de ces synodes sont débattus. Son chef est le catholicos de tous les Arméniens à Etchmiadzine. Il existe aussi un catholicossat de Cilicie, aujourd’hui à Antélias, au Liban.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 53d8fd77
+Garsoïan 1999.
+@ 14532889
+<a href="#v-3">Miaphysite, eutychien, dyophysite : pourquoi les mots comptent</a>
+@ fd83da39
+Débattu
+@ c2900638
+Les historiens pèsent plusieurs facteurs. Leur importance relative reste débattue.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 29f452b0
+<a href="#vi-1">Nicée I (325)</a>
+@ fd83da39
+Débattu
+@ 9167a9fa
+Le nombre de participants ; dans quelle mesure Constantin façonna le symbole ; si l’ homoousios fut proposé par Osius ou par la délégation occidentale ; l’authenticité des « canons de Nicée » arabes, compilations plus tardives ( Idées reçues ). Le canon 6 est lu de façons différentes. Les commentateurs catholiques y voient souvent la reconnaissance d’une autorité romaine préexistante servant de modèle. Les orthodoxes et beaucoup d’historiens y lisent la reconnaissance d’une autorité régionale supra-métropolitaine, Rome étant citée comme parallèle.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ faf7f40a
+Nicaea, canon 6 ( Tanner 1990, vol. 1); Dvornik 1966 ; Schatz 1996.
+@ c7d4784d
+<a href="#vi-2">Constantinople I (381)</a>
+@ fd83da39
+Débattu
+@ a9e28d73
+L’origine du symbole ; l’authenticité et la numérotation des canons 5–7 ; si le concile entendait par le canon 3 rabaisser Alexandrie plutôt que Rome.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 61194660
+Constantinople I, canon 3 ( Tanner 1990, vol. 1); Dvornik 1966 ; Schatz 1996.
+@ 25a8134e
+<a href="#vi-3">Éphèse (431)</a>
+@ fd83da39
+Débattu
+@ d7b9f614
+Si l’assemblée de Cyrille fut un concile valide ou un synode partisan ; si Nestorius enseigna réellement « deux fils ». Son Livre d’Héraclide, plus tardif, redécouvert en syriaque en 1889, le montre acceptant une grande partie du langage de Chalcédoine. Si les Douze anathématismes furent formellement adoptés.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ cb70e6b4
+Nestorius, The Bazaar of Heracleides, trans. G. R. Driver and Leonard Hodgson (Oxford: Clarendon Press, 1925). See Grillmeier 1975, vol. 1, and Brock 1996.
+@ d222933d
+<a href="#vi-4">Chalcédoine (451)</a>
+@ fd83da39
+Débattu
+@ a07f7709
+« En » ou « de » deux natures dans le texte original. Si le canon 28 fut valablement adopté (en l’absence des légats) et ce que signifiaient les « privilèges égaux ». Si la confirmation de Léon (Lettre 114, mars 453) était requise pour la validité du concile ou fut un acte de réception. Dans quelle mesure l’issue fut imposée par l’État. Si le Tome fut « reçu » de sa propre autorité ou après examen (débat sur Q19).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 6abe48b9
+Leo&#x27;s Tome and its reception: Price &amp; Gaddis 2005, vol. 2, sessions 2–4; DH 290–295 ( DH ).
+@ 2aa44979
+<a href="#vi-5">Constantinople II (553)</a>
+@ fd83da39
+Débattu
+@ a8d02d62
+Quatorze anathématismes (les « Capitula ») définissant Chalcédoine en termes cyrilliens et condamnant les Trois Chapitres ; condamnation d’Origène, dont le nom figure dans l’anathématisme 11. Les quinze anathématismes contre l’origénisme habituellement rattachés à ce concile furent probablement adoptés par les évêques avant l’ouverture formelle du concile.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ a6b6fc1f
+Si les canons antiorigénistes appartiennent au concile. Dans quelle mesure les résumés byzantins ultérieurs remodèlent les actes (les actes grecs ne survivent qu’en partie ; la version latine a pu être retouchée en faveur de Vigile). Si la rétractation de Vigile fut libre.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 37e09849
+<a href="#vi-6">Constantinople III (680–681)</a>
+@ fd83da39
+Débattu
+@ 46a93b61
+La « question d’Honorius ». Honorius fut-il condamné comme hérétique, ou pour négligence à réprimer l’hérésie ? La confirmation de Léon II dit qu’il a laissé souiller la foi, et les apologistes catholiques de 1870 insistèrent sur ce point. Ses lettres visaient-elles une unité morale de volonté plutôt qu’une seule faculté ? Les critiques de l’infaillibilité pontificale à Vatican I (notamment Döllinger et Hefele) soutinrent que la condamnation était incompatible avec la doctrine.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 4c318769
+Constantinople III, definition: DH 553–559 ( DH ). See O’Malley 2018 for its use at Vatican I.
+@ 06f5b890
+<a href="#vi-7">Nicée II (787)</a>
+@ fd83da39
+Débattu
+@ 79bbbdfd
+Quand l’iconoclasme commença, et dans quelle mesure Léon III fut un iconoclaste actif. Leslie Brubaker et John Haldon soutiennent que la plupart des témoignages narratifs sur les années 720–730 proviennent d’auteurs iconophiles plus tardifs et ne sont pas fiables. La représentativité des délégués « orientaux ». La nature exacte du malentendu franc.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ d640bbd0
+Brubaker &amp; Haldon 2011 ; Nicaea II, DH 600–603 ( DH ); Price 2018.
+@ cb5aaaa5
+Brubaker &amp; Haldon 2011, chs. 2–3; Noble 2009, chs. 4–5; Price 2018, introduction.
+@ c5062eb6
+<a href="#vi-other">Autres conciles et synodes de la période</a>
+@ fd83da39
+Débattu
+@ 9610926f
+Quelque 90 à 97 évêques orientaux se réunirent pour la dédicace de l’Église d’or de Constantin. Ils produisirent plusieurs credos qui évitaient le terme homoousios et rejetèrent Marcel. Ses canons, issus peut-être d’un synode antiochien antérieur (v. 328), entrèrent dans le droit canonique d’Orient et d’Occident. On y trouve le canon 9, sur le système métropolitain, et les canons 4 et 12, sur les évêques déposés qui en appellent à l’empereur.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 293cad85
+Antioch (341), canons 4 and 12, in NPNF II/14.
+@ fd83da39
+Débattu
+@ 6348d852
+861 : en présence de légats pontificaux, il confirma la déposition d’Ignace et l’élection de Photius. Le pape Nicolas Ier désavoua ses légats. 869–870 : sous Basile Ier et en présence des légats d’Hadrien II, il condamna Photius et rétablit Ignace. L’Église catholique le compte comme le huitième concile œcuménique (Constantinople IV), décompte qui s’imposa dans le droit canonique occidental à partir de la fin du XIe siècle. 879–880 : avec les légats de Jean VIII, il rétablit Photius, annula le concile de 869–870 et réaffirma le credo sans ajout. Certains théologiens orthodoxes l’appellent le « huitième concile œcuménique », bien qu’il n’ait pas été formellement proclamé comme tel. Voir vol. VIII, ch. 6.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 060e6934
+<a href="#vii-1">L’Église de Rome à ses débuts (v. 50–260)</a>
+@ fd83da39
+Débattu
+@ 042ab729 q
+1 Clément est envoyée au nom de « l’Église de Dieu qui séjourne à Rome », non d’un évêque nommé. Le nom de Clément vient de la tradition ultérieure. La lettre parle d’« évêques et diacres » ou de « presbytres » au pluriel. Le Pasteur d’Hermas (IIe s.) mentionne aussi « les presbytres qui président l’Église ». Beaucoup d’historiens (par exemple Peter Lampe et Allen Brent) concluent que Rome fut dirigée par un groupe de presbytres-évêques jusqu’au milieu du IIe siècle. Dans cette perspective, un évêque unique (monépiscopat) est clairement attesté à partir de l’époque d’Anicet (v. 155–166). D’autres plaident pour une figure présidente plus ancienne au sein du collège. Les listes de succession d’Irénée (v. 180) et d’Hégésippe montrent qu’à la fin du IIe siècle l’Église de Rome rattachait sa continuité à une seule lignée de noms.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 104092fe
+Lampe 2003, part 5, ch. 41; Schatz 1996, ch. 1.
+@ fd83da39
+Débattu
+@ 7663120a
+La lettre intervient dans un conflit à Corinthe, où des presbytres avaient été déposés. Des auteurs catholiques y ont vu un exercice précoce de la responsabilité romaine envers d’autres Églises. D’autres notent qu’elle se présente comme un conseil fraternel, non comme un jugement, et que Corinthe avait apparemment « consulté » Rome.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ c5c0d428 q
+Ignace s’adresse à Rome avec un éloge singulièrement élaboré et, fait inhabituel, n’y nomme aucun évêque. « Présider à la charité » ( prokathēmenē tēs agapēs ) a été lu comme une primauté dans la charité ou comme le fait de présider l’« agapè » (la communion des Églises).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 2fbfa646 q
+C’est la phrase la plus débattue de l’ecclésiologie ancienne. Convenire peut signifier « s’accorder avec » ou « recourir à ». Potentior principalitas peut signifier « origine plus puissante » (fondation apostolique) ou « autorité supérieure ». L’argument d’Irénée est que la vraie tradition apostolique se trouve dans toute Église apostolique grâce à sa succession d’évêques. Rome est son exemple parce qu’« il serait très fastidieux, dans un volume comme celui-ci, d’énumérer les successions de toutes les Églises ».
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 5ead6764
+<a href="#vii-4">La théorie pontificale, de Damase à Grégoire le Grand</a>
+@ fd83da39
+Débattu
+@ 899d4b43 q
+Pour mettre fin au schisme acacien, le patriarche de Constantinople Jean II (28 mars 519), suivi par la plupart des évêques orientaux, signa une formule rédigée par le pape Hormisdas. Elle affirmait que dans le Siège apostolique « la religion catholique a toujours été gardée sans tache », en allusion à Matthieu 16,18. Les théologiens catholiques, y compris à Vatican I, la citèrent comme une reconnaissance orientale précoce de l’autorité doctrinale romaine. Les historiens orthodoxes notent qu’elle fut signée sous la pression impériale, que le patriarche Jean y ajouta une déclaration sur l’unité des sièges de l’ancienne et de la nouvelle Rome, et qu’elle n’empêcha pas la résistance orientale ultérieure.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ addf7140
+Text in Collectio Avellana ; DH 363–365 ( DH ). Later sources give larger numbers of signatories, which cannot be checked.
+@ fd83da39
+Débattu
+@ 1f4cf2b3
+Les auteurs orthodoxes citent la protestation de Grégoire comme preuve que l’ancien siège romain rejetait la juridiction universelle. Les auteurs catholiques notent que Grégoire exerça aussi une autorité d’appel sur des évêques orientaux dans plusieurs cas, écrivit qu’il ne connaissait aucun évêque qui ne fût soumis au Siège apostolique si une faute était constatée, et s’opposa au titre parce qu’il semblait nier aux autres évêques leur dignité, non parce que Rome n’aurait pas eu la primauté.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ ac76f41b
+Gregory I, letter of 598 to Eulogius of Alexandria ( Registrum, book 8), in which he refuses the title &#x27;universal pope&#x27; ( NPNF II/13).
+@ a7524fa3
+<a href="#vii-5">La pentarchie</a>
+@ fd83da39
+Débattu
+@ 5193ac01
+Interprétations. L’ecclésiologie orthodoxe voit dans la pentarchie un modèle de gouvernement collégial ou conciliaire avec une primauté d’honneur, passée à Constantinople quand Rome rompit la communion. Les historiens catholiques soulignent que la pentarchie a toujours placé Rome en premier et que les auteurs byzantins reconnurent souvent le rôle de Rome comme cour d’appel. La plupart des historiens voient dans la pentarchie une théorie impériale idéalisée plutôt qu’une constitution effective.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 76c143e5
+<a href="#viii-1">Deux mondes : langue et politique (v. 400–750)</a>
+@ fd83da39
+Débattu
+@ 747209fb
+L’historien Henri Pirenne soutint que l’expansion de l’islam, plus que les invasions germaniques, brisa l’unité méditerranéenne du monde antique et tourna l’Occident vers le nord. Sa thèse dans sa forme forte est débattue, mais la plupart des historiens admettent l’évolution générale qu’elle décrit.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ a1c295b5
+The classic thesis is Henri Pirenne, Mohammed and Charlemagne (1937). See Louth 2007.
+@ 4cf92c67
+<a href="#viii-3">L’iconoclasme et la réaction occidentale</a>
+@ fd83da39
+Débattu
+@ 7c495370
+L’ iconoclasme byzantin, l’hostilité officielle aux images religieuses, dura avec une interruption des années 720 ou 730 jusqu’en 843. On en a cherché les causes en plusieurs endroits :
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ d46723b0
+<a href="#viii-5">Le Filioque</a>
+@ fd83da39
+Débattu
+@ 6c6bd9a0
+Espagne. L’expression apparaît dans des symboles associés au IIIe concile de Tolède (589), où le roi wisigoth Reccared renonça au christianisme homéen. Sa présence dans le texte original de ce concile a été mise en doute, mais la plupart des spécialistes admettent un usage espagnol précoce.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 348f504f
+<a href="#ix-1">Avant 1054 : Normands, réformateurs et un patriarche</a>
+@ c6a14344
+Incertain
+@ fd83da39
+Débattu
+@ d1ee2bb8
+Une Église montrait qu’elle était en communion avec une autre en commémorant l’évêque de celle-ci dans les diptyques, les listes de noms lues à l’ eucharistie. Les sources byzantines rapportent que le nom du pape cessa d’être commémoré à Constantinople vers 1009, sous le pape Serge IV. Une explication avancée est que sa lettre d’intronisation contenait le Filioque. Les témoignages sont tardifs et minces, et l’on ne sait s’il s’agit d’une rupture délibérée ou d’une négligence. Dans les années 1020, le patriarche Eustathe et le pape Jean XIX discutèrent une formule reconnaissant l’autonomie de Constantinople dans sa sphère. Les négociations échouèrent face à la protestation réformatrice en Occident.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 775676c3
+Runciman 1955 ; Louth 2007.
+@ bcdbec3b
+<a href="#ix-2">Les événements de juillet 1054</a>
+@ fd83da39
+Débattu
+@ 6bece8ab
+Léon IX était mort trois mois plus tôt. Des canonistes ont soutenu que le mandat des légats avait pris fin à sa mort, si bien que l’excommunication était de validité douteuse. En 1054, aucun successeur n’avait encore été élu (Victor II entra en fonction en 1055).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 86d81f01
+<a href="#ix-4">Lyon (1274), Florence (1439) et la chute de Constantinople</a>
+@ fd83da39
+Débattu
+@ 99d3f62b
+Il ne tint pas compte de la manière dont les Églises orientales reçoivent un concile : par l’acceptation de toute l’Église, et non par les seules signatures des délégués.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 3c09b605
+Gill 1959 (sympathetic to the union); compare Siecienski 2010, ch. 8, and Chadwick 2003, final chapters.
+@ 95c95f23
+<a href="#ix-7">Quand le schisme a-t-il eu lieu ? Ce que disent les historiens</a>
+@ fd83da39
+Débattu
+@ 0ab5dd5e
+Les historiens ne s’accordent pas sur une date unique. Leurs réponses dépendent de ce qu’ils entendent par « schisme ».
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 82f76d38
+<a href="#x-1">La papauté réformatrice et la querelle des investitures</a>
+@ fd83da39
+Débattu
+@ 15569929
+Hildebrand devint le pape Grégoire VII (1073–1085). Un ensemble de propositions inscrit dans son registre en 1075, le Dictatus papae, affirmait entre autres que l’Église romaine ne s’était jamais trompée, que le pape seul pouvait déposer les évêques, et qu’il pouvait déposer les empereurs. Les historiens débattent pour savoir s’il s’agissait d’un programme, d’un index de textes canoniques ou d’un mémorandum privé.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 746d81d7
+Dictatus papae, in Gregory VII, Register 2.55a. See Cowdrey 1998.
+@ fd83da39
+Débattu
+@ 4fe0f94c
+La « réforme grégorienne » fit du célibat des clercs une règle générale dans l’Église latine. Les Ier et IIe conciles du Latran (1123, 1139) déclarèrent invalides les mariages des prêtres. Elle développa aussi le gouvernement pontifical par les légats, les appels et le droit canonique, et accentua la distinction entre clercs et laïcs. Les historiens divergent sur la question de savoir si ce fut une « révolution » (Harold Berman, Gerd Tellenbach) ou l’accélération de tendances plus longues. Elle creusa aussi l’écart avec l’Église grecque, où le clergé marié et l’intervention impériale étaient admis ( IX.1 ).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 2e60aafe
+Morris 1989 ; Southern 1970, ch. 4.
+@ 578a4bbb
+<a href="#x-4">Croisades, ordres militaires, musulmans et juifs</a>
+@ fd83da39
+Débattu
+@ 43fbd6f9
+L’appel d’Urbain II à Clermont (1095) lança la première croisade. Les croisés prirent Jérusalem en juillet 1099 en massacrant ses habitants musulmans et juifs, ce que décrivent les sources latines elles-mêmes. Documenté Les États latins d’Orient durèrent jusqu’à la chute d’Acre en 1291. L’idée de croisade fut étendue contre les musulmans d’Espagne (la Reconquista, achevée avec la chute de Grenade en 1492), contre les païens de la Baltique, contre les hérétiques (la croisade des Albigeois, 1209–1229) et contre les ennemis politiques des papes. Documenté Les historiens ne s’accordent pas sur les motivations des croisés. La dévotion religieuse, l’ indulgence pénitentielle, la terre et les stratégies familiales jouèrent toutes un rôle, avec un poids différent selon les personnes. Le sac de Constantinople par la quatrième croisade est traité en IX.3.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 8410de89
+Riley-Smith 2014.
+@ fd83da39
+Débattu
+@ a69ad9d9
+Les relations entre musulmans et chrétiens comprenaient la guerre, le commerce, la traduction et le débat. Pierre le Vénérable, abbé de Cluny, fit faire le premier Coran latin (1143). François d’Assise rencontra le sultan al-Kamil à Damiette (1219). Raymond Lulle (m. v. 1316) promut l’étude de l’arabe pour la mission. En Orient, les chrétiens vivant sous domination musulmane restèrent majoritaires dans certaines régions jusqu’aux IXe–XIVe siècles environ. La chronologie de leur conversion à l’islam est débattue ( partie IV, étude G ).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 486ede7d
+<a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ fd83da39
+Débattu
+@ 47e5eb04
+Les mouvements religieux populaires se multiplièrent à partir du XIIe siècle. Les vaudois (à partir de v. 1170) étaient des prédicateurs laïcs de la pauvreté, excommuniés en 1184. Ils survécurent et rejoignirent plus tard le mouvement réformé. Les cathares du Midi de la France et d’Italie étaient décrits par leurs adversaires comme des dualistes dotés de leur propre clergé de « parfaits ». Certains historiens (par ex. R. I. Moore, Mark Pegg) ont soutenu que l’image d’une Église cathare organisée doit beaucoup aux constructions des inquisiteurs. D’autres défendent sa réalité substantielle.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 4bb8c5a5
+Moore 1987 ; for the inquisitions, Kamen 2014 and Henningsen &amp; Tedeschi 1986.
+@ 8afcf7e0
+<a href="#x-6">Monarchie pontificale, Avignon, Grand Schisme et conciliarisme</a>
+@ fd83da39
+Débattu
+@ e187d18c
+Les agents de Philippe se saisirent de Boniface à Anagni (1303), et il mourut quelques semaines plus tard. La question de savoir jusqu’où les affirmations d’ Unam sanctam engagent la doctrine est depuis longtemps débattue parmi les théologiens catholiques. Sa dernière phrase est d’ordinaire lue à la lumière de l’enseignement ultérieur de l’Église sur le salut hors de ses limites visibles.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ b15db401
+Boniface VIII, Unam sanctam (1302): DH 870–875 ( DH ).
+@ fd83da39
+Débattu
+@ 9904d466
+Le concile de Constance (1414–1418) mit fin au schisme. Il déposa Jean XXIII (la lignée de Pise) et Benoît XIII (Avignon), accepta la renonciation de Grégoire XII (Rome) et élut Martin V (1417). Documenté Son décret Haec sancta (1415) déclara qu’un concile général tient son pouvoir immédiatement du Christ et que tous, pape compris, doivent lui obéir en matière de foi, d’extinction du schisme et de réforme. Frequens (1417) imposa des conciles réguliers. Documenté Savoir si Haec sancta fut une définition dogmatique ou une mesure d’urgence est un débat classique. La doctrine catholique depuis Vatican I rejette la supériorité du concile sur le pape. Les historiens du conciliarisme (Brian Tierney, Francis Oakley) soulignent ses racines dans le droit canonique et sa longue postérité. Le concile de Bâle (1431–1449) se heurta à Eugène IV, qui transféra le concile à Ferrare-Florence ( IX.4 ). La bulle Execrabilis de Pie II (1460) interdit d’en appeler du pape au concile.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ cafaa17b
+Constance, sessions 14 and 41 ( Tanner 1990, vol. 1).
+@ 3dcefb67
+Haec sancta (session 5, 6 April 1415) and Frequens (session 39, 9 October 1417): Tanner 1990, vol. 1.
+@ 4c566673
+Tierney 1955 ; Oakley 2003 ; on infallibility&#x27;s medieval origins, Tierney 1972.
+@ 6f0b5dd5
+<a href="#x-7">La Peste noire, Wyclif, Hus et la piété de la fin du Moyen Âge</a>
+@ fd83da39
+Débattu
+@ 9197ac8c
+L’historiographie ancienne (protestante comme catholique) dépeignait l’Église de la fin du Moyen Âge comme décadente. La recherche récente (Eamon Duffy, The Stripping of the Altars, 1992) souligne la vitalité de la religion des laïcs à la veille de la Réforme, du moins en Angleterre. Parmi ses traits :
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 8536a03e
+Duffy 1992.
+@ dd162497
+<a href="#xi-2">Martin Luther et la Réforme luthérienne</a>
+@ fd83da39
+Débattu
+@ 60120889
+Martin Luther (1483–1546), moine augustin et professeur de Bible à Wittenberg, en vint à comprendre la « justice de Dieu » (Romains 1:17) comme un don reçu par la foi, et non comme une norme à atteindre. Il décrivit plus tard cela comme une découverte soudaine. Les historiens débattent pour savoir si elle eut lieu v. 1513–15 ou v. 1518–19.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 59b6e46c
+Roper 2016, chs. 3–4.
+@ fd83da39
+Débattu
+@ 24f7fc08
+Le 31 octobre 1517, Luther envoya sa Dispute sur la puissance des indulgences à l’archevêque Albert. Le célèbre affichage sur la porte de l’église du château n’est rapporté pour la première fois qu’après sa mort, par Melanchthon. Erwin Iserloh (1961) en a contesté l’historicité, qui reste débattue.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ ecdec268
+Erwin Iserloh, Luthers Thesenanschlag: Tatsache oder Legende? (Wiesbaden: Steiner, 1962; lecture of 1961). See Roper 2016 and Leppin, SEP “Luther”.
+@ fd83da39
+Débattu
+@ 16ce1b49 q
+Avril 1521, diète de Worms. Luther refusa de se rétracter à moins d’être convaincu « par l’Écriture ou par une raison évidente ». Les mots « Me voici, je ne puis faire autrement » figurent dans les premières versions imprimées, mais leur authenticité est incertaine. L’édit de Worms le mit au ban de l’Empire. Frédéric le Sage le fit cacher à la Wartbourg, où il traduisit le Nouveau Testament en allemand (septembre 1522 ; la Bible complète parut en 1534).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 6ca13dd4
+<a href="#xi-5">La Réforme anglaise</a>
+@ fd83da39
+Débattu
+@ 9cdb5fbf
+Les historiens révisionnistes (Christopher Haigh, Eamon Duffy) soutiennent que la Réforme anglaise fut imposée d’en haut à une population en grande partie catholique. D’autres (A. G. Dickens) ont souligné l’enthousiasme protestant populaire.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 9990aa84
+Haigh 1993 ; Duffy 1992.
+@ 8ae2a6f1
+<a href="#xii-3">Inquisition, Index, guerres et Westphalie</a>
+@ fd83da39
+Débattu
+@ 5a03404e
+Les traités de Westphalie (1648). Ils reconnurent le calvinisme à côté du luthéranisme et du catholicisme dans l’Empire, fixèrent les frontières confessionnelles selon leur état de 1624 et accordèrent une certaine protection au culte privé des minorités. Le pape Innocent X protesta contre leurs clauses religieuses ( Zelo domus Dei ), sans effet. On voit souvent dans Westphalie le début d’un ordre d’États souverains où la religion relevait largement de la politique de l’État. Cette lecture est elle-même débattue.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 140b7236
+The formula cuius regio, eius religio was coined after 1555 by the jurist Joachim Stephani. See Wilson 2009.
+@ 439cecd7
+<a href="#xiii-2">La Rus’, Moscou et l’Église russe</a>
+@ fd83da39
+Débattu
+@ 7567d9f6 q
+« Moscou, la troisième Rome ». Le moine Philothée de Pskov, dans des lettres datées d’ordinaire des années 1520, écrivit que deux Romes étaient tombées, que la troisième se tenait debout « et il n’y en aura pas de quatrième ». Les historiens débattent de l’influence de cette idée eschatologique sur l’idéologie de l’État. Certains y voient une rétroprojection nationaliste plus tardive.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 56e040a5
+Poe 2001.
+@ 70b64543
+<a href="#xiii-3">Sous la domination islamique et ottomane</a>
+@ fd83da39
+Débattu
+@ 0b671635
+Après 1453, Mehmed II installa Gennade Scholarios comme patriarche (1454). Le patriarche œcuménique devint le chef civil autant que religieux des sujets orthodoxes du sultan (le Rum millet ). Cela accrut son autorité sur les autres patriarcats orthodoxes et sur les Slaves et les Roumains, mais exposa la charge à l’achat et à la déposition. Les changements de patriarche furent très fréquents aux XVIIe et XVIIIe siècles. Consensus savant Le « système du millet » comme institution formelle et uniforme a été remis en question comme une idéalisation tardive. Les néomartyrs, chrétiens exécutés pour apostasie de l’islam ou pour refus de se convertir, furent vénérés. La direction de l’Église grecque fut dominée par les familles phanariotes (du nom du quartier du Phanar à Istanbul).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 454881d7
+Braude 1982.
+@ 715b9a5c
+<a href="#xiii-4">Géorgie, Arménie, Égypte et Éthiopie</a>
+@ fd83da39
+Débattu
+@ bb9a10c5
+Conversion royale en Kartli dans les années 330 (sainte Nino). L’Église suivit les Arméniens dans leurs hésitations sur Chalcédoine, puis l’accepta définitivement v. 600–608, se séparant de l’Église arménienne. La Géorgie est donc orthodoxe orientale. Son autocéphalie est traditionnellement datée du Ve siècle ; les détails et les dates sont débattus. Elle fut abolie par la Russie (1811), rétablie en 1917 et reconnue par Constantinople en 1990.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 2d9a65dd
+Les coptes restèrent majoritaires en Égypte peut-être jusqu’aux Xe–XIVe siècles ; les estimations de la chronologie divergent. L’arabe remplaça le copte dans l’usage quotidien et de plus en plus à l’église. La « renaissance copte » du XIIIe siècle produisit les théologiens Awlad al-ʿAssal. Depuis le XXe siècle l’Église connaît un renouveau monastique et des écoles du dimanche (Matta al-Miskin ; le pape Chenouda III, 1971–2012), à côté de flambées périodiques de violence confessionnelle, comme le meurtre en 2015 de 21 chrétiens coptes en Libye. Le pape François les inscrivit au Martyrologe romain en 2023. Documenté
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ fb41eedb
+Bulliet 1979 ; Griffith 2008.
+@ b35acd44
+<a href="#xiii-5">Les Églises d’Antioche et la tradition maronite</a>
+@ fd83da39
+Débattu
+@ 4b639473
+Deux récits se rencontrent ici, et cette édition les présente côte à côte.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ f44731e7
+<a href="#xiv-1">La science et l’affaire Galilée</a>
+@ fd83da39
+Débattu
+@ c5a9aa86
+Les historiens débattent des causes. Parmi les facteurs avancés figurent les inquiétudes de la Contre-Réforme sur l’interprétation de la Bible, l’état des preuves scientifiques (le système de Tycho Brahe était une alternative sérieuse), la personnalité de Galilée et la politique de son protecteur, et l’orgueil pontifical. L’ Origine des espèces de Darwin (1859) suscita des réactions diverses, de l’accommodement (Asa Gray ; auteurs anglicans et catholiques) au rejet. Le « créationnisme » organisé en mouvement anti-évolutionniste est pour l’essentiel un phénomène du XXe siècle, surtout américain ( XV.8 ). Consensus savant
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ eba6aad1
+Documents in Finocchiaro 1989.
+@ 539b356d
+<a href="#xiv-2">Lumières, tolérance et révolution</a>
+@ fd83da39
+Débattu
+@ 7f107875 q
+Les réponses catholiques. Mirari vos (1832) de Grégoire XVI condamna l’« indifférentisme » et la liberté de conscience. Le Syllabus des erreurs (1864) de Pie IX rejeta la proposition selon laquelle le pape devrait se réconcilier avec « le progrès, le libéralisme et la civilisation moderne ». Plus tard, Dignitatis humanae (1965) de Vatican II affirma la liberté religieuse ( XV.5 ). La manière dont ces enseignements s’articulent est débattue parmi les théologiens catholiques (continuité ou développement).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 5c348c03
+Vatican II, Dignitatis humanae (1965); compare Pius IX, Syllabus (1864), propositions 15 and 77–79: DH 2915, 2977–2979 ( DH ).
+@ 974cd079
+<a href="#xiv-3">Piétisme, méthodisme et réveils</a>
+@ fd83da39
+Débattu
+@ d049a467
+Les Réveils. En Amérique, le « Grand Réveil » (années 1730–40) de Jonathan Edwards et Whitefield fut suivi du Second Grand Réveil (v. 1790–1840), avec ses camp meetings et les « nouvelles mesures » de Charles Finney. Baptistes et méthodistes crûrent rapidement, surtout chez les pauvres, sur la frontière et parmi les Afro-Américains. Les historiens débattent pour savoir si « Grand Réveil » désigne un événement cohérent ou une construction tardive (Jon Butler, 1982). L’ évangélisme, caractérisé par la conversion, la Bible, la croix et l’activisme (le quadrilatère de David Bebbington), devint la culture protestante dominante du monde anglophone. Consensus savant
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 423af568
+Butler 1982 ; for the opposite view, Kidd 2007.
+@ d038ec71
+Bebbington 1989 ; Hempton 2005 ; Noll 2002.
+@ 7ecc3a41
+<a href="#xiv-4">Missions, colonialisme, esclavage et abolition</a>
+@ fd83da39
+Débattu
+@ 6be1be50
+L’ Enquiry (1792) de William Carey et la Société missionnaire baptiste furent suivies des sociétés missionnaires de Londres (1795), la Church Missionary Society (1799) et la société américaine (1810). Les missionnaires traduisirent la Bible en des centaines de langues. Ils fondèrent des écoles et des hôpitaux, et servirent aussi parfois des intérêts coloniaux. Les historiens soulignent aujourd’hui que l’essentiel du travail fut accompli par des évangélistes et traducteurs africains, asiatiques et océaniens. Ainsi Samuel Ajayi Crowther (1809–1891), esclave affranchi devenu en 1864 le premier évêque anglican africain, et le prophète libérien William Wadé Harris (v. 1860–1929), dont la prédication en Côte d’Ivoire suscita des dizaines de milliers de conversions. Consensus savant La relation entre mission et empire est débattue : collaboration, critique, ou les deux (Brian Stanley ; la thèse de Lamin Sanneh selon laquelle la traduction en langue vernaculaire renforça les cultures locales). La Conférence missionnaire mondiale d’Édimbourg (1910) marqua l’apogée de la confiance missionnaire occidentale et le début du mouvement œcuménique ( XV.4 ).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 81b02788
+Stanley 1990 ; Sanneh 1989 ; Walls 1996 ; Hastings 1994.
+@ 4177cb22
+<a href="#xv-1">Guerres mondiales, fascisme, nazisme et Shoah</a>
+@ fd83da39
+Débattu
+@ 849d13ee
+Pie XII (1939–1958). Sa réserve publique face à la Shoah fait l’objet d’un vif débat depuis la pièce de Rolf Hochhuth Le Vicaire (1963). Les uns y voient de la prudence diplomatique et des efforts de sauvetage discrets ; les autres, une faillite morale. Les archives vaticanes de son pontificat ont été ouvertes en mars 2020, et les recherches qui s’appuient sur elles, par exemple celles de David Kertzer (2022), se poursuivent.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ dd5560c4
+Kertzer 2022 ; on the Protestant churches, Barnett 1992.
+@ b797ee76
+<a href="#xv-2">Le christianisme sous le communisme</a>
+@ c6a14344
+Incertain
+@ 7eb4816a q
+Union soviétique. L’Église russe rétablit son patriarcat en 1917 et élut Tikhon. Les bolcheviks confisquèrent alors les biens de l’Église et procédèrent à des arrestations et des exécutions massives de clercs, surtout en 1918–22 et 1937–38. En 1939, seules quelques centaines de paroisses restaient ouvertes. Staline autorisa un renouveau en 1943 pour des raisons de guerre, sous un strict contrôle de l’État. La campagne de Khrouchtchev (1959–64) ferma de nouveau des milliers d’églises. Documenté L’Église russe a canonisé plus d’un millier de « nouveaux martyrs et confesseurs ». Leur nombre exact n’est pas établi.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ ac8e09ce
+Davis 2003.
+@ 99e31140
+The Jubilee Council of the Russian Orthodox Church (2000). See Davis 2003.
+@ fd83da39
+Débattu
+@ 5bc84fbe
+Chine. Après 1949, les missionnaires furent expulsés. L’État organisa le Mouvement patriotique des trois autonomies, protestant (1954), et l’Association patriotique catholique (1957). Les églises furent fermées pendant la Révolution culturelle (1966–76). Le christianisme connut ensuite une croissance rapide, surtout par des « églises de maison » non enregistrées. Les estimations du nombre de chrétiens varient beaucoup selon la méthode : le rapport de Pew de 2025 estimait à environ 25 millions les personnes se déclarant chrétiennes en 2020, tandis que d’autres estimations sont bien plus élevées. Un accord provisoire entre le Saint-Siège et la Chine sur la nomination des évêques fut signé en 2018 et renouvelé en 2020, en 2022 et, pour quatre ans, en 2024. Documenté
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 15467f52
+Pew 2025.
+@ 97bf6e40
+Holy See Press Office communiqués on the Provisional Agreement (22 September 2018; renewed 2020, 2022 and 22 October 2024).
+@ 88efedf1
+<a href="#xv-3">Christianisme pentecôtiste, charismatique, évangélique et indépendant</a>
+@ c6a14344
+Incertain
+@ b6298865
+Le mouvement charismatique fit entrer l’expérience pentecôtiste dans les Églises historiques : chez les épiscopaliens (Dennis Bennett, 1960), les catholiques (le Renouveau charismatique catholique, parti de l’université Duquesne en 1967) et d’autres. Les Églises « néo-charismatiques » et indépendantes, dont de nombreuses Églises d’initiative africaine comme l’Église kimbanguiste (Congo, 1921) et les Églises aladura (Nigeria), ainsi que les mégaÉglises d’Amérique latine et d’Asie, ont fait du christianisme pentecôtiste-charismatique la forme de christianisme à la croissance la plus rapide au XXe siècle. Consensus savant Les estimations de son ampleur, souvent données à plus de 600 millions, dépendent beaucoup de la manière dont on le définit.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 6123660a
+Anderson 2014 ; Jenkins 2011 ; Stanley 2018.
+@ 8c46e160
+Anderson 2014, on definitions; for the higher totals, World Christian Database.
+@ b25ceb78
+<a href="#xv-4">Le mouvement œcuménique</a>
+@ fd83da39
+Débattu
+@ 089cffb0
+Les appréciations divergent. Certains parlent d’un « hiver œcuménique » depuis les années 1990, dû aux divergences sur l’éthique et l’ordination. D’autres soulignent un œcuménisme pratique et « réceptif » et une coopération croissante entre organismes pentecôtistes et évangéliques (le Forum chrétien mondial, depuis 1998).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ d7b8465a
+<a href="#xv-5">Vatican II, doctrine sociale de l’Église et théologie de la libération</a>
+@ fd83da39
+Débattu
+@ 6173ead6 q
+La mise en œuvre apporta la messe de Paul VI (1969/70) et les langues vernaculaires. L’interprétation est disputée : « herméneutique de la réforme dans la continuité » (Benoît XVI, 2005) contre lectures de « rupture », et rejet traditionaliste de la Fraternité Saint-Pie-X de Mgr Lefebvre, dont les évêques furent excommuniés en 1988, excommunications levées en 2009. Les règles sur la liturgie préconciliaire furent assouplies (2007) puis restreintes ( Traditionis custodes, 2021).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 38a379cc
+O’Malley 2008.
+@ 4287c169
+Benedict XVI, Summorum Pontificum (7 July 2007); Francis, Traditionis custodes (16 July 2021).
+@ 970435e8
+<a href="#xv-7">Les chrétiens du Moyen-Orient</a>
+@ c6a14344
+Incertain
+@ 203ed3f4
+Irak. Avant 2003, on estimait souvent les chrétiens à plus d’un million. Ils furent visés par les violences confessionnelles après 2003 et chassés de Mossoul et de la plaine de Ninive par l’État islamique en 2014. Les estimations actuelles parlent couramment de quelques centaines de milliers ; les chiffres précis sont incertains.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ fdf8a68a
+Égypte. Les coptes forment la plus grande communauté chrétienne du Moyen-Orient, peut-être environ 10 % de la population égyptienne. Les estimations diffèrent entre les sources de l’Église et celles de l’État.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ 9a8f8143
+Pew 2025 on survey and census figures.
+@ 0392c6b3
+<a href="#vol-p3">Théologie et ecclésiologie comparées</a>
+@ c6a14344
+Incertain
+@ c583ce31
+Membership figures are approximate. They come from the traditions&#x27; own world bodies or standard surveys, which count differently (baptised members vs. self-identification). They are marked and were not individually verified during preparation. The only global figure verified for this edition is Pew&#x27;s total for all Christians ( XV.8 ).
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 74c80b06
+<a href="#p3-profiles">Portraits des traditions</a>
+@ c6a14344
+Incertain
+@ 565b6dc7
+Origines : revendique la continuité avec l’Église apostolique par le siège de Rome ; son histoire, dans les vol. II–XV. Gouvernement : le pape avec le collège des évêques ; Code de droit canonique (1983). Culte : la messe du rite romain (et d’autres rites latins) ; sept sacrements. Doctrine : 21 conciles œcuméniques ; Catéchisme de l’Église catholique (1992). Écriture : 73 livres. Répartition : 1,406 milliard de baptisés fin 2023 ( Annuarium Statisticum 2023 ) ; les plus grandes communautés sont en Amérique latine, en Europe, en Afrique et aux Philippines.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ cee360c9
+23 Églises sui iuris en pleine communion avec Rome, qui suivent les traditions byzantine, alexandrine, antiochienne, arménienne et syriaque orientale : par exemple l’Église grecque-catholique ukrainienne, la syro-malabare, la maronite, la melkite et la chaldéenne. Droit : Code des canons des Églises orientales (1990). Voir XIII.6. Ensemble, peut-être 18 à 20 millions de fidèles.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ 0635d035
+Origines : l’Église impériale byzantine du premier millénaire ; séparée de Rome au fil des siècles (vol. IX). Gouvernement : des Églises autocéphales (14 à 17 selon les reconnaissances), chacune avec son synode ; le patriarche œcuménique est « premier entre égaux ». Culte : la divine liturgie byzantine ; sept « mystères » ou plus (le nombre n’est pas fixé dogmatiquement). Doctrine : sept conciles œcuméniques ; la sainte Tradition. Répartition : communément estimée à environ 220–260 millions ; Russie, Ukraine, Roumanie, Grèce, Serbie, Bulgarie, Géorgie, Moyen-Orient et la diaspora.
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ f38a825d
+Ware 1993.
+@ c6a14344
+Incertain
+@ c069fec6
+Les Églises orthodoxes copte, syriaque, arménienne, éthiopienne, érythréenne et malankare. Elles reçoivent trois conciles et confessent une christologie miaphysite ( V.2 ). En communion entre elles, chacune autocéphale. Liturgies anciennes en copte, syriaque, arménien et guèze. Communément estimées à environ 60–80 millions, dont l’Église éthiopienne forme la plus grande part.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ 0408e659
+L’Église de l’Orient historique ( V.1 ). Catholicos -patriarche (Mar Awa III depuis 2021), siège à Erbil depuis 2015. Liturgie syriaque orientale (Addaï et Mari). Reçoit les conciles de 325 et 381. Fidèles en Irak, en Iran, en Syrie, en Inde et dans une importante diaspora ; total couramment évalué à plusieurs centaines de milliers.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ 5f3a4586
+Séparée de l’Église assyrienne en 1968, à propos du calendrier et de la succession héréditaire. Siège à Bagdad. Des pourparlers de réunion avec l’Église assyrienne ont eu lieu par intermittence ; les plus récents ont échoué en 2022. Le catholicos-patriarche Gewargis III Younan a été élu en novembre 2022 et consacré à Bagdad le 9 juin 2023.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ 4f83562a
+Mennonites, amish, huttérites et frères ( XI.4 ). Le baptême des croyants, la suivance du Christ, la non-violence et la communauté de foi. Organisme mondial : la Conférence mennonite mondiale ; les plus grandes Églises nationales sont désormais en Afrique (RD Congo, Éthiopie) et en Inde. Au total, environ 2 millions.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ c6a14344
+Incertain
+@ 1cfee412
+Origines : le mouvement millérite ; organisée en 1863 ( XIV.5 ). Traits distinctifs : le sabbat du samedi ; le retour imminent du Christ ; le sanctuaire céleste et le jugement investigatif ; l’immortalité conditionnelle (pas d’existence consciente après la mort jusqu’à la résurrection) ; le message de santé ; le ministère prophétique d’Ellen G. White. Organisation : la Conférence générale. Environ 22–23 millions de membres baptisés (statistiques de l’Église).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ d5829834
+Seventh-day Adventist Church, annual statistical report; Bull &amp; Lockhart 2007.
+@ c74573b3
+<a href="#p4-f">Étude F — Les doctrines mariales</a>
+@ fd83da39
+Débattu
+@ 6fe4dbea
+Taught by Catholic and Orthodox Churches (Constantinople II used aeiparthenos, &quot;ever-virgin&quot;); held by Luther, Zwingli and Wesley; rejected by many later Protestants, who read the &quot;brothers of the Lord&quot; as Mary&#x27;s sons.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ 270d8a3f
+<a href="#p4-g">Étude G — Christianisme et islam</a>
+@ fd83da39
+Débattu
+@ 86c4f09c
+Origines. L’islam naquit dans l’Arabie du VIIe siècle, région qui comptait des communautés chrétiennes (Najran ; tribus arabes chrétiennes comme les Ghassanides) et des communautés juives. Le Coran honore Jésus (ʿĪsā) comme prophète et Messie, né de la vierge Marie. Il nie sa divinité et, selon la lecture habituelle de 4:157, sa crucifixion, et rejette la Trinité telle que la comprenaient ses auditeurs. Les spécialistes débattent des groupes et des textes chrétiens connus dans le milieu du Coran.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
+@ fd83da39
+Débattu
+@ 6801c91a
+La vie sous domination islamique. Le statut de dhimmī ( XIII.3 ). Des conversions sur plusieurs siècles, dont les historiens discutent le rythme (les modèles de la « courbe de conversion » de Richard Bulliet). Les chrétiens prirent part au mouvement de traduction ( V.1 ).
+@ eef62cce
+Comment le savons-nous ? Sources et débat
+@ a65e0a1e
+Griffith 2008.
+@ 7556c7d3
+<a href="#p4-k">Étude K — Transmission et conservation</a>
+@ c6a14344
+Incertain
+@ 8247fcdd
+later the vernacular Bibles of the Reformation and modern missions. Scripture has been translated in full into over 700 languages. That figure is reported annually by Bible societies and was not verified for this edition.
+@ 6b5021e5
+Voir le chapitre pour les éléments discutés.
