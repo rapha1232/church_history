@@ -1,0 +1,59 @@
+# x-7 · français · traduit de l’anglais avec l’aide de l’IA
+@ 0706f297
+La Peste noire de 1347–1351 tua peut-être entre un tiers et la moitié de la population de l’Europe. Les estimations varient selon les régions.<sup class="fn"><a id="fnr-x-7-1" href="#fn-x-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Parmi les réponses religieuses figurèrent des processions pénitentielles de flagellants, condamnées par Clément VI en 1349, et des massacres de Juifs accusés d’empoisonner les puits, que Clément VI condamna aussi. La peste fit naître de nouveaux cultes de saints protecteurs et renforça l’attention portée à la mort, au purgatoire et à l’intercession. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 701e12ec
+John Wyclif et les lollards
+@ 54cbf594
+Le théologien d’Oxford John Wyclif (m. 1384) défendit l’autorité suprême de l’Écriture et attaqua la richesse du clergé et la doctrine de la <button type="button" class="gl" data-term="transubstantiation">transsubstantiation</button>. Ses disciples produisirent des traductions anglaises de la Bible (la « Bible wyclifite », années 1380–90). Ses disciples, les « lollards », furent persécutés après 1401. Le concile de Constance le condamna à titre posthume.<sup class="fn"><a id="fnr-x-7-2" href="#fn-x-7-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 91468575
+<b>John Wyclif</b> — Portrait de John Wyclif (v. 1330–1384)
+@ 6f1278b9
+Jan Hus
+@ 25afc1fd q
+Jan Hus, prédicateur pragois influencé par Wyclif, critiqua les indulgences et les abus du clergé. Venu à Constance muni d’un sauf-conduit de l’empereur Sigismond, il fut condamné et brûlé le 6 juillet 1415.<sup class="fn"><a id="fnr-x-7-3" href="#fn-x-7-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Le mouvement hussite qui suivit réclamait la communion sous les deux espèces (le calice pour les laïcs, d’où le nom d’« utraquistes »). Il repoussa des croisades (1420–1431) et obtint les Compactata de Bâle (1436). L’Unité des Frères (Unitas Fratrum, 1457) en descend et est l’ancêtre de la future Église morave. Luther déclara plus tard : « Nous sommes tous hussites. »<sup class="fn"><a id="fnr-x-7-4" href="#fn-x-7-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ ca88ee3e
+La piété de la fin du Moyen Âge
+@ 2793a7bf
+L’historiographie ancienne (protestante comme catholique) dépeignait l’Église de la fin du Moyen Âge comme décadente. La recherche récente (Eamon Duffy, <em>The Stripping of the Altars</em>, 1992) souligne la vitalité de la religion des laïcs à la veille de la Réforme, du moins en Angleterre.<sup class="fn"><a id="fnr-x-7-5" href="#fn-x-7-5" aria-label="Note 5">5</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Parmi ses traits :
+@ 767ee9b8
+les confréries paroissiales, les pèlerinages et la dévotion aux saints et à l’<button type="button" class="gl" data-term="eucharist">eucharistie</button> (la fête du Corpus Christi, ou Fête-Dieu, 1264) ;
+@ 40d8cb66
+les chantreries pour les défunts ;
+@ 03deb962
+les livres d’heures ;
+@ 7731eff7
+la <em>Devotio moderna</em> des Frères de la vie commune (Geert Groote, m. 1384), et l’<em>Imitation de Jésus-Christ</em> de Thomas a Kempis (v. 1418–27).
+@ 2ccf6b13 q
+Les appels à une réforme « dans la tête et dans les membres » étaient constants, et les humanistes comme Érasme s’en firent l’écho (<a href="#xi-1">XI.1</a>).
+@ dbba3500
+En profondeur
+@ 4848b0b3
+<b>Jan Hus</b> — Christoph Murer, Jan Hus, représentation probablement historicisante. Gravure sur bois tirée de Nicolaus Reusner : Icones sive Imagines virorum literis illustrium
+@ dd3ad08d
+Wyclif, Hus et les courants de dévotion de la fin du Moyen Âge
+@ 67ae8efe
+La Peste noire (1347–1351) tua peut-être un tiers ou plus de la population de l’Europe. Les réactions allèrent des processions de flagellants, condamnées par Clément VI, aux massacres de Juifs accusés d’empoisonner les puits ; Clément publia des bulles pour défendre les Juifs. La pénurie de clercs et l’ampleur de la mortalité affectèrent la vie pastorale de l’Église pendant des générations.
+@ 037f4a61
+John Wyclif (m. 1384), théologien d’Oxford, soutint que la seigneurie dépend de la grâce, que l’Église est le corps des prédestinés plutôt que la hiérarchie visible, que la Bible est la seule autorité suprême et que la doctrine de la transsubstantiation est philosophiquement incohérente. Ses disciples produisirent la première Bible anglaise complète (v. années 1380–1390). Les lollards furent réprimés après le statut De heretico comburendo de 1401 et les Constitutions de l’archevêque Arundel (1409), qui interdirent les traductions anglaises non autorisées.
+@ 9cfbc766
+En Bohême, Jan Hus (v. 1370–1415) s’appuya sur Wyclif pour attaquer la richesse du clergé et les indulgences. Convoqué à Constance avec un sauf-conduit de Sigismond, il fut condamné et brûlé le 6 juillet 1415. Ses disciples réclamèrent la communion sous les deux espèces (du calice, calix, viennent les noms d’utraquistes ou de calixtins) et repoussèrent cinq croisades. Les Compactata de Bâle (1436) accordèrent le calice aux Bohémiens. L’Unité des Frères (Unitas Fratrum), fondée en 1457, devint plus tard l’Église morave.
+@ db5dd3d4
+À côté de la contestation, il y eut une dévotion intense. La Devotio Moderna, lancée aux Pays-Bas par Geert Groote (m. 1384), créa des communautés laïques de Frères et Sœurs de la vie commune et promut la piété intérieure. Son texte classique est l’Imitation de Jésus-Christ, d’ordinaire attribuée à Thomas a Kempis. Les confréries, les pèlerinages, le culte des reliques, le rosaire et l’essor de la prédication montrent combien les gens de la fin du Moyen Âge s’investissaient dans la religion ; la Réforme naquit d’une culture religieuse vigoureuse, non d’une culture morte.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ bcf46e72
+Wyclif et Hus annoncèrent l’appel de la Réforme à une Écriture dans la langue du peuple et à la réforme du clergé.
+@ efa0357b
+À retenir
+@ 09c12e26
+<b>John Wyclif et les lollards.</b> Le théologien d’Oxford John Wyclif (m. 1384) défendit l’autorité suprême de l’Écriture et attaqua la richesse du clergé et la doctrine de la transsubstantiation.
+@ f51181d5
+<b>Jan Hus.</b> Jan Hus, prédicateur pragois influencé par Wyclif, critiqua les indulgences et les abus du clergé.
+@ 772d7425
+<b>La piété de la fin du Moyen Âge.</b> L’historiographie ancienne (protestante comme catholique) dépeignait l’Église de la fin du Moyen Âge comme décadente.
+@ abb2dd29
+La saison 10 en un coup d’œil
