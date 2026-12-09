@@ -45,7 +45,7 @@ KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-p
 
 
 # Reference pages whose text is written in the page itself (not built by a script), translated the same way.
-PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html'}
+PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html'}
 
 
 def pages():
@@ -160,7 +160,7 @@ def build(lang, eid):
     for i, (e, t) in enumerate(zip(en, tr)):
         where = 'line %d (block %d)' % (t['n'], i + 1)
         if t['h'] != h(e): bad.append('%s is stale or out of order: the English block is now %s' % (where, h(e)))
-        if not t['html']: bad.append('%s is empty' % where)
+        if not t['html'] and e.strip(): bad.append('%s is empty' % where)   # an empty English block (filled in by script) stays empty
         if skeleton(t['html']) != skeleton(e): bad.append('%s does not keep the English markup' % where)
         stray = set(FOREIGN.findall(t['html'])) - set(FOREIGN.findall(e))
         if stray: bad.append('%s has letters from another script that the English lacks: %s' % (where, ' '.join(sorted(stray))))

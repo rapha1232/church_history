@@ -1,0 +1,601 @@
+# ref-heresies · português · traduzido do inglês com ajuda de IA
+@ b9ff2971
+Referência · Doutrina
+@ 4e30f716
+Os ensinamentos que os concílios e os Padres rejeitaram: o que cada um afirmava, quem o ensinou, que concílio ou sínodo lhe respondeu, quem escreveu contra ele e se algo semelhante sobrevive hoje.
+@ 9f64a539
+«Heresia» (em grego <em>hairesis</em>, «escolha» ou «partido») é a palavra do lado que prevaleceu. Quase tudo o que sabemos destes mestres vem dos seus adversários. Vários grupos desta lista rejeitam o rótulo, e alguns são honrados por Igrejas que existem hoje; cada ficha di-lo quando é o caso. Ver também o <a href="#ref-controversies">Índice de controvérsias</a> e <a href="#ref-doctrines">Como se desenvolveram as doutrinas</a>.
+@ da39a3ee
+
+@ 2576411b
+Cristo apenas pareceu (em grego <em>dokein</em>) ter um corpo, sofrer e morrer.
+@ ea0841d9
+Quem a ensinou
+@ 481928fd
+Mais uma tendência do que um partido; ensinada por alguns mestres gnósticos
+@ c518fc2e
+Quem lhe respondeu
+@ be3a6922
+Nenhum concílio
+@ d84de878
+Quem escreveu contra
+@ 8dfd1837
+<a href="#iii-1">Inácio de Antioquia</a>, as cartas de João (1 João 4:2–3; 2 João 7)
+@ 7661e659
+O que aconteceu
+@ dd0837cc
+Absorvida nos sistemas gnósticos do século II.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 53a5151b
+Saber mais: <a href="#iii-1">Os Padres Apostólicos</a>
+@ 220bf0de
+Jesus foi o Messias humano, filho de José e de Maria, escolhido por Deus pela sua justiça. Os cristãos devem guardar a Lei de Moisés. Usavam um único Evangelho aparentado com Mateus e rejeitavam Paulo.
+@ ea0841d9
+Quem a ensinou
+@ 384bcb91
+Não se conhece fundador. «Ébion» é uma invenção posterior a partir do nome, que significa «os pobres».
+@ c518fc2e
+Quem lhe respondeu
+@ 3aa22c2d
+Nenhum concílio; descritos como hereges pelos escritores do século II
+@ d84de878
+Quem escreveu contra
+@ 4af6bacb
+<a href="#iii-5">Ireneu</a>, <a href="#iii-6">Orígenes</a>, Epifânio
+@ 7661e659
+O que aconteceu
+@ 7eecda11
+Desapareceram por volta do século V, com o fim do cristianismo judaico.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 0d8d2b8e
+Saber mais: <a href="#ii-7">A guerra, o Templo e a separação dos caminhos</a>
+@ 4d3eb7e2
+O mundo material foi feito por um criador inferior e ignorante (o demiurgo), não pelo Deus supremo. Cristo veio trazer o conhecimento salvador (<em>gnosis</em>) que desperta a centelha divina em algumas pessoas.
+@ ea0841d9
+Quem a ensinou
+@ d6186386
+Basílides, <a href="#iii-4">Valentim</a>, Ptolomeu, Heracleão
+@ c518fc2e
+Quem lhe respondeu
+@ 81832c4f
+Nenhum concílio; excluídos pelas Igrejas locais
+@ d84de878
+Quem escreveu contra
+@ a16b3efb
+<a href="#iii-5">Ireneu</a>, Hipólito, <a href="#iii-6">Tertuliano</a>, <a href="#iii-6">Clemente de Alexandria</a>
+@ 7661e659
+O que aconteceu
+@ 9e8181b3
+Declinaram a partir do século III. Muitos dos seus escritos foram redescobertos em Nag Hammadi, no Egito, em 1945.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ fcd58830
+Muitos estudiosos evitam hoje o «gnosticismo» como categoria única: os grupos diferiam muito, e o rótulo vem sobretudo dos seus adversários.
+@ 4bab4536
+Saber mais: <a href="#iii-4">Marcião, o «gnosticismo» e o montanismo</a>
+@ bd1c6276
+O Deus do Antigo Testamento, um criador justo mas duro, não é o Pai bondoso revelado por Jesus. A Igreja deve ler apenas um Evangelho de Lucas revisto e dez cartas de Paulo.
+@ ea0841d9
+Quem a ensinou
+@ 0b754230
+<a href="#iii-4">Marcião de Sinope</a>
+@ c518fc2e
+Quem lhe respondeu
+@ e3368e1d
+Excluído pela Igreja de Roma em 144
+@ d84de878
+Quem escreveu contra
+@ 86b8d28b
+<a href="#iii-3">Justino Mártir</a>, <a href="#iii-5">Ireneu</a>, <a href="#iii-6">Tertuliano</a>, Contra Marcião (cinco livros)
+@ 7661e659
+O que aconteceu
+@ 80a47933
+As Igrejas marcionitas duraram no Oriente até ao século V. O desafio de Marcião levou as outras Igrejas a definir o seu próprio cânone.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 4bab4536
+Saber mais: <a href="#iii-4">Marcião, o «gnosticismo» e o montanismo</a>
+@ 0ad40b7d
+O Espírito Santo (o Paráclito) fala de novo pelos profetas Montano, Priscila e Maximila, pedindo jejum e disciplina mais estritos e prontidão para morrer mártir.
+@ ea0841d9
+Quem a ensinou
+@ a84fa411
+<a href="#iii-4">Montano</a>, Priscila, Maximila, <a href="#iii-6">Tertuliano, a partir de cerca de 207</a>
+@ c518fc2e
+Quem lhe respondeu
+@ a3c59909
+Sínodos de bispos na Ásia Menor, dos primeiros conhecidos
+@ d84de878
+Quem escreveu contra
+@ b2d48faf
+Apolinário de Hierápolis, Milcíades, o escritor anónimo citado por Eusébio (História Eclesiástica 5.16)
+@ 7661e659
+O que aconteceu
+@ bc0b6701
+Sobreviveu na Frígia até à perseguição de Justiniano, no século VI.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 4bab4536
+Saber mais: <a href="#iii-4">Marcião, o «gnosticismo» e o montanismo</a>
+@ 278b9e87
+Jesus foi um homem sobre quem veio o poder de Deus, no seu batismo, fazendo dele Filho de Deus por adoção.
+@ ea0841d9
+Quem a ensinou
+@ e186f654
+Teódoto, o Curtidor, <a href="#iii-7">Paulo de Samósata</a>
+@ c518fc2e
+Quem lhe respondeu
+@ a0b89296
+Teódoto excomungado por Vítor de Roma (c. 190); os sínodos de Antioquia, 264–268, depõem Paulo
+@ d84de878
+Quem escreveu contra
+@ e38c96b1
+Hipólito, a carta sinodal de 268
+@ 7661e659
+O que aconteceu
+@ 90d89cfd
+Os seguidores de Paulo ainda eram um grupo à parte em Niceia (cânone 19). Um «adocionismo» diferente surgiu na Hispânia do século VIII e foi condenado em Frankfurt em 794.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ ffe719ae
+Saber mais: <a href="#iii-7">O monarquianismo e o Logos</a>
+@ 87f885e4
+O Pai, o Filho e o Espírito são uma só pessoa com três nomes ou modos, de modo que o próprio Pai sofreu na cruz.
+@ ea0841d9
+Quem a ensinou
+@ 476da0e7
+Noeto de Esmirna, Práxeas, Sabélio
+@ c518fc2e
+Quem lhe respondeu
+@ ed5593a4
+Sabélio excomungado por Calisto de Roma (c. 220)
+@ d84de878
+Quem escreveu contra
+@ 24f772f9
+Hipólito, Contra Noeto, <a href="#iii-6">Tertuliano, Contra Práxeas</a>, Dionísio de Alexandria
+@ 7661e659
+O que aconteceu
+@ e8de6ff4
+Sobreviveu sobretudo como acusação: os dois lados dos debates do século IV acusavam-se mutuamente dela.
+@ 24345a14
+Hoje
+@ 96443b18
+Os pentecostais unicistas (desde 1913) sustentam uma doutrina de Deus semelhante, embora tenham surgido de forma independente.
+@ ffe719ae
+Saber mais: <a href="#iii-7">O monarquianismo e o Logos</a>
+@ e4194789
+A Igreja não tem poder para readmitir quem negou a fé na perseguição; deve continuar a ser uma Igreja dos puros.
+@ ea0841d9
+Quem a ensinou
+@ 4aadc01b
+<a href="#iii-8">Novaciano</a>
+@ c518fc2e
+Quem lhe respondeu
+@ 4411a402
+Sínodo romano de 251
+@ d84de878
+Quem escreveu contra
+@ 7a5bf712
+Cornélio de Roma, <a href="#iii-8">Cipriano de Cartago</a>, Dionísio de Alexandria
+@ 7661e659
+O que aconteceu
+@ d2e13c01
+Houve Igrejas novacianas, com bispos próprios, até ao século VII. Niceia (cânone 8) fixou os termos para receber o seu clero.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ cc16510c
+Saber mais: <a href="#iii-8">Ministério e culto: de Inácio a Cipriano</a>
+@ fd9c9055
+Os sacramentos dados por clérigos que tinham entregado as Escrituras na perseguição (<em>traditores</em>) são inválidos. A verdadeira Igreja é a Igreja dos puros.
+@ ea0841d9
+Quem a ensinou
+@ efdef400
+Donato de Casas Negras, Parmeniano
+@ c518fc2e
+Quem lhe respondeu
+@ 874a9810
+Sínodo de Roma (313) e Concílio de Arles (314); Conferência de Cartago (411), seguida de leis imperiais
+@ d84de878
+Quem escreveu contra
+@ 177a531c
+Optato de Milevi, <a href="#iv-4">Agostinho</a>
+@ 7661e659
+O que aconteceu
+@ e5678c4b
+Continuou a ser a Igreja maioritária em partes do Norte de África até à conquista árabe. A resposta de Agostinho (os sacramentos são de Cristo, não do ministro) tornou-se o ensino ocidental.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ a7d601b6
+Saber mais: <a href="#iv-4">A controvérsia donatista</a>
+@ b61b3e04 q
+O Filho é a primeira e a mais alta das criaturas de Deus: «houve um tempo em que ele não existia». É Deus num sentido derivado, não eterno nem do mesmo ser que o Pai.
+@ ea0841d9
+Quem a ensinou
+@ 190e6e71
+<a href="#iv-5">Ário</a>, <a href="#iv-5">Eusébio de Nicomédia</a>, Eunómio, Úlfilas, missionário dos godos
+@ c518fc2e
+Quem lhe respondeu
+@ 6d651f21
+Niceia (325); Constantinopla (381)
+@ d84de878
+Quem escreveu contra
+@ df1bc5f5
+<a href="#iv-5">Alexandre de Alexandria</a>, <a href="#iv-7">Atanásio</a>, <a href="#iv-8">Basílio de Cesareia</a>, <a href="#iv-8">Gregório de Nazianzo</a>, Hilário de Poitiers
+@ 7661e659
+O que aconteceu
+@ 922e8e84
+O cristianismo homoiano continuou a ser a fé dos godos, dos vândalos e dos lombardos. Os visigodos da Hispânia aceitaram Niceia no III Concílio de Toledo, em 589.
+@ 24345a14
+Hoje
+@ a12fd6e0
+As Testemunhas de Jeová ensinam uma visão de Cristo semelhante, sem continuidade histórica.
+@ dbf1b000
+Saber mais: <a href="#iv-5">Ário e o início da controvérsia</a>
+@ 37414478
+O Filho é divino, mas o Espírito Santo não é Deus: é uma criatura ou uma força ministradora.
+@ ea0841d9
+Quem a ensinou
+@ 799d8d96
+Eustácio de Sebaste, os seguidores de Macedónio
+@ c518fc2e
+Quem lhe respondeu
+@ 9cdb3fd2 q
+Constantinopla (381), cujo credo chama ao Espírito «Senhor que dá a vida … adorado e glorificado» com o Pai e o Filho
+@ d84de878
+Quem escreveu contra
+@ 98d0a70a
+<a href="#iv-7">Atanásio, Cartas a Serapião</a>, <a href="#iv-8">Basílio, Sobre o Espírito Santo</a>, <a href="#iv-8">Gregório de Nazianzo</a>
+@ 7661e659
+O que aconteceu
+@ 2c9c5eea
+Desapareceu no século V.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ f5fa4bae
+Saber mais: <a href="#iv-9">Teodósio, 380–381, e o acordo niceno</a>
+@ 35843e2d
+Em Cristo, o Verbo divino tomou o lugar de uma mente humana, de modo que Cristo teve corpo e alma humanos, mas não um intelecto humano.
+@ ea0841d9
+Quem a ensinou
+@ ac4946be
+<a href="#iv-8">Apolinário de Laodiceia</a>
+@ c518fc2e
+Quem lhe respondeu
+@ 6cf82a49
+Sínodos romanos (377–382); Constantinopla (381), cânone 1
+@ d84de878
+Quem escreveu contra
+@ 07d0e049
+<a href="#iv-8">Gregório de Nazianzo</a>, <a href="#iv-8">Gregório de Nissa</a>
+@ 7661e659
+O que aconteceu
+@ dfe44019
+Desapareceu no século V, embora alguns escritos de Apolinário tenham circulado sob o nome de Padres ortodoxos.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 3a61df96
+A resposta de Gregório de Nazianzo tornou-se uma regra da cristologia: o que Cristo não assumiu, não o curou.
+@ 474397b3
+Saber mais: <a href="#iv-8">Os Capadócios e a linguagem da Trindade</a>
+@ 1fc7de14
+Os seres humanos podem cumprir os mandamentos de Deus pelo seu próprio livre-arbítrio. O pecado de Adão prejudicou os descendentes pelo mau exemplo, não por uma condição herdada. A graça é a lei e o ensino de Deus, não uma força interior que move a vontade.
+@ ea0841d9
+Quem a ensinou
+@ e65d0c7b
+Pelágio, Celéstio, Juliano de Eclano
+@ c518fc2e
+Quem lhe respondeu
+@ 50b4015c
+Concílio de Cartago (418); Éfeso (431), que condenou Celéstio
+@ d84de878
+Quem escreveu contra
+@ 768dd849
+<a href="#iv-4">Agostinho</a>, Jerónimo, Próspero da Aquitânia
+@ 7661e659
+O que aconteceu
+@ af5dfb53
+Condenado no Ocidente e no Oriente.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 04291855
+Saber mais: <a href="#vi-3">Éfeso (431)</a>
+@ 26331ecd
+O primeiro movimento da fé vem da vontade humana; a graça de Deus ajuda-o depois. O ensino de Agostinho sobre a predestinação é uma novidade.
+@ ea0841d9
+Quem a ensinou
+@ 368b6856
+João Cassiano, Fausto de Riez
+@ c518fc2e
+Quem lhe respondeu
+@ 48c902e2
+Concílio de Orange (529), confirmado pelo papa Bonifácio II
+@ d84de878
+Quem escreveu contra
+@ fc75ef17
+Próspero da Aquitânia, Cesário de Arles
+@ 7661e659
+O que aconteceu
+@ 052d9cd5
+Orange resolveu a questão no Ocidente durante séculos; os seus cânones foram redescobertos e citados no século XVI.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ e946e8dc
+O nome é um rótulo do século XVI. Cassiano e o seu círculo opuseram-se a Pelágio e nunca se chamaram assim.
+@ ba349aff
+Saber mais: <a href="#iv-10">O surgimento do monaquismo</a>
+@ b396ab3a
+Segundo a acusação de Cirilo: Cristo são duas pessoas, o Verbo e o homem Jesus, unidas apenas por uma união moral, pelo que Maria não deve ser chamada Theotokos («Mãe de Deus»).
+@ ea0841d9
+Quem a ensinou
+@ a0b6e17a
+<a href="#iv-11">Nestório</a>
+@ c518fc2e
+Quem lhe respondeu
+@ 2bbeb04a
+Éfeso (431); Calcedónia (451)
+@ d84de878
+Quem escreveu contra
+@ 8cece40e
+<a href="#iv-11">Cirilo de Alexandria</a>, <a href="#iv-11">Celestino de Roma</a>
+@ 7661e659
+O que aconteceu
+@ 4e98325f
+Nestório morreu no exílio. A Igreja do Oriente, fora do império, nunca aceitou Éfeso.
+@ 24345a14
+Hoje
+@ 2371cc03
+A Igreja do Oriente honra Nestório, mas rejeita o nome «nestoriana». A Declaração Cristológica Comum com Roma (1994) reconhece uma fé partilhada em Cristo.
+@ 4f21dc97
+Discute-se se o próprio Nestório ensinou «dois filhos». A sua defesa posterior, o Livro de Heráclides, diz que não.
+@ dd0cb4a4
+Saber mais: <a href="#iv-11">Nestório, Cirilo e Éfeso (428–433)</a>
+@ efa02ef9
+Depois da união, Cristo tem uma só natureza, na qual a sua humanidade é absorvida e não é do mesmo ser que a nossa.
+@ ea0841d9
+Quem a ensinou
+@ a0ae7507
+<a href="#iv-12">Eutiques</a>
+@ c518fc2e
+Quem lhe respondeu
+@ 234bfea3
+Sínodo permanente de Constantinopla (448); Calcedónia (451), depois de o «Latrocínio» de Éfeso (449) o ter reabilitado
+@ d84de878
+Quem escreveu contra
+@ e0678b3f
+<a href="#iv-12">Flaviano de Constantinopla</a>, <a href="#vii-4">Leão Magno, Tomo</a>
+@ 7661e659
+O que aconteceu
+@ f579103b
+Condenado por todos os lados: também as Igrejas ortodoxas orientais anatematizam Eutiques.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 7d3962df
+O eutiquianismo não é o mesmo que o ensino miafisita («uma natureza encarnada») das Igrejas ortodoxas orientais, que rejeitaram Calcedónia por outras razões. Ver T5 · E3.
+@ 0fe2a87a
+Saber mais: <a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ e0590375
+Cristo tem duas naturezas, mas uma só atividade (energia) e uma só vontade. Foi proposto pelo imperador Heráclio como compromisso com os miafisitas.
+@ ea0841d9
+Quem a ensinou
+@ 7ba88877
+<a href="#vi-6">Sérgio I de Constantinopla</a>, Ciro de Alexandria, <a href="#vi-6">Honório I de Roma, que aceitou a fórmula</a>
+@ c518fc2e
+Quem lhe respondeu
+@ 91605fa6
+Sínodo de Latrão (649); Constantinopla III (680–681), que também condenou Honório
+@ d84de878
+Quem escreveu contra
+@ 86ee4924
+<a href="#vi-6">Máximo, o Confessor</a>, Sofrónio de Jerusalém, <a href="#vi-other">Martinho I de Roma</a>
+@ 7661e659
+O que aconteceu
+@ 0fc9c5af
+Abandonado oficialmente em 681; brevemente reavivado pelo imperador Filípico (711–713).
+@ 24345a14
+Hoje
+@ 0b0704f4
+Alguns escritores bizantinos e latinos posteriores disseram que os maronitas o sustentavam. Os historiadores maronitas rejeitam a acusação, e a questão continua em debate (T13 · E5).
+@ 23c3d467
+Saber mais: <a href="#vi-6">Constantinopla III (680–681)</a>
+@ 1b1394fa
+Um Deus bom fez o mundo espiritual e um poder mau o material. Rejeitavam os sacramentos, a cruz, as imagens e a hierarquia.
+@ ea0841d9
+Quem a ensinou
+@ cf6c50cf
+Constantino-Silvano (paulicianos, Arménia e Ásia Menor), o sacerdote Bogomil (Bulgária, século X)
+@ c518fc2e
+Quem lhe respondeu
+@ 2dee8925
+Campanhas e processos imperiais bizantinos
+@ d84de878
+Quem escreveu contra
+@ ccfb17bf
+Pedro da Sicília, Cosmas, o Presbítero, Eutímio Zigabeno
+@ 7661e659
+O que aconteceu
+@ 33c1baee
+Os paulicianos foram deportados para os Balcãs; os bogomilos espalharam-se até à Bósnia e influenciaram os cátaros do Ocidente.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 89ea504e
+Saber mais: <a href="#x-5">O direito canónico, a heresia e as inquisições</a>
+@ 165f579f
+As imagens de Cristo e dos santos são ídolos. Cristo não pode ser representado sem separar ou confundir as suas naturezas; a eucaristia é a única imagem verdadeira de Cristo.
+@ ea0841d9
+Quem a ensinou
+@ bceea612
+O imperador Leão III, o imperador Constantino V, o Concílio de Híeria (754)
+@ c518fc2e
+Quem lhe respondeu
+@ 9770f74b
+Niceia II (787); a restauração de 843, celebrada como Domingo da Ortodoxia
+@ d84de878
+Quem escreveu contra
+@ 21b0d453
+<a href="#viii-3">João Damasceno</a>, Teodoro Estudita, o patriarca Germano I
+@ 7661e659
+O que aconteceu
+@ cbafdcf4
+Derrotada em 843. Os Libri Carolini francos e o Concílio de Frankfurt (794) criticaram Niceia II de outro ângulo.
+@ 24345a14
+Hoje
+@ b6052ed6
+A maioria das Igrejas protestantes não aceitou o decreto de Niceia II, e a tradição reformada retirou as imagens das igrejas.
+@ f65343d7
+Saber mais: <a href="#viii-3">A iconoclastia e a reação ocidental</a>
+@ 86e49e16
+O mundo material é obra de um princípio mau. A salvação vem pelo <em>consolamentum</em>, uma imposição das mãos, depois da qual os «perfeitos» renunciavam à carne, ao sexo e à propriedade.
+@ ea0841d9
+Quem a ensinou
+@ 21a6394c
+Os «bons homens» (perfecti) do Languedoc e do norte de Itália
+@ c518fc2e
+Quem lhe respondeu
+@ f2dbab0b
+III Concílio de Latrão (1179); a cruzada albigense (1209–1229); as inquisições a partir da década de 1230; Montségur caiu em 1244
+@ d84de878
+Quem escreveu contra
+@ 73c18cf9
+<a href="#x-2">Domingos</a>, Bernardo de Claraval, os legados cistercienses
+@ 7661e659
+O que aconteceu
+@ 8595f32e
+Destruídos no início do século XIV.
+@ 24345a14
+Hoje
+@ 054b19fb
+Não sobrevive nenhuma comunidade.
+@ 16bc998e
+Alguns historiadores defendem que a ideia de uma única «Igreja cátara» organizada foi em parte construída pelos seus perseguidores.
+@ 89ea504e
+Saber mais: <a href="#x-5">O direito canónico, a heresia e as inquisições</a>
+@ d0db0a91
+Os leigos, homens e mulheres, podem pregar o Evangelho em pobreza sem licença do bispo. Mais tarde rejeitaram o purgatório, os juramentos e a pena de morte.
+@ ea0841d9
+Quem a ensinou
+@ 47629607
+Valdo (Pedro Valdo) de Lyon
+@ c518fc2e
+Quem lhe respondeu
+@ be83e908
+Condenados em Verona (1184, Ad abolendam)
+@ d84de878
+Quem escreveu contra
+@ f839245b
+os inquisidores do século XIII
+@ 7661e659
+O que aconteceu
+@ 315566dd
+Sobreviveram à perseguição nos vales alpinos do Piemonte; juntaram-se às Igrejas reformadas no sínodo de Chanforan, em 1532.
+@ 24345a14
+Hoje
+@ 08fe5334
+A Igreja Evangélica Valdense sobrevive em Itália, unida aos metodistas desde 1975.
+@ 89ea504e
+Saber mais: <a href="#x-5">O direito canónico, a heresia e as inquisições</a>
+@ d393d281
+A Escritura é a autoridade suprema. A verdadeira Igreja é o corpo dos predestinados, não a hierarquia visível. Os seguidores de Hus davam o cálice aos leigos na comunhão.
+@ ea0841d9
+Quem a ensinou
+@ f6723e20
+<a href="#x-7">John Wycliffe</a>, <a href="#x-7">Jan Hus</a>, Jerónimo de Praga
+@ c518fc2e
+Quem lhe respondeu
+@ 2ef67339
+Concílio de Constança (1415), que queimou Hus
+@ d84de878
+Quem escreveu contra
+@ aa88c095
+o Concílio de Constança, Jean Gerson
+@ 7661e659
+O que aconteceu
+@ d39a9611
+As guerras hussitas (1419–1434); a Igreja utraquista foi tolerada na Boémia até 1620.
+@ 24345a14
+Hoje
+@ e52273db
+A Igreja Morávia (Unidade dos Irmãos) faz remontar a sua origem ao movimento hussita.
+@ 4409f15d
+Os protestantes veem Wycliffe e Hus como precursores da Reforma, mais do que como hereges.
+@ aa800172
+Saber mais: <a href="#x-7">A Peste Negra, Wycliffe, Hus e a piedade da Baixa Idade Média</a>
+@ 97e0e556
+A doutrina da Trindade não está na Escritura. Jesus é um homem, ressuscitado por Deus e investido de autoridade divina, mas não Deus eterno.
+@ ea0841d9
+Quem a ensinou
+@ 70f4803b
+Miguel Servet, Fausto Socino, a Igreja Reformada Menor da Polónia (Catecismo Racoviano, 1605)
+@ c518fc2e
+Quem lhe respondeu
+@ 16f3c746
+Condenado tanto pelos católicos como pelas Igrejas luteranas e reformadas; Servet foi queimado em Genebra em 1553
+@ d84de878
+Quem escreveu contra
+@ 5c8cf49c
+<a href="#xi-3">João Calvino</a>, <a href="#xi-2">Filipe Melanchthon</a>
+@ 7661e659
+O que aconteceu
+@ 100b772d
+Expulsos da Polónia em 1658; influenciaram o unitarismo inglês e americano.
+@ 24345a14
+Hoje
+@ f920b136
+Existem hoje Igrejas unitárias, embora a maioria já não baseie o seu ensino na Escritura à maneira sociniana.
+@ e0826906
+Saber mais: <a href="#xi-4">A Reforma Radical</a>
+@ 53eef05e
+Seguindo o <em>Augustinus</em> de Cornélio Jansénio (1640): a humanidade caída não pode resistir à graça eficaz, e Cristo não morreu por todos. Na prática significou uma piedade rigorista e a comunhão pouco frequente.
+@ ea0841d9
+Quem a ensinou
+@ fd50ca7b
+Cornélio Jansénio, Antoine Arnauld, as monjas de Port-Royal, Pasquier Quesnel
+@ c518fc2e
+Quem lhe respondeu
+@ a9d03623
+Inocêncio X, Cum occasione (1653); Clemente XI, Unigenitus (1713)
+@ d84de878
+Quem escreveu contra
+@ 754b4099
+os jesuítas; Blaise Pascal tomou o partido dos jansenistas
+@ 7661e659
+O que aconteceu
+@ 4125185c
+Port-Royal foi destruído em 1710; o movimento alimentou conflitos posteriores na Igreja de França.
+@ 24345a14
+Hoje
+@ 2f9b585f
+A Igreja Vétero-Católica de Utrecht, separada de Roma em 1723, foi moldada por refugiados jansenistas.
+@ 486cb87f
+Saber mais: <a href="#xi-6">As disputas teológicas</a>
+@ 5fb99385
+As teses são resumidas nos seus próprios termos quando os seus escritos sobrevivem (as cartas de Ário, os textos de Nag Hammadi, o Livro de Heráclides, o <em>Augustinus</em> de Jansénio) e, de contrário, a partir dos adversários que as relatam, sobretudo Ireneu, Hipólito, Eusébio e Epifânio.

@@ -93,6 +93,7 @@ function whole(a){
     if(!L || L.lang !== lang || !a.isConnected) return;
     var B = blocks(a); if(B.length !== d.n) return;            /* the page has changed under the translation: leave it in English */
     B.forEach(function(b, i){
+      if(d.b[i] === "") return;   /* an empty block, such as a count the page fills in itself */
       if(!ORIG.has(b)) ORIG.set(b, b.innerHTML);
       var en = '<button type="button" class="l10n-en" data-l10nen="' + i + '" aria-pressed="false" lang="en">' + EPW[lang][1] + '</button>';
       b.innerHTML = d.b[i] + (d.q.indexOf(i) >= 0 ? " " + en : "") + bibNote(d, i, lang);
