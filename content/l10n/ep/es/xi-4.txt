@@ -1,0 +1,41 @@
+# xi-4 · español · traducido del inglés con ayuda de IA
+@ a1e3815a
+El término "Reforma radical" de George H. Williams (1962) agrupa movimientos muy distintos que rechazaron tanto el modelo católico como el protestante magisterial de relación entre Iglesia y Estado.<sup class="fn"><a id="fnr-xi-4-1" href="#fn-xi-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ d7a8f6ae
+<strong>Hermanos suizos.</strong> El 21 de enero de 1525, en Zúrich, Conrado Grebel bautizó a Jorge Blaurock, y otros les siguieron: creyentes adultos que se bautizaban unos a otros desafiando a Zuinglio y al concejo. Félix Manz fue ahogado por las autoridades de Zúrich en enero de 1527, el primer anabaptista ejecutado por protestantes. La <strong>Confesión de Schleitheim</strong> (febrero de 1527), redactada por Miguel Sattler (quemado en mayo de 1527 por las autoridades católicas), establecía el bautismo de creyentes, la disciplina eclesiástica (la exclusión), la separación del mundo, el rechazo de la espada y del juramento, y un pastor elegido por la congregación.<sup class="fn"><a id="fnr-xi-4-2" href="#fn-xi-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 5dc9a88c
+<strong>Radicales apocalípticos.</strong> Tomás Müntzer, ejecutado tras la guerra de los campesinos en 1525. El reino anabaptista de Münster (1534–35), que introdujo la poligamia y fue aplastado. Münster se usó durante siglos para desacreditar a todos los <button type="button" class="gl" data-term="anabaptists">anabaptistas</button>.<sup class="fn"><a id="fnr-xi-4-3" href="#fn-xi-4-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ eb70e300
+<strong>Menno Simons</strong> (1496–1561), antiguo sacerdote, reunió a los anabaptistas pacíficos de los Países Bajos y del norte de Alemania, llamados después menonitas. Los <strong>huteritas</strong> practicaron la comunidad de bienes en Moravia. Los amish se separaron de los Hermanos suizos en 1693.
+@ 704dca01
+<strong>Espiritualistas y antitrinitarios.</strong> Sebastián Franck y Gaspar Schwenckfeld; Miguel Servet; Fausto Socino y los Hermanos polacos (el Catecismo racoviano, 1605); la iglesia unitaria de Transilvania, bajo el Edicto de Torda (1568).
+@ 5640fc9b
+Miles de anabaptistas fueron ejecutados por autoridades católicas y protestantes en el siglo XVI. El <em>Espejo de los mártires</em> (1660) conservó su memoria.<sup class="fn"><a id="fnr-xi-4-4" href="#fn-xi-4-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> En 2010 la Federación Luterana Mundial pidió formalmente perdón a los menonitas por la persecución luterana de los anabaptistas.<sup class="fn"><a id="fnr-xi-4-5" href="#fn-xi-4-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> El énfasis anabaptista en la pertenencia voluntaria a la Iglesia y en la libertad religiosa influyó en las tradiciones bautista, cuáquera y de iglesias libres posteriores.
+@ dbba3500
+En profundidad
+@ 47fd16d2
+La Reforma radical en su variedad
+@ 22cd56fa
+Los primeros bautismos de adultos de la época de la Reforma tuvieron lugar en Zúrich el 21 de enero de 1525, cuando Conrado Grebel bautizó a Jorge Blaurock, quien luego bautizó a otros. Antiguos aliados de Zuinglio habían llegado a la conclusión de que la Iglesia debía estar formada solo por creyentes que eligieran el bautismo. El concejo de Zúrich castigó el rebautismo, y Félix Manz fue ahogado en el Limmat en 1527, el primer anabaptista ejecutado por protestantes.
+@ 5ed12aaf
+La Confesión de Schleitheim (1527), redactada bajo la dirección de Miguel Sattler, establecía siete artículos: el bautismo de creyentes, la exclusión (disciplina eclesiástica), la fracción del pan entre los bautizados, la separación del mundo, los pastores elegidos por la congregación, el rechazo de la espada y el rechazo del juramento. Sattler fue ejecutado ese mismo año por las autoridades católicas en Rottenburg.
+@ 8ebe7c95
+Un episodio muy distinto fue el reino anabaptista de Münster (1534–1535), donde líderes <button type="button" class="gl" data-term="apocalyptic">apocalípticos</button> se apoderaron de la ciudad, introdujeron la comunidad de bienes y la poligamia, y fueron aplastados tras un asedio. Münster hizo de "anabaptista" sinónimo de sedición. El antiguo sacerdote Menno Simons (m. 1561) reagrupó a los anabaptistas pacíficos de los Países Bajos y del norte de Alemania, que se convirtieron en los menonitas. Los huteritas de Moravia practicaban la comunidad de bienes. Los amish se separaron de los menonitas suizos en 1693.
+@ 012292fc
+La Reforma radical incluyó también a espiritualistas, como Gaspar Schwenckfeld y Sebastián Franck, que restaban importancia a los sacramentos externos, y a antitrinitarios, como los socinianos de Polonia (Catecismo racoviano, 1605). Todos fueron perseguidos por católicos y protestantes por igual; miles de anabaptistas fueron ejecutados en el siglo XVI. Sus convicciones sobre la pertenencia voluntaria y la separación entre Iglesia y Estado pasaron después a las tradiciones bautista y de iglesias libres.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 6169496b
+Las convicciones anabaptistas sobre el bautismo de creyentes, el pacifismo y la separación entre Iglesia y Estado siguen vivas en las iglesias bautistas, menonitas y libres.
+@ efa0357b
+Lo esencial
+@ b413f4b0
+El término &quot;Reforma radical&quot; de George H. Williams (1962) agrupa movimientos muy distintos que rechazaron tanto el modelo católico como el protestante magisterial de relación entre Iglesia y Estado.
+@ bac7c30e
+Miles de anabaptistas fueron ejecutados por autoridades católicas y protestantes en el siglo XVI.
+@ 87463867
+La temporada 11 de un vistazo
