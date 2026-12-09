@@ -39,7 +39,7 @@ Ideias principais
 <b>Cunctos populos (380).</b> A 27 ou 28 de fevereiro de 380, em Tessalónica, Teodósio, com os seus coimperadores Graciano e Valentiniano II, promulgou a lei que mais tarde abriria o livro religioso do Código Teodosiano.
 @ 0348ae4c
 <b>O concílio de Constantinopla (381).</b> Teodósio convocou cerca de 150 bispos orientais para a sua capital em maio de 381.
-@ b7bc00f6
-O imperador Valente morreu na batalha de Adrianópolis contra os godos (9 de agosto de 378).
+@ b540fb25
+O imperador homeu Valente morreu na batalha de Adrianópolis contra os godos (9 de agosto de 378).
 @ 770c9dc9
 A temporada 4 num relance

@@ -69,7 +69,7 @@ Quels livres comptent, quels manuscrits sont fiables et comment se font les trad
 <b>La rédaction.</b> Les 27 livres du Nouveau Testament furent écrits entre environ 50 (1 Thessaloniciens) et le début du IIᵉ siècle. 2 Pierre est souvent datée d’env. 100–130 et c’est le livre le plus largement jugé pseudépigraphe.
 @ e8793a77
 <b>La formation du canon.</b> Aucun concile n’a créé à lui seul la Bible. La reconnaissance d’une liste fixe de livres faisant autorité fut un processus de plusieurs siècles.
-@ ef4614d5
-<b>Les canons de l’Ancien Testament.</b> Les premiers chrétiens utilisaient la Bible grecque, qui comprenait des livres absents du canon hébreu rabbinique ultérieur : Tobie, Judith, la Sagesse, le Siracide, Baruch, 1–2 Maccabées et des additions à Esther et à Daniel.
+@ 7b7fb7c9
+<b>Les canons de l’Ancien Testament.</b> Les premiers chrétiens utilisaient la Septante, la Bible grecque, qui comprenait des livres absents du canon hébreu rabbinique ultérieur : Tobie, Judith, la Sagesse, le Siracide, Baruch, 1–2 Maccabées et des additions à Esther et à Daniel.
 @ 2e341f41
 La saison 2 en un coup d’œil

@@ -39,7 +39,7 @@ Le symbole de 381 est celui qu’on emploie dans la liturgie, et le Filioque qu�
 <b>Cunctos populos (380).</b> Le 27 ou le 28 février 380, à Thessalonique, Théodose, avec ses coempereurs Gratien et Valentinien II, promulgua la loi placée plus tard en tête du livre religieux du Code théodosien.
 @ 0348ae4c
 <b>Le concile de Constantinople (381).</b> Théodose convoqua environ 150 évêques orientaux dans sa capitale en mai 381.
-@ b7bc00f6
-L’empereur Valens mourut à la bataille d’Andrinople contre les Goths (9 août 378).
+@ b540fb25
+L’empereur homéen Valens mourut à la bataille d’Andrinople contre les Goths (9 août 378).
 @ 770c9dc9
 La saison 4 en un coup d’œil

@@ -37,7 +37,7 @@ A disputa donatista moldou o ensino de que a validade de um sacramento não depe
 Ideias principais
 @ b9e2a8d4
 A primeira disputa eclesiástica que Constantino foi chamado a resolver não dizia respeito à Trindade, mas à santidade e à autoridade.
-@ ef9be421
+@ e80a1d31
 Ambas as partes apelaram ao imperador. Constantino remeteu o caso para um sínodo presidido pelo bispo Milcíades de Roma (outubro de 313) e depois para um concílio maior em Arles (1 de agosto de 314).
 @ 288aa996
 O cisma durou mais de um século. Durante boa parte do século IV, os donatistas foram provavelmente a Igreja maioritária na Numídia.

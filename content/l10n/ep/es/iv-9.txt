@@ -39,7 +39,7 @@ Lo esencial
 <b>Cunctos populos (380).</b> El 27 o 28 de febrero de 380, en Tesalónica, Teodosio, con sus coemperadores Graciano y Valentiniano II, promulgó la ley que más tarde encabezaría el libro religioso del Código Teodosiano.
 @ 0348ae4c
 <b>El concilio de Constantinopla (381).</b> Teodosio convocó a unos 150 obispos orientales a su capital en mayo de 381.
-@ b7bc00f6
-El emperador Valente murió en la batalla de Adrianópolis contra los godos (9 de agosto de 378).
+@ b540fb25
+El emperador homeo Valente murió en la batalla de Adrianópolis contra los godos (9 de agosto de 378).
 @ 770c9dc9
 La temporada 4 de un vistazo
