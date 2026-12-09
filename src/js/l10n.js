@@ -69,10 +69,10 @@ function myths(){
 
 /* ---------- the people directory: each card's dates and role, its summary, and the relation labels and names ---------- */
 var REL = {
-  es: {"Learned from": "Aprendió de", "Taught": "Enseñó a", "Succeeded": "Sucedió a", "Succeeded by": "Le sucedió", "In conflict with": "En conflicto con", "Read more": "Leer más", "Life & times →": "Vida y época →"},
-  pt: {"Learned from": "Aprendeu com", "Taught": "Ensinou", "Succeeded": "Sucedeu a", "Succeeded by": "Sucedido por", "In conflict with": "Em conflito com", "Read more": "Ler mais", "Life & times →": "Vida e época →"},
-  fr: {"Learned from": "Maîtres :", "Taught": "A enseigné à", "Succeeded": "A succédé à", "Succeeded by": "A eu pour successeur", "In conflict with": "En conflit avec", "Read more": "Lire la suite", "Life & times →": "Vie et époque →"},
-  ar: {"Learned from": "تتلمذ على", "Taught": "علّم", "Succeeded": "خلف", "Succeeded by": "خلفه", "In conflict with": "في خلاف مع", "Read more": "اقرأ المزيد", "Life & times →": "الحياة والعصر ←"}
+  es: {"Learned from": "Aprendió de", "Taught": "Enseñó a", "Succeeded": "Sucedió a", "Succeeded by": "Le sucedió", "In conflict with": "En conflicto con", "Read more": "Leer más", "Life & times →": "Vida y época →", "Life & times": "Vida y época"},
+  pt: {"Learned from": "Aprendeu com", "Taught": "Ensinou", "Succeeded": "Sucedeu a", "Succeeded by": "Sucedido por", "In conflict with": "Em conflito com", "Read more": "Ler mais", "Life & times →": "Vida e época →", "Life & times": "Vida e época"},
+  fr: {"Learned from": "Maîtres :", "Taught": "A enseigné à", "Succeeded": "A succédé à", "Succeeded by": "A eu pour successeur", "In conflict with": "En conflit avec", "Read more": "Lire la suite", "Life & times →": "Vie et époque →", "Life & times": "Vie et époque"},
+  ar: {"Learned from": "تتلمذ على", "Taught": "علّم", "Succeeded": "خلف", "Succeeded by": "خلفه", "In conflict with": "في خلاف مع", "Read more": "اقرأ المزيد", "Life & times →": "الحياة والعصر ←", "Life & times": "الحياة والعصر"}
 };
 function swap(el, html, on, lang){
   if(!el) return;
@@ -81,6 +81,12 @@ function swap(el, html, on, lang){
   if(on){ el.setAttribute("lang", lang); if(lang === "ar") el.setAttribute("dir", "rtl"); else el.removeAttribute("dir"); }
   else { el.removeAttribute("lang"); el.removeAttribute("dir"); }
 }
+/* for other scripts that show a person (the life-and-times sheet): the translation, or null in English */
+window.HCCL10nPeople = {
+  get: function(id){ var t = L && L.pe && L.pe[id]; return t ? {name: t[0], d: t[1], sum: t[2], lang: L.lang} : null; },
+  word: function(en){ return L && REL[L.lang] && REL[L.lang][en] || en; },
+  lang: function(){ return L && L.pe ? L.lang : ""; }
+};
 function peoplePage(on){
   var pe = on && L && L.pe, lang = on && L ? L.lang : "en";
   if(on && !pe) return;

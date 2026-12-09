@@ -40,8 +40,9 @@ function openBio(pid, from){
   var p = (X.people||{})[pid]; if(!p) return; bioLast = from; clearTimeout(bioT);
   var im = IMG[p.img], a = active(), sc = a ? getComputedStyle(a).getPropertyValue("--sc") : "";
   var eps = (p.ep||[]).filter(function(e){return EP[e];});
-  $(".bio-card", bio).innerHTML = '<div class="bio-hd" style="--bsc:'+(sc||"#666")+'"><div class="bio-ph">'+(im?'<img src="'+im.src+'" alt="">':'')+'</div><div><h3>'+esc(p.name)+'</h3><p>'+esc(p.d)+'</p></div><button type="button" class="bio-x" aria-label="Close">✕</button></div>'+
-    '<p class="bio-sum">'+esc(p.sum)+'</p>'+
+  var T = window.HCCL10nPeople, t = T && T.get(pid), lg = t ? ' lang="'+t.lang+'"'+(t.lang === "ar" ? ' dir="rtl"' : '') : '';   /* the reader's language, where js/l10n.js has it */
+  $(".bio-card", bio).innerHTML = '<div class="bio-hd" style="--bsc:'+(sc||"#666")+'"><div class="bio-ph">'+(im?'<img src="'+im.src+'" alt="">':'')+'</div><div'+lg+'><h3>'+esc(t?t.name:p.name)+'</h3><p>'+esc(t?t.d:p.d)+'</p></div><button type="button" class="bio-x" aria-label="Close">✕</button></div>'+
+    '<p class="bio-sum"'+lg+'>'+esc(t?t.sum:p.sum)+'</p>'+
     (eps.length?'<div class="bio-eps"><h4>Appears in '+eps.length+' episode'+(eps.length>1?'s':'')+'</h4>'+eps.map(function(e){ return '<a href="#'+e+'" data-bio-close><b>'+esc(EP[e].g)+'</b><span>'+esc(EP[e].t)+'</span></a>'; }).join("")+'</div>':'')+
     relHTML(pid)+
     (p.link?'<a class="bio-more" href="#'+p.link+'" data-bio-close>Read more →</a>':'')+'<a class="bio-more" href="#ref-people" data-bio-close>All people</a>';
@@ -54,7 +55,8 @@ function relHTML(pid){
   var opp = (r.o||[]).concat(back.o.filter(function(k){ return (r.o||[]).indexOf(k) < 0; }));
   var rows = [["Learned from", r.t], ["Taught", back.t], ["Succeeded", r.s], ["Succeeded by", back.s], ["In conflict with", opp]].filter(function(x){ return x[1] && x[1].length; });
   if(!rows.length) return "";
-  return '<div class="bio-rel">'+rows.map(function(x){ return '<p><i>'+x[0]+'</i> '+x[1].filter(function(k){ return P[k]; }).map(function(k){ return '<button type="button" class="prel" data-person="'+k+'">'+esc(P[k].name)+'</button>'; }).join(", ")+'</p>'; }).join("")+'</div>';
+  var T = window.HCCL10nPeople, lang = T ? T.lang() : "", nm = function(k){ var t = T && T.get(k); return t ? t.name : P[k].name; };
+  return '<div class="bio-rel"'+(lang ? ' lang="'+lang+'"'+(lang === "ar" ? ' dir="rtl"' : '') : '')+'>'+rows.map(function(x){ return '<p><i>'+esc(T ? T.word(x[0]) : x[0])+'</i> '+x[1].filter(function(k){ return P[k]; }).map(function(k){ return '<button type="button" class="prel" data-person="'+k+'">'+esc(nm(k))+'</button>'; }).join(lang === "ar" ? "، " : ", ")+'</p>'; }).join("")+'</div>';
 }
 function closeBio(){ bio.classList.remove("on"); clearTimeout(bioT); bioT = setTimeout(function(){ bio.hidden = true; }, reduce?0:250); if(bioLast && bioLast.focus) bioLast.focus({preventScroll:true}); }
 document.addEventListener("click", function(e){
