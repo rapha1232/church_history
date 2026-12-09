@@ -718,5 +718,17 @@ HCCSettings.add({
 "Notes and references": ["Notas y referencias", "Notas e referências", "Notes et références", "ملاحظات ومراجع"],
 "No sources are listed for this page.": ["No se indican fuentes para esta página.", "Não há fontes indicadas para esta página.", "Aucune source n’est indiquée pour cette page.", "لا توجد مصادر مذكورة لهذه الصفحة."],
 "Full texts are given where the library holds them (creeds, confessions, conciliar definitions); other works are cited in the notes.": ["Se dan los textos completos cuando la biblioteca los tiene (credos, confesiones, definiciones conciliares); las demás obras se citan en las notas.", "Os textos completos são dados quando a biblioteca os tem (credos, confissões, definições conciliares); as outras obras são citadas nas notas.", "Les textes complets sont donnés quand la bibliothèque les contient (credo, confessions, définitions conciliaires) ; les autres œuvres sont citées dans les notes.", "تُعطى النصوص الكاملة حيث تحتويها المكتبة (قوانين الإيمان، والاعترافات، والتحديدات المجمعية)؛ أما الأعمال الأخرى فيُستشهد بها في الملاحظات."],
+"Ethiopian": ["Etíope", "Etíope", "Éthiopien", "الإثيوبي"],
+"Armenian": ["Armenio", "Arménio", "Arménien", "الأرمني"],
+"Roman Catholic": ["Católica romana", "Católica romana", "Catholique romaine", "الكاثوليكية الرومانية"],
+"Orthodox and Byzantine Catholic": ["Ortodoxa y católica bizantina", "Ortodoxa e católica bizantina", "Orthodoxe et catholique byzantine", "الأرثوذكسية والكاثوليكية البيزنطية"],
+"Church of England": ["Iglesia de Inglaterra", "Igreja de Inglaterra", "Église d’Angleterre", "كنيسة إنكلترا"],
+"Ethiopian and Eritrean Orthodox Tewahedo": ["Ortodoxa tewahedo de Etiopía y Eritrea", "Ortodoxa tewahedo da Etiópia e da Eritreia", "Orthodoxe tewahedo d’Éthiopie et d’Érythrée", "التوحيدية الأرثوذكسية الإثيوبية والإريترية"],
+"Old Calendar:": ["Calendario antiguo:", "Calendário antigo:", "Ancien calendrier :", "التقويم القديم:"],
+"No commemoration from this list today.": ["Hoy no hay ninguna conmemoración de esta lista.", "Hoje não há nenhuma comemoração desta lista.", "Aucune commémoration de cette liste aujourd’hui.", "لا تذكار من هذه القائمة اليوم."],
+"No commemoration from this list today in this calendar:": ["Hoy no hay ninguna conmemoración de esta lista en este calendario:", "Hoje não há nenhuma comemoração desta lista neste calendário:", "Aucune commémoration de cette liste aujourd’hui dans ce calendrier :", "لا تذكار من هذه القائمة اليوم في هذا التقويم:"],
+"Next:": ["Próxima:", "Próxima:", "Prochaine :", "التالي:"],
+"Nothing listed for this tradition.": ["No hay nada para esta tradición.", "Não há nada para esta tradição.", "Rien pour cette tradition.", "لا شيء مدرج لهذا التقليد."],
+"the same day this year": ["el mismo día este año", "no mesmo dia este ano", "le même jour cette année", "في اليوم نفسه هذه السنة"],
 });
 })();

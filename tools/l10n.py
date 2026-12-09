@@ -137,6 +137,36 @@ def quotes(lang):
         out.append([t, name(q['a']), name(q['w']), name(q.get('c', ''))])
     return out
 
+def saints(lang):
+    """Our translation of the saints and feasts calendar (SAINTS.json: each name and note, and the closing note):
+    {English: translation}. content/l10n/saints/<lang>.txt gives "fingerprint | translation" lines, each under a
+    "# English" comment; every string must be there, and the numbers in the English kept."""
+    f = os.path.join(SRC, 'saints', lang + '.txt')
+    if not os.path.exists(f): return {}
+    S = json.load(open(os.path.join(ROOT, 'src', 'data', 'SAINTS.json'), encoding='utf-8'))
+    en = []
+    for r in S['fixed'] + S['movable'] + S['alex']:
+        for x in (r[2], r[4]):
+            if x and x not in en: en.append(x)
+    en.append(S['note'])
+    by = {fp(x): x for x in en}
+    T = {}
+    for n, line in enumerate(open(f, encoding='utf-8'), 1):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('#'): continue
+        k = line.split(' | ', 1)
+        if len(k) != 2 or k[0] not in by: sys.exit('l10n: %s: saints.txt line %d: expected "fingerprint | translation" for an English name or note (changed or removed?)' % (lang, n))
+        e = by[k[0]]
+        if e in T: sys.exit('l10n: %s: saints.txt line %d: given twice' % (lang, n))
+        got = re.findall(r'\d+', k[1])
+        for num in re.findall(r'(?<!\w)\d+(?!\w)', e):
+            if num not in got: sys.exit('l10n: %s: saints.txt line %d has lost the number %s' % (lang, n, num))
+            got.remove(num)
+        T[e] = k[1]
+    miss = [x for x in en if x not in T]
+    if miss: sys.exit('l10n: %s: saints.txt has no translation for %d names or notes, the first "%s"' % (lang, len(miss), miss[0][:60]))
+    return T
+
 def prayers(lang):
     """Our translation of the prayers that have their own text: {id: [title, source, note, text]} (see above)."""
     f = os.path.join(SRC, 'prayers', lang + '.txt')
@@ -224,6 +254,7 @@ def build(lang):
             'votd': bible(lang, t['books']) if t['books'] else None,
             'prx': prayers(lang),
             'qx': quotes(lang),
+            'sx': saints(lang),
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 

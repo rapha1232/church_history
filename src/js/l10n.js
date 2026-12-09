@@ -58,6 +58,7 @@ window.HCCL10N = {
   votd: function(){ return L && L.votd || null; },   /* the verses of the day in the language's public-domain Bible: {ed, v: [[reference, text]]} */
   prayers: function(){ return L && L.prx || {}; },   /* our translations of the prayers: {id: [title, source, note, text]} */
   quotes: function(){ return L && L.qx || []; },   /* our translations of the quotes of the day, in their order: [text, author, work, chapter] or 0 */
+  saints: function(){ return L && L.sx || null; },   /* our translations of the calendar's names and notes: {English: translation} */
   words: function(){ return L ? EPW[L.lang] : null; },   /* [note, "EN", "Back to the translation", "Bible:", page note] */
   lang: function(){ return L ? L.lang : "en"; }
 };

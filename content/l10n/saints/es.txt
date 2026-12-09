@@ -1,0 +1,1151 @@
+# Our translation of the saints and feasts calendar (src/data/SAINTS.json), made with AI help.
+# Each line is "fingerprint of the English | translation", under the English as a comment. See tools/l10n.py.
+
+# Mary, Mother of God
+631a6722 | Santa María, Madre de Dios
+
+# The solemnity of the Theotokos on the octave day of Christmas, restored in 1969.
+d3dc3f78 | La solemnidad de la Theotokos en la octava de Navidad, restablecida en 1969.
+
+# Circumcision of Christ; Basil the Great
+60de435e | Circuncisión de Cristo; Basilio el Grande
+
+# The eighth day after the Nativity, and the memory of Basil of Caesarea (d. 379).
+d9ecea07 | El octavo día después de la Natividad, y la memoria de Basilio de Cesarea (m. 379).
+
+# The Naming and Circumcision of Jesus
+97ec938b | El Nombre y la Circuncisión de Jesús
+
+# Circumcision of the Lord
+ef44a992 | Circuncisión del Señor
+
+# The Maronite year keeps the naming and circumcision of Jesus on the eighth day after his birth; it is a holy day of obligation.
+05d39022 | El año maronita celebra la imposición del nombre y la circuncisión de Jesús el octavo día después de su nacimiento; es fiesta de precepto.
+
+# Basil the Great and Gregory of Nazianzus
+5dfdd2da | Basilio el Grande y Gregorio Nacianceno
+
+# The two Cappadocian bishops kept together; their teaching shaped the settlement of 381.
+2a4a4670 | Los dos obispos capadocios celebrados juntos; su enseñanza dio forma a la resolución de 381.
+
+# Seraphim of Sarov
+decbb0d7 | Serafín de Sarov
+
+# Russian monk and elder (d. 1833).
+eff55937 | Monje y stárets ruso (m. 1833).
+
+# Epiphany of the Lord
+bd5c2092 | Epifanía del Señor
+
+# The manifestation of Christ to the nations; kept on the Sunday between 2 and 8 January where it is not a holy day of obligation.
+c2f51fb9 | La manifestación de Cristo a las naciones; se celebra el domingo entre el 2 y el 8 de enero donde no es fiesta de precepto.
+
+# Theophany: the Baptism of Christ
+998e2b90 | Teofanía: el Bautismo de Cristo
+
+# The revelation of the Trinity at the Jordan; the Great Blessing of the Waters.
+d10edf32 | La revelación de la Trinidad en el Jordán; la Gran Bendición de las Aguas.
+
+# Denho: the Epiphany
+0882e08c | Denho: la Epifanía
+
+# The Maronite season of Denho (“rising”), the Baptism of the Lord.
+1719eb6a | El tiempo maronita de Denho («aparición»), el Bautismo del Señor.
+
+# Nativity and Theophany of Christ (Surb Tsnund)
+00b7951e | Natividad y Teofanía de Cristo (Surb Tsnund)
+
+# The Armenian Church keeps the older single feast of the birth and baptism of Christ on 6 January, with the blessing of water.
+4397adf8 | La Iglesia armenia conserva la antigua fiesta única del nacimiento y el bautismo de Cristo el 6 de enero, con la bendición del agua.
+
+# Hilary of Poitiers
+81687049 | Hilario de Poitiers
+
+# Bishop (d. 367), defender of Nicaea in the West.
+4da47073 | Obispo (m. 367), defensor de Nicea en Occidente.
+
+# Antony the Great
+9f8d915a | Antonio el Grande
+
+# Egyptian hermit (d. 356), father of monks.
+4c4c329f | Ermitaño egipcio (m. 356), padre de los monjes.
+
+# Athanasius and Cyril of Alexandria
+4ffbbd1d | Atanasio y Cirilo de Alejandría
+
+# The two great bishops of Alexandria kept together.
+50f74e04 | Los dos grandes obispos de Alejandría celebrados juntos.
+
+# Agnes
+bc4f6e0e | Inés
+
+# Roman virgin martyr (d. c. 304).
+9286518a | Virgen mártir romana (m. h. 304).
+
+# Maximus the Confessor
+0e50c63b | Máximo el Confesor
+
+# Monk and theologian (d. 662), defender of Christ’s two wills.
+1692c07e | Monje y teólogo (m. 662), defensor de las dos voluntades de Cristo.
+
+# Francis de Sales
+482880ff | Francisco de Sales
+
+# Bishop of Geneva (d. 1622), writer on the devout life.
+5a8f4e40 | Obispo de Ginebra (m. 1622), escritor sobre la vida devota.
+
+# Conversion of Paul
+d6968668 | Conversión de san Pablo
+
+# Gregory the Theologian
+e2a53ddf | Gregorio el Teólogo
+
+# Gregory of Nazianzus (d. 390), president for a time of the council of 381.
+8e238194 | Gregorio Nacianceno (m. 390), presidente durante un tiempo del concilio de 381.
+
+# Timothy and Titus
+672df42b | Timoteo y Tito
+
+# Companions of Paul, bishops of Ephesus and Crete by tradition.
+6899e87f | Compañeros de Pablo, obispos de Éfeso y de Creta según la tradición.
+
+# Translation of the relics of John Chrysostom
+6876713f | Traslado de las reliquias de Juan Crisóstomo
+
+# His body was brought back to Constantinople in 438.
+4e6d7217 | Su cuerpo fue devuelto a Constantinopla en 438.
+
+# Thomas Aquinas
+a11aabf0 | Tomás de Aquino
+
+# Dominican theologian (d. 1274).
+6f04c17e | Teólogo dominico (m. 1274).
+
+# Ephrem the Syrian
+49534527 | Efrén el Sirio
+
+# Deacon and hymn-writer of Nisibis and Edessa (d. 373).
+aa7bb400 | Diácono y autor de himnos de Nísibis y Edesa (m. 373).
+
+# The Three Holy Hierarchs
+24bba72d | Los Tres Santos Jerarcas
+
+# Basil the Great, Gregory the Theologian and John Chrysostom, kept together since the eleventh century.
+257ccc3c | Basilio el Grande, Gregorio el Teólogo y Juan Crisóstomo, celebrados juntos desde el siglo XI.
+
+# John Bosco
+8cdebb74 | Juan Bosco
+
+# Priest of Turin (d. 1888), founder of the Salesians.
+47d64198 | Sacerdote de Turín (m. 1888), fundador de los salesianos.
+
+# Presentation of the Lord
+72551a28 | Presentación del Señor
+
+# Christ brought to the Temple forty days after his birth (Luke 2:22–40); Candlemas. In the East, the Meeting of the Lord.
+6a9304b9 | Cristo llevado al Templo cuarenta días después de su nacimiento (Lucas 2:22–40); la Candelaria. En Oriente, el Encuentro del Señor.
+
+# Blaise; Ansgar
+642809cb | Blas; Óscar
+
+# Blaise, bishop and martyr of Sebaste (4th century); Ansgar, missionary bishop of Hamburg (d. 865).
+f0267aa8 | Blas, obispo y mártir de Sebaste (siglo IV); Óscar (Anscario), obispo misionero de Hamburgo (m. 865).
+
+# Agatha
+a6f9fea9 | Águeda
+
+# Virgin martyr of Sicily (d. c. 251).
+49a9f86b | Virgen mártir de Sicilia (m. h. 251).
+
+# Paul Miki and companions
+a21428a0 | Pablo Miki y compañeros
+
+# The twenty-six martyrs of Nagasaki (1597).
+2d951e49 | Los veintiséis mártires de Nagasaki (1597).
+
+# Maron
+ed18975b | Marón
+
+# Syrian hermit (d. c. 410) near Cyrrhus, whose disciples gave the Maronite Church its name. The principal feast of the Maronites and a public holiday in Lebanon.
+a90da52e | Ermitaño sirio (m. h. 410) cerca de Ciro, cuyos discípulos dieron nombre a la Iglesia maronita. Fiesta principal de los maronitas y día festivo en el Líbano.
+
+# Scholastica
+b652e077 | Escolástica
+
+# Nun, sister of Benedict (d. c. 543).
+b5c0ae47 | Monja, hermana de Benito (m. h. 543).
+
+# Our Lady of Lourdes
+f6d7ccb1 | Nuestra Señora de Lourdes
+
+# The apparitions to Bernadette Soubirous in 1858.
+5ff2a242 | Las apariciones a Bernadette Soubirous en 1858.
+
+# Cyril and Methodius
+8a5ca41b | Cirilo y Metodio
+
+# Brothers from Thessalonica, apostles of the Slavs (Cyril d. 869, Methodius d. 885).
+a741870c | Hermanos de Tesalónica, apóstoles de los eslavos (Cirilo m. 869, Metodio m. 885).
+
+# The Presentation of the Lord (Tiarnendaraj)
+bab90452 | La Presentación del Señor (Tiarnendaraj)
+
+# Fires are lit the evening before.
+123b8eda | Se encienden hogueras la víspera.
+
+# Chair of Peter
+c56161e4 | Cátedra de san Pedro
+
+# A feast of Peter’s teaching office, kept in Rome since the fourth century.
+3f02b239 | Fiesta del magisterio de Pedro, celebrada en Roma desde el siglo IV.
+
+# Polycarp
+274f01a1 | Policarpo
+
+# Bishop of Smyrna, martyred c. 155–167 at the age of eighty-six.
+55fd88b4 | Obispo de Esmirna, martirizado h. 155–167 a la edad de ochenta y seis años.
+
+# John Maron
+5f4c07ad | Juan Marón
+
+# Venerated by the Maronites as their first patriarch (late seventh century). The historical record for him is thin.
+f4a9e68c | Venerado por los maronitas como su primer patriarca (finales del siglo VII). Los datos históricos sobre él son escasos.
+
+# Perpetua and Felicity
+547a60eb | Perpetua y Felicidad
+
+# Martyrs of Carthage (203); Perpetua’s prison diary survives.
+fa3eeb6e | Mártires de Cartago (203); se conserva el diario de Perpetua en la cárcel.
+
+# The Forty Martyrs of Sebaste
+8f706bad | Los Cuarenta Mártires de Sebaste
+
+# Soldiers left to freeze on a lake in Armenia (c. 320).
+4a06e6a6 | Soldados abandonados a morir de frío sobre un lago en Armenia (h. 320).
+
+# Patrick
+57ad7964 | Patricio
+
+# Bishop and apostle of Ireland (5th century).
+0bc8421a | Obispo y apóstol de Irlanda (siglo V).
+
+# Cyril of Jerusalem
+4c1104a2 | Cirilo de Jerusalén
+
+# Bishop (d. 386); his baptismal lectures survive.
+2ff15b26 | Obispo (m. 386); se conservan sus catequesis bautismales.
+
+# Joseph, husband of Mary
+73057813 | José, esposo de María
+
+# Thomas Cranmer
+9844f6de | Thomas Cranmer
+
+# Archbishop of Canterbury, author of the Book of Common Prayer, burned at Oxford in 1556.
+37b13a2c | Arzobispo de Canterbury, autor del Libro de Oración Común, quemado en Oxford en 1556.
+
+# Rafqa (Rebecca) al-Rayes
+f288acba | Rafqa (Rebeca) al-Rayes
+
+# Lebanese Maronite nun (d. 1914), canonised in 2001.
+6b2d154d | Monja maronita libanesa (m. 1914), canonizada en 2001.
+
+# Annunciation
+25272b2a | Anunciación
+
+# Gabriel’s message to Mary (Luke 1:26–38), nine months before Christmas.
+c08d728b | El mensaje de Gabriel a María (Lucas 1:26–38), nueve meses antes de Navidad.
+
+# The Annunciation
+545b838d | La Anunciación
+
+# Three months before the Nativity on 6 January.
+1f437545 | Tres meses antes de la Natividad del 6 de enero.
+
+# Anselm
+48d2a04c | Anselmo
+
+# Archbishop of Canterbury (d. 1109): “faith seeking understanding”.
+df238db8 | Arzobispo de Canterbury (m. 1109): «la fe que busca comprender».
+
+# George
+9e8c5571 | Jorge
+
+# Soldier martyr (d. c. 303), patron of England, Georgia and of many churches in Lebanon.
+d34dce40 | Soldado mártir (m. h. 303), patrono de Inglaterra, de Georgia y de muchas iglesias del Líbano.
+
+# The Holy Martyrs of the Armenian Genocide
+92f6ae12 | Los Santos Mártires del Genocidio Armenio
+
+# The victims of 1915–1923, canonized in 2015, a century after the deportations began on 24 April 1915.
+631077e4 | Las víctimas de 1915–1923, canonizadas en 2015, un siglo después de que comenzaran las deportaciones el 24 de abril de 1915.
+
+# Mark the Evangelist
+8c247785 | Marcos evangelista
+
+# By tradition founder of the Church of Alexandria.
+5cd4fb24 | Según la tradición, fundador de la Iglesia de Alejandría.
+
+# Catherine of Siena
+da3ccd79 | Catalina de Siena
+
+# Dominican tertiary (d. 1380) who urged the pope’s return from Avignon.
+435f565d | Terciaria dominica (m. 1380) que instó al papa a volver de Aviñón.
+
+# Philip and James, Apostles
+2de90c41 | Felipe y Santiago, apóstoles
+
+# Athanasius
+0f220d50 | Atanasio
+
+# Bishop of Alexandria (d. 373), five times exiled for Nicaea.
+eec04c02 | Obispo de Alejandría (m. 373), desterrado cinco veces por Nicea.
+
+# John the Theologian
+2bd33c33 | Juan el Teólogo
+
+# The apostle and evangelist; a second feast falls on 26 September.
+bbfd6258 | El apóstol y evangelista; una segunda fiesta cae el 26 de septiembre.
+
+# Julian of Norwich
+f3c06b77 | Juliana de Norwich
+
+# Anchoress (d. after 1416), author of the Revelations of Divine Love.
+4d5a6cc0 | Anacoreta (m. después de 1416), autora de las Revelaciones del amor divino.
+
+# Equal to the Apostles, enlighteners of the Slavs.
+c722fbf4 | Iguales a los apóstoles, iluminadores de los eslavos.
+
+# Matthias
+ae401dfb | Matías
+
+# Chosen by lot to replace Judas (Acts 1:26).
+5bcbdd42 | Elegido por sorteo para sustituir a Judas (Hechos 1:26).
+
+# Constantine and Helena
+d24158a4 | Constantino y Helena
+
+# Equal to the Apostles in the Orthodox calendar.
+05f2fe4a | Iguales a los apóstoles en el calendario ortodoxo.
+
+# John and Charles Wesley
+9aa72acf | John y Charles Wesley
+
+# Priests and founders of Methodism.
+a7b88750 | Sacerdotes y fundadores del metodismo.
+
+# Bede the Venerable
+eec0ff57 | Beda el Venerable
+
+# Monk of Jarrow (d. 735), historian of the English Church.
+9ba62585 | Monje de Jarrow (m. 735), historiador de la Iglesia inglesa.
+
+# Philip Neri
+94146706 | Felipe Neri
+
+# Priest of Rome (d. 1595), founder of the Oratory.
+b8b0f6b6 | Sacerdote de Roma (m. 1595), fundador del Oratorio.
+
+# Augustine of Canterbury
+db1449c2 | Agustín de Canterbury
+
+# Sent by Gregory the Great, first archbishop of Canterbury (d. 604). In the Roman calendar on 27 May.
+70186fa9 | Enviado por Gregorio Magno, primer arzobispo de Canterbury (m. 604). En el calendario romano, el 27 de mayo.
+
+# Visitation
+8b64bd90 | Visitación
+
+# Mary visits Elizabeth (Luke 1:39–56).
+30c88f42 | María visita a Isabel (Lucas 1:39–56).
+
+# Justin Martyr
+1da34c3b | Justino mártir
+
+# Philosopher and apologist, beheaded in Rome c. 165.
+992308f4 | Filósofo y apologista, decapitado en Roma h. 165.
+
+# Charles Lwanga and companions
+e4d87413 | Carlos Lwanga y compañeros
+
+# The martyrs of Uganda (1885–1887).
+9529b2f1 | Los mártires de Uganda (1885–1887).
+
+# Boniface
+1692a74b | Bonifacio
+
+# Apostle of Germany, martyred in 754.
+abd040fc | Apóstol de Alemania, martirizado en 754.
+
+# Deacon, poet and Doctor of the Church (d. 373).
+24f346a2 | Diácono, poeta y doctor de la Iglesia (m. 373).
+
+# Barnabas
+3daa1296 | Bernabé
+
+# Companion of Paul (Acts 13–15).
+00f217dc | Compañero de Pablo (Hechos 13–15).
+
+# Anthony of Padua
+d12175a8 | Antonio de Padua
+
+# Franciscan preacher (d. 1231).
+90a517cc | Predicador franciscano (m. 1231).
+
+# John Fisher and Thomas More
+620683d6 | Juan Fisher y Tomás Moro
+
+# Executed in 1535 for refusing the royal supremacy.
+d236b9d4 | Ejecutados en 1535 por negarse a reconocer la supremacía real.
+
+# Alban
+7eaf48d6 | Albano
+
+# First martyr of Britain (3rd or early 4th century).
+59c533d6 | Primer mártir de Britania (siglo III o principios del IV).
+
+# Birth of John the Baptist
+7af23f04 | Nacimiento de Juan el Bautista
+
+# Six months before Christmas (Luke 1:36).
+2951f6f7 | Seis meses antes de Navidad (Lucas 1:36).
+
+# Cyril of Alexandria
+eba47303 | Cirilo de Alejandría
+
+# Bishop (d. 444), champion of the title Theotokos at Ephesus.
+7bd35f29 | Obispo (m. 444), defensor del título de Theotokos en Éfeso.
+
+# Irenaeus
+d9f420fd | Ireneo
+
+# Bishop of Lyon (d. c. 202), against the Gnostics.
+890ea3fa | Obispo de Lyon (m. h. 202), contra los gnósticos.
+
+# Peter and Paul
+e66f3c27 | Pedro y Pablo
+
+# The apostles martyred in Rome under Nero.
+697c1c15 | Los apóstoles martirizados en Roma bajo Nerón.
+
+# Synaxis of the Twelve Apostles
+e0e981fd | Sinaxis de los Doce Apóstoles
+
+# First Martyrs of the Church of Rome
+c07f5980 | Primeros mártires de la Iglesia de Roma
+
+# The Christians killed under Nero in 64 (Tacitus, Annals 15.44).
+1676e03b | Los cristianos asesinados bajo Nerón en 64 (Tácito, Anales 15.44).
+
+# Thomas the Apostle
+8a6c82bf | Tomás apóstol
+
+# By tradition the apostle of India; the Orthodox keep him on 6 October.
+0ec05dc8 | Según la tradición, apóstol de la India; los ortodoxos lo celebran el 6 de octubre.
+
+# Benedict
+a50e23e3 | Benito
+
+# Abbot of Monte Cassino (d. c. 547), author of the Rule.
+f05263ed | Abad de Montecassino (m. h. 547), autor de la Regla.
+
+# Euphemia
+3b8bf90f | Eufemia
+
+# Martyr of Chalcedon, in whose church the council of 451 met.
+99cf0e2a | Mártir de Calcedonia, en cuya iglesia se reunió el concilio de 451.
+
+# Vladimir of Kiev
+c9d6cdfa | Vladimiro de Kiev
+
+# Prince who was baptised c. 988 and brought Christianity to Rus’.
+9d983e3f | Príncipe que se bautizó h. 988 y llevó el cristianismo a la Rus’.
+
+# Bonaventure
+c24a2683 | Buenaventura
+
+# Franciscan theologian and cardinal (d. 1274).
+fea9f2ce | Teólogo franciscano y cardenal (m. 1274).
+
+# Elijah the Prophet
+2bb63e90 | El profeta Elías
+
+# Mar Elias, one of the most widely kept feasts in Lebanon.
+126b938e | Mar Elías, una de las fiestas más celebradas del Líbano.
+
+# Mary Magdalene
+e11a7307 | María Magdalena
+
+# Witness of the resurrection; raised to a feast in the Roman calendar in 2016.
+4cc2830e | Testigo de la resurrección; elevada a fiesta en el calendario romano en 2016.
+
+# Sharbel (Charbel) Makhlouf
+a28c01cf | Sharbel (Chárbel) Makhlouf
+
+# Maronite monk and hermit of Annaya (d. 1898), canonised in 1977. The Maronites keep him on the third Sunday of July.
+23523cf6 | Monje y ermitaño maronita de Annaya (m. 1898), canonizado en 1977. Los maronitas lo celebran el tercer domingo de julio.
+
+# James the Apostle
+258c6bd4 | Santiago apóstol
+
+# Son of Zebedee, beheaded by Herod Agrippa I (Acts 12:2).
+2371478c | Hijo de Zebedeo, decapitado por Herodes Agripa I (Hechos 12:2).
+
+# Dormition of Anne
+b15272c1 | Dormición de Ana
+
+# Joachim and Anne
+1508924e | Joaquín y Ana
+
+# The parents of Mary, according to the Protevangelium of James.
+588387d1 | Los padres de María, según el Protoevangelio de Santiago.
+
+# Ignatius of Loyola
+1516888a | Ignacio de Loyola
+
+# Founder of the Society of Jesus (d. 1556).
+1a786c36 | Fundador de la Compañía de Jesús (m. 1556).
+
+# Transfiguration
+99a054ea | Transfiguración
+
+# Christ transfigured on the mountain (Matt. 17:1–9).
+7a53a62d | Cristo transfigurado en el monte (Mateo 17:1–9).
+
+# Dominic
+f9c6f90a | Domingo
+
+# Founder of the Order of Preachers (d. 1221).
+c178c0e3 | Fundador de la Orden de Predicadores (m. 1221).
+
+# Lawrence
+5ac2697f | Lorenzo
+
+# Deacon of Rome, martyred in 258.
+77e18003 | Diácono de Roma, martirizado en 258.
+
+# Clare
+af06ab68 | Clara
+
+# Founder of the Poor Clares (d. 1253).
+d258534d | Fundadora de las clarisas (m. 1253).
+
+# Assumption of Mary
+3a9644bc | Asunción de María
+
+# Defined as dogma by Pius XII in 1950.
+09a3d3db | Definida como dogma por Pío XII en 1950.
+
+# Dormition of the Theotokos
+b9f8795c | Dormición de la Theotokos
+
+# The falling asleep of the Mother of God, preceded by a fortnight’s fast.
+27d962f9 | El tránsito de la Madre de Dios, precedido de un ayuno de quince días.
+
+# The Blessed Virgin Mary
+b037f89a | La Bienaventurada Virgen María
+
+# Bernard of Clairvaux
+481d6dc5 | Bernardo de Claraval
+
+# Cistercian abbot (d. 1153).
+4841a804 | Abad cisterciense (m. 1153).
+
+# Bartholomew
+663ad1b4 | Bartolomé
+
+# Monica
+c67a6b41 | Mónica
+
+# Mother of Augustine (d. 387).
+e0ceed67 | Madre de Agustín (m. 387).
+
+# Augustine of Hippo
+584bb769 | Agustín de Hipona
+
+# Bishop and Doctor of the Church (d. 430).
+b52a49d1 | Obispo y doctor de la Iglesia (m. 430).
+
+# Beheading of John the Baptist
+791421a3 | Martirio de Juan el Bautista
+
+# Aidan
+e3da43a6 | Aidán
+
+# Monk of Iona, bishop of Lindisfarne (d. 651).
+b9a0fa78 | Monje de Iona, obispo de Lindisfarne (m. 651).
+
+# Church New Year (Indiction)
+692544a4 | Año Nuevo eclesiástico (Indicción)
+
+# The beginning of the Byzantine liturgical year.
+a8a1f093 | El comienzo del año litúrgico bizantino.
+
+# Gregory the Great
+34f1b283 | Gregorio Magno
+
+# Pope (590–604), who sent Augustine to Kent.
+63b8e662 | Papa (590–604), que envió a Agustín a Kent.
+
+# Nativity of Mary
+29e645b6 | Natividad de María
+
+# John Chrysostom
+517307e3 | Juan Crisóstomo
+
+# Archbishop of Constantinople (d. 407); the Orthodox keep him on 13 November.
+dd926d08 | Arzobispo de Constantinopla (m. 407); los ortodoxos lo celebran el 13 de noviembre.
+
+# Exaltation of the Holy Cross
+77ce372f | Exaltación de la Santa Cruz
+
+# The dedication of Constantine’s church at the Holy Sepulchre (335). In the Maronite year it opens the Season of the Cross.
+c1ddfb8b | La dedicación de la iglesia de Constantino en el Santo Sepulcro (335). En el año maronita abre el Tiempo de la Cruz.
+
+# Cornelius and Cyprian
+99bf77b7 | Cornelio y Cipriano
+
+# Pope and bishop of Carthage, both martyred in the 250s; the Church of England keeps Cyprian on 15 September.
+7b21fa2a | Papa y obispo de Cartago, ambos martirizados en la década de 250; la Iglesia de Inglaterra celebra a Cipriano el 15 de septiembre.
+
+# Matthew
+cf7d73bb | Mateo
+
+# Apostle and evangelist; the Orthodox keep him on 16 November.
+66cddbf9 | Apóstol y evangelista; los ortodoxos lo celebran el 16 de noviembre.
+
+# Repose of John the Theologian
+b860c44a | Tránsito de Juan el Teólogo
+
+# Vincent de Paul
+c8e0235b | Vicente de Paúl
+
+# Priest (d. 1660), founder of the Congregation of the Mission.
+ae634cc1 | Sacerdote (m. 1660), fundador de la Congregación de la Misión.
+
+# Michael and All Angels
+cdfce30f | Miguel y todos los ángeles
+
+# The Orthodox Synaxis of the Archangel Michael falls on 8 November.
+3a8f29f1 | La Sinaxis ortodoxa del arcángel Miguel cae el 8 de noviembre.
+
+# Jerome
+72bd29b0 | Jerónimo
+
+# Translator of the Vulgate (d. 420).
+d7955a94 | Traductor de la Vulgata (m. 420).
+
+# Thérèse of Lisieux
+68aae291 | Teresa de Lisieux
+
+# Carmelite nun (d. 1897), Doctor of the Church.
+5c4dcbf1 | Monja carmelita (m. 1897), doctora de la Iglesia.
+
+# Protection of the Theotokos
+a57bf60a | Protección de la Theotokos
+
+# Commemorating a vision of Mary in the Blachernae church of Constantinople.
+4638569c | Conmemora una visión de María en la iglesia de Blanquerna de Constantinopla.
+
+# Francis of Assisi
+e703c4d9 | Francisco de Asís
+
+# Founder of the Friars Minor (d. 1226).
+0143e352 | Fundador de los Hermanos Menores (m. 1226).
+
+# William Tyndale
+2fddda01 | William Tyndale
+
+# Translator of the Bible into English, executed in 1536.
+fcb5babf | Traductor de la Biblia al inglés, ejecutado en 1536.
+
+# Teresa of Ávila
+eddee109 | Teresa de Ávila
+
+# Carmelite reformer and mystic (d. 1582).
+501d19aa | Reformadora carmelita y mística (m. 1582).
+
+# Hugh Latimer and Nicholas Ridley
+ac959bee | Hugh Latimer y Nicholas Ridley
+
+# Bishops burned at Oxford in 1555.
+f59211e9 | Obispos quemados en Oxford en 1555.
+
+# Ignatius of Antioch
+df384d16 | Ignacio de Antioquía
+
+# Bishop, martyred in Rome c. 110; the Orthodox keep him on 20 December.
+fb4653e0 | Obispo, martirizado en Roma h. 110; los ortodoxos lo celebran el 20 de diciembre.
+
+# Luke the Evangelist
+a988365f | Lucas evangelista
+
+# James, brother of the Lord
+ccbfae5d | Santiago, hermano del Señor
+
+# First bishop of Jerusalem, killed in 62.
+a1ebbd79 | Primer obispo de Jerusalén, asesinado en 62.
+
+# Simon and Jude
+cf41c4a7 | Simón y Judas
+
+# All Saints
+0ce14236 | Todos los Santos
+
+# The Orthodox keep All Saints on the Sunday after Pentecost.
+8a1274cf | Los ortodoxos celebran Todos los Santos el domingo después de Pentecostés.
+
+# All Souls
+fa858ec9 | Fieles Difuntos
+
+# Commemoration of all the faithful departed.
+d1fbf7dd | Conmemoración de todos los fieles difuntos.
+
+# Richard Hooker
+be1db67a | Richard Hooker
+
+# Theologian of the Elizabethan Church (d. 1600).
+cd1dc5bc | Teólogo de la Iglesia isabelina (m. 1600).
+
+# Charles Borromeo
+15116c40 | Carlos Borromeo
+
+# Archbishop of Milan (d. 1584), reformer after Trent.
+62627e23 | Arzobispo de Milán (m. 1584), reformador después de Trento.
+
+# Synaxis of the Archangel Michael
+ffcf658a | Sinaxis del arcángel Miguel
+
+# Leo the Great
+03a4e4c3 | León Magno
+
+# Pope (440–461), whose Tome was received at Chalcedon.
+49463cf3 | Papa (440–461), cuyo Tomo fue recibido en Calcedonia.
+
+# Martin of Tours
+24e43af1 | Martín de Tours
+
+# Soldier, monk and bishop (d. 397).
+3572be1e | Soldado, monje y obispo (m. 397).
+
+# Archbishop of Constantinople, preacher; the most used Byzantine eucharistic liturgy bears his name.
+0bd21cb6 | Arzobispo de Constantinopla, predicador; la liturgia eucarística bizantina más usada lleva su nombre.
+
+# Gregory Palamas; Philip the Apostle
+60125066 | Gregorio Palamás; Felipe apóstol
+
+# Palamas (d. 1359), archbishop of Thessalonica and teacher of hesychasm. He is also kept on the second Sunday of Lent.
+c1bdf639 | Palamás (m. 1359), arzobispo de Tesalónica y maestro del hesicasmo. También se le celebra el segundo domingo de Cuaresma.
+
+# Matthew the Apostle
+5a481929 | Mateo apóstol
+
+# Presentation of Mary
+7e3e350e | Presentación de María
+
+# In the East, the Entry of the Theotokos into the Temple, one of the twelve great feasts.
+cb3b3758 | En Oriente, la Entrada de la Theotokos en el Templo, una de las doce grandes fiestas.
+
+# Cecilia
+2abce4b5 | Cecilia
+
+# Roman virgin martyr, patron of music.
+c0347dae | Virgen mártir romana, patrona de la música.
+
+# Clement of Rome
+9a580dce | Clemente de Roma
+
+# Bishop of Rome (fl. c. 96), author of 1 Clement.
+88b9b0be | Obispo de Roma (fl. h. 96), autor de 1 Clemente.
+
+# Catherine of Alexandria
+24fe4bec | Catalina de Alejandría
+
+# Virgin martyr; the monastery at Sinai bears her name.
+ce07427f | Virgen mártir; el monasterio del Sinaí lleva su nombre.
+
+# Andrew the Apostle
+53609338 | Andrés apóstol
+
+# Brother of Peter; patron of the Ecumenical Patriarchate and of Scotland.
+1311135c | Hermano de Pedro; patrono del Patriarcado Ecuménico y de Escocia.
+
+# Francis Xavier
+c6d1922e | Francisco Javier
+
+# Jesuit missionary in India and Japan (d. 1552).
+bf28425e | Misionero jesuita en la India y Japón (m. 1552).
+
+# John of Damascus
+4d224214 | Juan Damasceno
+
+# Monk (d. c. 750), defender of icons.
+51c9b68d | Monje (m. h. 750), defensor de los iconos.
+
+# Nicholas of Myra
+b4bce546 | Nicolás de Mira
+
+# Bishop in Lycia (4th century).
+68381fd4 | Obispo en Licia (siglo IV).
+
+# Ambrose
+1c5df3b8 | Ambrosio
+
+# Bishop of Milan (d. 397), who baptised Augustine.
+4a9f80d8 | Obispo de Milán (m. 397), que bautizó a Agustín.
+
+# Immaculate Conception
+5b5bf1bb | Inmaculada Concepción
+
+# Defined as dogma by Pius IX in 1854.
+17603c60 | Definida como dogma por Pío IX en 1854.
+
+# Conception by Anne of the Theotokos
+742b8207 | Concepción de la Theotokos por Ana
+
+# Our Lady of Guadalupe
+f5e4e05c | Nuestra Señora de Guadalupe
+
+# Spyridon
+09ba275e | Espiridión
+
+# Bishop of Trimythous in Cyprus, by tradition at Nicaea.
+e235f3c3 | Obispo de Trimitunte en Chipre, según la tradición presente en Nicea.
+
+# Lucy
+c5c8f32b | Lucía
+
+# Virgin martyr of Syracuse (d. 304).
+baeb67e6 | Virgen mártir de Siracusa (m. 304).
+
+# John of the Cross
+32026d47 | Juan de la Cruz
+
+# Carmelite reformer and poet (d. 1591).
+1c208817 | Reformador carmelita y poeta (m. 1591).
+
+# Nimatullah Kassab al-Hardini
+55699815 | Nimatullah Kassab al-Hardini
+
+# Lebanese Maronite monk and teacher of Sharbel (d. 1858), canonised in 2004.
+6d0d6a60 | Monje maronita libanés y maestro de Sharbel (m. 1858), canonizado en 2004.
+
+# Nativity of the Lord
+c3aede0e | Natividad del Señor
+
+# Kept on 25 December in Rome by 336.
+ee183b8e | Celebrada el 25 de diciembre en Roma ya en 336.
+
+# Stephen, first martyr
+aad167c1 | Esteban, protomártir
+
+# Stoned in Jerusalem (Acts 7). The Orthodox keep him on 27 December.
+8ce72a29 | Lapidado en Jerusalén (Hechos 7). Los ortodoxos lo celebran el 27 de diciembre.
+
+# Praises of the Mother of God
+d1eaa8bf | Alabanzas a la Madre de Dios
+
+# The day after Christmas, the Maronite Church gives thanks for the Virgin who bore Christ.
+7b84e060 | El día después de Navidad, la Iglesia maronita da gracias por la Virgen que dio a luz a Cristo.
+
+# John, Apostle and Evangelist
+b1be2840 | Juan, apóstol y evangelista
+
+# Holy Innocents
+11eb700d | Santos Inocentes
+
+# The children killed by Herod (Matt. 2:16). The Orthodox keep them on 29 December.
+792d3384 | Los niños asesinados por Herodes (Mateo 2:16). Los ortodoxos los celebran el 29 de diciembre.
+
+# Thomas Becket
+a2013b44 | Tomás Becket
+
+# Archbishop of Canterbury, murdered in his cathedral in 1170.
+87bf36f4 | Arzobispo de Canterbury, asesinado en su catedral en 1170.
+
+# Ash Wednesday
+33fb22ac | Miércoles de Ceniza
+
+# The beginning of Lent in the West.
+a5b5e314 | El comienzo de la Cuaresma en Occidente.
+
+# Ash Monday (beginning of Great Lent)
+341b5290 | Lunes de Ceniza (comienzo de la Gran Cuaresma)
+
+# The Maronite Lent begins with ashes on the Monday, two days before the Latin Ash Wednesday.
+4e3d9423 | La Cuaresma maronita comienza con la ceniza el lunes, dos días antes del Miércoles de Ceniza latino.
+
+# Palm Sunday
+0fbaa1f5 | Domingo de Ramos
+
+# Holy Thursday
+5718a7cc | Jueves Santo
+
+# The Lord’s Supper.
+35cbfc04 | La Cena del Señor.
+
+# Good Friday
+f0e5acae | Viernes Santo
+
+# Easter Sunday
+5dc937f0 | Domingo de Pascua
+
+# The Sunday after the first full moon on or after 21 March, by the Gregorian reckoning.
+d0be1c06 | El domingo siguiente a la primera luna llena en o después del 21 de marzo, según el cómputo gregoriano.
+
+# Ascension
+2de8f87c | Ascensión
+
+# Moved to the following Sunday in some countries.
+a142fef6 | Trasladada al domingo siguiente en algunos países.
+
+# Pentecost
+7577921f | Pentecostés
+
+# Trinity Sunday
+de50239c | Domingo de la Santísima Trinidad
+
+# Corpus Christi
+d02d0501 | Corpus Christi
+
+# Often moved to the following Sunday.
+2a6d11de | A menudo trasladado al domingo siguiente.
+
+# Clean Monday (beginning of Great Lent)
+a5652a4b | Lunes Limpio (comienzo de la Gran Cuaresma)
+
+# Sunday of Orthodoxy
+64da6dce | Domingo de la Ortodoxia
+
+# The restoration of the icons in 843.
+3fb2f4d7 | La restauración de los iconos en 843.
+
+# Great and Holy Friday
+e706fc05 | Gran y Santo Viernes
+
+# Pascha
+13696521 | Pascua
+
+# Reckoned on the Julian calendar, so it often falls one or more weeks after the Western Easter.
+ddc19677 | Calculada según el calendario juliano, por lo que a menudo cae una o más semanas después de la Pascua occidental.
+
+# Our Lady of Lebanon
+31044661 | Nuestra Señora del Líbano
+
+# First Sunday of May, at the shrine of Harissa above Jounieh.
+2d5360c6 | Primer domingo de mayo, en el santuario de Harissa sobre Yunie.
+
+# Sharbel Makhlouf
+ce0f8ca0 | Sharbel Makhlouf
+
+# Third Sunday of July.
+d3c2bc12 | Tercer domingo de julio.
+
+# First Sunday of Advent
+4aa19f0e | Primer domingo de Adviento
+
+# The fourth Sunday before Christmas: the start of the Western Church year.
+68635c46 | El cuarto domingo antes de Navidad: el comienzo del año litúrgico occidental.
+
+# Christ the King
+dad801df | Cristo Rey
+
+# The last Sunday of the Church year.
+e93a0ac7 | El último domingo del año litúrgico.
+
+# Fast of Nineveh (Jonah’s Fast) begins
+15bad23c | Comienza el ayuno de Nínive (ayuno de Jonás)
+
+# Three days of fasting, two weeks before Great Lent, for the repentance of Nineveh.
+6a135816 | Tres días de ayuno, dos semanas antes de la Gran Cuaresma, por el arrepentimiento de Nínive.
+
+# Tsome Nenewe: Fast of Nineveh begins
+86cc3b65 | Tsome Nenewe: comienza el ayuno de Nínive
+
+# Great Lent begins
+c0a05296 | Comienza la Gran Cuaresma
+
+# Fifty-five days: a week of preparation, the forty days and Holy Week.
+31de7f25 | Cincuenta y cinco días: una semana de preparación, los cuarenta días y la Semana Santa.
+
+# Palm Sunday (Hosanna)
+d29536c9 | Domingo de Ramos (Hosanna)
+
+# Good Friday (Seklet)
+853d12d8 | Viernes Santo (Seklet)
+
+# Easter (Pascha, Fasika)
+2c8b2778 | Pascua (Pascha, Fasika)
+
+# The Coptic and Ethiopian churches reckon Easter by the Alexandrian rule, on the Julian calendar, as the Byzantine churches do.
+aca16421 | Las Iglesias copta y etíope calculan la Pascua según la regla alejandrina, en el calendario juliano, como las Iglesias bizantinas.
+
+# Vartanants: Vardan and his companions
+ace477f2 | Vartanants: Vardán y sus compañeros
+
+# The Thursday before Great Lent: the battle of Avarayr (451), where the Armenians defended their faith against Persian Zoroastrianism.
+3a16da36 | El jueves antes de la Gran Cuaresma: la batalla de Avarayr (451), en la que los armenios defendieron su fe contra el zoroastrismo persa.
+
+# The Monday after Poon Barekendan.
+359c0ff9 | El lunes después de Poon Barekendan.
+
+# Palm Sunday (Tsaghkazard)
+cb6cc83a | Domingo de Ramos (Tsaghkazard)
+
+# Easter (Zatik)
+e1ffcd57 | Pascua (Zatik)
+
+# The Armenian Church reckons Easter by the Gregorian rule (in Jerusalem, by the Julian).
+ed817bcd | La Iglesia armenia calcula la Pascua según la regla gregoriana (en Jerusalén, según la juliana).
+
+# Feast of Holy Etchmiadzin
+59522169 | Fiesta de la Santa Echmiadzin
+
+# The Descent of the Only-Begotten: Gregory the Illuminator’s vision of Christ showing where to build the cathedral of Etchmiadzin.
+9ccef241 | El Descenso del Unigénito: la visión de Gregorio el Iluminador en la que Cristo le mostró dónde construir la catedral de Echmiadzin.
+
+# Vardavar: the Transfiguration
+45ffc567 | Vardavar: la Transfiguración
+
+# Fourteen weeks after Easter; people splash each other with water.
+5df51529 | Catorce semanas después de Pascua; la gente se salpica con agua.
+
+# The Assumption of the Holy Mother of God
+3e0fcda0 | La Asunción de la Santa Madre de Dios
+
+# The Sunday nearest 15 August; grapes are blessed.
+f3cceded | El domingo más próximo al 15 de agosto; se bendicen las uvas.
+
+# Khachverats: the Exaltation of the Holy Cross
+eafc6aa2 | Khachverats: la Exaltación de la Santa Cruz
+
+# The Sunday nearest 14 September.
+f37100e5 | El domingo más próximo al 14 de septiembre.
+
+# Nayrouz: Coptic New Year and the Feast of the Martyrs
+c69f7353 | Nayrouz: Año Nuevo copto y fiesta de los mártires
+
+# The first day of Thout. The Coptic year is counted from 284, the accession of Diocletian: the Era of the Martyrs.
+7b1486c2 | El primer día de Thout. El año copto se cuenta desde 284, la subida al trono de Diocleciano: la Era de los Mártires.
+
+# Enkutatash: Ethiopian New Year
+a9c8af7d | Enkutatash: Año Nuevo etíope
+
+# The first day of Meskerem, and the feast of John the Baptist.
+5c43977d | El primer día de Meskerem, y la fiesta de Juan el Bautista.
+
+# Feast of the Cross
+072e1f56 | Fiesta de la Cruz
+
+# The finding of the Cross by Helena and the dedication of the church of the Resurrection in Jerusalem.
+98dc0ed0 | El hallazgo de la Cruz por Helena y la dedicación de la iglesia de la Resurrección en Jerusalén.
+
+# Meskel: the Finding of the True Cross
+49fc20fe | Meskel: el hallazgo de la Vera Cruz
+
+# Bonfires (demera) are lit the evening before, after the story of Helena searching for the Cross.
+d5b4b4bf | La víspera se encienden hogueras (demera), según el relato de Helena buscando la Cruz.
+
+# Nativity of Christ: Genna (Ethiopian), Christmas (Coptic)
+e1cb08a0 | Natividad de Cristo: Genna (etíope), Navidad (copta)
+
+# Kept on 25 December of the Julian calendar, 7 January in the civil calendar: on Koiak/Tahsas 29, or the 28th in a year that began on 12 September.
+c7f25fdc | Celebrada el 25 de diciembre del calendario juliano, el 7 de enero en el calendario civil: el 29 de Koiak/Tahsas, o el 28 en un año que comenzó el 12 de septiembre.
+
+# Circumcision of Christ
+befccc14 | Circuncisión de Cristo
+
+# Theophany (Ghitas): the Baptism of Christ
+7c1fbde2 | Teofanía (Ghitas): el Bautismo de Cristo
+
+# The blessing of the waters.
+f4cf1685 | La bendición de las aguas.
+
+# Timkat: the Baptism of Christ
+ea578370 | Timkat: el Bautismo de Cristo
+
+# The tabots (altar tablets) are carried in procession to water, which is blessed; the most public feast of the Ethiopian year.
+76fda8e4 | Los tabots (tablas del altar) se llevan en procesión hasta el agua, que es bendecida; la fiesta más pública del año etíope.
+
+# Feast of Saint Michael the Archangel
+f569e104 | Fiesta de san Miguel arcángel
+
+# The Wedding at Cana
+f0a913e5 | Las bodas de Caná
+
+# The father of monks, d. 356.
+ace34f39 | El padre de los monjes, m. 356.
+
+# The Presentation of the Lord in the Temple
+4b730d36 | La Presentación del Señor en el Templo
+
+# Kidane Mehret: the Covenant of Mercy
+4cf40ff9 | Kidane Mehret: la Alianza de la Misericordia
+
+# Mary’s covenant of mercy with Christ, a feast proper to the Ethiopian Church.
+fb911506 | La alianza de misericordia de María con Cristo, fiesta propia de la Iglesia etíope.
+
+# The Feast of the Cross (second)
+d54f4fb2 | La Fiesta de la Cruz (segunda)
+
+# Commemorating the appearance of the Cross under Constantine.
+48c131bd | Conmemora la aparición de la Cruz bajo Constantino.
+
+# Founder of the church of Alexandria, by tradition martyred there; the Coptic patriarch is his successor.
+2907f9f9 | Fundador de la Iglesia de Alejandría, según la tradición martirizado allí; el patriarca copto es su sucesor.
+
+# Athanasius the Apostolic
+49cb2dcd | Atanasio el Apostólico
+
+# Bishop of Alexandria, d. 373.
+101ec00e | Obispo de Alejandría, m. 373.
+
+# The Entry of the Lord into Egypt
+45e3c46f | La Entrada del Señor en Egipto
+
+# The Holy Family’s flight into Egypt (Matthew 2), remembered at the places where they are said to have stayed.
+d8f682be | La huida de la Sagrada Familia a Egipto (Mateo 2), recordada en los lugares donde se dice que se detuvieron.
+
+# Cyril the Pillar of Faith
+3ed45dfe | Cirilo, columna de la fe
+
+# Cyril of Alexandria, d. 444.
+32962953 | Cirilo de Alejandría, m. 444.
+
+# Peter and Paul, the Apostles
+2ccc1e93 | Pedro y Pablo, apóstoles
+
+# The end of the Apostles’ Fast.
+6d858444 | El final del ayuno de los Apóstoles.
+
+# Frumentius (Abba Salama, Kesatie Birhan)
+53c10982 | Frumencio (Abba Salama, Kesatie Birhan)
+
+# “Revealer of light”: the first bishop of Aksum, consecrated by Athanasius.
+55957662 | «Revelador de la luz»: el primer obispo de Aksum, consagrado por Atanasio.
+
+# The Transfiguration
+fd91a23c | La Transfiguración
+
+# Debre Tabor: the Transfiguration
+09ad08b1 | Debre Tabor: la Transfiguración
+
+# The Assumption of the Virgin Mary
+208ce252 | La Asunción de la Virgen María
+
+# The end of the Fast of the Virgin (Mesori 1–15).
+d073e239 | El final del ayuno de la Virgen (Mesori 1–15).
+
+# Filseta: the Assumption of Mary
+ff4ef33b | Filseta: la Asunción de María
+
+# The end of the fast of Filseta (Nehase 1–15).
+77ea0843 | El final del ayuno de Filseta (Nehase 1–15).
+
+# Tekle Haymanot
+2b078326 | Tekle Haymanot
+
+# The great monastic founder of 13th-century Ethiopia, of Debre Libanos.
+558cabb5 | El gran fundador monástico de la Etiopía del siglo XIII, de Debre Libanos.
+
+# R = Roman (General Roman Calendar, 1969 revision); B = Byzantine (Eastern Orthodox and Byzantine Catholic, fixed feasts by the Church calendar); A = Anglican (Church of England, Common Worship); M = Maronite (Syro-Antiochene, propers of the Maronite Church). Many Orthodox churches (Russia, Serbia, Georgia, Jerusalem, Mount Athos) keep the older Julian reckoning, so their feasts fall 13 days later on the civil calendar between 1901 and 2099. C = Coptic and T = Ethiopian (the Alexandrian calendar of thirteen months, whose year begins on 11 September, or 12 September before a Gregorian leap year; Easter by the Julian reckoning). H = Armenian Apostolic (Gregorian calendar; Nativity and Theophany together on 6 January; many feasts fall on a Sunday or another weekday and move from year to year).
+4e6953f7 | R = romano (Calendario Romano General, revisión de 1969); B = bizantino (ortodoxos orientales y católicos bizantinos, fiestas fijas según el calendario eclesiástico); A = anglicano (Iglesia de Inglaterra, Common Worship); M = maronita (siro-antioqueno, propio de la Iglesia maronita). Muchas Iglesias ortodoxas (Rusia, Serbia, Georgia, Jerusalén, el Monte Athos) conservan el antiguo cómputo juliano, por lo que sus fiestas caen 13 días más tarde en el calendario civil entre 1901 y 2099. C = copto y T = etíope (el calendario alejandrino de trece meses, cuyo año comienza el 11 de septiembre, o el 12 de septiembre antes de un año bisiesto gregoriano; la Pascua según el cómputo juliano). H = apostólico armenio (calendario gregoriano; Natividad y Teofanía juntas el 6 de enero; muchas fiestas caen en domingo u otro día de la semana y cambian de un año a otro).
