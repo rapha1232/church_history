@@ -1,0 +1,51 @@
+# x-8 · español · traducido del inglés con ayuda de IA
+@ be247c3c
+Arquitectura y arte en Occidente
+@ 4c1ba759
+Las iglesias románicas, de muros gruesos y arcos de medio punto (siglos XI–XII), dieron paso al gótico. El coro reconstruido por el abad Suger en Saint-Denis (consagrado en 1144) suele considerarse su comienzo. Las bóvedas de crucería, los arcos apuntados y los arbotantes permitieron catedrales altas y luminosas como Chartres, Amiens y Colonia. Sus vidrieras y esculturas presentaban la historia bíblica a quienes las contemplaban. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Giotto (m. 1337) y los artistas posteriores del Renacimiento transformaron la pintura religiosa. El mecenazgo eclesiástico fue central para el propio Renacimiento.
+@ 0318bbe6
+<b>La Cora</b> — Iglesia ortodoxa griega medieval de Estambul, usada casi siempre como mezquita desde el siglo XVI.
+@ 5a146fb1
+Bizancio, 1081–1453
+@ 6c49ed20
+Bajo los emperadores Comnenos (1081–1185) Bizancio se recuperó, y la Iglesia condenó al filósofo Juan Ítalo (1082) por un uso excesivo de Platón. Después de 1204 y de la restauración de 1261, el imperio se encogió ante los otomanos. Aun así, la Iglesia floreció en aspectos clave <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>:
+@ 11cd9b38
+<strong>El monte Athos</strong> (la Gran Laura se fundó en 963) se convirtió en el centro del monacato ortodoxo.<sup class="fn"><a id="fnr-x-8-1" href="#fn-x-8-1" aria-label="Nota 1">1</a></sup>
+@ c68bf702
+<strong>El movimiento hesicasta</strong> y Gregorio Palamás (<a href="#ix-4">IX.4</a>) dieron forma a la espiritualidad ortodoxa, incluida la oración de Jesús, recogida más tarde en la <em>Filocalía</em> (1782).<sup class="fn"><a id="fnr-x-8-2" href="#fn-x-8-2" aria-label="Nota 2">2</a></sup>
+@ 1949fda7
+El arte bizantino tardío, como los mosaicos y frescos del monasterio de Cora (h. 1315–21), muestra el "renacimiento paleólogo".
+@ 9fce48a6
+Eruditos bizantinos, entre ellos Besarión y Jorge Gemisto Pletón, llevaron el saber griego a Italia en torno al concilio de Florencia. La biblioteca de Besarión fundó la Marciana de Venecia.<sup class="fn"><a id="fnr-x-8-3" href="#fn-x-8-3" aria-label="Nota 3">3</a></sup>
+@ 93d32c67
+La caída de Constantinopla (1453) puso el Patriarcado Ecuménico bajo dominio otomano (<a href="#xiii-3">XIII.3</a>).
+@ dbba3500
+En profundidad
+@ 88d1d0c7
+Los últimos siglos de Bizancio
+@ 815d25f0
+Los emperadores Comnenos (1081–1185) restauraron el poder bizantino durante un siglo, pero también introdujeron en el imperio a occidentales como mercenarios y a comerciantes venecianos, cuyos privilegios causaron resentimiento. En 1182 los latinos de Constantinopla fueron masacrados. El saqueo de 1204 y el Imperio latino (1204–1261) dividieron las tierras bizantinas; sobrevivieron estados griegos sucesores en Nicea, Epiro y Trebisonda, y Nicea recuperó Constantinopla en 1261.
+@ cfd8d71b
+El estado paleólogo restaurado era pequeño y pobre, pero su cultura floreció. Los mosaicos y frescos del monasterio de Cora (Kariye) en Constantinopla datan de h. 1315–1321. El monte Athos era el centro espiritual de la ortodoxia, unido a monasterios de Serbia, Bulgaria y la Rus'.
+@ 4a0f72b0
+La controversia hesicasta (IX.4) se resolvió a favor de Gregorio Palamás en concilios de 1341–1351. Palamás distinguía entre la esencia de Dios, que es incognoscible, y sus <button type="button" class="gl" data-term="energies">energías</button> increadas, en las que los seres humanos pueden participar de verdad, de modo que los monjes que veían la "luz del Tabor" veían a Dios mismo. Esta distinción se volvió característica de la teología ortodoxa y aún se discute en el diálogo con Occidente.
+@ 2ec8ab66
+Los esfuerzos imperiales por obtener ayuda militar occidental mediante la unión de las Iglesias, en Lyon (1274) y Florencia (1439), toparon con una fuerte resistencia del clero y del pueblo. Constantinopla cayó ante Mehmed II el 29 de mayo de 1453. La última liturgia en Santa Sofía se celebró la noche anterior; la iglesia se convirtió en mezquita.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 6038649e
+Las catedrales y los iconos siguen estando entre los lugares más visitados de la tierra y todavía enseñan la fe a través de la vista.
+@ efa0357b
+Lo esencial
+@ 28837d49
+<b>Arquitectura y arte en Occidente.</b> Las iglesias románicas, de muros gruesos y arcos de medio punto (siglos XI–XII), dieron paso al gótico.
+@ 7c0d1963
+<b>Bizancio, 1081–1453.</b> Bajo los emperadores Comnenos (1081–1185) Bizancio se recuperó, y la Iglesia condenó al filósofo Juan Ítalo (1082) por un uso excesivo de Platón.
+@ eaf23230
+La caída de Constantinopla (1453) puso el Patriarcado Ecuménico bajo dominio otomano (XIII.3).
+@ abb2dd29
+La temporada 10 de un vistazo
