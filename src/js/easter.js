@@ -7,7 +7,16 @@ var $ = function(s, r){ return (r || document).querySelector(s); };
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 var WD = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-function fmt(d, wd){ return (wd ? WD[d.getDay()] + " " : "") + d.getDate() + " " + MON[d.getMonth()]; }
+/* in the reader's language: the wording from js/strings-more.js, the dates from the browser (Latin digits, the
+   Levantine month names in Arabic) */
+function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
+function tt(en, o){ var x = window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; return x.replace(/\{(\w+)\}/g, function(m, k){ return o && o[k] != null ? o[k] : m; }); }
+var LOC = {es: "es", pt: "pt-PT", fr: "fr", ar: "ar-LB-u-nu-latn"};
+function fmt(d, wd){
+  var l = LOC[lang()];
+  if(l){ try{ return d.toLocaleDateString(l, wd ? {weekday: "long", day: "numeric", month: "long"} : {day: "numeric", month: "long"}); }catch(e){} }
+  return (wd ? WD[d.getDay()] + " " : "") + d.getDate() + " " + MON[d.getMonth()];
+}
 function addDays(d, n){ return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
 function nextSunday(d){ return addDays(d, 7 - d.getDay()); }   // strictly after
 function shift(y){ return Math.floor(y / 100) - Math.floor(y / 400) - 2; }   // days the Julian calendar lags
@@ -27,39 +36,39 @@ function julian(y){
   return {golden: a + 1, pfmJ: pfmJ, pfm: addDays(pfmJ, k), easter: easterJ, easterJ: addDays(easterJ, -k), lag: k};
 }
 function weeks(a, b){ return Math.round((b - a) / 6048e5); }
-function gap(g, j){ var w = weeks(g.easter, j.easter); return w === 0 ? "the same day" : w === 1 ? "one week later" : w + " weeks later"; }
+function gap(g, j){ var w = weeks(g.easter, j.easter); return w === 0 ? tt("the same day") : w === 1 ? tt("one week later") : tt("{n} weeks later", {n: w}); }
 
 var y0 = new Date().getFullYear(), year = y0;
 function render(){
   var g = gregorian(year), j = julian(year), w = weeks(g.easter, j.easter);
   $("#eaCalc").innerHTML =
-    '<p class="ea-y"><label for="eaY">Year</label> <input id="eaY" type="number" min="1583" max="4099" inputmode="numeric" value="'+year+'"> ' +
-      '<button type="button" class="btn-sm" data-ea="-1" aria-label="Previous year">←</button><button type="button" class="btn-sm" data-ea="1" aria-label="Next year">→</button>' +
-      (year !== y0 ? '<button type="button" class="btn-sm" data-ea="0">This year</button>' : "") + '</p>' +
-    '<p class="ea-sum" aria-live="polite">In '+year+' Western Easter is <b>'+esc(fmt(g.easter))+'</b> and Orthodox Pascha is <b>'+esc(fmt(j.easter))+'</b>: '+(w === 0 ? "<b>the same day</b>." : esc(gap(g, j)) + ".")+'</p>' +
+    '<p class="ea-y"><label for="eaY">'+esc(tt("Year"))+'</label> <input id="eaY" type="number" min="1583" max="4099" inputmode="numeric" value="'+year+'"> ' +
+      '<button type="button" class="btn-sm" data-ea="-1" aria-label="'+esc(tt("Previous year"))+'">←</button><button type="button" class="btn-sm" data-ea="1" aria-label="'+esc(tt("Next year"))+'">→</button>' +
+      (year !== y0 ? '<button type="button" class="btn-sm" data-ea="0">'+esc(tt("This year"))+'</button>' : "") + '</p>' +
+    '<p class="ea-sum" aria-live="polite">'+tt("In {y} Western Easter is {g} and Orthodox Pascha is {j}: {gap}.", {y: year, g: '<b>'+esc(fmt(g.easter))+'</b>', j: '<b>'+esc(fmt(j.easter))+'</b>', gap: w === 0 ? '<b>'+esc(tt("the same day"))+'</b>' : esc(gap(g, j))})+'</p>' +
     '<div class="ea-cols">' +
-      '<section class="ea-col"><h4>Gregorian reckoning</h4><p class="ea-who">Catholic, Protestant and Anglican churches; the Armenian Church; the Finnish Orthodox Church</p><ol>' +
-        '<li><span>Golden number</span><b>'+g.golden+'</b><small>Year '+g.golden+' of the 19-year lunar cycle ('+year+' mod 19, plus 1)</small></li>' +
-        '<li><span>Equinox</span><b>21 March</b><small>Fixed by rule</small></li>' +
-        '<li><span>Paschal full moon</span><b>'+esc(fmt(g.pfm, true))+'</b><small>From the corrected lunar table of 1582</small></li>' +
-        '<li><span>Easter</span><b>'+esc(fmt(g.easter, true))+'</b><small>The Sunday after the full moon</small></li></ol></section>' +
-      '<section class="ea-col"><h4>Julian reckoning</h4><p class="ea-who">The Eastern Orthodox churches; the Coptic, Ethiopian and other Oriental Orthodox churches</p><ol>' +
-        '<li><span>Golden number</span><b>'+j.golden+'</b><small>The same place in the same cycle</small></li>' +
-        '<li><span>Equinox</span><b>21 March Julian</b><small>= '+esc(fmt(addDays(new Date(year, 2, 21), j.lag)))+' civil: the Julian calendar is '+j.lag+' days behind</small></li>' +
-        '<li><span>Paschal full moon</span><b>'+esc(fmt(j.pfmJ))+' Julian</b><small>= '+esc(fmt(j.pfm, true))+' civil, from the lunar table of the fourth century</small></li>' +
-        '<li><span>Pascha</span><b>'+esc(fmt(j.easter, true))+'</b><small>= '+esc(fmt(j.easterJ))+' Julian</small></li></ol></section>' +
+      '<section class="ea-col"><h4>'+esc(tt("Gregorian reckoning"))+'</h4><p class="ea-who">'+esc(tt("Catholic, Protestant and Anglican churches; the Armenian Church; the Finnish Orthodox Church"))+'</p><ol>' +
+        '<li><span>'+esc(tt("Golden number"))+'</span><b>'+g.golden+'</b><small>'+esc(tt("Year {n} of the 19-year lunar cycle ({y} mod 19, plus 1)", {n: g.golden, y: year}))+'</small></li>' +
+        '<li><span>'+esc(tt("Equinox"))+'</span><b>'+esc(fmt(new Date(year, 2, 21)))+'</b><small>'+esc(tt("Fixed by rule"))+'</small></li>' +
+        '<li><span>'+esc(tt("Paschal full moon"))+'</span><b>'+esc(fmt(g.pfm, true))+'</b><small>'+esc(tt("From the corrected lunar table of 1582"))+'</small></li>' +
+        '<li><span>'+esc(tt("Easter"))+'</span><b>'+esc(fmt(g.easter, true))+'</b><small>'+esc(tt("The Sunday after the full moon"))+'</small></li></ol></section>' +
+      '<section class="ea-col"><h4>'+esc(tt("Julian reckoning"))+'</h4><p class="ea-who">'+esc(tt("The Eastern Orthodox churches; the Coptic, Ethiopian and other Oriental Orthodox churches"))+'</p><ol>' +
+        '<li><span>'+esc(tt("Golden number"))+'</span><b>'+j.golden+'</b><small>'+esc(tt("The same place in the same cycle"))+'</small></li>' +
+        '<li><span>'+esc(tt("Equinox"))+'</span><b>'+esc(tt("{d} Julian", {d: fmt(new Date(year, 2, 21))}))+'</b><small>'+esc(tt("= {d} civil: the Julian calendar is {n} days behind", {d: fmt(addDays(new Date(year, 2, 21), j.lag)), n: j.lag}))+'</small></li>' +
+        '<li><span>'+esc(tt("Paschal full moon"))+'</span><b>'+esc(tt("{d} Julian", {d: fmt(j.pfmJ)}))+'</b><small>'+esc(tt("= {d} civil, from the lunar table of the fourth century", {d: fmt(j.pfm, true)}))+'</small></li>' +
+        '<li><span>'+esc(tt("Pascha"))+'</span><b>'+esc(fmt(j.easter, true))+'</b><small>'+esc(tt("= {d} Julian", {d: fmt(j.easterJ)}))+'</small></li></ol></section>' +
     '</div>' +
-    '<p class="gd-note">'+(w === 0 ? "Both tables put the full moon in the same week, so both find the same Sunday." :
-      weeks(g.pfm, j.pfm) >= 3 ? "The Gregorian full moon falls after 21 March but before the Julian equinox ("+esc(fmt(addDays(new Date(year, 2, 21), j.lag)))+"), so the Julian reckoning waits for the next moon." :
-      "Both reckonings find the same moon, but the Julian table puts it a few days later, past the Gregorian Easter Sunday.")+'</p>' +
-    '<p><a href="#ref-calendar">Every movable feast, in Saints and feasts</a></p>';
+    '<p class="gd-note">'+esc(w === 0 ? tt("Both tables put the full moon in the same week, so both find the same Sunday.") :
+      weeks(g.pfm, j.pfm) >= 3 ? tt("The Gregorian full moon falls after 21 March but before the Julian equinox ({d}), so the Julian reckoning waits for the next moon.", {d: fmt(addDays(new Date(year, 2, 21), j.lag))}) :
+      tt("Both reckonings find the same moon, but the Julian table puts it a few days later, past the Gregorian Easter Sunday."))+'</p>' +
+    '<p><a href="#ref-calendar">'+esc(tt("Every movable feast, in Saints and feasts"))+'</a></p>';
 }
 function years(){
   var rows = [], same = 0, from = y0, to = y0 + 24;
   for(var y = from; y <= to; y++){ var g = gregorian(y), j = julian(y), w = weeks(g.easter, j.easter); if(!w) same++;
-    rows.push('<tr'+(w === 0 ? ' class="ea-same"' : "")+'><th scope="row"><a href="#ref-easter~'+y+'">'+y+'</a></th><td>'+esc(fmt(g.easter))+'</td><td>'+esc(fmt(j.easter))+'</td><td>'+esc(w === 0 ? "Together" : gap(g, j))+'</td></tr>'); }
-  $("#eaYears").innerHTML = '<p>From '+from+' to '+to+', the churches keep Easter together in '+same+' years out of '+(to - from + 1)+'.</p>' +
-    '<div class="ea-tw"><table class="ea-t"><thead><tr><th scope="col">Year</th><th scope="col">Western Easter</th><th scope="col">Orthodox Pascha</th><th scope="col">Pascha is</th></tr></thead><tbody>' + rows.join("") + '</tbody></table></div>';
+    rows.push('<tr'+(w === 0 ? ' class="ea-same"' : "")+'><th scope="row"><a href="#ref-easter~'+y+'">'+y+'</a></th><td>'+esc(fmt(g.easter))+'</td><td>'+esc(fmt(j.easter))+'</td><td>'+esc(w === 0 ? tt("Together") : gap(g, j))+'</td></tr>'); }
+  $("#eaYears").innerHTML = '<p>'+esc(tt("From {a} to {b}, the churches keep Easter together in {n} years out of {t}.", {a: from, b: to, n: same, t: to - from + 1}))+'</p>' +
+    '<div class="ea-tw"><table class="ea-t"><thead><tr><th scope="col">'+esc(tt("Year"))+'</th><th scope="col">'+esc(tt("Western Easter"))+'</th><th scope="col">'+esc(tt("Orthodox Pascha"))+'</th><th scope="col">'+esc(tt("Pascha is"))+'</th></tr></thead><tbody>' + rows.join("") + '</tbody></table></div>';
 }
 function set(y){ if(y >= 1583 && y <= 4099 && y !== year){ year = y; render(); } }
 A.addEventListener("click", function(e){ var b = e.target.closest("[data-ea]"); if(!b) return; var d = +b.dataset.ea; set(d ? year + d : y0); var i = $("#eaY"); if(i) i.focus(); });
@@ -70,6 +79,7 @@ function route(){
   if(m){ set(+m[1]); setTimeout(function(){ var s = $("#ea-calc"); if(s) s.scrollIntoView({block: "start"}); }, 60); }
 }
 render(); years();
+addEventListener("hcc:l10n", function(){ render(); years(); });   /* the reader's language is ready, or gone */
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 window.HCCEaster = {gregorian: gregorian, julian: julian};
 })();
