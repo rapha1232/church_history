@@ -263,3 +263,267 @@ vol-xiv | Le christianisme et le monde moderne (1600–1900) | Entre 1600 et 190
 vol-xv | Le christianisme aux XXe et XXIe siècles | Le XXe siècle a vu plus de chrétiens tués pour leur foi, et plus de conversions, qu’aucun siècle avant lui. Il a vu aussi le centre du christianisme se déplacer vers les Suds, et l’effort d’union le plus soutenu depuis les conciles. Ce volume traite des guerres mondiales et des régimes totalitaires, du pentecôtisme, du mouvement œcuménique, de Vatican II, de l’orthodoxie après le communisme, du Moyen-Orient, des controverses actuelles et de la répartition des chrétiens aujourd’hui. Toutes les figures contemporaines sont datées et sourcées.
 vol-p3 | Théologie et ecclésiologie comparées | Cette partie décrit les principales traditions chrétiennes d’aujourd’hui : leurs origines, leur gouvernement, leur culte, leur doctrine, l’Écriture, les sacrements ou ordonnances et leur répartition. Elle les compare ensuite sur vingt-quatre sujets dans un tableau interactif. Les positions sont tirées des documents qui font autorité dans chaque tradition, lorsqu’ils existent. Chaque tradition connaît une diversité interne ; le tableau résume la position officielle ou majoritaire, et des notes signalent les variations importantes.
 vol-p4 | Études historiques spécialisées | Certaines questions traversent tout le récit chronologique. La partie IV les rassemble sous forme d’études. Les études A–D et L sont traitées en détail ailleurs et liées ici ; les études E–K sont présentées ci-dessous.
+
+## people
+p-abgar-v | Abgar V d’Édesse | Ier siècle · Roi d’Édesse | Selon la légende, il écrivit à Jésus ; le récit servait à expliquer comment Édesse devint chrétienne si tôt.
+p-agatho | Agathon | m. 681 · Évêque de Rome 678–681 | Sa lettre au Sixième Concile (680–681) façonna l’enseignement de celui-ci sur les deux volontés du Christ.
+p-alexander-of-alexandria | Alexandre d’Alexandrie | év. 312/13–328 · Évêque d’Alexandrie | Condamna Arius ; mena le camp antiarien à Nicée.
+p-alexander-the-great | Alexandre le Grand | 356–323 av. J.-C. · Roi de Macédoine | Ses conquêtes répandirent la langue et la culture grecques dans tout l’Orient, le monde où fut écrit le Nouveau Testament.
+p-alexios-i-komnenos | Alexis Ier Comnène | 1057–1118 · Empereur byzantin 1081–1118 | Son appel à l’aide contre les Turcs déclencha la première croisade.
+p-alopen-aluoben | Alopen (Aluoben) | fl. 635 · Moine missionnaire | Apporta le christianisme dans la Chine des Tang.
+p-ambrose-of-milan | Ambroise de Milan | v. 339–397 · Évêque de Milan | Baptisa Augustin et imposa à l’empereur Théodose une pénitence publique.
+p-anselm-of-canterbury | Anselme de Cantorbéry | 1033–1109 · Archevêque, théologien | La foi qui cherche à comprendre ; théorie de la satisfaction.
+p-antiochus-iv-epiphanes | Antiochos IV Épiphane | r. 175–164 av. J.-C. · Roi séleucide | Son interdiction des pratiques juives provoqua la révolte des Maccabées.
+p-antony-of-egypt | Antoine d’Égypte | v. 251–356 · Ermite | Modèle du monachisme anachorétique (Vie d’Antoine).
+p-aphrahat | Aphraate | v. 270 – v. 345 · « Le Sage persan » | Le plus ancien Père syriaque dont les œuvres nous sont parvenues : vingt-trois Exposés, écrits à l’intérieur de l’Empire perse.
+p-apollinarius-of-laodicea | Apollinaire de Laodicée | v. 310–v. 390 · Évêque | Enseignait que le Verbe divin tenait la place de l’intelligence humaine du Christ ; condamné en 381.
+p-arius | Arius | v. 256–336 · Prêtre d’Alexandrie | Son enseignement selon lequel le Fils avait eu un commencement déclencha la controverse du IVe siècle.
+p-athanasius | Athanase | v. 296/8–373 · Évêque d’Alexandrie 328–373 | Champion de Nicée ; exilé cinq fois.
+p-athenagoras-i | Athénagoras Ier | patr. 1948–1972 · Patriarche œcuménique | Partenaire de la rencontre de 1964 et de la déclaration de 1965.
+p-august-hermann-francke | August Hermann Francke | 1663–1727 · Chef de file piétiste | Construisit l’orphelinat, les écoles et le centre missionnaire de Halle.
+p-augustine-of-hippo | Augustin d’Hippone | 354–430 · Évêque d’Hippone | Adversaire des donatistes ; décisif pour la théologie latine de la Trinité et de la grâce.
+p-augustus | Auguste | 63 av. J.-C. – 14 apr. J.-C. · Premier empereur romain | Gouverna l’empire dans lequel naquit Jésus ; Luc situe la naissance de Jésus lors de son recensement.
+p-babai-the-great | Babaï le Grand | m. 628 · Théologien de l’Église de l’Orient | Donna la formule christologique classique de l’Église de l’Orient.
+p-bardaisan | Bardesane | 154–222 · Philosophe d’Édesse | Penseur chrétien de la cour d’Édesse qui écrivait en syriaque ; plus tard compté parmi les hérétiques.
+p-barnabas | Barnabé | Ier siècle · Apôtre | Amena Paul à Antioche et voyagea avec lui lors du premier voyage missionnaire.
+p-bartholomew-i | Bartholomée Ier | patr. depuis 1991 · Patriarche œcuménique | Cosignataire de la déclaration de 2025 pour l’anniversaire de Nicée.
+p-bartolom-de-las-casas | Bartolomé de las Casas | 1484–1566 · Dominicain | Défenseur des peuples autochtones.
+p-baruch-spinoza | Baruch Spinoza | 1632–1677 · Philosophe | Pionnier de la lecture critique de la Bible comme livre historique.
+p-basil-of-caesarea | Basile de Césarée | v. 330–378/9 · Évêque de Césarée | Père cappadocien ; Sur le Saint-Esprit ; législateur monastique.
+p-benedict-of-nursia | Benoît de Nursie | v. 480 – v. 547 · Moine | Sa Règle devint le modèle de la vie monastique en Occident.
+p-benedict-xv | Benoît XV | 1854–1922 · Pape 1914–1922 | Plaida pour la paix tout au long de la Première Guerre mondiale.
+p-benedict-xvi | Benoît XVI | 1927–2022 · Pape 2005–2013 | Pape théologien ; le premier à renoncer depuis le Moyen Âge.
+p-bernard-of-clairvaux | Bernard de Clairvaux | 1090–1153 · Abbé cistercien | Prédicateur, mystique, réformateur.
+p-bessarion | Bessarion | 1403–1472 · Métropolite de Nicée ; cardinal | Principal partisan grec de l’union à Florence.
+p-billy-graham | Billy Graham | 1918–2018 · Évangéliste | Évangéliste américain qui prêcha en personne à plus de gens que quiconque avant lui.
+p-bonaventure | Bonaventure | 1221–1274 · Théologien franciscain | Ministre général des franciscains et maître en théologie à Paris.
+p-boniface-viii | Boniface VIII | pape 1294–1303 · Évêque de Rome | Unam sanctam (1302).
+p-boris-i-of-bulgaria | Boris Ier de Bulgarie | r. 852–889 · Khan/prince | Converti v. 864–866 ; courtisa à la fois Rome et Constantinople.
+p-caiaphas | Caïphe | grand prêtre v. 18–36 · Grand prêtre | Présida l’interrogatoire de Jésus.
+p-callistus-i | Calixte Ier | m. 222 · Évêque de Rome v. 217–222 | Ancien esclave ; Hippolyte attaqua son indulgence et sa théologie.
+p-catherine-of-siena | Catherine de Sienne | 1347–1380 · Mystique | Pressa le pape de revenir d’Avignon à Rome.
+p-celestine-i | Célestin Ier | pape 422–432 · Évêque de Rome | Condamna Nestorius (430).
+p-celsus | Celse | fl. v. 175 · Philosophe | Écrivit la première attaque complète connue contre le christianisme, conservée dans la réponse d’Origène.
+p-charlemagne | Charlemagne | 747/8–814 · Roi des Francs ; empereur à partir de 800 | Couronné en 800 ; promut le Filioque et l’Opus Caroli.
+p-charles-borromeo | Charles Borromée | 1538–1584 · Archevêque de Milan | Le modèle de l’évêque réformateur après Trente.
+p-charles-parham | Charles Parham | 1873–1929 · Prédicateur du mouvement de sainteté | Enseigna que le parler en langues est le signe du baptême dans l’Esprit.
+p-charles-v | Charles Quint | 1500–1558 · Empereur du Saint-Empire 1519–1556 | Entendit Luther à Worms et combattit les princes protestants.
+p-charles-wesley | Charles Wesley | 1707–1788 · Auteur de cantiques | Frère de John Wesley ; écrivit quelque six mille cantiques.
+p-clare-of-assisi | Claire d’Assise | 1194–1253 · Fondatrice des clarisses | Disciple de François ; écrivit la première règle pour femmes rédigée par une femme.
+p-clement-of-alexandria | Clément d’Alexandrie | v. 150–v. 215 · Maître | Le christianisme comme la vraie philosophie.
+p-clement-of-rome | Clément de Rome | fl. v. 96 · Responsable de l’Église de Rome | Auteur traditionnel de 1 Clément.
+p-conrad-grebel | Conrad Grebel | v. 1498–1526 · Chef de file anabaptiste | Célébra le premier rebaptême d’adultes à Zurich en janvier 1525.
+p-constantine-i | Constantin Ier | v. 272/280s–337 · Empereur romain 306–337 | Premier empereur chrétien ; convoqua le concile de Nicée.
+p-constantine-v | Constantin V | 718–775 · Empereur 741–775 | Le plus déterminé des empereurs iconoclastes ; convoqua le concile de Hiéreia en 754.
+p-constantius-ii | Constance II | 317–361 · Empereur 337–361 | Fils de Constantin ; poussa les évêques vers un credo non nicéen et exila Athanase.
+p-cyprian-of-carthage | Cyprien de Carthage | év. 248/9–258 · Évêque de Carthage | Sur l’unité de l’Église ; martyrisé en 258.
+p-cyril-constantine-and-methodius | Cyrille (Constantin) et Méthode | m. 869 / 885 · Missionnaires | Apôtres des Slaves ; créèrent une liturgie slave.
+p-cyril-lucaris | Cyrille Loukaris | 1572–1638 · Patriarche de Constantinople | Sa confession de tendance calviniste fut condamnée par des synodes orthodoxes après sa mort.
+p-cyril-of-alexandria | Cyrille d’Alexandrie | év. 412–444 · Évêque d’Alexandrie | Mena l’offensive contre Nestorius ; sa christologie est fondatrice à la fois pour les chalcédoniens et pour les orthodoxes orientaux.
+p-cyrus-the-great | Cyrus le Grand | m. 530 av. J.-C. · Roi de Perse | Conquit Babylone (539 av. J.-C.) et permit aux exilés de rentrer.
+p-damasus-i | Damase Ier | pape 366–384 · Évêque de Rome | Nommé dans Cunctos populos comme norme de l’orthodoxie.
+p-david | David | v. 1000 av. J.-C. · Roi d’Israël | Le roi berger de la mémoire d’Israël ; on attendait le Messie comme son fils.
+p-david-livingstone | David Livingstone | 1813–1873 · Missionnaire et explorateur | Missionnaire écossais en Afrique et adversaire de la traite des esclaves.
+p-decius | Dèce | r. 249–251 · Empereur romain | Premier ordre de sacrifier dans tout l’empire (250).
+p-dietrich-bonhoeffer | Dietrich Bonhoeffer | 1906–1945 · Théologien | Exécuté en 1945.
+p-diocletian | Dioclétien | v. 244–311 · Empereur 284–305 | Réorganisa l’empire sous quatre souverains et lança la Grande Persécution en 303.
+p-dioscorus | Dioscore | év. 444–451, m. 454 · Évêque d’Alexandrie | Présida Éphèse en 449 ; déposé à Chalcédoine ; vénéré par les orthodoxes orientaux.
+p-dominic | Dominique | v. 1170–1221 · Fondateur des dominicains | Ordre des Prêcheurs (1216).
+p-donatus | Donat | m. v. 355 · Évêque de Carthage | Dirigea l’Église nord-africaine qui refusait les évêques ayant livré les Écritures pendant la persécution.
+p-elizabeth-i | Élisabeth Ire | 1533–1603 · Reine d’Angleterre 1558–1603 | Son règlement de 1559 fixa la forme de l’Église d’Angleterre.
+p-ellen-g-white | Ellen G. White | 1827–1915 · Cofondatrice de l’adventisme | Autorité prophétique pour les adventistes.
+p-ephrem-the-syrian | Éphrem le Syrien | v. 306–373 · Diacre, poète et théologien | Le plus grand poète du christianisme syriaque : hymnes, homélies et commentaires, à Nisibe et à Édesse.
+p-erasmus-of-rotterdam | Érasme de Rotterdam | v. 1466–1536 · Humaniste | Nouveau Testament grec (1516).
+p-eusebius-of-caesarea | Eusèbe de Césarée | v. 260–339 · Évêque, historien | Histoire ecclésiastique ; Vie de Constantin ; participant à Nicée.
+p-eusebius-of-nicomedia | Eusèbe de Nicomédie | m. 341 · Évêque de Nicomédie, puis de Constantinople | Principal soutien d’Arius ; baptisa Constantin.
+p-eutyches | Eutychès | v. 378–après 454 · Archimandrite à Constantinople | Condamné en 448 et 451 pour avoir confondu les natures.
+p-evagrius-ponticus | Évagre le Pontique | 345–399 · Moine et écrivain | Maître du désert pour la prière et les huit pensées mauvaises, origine des sept péchés capitaux.
+p-ezana | Ezana | IVe siècle · Roi d’Aksoum | Le premier roi chrétien d’Éthiopie : sur ses monnaies, la croix remplace le croissant.
+p-ezra | Esdras | Ve siècle av. J.-C. · Prêtre et scribe | Connu pour avoir renouvelé la Loi à Jérusalem après l’exil.
+p-flavian | Flavien | m. 449 · Évêque de Constantinople | Condamna Eutychès ; déposé à Éphèse en 449.
+p-francis | François | pape 2013–2025 · Évêque de Rome | Mort le 21 avril 2025.
+p-francis-de-sales | François de Sales | 1567–1622 · Évêque de Genève | Auteur spirituel de l’Introduction à la vie dévote.
+p-francis-of-assisi | François d’Assise | v. 1181–1226 · Fondateur des franciscains | Pauvreté radicale ; rencontra le sultan al-Kamil (1219).
+p-francis-xavier | François Xavier | 1506–1552 · Missionnaire jésuite | Compagnon fondateur des jésuites ; missionnaire en Inde, aux Indes orientales et au Japon.
+p-friedrich-schleiermacher | Friedrich Schleiermacher | 1768–1834 · Théologien | Père du protestantisme libéral.
+p-frumentius | Frumence | m. v. 383 · Premier évêque d’Aksoum | Captif syrien qui apporta le christianisme à la cour éthiopienne ; Athanase le consacra.
+p-galerius | Galère | m. 311 · Empereur romain 305–311 | Principal persécuteur ; promulgua l’édit de tolérance d’avril 311.
+p-galileo-galilei | Galilée | 1564–1642 · Astronome | Jugé en 1633.
+p-gelasius-i | Gélase Ier | m. 496 · Évêque de Rome 492–496 | Sa lettre sur les « deux pouvoirs », sacerdotal et royal, encadra la pensée médiévale sur l’Église et l’État.
+p-gennadios-scholarios | Gennade Scholarios | v. 1400 – v. 1473 · Patriarche de Constantinople | S’opposa à l’union de Florence et devint le premier patriarche sous les Ottomans.
+p-george-whitefield | George Whitefield | 1714–1770 · Évangéliste | Prédicateur en plein air du Réveil des deux côtés de l’Atlantique.
+p-gratian-emperor | Gratien | 359–383 · Empereur d’Occident 367–383 | Renonça au titre païen de pontifex maximus et se joignit à Théodose pour favoriser la foi de Nicée.
+p-gratian-canonist | Gratien | fl. v. 1140 · Canoniste | Son Décret réunit le droit de l’Église en un seul livre pour les écoles de Bologne.
+p-gregory-i-the-great | Grégoire Ier « le Grand » | pape 590–604 · Évêque de Rome | Protesta contre le titre de « patriarche œcuménique » ; envoya la mission en Angleterre.
+p-gregory-of-nazianzus | Grégoire de Nazianze | v. 329–v. 390 · Évêque, théologien | « Le Théologien » ; présida brièvement Constantinople en 381.
+p-gregory-of-nyssa | Grégoire de Nysse | v. 335–v. 395 · Évêque de Nysse | Théologien cappadocien de la Trinité.
+p-gregory-palamas | Grégoire Palamas | 1296–1359 · Archevêque de Thessalonique | Théologien de la distinction entre essence et énergies.
+p-gregory-the-illuminator | Grégoire l’Illuminateur | v. 257 – v. 331 · Apôtre de l’Arménie | Baptisa le roi Tiridate III, faisant de l’Arménie le premier royaume à adopter le christianisme.
+p-gregory-vii | Grégoire VII | pape 1073–1085 · Évêque de Rome | Pape réformateur ; querelle des investitures.
+p-gustavo-guti-rrez | Gustavo Gutiérrez | 1928–2024 · Théologien | Théologie de la libération.
+p-heinrich-bullinger | Heinrich Bullinger | 1504–1575 · Réformateur de Zurich | Successeur de Zwingli et auteur de la Seconde Confession helvétique.
+p-henry-iv-emperor | Henri IV | 1050–1106 · Roi de Germanie et empereur | Se tint pieds nus dans la neige à Canossa (1077) dans sa lutte avec Grégoire VII.
+p-henry-viii | Henri VIII | r. 1509–1547 · Roi d’Angleterre | Acte de suprématie (1534).
+p-herod-agrippa-i | Hérode Agrippa Ier | v. 11 av. J.-C. – 44 apr. J.-C. · Roi de Judée 41–44 | Fit exécuter Jacques, fils de Zébédée, et emprisonner Pierre (Actes 12).
+p-herod-antipas | Hérode Antipas | r. 4 av. J.-C.–39 apr. J.-C. · Tétrarque de Galilée et de Pérée | Fit exécuter Jean le Baptiste.
+p-herod-the-great | Hérode le Grand | r. 37–4 av. J.-C. · Roi de Judée | Reconstruisit le Temple ; Jésus naquit avant sa mort.
+p-hilary-of-poitiers | Hilaire de Poitiers | v. 310 – v. 367 · Évêque de Poitiers | Défendit la foi de Nicée en Gaule et écrivit Sur la Trinité en exil.
+p-hildegard-of-bingen | Hildegarde de Bingen | 1098–1179 · Abbesse et visionnaire | Abbesse, compositrice, autrice de visions, de lettres et d’ouvrages sur la nature.
+p-hippolytus | Hippolyte | m. v. 235 · Prêtre romain/évêque rival | Écrits contre Noët ; l’attribution de plusieurs œuvres est débattue.
+p-honorius-i | Honorius Ier | pape 625–638 · Évêque de Rome | Condamné à titre posthume en 681.
+p-hormisdas | Hormisdas | m. 523 · Évêque de Rome 514–523 | Sa formule mit fin en 519 au schisme acacien avec Constantinople.
+p-huldrych-zwingli | Ulrich Zwingli | 1484–1531 · Réformateur de Zurich | Conception mémorielle de la Cène.
+p-humbert-of-silva-candida | Humbert de Silva Candida | m. 1061 · Cardinal | Déposa la bulle d’excommunication à Sainte-Sophie.
+p-ignatius-of-antioch | Ignace d’Antioche | m. v. 110–117 · Évêque d’Antioche | Sept lettres sur l’unité, l’évêque et le martyre.
+p-ignatius-of-loyola | Ignace de Loyola | 1491–1556 · Fondateur des jésuites | Exercices spirituels.
+p-immanuel-kant | Emmanuel Kant | 1724–1804 · Philosophe | Plaça la religion « dans les limites de la simple raison ».
+p-innocent-iii | Innocent III | pape 1198–1216 · Évêque de Rome | Pape au temps de la quatrième croisade et de Latran IV.
+p-irenaeus-of-lyons | Irénée de Lyon | v. 130–v. 200 · Évêque de Lyon | Contre les hérésies ; règle de foi, quatre Évangiles, succession.
+p-irene | Irène | v. 752–803 · Impératrice, régna 797–802 | Rétablit les icônes à Nicée II.
+p-jacob-baradaeus | Jacques Baradée | v. 500–578 · Évêque d’Édesse | Bâtit la hiérarchie distincte de l’Église syriaque orthodoxe.
+p-jacobus-arminius | Jacobus Arminius | 1560–1609 · Théologien néerlandais | Sa contestation de la doctrine réformée de la prédestination conduisit au synode de Dordrecht.
+p-james-the-brother-of-jesus | Jacques, frère de Jésus | m. 62 · Responsable de l’Église de Jérusalem | Tué sous le grand prêtre Anan.
+p-jan-hus | Jan Hus | v. 1372–1415 · Réformateur de Prague | Brûlé à Constance.
+p-jerome | Jérôme | v. 347–420 · Érudit et traducteur | Traduisit l’Ancien Testament en latin à partir de l’hébreu ; son travail devint le cœur de la Vulgate.
+p-jesus-of-nazareth | Jésus de Nazareth | v. 6/4 av. J.-C.–v. 30/33 apr. J.-C. · Maître juif ; pour les chrétiens, le Christ | Crucifié sous Pilate ; ses disciples proclamèrent sa résurrection.
+p-johann-tetzel | Johann Tetzel | v. 1465–1519 · Prédicateur dominicain | Sa prédication de l’indulgence provoqua les quatre-vingt-quinze thèses de Luther.
+p-john-calvin | Jean Calvin | 1509–1564 · Réformateur de Genève | Institution.
+p-john-cassian | Jean Cassien | v. 360 – v. 435 · Moine | Apporta en Gaule l’enseignement du désert égyptien ; Benoît prescrivit à ses moines de le lire.
+p-john-chrysostom | Jean Chrysostome | v. 347–407 · Archevêque de Constantinople | Le plus grand prédicateur de l’Église grecque ; exilé après s’être heurté à la cour.
+p-john-henry-newman | John Henry Newman | 1801–1890 · Théologien, cardinal | Développement du dogme.
+p-john-knox | John Knox | v. 1514–1572 · Réformateur écossais | Dirigea l’Église réformée d’Écosse après des années auprès de Calvin à Genève.
+p-john-maron | Jean Maron | m. v. 707 (trad.) · Premier patriarche maronite (tradition) | Son historicité est débattue.
+p-john-of-antioch | Jean d’Antioche | év. 428–441/2 · Évêque d’Antioche | Mena le contre-concile de 431 ; se réconcilia avec Cyrille en 433.
+p-john-of-damascus | Jean Damascène | v. 675–v. 750 · Moine de Mar Saba | Théologien de l’icône.
+p-john-of-the-cross | Jean de la Croix | 1542–1591 · Mystique carme | La Nuit obscure.
+p-john-paul-ii | Jean-Paul II | pape 1978–2005 · Évêque de Rome | Ut unum sint ; réexamen de l’affaire Galilée.
+p-john-the-baptist | Jean le Baptiste | m. v. 28–36 · Prophète juif | Baptisa Jésus ; exécuté par Antipas.
+p-john-wesley | John Wesley | 1703–1791 · Fondateur du méthodisme | Aldersgate (1738).
+p-john-wycliffe | John Wyclif | m. 1384 · Théologien d’Oxford | L’autorité de l’Écriture ; la Bible en anglais.
+p-john-xxiii | Jean XXIII | pape 1958–1963 · Évêque de Rome | Convoqua Vatican II.
+p-jonathan-edwards | Jonathan Edwards | 1703–1758 · Théologien | Prédicateur et théologien du Grand Réveil en Nouvelle-Angleterre.
+p-josephus | Flavius Josèphe | v. 37–v. 100 · Historien juif | La Guerre des Juifs, Antiquités ; mentionne Jean, Jésus et Jacques.
+p-judas-maccabeus | Judas Maccabée | m. 160 av. J.-C. · Chef militaire juif | Reprit et consacra de nouveau le Temple (164 av. J.-C.).
+p-julian-of-norwich | Julienne de Norwich | v. 1343 – après 1416 · Recluse | Ses Révélations de l’amour divin sont le plus ancien livre en anglais conservé que l’on sache écrit par une femme.
+p-julian-the-apostate | Julien « l’Apostat » | 331–363 · Empereur 361–363 | Le dernier empereur païen ; tenta de restaurer les anciens cultes et d’affaiblir l’Église.
+p-justin-martyr | Justin Martyr | v. 100–v. 165 · Apologiste | Théologie du Logos ; la plus ancienne description du culte du dimanche.
+p-justinian-i | Justinien Ier | 482–565 · Empereur romain 527–565 | Législateur de l’Église ; convoqua Constantinople II.
+p-karl-barth | Karl Barth | 1886–1968 · Théologien | Déclaration de Barmen.
+p-kirill-of-moscow | Cyrille de Moscou | n. 1946 · Patriarche de Moscou depuis 2009 | Son soutien à la guerre contre l’Ukraine a divisé l’orthodoxie mondiale.
+p-lactantius | Lactance | v. 250–v. 325 · Rhéteur latin | Auteur de Sur la mort des persécuteurs, le plus ancien récit du signe de Constantin.
+p-leo-i-the-great | Léon Ier « le Grand » | pape 440–461 · Évêque de Rome | Auteur du Tome ; rejeta le canon 28 de Chalcédoine.
+p-leo-iii | Léon III | pape 795–816 · Évêque de Rome | Couronna Charlemagne ; refusa d’ajouter le Filioque au credo.
+p-leo-ix | Léon IX | pape 1049–1054 · Évêque de Rome | Pape réformateur qui envoya la légation de 1054.
+p-leo-x | Léon X | 1475–1521 · Pape 1513–1521 | Condamna Luther en 1520 et l’excommunia en 1521.
+p-leo-xiii | Léon XIII | 1810–1903 · Pape 1878–1903 | Son encyclique Rerum novarum (1891) ouvrit la doctrine sociale catholique moderne.
+p-leo-xiv | Léon XIV | pape depuis 2025 · Évêque de Rome | Commémora le 1700e anniversaire de Nicée à İznik (2025).
+p-licinius | Licinius | m. 325 · Empereur romain 308–324 | Coauteur de la politique de tolérance de 313 ; vaincu par Constantin en 324.
+p-luke-the-evangelist | Luc l’évangéliste | Ier siècle · Évangéliste | Auteur traditionnel de l’Évangile selon Luc et des Actes des Apôtres.
+p-macrina-the-younger | Macrine la Jeune | v. 327–379 · Ascète | Sœur de Basile et de Grégoire de Nysse ; dirigea une communauté de femmes et façonna l’idéal monastique de ses frères.
+p-mani | Mani | 216–274 · Fondateur du manichéisme | Prophète d’une religion dualiste née en Perse ; Augustin la suivit pendant neuf ans.
+p-mar-dinkha-iv | Mar Dinkha IV | cath. 1976–2015 · Catholicos-patriarche | Signa la Déclaration christologique commune de 1994.
+p-marcellus-of-ancyra | Marcel d’Ancyre | m. v. 374 · Évêque | Allié nicéen d’Athanase, soupçonné de modalisme en Orient.
+p-marcian | Marcien | emp. 450–457 · Empereur romain | Convoqua Chalcédoine.
+p-marcion | Marcion | fl. v. 140–160 · Maître originaire de Sinope | Rejeta l’Ancien Testament ; fonda une Église.
+p-mark-of-ephesus | Marc d’Éphèse | 1392–1444 · Métropolite | Le seul évêque grec à refuser l’union de Florence.
+p-mark-the-evangelist | Marc l’évangéliste | Ier siècle · Évangéliste | Auteur traditionnel du plus ancien Évangile ; l’Église d’Alexandrie le revendique pour fondateur.
+p-maron | Maron | m. avant v. 423 · Ermite syrien | A donné son nom à l’Église maronite.
+p-martin-i | Martin Ier | pape 649–653, m. 655 · Évêque de Rome | Tint le synode du Latran ; mourut en exil.
+p-martin-luther | Martin Luther | 1483–1546 · Réformateur | Quatre-vingt-quinze thèses ; justification par la foi.
+p-martin-of-tours | Martin de Tours | v. 316–397 · Évêque de Tours | Soldat devenu moine et évêque ; fonda les premiers monastères de Gaule.
+p-mary-mother-of-jesus | Marie, mère de Jésus | Ier siècle · Mère de Jésus | Honorée comme Theotokos, « Mère de Dieu », titre confirmé à Éphèse en 431 ; les doctrines qui la concernent divisent et unissent les Églises.
+p-mattathias | Mattathias | m. 166 av. J.-C. · Prêtre de Modîn | Lança la révolte des Maccabées contre Antiochos IV ; père de Judas Maccabée.
+p-matteo-ricci | Matteo Ricci | 1552–1610 · Missionnaire jésuite | L’accommodation en Chine.
+p-maximus-the-confessor | Maxime le Confesseur | v. 580–662 · Moine, théologien | Défenseur des deux volontés ; mutilé et exilé.
+p-melito-of-sardis | Méliton de Sardes | m. v. 180 · Évêque de Sardes | Son homélie pascale, Sur la Pâque, est l’un des plus anciens sermons chrétiens.
+p-menno-simons | Menno Simons | 1496–1561 · Chef de file anabaptiste | Mennonites.
+p-mesrop-mashtots | Mesrop Machtots | v. 362–440 · Moine et savant | Inventa l’alphabet arménien et commença la traduction de la Bible en arménien.
+p-michael-cerularius | Michel Cérulaire | patr. 1043–1058 · Patriarche de Constantinople | Excommunié en 1054 ; anathématisa les légats.
+p-michael-viii-palaiologos | Michel VIII Paléologue | 1224–1282 · Empereur byzantin 1259–1282 | Reprit Constantinople en 1261 et accepta l’union avec Rome à Lyon en 1274.
+p-montanus | Montan | fl. v. 160s–170s · Prophète en Phrygie | Chef de la « Nouvelle Prophétie ».
+p-nero | Néron | r. 54–68 · Empereur romain | Accusa les chrétiens de l’incendie de Rome (64).
+p-nestorius | Nestorius | v. 381–après 450 · Évêque de Constantinople 428–431 | S’opposa au titre de « Theotokos » ; déposé à Éphèse.
+p-nicholas-i | Nicolas Ier | pape 858–867 · Évêque de Rome | S’opposa à Photius ; théoricien résolu de l’autorité pontificale.
+p-nicolaus-zinzendorf | Nicolas de Zinzendorf | 1700–1760 · Chef de file morave | Accueillit les réfugiés moraves à Herrnhut et envoya des missionnaires dans le monde entier.
+p-nikon | Nikon | patr. 1652–1658 · Patriarche de Moscou | Réformes liturgiques ; schisme des vieux-croyants.
+p-nino-of-georgia | Nino de Géorgie | IVe siècle · « Égale aux apôtres » | Femme dont le témoignage convertit la maison royale de Kartli, en Géorgie.
+p-novatian | Novatien | fl. 250s · Prêtre romain ; évêque rival | Fonda une Église rigoriste à propos des chrétiens tombés.
+p-olga-of-kiev | Olga de Kiev | v. 890–969 · Princesse de Kiev | Baptisée à Constantinople ; grand-mère de Vladimir, qui fit de la Rus’ un pays chrétien.
+p-origen | Origène | v. 185–v. 254 · Savant et théologien | Hexaples ; Traité des principes ; mort à la suite de la persécution.
+p-scar-romero | Óscar Romero | 1917–1980 · Archevêque de San Salvador | Assassiné en 1980 ; canonisé en 2018.
+p-ossius-hosius-of-c-rdoba | Osius de Cordoue | v. 256–v. 357/9 · Évêque, conseiller impérial | Conseiller de Constantin ; présida Sardique.
+p-pachomius | Pacôme | v. 292–348 · Fondateur monastique | Fondateur du monachisme cénobitique en Haute-Égypte.
+p-papias | Papias d’Hiérapolis | v. 60 – v. 130 · Évêque d’Hiérapolis | Le plus ancien témoin des traditions sur la manière dont Marc et Matthieu écrivirent leurs Évangiles.
+p-paul-iii | Paul III | 1468–1549 · Pape 1534–1549 | Approuva les jésuites et ouvrit le concile de Trente.
+p-paul-of-samosata | Paul de Samosate | év. v. 260–268 · Évêque d’Antioche | Déposé pour son enseignement adoptianiste (268).
+p-paul-of-tarsus | Paul de Tarse | m. v. 62–67 · Apôtre | Missionnaire auprès des païens ; auteur des plus anciens écrits chrétiens.
+p-paul-vi | Paul VI | pape 1963–1978 · Évêque de Rome | Rencontra Athénagoras (1964) ; leva les anathèmes de 1054 (1965).
+p-pepin-the-short | Pépin le Bref | v. 714–768 · Roi des Francs | Son don de terres en Italie au pape fut l’origine des États pontificaux.
+p-perpetua | Perpétue | m. 203 · Martyre à Carthage | Son journal de prison nous est parvenu.
+p-peter-simon-cephas | Pierre (Simon Céphas) | m. v. 64–67 · Apôtre | Chef des Douze ; la tradition ancienne l’associe à Rome.
+p-peter-abelard | Pierre Abélard | 1079–1142 · Philosophe et théologien | Maître des écoles de Paris ; son Sic et non plaça côte à côte des autorités contradictoires.
+p-peter-iii-of-antioch | Pierre III d’Antioche | patr. v. 1052–v. 1056 · Patriarche d’Antioche | Appela à la modération en 1054.
+p-peter-lombard | Pierre Lombard | v. 1096–1160 · Évêque de Paris | Ses Sentences furent le manuel de théologie de référence pendant trois siècles.
+p-philip-melanchthon | Philippe Melanchthon | 1497–1560 · Réformateur | Confession d’Augsbourg.
+p-philip-neri | Philippe Néri | 1515–1595 · Fondateur de l’Oratoire | Le joyeux « apôtre de Rome », prêtre d’une ville en renouveau.
+p-philipp-jakob-spener | Philipp Jakob Spener | 1635–1705 · Pasteur luthérien | Père du piétisme : ses Pia desideria (1675) appelaient à une religion du cœur.
+p-philo-of-alexandria | Philon d’Alexandrie | v. 20 av. J.-C.–v. 50 apr. J.-C. · Philosophe juif | Interprète allégorique de la Torah ; influença la théologie chrétienne.
+p-photius | Photius | v. 810–v. 893 · Patriarche 858–867, 877–886 | Érudit ; première condamnation officielle du Filioque en Orient.
+p-pius-ix | Pie IX | pape 1846–1878 · Évêque de Rome | Vatican I ; Immaculée Conception.
+p-pius-v | Pie V | 1504–1572 · Pape 1566–1572 | Publia le Missel, le Bréviaire et le Catéchisme réformés qui mirent Trente en œuvre.
+p-pius-x | Pie X | 1835–1914 · Pape 1903–1914 | Condamna le modernisme en 1907 et encouragea la communion fréquente.
+p-pius-xii | Pie XII | pape 1939–1958 · Évêque de Rome | Son pontificat pendant la guerre fait débat.
+p-pliny-the-younger | Pline le Jeune | v. 61–v. 113 · Gouverneur de Bithynie | Sa lettre à Trajan décrit les chrétiens et leurs procès.
+p-polycarp-of-smyrna | Polycarpe de Smyrne | m. v. 155–167 · Évêque de Smyrne | Martyr ; lien entre la génération apostolique et les suivantes.
+p-pompey | Pompée | 106–48 av. J.-C. · Général romain | Prit Jérusalem en 63 av. J.-C. et plaça la Judée sous le pouvoir romain.
+p-pontius-pilate | Ponce Pilate | préfet v. 26–36 · Préfet de Judée | Ordonna la crucifixion de Jésus.
+p-praxeas | Praxéas | fl. v. 200 · Maître à Rome | Connu seulement par la réponse de Tertullien : « il a chassé le Paraclet et crucifié le Père ».
+p-pulcheria | Pulchérie | 399–453 · Impératrice | Sœur de Théodose II, épouse de Marcien ; protectrice de Chalcédoine.
+p-quirinius | Quirinius | m. 21 apr. J.-C. · Gouverneur romain de Syrie | Son recensement de l’an 6 apr. J.-C. est le problème le plus connu pour dater la naissance de Jésus.
+p-rabban-sauma | Rabban Sauma | v. 1220s–1294 · Moine, envoyé | Voyagea de Chine jusqu’à Rome et Paris (1287–88).
+p-rafqa | Rafqa (Rebecca) al-Rayes | 1832–1914 · Moniale maronite | Moniale libanaise qui supporta des années de cécité et de douleur ; canonisée en 2001.
+p-robert-bellarmine | Robert Bellarmin | 1542–1621 · Cardinal jésuite | Le principal controversiste catholique ; prit part à la première affaire Galilée.
+p-sabellius | Sabellius | fl. v. 215 · Maître à Rome | Enseignait que le Père, le Fils et l’Esprit sont trois modes d’un seul Dieu ; condamné comme modaliste.
+p-samuel-ajayi-crowther | Samuel Ajayi Crowther | v. 1809–1891 · Évêque anglican | Premier évêque anglican africain (1864).
+p-sergius-i-of-constantinople | Serge Ier de Constantinople | patr. 610–638 · Patriarche | Artisan du monoénergisme/monothélisme.
+p-sergius-of-radonezh | Serge de Radonège | v. 1314–1392 · Moine | Fonda la laure de la Trinité près de Moscou ; père de la vie monastique russe.
+p-severus-of-antioch | Sévère d’Antioche | v. 465–538 · Patriarche d’Antioche 512–518 | Principal théologien des Églises antichalcédoniennes.
+p-sharbel-makhlouf | Charbel Makhlouf | 1828–1898 · Moine maronite | Ermite d’Annaya, au Liban, canonisé en 1977.
+p-shenouda-iii | Chenouda III | pape 1971–2012 · Pape copte | Signa avec Paul VI la déclaration christologique de 1973.
+p-simon-bar-kokhba | Simon bar Kokhba | m. 135 · Chef de la seconde révolte juive | Sa révolte (132–135) s’acheva par la refondation de Jérusalem en colonie païenne, fermée aux Juifs.
+p-solomon | Salomon | Xe siècle av. J.-C. · Roi d’Israël | Construisit le premier Temple de Jérusalem, selon le récit biblique.
+p-stephen-protomartyr | Étienne | m. v. 34 · Diacre, premier martyr | Lapidé à Jérusalem ; la persécution qui suivit sa mort porta l’Évangile au-delà de la Judée.
+p-stephen-douaihy | Étienne Douaihy | 1630–1704 · Patriarche maronite, historien | Formula la tradition historique maronite.
+p-tacitus | Tacite | v. 56 – v. 120 · Historien romain | Ses Annales décrivent la persécution de Néron et nomment « Christus », exécuté sous Pilate.
+p-tarasius | Taraise | m. 806 · Patriarche de Constantinople 784–806 | Présida le deuxième concile de Nicée (787), qui rétablit les icônes.
+p-tatian | Tatien | v. 120 – v. 180 · Apologiste | Disciple de Justin ; composa le Diatessaron, une harmonie des quatre Évangiles lue dans les Églises syriaques pendant des siècles.
+p-teresa-of-vila | Thérèse d’Avila | 1515–1582 · Réformatrice du Carmel | Le Château intérieur.
+p-tertullian | Tertullien | v. 160–v. 225 · Théologien à Carthage | Père de la théologie latine ; « Trinité », « une seule substance, trois personnes ».
+p-theodora | Théodora | v. 500–548 · Impératrice | Protectrice des antichalcédoniens.
+p-theodore-of-mopsuestia | Théodore de Mopsueste | v. 350–428 · Évêque, exégète | « L’Interprète » de l’Église de l’Orient ; condamné en 553.
+p-theodore-the-studite | Théodore Studite | 759–826 · Higoumène du Stoudion | Défenseur des icônes et réformateur de la vie monastique byzantine.
+p-theodoret-of-cyrrhus | Théodoret de Cyr | v. 393–v. 460 · Évêque, historien | Théologien antiochien ; réhabilité à Chalcédoine ; écrits condamnés en 553.
+p-theodosius-i | Théodose Ier | 347–395 · Empereur romain 379–395 | Promulgua Cunctos populos (380) ; convoqua Constantinople I.
+p-theodosius-ii | Théodose II | 401–450 · Empereur d’Orient 408–450 | Convoqua le concile d’Éphèse (431) et soutint le concile de 449 que Léon appela un « brigandage ».
+p-thomas-aquinas | Thomas d’Aquin | 1225–1274 · Théologien dominicain | Somme théologique.
+p-thomas-cranmer | Thomas Cranmer | 1489–1556 · Archevêque de Cantorbéry | Livre de la prière commune.
+p-thomas-more | Thomas More | 1478–1535 · Lord chancelier d’Angleterre | Exécuté pour avoir refusé d’accepter Henri VIII comme chef de l’Église.
+p-thomas-muntzer | Thomas Müntzer | v. 1489–1525 · Réformateur radical | Prédicateur de la guerre des Paysans, exécuté en 1525.
+p-thomas-the-apostle | Thomas l’apôtre | Ier siècle · Apôtre | Honoré par les chrétiens de saint Thomas en Inde comme fondateur de leur Église.
+p-tikhon-of-moscow | Tikhon de Moscou | 1865–1925 · Patriarche de Moscou 1917–1925 | Le premier patriarche depuis Pierre le Grand ; conduisit l’Église russe dans la persécution soviétique.
+p-timothy-i | Timothée Ier | cath. 780–823 · Catholicos-patriarche | Transféra le siège à Bagdad ; missions en Asie.
+p-titus-emperor | Titus | 39–81 · Général romain, empereur 79–81 | Prit Jérusalem et détruisit son Temple en 70 apr. J.-C.
+p-trajan | Trajan | r. 98–117 · Empereur romain | Fixa la politique : ne pas rechercher les chrétiens, mais les punir s’ils étaient accusés.
+p-urban-ii | Urbain II | v. 1035–1099 · Pape 1088–1099 | Prêcha la première croisade à Clermont en 1095.
+p-urban-vi | Urbain VI | v. 1318–1389 · Pape 1378–1389 | Son élection, et l’élection rivale qui la suivit, ouvrirent le Grand Schisme d’Occident.
+p-valens | Valens | 328–378 · Empereur d’Orient 364–378 | Soutint le parti antinicéen ; tué par les Goths à Andrinople.
+p-valentinus | Valentin | fl. v. 140–160 · Maître à Rome | Fondateur d’une école « gnostique » influente.
+p-vigilius | Vigile | pape 537–555 · Évêque de Rome | Contraint d’accepter la condamnation des Trois Chapitres.
+p-vladimir-of-kiev | Vladimir de Kiev | m. 1015 · Grand-prince | Baptême de la Rus’ (v. 988).
+p-voltaire | Voltaire | 1694–1778 · Écrivain | Le critique le plus acerbe des Églises au temps des Lumières.
+p-william-carey | William Carey | 1761–1834 · Missionnaire baptiste | Pionnier de la mission protestante moderne, en Inde.
+p-william-j-seymour | William J. Seymour | 1870–1922 · Pionnier pentecôtiste | Azusa Street.
+p-william-of-ockham | Guillaume d’Ockham | v. 1287–1347 · Philosophe franciscain | Logicien du « rasoir » qui attaqua les prétentions des papes d’Avignon.
+p-william-tyndale | William Tyndale | v. 1494–1536 · Traducteur | Traduisit le Nouveau Testament du grec en anglais ; brûlé près de Bruxelles.
+p-william-wilberforce | William Wilberforce | 1759–1833 · Abolitionniste | Loi sur la traite des esclaves (1807).
+p-yahballaha-iii | Yahballaha III | 1245–1317 · Catholicos 1281–1317 | Moine ouïghour/öngüt venu de Chine, devenu patriarche.
