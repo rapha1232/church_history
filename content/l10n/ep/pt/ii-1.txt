@@ -27,8 +27,6 @@ Cristo, de quem o nome teve origem, sofreu a pena extrema durante o reinado de T
 Plínio, o Jovem (c. 112), descreve cristãos da Bitínia que se reuniam antes do amanhecer num dia fixo e cantavam "um hino a Cristo como a um deus" (<em lang="la">carmenque Christo quasi deo dicere</em>, <em>Ep.</em> 10.96.7). Suetónio (c. 120) relata que Cláudio expulsou os judeus de Roma por distúrbios "por instigação de Cresto" (<em lang="la">impulsore Chresto</em>, <em>Cláudio</em> 25.4). É provavelmente uma referência confusa a disputas sobre Cristo (compare-se Atos 18:2).<sup class="fn"><a id="fnr-ii-1-4" href="#fn-ii-1-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ ef136f10
 Avaliação
-@ 1168173f
-Praticamente todos os historiadores da Antiguidade, quaisquer que sejam as suas convicções religiosas, concordam que Jesus existiu.
 @ 5dec67d9
 Praticamente todos os historiadores da Antiguidade, quaisquer que sejam as suas convicções religiosas, concordam que Jesus existiu. Concordam que foi um mestre judeu da Galileia, batizado por João, com seguidores, e crucificado sob Pilatos. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> A teoria do "Cristo mítico", que nega a sua existência, tem muito pouco apoio entre os especialistas.<sup class="fn"><a id="fnr-ii-1-5" href="#fn-ii-1-5" aria-label="Nota 5">5</a></sup>
 @ 8ec7f109
@@ -43,5 +41,7 @@ Ideias principais
 <b>Fontes não cristãs.</b> O "Testimonium Flavianum" conserva-se em todos os manuscritos gregos numa forma que dificilmente um escritor judeu teria escrito ("ele era o Cristo"; "apareceu-lhes vivo de novo ao terceiro dia").
 @ c2f25a8b q
 Plínio, o Jovem (c. 112), descreve cristãos da Bitínia que se reuniam antes do amanhecer num dia fixo e cantavam "um hino a Cristo como a um deus" ( carmenque Christo quasi deo dicere, Ep. 10.96.7).
+@ 1168173f
+Praticamente todos os historiadores da Antiguidade, quaisquer que sejam as suas convicções religiosas, concordam que Jesus existiu.
 @ 2e341f41
 A temporada 2 num relance

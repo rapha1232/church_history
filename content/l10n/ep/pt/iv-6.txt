@@ -1,8 +1,4 @@
 # iv-6 · português · traduzido do inglês com ajuda de IA
-@ 1a9d630c
-O concílio reuniu-se em Niceia da Bitínia (a atual İznik), perto da residência imperial de Nicomédia.
-@ 91fec9ba
-O credo
 @ 49621ed6
 O concílio reuniu-se em Niceia da Bitínia (a atual İznik), perto da residência imperial de Nicomédia. Abriu no início do verão de 325, segundo a tradição a 20 de maio, com Constantino a presidir pelo menos às sessões iniciais. Não se conservam atas. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> O que sabemos vem do credo, de vinte cânones, de uma carta sinodal à Igreja do Egito, de cartas de Constantino e dos relatos de participantes (Eusébio de Cesareia, Eustácio de Antioquia, Atanásio) e de historiadores posteriores.
 @ 099c86c5
@@ -11,6 +7,8 @@ Quantos bispos?
 Eusébio, que esteve presente, escreveu que "o número de bispos excedia duzentos e cinquenta".<sup class="fn"><a id="fnr-iv-6-1" href="#fn-iv-6-1" aria-label="Nota 1">1</a></sup> Atanásio falou mais tarde de cerca de 300. O número de <strong>318</strong>, que se tornou canónico, aparece a partir da década de 360 (em Hilário de Poitiers e outros) e foi associado aos 318 servos de Abraão de Génesis 14:14. Sócrates repete-o no século V.<sup class="fn"><a id="fnr-iv-6-2" href="#fn-iv-6-2" aria-label="Nota 2">2</a></sup> As estimativas modernas situam-se geralmente entre 250 e 300. Só um punhado vinha do Ocidente latino: Ósio, dois presbíteros romanos em representação do bispo Silvestre e alguns outros. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ de03ed7f
 <b>Credo niceno</b> — Symbolum Nicaeno-Constantinopolitanum. Ícone que representa o primeiro concílio de Niceia, com dez homens e o texto do credo niceno em grego.
+@ 91fec9ba
+O credo
 @ bd7cea4d q
 Cremos num só Deus, Pai todo-poderoso, criador de todas as coisas visíveis e invisíveis; e num só Senhor Jesus Cristo, o Filho de Deus, unigénito do seu Pai, da substância do Pai, Deus de Deus, Luz da Luz, Deus verdadeiro de Deus verdadeiro, gerado, não feito, de uma só substância (<span lang="grc">ὁμοούσιον</span>, <em>consubstantialem</em>) com o Pai. Por quem todas as coisas foram feitas, tanto as que estão no céu como na terra. Que por nós, homens, e para a nossa salvação desceu [do céu], encarnou e se fez homem. Padeceu e ao terceiro dia ressuscitou, e subiu ao céu. E há de vir de novo para julgar os vivos e os mortos. E [cremos] no Espírito Santo. E a todos os que dizem que houve um tempo em que o Filho de Deus não era, ou que antes de ser gerado não era, ou que foi feito do que não era, ou que é de outra substância ou essência [que o Pai], ou que é uma criatura, ou sujeito a mudança ou alteração, a todos os que assim falam, a Igreja católica e apostólica os anatematiza.
 @ d0dd7a0c
@@ -21,8 +19,6 @@ Três aspetos merecem atenção:
 <strong>"Da substância (ousia) do Pai" e "de uma só substância" (homoousios)</strong> foram os acrescentos decisivos. <button type="button" class="gl" data-term="homoousios">Homoousios</button> não era uma palavra bíblica, tinha sido associada a teologias gnósticas e modalistas e fora rejeitada em Antioquia em 268, no caso de Paulo de Samósata. A sua adoção foi controversa desde o início. A carta de Eusébio de Cesareia à sua Igreja mostra que só a aceitou depois de ser explicada num sentido que podia admitir.<sup class="fn"><a id="fnr-iv-6-3" href="#fn-iv-6-3" aria-label="Nota 3">3</a></sup>
 @ 9447378d q
 <strong>Os anátemas equiparam <button type="button" class="gl" data-term="ousia">ousia</button> e <button type="button" class="gl" data-term="hypostasis">hipóstase</button></strong> ("de outra substância ou essência"; em grego <em>ex heteras hypostaseōs ē ousias</em>). Isto foi fonte de confusão posterior. Quando os capadócios mais tarde distinguiram os dois termos (<a href="#iv-8">cap. 8</a>), tiveram de explicar esta redação. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
-@ 26b93c54
-Só dois bispos, Teonas de Marmárica e Segundo de Ptolemaida, recusaram assinar e foram exilados com Ário.
 @ 4deb2e68
 Só dois bispos, Teonas de Marmárica e Segundo de Ptolemaida, recusaram assinar e foram exilados com Ário. Eusébio de Nicomédia e Teógnis de Niceia assinaram o credo mas não a condenação de Ário, e foram exilados pouco depois. Os relatos divergem quanto a isto. Sócrates nomeia cinco opositores iniciais.<sup class="fn"><a id="fnr-iv-6-4" href="#fn-iv-6-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 5ed76473
@@ -49,5 +45,9 @@ O credo niceno continua a ser recitado por católicos, ortodoxos e pela maioria 
 Ideias principais
 @ c8b45cff q
 <b>Quantos bispos.</b> Eusébio, que esteve presente, escreveu que "o número de bispos excedia duzentos e cinquenta".
+@ 1a9d630c
+O concílio reuniu-se em Niceia da Bitínia (a atual İznik), perto da residência imperial de Nicomédia.
+@ 26b93c54
+Só dois bispos, Teonas de Marmárica e Segundo de Ptolemaida, recusaram assinar e foram exilados com Ário.
 @ 770c9dc9
 A temporada 4 num relance

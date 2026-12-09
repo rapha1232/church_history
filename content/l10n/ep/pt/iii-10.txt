@@ -1,20 +1,14 @@
 # iii-10 · português · traduzido do inglês com ajuda de IA
-@ da6ce4d8
-Edessa (Urhay) tornou-se o centro do cristianismo de língua siríaca.
 @ f34ef62c
 Síria e Edessa
 @ 61dc66bc
 Edessa (Urhay) tornou-se o centro do cristianismo de língua siríaca. A correspondência do rei Abgar com Jesus (Eusébio, <em>HE</em> 1.13; a <em>Doutrina de Addai</em>) é lendária. <button type="button" class="ev leg" data-ev="leg" aria-label="Evidência: Lenda tardia">Lenda tardia</button> Uma igreja cristã em Edessa está registada numa cheia de 201, e o filósofo Bardesanes (m. 222) escreveu na corte real. O <em>Diatessarão</em> de Taciano foi o evangelho das Igrejas siríacas até ao século V. A poesia siríaca antiga (<em>Odes de Salomão</em>) mostra um cristianismo semítico e singular. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 700885aa
 Mesopotâmia e Pérsia
-@ 9e4ce500
-Comunidades cristãs na Adiabena e na Mesopotâmia no final do século II ou no século III; cativos romanos deportados por Sapor I.
 @ 920b50cb
 Comunidades cristãs na Adiabena e na Mesopotâmia no final do século II ou no século III; cativos romanos deportados por Sapor I. Mani (216–274/277), fundador do maniqueísmo, cresceu numa seita batista judaico-cristã (os elcasaítas). Ver <a href="#v-1">V.1</a>.
 @ 1c39abf6
 Egito
-@ 5579e9e2
-Os testemunhos antigos são escassos até ao bispo Demétrio (189–231/2), embora papiros cristãos de Oxirrinco e de outros lugares atestem a presença de cristãos desde o século II.
 @ 6de79f45
 Os testemunhos antigos são escassos até ao bispo Demétrio (189–231/2), embora papiros cristãos de Oxirrinco e de outros lugares atestem a presença de cristãos desde o século II. Por volta do século III já tinham surgido traduções coptas da Escritura.<sup class="fn"><a id="fnr-iii-10-1" href="#fn-iii-10-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 85c21b50
@@ -51,5 +45,11 @@ Por que importa hoje
 O cristianismo da Síria, da Pérsia, da Arménia e de África lembra à Igreja mundial que ela nunca foi apenas europeia.
 @ efa0357b
 Ideias principais
+@ da6ce4d8
+Edessa (Urhay) tornou-se o centro do cristianismo de língua siríaca.
+@ 9e4ce500
+Comunidades cristãs na Adiabena e na Mesopotâmia no final do século II ou no século III; cativos romanos deportados por Sapor I.
+@ 5579e9e2
+Os testemunhos antigos são escassos até ao bispo Demétrio (189–231/2), embora papiros cristãos de Oxirrinco e de outros lugares atestem a presença de cristãos desde o século II.
 @ baec3bcf
 A temporada 3 num relance

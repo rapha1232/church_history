@@ -1,6 +1,4 @@
 # i-2 · português · traduzido do inglês com ajuda de IA
-@ a37ad99b
-O exílio babilônico (587/6–539 a.C.) foi a crise que deu forma ao judaísmo antigo.
 @ 8d84b9ed
 O exílio babilônico (587/6–539 a.C.) foi a crise que deu forma ao judaísmo antigo. Sem terra, sem rei e sem Templo, os exilados preservaram sua identidade por meio da lei, do sábado, da circuncisão e da reunião e edição de suas tradições. Muitos estudiosos datam boa parte da edição da Torá, dos livros históricos e dos profetas do exílio e do período persa que se seguiu. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 17c4f579 b=bpm:ISA.45.1
@@ -13,8 +11,6 @@ O exílio babilônico (587/6–539 a.C.) foi a crise que deu forma ao judaísmo 
 <strong>A diáspora.</strong> Muitos judeus ficaram na Babilônia, origem de um grande centro de estudo judaico. Outros se estabeleceram no Egito. Os papiros aramaicos de Elefantina, uma guarnição às margens do Nilo (século V a.C.), mostram uma comunidade judaica com seu próprio templo, em correspondência com Jerusalém.<sup class="fn"><a id="fnr-i-2-2" href="#fn-i-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ 0b0eadde
 <strong>Os samaritanos</strong> adoravam o mesmo Deus, seguiam a Torá e tinham seu próprio santuário no monte Gerizim. A tensão entre eles e os judeus forma o pano de fundo de histórias dos Evangelhos como a parábola do bom samaritano.<sup class="fn"><a id="fnr-i-2-3" href="#fn-i-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
-@ 98459f88
-No fim do período persa, a Torá (o Pentateuco) tinha muito provavelmente autoridade em Jerusalém.
 @ aa97017a
 No fim do período persa, a Torá (o Pentateuco) tinha muito provavelmente autoridade em Jerusalém. A coleção dos "Profetas" ia tomando forma. Outros escritos, os posteriores "Escritos", circulavam sem uma lista fixa. Como o cânon hebraico foi fechado é discutido no <a href="#ii-9">vol. II, cap. 9</a>. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ dbba3500
@@ -39,5 +35,9 @@ Por que importa hoje
 A ideia de um povo definido pela Escritura, pela sinagoga e pela lei, e não pelo rei e pelo Templo, que tomou forma no exílio, é o modelo do judaísmo e da Igreja.
 @ efa0357b
 Ideias principais
+@ a37ad99b
+O exílio babilônico (587/6–539 a.C.) foi a crise que deu forma ao judaísmo antigo.
+@ 98459f88
+No fim do período persa, a Torá (o Pentateuco) tinha muito provavelmente autoridade em Jerusalém.
 @ f4231294
 A temporada 1 num relance

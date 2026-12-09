@@ -1,14 +1,8 @@
 # ii-2 · français · traduit de l’anglais avec l’aide de l’IA
-@ be043c8f
-La reconstruction historique de Jésus recourt à des critères pour évaluer la matière des Évangiles.
 @ da4a9300
 La reconstruction historique de Jésus recourt à des critères pour évaluer la matière des Évangiles. Les plus connus sont l’attestation multiple, l’embarras (ce que l’Église ancienne n’aurait pas inventé), la dissemblance, la cohérence et la plausibilité dans un cadre juif du Iᵉʳ siècle. Au cours des dernières décennies, plusieurs spécialistes ont jugé ces critères trop mécaniques et proposé des approches fondées sur la mémoire sociale. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Trois « quêtes » successives du Jésus historique ont produit des portraits très différents : un prophète <button type="button" class="gl" data-term="apocalyptic">apocalyptique</button> (Albert Schweitzer ; E. P. Sanders ; Dale Allison), un maître de sagesse et critique social (le Jesus Seminar ; J. D. Crossan), un prophète de la restauration d’Israël (N. T. Wright). Il existe néanmoins une large zone d’accord.<sup class="fn"><a id="fnr-ii-2-1" href="#fn-ii-2-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
-@ a17a85b9
-Les quatre Évangiles placent la crucifixion un vendredi, à la Pâque.
 @ dba63a7f
 Les quatre Évangiles placent la crucifixion un vendredi, à la Pâque. Les synoptiques font de la Cène un repas pascal (15 nisan). Jean place la mort le jour de la préparation (14 nisan), quand on immolait les agneaux pascals. Les calculs astronomiques du calendrier juif donnent comme dates les plus probables le 7 avril 30 ou le 3 avril 33, compte tenu du mandat de Pilate (26–36) et de celui de Caïphe (18–36). Les spécialistes sont partagés. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
-@ e2e8cc6a
-La doctrine chrétienne affirme plus que l’histoire ne peut montrer : que Jésus était le Fils éternel de Dieu fait chair, sans péché, et que sa mort fut un sacrifice pour le monde.
 @ c899030b
 La doctrine chrétienne affirme plus que l’histoire ne peut montrer : que Jésus était le Fils éternel de Dieu fait chair, sans péché, et que sa mort fut un sacrifice pour le monde. Ces affirmations doctrinales (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>) et leur développement sont le sujet des volumes III à VI.
 @ dbba3500
@@ -33,5 +27,11 @@ Pourquoi c’est important aujourd’hui
 Les portraits de Jésus dressés par les historiens façonnent le débat public et le dialogue interreligieux, et invitent les croyants à relier le Jésus de l’histoire au Christ de la foi.
 @ efa0357b
 À retenir
+@ be043c8f
+La reconstruction historique de Jésus recourt à des critères pour évaluer la matière des Évangiles.
+@ a17a85b9
+Les quatre Évangiles placent la crucifixion un vendredi, à la Pâque.
+@ e2e8cc6a
+La doctrine chrétienne affirme plus que l’histoire ne peut montrer : que Jésus était le Fils éternel de Dieu fait chair, sans péché, et que sa mort fut un sacrifice pour le monde.
 @ 2e341f41
 La saison 2 en un coup d’œil

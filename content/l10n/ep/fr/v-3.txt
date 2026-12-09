@@ -43,7 +43,7 @@ Reconnaître que des mots différents peuvent exprimer la même foi est la méth
 À retenir
 @ b2c9b009
 <b>Pourquoi la division s’est-elle produite ?</b> Les historiens pèsent plusieurs facteurs. Leur importance relative reste débattue.
-@ 276295f8
+@ 823d24cc
 Pendant des siècles, les auteurs occidentaux et byzantins ont appelé les Églises antichalcédoniennes &quot;monophysites&quot;, c’est-à-dire &quot;ceux qui tiennent une seule nature&quot;, et les ont traitées comme des disciples d’Eutychès.
 @ 86b29a9b
 Le préfixe compte. Mia (μία) signifie &quot;une&quot; au sens d’une seule réalité unie.

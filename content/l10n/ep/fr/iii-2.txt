@@ -1,6 +1,4 @@
 # iii-2 · français · traduit de l’anglais avec l’aide de l’IA
-@ a9368d09
-L’imaginaire populaire se représente les premiers chrétiens cachés, sous une persécution constante.
 @ 84ccec5f
 L’imaginaire populaire se représente les premiers chrétiens cachés, sous une persécution constante. Les sources montrent autre chose : de longues périodes de tolérance locale, rompues par des flambées locales de violence et, après 250, par quelques campagnes à l’échelle de l’empire. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 08dfb276
@@ -46,5 +44,7 @@ Des chrétiens sont encore persécutés dans de nombreux pays, et l’exemple de
 <b>La situation juridique.</b> Vers 112, Pline le Jeune, gouverneur de Bithynie-Pont, demanda à l’empereur Trajan comment traiter les personnes accusées d’être chrétiennes.
 @ 71c0fb17
 <b>Principaux épisodes.</b> Il n’existe aucun total fiable. Les martyrologes ultérieurs ont multiplié les chiffres et inventé des récits.
+@ a9368d09
+L’imaginaire populaire se représente les premiers chrétiens cachés, sous une persécution constante.
 @ baec3bcf
 La saison 3 en un coup d’œil

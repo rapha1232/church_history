@@ -1,6 +1,4 @@
 # ii-3 · español · traducido del inglés con ayuda de IA
-@ e656ba95
-La crucifixión era un castigo romano para esclavos, rebeldes y provincianos, pensado como humillación pública.
 @ 23061e56 b=rv1909:MAT.27.37
 La crucifixión era un castigo romano para esclavos, rebeldes y provincianos, pensado como humillación pública. Los restos de un crucificado llamado Yehohanán, hallados en Jerusalén en 1968, con un clavo aún atravesando el hueso del talón, muestran que un judío crucificado podía recibir sepultura. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> La ejecución de Jesús bajo la acusación de ser "EL REY DE LOS JUDIOS" indica que Pilato lo trató como una amenaza política. Los Evangelios<sup class="fn"><a id="fnr-ii-3-1" href="#fn-ii-3-1" aria-label="Nota 1">1</a></sup> atribuyen distintos grados de responsabilidad a los dirigentes del Templo. Su insistencia en la culpa judía, sobre todo Mateo 27:25, se usó más tarde para justificar la hostilidad cristiana hacia los judíos. La enseñanza católica moderna rechaza expresamente una culpa colectiva judía (<em>Nostra aetate</em> 4, 1965), y lo mismo hacen la mayoría de las demás Iglesias. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
 @ 118a658b
@@ -15,13 +13,11 @@ Más allá de esto, las posturas divergen. <button type="button" class="ev dis" 
 Si la tumba se encontró vacía. Los Evangelios lo dicen; Pablo no lo dice expresamente. Muchos historiadores, aunque no todos, piensan que la tradición del sepulcro vacío es temprana.
 @ 5c76e8ec
 Cómo explicar las experiencias. Las explicaciones van desde la fe cristiana en una resurrección real hasta explicaciones psicológicas, visionarias o sociales.
-@ d9ded25b
-La resurrección como acto de Dios es una afirmación de fe.
 @ 7cf71540
 La resurrección como acto de Dios es una afirmación de fe. El método histórico puede documentar la creencia y su fecha temprana, pero no puede confirmar ni excluir su verdad. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidencia: Afirmación doctrinal">Afirmación doctrinal</button>
 @ dbba3500
 En profundidad
-@ 2ddcd925
+@ db882c50
 <b>Resurrección de Jesús</b> — La Resurrección de Jesucristo
 @ 643e879c
 La crucifixión en la historia y la primera fe pascual
@@ -45,5 +41,9 @@ La Pascua es el centro del año cristiano; la resurrección sigue siendo la afir
 Lo esencial
 @ e015f188
 <b>El testimonio más antiguo de la resurrección.</b> Pablo lo llama una tradición que él había "recibido". La mayoría de los estudiosos fecha la fórmula a pocos años de la crucifixión, probablemente en los años 30.
+@ e656ba95
+La crucifixión era un castigo romano para esclavos, rebeldes y provincianos, pensado como humillación pública.
+@ d9ded25b
+La resurrección como acto de Dios es una afirmación de fe.
 @ 2e341f41
 La temporada 2 de un vistazo

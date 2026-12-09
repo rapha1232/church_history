@@ -1,12 +1,12 @@
 # iii-4 · português · traduzido do inglês com ajuda de IA
-@ c1448c98
-Marcião
-@ 37e78d47
-“Gnosticismo”
 @ 747cb58c
 O cristianismo do século II era diverso. Vários movimentos propuseram interpretações que a maioria das Igrejas acabou por rejeitar. Essa rejeição ajudou a definir o que veio a ser a "ortodoxia". <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> A influente tese de Walter Bauer (1934) defendia que, em certas regiões, a "heresia" precedeu muitas vezes a "ortodoxia". Foi muito criticada nos pormenores, mas mudou a forma como os historiadores abordam a questão.<sup class="fn"><a id="fnr-iii-4-1" href="#fn-iii-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ c1448c98
+Marcião
 @ 061f6923
 Marcião, um armador de Sinope, rompeu com a Igreja de Roma por volta de 144. Ensinava que o Deus do Antigo Testamento, um criador justo mas severo, era um ser diferente do Pai bom revelado por Jesus. Rejeitou as Escrituras judaicas e aceitou um só Evangelho, um Lucas editado, e dez cartas de Paulo. A sua Igreja espalhou-se amplamente e durou séculos no Oriente. O que sabemos vem sobretudo dos adversários, acima de tudo dos cinco livros de Tertuliano <em>Contra Marcião</em>. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 37e78d47
+“Gnosticismo”
 @ 0e33dd1b
 Escritores eclesiásticos como Ireneu e Hipólito descreveram muitos mestres: Basílides, Valentim (em Roma c. 140–160) e os seus seguidores Ptolomeu e Heracleão, os "setianos" e outros. Estes mestres ofereciam um conhecimento secreto (<em>gnōsis</em>) da origem divina da alma e da sua fuga de um mundo material feito por um deus inferior, ignorante ou hostil (o demiurgo). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> A descoberta, em 1945, dos códices de Nag Hammadi, treze livros coptas do século IV, permitiu ler pela primeira vez estas tradições nas suas próprias palavras.
 @ c561fc03

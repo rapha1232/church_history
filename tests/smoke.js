@@ -836,6 +836,11 @@ async function finish(browser) {
     await p.click('#i-1 .l10n-en');
     const en = await p.evaluate(() => { const b = document.querySelector('#i-1 [aria-pressed="true"]'); return b ? b.parentElement.getAttribute('lang') + ' ' + /House of David/.test(b.parentElement.textContent) : ''; });
     if (en !== 'en true') fail('episode-l10n', 'the English original is not shown: ' + en);
+    // each translated block lands on its own English block: i-2's opening paragraph begins with the same sentence as
+    // the summary card above it, and once got the summary's one-line translation instead of its own
+    await p.goto(URL + '#i-2'); await p.waitForTimeout(1200);
+    const p1 = await p.evaluate(() => { const e = document.querySelector('#i-2 p[lang="ar"]:not(.l10n-sum *)'); return e ? e.textContent : ''; });
+    if (!/من دون أرض ولا ملك/.test(p1)) fail('episode-l10n', 'i-2 opening paragraph got the wrong block: ' + p1.slice(0, 80));
     // a Bible quotation names its public-domain edition, and keeps the name after showing the English and coming back
     await p.goto(URL + '#ii-8'); await p.waitForTimeout(1200);
     const bib = () => p.evaluate(() => { const b = document.querySelector('#ii-8 .l10n-en').parentElement; return (b.querySelector('.l10n-bib') || {}).textContent || ''; });

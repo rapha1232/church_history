@@ -1,8 +1,4 @@
 # iv-6 · español · traducido del inglés con ayuda de IA
-@ 1a9d630c
-El concilio se reunió en Nicea de Bitinia (la actual İznik), cerca de la residencia imperial de Nicomedia.
-@ 91fec9ba
-El credo
 @ 49621ed6
 El concilio se reunió en Nicea de Bitinia (la actual İznik), cerca de la residencia imperial de Nicomedia. Se abrió a comienzos del verano de 325, según la tradición el 20 de mayo, y Constantino presidió al menos las sesiones iniciales. No se conservan actas. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Lo que sabemos procede del credo, de veinte cánones, de una carta sinodal a la Iglesia de Egipto, de cartas de Constantino y de los relatos de participantes (Eusebio de Cesarea, Eustacio de Antioquía, Atanasio) y de historiadores posteriores.
 @ 099c86c5
@@ -11,6 +7,8 @@ El concilio se reunió en Nicea de Bitinia (la actual İznik), cerca de la resid
 Eusebio, que estuvo presente, escribió que "el número de obispos superaba los doscientos cincuenta".<sup class="fn"><a id="fnr-iv-6-1" href="#fn-iv-6-1" aria-label="Nota 1">1</a></sup> Atanasio habló más tarde de unos 300. La cifra de <strong>318</strong>, que llegó a ser canónica, aparece a partir de la década de 360 (en Hilario de Poitiers y otros) y se relacionó con los 318 siervos de Abrahán de Génesis 14:14. Sócrates la repite en el siglo V.<sup class="fn"><a id="fnr-iv-6-2" href="#fn-iv-6-2" aria-label="Nota 2">2</a></sup> Las estimaciones modernas suelen situarse entre 250 y 300. Solo un puñado procedía del Occidente latino: Osio, dos presbíteros romanos en representación del obispo Silvestre y algunos más. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ de03ed7f
 <b>Credo niceno</b> — Symbolum Nicaeno-Constantinopolitanum. Icono que representa el primer concilio de Nicea, con diez hombres y el texto del credo niceno en griego.
+@ 91fec9ba
+El credo
 @ bd7cea4d q
 Creemos en un solo Dios, Padre todopoderoso, hacedor de todas las cosas visibles e invisibles; y en un solo Señor Jesucristo, el Hijo de Dios, unigénito de su Padre, de la sustancia del Padre, Dios de Dios, Luz de Luz, Dios verdadero de Dios verdadero, engendrado, no hecho, de una sola sustancia (<span lang="grc">ὁμοούσιον</span>, <em>consubstantialem</em>) con el Padre. Por quien todas las cosas fueron hechas, tanto las del cielo como las de la tierra. Que por nosotros los hombres y por nuestra salvación descendió [del cielo], se encarnó y se hizo hombre. Padeció, y al tercer día resucitó, y subió al cielo. Y vendrá de nuevo a juzgar a vivos y muertos. Y [creemos] en el Espíritu Santo. Y a quienes digan que hubo un tiempo en que el Hijo de Dios no era, o que antes de ser engendrado no era, o que fue hecho de lo que no era, o que es de otra sustancia o esencia [que el Padre], o que es una criatura, o sujeto a cambio o alteración, a todos los que así hablan, la Iglesia católica y apostólica los anatematiza.
 @ d0dd7a0c
@@ -21,8 +19,6 @@ Merecen atención tres rasgos:
 <strong>"De la sustancia (ousia) del Padre" y "de una sola sustancia" (homoousios)</strong> fueron los añadidos decisivos. <button type="button" class="gl" data-term="homoousios">Homoousios</button> no era una palabra bíblica, se había asociado a teologías gnósticas y modalistas, y había sido rechazada en Antioquía en 268 en el caso de Pablo de Samosata. Su adopción fue polémica desde el principio. La carta de Eusebio de Cesarea a su Iglesia muestra que la aceptó solo después de que se explicara en un sentido que podía admitir.<sup class="fn"><a id="fnr-iv-6-3" href="#fn-iv-6-3" aria-label="Nota 3">3</a></sup>
 @ 9447378d q
 <strong>Los anatemas equiparan <button type="button" class="gl" data-term="ousia">ousia</button> e <button type="button" class="gl" data-term="hypostasis">hipóstasis</button></strong> ("de otra sustancia o esencia"; en griego <em>ex heteras hypostaseōs ē ousias</em>). Esto fue fuente de confusión posterior. Cuando los capadocios distinguieron más tarde ambos términos (<a href="#iv-8">cap. 8</a>), tuvieron que dar explicaciones sobre esta redacción. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
-@ 26b93c54
-Solo dos obispos, Teonás de Marmárica y Segundo de Ptolemaida, se negaron a firmar y fueron desterrados con Arrio.
 @ 4deb2e68
 Solo dos obispos, Teonás de Marmárica y Segundo de Ptolemaida, se negaron a firmar y fueron desterrados con Arrio. Eusebio de Nicomedia y Teognis de Nicea firmaron el credo pero no la condena de Arrio, y fueron desterrados poco después. Los relatos difieren al respecto. Sócrates menciona cinco opositores iniciales.<sup class="fn"><a id="fnr-iv-6-4" href="#fn-iv-6-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 5ed76473
@@ -49,5 +45,9 @@ El credo niceno lo siguen recitando católicos, ortodoxos y la mayoría de los p
 Lo esencial
 @ c8b45cff q
 <b>Cuántos obispos.</b> Eusebio, que estuvo presente, escribió que "el número de obispos superaba los doscientos cincuenta".
+@ 1a9d630c
+El concilio se reunió en Nicea de Bitinia (la actual İznik), cerca de la residencia imperial de Nicomedia.
+@ 26b93c54
+Solo dos obispos, Teonás de Marmárica y Segundo de Ptolemaida, se negaron a firmar y fueron desterrados con Arrio.
 @ 770c9dc9
 La temporada 4 de un vistazo

@@ -1,6 +1,4 @@
 # ii-3 · français · traduit de l’anglais avec l’aide de l’IA
-@ e656ba95
-La crucifixion était un châtiment romain réservé aux esclaves, aux rebelles et aux provinciaux, conçu comme une humiliation publique.
 @ 23061e56 b=lsg1910:MAT.27.37
 La crucifixion était un châtiment romain réservé aux esclaves, aux rebelles et aux provinciaux, conçu comme une humiliation publique. Les restes d’un crucifié nommé Yehohanan, découverts à Jérusalem en 1968, un clou traversant encore l’os du talon, montrent qu’un Juif crucifié pouvait recevoir une sépulture. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> L’exécution de Jésus sous l’accusation d’être « le roi des Juifs » indique que Pilate le traita comme une menace politique. Les Évangiles<sup class="fn"><a id="fnr-ii-3-1" href="#fn-ii-3-1" aria-label="Note 1">1</a></sup> attribuent des degrés divers de responsabilité aux dirigeants du Temple. Leur insistance sur la culpabilité juive, surtout Matthieu 27,25, servit plus tard à justifier l’hostilité chrétienne envers les Juifs. L’enseignement catholique moderne rejette explicitement toute culpabilité collective des Juifs (<em>Nostra aetate</em> 4, 1965), comme la plupart des autres Églises. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ 118a658b
@@ -15,13 +13,11 @@ Au-delà, les positions divergent. <button type="button" class="ev dis" data-ev=
 Le tombeau a-t-il été trouvé vide ? Les Évangiles le disent, Paul pas explicitement. Beaucoup d’historiens, mais pas tous, pensent que la tradition du tombeau vide est ancienne.
 @ 5c76e8ec
 Comment expliquer ces expériences ? Les explications vont de la foi chrétienne en une résurrection réelle à des explications psychologiques, visionnaires ou sociales.
-@ d9ded25b
-La résurrection comme acte de Dieu est une affirmation de foi.
 @ 7cf71540
 La résurrection comme acte de Dieu est une affirmation de foi. La méthode historique peut documenter la croyance et sa date ancienne, mais ne peut ni confirmer ni exclure sa vérité. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
 @ dbba3500
 En profondeur
-@ 2ddcd925
+@ db882c50
 <b>Résurrection de Jésus</b> — La Résurrection de Jésus-Christ
 @ 643e879c
 La crucifixion dans l’histoire et la première foi pascale
@@ -45,5 +41,9 @@ Pâques est le centre de l’année chrétienne ; la résurrection reste l’aff
 À retenir
 @ e015f188
 <b>Le plus ancien témoignage de la résurrection.</b> Paul la présente comme une tradition qu’il avait « reçue ». La plupart des spécialistes datent la formule de quelques années après la crucifixion, probablement des années 30.
+@ e656ba95
+La crucifixion était un châtiment romain réservé aux esclaves, aux rebelles et aux provinciaux, conçu comme une humiliation publique.
+@ d9ded25b
+La résurrection comme acte de Dieu est une affirmation de foi.
 @ 2e341f41
 La saison 2 en un coup d’œil

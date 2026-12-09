@@ -1,6 +1,4 @@
 # iii-2 · português · traduzido do inglês com ajuda de IA
-@ a9368d09
-O imaginário popular representa os primeiros cristãos escondidos, sob perseguição constante.
 @ 84ccec5f
 O imaginário popular representa os primeiros cristãos escondidos, sob perseguição constante. Os testemunhos mostram outra coisa: longos períodos de tolerância local, interrompidos por surtos locais de violência e, depois de 250, por algumas campanhas em todo o império. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 08dfb276
@@ -46,5 +44,7 @@ Ideias principais
 <b>A situação jurídica.</b> Por volta de 112, Plínio, o Jovem, governador da Bitínia-Ponto, perguntou ao imperador Trajano como tratar pessoas acusadas de serem cristãs.
 @ 71c0fb17
 <b>Episódios principais.</b> Não existe um total fiável. Os martirológios posteriores multiplicaram os números e inventaram histórias.
+@ a9368d09
+O imaginário popular representa os primeiros cristãos escondidos, sob perseguição constante.
 @ baec3bcf
 A temporada 3 num relance

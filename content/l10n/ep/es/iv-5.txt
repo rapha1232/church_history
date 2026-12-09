@@ -1,6 +1,4 @@
 # iv-5 · español · traducido del inglés con ayuda de IA
-@ 596c4a00
-Arrio era un presbítero respetado, encargado de la iglesia de Baucalis en Alejandría.
 @ db644529
 Arrio era un presbítero respetado, encargado de la iglesia de Baucalis en Alejandría. Hacia 318–321 (la fecha exacta se discute) entró en conflicto con su obispo, Alejandro, sobre cómo describir la relación del Hijo (la Palabra divina, <em>Logos</em>) con Dios Padre.<sup class="fn"><a id="fnr-iv-5-1" href="#fn-iv-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
 @ 7dcb52ed
@@ -29,6 +27,8 @@ Por qué importa hoy
 Grupos como los testigos de Jehová sostienen ideas cercanas a las de Arrio, y la pregunta de quién es Jesús sigue siendo la línea divisoria de la fe cristiana.
 @ efa0357b
 Lo esencial
+@ 596c4a00
+Arrio era un presbítero respetado, encargado de la iglesia de Baucalis en Alejandría.
 @ aa946caa
 Las palabras del propio Arrio solo se conservan en unas pocas cartas y en fragmentos de su poema Thalía citados por autores hostiles.
 @ 85f3a198

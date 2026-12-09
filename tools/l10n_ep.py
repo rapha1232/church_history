@@ -72,7 +72,7 @@ class Blocks(html.parser.HTMLParser):
         if tag in VOID: return
         while self.stack:
             t, start, _, block = self.stack.pop()
-            if block: self.out.append(self.src[start:self.at()])
+            if block: self.out.append((start, self.src[start:self.at()]))
             if t == tag: break
 
 
@@ -83,10 +83,7 @@ def english(eid):
 
 def order(p):
     # blocks are recorded when they close; put them back in document order by where each starts
-    pos, seen = [], {}
-    for b in p.out:
-        k = p.src.find(b, seen.get(b, 0)); seen[b] = k + 1; pos.append((k, b))
-    return [b for _, b in sorted(pos)]
+    return [b for _, b in sorted(p.out)]
 
 
 def h(b): return hashlib.sha1(b.strip().encode('utf-8')).hexdigest()[:8]
@@ -143,6 +140,9 @@ def bible_ok(html_, ed, refs):
     return ''
 
 
+def plain(b): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', b)).strip()
+
+
 def build(lang, eid):
     path = os.path.join(SRC, lang, eid + '.txt')
     en, tr, bad = english(eid), parse(path), []
@@ -152,6 +152,9 @@ def build(lang, eid):
         if t['h'] != h(e): bad.append('%s is stale or out of order: the English block is now %s' % (where, h(e)))
         if not t['html']: bad.append('%s is empty' % where)
         if skeleton(t['html']) != skeleton(e): bad.append('%s does not keep the English markup' % where)
+        a, b = len(plain(e)), len(plain(t['html']))
+        if a >= 120 and not 0.35 <= b / a <= 2.2:
+            bad.append('%s is %d characters for %d of English: is it the translation of this block?' % (where, b, a))
         if t['b']:
             ed, _, refs = t['b'].partition(':')
             if ed != LANG_BIBLE[lang]: bad.append('%s: the Bible quoted in %s is %s, not %s' % (where, lang, LANG_BIBLE[lang], ed))

@@ -43,7 +43,7 @@ Reconhecer que palavras diferentes podem exprimir a mesma fé é o método por t
 Ideias principais
 @ b2c9b009
 <b>Porque se deu a divisão?</b> Os historiadores pesam vários fatores. A sua importância relativa continua em debate.
-@ 276295f8
+@ 823d24cc
 Durante séculos os autores ocidentais e bizantinos chamaram às Igrejas anticalcedonianas &quot;monofisitas&quot;, isto é, &quot;os que sustentam uma só natureza&quot;, e trataram-nas como seguidoras de Eutiques.
 @ 86b29a9b
 O prefixo conta. Mia (μία) significa &quot;uma&quot; no sentido de uma única realidade unida.

@@ -1,6 +1,4 @@
 # iv-2 · português · traduzido do inglês com ajuda de IA
-@ fd59cebd
-Constantino foi aclamado imperador pelo exército do seu pai em York, em 306.
 @ f3d0fe92
 Constantino foi aclamado imperador pelo exército do seu pai em York, em 306. Em 312 invadiu a Itália contra Maxêncio, que dominava Roma, e derrotou-o na ponte Mílvia a 28 de outubro.<sup class="fn"><a id="fnr-iv-2-1" href="#fn-iv-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Dois autores cristãos, ambos próximos dos acontecimentos, descrevem um sinal divino antes da batalha. Os seus relatos diferem em aspetos que importam.
 @ 33ed3f1e q
@@ -49,6 +47,8 @@ Se Constantino foi bom ou mau para a Igreja continua a ser debatido onde quer qu
 Ideias principais
 @ 0717ed1b
 <b>O patrocínio imperial.</b> O apoio prático de Constantino à Igreja está bem documentado:
+@ fd59cebd
+Constantino foi aclamado imperador pelo exército do seu pai em York, em 306.
 @ 4ff08469
 Lactâncio, que escreveu no máximo uns três anos depois, descreve um sonho na véspera da batalha e um monograma pintado nos escudos.
 @ 770c9dc9

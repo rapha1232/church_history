@@ -1,10 +1,6 @@
 # ii-7 · français · traduit de l’anglais avec l’aide de l’IA
-@ fbba0bd7
-La révolte juive contre Rome (66–73/74) s’acheva par la destruction de Jérusalem et du Temple par Titus en 70.
 @ fd3f6ed0
 La révolte juive contre Rome (66–73/74) s’acheva par la destruction de Jérusalem et du Temple par Titus en 70. Josèphe, qui changea de camp pendant la guerre, en est la source principale.<sup class="fn"><a id="fnr-ii-7-1" href="#fn-ii-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Une tradition plus tardive (Eusèbe, <em>HE</em> 3.5) dit que les chrétiens de Jérusalem s’enfuirent à Pella, au-delà du Jourdain. Certains spécialistes doutent de ce récit.<sup class="fn"><a id="fnr-ii-7-2" href="#fn-ii-7-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
-@ b2d33417
-Sans le Temple, le judaïsme se réorganisa autour de l’étude de la Torah et de la synagogue, sous des sages traditionnellement associés à Yavné (Jamnia).
 @ 1a2dc8a1
 Sans le Temple, le judaïsme se réorganisa autour de l’étude de la Torah et de la synagogue, sous des sages traditionnellement associés à Yavné (Jamnia). Ce fut le judaïsme rabbinique. Une seconde révolte, sous Simon bar Kosiba (« Bar Kokhba », 132–135), conduisit Hadrien à refonder Jérusalem comme colonie païenne, Aelia Capitolina, dont l’accès fut interdit aux Juifs.<sup class="fn"><a id="fnr-ii-7-3" href="#fn-ii-7-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> L’Église de Jérusalem eut dès lors des évêques non juifs (Eusèbe, <em>HE</em> 4.6).
 @ 48d24389
@@ -43,5 +39,9 @@ La séparation des Juifs et des chrétiens est à l’origine de siècles de ten
 À retenir
 @ f2ef4b8c
 <b>Comment et quand le christianisme et le judaïsme se sont-ils séparés.</b> Les récits anciens dataient une rupture décisive d’env. 85–90, en invoquant un prétendu « concile de Jamnia » qui aurait fixé le canon hébreu, et la « bénédiction contre les hérétiques » ( Birkat ha-Minim ) de la prière synagogale, censée viser les chrétiens.
+@ fbba0bd7
+La révolte juive contre Rome (66–73/74) s’acheva par la destruction de Jérusalem et du Temple par Titus en 70.
+@ b2d33417
+Sans le Temple, le judaïsme se réorganisa autour de l’étude de la Torah et de la synagogue, sous des sages traditionnellement associés à Yavné (Jamnia).
 @ 2e341f41
 La saison 2 en un coup d’œil

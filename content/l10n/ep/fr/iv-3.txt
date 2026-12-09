@@ -1,6 +1,4 @@
 # iv-3 · français · traduit de l’anglais avec l’aide de l’IA
-@ 4055628f
-En février 313, Constantin et Licinius, qui gouvernait les Balkans et allait bientôt prendre l’Orient, se rencontrèrent à Milan.
 @ cff60e6e
 En février 313, Constantin et Licinius, qui gouvernait les Balkans et allait bientôt prendre l’Orient, se rencontrèrent à Milan. Licinius épousa la demi-sœur de Constantin, et tous deux convinrent d’une politique religieuse commune. Ce qu’on appelle l’« édit de Milan » n’était pas un édit et ne fut pas publié à Milan. Le texte conservé est une lettre d’instruction aux gouverneurs de province que Licinius publia en Orient après avoir vaincu Maximin Daïa. Lactance donne la version latine telle qu’elle fut affichée à Nicomédie en juin 313 ; Eusèbe en donne une version grecque.<sup class="fn"><a id="fnr-iv-3-1" href="#fn-iv-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 54b0748e q
@@ -33,6 +31,8 @@ Pourquoi c’est important aujourd’hui
 La liberté religieuse, la tolérance et la neutralité de l’État en matière de foi remontent à des arguments avancés ici pour la première fois.
 @ efa0357b
 À retenir
+@ 4055628f
+En février 313, Constantin et Licinius, qui gouvernait les Balkans et allait bientôt prendre l’Orient, se rencontrèrent à Milan.
 @ 49098619 q
 Le document se distingue par son principe général de liberté religieuse, étendu expressément à « tous les autres », et par l’ordre de restituer aux communautés chrétiennes les biens d’Église confisqués, aux frais de l’État si nécessaire.
 @ 770c9dc9

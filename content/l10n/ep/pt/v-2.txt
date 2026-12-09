@@ -1,8 +1,4 @@
 # v-2 · português · traduzido do inglês com ajuda de IA
-@ 8143fbc4
-Calcedónia não produziu uma rutura imediata e limpa.
-@ 29a848bf
-Igreja Ortodoxa Copta
 @ d048ca5e
 Calcedónia não produziu uma rutura imediata e limpa. Produziu mais de um século de <button type="button" class="gl" data-term="reception">receção</button> contestada. No Egito e em boa parte da Síria, largos setores da Igreja consideraram que o concílio tinha traído Cirilo. Os imperadores ora impuseram Calcedónia, ora tentaram pô-la de lado, ora procuraram fórmulas de compromisso. As hierarquias separadas, e portanto as Igrejas separadas, surgiram pouco a pouco, sobretudo entre as décadas de 510 e 570. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 424bc7dc
@@ -25,6 +21,8 @@ Justiniano tentou também uma reconciliação teológica. Promoveu a teologia "n
 As Igrejas ortodoxas orientais
 @ 4041605c
 A atual comunhão ortodoxa oriental é formada por seis Igrejas em plena comunhão entre si. Aceitam os três primeiros concílios (Niceia, Constantinopla, Éfeso) e rejeitam Calcedónia e os concílios posteriores.
+@ 29a848bf
+Igreja Ortodoxa Copta
 @ 60bc8e43
 A Igreja maioritária do Egito, que continua a linha dos papas alexandrinos através de Dióscoro e Timóteo Eluro. O seu chefe é o papa de Alexandria e patriarca da sé de São Marcos. O copta (a última fase do egípcio) foi a sua língua litúrgica e literária. O árabe tornou-se dominante no uso diário entre os séculos X e XIII, aproximadamente.<sup class="fn"><a id="fnr-v-2-4" href="#fn-v-2-4" aria-label="Nota 4">4</a></sup>
 @ e3ae7cb4
@@ -63,5 +61,7 @@ Ideias principais
 <b>Hierarquias separadas (518–c. 580).</b> A partir de 518 Justino I e Justiniano (527–565) afastaram os bispos anticalcedonianos da Síria.
 @ 8fe1e50e
 <b>As Igrejas ortodoxas orientais.</b> A atual comunhão ortodoxa oriental é formada por seis Igrejas em plena comunhão entre si.
+@ 8143fbc4
+Calcedónia não produziu uma rutura imediata e limpa.
 @ 62b72f5d
 A temporada 5 num relance

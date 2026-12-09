@@ -1,6 +1,4 @@
 # iii-11 · español · traducido del inglés con ayuda de IA
-@ 62baa06d
-En tiempos de Constantino, la Iglesia ya tenía una estructura institucional reconocible, desarrollada sin apoyo del Estado.
 @ 5654a330
 En tiempos de Constantino, la Iglesia ya tenía una estructura institucional reconocible, desarrollada sin apoyo del Estado.<sup class="fn"><a id="fnr-iii-11-1" href="#fn-iii-11-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 368f0610
@@ -15,8 +13,6 @@ En tiempos de Constantino, la Iglesia ya tenía una estructura institucional rec
 <strong>Caridad.</strong> Atención organizada a viudas, huérfanos, enfermos, presos y difuntos, como en Roma en 251 (cap. 8). Observadores paganos, incluido el emperador Juliano un siglo después, lo comentaron.
 @ 39d1a8b4
 <strong>Tamaño.</strong> Hacia el año 300, los cristianos eran quizá una décima parte de la población del imperio, repartidos de forma desigual. Es una estimación, no un recuento (<a href="#iv-1">IV.1</a>).<sup class="fn"><a id="fnr-iii-11-2" href="#fn-iii-11-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidencia: Incierto">Incierto</button>
-@ 1a8bd1c1
-Esta es la Iglesia que Constantino encontró en 312: organizada, dividida por sus propias disputas y acostumbrada a resolverlas mediante obispos reunidos en concilio.
 @ d7137537
 Esta es la Iglesia que Constantino encontró en 312: organizada, dividida por sus propias disputas y acostumbrada a resolverlas mediante obispos reunidos en concilio. El <a href="#vol-iv">vol. IV</a> continúa la historia.
 @ dbba3500
@@ -39,5 +35,9 @@ Por qué importa hoy
 Cómo se relacionan las diócesis, los metropolitanos y los sínodos sigue siendo una cuestión viva en el diálogo entre católicos y ortodoxos y en las disputas eclesiales sobre la autoridad.
 @ efa0357b
 Lo esencial
+@ 62baa06d
+En tiempos de Constantino, la Iglesia ya tenía una estructura institucional reconocible, desarrollada sin apoyo del Estado.
+@ 1a8bd1c1
+Esta es la Iglesia que Constantino encontró en 312: organizada, dividida por sus propias disputas y acostumbrada a resolverlas mediante obispos reunidos en concilio.
 @ baec3bcf
 La temporada 3 de un vistazo

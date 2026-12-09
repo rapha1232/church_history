@@ -1,6 +1,4 @@
 # v-5 · português · traduzido do inglês com ajuda de IA
-@ c9369913
-A partir dos anos 1960, teólogos das Igrejas orientais separadas e da Igreja Católica reexaminaram as disputas do século V.
 @ c3c0cdef
 A partir dos anos 1960, teólogos das Igrejas orientais separadas e da Igreja Católica reexaminaram as disputas do século V. Encontraram um acordo substancial na fé por trás das fórmulas opostas. Os diálogos não restabeleceram a comunhão, porque continuam em aberto as questões da autoridade, da <button type="button" class="gl" data-term="reception">receção</button> dos concílios e do estatuto das pessoas anatematizadas por uma das partes. Mas mudaram a posição oficial de várias Igrejas em relação às outras. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ cb075e5c
@@ -25,8 +23,6 @@ Católicos e Igreja Assíria do Oriente
 A 11 de novembro de 1994 o papa João Paulo II e o católicos-patriarca Mar Dinkha IV assinaram uma <em>Declaração Cristológica Comum</em>. Afirmava que o título católico "Mãe de Deus" e o assírio "Mãe de Cristo, nosso Deus e Salvador" exprimem a mesma fé:
 @ d18c02a2 q
 Ambos reconhecemos a legitimidade e a retidão destas expressões da mesma fé…
-@ 1255c50e
-A declaração atribui as divisões do passado sobretudo a mal-entendidos.
 @ efe99ac1
 A declaração atribui as divisões do passado sobretudo a mal-entendidos. Não estabelece a plena comunhão. Em 2001 a Santa Sé reconheceu a validade da antiga Anáfora de Addai e Mari, uma oração eucarística sem narrativa explícita da instituição, em orientações para a partilha eucarística entre a Igreja Católica Caldeia e a Igreja Assíria. Uma comissão mista continua a reunir-se; a sua décima sétima sessão plenária realizou-se em Roma a 27 e 28 de outubro de 2025.<sup class="fn"><a id="fnr-v-5-3" href="#fn-v-5-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ dfb3437e
@@ -57,7 +53,11 @@ Por que importa hoje
 Os diálogos desde os anos 1970 produziram declarações comuns sobre Cristo entre Igrejas divididas desde o século V.
 @ efa0357b
 Ideias principais
+@ c9369913
+A partir dos anos 1960, teólogos das Igrejas orientais separadas e da Igreja Católica reexaminaram as disputas do século V.
 @ 70dc54d5
 A 11 de novembro de 1994 o papa João Paulo II e o católicos-patriarca Mar Dinkha IV assinaram uma Declaração Cristológica Comum.
+@ 1255c50e
+A declaração atribui as divisões do passado sobretudo a mal-entendidos.
 @ 62b72f5d
 A temporada 5 num relance

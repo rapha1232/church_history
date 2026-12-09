@@ -43,7 +43,7 @@ Reconocer que palabras distintas pueden expresar la misma fe es el método de lo
 Lo esencial
 @ b2c9b009
 <b>¿Por qué se produjo la división?</b> Los historiadores sopesan varios factores. Su importancia relativa sigue discutiéndose.
-@ 276295f8
+@ 823d24cc
 Durante siglos los autores occidentales y bizantinos llamaron a las Iglesias anticalcedonianas &quot;monofisitas&quot;, es decir, &quot;los que sostienen una sola naturaleza&quot;, y las trataron como seguidoras de Eutiques.
 @ 86b29a9b
 El prefijo importa. Mia (μία) significa &quot;una&quot; en el sentido de una única realidad unida.

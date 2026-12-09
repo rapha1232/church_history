@@ -1,12 +1,12 @@
 # iii-4 · español · traducido del inglés con ayuda de IA
-@ c1448c98
-Marción
-@ 37e78d47
-“Gnosticismo”
 @ 747cb58c
 El cristianismo del siglo II era diverso. Varios movimientos ofrecieron interpretaciones que la mayoría de las Iglesias acabó rechazando. Ese rechazo ayudó a definir lo que llegó a ser la "ortodoxia". <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> La influyente tesis de Walter Bauer (1934) sostenía que, en determinadas regiones, la "herejía" precedió a menudo a la "ortodoxia". Ha sido muy criticada en sus detalles, pero cambió el modo en que los historiadores abordan la cuestión.<sup class="fn"><a id="fnr-iii-4-1" href="#fn-iii-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ c1448c98
+Marción
 @ 061f6923
 Marción, un armador de Sinope, rompió con la Iglesia de Roma hacia 144. Enseñaba que el Dios del Antiguo Testamento, un creador justo pero duro, era un ser distinto del Padre bueno revelado por Jesús. Rechazó las Escrituras judías y aceptó un único Evangelio, un Lucas editado, y diez cartas de Pablo. Su Iglesia se extendió ampliamente y perduró siglos en Oriente. Lo que sabemos procede sobre todo de sus adversarios, ante todo de los cinco libros de Tertuliano <em>Contra Marción</em>. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 37e78d47
+“Gnosticismo”
 @ 0e33dd1b
 Escritores eclesiásticos como Ireneo e Hipólito describieron a muchos maestros: Basílides, Valentín (en Roma c. 140–160) y sus seguidores Ptolomeo y Heracleón, los "setianos" y otros. Estos maestros ofrecían un conocimiento secreto (<em>gnōsis</em>) del origen divino del alma y de su huida de un mundo material hecho por un dios inferior ignorante u hostil (el demiurgo). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> El hallazgo en 1945 de los códices de Nag Hammadi, trece libros coptos del siglo IV, permitió leer por primera vez estas tradiciones en sus propias palabras.
 @ c561fc03

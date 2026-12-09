@@ -1,12 +1,12 @@
 # iii-4 · français · traduit de l’anglais avec l’aide de l’IA
-@ c1448c98
-Marcion
-@ 37e78d47
-« Gnosticisme »
 @ 747cb58c
 Le christianisme du IIe siècle était divers. Plusieurs mouvements proposèrent des interprétations que la plupart des Églises finirent par rejeter. Ce rejet contribua à définir ce qui devint l’« orthodoxie ». <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> La thèse influente de Walter Bauer (1934) soutenait que, dans certaines régions, l’« hérésie » avait souvent précédé l’« orthodoxie ». Elle a été vivement critiquée dans le détail, mais elle a changé la manière dont les historiens abordent la question.<sup class="fn"><a id="fnr-iii-4-1" href="#fn-iii-4-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ c1448c98
+Marcion
 @ 061f6923
 Marcion, un armateur de Sinope, rompit avec l’Église de Rome vers 144. Il enseignait que le Dieu de l’Ancien Testament, un créateur juste mais dur, était un être distinct du Père bon révélé par Jésus. Il rejeta les Écritures juives et n’accepta qu’un seul Évangile, un Luc remanié, et dix lettres de Paul. Son Église se répandit largement et dura des siècles en Orient. Nous le connaissons surtout par ses adversaires, avant tout par les cinq livres de Tertullien <em>Contre Marcion</em>. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 37e78d47
+« Gnosticisme »
 @ 0e33dd1b
 Des écrivains ecclésiastiques comme Irénée et Hippolyte décrivirent de nombreux maîtres : Basilide, Valentin (à Rome v. 140–160) et ses disciples Ptolémée et Héracléon, les « séthiens », et d’autres. Ces maîtres offraient une connaissance secrète (<em>gnōsis</em>) de l’origine divine de l’âme et de son évasion hors d’un monde matériel fait par un dieu inférieur ignorant ou hostile (le démiurge). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> La découverte en 1945 des codex de Nag Hammadi, treize livres coptes du IVe siècle, permit pour la première fois de lire ces traditions dans leurs propres mots.
 @ c561fc03

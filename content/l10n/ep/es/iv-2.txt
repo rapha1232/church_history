@@ -1,6 +1,4 @@
 # iv-2 · español · traducido del inglés con ayuda de IA
-@ fd59cebd
-Constantino fue aclamado emperador por el ejército de su padre en York en 306.
 @ f3d0fe92
 Constantino fue aclamado emperador por el ejército de su padre en York en 306. En 312 invadió Italia contra Majencio, que dominaba Roma, y lo derrotó en el puente Milvio el 28 de octubre.<sup class="fn"><a id="fnr-iv-2-1" href="#fn-iv-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Dos autores cristianos, ambos cercanos a los hechos, describen una señal divina antes de la batalla. Sus relatos difieren en aspectos que importan.
 @ 33ed3f1e q
@@ -49,6 +47,8 @@ Si Constantino fue bueno o malo para la Iglesia se sigue debatiendo allí donde 
 Lo esencial
 @ 0717ed1b
 <b>El patrocinio imperial.</b> El apoyo práctico de Constantino a la Iglesia está bien documentado:
+@ fd59cebd
+Constantino fue aclamado emperador por el ejército de su padre en York en 306.
 @ 4ff08469
 Lactancio, que escribió unos tres años después como mucho, describe un sueño la víspera de la batalla y un monograma pintado en los escudos.
 @ 770c9dc9

@@ -1,8 +1,4 @@
 # v-2 · español · traducido del inglés con ayuda de IA
-@ 8143fbc4
-Calcedonia no produjo una ruptura inmediata y limpia.
-@ 29a848bf
-Iglesia ortodoxa copta
 @ d048ca5e
 Calcedonia no produjo una ruptura inmediata y limpia. Produjo más de un siglo de <button type="button" class="gl" data-term="reception">recepción</button> disputada. En Egipto y en buena parte de Siria, amplios sectores de la Iglesia consideraron que el concilio había traicionado a Cirilo. Los emperadores impusieron Calcedonia, intentaron dejarla de lado o buscaron fórmulas de compromiso, alternativamente. Las jerarquías separadas, y por tanto las Iglesias separadas, surgieron poco a poco, sobre todo entre las décadas de 510 y 570. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 424bc7dc
@@ -25,6 +21,8 @@ Justiniano también intentó una reconciliación teológica. Promovió la teolog
 Las Iglesias ortodoxas orientales
 @ 4041605c
 La actual comunión ortodoxa oriental está formada por seis Iglesias en plena comunión entre sí. Aceptan los tres primeros concilios (Nicea, Constantinopla, Éfeso) y rechazan Calcedonia y los concilios posteriores.
+@ 29a848bf
+Iglesia ortodoxa copta
 @ 60bc8e43
 La Iglesia mayoritaria de Egipto, que continúa la línea de los papas alejandrinos a través de Dióscoro y Timoteo Eluro. Su cabeza es el papa de Alejandría y patriarca de la sede de San Marcos. El copto (la última fase del egipcio) fue su lengua litúrgica y literaria. El árabe se impuso en el uso diario aproximadamente entre los siglos X y XIII.<sup class="fn"><a id="fnr-v-2-4" href="#fn-v-2-4" aria-label="Nota 4">4</a></sup>
 @ e3ae7cb4
@@ -63,5 +61,7 @@ Lo esencial
 <b>Jerarquías separadas (518–c. 580).</b> Desde 518 Justino I y Justiniano (527–565) apartaron a los obispos anticalcedonianos de Siria.
 @ 8fe1e50e
 <b>Las Iglesias ortodoxas orientales.</b> La actual comunión ortodoxa oriental está formada por seis Iglesias en plena comunión entre sí.
+@ 8143fbc4
+Calcedonia no produjo una ruptura inmediata y limpia.
 @ 62b72f5d
 La temporada 5 de un vistazo

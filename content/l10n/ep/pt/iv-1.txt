@@ -1,6 +1,4 @@
 # iv-1 · português · traduzido do inglês com ajuda de IA
-@ 3ac883f8
-Por volta de 300, os cristãos eram uma minoria considerável no Império Romano, mais numerosos no Oriente de língua grega e no Norte de África do que no Ocidente latino.
 @ 8638cd44
 Por volta de 300, os cristãos eram uma minoria considerável no Império Romano, mais numerosos no Oriente de língua grega e no Norte de África do que no Ocidente latino. É impossível dar números precisos. As estimativas muitas vezes citadas (cerca de 10 por cento da população, talvez cinco a seis milhões de pessoas) vêm de modelos e não de contagens, e devem ser tomadas como ordens de grandeza.<sup class="fn"><a id="fnr-iv-1-1" href="#fn-iv-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
 @ faf11986
@@ -61,5 +59,7 @@ Ideias principais
 <b>Os quatro éditos.</b> A partir de fevereiro de 303, o governo tetrárquico de Diocleciano e dos seus coimperadores promulgou uma série de medidas:
 @ bc497b6d
 <b>O édito de tolerância de Galério (311).</b> A perseguição não foi terminada por Constantino, mas pelo seu principal artífice.
+@ 3ac883f8
+Por volta de 300, os cristãos eram uma minoria considerável no Império Romano, mais numerosos no Oriente de língua grega e no Norte de África do que no Ocidente latino.
 @ 770c9dc9
 A temporada 4 num relance

@@ -1,6 +1,4 @@
 # i-5 · français · traduit de l'anglais avec l'aide de l'IA
-@ 93e026b7
-La victoire d’Auguste à Actium (31 av. J.-C.) plaça toute la Méditerranée sous un seul maître.
 @ b16c6415
 La victoire d’Auguste à Actium (31 av. J.-C.) plaça toute la Méditerranée sous un seul maître. La première mission chrétienne dépendit de ce qui suivit : la « paix romaine », les routes et les voies maritimes, des villes reliées par le commerce et le grec comme langue commune (la <em>koinè</em>) de Rome à la Syrie.<sup class="fn"><a id="fnr-i-5-1" href="#fn-i-5-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 9e5cf988
@@ -53,6 +51,8 @@ Le vocabulaire chrétien de Dieu, de l’âme et de la vertu a été façonné p
 À retenir
 @ b552078d
 <b>La philosophie.</b> Les gens instruits cherchaient dans la philosophie des réponses sur Dieu, l’âme et la vie bonne.
+@ 93e026b7
+La victoire d’Auguste à Actium (31 av. J.-C.) plaça toute la Méditerranée sous un seul maître.
 @ d25b1d7c
 La mesure dans laquelle le christianisme s’est « hellénisé » fut une question célèbre de la recherche ancienne (Adolf von Harnack).
 @ f4231294

@@ -1,6 +1,4 @@
 # iii-5 · français · traduit de l’anglais avec l’aide de l’IA
-@ b51fff9c
-Irénée venait d’Asie Mineure et, dans sa jeunesse, entendit Polycarpe.
 @ ea37bd02
 Irénée venait d’Asie Mineure et, dans sa jeunesse, entendit Polycarpe. Il devint évêque de Lyon après la persécution de 177. Son <em>Contre les hérésies</em> (v. 180) est la première réfutation complète de Valentin et d’autres maîtres. Il posa trois critères devenus fondamentaux pour le christianisme ultérieur. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ 840569a2
@@ -31,6 +29,8 @@ Pourquoi c’est important aujourd’hui
 L’appel d’Irénée à l’Écriture, à la règle de foi et à la succession reste l’ossature de la manière dont les Églises décident de ce qui compte comme enseignement authentique.
 @ efa0357b
 À retenir
+@ b51fff9c
+Irénée venait d’Asie Mineure et, dans sa jeunesse, entendit Polycarpe.
 @ e9479ef9
 La théologie de la « récapitulation » d’Irénée tenait que le Christ résume et restaure en lui-même toute l’histoire humaine.
 @ baec3bcf

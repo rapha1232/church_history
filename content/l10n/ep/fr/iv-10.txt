@@ -1,6 +1,4 @@
 # iv-10 · français · traduit de l’anglais avec l’aide de l’IA
-@ 08bcca1e
-À mesure que le christianisme devenait la religion des puissants, un mouvement de retrait ascétique grandit à ses marges.
 @ 9d376878 q
 À mesure que le christianisme devenait la religion des puissants, un mouvement de retrait ascétique grandit à ses marges. Il devint l’une de ses institutions caractéristiques. Le monachisme avait des antécédents : les « fils et filles de l’alliance » célibataires (<em>bnay qyāmā</em>) du christianisme syriaque, les vierges et veuves ascètes des villes, et les thérapeutes juifs décrits par Philon. Mais c’est au IVe siècle qu’il prit des formes reconnaissables. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ b074f138
@@ -15,8 +13,6 @@
 <strong>L’ascétisme syrien</strong> développa des formes spectaculaires, comme Syméon le Stylite (m. 459) sur sa colonne près d’Antioche, et des liens étroits avec la poésie et la théologie syriaques (Éphrem, m. 373).
 @ b40832c0
 <strong>En Occident</strong>, Martin de Tours, Jean Cassien (Marseille, v. 415), Lérins et plus tard Benoît de Nursie (VIe s.) adaptèrent les modèles orientaux.
-@ 54c8a83f
-Les moines devinrent une force dans la politique ecclésiastique. Les moines égyptiens, avec Chenouté et d’autres, agirent contre les temples païens.
 @ 3383d8bc
 Les moines devinrent une force dans la politique ecclésiastique. Les moines égyptiens, avec Chenouté et d’autres, agirent contre les temples païens. L’archimandrite Eutychès à Constantinople, le moine syrien Barsauma à Éphèse en 449 et la résistance monastique palestinienne après 451 montrent que les controverses du Ve siècle se livrèrent dans les monastères autant que dans les conciles. Aussi le canon 4 de Chalcédoine plaça-t-il les moines sous la surveillance de l’évêque local.<sup class="fn"><a id="fnr-iv-10-3" href="#fn-iv-10-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ dbba3500
@@ -41,5 +37,9 @@ Pourquoi c’est important aujourd’hui
 Les monastères et la règle de vie qu’ils ont produite façonnent encore la spiritualité, les retraites et l’office quotidien dans de nombreuses Églises.
 @ efa0357b
 À retenir
+@ 08bcca1e
+À mesure que le christianisme devenait la religion des puissants, un mouvement de retrait ascétique grandit à ses marges.
+@ 54c8a83f
+Les moines devinrent une force dans la politique ecclésiastique. Les moines égyptiens, avec Chenouté et d’autres, agirent contre les temples païens.
 @ 770c9dc9
 La saison 4 en un coup d’œil

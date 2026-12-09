@@ -1,6 +1,4 @@
 # v-4 · português · traduzido do inglês com ajuda de IA
-@ 1cae07c0
-Os esquemas populares desenham a história cristã como uma árvore que se divide limpamente em 431, 451 e 1054.
 @ c8ae31db
 Os esquemas populares desenham a história cristã como uma árvore que se divide limpamente em 431, 451 e 1054. Os dados apoiam outra imagem. Cada divisão tem uma <em>zona</em> de separação que dura décadas ou séculos, feita de concílios contestados, bispos rivais, reconciliações parciais e, por fim, hierarquias distintas. O diagrama mostra estas zonas como gradientes e não como linhas. Passe o cursor sobre uma faixa ou toque-lhe para ver os pormenores.
 @ 00a595c9
@@ -19,5 +17,7 @@ Por que importa hoje
 Saber como se formaram as famílias de Igrejas ajuda a explicar as muitas Igrejas de uma cidade moderna e as suas relações.
 @ efa0357b
 Ideias principais
+@ 1cae07c0
+Os esquemas populares desenham a história cristã como uma árvore que se divide limpamente em 431, 451 e 1054.
 @ 62b72f5d
 A temporada 5 num relance

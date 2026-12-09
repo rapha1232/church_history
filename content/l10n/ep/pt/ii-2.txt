@@ -1,14 +1,8 @@
 # ii-2 · português · traduzido do inglês com ajuda de IA
-@ be043c8f
-A reconstrução histórica de Jesus usa critérios para pesar o material dos Evangelhos.
 @ da4a9300
 A reconstrução histórica de Jesus usa critérios para pesar o material dos Evangelhos. Os mais conhecidos são a atestação múltipla, o embaraço (o que a Igreja primitiva não teria inventado), a dissemelhança, a coerência e a plausibilidade num ambiente judaico do século I. Nas últimas décadas vários estudiosos criticaram estes critérios por serem demasiado mecânicos e propuseram abordagens baseadas na memória social. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> Três "buscas" sucessivas do Jesus histórico produziram retratos muito diferentes: um profeta <button type="button" class="gl" data-term="apocalyptic">apocalíptico</button> (Albert Schweitzer; E. P. Sanders; Dale Allison), um mestre de sabedoria e crítico social (o Jesus Seminar; J. D. Crossan), um profeta da restauração de Israel (N. T. Wright). Há, no entanto, uma ampla zona de acordo.<sup class="fn"><a id="fnr-ii-2-1" href="#fn-ii-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
-@ a17a85b9
-Os quatro Evangelhos situam a crucificação numa sexta-feira, na Páscoa.
 @ dba63a7f
 Os quatro Evangelhos situam a crucificação numa sexta-feira, na Páscoa. Os sinóticos fazem da Última Ceia uma refeição pascal (15 de nisan). João situa a morte no dia da preparação (14 de nisan), quando se imolavam os cordeiros pascais. Os cálculos astronómicos do calendário judaico apontam 7 de abril do ano 30 ou 3 de abril do ano 33 como as datas mais prováveis, tendo em conta o mandato de Pilatos (26–36) e o de Caifás (18–36). Os estudiosos estão divididos. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
-@ e2e8cc6a
-A doutrina cristã afirma mais do que a história pode mostrar: que Jesus era o Filho eterno de Deus feito carne, sem pecado, e que a sua morte foi um sacrifício pelo mundo.
 @ c899030b
 A doutrina cristã afirma mais do que a história pode mostrar: que Jesus era o Filho eterno de Deus feito carne, sem pecado, e que a sua morte foi um sacrifício pelo mundo. Estas afirmações doutrinais (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>) e o seu desenvolvimento são o tema dos volumes III–VI.
 @ dbba3500
@@ -33,5 +27,11 @@ Por que importa hoje
 Os retratos de Jesus feitos pelos historiadores moldam o debate público e o diálogo inter-religioso, e desafiam os crentes a ligar o Jesus da história ao Cristo da fé.
 @ efa0357b
 Ideias principais
+@ be043c8f
+A reconstrução histórica de Jesus usa critérios para pesar o material dos Evangelhos.
+@ a17a85b9
+Os quatro Evangelhos situam a crucificação numa sexta-feira, na Páscoa.
+@ e2e8cc6a
+A doutrina cristã afirma mais do que a história pode mostrar: que Jesus era o Filho eterno de Deus feito carne, sem pecado, e que a sua morte foi um sacrifício pelo mundo.
 @ 2e341f41
 A temporada 2 num relance

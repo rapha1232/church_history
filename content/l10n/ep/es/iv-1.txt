@@ -1,6 +1,4 @@
 # iv-1 · español · traducido del inglés con ayuda de IA
-@ 3ac883f8
-Hacia el año 300, los cristianos eran una minoría considerable en el Imperio romano, más numerosos en el Oriente de lengua griega y en África del Norte que en el Occidente latino.
 @ 8638cd44
 Hacia el año 300, los cristianos eran una minoría considerable en el Imperio romano, más numerosos en el Oriente de lengua griega y en África del Norte que en el Occidente latino. Es imposible dar cifras precisas. Las estimaciones que se citan a menudo (alrededor del 10 por ciento de la población, quizá cinco o seis millones de personas) proceden de modelos y no de recuentos, y deben tomarse como órdenes de magnitud.<sup class="fn"><a id="fnr-iv-1-1" href="#fn-iv-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidencia: Incierto">Incierto</button>
 @ faf11986
@@ -61,5 +59,7 @@ Lo esencial
 <b>Los cuatro edictos.</b> A partir de febrero de 303, el gobierno tetrárquico de Diocleciano y sus coemperadores promulgó una serie de medidas:
 @ bc497b6d
 <b>El edicto de tolerancia de Galerio (311).</b> La persecución no la terminó Constantino, sino su principal artífice.
+@ 3ac883f8
+Hacia el año 300, los cristianos eran una minoría considerable en el Imperio romano, más numerosos en el Oriente de lengua griega y en África del Norte que en el Occidente latino.
 @ 770c9dc9
 La temporada 4 de un vistazo

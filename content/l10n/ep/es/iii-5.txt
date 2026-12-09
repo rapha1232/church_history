@@ -1,6 +1,4 @@
 # iii-5 · español · traducido del inglés con ayuda de IA
-@ b51fff9c
-Ireneo procedía de Asia Menor y en su juventud escuchó a Policarpo.
 @ ea37bd02
 Ireneo procedía de Asia Menor y en su juventud escuchó a Policarpo. Llegó a ser obispo de Lyon tras la persecución de 177. Su obra <em>Contra las herejías</em> (c. 180) es la primera refutación completa de Valentín y de otros maestros. Estableció tres criterios que llegaron a ser fundamentales para el cristianismo posterior. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
 @ 840569a2
@@ -31,6 +29,8 @@ Por qué importa hoy
 La apelación de Ireneo a la Escritura, a la regla de fe y a la sucesión sigue siendo la columna vertebral de cómo las Iglesias deciden qué cuenta como enseñanza auténtica.
 @ efa0357b
 Lo esencial
+@ b51fff9c
+Ireneo procedía de Asia Menor y en su juventud escuchó a Policarpo.
 @ e9479ef9
 La teología de la "recapitulación" de Ireneo sostenía que Cristo resume y restaura en sí mismo toda la historia humana.
 @ baec3bcf

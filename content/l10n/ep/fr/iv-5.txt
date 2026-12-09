@@ -1,6 +1,4 @@
 # iv-5 · français · traduit de l’anglais avec l’aide de l’IA
-@ 596c4a00
-Arius était un presbytre respecté, chargé de l’église de Baucalis à Alexandrie.
 @ db644529
 Arius était un presbytre respecté, chargé de l’église de Baucalis à Alexandrie. Vers 318–321 (la date exacte est débattue), il entra en conflit avec son évêque, Alexandre, sur la manière de décrire la relation du Fils (le Verbe divin, <em>Logos</em>) à Dieu le Père.<sup class="fn"><a id="fnr-iv-5-1" href="#fn-iv-5-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
 @ 7dcb52ed
@@ -29,6 +27,8 @@ Pourquoi c’est important aujourd’hui
 Des groupes comme les Témoins de Jéhovah ont des vues proches de celles d’Arius, et la question de savoir qui est Jésus reste la ligne de partage de la foi chrétienne.
 @ efa0357b
 À retenir
+@ 596c4a00
+Arius était un presbytre respecté, chargé de l’église de Baucalis à Alexandrie.
 @ aa946caa
 Les propres mots d’Arius ne subsistent que dans quelques lettres et dans des fragments de son poème Thalie cités par des auteurs hostiles.
 @ 85f3a198

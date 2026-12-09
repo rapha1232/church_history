@@ -626,7 +626,7 @@
  "ief6cb2430": {
   "src": "img/ief6cb2430.webp",
   "t": "Resurrection of Jesus",
-  "d": "The Resurrection of Jesus Christ label QS:Lit,\"Resurrezione di Gesù Cristo\" label QS:Lhu,\"Jézus feltámadása\" label QS:Lru,\"Воскресение Иисуса Христа\" label…",
+  "d": "The Resurrection of Jesus Christ",
   "a": "Raphael",
   "l": "Public domain",
   "f": "Rafael_-_ressureicaocristo01.jpg",
@@ -898,7 +898,7 @@
  "ie2af03de8": {
   "src": "img/ie2af03de8.webp",
   "t": "Catacomb of Priscilla",
-  "d": "Virgin and Child with Balaam the Prophetlabel QS:Len,\"Virgin and Child with Balaam the Prophet\"",
+  "d": "Virgin and Child with Balaam the Prophet",
   "a": "Unknown author",
   "l": "Public domain",
   "f": "Madonna_catacomb.jpg",
@@ -1378,7 +1378,7 @@
  "i26a572be8": {
   "src": "img/i26a572be8.webp",
   "t": "Donatism",
-  "d": "St. Augustine arguing with donatists.label QS:Len,\"St. Augustine arguing with donatists.\"",
+  "d": "St. Augustine arguing with donatists.",
   "a": "Charles André van Loo",
   "l": "Public domain",
   "f": "Augustine_and_donatists.jpg",
@@ -1586,7 +1586,7 @@
  "ifb612bdc0": {
   "src": "img/ifb612bdc0.webp",
   "t": "Anthony the Great",
-  "d": "American English: Saint Anthony Saint Anthony (Damaskinos)title QS:P1476,en-us:\"Saint Anthony \"label QS:Len-us,\"Saint Anthony \"label QS:Len,\"Saint Anthony (Damaskinos)\"",
+  "d": "American English: Saint Anthony Saint Anthony (Damaskinos)",
   "a": "Michael Damaskinos",
   "l": "Public domain",
   "f": "Saint_Anthony_(Damaskinos).png",
@@ -1698,7 +1698,7 @@
  "i04f400227": {
   "src": "img/i04f400227.webp",
   "t": "Theotokos",
-  "d": "Our Lady of Kazanlabel QS:Len,\"Our Lady of Kazan\"label QS:Luk,\"Казанська ікона Божої Матері\"label QS:Lru,\"Казанская икона Божией Матери\"",
+  "d": "Our Lady of Kazan",
   "a": "anonymous",
   "l": "Public domain",
   "f": "Kazan_moscow.jpg",
@@ -1954,7 +1954,7 @@
  "if41664fc6": {
   "src": "img/if41664fc6.webp",
   "t": "Hosius of Corduba",
-  "d": "Spanish: El obispo Osio title QS:P1476,es:\"El obispo Osio \"label QS:Les,\"El obispo Osio \"",
+  "d": "Spanish: El obispo Osio",
   "a": "Ángel María de Barcia Pavón",
   "l": "Public domain",
   "f": "El_obispo_Osio_-_Ángel_María_de_Barcia_Pavón.jpg",
@@ -2386,7 +2386,7 @@
  "ib5d35ddb3": {
   "src": "img/ib5d35ddb3.webp",
   "t": "Feast of Orthodoxy",
-  "d": "Icon of the Triumph of Orthodoxylabel QS:Lja,\"「正教勝利」のイコン\"label QS:Len,\"Icon of the Triumph of Orthodoxy\"label QS:Les,\"icono del Triunfo de la ortodoxia\"label…",
+  "d": "Icon of the Triumph of Orthodoxy",
   "a": "anonymous",
   "l": "Public domain",
   "f": "Triumph_orthodoxy.jpg",
@@ -2802,7 +2802,7 @@
  "i381026ef0": {
   "src": "img/i381026ef0.webp",
   "t": "Dominic de Guzmán",
-  "d": "Saint Dominic of Guzmánlabel QS:Len,\"Saint Dominic of Guzmán\"label QS:Les,\"Santo Domingo de Guzmán\"",
+  "d": "Saint Dominic of Guzmán",
   "a": "Claudio Coello",
   "l": "Public domain",
   "f": "SaintDominic.jpg",
@@ -2834,7 +2834,7 @@
  "i0a73d55eb": {
   "src": "img/i0a73d55eb.webp",
   "t": "Thomas Aquinas",
-  "d": "Saint Thomas Aquinas title QS:P1476,en:\"Saint Thomas Aquinas \"label QS:Len,\"Saint Thomas Aquinas \"label QS:Lde,\"Altar von San Domenico in Ascoli, Polyptychon, linke…",
+  "d": "Saint Thomas Aquinas",
   "a": "Carlo Crivelli",
   "l": "Public domain",
   "f": "St-thomas-aquinasFXD.jpg",
@@ -2914,7 +2914,7 @@
  "id241f2471": {
   "src": "img/id241f2471.webp",
   "t": "Siege of Jerusalem (1099)",
-  "d": "French: Prise de Jérusalem, 15 juillet 1099 The Taking of Jerusalem by the Crusaders, 15th July 1099title QS:P1476,fr:\"Prise de Jérusalem, 15 juillet 1099 \"label…",
+  "d": "French: Prise de Jérusalem, 15 juillet 1099 The Taking of Jerusalem by the Crusaders, 15th July 1099",
   "a": "Émile Signol",
   "l": "Public domain",
   "f": "Taking_of_Jerusalem_by_the_Crusaders,_15th_July_1099.jpg",
@@ -3010,7 +3010,7 @@
  "i255796f58": {
   "src": "img/i255796f58.webp",
   "t": "Pope Boniface VIII",
-  "d": "Boniface VIII declaring the Jubilee Year of 1300label QS:Lfr,\"Boniface VIII proclame le jubilé de 1300\"label QS:Len,\"Boniface VIII declaring the Jubilee Year of…",
+  "d": "Boniface VIII declaring the Jubilee Year of 1300",
   "a": "Giotto",
   "l": "Public domain",
   "f": "Giotto_-_Bonifatius_VIII_(cropped).jpg",
@@ -3042,7 +3042,7 @@
  "i763083e60": {
   "src": "img/i763083e60.webp",
   "t": "Council of Constance",
-  "d": "Czech: Mistr Jan Hus před Kostnickým koncilem.title QS:P1476,cs:\"Mistr Jan Hus před Kostnickým koncilem.\"label QS:Lcs,\"Mistr Jan Hus před Kostnickým koncilem.\"",
+  "d": "Czech: Mistr Jan Hus před Kostnickým koncilem.",
   "a": "Václav Brožík",
   "l": "Public domain",
   "f": "Vaclav_Brozik_-_Hus.jpg",
@@ -3170,7 +3170,7 @@
  "i907ec73d6": {
   "src": "img/i907ec73d6.webp",
   "t": "Martin Luther",
-  "d": "Portrait of Martin Luther label QS:Lde,\"Bildnis Martin Luthers\"label QS:Len,\"Portrait of Martin Luther\"",
+  "d": "Portrait of Martin Luther",
   "a": "Lucas Cranach the Elder",
   "l": "Public domain",
   "f": "Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
@@ -3202,7 +3202,7 @@
  "i30df1c5fe": {
   "src": "img/i30df1c5fe.webp",
   "t": "Erasmus",
-  "d": "Erasmus title QS:P1476,en:\"Erasmus \"label QS:Len,\"Erasmus \"label QS:Lit,\"Erasmus\"label QS:Luk,\"Портрет Еразма Ротердамського (Гольбейн)\"label QS:Lfr,\"Érasme\"label…",
+  "d": "Erasmus",
   "a": "Hans Holbein the Younger",
   "l": "Public domain",
   "f": "Holbein-erasmus.jpg",
@@ -3298,7 +3298,7 @@
  "i58dccda68": {
   "src": "img/i58dccda68.webp",
   "t": "John Calvin",
-  "d": "Dutch: Portret van Johannes Calvijn (1509-1564) Portrait of John Calvinlabel QS:Lit,\"Ritratto di Giovanni Calvino\"label QS:Lfr,\"Portrait de Jean Calvin\"label…",
+  "d": "Dutch: Portret van Johannes Calvijn (1509-1564) Portrait of John Calvin",
   "a": "Anonymous (France)",
   "l": "Public domain",
   "f": "John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png",
@@ -3314,7 +3314,7 @@
  "idf5edd1e3": {
   "src": "img/idf5edd1e3.webp",
   "t": "Huldrych Zwingli",
-  "d": "German: Ulrich Zwingli, um 1531 Spanish: Retrato de Ulrico Zwingliolabel QS:Lde,\"Ulrich Zwingli, um 1531\"label QS:Les,\"Retrato de Ulrico Zwinglio\"",
+  "d": "German: Ulrich Zwingli, um 1531 Spanish: Retrato de Ulrico Zwinglio",
   "a": "Hans Asper",
   "l": "Public domain",
   "f": "Ulrich-Zwingli-1.jpg",
@@ -3442,7 +3442,7 @@
  "iafcb5542d": {
   "src": "img/iafcb5542d.webp",
   "t": "Elizabeth I",
-  "d": "Queen Elizabeth I title QS:P1476,en:\"Queen Elizabeth I \"label QS:Len,\"Queen Elizabeth I \"label QS:Lit,\"Regina Elisabetta I\"label QS:Lfr,\"Reine Élisabeth Ier\"label…",
+  "d": "Queen Elizabeth I",
   "a": "Unidentified painter",
   "l": "Public domain",
   "f": "Darnley_stage_3.jpg",
@@ -3474,7 +3474,7 @@
  "i290662d70": {
   "src": "img/i290662d70.webp",
   "t": "Philipp Melanchthon",
-  "d": "German: Bildnis Philipp Melanchthons Portrait of Philipp Melanchthontitle QS:P1476,de:\"Bildnis Philipp Melanchthons \"label QS:Lde,\"Bildnis Philipp Melanchthons \"label…",
+  "d": "German: Bildnis Philipp Melanchthons Portrait of Philipp Melanchthon",
   "a": "Workshop of Lucas Cranach the Elder",
   "l": "Public domain",
   "f": "Portrait_of_Philipp_Melanchthon_(1497–1560),_by_Lucas_Cranach_the_Elder_-_Gemäldegalerie_Alte_Meister,_Kassel.jpg",
@@ -3538,7 +3538,7 @@
  "id4916dc53": {
   "src": "img/id4916dc53.webp",
   "t": "Pope Paul III",
-  "d": "Italian: Ritratto di Paolo III Portrait of Pope Paul IIItitle QS:P1476,it:\"Ritratto di Paolo III \"label QS:Lit,\"Ritratto di Paolo III \"label QS:Lsl,\"Portret papeža Pavla…",
+  "d": "Italian: Ritratto di Paolo III Portrait of Pope Paul III",
   "a": "Titian",
   "l": "Public domain",
   "f": "Portrait_of_Pope_Paul_III_Farnese_(by_Titian)_-_National_Museum_of_Capodimonte.jpg",
@@ -3586,7 +3586,7 @@
  "i9f7647333": {
   "src": "img/i9f7647333.webp",
   "t": "John of the Cross",
-  "d": "John of the Crosslabel QS:Len,\"John of the Cross\"label QS:Lpl,\"Jan od Krzyża\"",
+  "d": "John of the Cross",
   "a": "Unknown author",
   "l": "Public domain",
   "f": "Zurbarán_(atribuido)-John_of_the_Cross-1656.jpg",
@@ -3634,7 +3634,7 @@
  "i176a913bf": {
   "src": "img/i176a913bf.webp",
   "t": "Thirty Years' War",
-  "d": "The Siege (Defense of a Church Courtyard During the Thirty Years’ War)title QS:P1476,en:\"The Siege (Defense of a Church Courtyard During the Thirty Years’ War)\"label…",
+  "d": "The Siege (Defense of a Church Courtyard During the Thirty Years’ War)",
   "a": "Karl Friedrich Lessing",
   "l": "Public domain",
   "f": "Carl_Friedrich_Lessing_-_The_Siege_(Defense_of_a_Church_Courtyard_During_the_Thirty_Years’_War)_-_Google_Art_Project.jpg",
@@ -4114,7 +4114,7 @@
  "idbd322845": {
   "src": "img/idbd322845.webp",
   "t": "John Locke",
-  "d": "Portrait of John Locke label QS:Luk,\"Портрет Джона Локка\"label QS:Lru,\"Портрет Джона Локка\"label QS:Len,\"Portrait of John Locke\"",
+  "d": "Portrait of John Locke",
   "a": "Godfrey Kneller",
   "l": "Public domain",
   "f": "Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
@@ -4130,7 +4130,7 @@
  "ibf42571c2": {
   "src": "img/ibf42571c2.webp",
   "t": "Voltaire",
-  "d": "French: Portrait de Voltaire (1694-1778) en 1718 Voltaire the age of twenty-four (?)title QS:P1476,fr:\"Portrait de Voltaire (1694-1778) en 1718 \"label QS:Lfr,\"Portrait…",
+  "d": "French: Portrait de Voltaire (1694-1778) en 1718 Voltaire the age of twenty-four (?)",
   "a": "Nicolas de Largillière",
   "l": "CC0",
   "f": "Nicolas_de_Largillière_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_musée_Carnavalet_-_5_(cropped).jpg",
@@ -4162,7 +4162,7 @@
  "icefe3a2e4": {
   "src": "img/icefe3a2e4.webp",
   "t": "John Wesley",
-  "d": "John Wesley (copy after an original of 1789) title QS:P1476,en:\"John Wesley (copy after an original of 1789) \"label QS:Len,\"John Wesley (copy after an original of 1789)…",
+  "d": "John Wesley (copy after an original of 1789)",
   "a": "After George Romney",
   "l": "Public domain",
   "f": "John_Wesley_by_George_Romney.jpg",
@@ -4178,7 +4178,7 @@
  "i8fbab03b5": {
   "src": "img/i8fbab03b5.webp",
   "t": "George Whitefield",
-  "d": "Reverend George Whitefield (1714–1770), MA title QS:P1476,en:\"Reverend George Whitefield (1714–1770), MA \"label QS:Len,\"Reverend George Whitefield (1714–1770), MA \"",
+  "d": "Reverend George Whitefield (1714–1770), MA",
   "a": "Robert Hunter",
   "l": "Public domain",
   "f": "Robert_Hunter_(c.1715-1720-c.1803)_(possibly)_-_Reverend_George_Whitefield_(1714–1770),_MA_-_72_-_Mansfield_College.jpg",
@@ -4194,7 +4194,7 @@
  "i4b9c28830": {
   "src": "img/i4b9c28830.webp",
   "t": "Jonathan Edwards (theologian)",
-  "d": "Jonathan Edwardslabel QS:Len,\"Jonathan Edwards\"",
+  "d": "Jonathan Edwards",
   "a": "Henry Augustus Loop after Joseph Badger",
   "l": "Public domain",
   "f": "Jonathan_Edwards_(Princeton_Portrait).jpg",
@@ -4306,7 +4306,7 @@
  "i555c2935f": {
   "src": "img/i555c2935f.webp",
   "t": "Oxford Movement",
-  "d": "Reverend Edward Bouverie Pusey, Member of Keble College Council (1870–1880) (copy of an earlier work) title QS:P1476,en:\"Reverend Edward Bouverie Pusey, Member of Keble…",
+  "d": "Reverend Edward Bouverie Pusey, Member of Keble College Council (1870–1880) (copy of an earlier work)",
   "a": "Rosa Corder",
   "l": "Public domain",
   "f": "Rosa_Corder_(1853-1893)_-_Reverend_Edward_Bouverie_Pusey,_Member_of_Keble_College_Council_(1870–1880)_(copy_of_an_earlier_work)_-_PCF31_-_Keble_College.jpg",
@@ -4402,7 +4402,7 @@
  "i65e07834d": {
   "src": "img/i65e07834d.webp",
   "t": "Pope Pius IX",
-  "d": "Italian: Papa Pio IX Pope Pius IXtitle QS:P1476,it:\"Papa Pio IX \"label QS:Lit,\"Papa Pio IX \"label QS:Lfr,\"Pie IX\"label QS:Len,\"Pope Pius IX\"label QS:Lpl,\"Papież Pius…",
+  "d": "Italian: Papa Pio IX Pope Pius IX",
   "a": "Unknown author",
   "l": "Public domain",
   "f": "Pius_IX,_by_Adolphe_Braun,_1875.jpg",
@@ -5074,7 +5074,7 @@
  "i883c7f728": {
   "src": "img/i883c7f728.webp",
   "t": "John the Baptist",
-  "d": "Italian: San Giovanni Battista Saint John the Baptisttitle QS:P1476,it:\"San Giovanni Battista \"label QS:Lit,\"San Giovanni Battista \"label QS:Les,\"San Juan Bautista\"label…",
+  "d": "Italian: San Giovanni Battista Saint John the Baptist",
   "a": "Titian",
   "l": "Public domain",
   "f": "Accademia_-_St_John_the_Baptist_by_Titian_Cat314.jpg",
@@ -5090,7 +5090,7 @@
  "i941e51efb": {
   "src": "img/i941e51efb.webp",
   "t": "Judas Maccabeus",
-  "d": "Judas Maccabeus finds the hidden treasure of the heathen and prays for the souls of the slain sinners (2 Maccabees 12:43-45) title QS:P1476,en:\"Judas Maccabeus finds the…",
+  "d": "Judas Maccabeus finds the hidden treasure of the heathen and prays for the souls of the slain sinners (2 Maccabees 12:43-45)",
   "a": "Peter Paul Rubens and workshop",
   "l": "Public domain",
   "f": "Peter_Paul_Rubens_and_workshop_-_The_Triumph_of_Judas_Maccabeus_(Bust_of_Judas_Maccabeus).jpg",
@@ -5394,7 +5394,7 @@
  "ia2827c62c": {
   "src": "img/ia2827c62c.webp",
   "t": "Unam sanctam",
-  "d": "Italian: Ritratto di papa Bonifacio VIII Portrait of Pope Boniface VIIItitle QS:P1476,it:\"Ritratto di papa Bonifacio VIII \"label QS:Lit,\"Ritratto di papa Bonifacio VIII…",
+  "d": "Italian: Ritratto di papa Bonifacio VIII Portrait of Pope Boniface VIII",
   "a": "Cristofano dell'Altissimo",
   "l": "Public domain",
   "f": "Ritratto_di_Papa_Bonifacio_VIII_per_Dell'Altissimo,_Uffizi.jpg",
@@ -5426,7 +5426,7 @@
  "i4bec4d04e": {
   "src": "img/i4bec4d04e.webp",
   "t": "Immaculate Conception",
-  "d": "German: Die Unbefleckte Empfängnis The Immaculate Conceptiontitle QS:P1476,de:\"Die Unbefleckte Empfängnis \"label QS:Lde,\"Die Unbefleckte Empfängnis \"label…",
+  "d": "German: Die Unbefleckte Empfängnis The Immaculate Conception",
   "a": "Giovanni Battista Tiepolo",
   "l": "Public domain",
   "f": "Inmaculada_Concepción_(Tiepolo).jpg",
@@ -5490,7 +5490,7 @@
  "i7c3a44aeb": {
   "src": "img/i7c3a44aeb.webp",
   "t": "Westminster Assembly",
-  "d": "Assertion of Liberty of Conscience by the Independents of the Westminster Assembly of Divinestitle QS:P1476,en:\"Assertion of Liberty of Conscience by the Independents of…",
+  "d": "Assertion of Liberty of Conscience by the Independents of the Westminster Assembly of Divines",
   "a": "John Rogers Herbert",
   "l": "Public domain",
   "f": "Assertion_of_Liberty_of_Conscience_by_the_Independents_of_the_Westminster_Assembly_of_Divines,_1644.jpg",

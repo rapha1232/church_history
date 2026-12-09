@@ -1,6 +1,4 @@
 # v-5 · français · traduit de l’anglais avec l’aide de l’IA
-@ c9369913
-À partir des années 1960, des théologiens des Églises orientales séparées et de l’Église catholique réexaminèrent les controverses du Ve siècle.
 @ c3c0cdef
 À partir des années 1960, des théologiens des Églises orientales séparées et de l’Église catholique réexaminèrent les controverses du Ve siècle. Ils trouvèrent un accord substantiel dans la foi derrière les formules opposées. Les dialogues n’ont pas rétabli la communion, car les questions de l’autorité, de la <button type="button" class="gl" data-term="reception">réception</button> des conciles et du statut des personnes anathématisées par l’une des parties restent ouvertes. Mais ils ont changé la position officielle de plusieurs Églises envers les autres. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ cb075e5c
@@ -25,8 +23,6 @@ Catholiques et Église assyrienne de l’Orient
 Le 11 novembre 1994, le pape Jean-Paul II et le catholicos-patriarche Mar Dinkha IV signèrent une <em>Déclaration christologique commune</em>. Elle affirmait que le titre catholique « Mère de Dieu » et le titre assyrien « Mère du Christ notre Dieu et Sauveur » expriment la même foi :
 @ d18c02a2 q
 Nous reconnaissons tous deux la légitimité et la justesse de ces expressions de la même foi…
-@ 1255c50e
-La déclaration attribue surtout les divisions passées à des malentendus.
 @ efe99ac1
 La déclaration attribue surtout les divisions passées à des malentendus. Elle n’établit pas la pleine communion. En 2001, le Saint-Siège reconnut la validité de l’antique Anaphore d’Addaï et Mari, une prière eucharistique dépourvue de récit explicite de l’institution, dans des orientations pour le partage eucharistique entre l’Église catholique chaldéenne et l’Église assyrienne. Une commission mixte continue de se réunir ; sa dix-septième plénière s’est tenue à Rome les 27 et 28 octobre 2025.<sup class="fn"><a id="fnr-v-5-3" href="#fn-v-5-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ dfb3437e
@@ -57,7 +53,11 @@ Pourquoi c’est important aujourd’hui
 Les dialogues menés depuis les années 1970 ont produit des déclarations communes sur le Christ entre des Églises divisées depuis le Ve siècle.
 @ efa0357b
 À retenir
+@ c9369913
+À partir des années 1960, des théologiens des Églises orientales séparées et de l’Église catholique réexaminèrent les controverses du Ve siècle.
 @ 70dc54d5
 Le 11 novembre 1994, le pape Jean-Paul II et le catholicos-patriarche Mar Dinkha IV signèrent une Déclaration christologique commune.
+@ 1255c50e
+La déclaration attribue surtout les divisions passées à des malentendus.
 @ 62b72f5d
 La saison 5 en un coup d’œil

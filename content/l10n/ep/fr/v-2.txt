@@ -1,8 +1,4 @@
 # v-2 · français · traduit de l’anglais avec l’aide de l’IA
-@ 8143fbc4
-Chalcédoine ne produisit pas une rupture immédiate et nette.
-@ 29a848bf
-Église copte orthodoxe
 @ d048ca5e
 Chalcédoine ne produisit pas une rupture immédiate et nette. Elle ouvrit plus d’un siècle de <button type="button" class="gl" data-term="reception">réception</button> contestée. En Égypte et dans une grande partie de la Syrie, de larges pans de l’Église estimaient que le concile avait trahi Cyrille. Les empereurs tour à tour imposèrent Chalcédoine, tentèrent de l’écarter et cherchèrent des formules de compromis. Des hiérarchies séparées, et donc des Églises séparées, apparurent progressivement, surtout entre les années 510 et 570. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 424bc7dc
@@ -25,6 +21,8 @@ Justinien tenta aussi une réconciliation théologique. Il promut la théologie 
 Les Églises orthodoxes orientales
 @ 4041605c
 La communion orthodoxe orientale actuelle compte six Églises en pleine communion entre elles. Elles reçoivent les trois premiers conciles (Nicée, Constantinople, Éphèse) et rejettent Chalcédoine et les conciles ultérieurs.
+@ 29a848bf
+Église copte orthodoxe
 @ 60bc8e43
 L’Église majoritaire d’Égypte, qui continue la lignée des papes d’Alexandrie par Dioscore et Timothée Élure. Son chef est le pape d’Alexandrie et patriarche du siège de saint Marc. Le copte (dernier stade de l’égyptien) fut sa langue liturgique et littéraire. L’arabe s’imposa dans l’usage quotidien entre le Xe et le XIIIe siècle environ.<sup class="fn"><a id="fnr-v-2-4" href="#fn-v-2-4" aria-label="Note 4">4</a></sup>
 @ e3ae7cb4
@@ -63,5 +61,7 @@ Coptes, Arméniens, Éthiopiens, Syriaques et chrétiens malankars forment la fa
 <b>Des hiérarchies séparées (518–v. 580).</b> À partir de 518, Justin Ier et Justinien (527–565) écartèrent les évêques antichalcédoniens de Syrie.
 @ 8fe1e50e
 <b>Les Églises orthodoxes orientales.</b> La communion orthodoxe orientale actuelle compte six Églises en pleine communion entre elles.
+@ 8143fbc4
+Chalcédoine ne produisit pas une rupture immédiate et nette.
 @ 62b72f5d
 La saison 5 en un coup d’œil
