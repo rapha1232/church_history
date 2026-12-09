@@ -1,0 +1,23 @@
+# v-4 · français · traduit de l’anglais avec l’aide de l’IA
+@ 1cae07c0
+Les schémas populaires dessinent l’histoire chrétienne comme un arbre qui se divise nettement en 431, 451 et 1054.
+@ c8ae31db
+Les schémas populaires dessinent l’histoire chrétienne comme un arbre qui se divise nettement en 431, 451 et 1054. Les sources appuient une autre image. Chaque division a une <em>zone</em> de séparation qui dure des décennies ou des siècles, faite de conciles contestés, d’évêques rivaux, de réconciliations partielles et, à la fin, de hiérarchies distinctes. Le diagramme montre ces zones comme des dégradés plutôt que comme des lignes. Survolez ou touchez une bande pour en voir le détail.
+@ 00a595c9
+Diagramme original de cette édition. Les dégradés indiquent la période approximative au cours de laquelle se sont établies des hiérarchies séparées et la rupture de communion. Ils sont interprétatifs, non exacts.
+@ 11ad52ca
+<strong>Église de l’Orient :</strong> juridiction séparée à partir de 410/424 ; formulation <button type="button" class="gl" data-term="dyophysite">dyophysite</button> en 486 ; pas de <button type="button" class="gl" data-term="reception">réception</button> d’Éphèse.
+@ 373e9deb
+<strong>Orthodoxes orientaux :</strong> rejet de Chalcédoine dès 451 ; hiérarchie séparée à partir de v. 518–580.
+@ 3fe6bb10
+<strong>Orthodoxes byzantins et catholiques :</strong> ruptures répétées (le schisme acacien de 484–519, la crise photienne de 863–880) ; excommunications mutuelles en 1054 visant des personnes ; un éloignement populaire décisif après 1204 ; des unions manquées en 1274 et 1439 ; et un rejet orthodoxe formel de Florence en 1484. Voir le <a href="#vol-ix">vol. IX</a>.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ cdd43c9c
+Savoir comment se sont formées les familles d’Églises aide à comprendre les nombreuses Églises d’une ville moderne et leurs relations.
+@ efa0357b
+À retenir
+@ 62b72f5d
+La saison 5 en un coup d’œil

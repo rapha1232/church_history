@@ -1,0 +1,23 @@
+# v-4 · português · traduzido do inglês com ajuda de IA
+@ 1cae07c0
+Os esquemas populares desenham a história cristã como uma árvore que se divide limpamente em 431, 451 e 1054.
+@ c8ae31db
+Os esquemas populares desenham a história cristã como uma árvore que se divide limpamente em 431, 451 e 1054. Os dados apoiam outra imagem. Cada divisão tem uma <em>zona</em> de separação que dura décadas ou séculos, feita de concílios contestados, bispos rivais, reconciliações parciais e, por fim, hierarquias distintas. O diagrama mostra estas zonas como gradientes e não como linhas. Passe o cursor sobre uma faixa ou toque-lhe para ver os pormenores.
+@ 00a595c9
+Diagrama original desta edição. Os gradientes indicam o período aproximado em que se estabeleceram as hierarquias separadas e a rutura da comunhão. São interpretativos, não exatos.
+@ 11ad52ca
+<strong>Igreja do Oriente:</strong> jurisdição separada desde 410/424; formulação <button type="button" class="gl" data-term="dyophysite">diofisita</button> em 486; sem <button type="button" class="gl" data-term="reception">receção</button> de Éfeso.
+@ 373e9deb
+<strong>Ortodoxos orientais:</strong> rejeição de Calcedónia desde 451; hierarquia separada desde c. 518–580.
+@ 3fe6bb10
+<strong>Ortodoxos bizantinos e católicos:</strong> ruturas recorrentes (o cisma acaciano de 484–519, a crise de Fócio de 863–880); excomunhões mútuas em 1054 dirigidas a pessoas; um afastamento popular decisivo depois de 1204; uniões falhadas em 1274 e 1439; e uma rejeição ortodoxa formal de Florença em 1484. Ver o <a href="#vol-ix">vol. IX</a>.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ cdd43c9c
+Saber como se formaram as famílias de Igrejas ajuda a explicar as muitas Igrejas de uma cidade moderna e as suas relações.
+@ efa0357b
+Ideias principais
+@ 62b72f5d
+A temporada 5 num relance
