@@ -1,0 +1,43 @@
+# xiv-7 · français · traduit de l’anglais avec l’aide de l’IA
+@ 2b2f2d50 q
+Le pontificat de Pie IX (1846–1878) fut le plus long vérifiable de l’histoire pontificale. Il y définit l’Immaculée Conception (<em>Ineffabilis Deus</em>, 1854) après avoir consulté les évêques, publia le <em>Syllabus</em> (1864) et perdit les États pontificaux lors de l’unification italienne.<sup class="fn"><a id="fnr-xiv-7-1" href="#fn-xiv-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> La tendance de l’époque, appelée « <button type="button" class="gl" data-term="ultramontanism">ultramontanisme</button> » (« au-delà des monts », c’est-à-dire tourné vers Rome), renforça l’autorité papale face aux Églises nationales (gallicanisme) et au contrôle de l’État.
+@ bd1d7e2d
+Le <strong>premier concile du Vatican</strong> s’ouvrit le 8 décembre 1869. Environ 700 évêques y assistèrent. Ses décrets furent :
+@ 389281d8
+<em>Dei Filius</em> (avril 1870), sur la foi et la raison ;
+@ b64a9e9a q
+<em>Pastor aeternus</em> (18 juillet 1870), qui définit la juridiction universelle du pape (« pouvoir plénier et suprême de juridiction sur l’Église entière ») et l’infaillibilité de ses définitions <em>ex cathedra</em> en matière de foi et de mœurs, « par elles-mêmes, et non en vertu du consentement de l’Église » (courtes formules, dans notre traduction).
+@ 60bc2c70
+Le vote final fut de 533 contre 2, après qu’environ 60 membres de la minorité, qui jugeaient une définition « inopportune », eurent quitté Rome plutôt que de voter contre.<sup class="fn"><a id="fnr-xiv-7-2" href="#fn-xiv-7-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> La minorité comptait d’éminents historiens comme Hefele, qui accepta ensuite le décret. L’historien de l’Église munichois Ignaz von Döllinger refusa et fut excommunié (1871). Les <strong>Églises vieilles-catholiques</strong> (Union d’Utrecht, 1889) naquirent de ceux qui rejetèrent les décrets. Elles rejoignirent l’Église néerlandaise d’Utrecht, séparée de Rome depuis 1724.<sup class="fn"><a id="fnr-xiv-7-3" href="#fn-xiv-7-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 99358558 q
+La guerre franco-prussienne força la suspension du concile. Les troupes italiennes entrèrent dans Rome le 20 septembre 1870, et Pie IX se considéra comme « prisonnier du Vatican ». La question romaine fut réglée par les accords du Latran (1929), qui créèrent la Cité du Vatican.<sup class="fn"><a id="fnr-xiv-7-4" href="#fn-xiv-7-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> En Allemagne, le <em>Kulturkampf</em> de Bismarck (1871–78) restreignit l’Église catholique. Léon XIII (1878–1903) inaugura une papauté plus engagée. Il relança le thomisme (<em>Aeterni Patris</em>, 1879), écrivit sur le travail (<em>Rerum novarum</em>, 1891) et déclara les ordinations anglicanes « absolument nulles et entièrement vaines » (<em>Apostolicae curae</em>, 1896).<sup class="fn"><a id="fnr-xiv-7-5" href="#fn-xiv-7-5" aria-label="Note 5">5</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Sur la manière dont les Églises orthodoxes et protestantes voient l’infaillibilité papale, voir <a href="#ix-6">IX.6</a> et la <a href="#p3-matrix">grille comparative de la partie III</a>.
+@ dbba3500
+En profondeur
+@ 7ffaa09b
+Le concile, le vote et les vieux-catholiques
+@ 0502c272
+Pie IX ouvrit le premier concile du Vatican le 8 décembre 1869 avec environ 700 évêques. La constitution Dei Filius (avril 1870) traita de la foi et de la raison : elle affirma que Dieu peut être connu avec certitude par la raison naturelle et condamna le rationalisme et le fidéisme.
+@ 7f27b637
+Le concile passa ensuite, contre le souhait d’une minorité importante, à la question de la <button type="button" class="gl" data-term="primacy">primauté</button> et de l’infaillibilité du pape. Parmi les opposants se trouvaient des évêques qui jugeaient une définition inopportune, comme Dupanloup d’Orléans, et d’autres qui la rejetaient pour des raisons historiques. Lors d’un vote d’essai le 13 juillet, 451 votèrent placet, 88 non placet et 62 placet iuxta modum. Environ 60 membres de la minorité quittèrent Rome plutôt que de voter publiquement contre le pape. Le 18 juillet 1870, Pastor aeternus fut adoptée par 533 voix contre 2 (voir le texte intégral de la définition).
+@ 42d20835 q
+Le lendemain éclata la guerre franco-prussienne. Les troupes françaises qui protégeaient Rome furent retirées ; les troupes italiennes entrèrent dans la ville le 20 septembre 1870 et les États pontificaux prirent fin. Le concile fut suspendu et ne reprit jamais. Les papes se considérèrent comme « prisonniers au Vatican » jusqu’à ce que les accords du Latran avec l’Italie créent en 1929 la Cité du Vatican.
+@ 35ffb240
+L’historien de l’Église Ignaz von Döllinger refusa d’accepter le décret et fut excommunié. Des groupes d’Allemagne, de Suisse et d’Autriche formèrent les Églises vieilles-catholiques, qui rejoignirent l’ancienne Église d’Utrecht dans l’Union d’Utrecht (1889). Depuis 1931, elles sont en pleine communion avec l’Église d’Angleterre.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 710566ee
+L’infaillibilité papale, définie en 1870, reste une question clé du dialogue catholique avec les autres Églises.
+@ efa0357b
+À retenir
+@ 60f74535
+Le pontificat de Pie IX (1846–1878) fut le plus long vérifiable de l’histoire pontificale.
+@ 884b9921
+Le premier concile du Vatican s’ouvrit le 8 décembre 1869.
+@ e2aad1f8
+Le vote final fut de 533 contre 2, après qu’environ 60 membres de la minorité, qui jugeaient une définition « inopportune », eurent quitté Rome plutôt que de voter contre.
+@ 8eb57e9a
+La saison 14 en un coup d’œil
