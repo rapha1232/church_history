@@ -1,0 +1,81 @@
+# ix-6 · français · traduit de l’anglais avec l’aide de l’IA
+@ cf27bebb
+Ce chapitre met côte à côte les positions catholique et orthodoxe orientale sur dix questions. Chaque entrée énonce la position telle qu’elle figure dans les documents faisant autorité de la tradition, retrace son développement et signale la diversité interne. Utilisez le filtre pour afficher un thème à la fois.
+@ 8aee9e11
+Une note sur les sources : pour l’Église catholique, l’enseignement des conciles, les définitions pontificales et le <em>Catéchisme de l’Église catholique</em> (1992/1997) obligent d’une manière qui n’a pas d’équivalent exact chez les orthodoxes. Les positions orthodoxes sont tirées des conciles, du consensus patristique et de textes largement reçus comme l’<em>Encyclique des patriarches orientaux</em> (1848). Les théologiens orthodoxes débattent eux-mêmes de l’autorité de certains d’entre eux, comme les « confessions » du XVIIe siècle. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 652828ea
+1. La primauté pontificale
+@ 37b8419d
+L’évêque de Rome, comme successeur de Pierre, détient une <button type="button" class="gl" data-term="primacy">primauté</button> non seulement d’honneur mais de juridiction, d’institution divine (Vatican I, <em>Pastor aeternus</em>, 1870, ch. 1–3). Elle s’exerce collégialement avec les évêques (Vatican II, <em>Lumen gentium</em> 22).<sup class="fn"><a id="fnr-ix-6-1" href="#fn-ix-6-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ efb5c1b1
+Rome tenait selon les canons la première place (<em>presbeia</em>) dans la communion des Églises. Depuis le schisme, cette place revient chez les orthodoxes à Constantinople. La primauté existe à tous les niveaux, mais comme présidence au sein d’un <button type="button" class="gl" data-term="synod">synode</button>, non comme autorité sur lui. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 8802c1ad
+2. La juridiction universelle
+@ e9e52fc6 q
+Le pape a « sur toute l’Église un pouvoir plénier, suprême et universel, qu’il peut toujours exercer librement » (<em>Lumen gentium</em> 22, paraphrasant Vatican I). Ce pouvoir est ordinaire et immédiat sur toutes les Églises et tous les fidèles.<sup class="fn"><a id="fnr-ix-6-2" href="#fn-ix-6-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 981f5176
+Aucun évêque n’a juridiction dans l’Église d’un autre. Chaque Église locale est pleinement l’Église. Les Églises autocéphales se gouvernent par leurs propres synodes. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 56a036c7
+3. L’infaillibilité
+@ 3344f618
+Quand le pape définit <em>ex cathedra</em> une doctrine de foi ou de mœurs, il jouit de l’infaillibilité dont le Christ a doté l’Église (<em>Pastor aeternus</em>, ch. 4). Le collège des évêques avec le pape, et les conciles œcuméniques, enseignent aussi infailliblement (<em>Lumen gentium</em> 25). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ f2ccda31
+L’Église dans son ensemble est gardée dans la vérité par le Saint-Esprit. Aucun évêque pris isolément n’est infaillible. Les conciles font autorité par leur <button type="button" class="gl" data-term="reception">réception</button> par toute l’Église. L’Encyclique de 1848 affirme que le gardien de la piété est le corps entier de l’Église, le peuple lui-même.<sup class="fn"><a id="fnr-ix-6-3" href="#fn-ix-6-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 51cb2775
+4. Le Filioque
+@ 0f5a1b1a q
+L’Esprit procède éternellement du Père et du Fils comme d’un seul principe (Lyon II, 1274 ; Florence, 1439). Le Père est la source de toute la Trinité. La formule grecque « par le Fils » est reconnue comme exprimant la même foi (Florence ; clarification du CPPUC, 1995). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 18188d4c
+L’Esprit procède (<em>ekporeuetai</em>) du Père seul comme unique cause. Le rôle du Fils peut s’exprimer comme une manifestation ou un rayonnement éternel (Blachernes, 1285). L’ajout unilatéral au symbole n’est pas canonique. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 0ab0437e
+5. Péché originel / ancestral
+@ 51649acc q
+Par le péché d’Adam, tous les humains naissent privés de la sainteté et de la justice originelles. C’est le « péché originel », un état « contracté » et non commis, que le baptême efface (concile de Trente, session 5 ; <em>Catéchisme</em> 404–405). La notion est façonnée par Augustin.<sup class="fn"><a id="fnr-ix-6-4" href="#fn-ix-6-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ d89646c4 q
+Les humains héritent des conséquences du péché ancestral (la mortalité, la corruption, la pente au péché), mais non de la culpabilité personnelle de l’acte d’Adam. Beaucoup d’auteurs orthodoxes préfèrent le terme de « péché ancestral » (<em>propatorikē hamartia</em>). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 1cc6d626
+6. Le purgatoire et la purification après la mort
+@ 7256734b
+Ceux qui meurent dans la grâce de Dieu mais imparfaitement purifiés subissent une purification après la mort. Les vivants les aident par la prière et l’<button type="button" class="gl" data-term="eucharist">eucharistie</button> (Lyon II ; Florence ; Trente, session 25 ; <em>Catéchisme</em> 1030–1032). L’image du feu est traditionnelle mais non définie.<sup class="fn"><a id="fnr-ix-6-5" href="#fn-ix-6-5" aria-label="Note 5">5</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ d63ab5bc
+La prière pour les morts est ancienne et constante, et les défunts sont aidés par les prières de l’Église. Les orthodoxes rejettent un lieu ou un état distinct de purification punitive acquittant la satisfaction, ainsi que le système des indulgences qui s’y rattache. Marc d’Éphèse le soutint à Ferrare (1438). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 6fff1e30
+7. L’Immaculée Conception
+@ 873d4de8
+Marie fut préservée de toute souillure du péché originel dès le premier instant de sa conception, par une grâce singulière en vue des mérites du Christ (Pie IX, <em>Ineffabilis Deus</em>, 8 décembre 1854).<sup class="fn"><a id="fnr-ix-6-6" href="#fn-ix-6-6" aria-label="Note 6">6</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 0705bbbe q
+Marie est la <em>Panagia</em>, la « toute sainte », et les orthodoxes fêtent sa conception (9 décembre). Le dogme est rejeté, comme inutile au regard de la conception orthodoxe du péché ancestral et comme impliquant que Marie fut soustraite à la condition humaine commune. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ fd3cf6ce
+8. La grâce et la déification
+@ fab8d107 q
+La grâce est une participation à la vie divine (<em>Catéchisme</em> 1996–1997, citant 2 P 1:4). La théologie occidentale a aussi développé une distinction entre la « grâce créée » (un habitus dans l’âme) et la grâce incréée (Dieu lui-même). Le langage de la déification est ancien en Occident aussi (Augustin ; Thomas d’Aquin, <em>ST</em> III q.1 a.2). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ eba066b8
+Le salut est <em>theosis</em> : participation réelle à Dieu par ses <button type="button" class="gl" data-term="energies">énergies</button> incréées, par l’Esprit, dans la vie sacramentelle et ascétique de l’Église. La notion latine de grâce créée est souvent critiquée. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 5359be78
+9. Essence et énergies
+@ d4c8566f
+Dieu est simple. Les distinctions en Dieu sont conceptuelles, non réelles (l’enseignement de Latran IV sur l’incompréhensibilité de Dieu ; la tradition thomiste). Les saints au ciel voient l’essence divine (Benoît XII, <em>Benedictus Deus</em>, 1336). Il n’existe aucune condamnation dogmatique du palamisme.<sup class="fn"><a id="fnr-ix-6-8" href="#fn-ix-6-8" aria-label="Note 8">8</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ 3bbe1e18
+L’essence de Dieu est absolument inconnaissable, même pour les bienheureux. Dieu est vraiment connu et participé dans ses énergies incréées, qui sont Dieu lui-même et non des effets créés (conciles de 1341–1351). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>
+@ e979a385
+10. Liturgie et discipline
+@ be016e3a
+Rite latin : pain azyme ; clergé célibataire en règle générale (avec des exceptions) ; confirmation normalement donnée par un évêque et, en bien des lieux, reportée à la fin de l’enfance ou à l’adolescence ; la communion sous une seule espèce est courante ; calendrier grégorien. Les Églises catholiques orientales suivent la pratique orientale. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 4a6176cb
+Pain levé ; prêtres et diacres mariés (évêques célibataires) ; chrismation et communion données aux enfants au baptême ; communion sous les deux espèces ; beaucoup d’Églises gardent le calendrier julien pour certaines fêtes ou pour toutes. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 2a4d72f7
+Une comparaison des doctrines aide catholiques et orthodoxes, qui partagent sacrements et symboles de foi, à voir tout ce qu’ils ont en commun.
+@ efa0357b
+À retenir
+@ 2d204f75
+Ce chapitre met côte à côte les positions catholique et orthodoxe orientale sur dix questions.
+@ b3fe9a50
+Une note sur les sources : pour l’Église catholique, l’enseignement des conciles, les définitions pontificales et le Catéchisme de l’Église catholique (1992/1997) obligent d’une manière qui n’a pas d’équivalent exact chez les orthodoxes.
+@ c139e14a
+L’évêque de Rome, comme successeur de Pierre, détient une primauté non seulement d’honneur mais de juridiction, d’institution divine (Vatican I, Pastor aeternus, 1870, ch. 1–3).
+@ 136add65
+La saison 9 en un coup d’œil

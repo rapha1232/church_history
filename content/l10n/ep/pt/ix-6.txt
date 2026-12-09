@@ -1,0 +1,81 @@
+# ix-6 · português · traduzido do inglês com ajuda de IA
+@ cf27bebb
+Este capítulo coloca lado a lado as posições católica e ortodoxa oriental sobre dez questões. Cada entrada expõe a posição tal como aparece em documentos autorizados da tradição, resume como se desenvolveu e assinala a diversidade interna. Use o filtro para mostrar um tema de cada vez.
+@ 8aee9e11
+Uma nota sobre as fontes: para a Igreja católica, o ensino dos concílios, as definições papais e o <em>Catecismo da Igreja Católica</em> (1992/1997) são vinculativos de um modo que não tem equivalente exato na ortodoxia. As posições ortodoxas são tiradas dos concílios, do consenso patrístico e de textos amplamente recebidos como a <em>Encíclica dos patriarcas orientais</em> (1848). Os próprios teólogos ortodoxos discutem a autoridade de alguns deles, como as "confissões" do século XVII. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 652828ea
+1. O primado papal
+@ 37b8419d
+O bispo de Roma, como sucessor de Pedro, tem um <button type="button" class="gl" data-term="primacy">primado</button> não só de honra mas de jurisdição, por instituição divina (Vaticano I, <em>Pastor aeternus</em>, 1870, caps. 1–3). Este exerce-se colegialmente com os bispos (Vaticano II, <em>Lumen gentium</em> 22).<sup class="fn"><a id="fnr-ix-6-1" href="#fn-ix-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ efb5c1b1
+Roma ocupava pelos cânones o primeiro lugar (<em>presbeia</em>) na comunhão das Igrejas. Depois do cisma, esse lugar pertence entre os ortodoxos a Constantinopla. O primado existe a todos os níveis, mas como presidência dentro de um <button type="button" class="gl" data-term="synod">sínodo</button>, não como autoridade sobre ele. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 8802c1ad
+2. A jurisdição universal
+@ e9e52fc6 q
+O papa tem "poder pleno, supremo e universal sobre toda a Igreja, que pode sempre exercer livremente" (<em>Lumen gentium</em> 22, parafraseando o Vaticano I). Este poder é ordinário e imediato sobre todas as Igrejas e fiéis.<sup class="fn"><a id="fnr-ix-6-2" href="#fn-ix-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 981f5176
+Nenhum bispo tem jurisdição na Igreja de outro. Cada Igreja local é plenamente a Igreja. As Igrejas autocéfalas governam-se pelos seus próprios sínodos. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 56a036c7
+3. A infalibilidade
+@ 3344f618
+Quando o papa define <em>ex cathedra</em> uma doutrina de fé ou de costumes, goza da infalibilidade com que Cristo dotou a Igreja (<em>Pastor aeternus</em>, cap. 4). O colégio dos bispos com o papa, e os concílios ecuménicos, ensinam também infalivelmente (<em>Lumen gentium</em> 25). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ f2ccda31
+A Igreja no seu conjunto é preservada na verdade pelo Espírito Santo. Nenhum bispo individual é infalível. Os concílios têm autoridade pela sua <button type="button" class="gl" data-term="reception">receção</button> por toda a Igreja. A Encíclica de 1848 afirma que o guardião da piedade é o corpo inteiro da Igreja, o próprio povo.<sup class="fn"><a id="fnr-ix-6-3" href="#fn-ix-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 51cb2775
+4. O Filioque
+@ 0f5a1b1a q
+O Espírito procede eternamente do Pai e do Filho como de um só princípio (Lyon II, 1274; Florença, 1439). O Pai é a fonte de toda a Trindade. Reconhece-se que a fórmula grega "pelo Filho" exprime a mesma fé (Florença; esclarecimento do PCPUC, 1995). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 18188d4c
+O Espírito procede (<em>ekporeuetai</em>) só do Pai como única causa. O papel do Filho pode exprimir-se como uma manifestação ou um resplandecer eterno (Blaquernas, 1285). O acréscimo unilateral ao credo não é canónico. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 0ab0437e
+5. Pecado original / ancestral
+@ 51649acc q
+Pelo pecado de Adão, todos os seres humanos nascem privados da santidade e da justiça originais. É o "pecado original", um estado "contraído" e não cometido, que o batismo apaga (Concílio de Trento, sessão 5; <em>Catecismo</em> 404–405). O conceito é moldado por Agostinho.<sup class="fn"><a id="fnr-ix-6-4" href="#fn-ix-6-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ d89646c4 q
+Os seres humanos herdam as consequências do pecado ancestral (a mortalidade, a corrupção, a inclinação para o pecado), mas não a culpa pessoal pelo ato de Adão. Muitos autores ortodoxos preferem o termo "pecado ancestral" (<em>propatorikē hamartia</em>). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 1cc6d626
+6. O purgatório e a purificação depois da morte
+@ 7256734b
+Os que morrem na graça de Deus mas imperfeitamente purificados passam por uma purificação depois da morte. Os vivos ajudam-nos pela oração e pela <button type="button" class="gl" data-term="eucharist">eucaristia</button> (Lyon II; Florença; Trento, sessão 25; <em>Catecismo</em> 1030–1032). A imagem do fogo é tradicional mas não está definida.<sup class="fn"><a id="fnr-ix-6-5" href="#fn-ix-6-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ d63ab5bc
+A oração pelos defuntos é antiga e constante, e os falecidos são ajudados pelas orações da Igreja. Os ortodoxos rejeitam um lugar ou estado distinto de purificação punitiva em pagamento da satisfação, e o sistema de indulgências que lhe está associado. Marcos de Éfeso defendeu-o em Ferrara (1438). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 6fff1e30
+7. A Imaculada Conceição
+@ 873d4de8
+Maria foi preservada de toda a mancha do pecado original desde o primeiro instante da sua conceição, por uma graça singular em vista dos méritos de Cristo (Pio IX, <em>Ineffabilis Deus</em>, 8 de dezembro de 1854).<sup class="fn"><a id="fnr-ix-6-6" href="#fn-ix-6-6" aria-label="Nota 6">6</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 0705bbbe q
+Maria é a <em>Panagia</em>, a "toda santa", e os ortodoxos celebram a sua conceição (9 de dezembro). O dogma é rejeitado, por desnecessário dada a compreensão ortodoxa do pecado ancestral e por implicar que Maria foi retirada da condição humana comum. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ fd3cf6ce
+8. A graça e a deificação
+@ fab8d107 q
+A graça é uma participação na vida divina (<em>Catecismo</em> 1996–1997, citando 2 Pe. 1:4). A teologia ocidental desenvolveu também uma distinção entre a "graça criada" (um hábito na alma) e a graça incriada (o próprio Deus). A linguagem da deificação é antiga também no Ocidente (Agostinho; Tomás de Aquino, <em>ST</em> III q.1 a.2). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ eba066b8
+A salvação é <em>theosis</em>: participação real em Deus através das suas <button type="button" class="gl" data-term="energies">energias</button> incriadas, pelo Espírito, na vida sacramental e ascética da Igreja. O conceito latino de graça criada é muitas vezes criticado. <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 5359be78
+9. Essência e energias
+@ d4c8566f
+Deus é simples. As distinções em Deus são conceptuais, não reais (o ensino de Latrão IV sobre a incompreensibilidade de Deus; a tradição tomista). Os santos no céu veem a essência divina (Bento XII, <em>Benedictus Deus</em>, 1336). Não há condenação dogmática do palamismo.<sup class="fn"><a id="fnr-ix-6-8" href="#fn-ix-6-8" aria-label="Nota 8">8</a></sup> <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ 3bbe1e18
+A essência de Deus é absolutamente incognoscível, mesmo para os bem-aventurados. Deus é verdadeiramente conhecido e participado nas suas energias incriadas, que são o próprio Deus e não efeitos criados (concílios de 1341–1351). <button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ e979a385
+10. Liturgia e disciplina
+@ be016e3a
+Rito latino: pão ázimo; clero celibatário como regra (com exceções); crisma normalmente dado por um bispo e, em muitos lugares, adiado para o fim da infância ou a adolescência; a comunhão sob uma só espécie é comum; calendário gregoriano. As Igrejas católicas orientais seguem a prática oriental. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 4a6176cb
+Pão levedado; padres e diáconos casados (bispos celibatários); crismação e comunhão dadas às crianças no batismo; comunhão sob as duas espécies; muitas Igrejas mantêm o calendário juliano para algumas festas ou para todas. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 2a4d72f7
+Uma comparação da doutrina ajuda católicos e ortodoxos, que partilham sacramentos e credos, a ver quanto têm em comum.
+@ efa0357b
+Ideias principais
+@ 2d204f75
+Este capítulo coloca lado a lado as posições católica e ortodoxa oriental sobre dez questões.
+@ b3fe9a50
+Uma nota sobre as fontes: para a Igreja católica, o ensino dos concílios, as definições papais e o Catecismo da Igreja Católica (1992/1997) são vinculativos de um modo que não tem equivalente exato na ortodoxia.
+@ c139e14a
+O bispo de Roma, como sucessor de Pedro, tem um primado não só de honra mas de jurisdição, por instituição divina (Vaticano I, Pastor aeternus, 1870, caps. 1–3).
+@ 136add65
+A temporada 9 num relance
