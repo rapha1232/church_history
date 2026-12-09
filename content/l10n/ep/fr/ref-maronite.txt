@@ -1,0 +1,145 @@
+# ref-maronite · français · traduit de l’anglais avec l’aide de l’IA
+@ 3a522eae
+Référence · Culte
+@ 57c841bd
+L’Église syro-maronite d’Antioche prie dans la tradition des chrétiens de langue syriaque d’Antioche et des montagnes du Liban, en pleine communion avec l’Église de Rome, une communion que les maronites affirment n’avoir jamais rompue. Cette page montre comment s’ordonne son Eucharistie, la sainte Qurbono, comment se déroule sa prière quotidienne et comment tourne son année, avec la célébration et les lectures du jour.
+@ e54ff9d9
+Aujourd’hui dans l’année maronite
+@ 9a26ead1
+<button type="button" class="btn-sm" data-mropen="today">Lectures du jour</button><a class="btn-sm" href="#ref-calendar~maronite">Tous les dimanches de l’année</a>
+@ c63ade2d
+L’Église
+@ 21d7526a
+Les maronites tirent leur nom de saint Maron, prêtre ermite qui vécut en plein air sur une colline près de Cyr, dans le nord de la Syrie, et mourut vers 410. Ses disciples fondèrent le monastère de Saint-Maron sur l’Oronte, et la communauté qui grandit autour de lui resta fidèle au concile de Chalcédoine dans une région où beaucoup ne l’étaient pas. À la fin du VIIᵉ siècle, le siège d’Antioche étant vacant, la communauté choisit son propre patriarche ; la tradition désigne saint Jean Maron comme le premier. Pressés par la guerre et la controverse, les maronites s’établirent dans les vallées du mont Liban, qui devint le cœur de l’Église.
+@ 1473e9a9
+Aujourd’hui le Patriarche d’Antioche et de tout l’Orient réside à Bkerké, au nord de Beyrouth, en hiver, et à Dimane, dans la vallée de la Qadisha, en été. Il y a plus de maronites hors du Liban qu’au Liban : des éparchies existent dans les Amériques, en Australie, en Europe et en Afrique. L’Église est l’une des Églises catholiques orientales, avec son propre droit, sa liturgie et son synode d’évêques ; ses prêtres peuvent se marier avant l’ordination.
+@ f3e88eb1
+Sa langue liturgique est le syriaque, l’araméen d’Édesse, qui garde bien des mots prononcés par Jésus ; l’essentiel de l’office se dit aujourd’hui en arabe ou dans la langue du peuple, mais les paroles de l’institution, de nombreux hymnes et les grandes réponses sont souvent encore chantés en syriaque.
+@ 0fc6c888
+L’ordre de la Qurbono
+@ 17bf14ac
+Qurbono (en arabe Quddas) signifie « offrande ». L’ordre ci-dessous suit le missel maronite en usage ; les paroisses varient dans ce qui est chanté et ce qui est dit.
+@ aed8feeb
+<b>La préparation des offrandes</b> Le prêtre prépare le pain et le vin à l’autel avant le début de l’office, avec des prières qui rappellent le sacrifice du Christ.
+@ 49d00df0 q
+<b>L’entrée</b> La procession vers l’autel, l’hymne d’ouverture et la gloire à la Trinité ; le célébrant salue le peuple par « La paix soit avec vous ».
+@ f82293fc
+<b>Le Hoosoyo</b> La « prière du pardon », centre de l’office syriaque de la Parole : une introduction (le Proemion), une longue prière de louange et de supplication (le Sedro) pendant que monte l’encens, un hymne (le Qolo) et la prière de l’encens (l’Etro).
+@ 828fe9be q
+<b>Le Trisagion</b> « Saint es-tu, ô Dieu ; saint es-tu, Tout-Puissant ; saint es-tu, Immortel », chanté trois fois, souvent en syriaque : Qadeeshat Aloho.
+@ 001264a7
+<b>Le Mazmooro</b> Un psaume chanté avant l’Épître.
+@ 5c9c1862
+<b>L’Épître</b> Une lecture de saint Paul (ou d’un autre apôtre) ; le dimanche, une lecture de l’Ancien Testament peut la précéder.
+@ 3506374b
+<b>L’Alléluia et l’Évangile</b> L’Évangile est annoncé avec l’encens et les cierges et lu par le prêtre ou le diacre ; une homélie suit.
+@ a7fb01a4
+<b>Le Credo</b> Le symbole de Nicée, dit par tous.
+@ e5084bf3
+<b>Le transfert des dons</b> Le célébrant porte les dons au centre de l’autel et dit la Prière du Voile, puis se lave les mains et demande au peuple de prier pour lui.
+@ 8ded6669
+<b>Le baiser de paix</b> La paix est prise à l’autel et passe du célébrant aux servants, puis de personne à personne dans toute l’église, de main en main.
+@ eb5dd343 q
+<b>L’anaphore</b> La grande prière d’offrande : l’action de grâce et le Sanctus, les paroles du Seigneur sur le pain et la coupe, le mémorial de sa mort et de sa résurrection, l’invocation de l’Esprit Saint (le peuple répond « Aneen, Moran », « Exauce-nous, Seigneur ») et les intercessions pour les vivants et les défunts.
+@ 1b8f87ee
+<b>La fraction et la consignation</b> Le prêtre rompt le pain consacré et en marque la coupe, en priant sur l’union du corps et du sang.
+@ 51c4e59b q
+<b>Le Notre Père et l’élévation</b> « Les choses saintes aux saints », et la réponse : un seul Père saint, un seul Fils saint, un seul Esprit Saint.
+@ 4e772d97
+<b>La communion</b> Le plus souvent par intinction : l’hostie est trempée dans le précieux sang et donnée sur la langue.
+@ 0241f39a
+<b>Action de grâce et envoi</b> Une prière d’action de grâce, l’envoi et la bénédiction, et souvent l’adieu du prêtre à l’autel, qu’il baise en partant.
+@ f66f7719
+Anaphores
+@ e79e8a2a
+Comme les autres Églises syriaques, l’Église maronite garde plusieurs anaphores, chacune portant le nom d’un apôtre ou d’un Père de l’Église ; le missel en donne quelques-unes pour l’usage courant. Les plus connues sont l’anaphore des Douze Apôtres et celle de saint Jacques, frère du Seigneur, que les Églises syriaques ont en commun. La plus ancienne est la Troisième Anaphore de saint Pierre, appelée Sharrar d’après son premier mot (« Affermis… ») : elle est très proche de l’anaphore d’Addaï et Mari de l’Église de l’Orient, l’une des plus anciennes prières eucharistiques encore en usage.
+@ 812ec557
+La prière quotidienne
+@ 48cedb23
+L’Office divin, en syriaque Shhimto (« simple », le livre des jours ordinaires) et Fenqitho (le livre des fêtes), suit l’ancien ordre syriaque des heures. Le jour commence le soir.
+@ 5d6a82d6
+Ramsho
+@ d5d76bf3
+Prière du soir, au coucher du soleil.
+@ 02654f8e
+Sootoro
+@ f182bd66
+Prière de la nuit avant le sommeil (« protection »).
+@ dd3ae170
+Lilyo
+@ 68b43eba
+La vigile de la nuit.
+@ 5d724acd
+Safro
+@ ac21783b
+Prière du matin, à l’aube.
+@ df461a0b
+Tierce, sexte et none
+@ c81f6458
+Courtes prières au fil de la journée, souvent dites ensemble à midi.
+@ 99260074
+Chaque heure est faite des mêmes éléments que l’office de la Parole : psaumes, le Hoosoyo avec son Sedro et l’encens, les hymnes Qolo et le Bo‘utho, supplications dans les mètres de saint Éphrem et de Jacques de Saroug. Beaucoup de maronites prient aussi le chapelet et l’angélus.
+@ bf8fafec
+Lisez les poèmes de saint Éphrem et d’Aphraate dans la <a href="#ref-texts">bibliothèque de textes</a>.
+@ de0bf35e
+L’année liturgique
+@ aedee205
+L’année maronite commence début novembre avec le dimanche de la Consécration de l’Église et parcourt huit temps. Les dates ci-dessous sont celles de cette année.
+@ 3b91a3e3
+Fêtes de l’Église maronite
+@ bc5d79e1
+<b>9 février</b> Saint Maron, père de l’Église.
+@ 652198f0
+<b>2 mars</b> Saint Jean Maron, premier patriarche.
+@ 43a7a807
+<b>23 mars</b> Sainte Rafqa (Rebecca), moniale de Himlaya, canonisée en 2001.
+@ a1b0216f
+<b>Premier dimanche de mai</b> Notre-Dame du Liban, au sanctuaire de Harissa.
+@ 019f7172
+<b>Troisième dimanche de juillet</b> Saint Charbel Makhlouf, ermite d’Annaya (mort en 1898).
+@ ee3e02d4
+<b>15 août</b> L’Assomption, Notre-Dame de la Vigne (des récoltes).
+@ 0935f661
+<b>14 septembre</b> L’Exaltation de la Sainte Croix, qui ouvre le dernier temps.
+@ 24b90b89
+<b>14 décembre</b> Saint Nimatullah Kassab Al-Hardini, moine et enseignant.
+@ 8f38660b
+D’autres saints figurent dans <a href="#ref-calendar">Saints et fêtes</a> : choisissez-y le calendrier maronite pour voir les dimanches de l’année, chacun avec ses lectures.
+@ be47b281
+Mots que vous entendrez
+@ cead680c
+Qurbono
+@ c5ce0931
+L’Eucharistie (« offrande »).
+@ fc7b6363
+Qadeeshat Aloho
+@ dbb51f8b q
+« Saint es-tu, ô Dieu », le Trisagion.
+@ a2624965
+Hoosoyo
+@ 9b273139
+La prière du pardon, avec l’encens.
+@ 59df7f13
+Sedro
+@ 2bcf9264
+Sa longue prière centrale (« rang, ordre »).
+@ b911e106
+Mazmooro
+@ 40746ba1
+Le psaume avant l’Épître.
+@ 71d9c1db
+Barekhmor
+@ f96d89c1
+« Bénis, mon seigneur » : le servant demande la bénédiction du célébrant.
+@ 9a553c8d
+Aneen, Moran
+@ 0a7f7379 q
+« Exauce-nous, Seigneur », à l’invocation de l’Esprit.
+@ 3931bc2f
+Bkerke
+@ 2fd00706
+Le siège du patriarche.
+@ 57ecc3ca
+Les mêmes choses dans quatre traditions : <a href="#ref-rites">Un rite, plusieurs noms</a> · <a href="#ref-buildings">L’Eucharistie comparée</a>.
+@ 9dee1f3b
+Rédigé pour cette édition à partir de l’ordre publié du missel maronite et des présentations courantes du rite syriaque ; aucun texte liturgique n’est reproduit. Calendrier et lectures : les calendriers liturgiques de l’éparchie maronite de Saint-Maron de Brooklyn et de l’éparchie de Saint-Maron du Canada, qui suivent la Commission liturgique patriarcale.

@@ -34,7 +34,7 @@ SRC = os.path.join(ROOT, 'content', 'l10n', 'ep')
 OUT = os.path.join(ROOT, 'site', 'l10n', 'ep')
 LANGS = ['es', 'pt', 'fr', 'ar']
 BLOCK = {'p', 'h3', 'h4', 'li', 'figcaption', 'dt', 'dd'}
-SKIP = {'coldopen', 'cast', 'strip', 'notes', 'quick', 'upnext'}
+SKIP = {'coldopen', 'cast', 'strip', 'notes', 'quick', 'upnext', 'l10n-skip'}   # l10n-skip: a part the page fills in by script
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 # The public-domain Bible quoted in each language: name, and where its text comes from (an eBible.org VPL download,
 # or the app's own copy). Only the verses the episodes quote are kept, in content/l10n/ep/bible/<edition>.txt.
@@ -45,7 +45,7 @@ KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-p
 
 
 # Reference pages whose text is written in the page itself (not built by a script), translated the same way.
-PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html'}
+PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html', 'reference/ref-maronite.html'}
 
 
 def pages():

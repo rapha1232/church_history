@@ -79,7 +79,7 @@ function episode(a){
   box.innerHTML = '<p class="l10n-k">' + esc(WORDS[L.lang][0]) + '</p><h3>' + esc(t[0]) + '</h3><p>' + esc(t[1]) + '</p><p class="l10n-note">' + esc(a.dataset.l10n === L.lang ? EPW[L.lang][0] : WORDS[L.lang][1]) + '</p>';
 }
 /* ---------- whole episodes (tools/l10n_ep.py): the same blocks, in document order, as the build picks ---------- */
-var EPL = {}, EPWAIT = {}, BLK = "p, h3, h4, li, figcaption, dt, dd", NOT = ".coldopen, .cast, .strip, .notes, .quick, .upnext, .l10n-sum, .dv-further";
+var EPL = {}, EPWAIT = {}, BLK = "p, h3, h4, li, figcaption, dt, dd", NOT = ".coldopen, .cast, .strip, .notes, .quick, .upnext, .l10n-sum, .dv-further, .l10n-skip";
 function blocks(a){ return $$(BLK, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(BLK)); }); }
 window.__L10NEP = function(d){ var k = d.lang + "/" + d.id; EPL[k] = d; (EPWAIT[k] || []).forEach(function(f){ f(d); }); EPWAIT[k] = []; };
 function epLoad(lang, id, cb){
