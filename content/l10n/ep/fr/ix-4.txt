@@ -1,0 +1,63 @@
+# ix-4 · français · traduit de l’anglais avec l’aide de l’IA
+@ 48fbd117
+Le IIe concile de Lyon (1274)
+@ 995fd418 q
+Michel VIII était menacé par les projets de Charles d’Anjou de restaurer l’Empire latin. Il rechercha la protection pontificale par l’union des Églises. À la quatrième session du IIe concile de Lyon (6 juillet 1274), ses envoyés, menés par Georges Acropolite, présentèrent en son nom une profession de foi. Elle acceptait le <button type="button" class="gl" data-term="filioque">Filioque</button>, le purgatoire, les sept sacrements et la <button type="button" class="gl" data-term="primacy">primauté</button> romaine, et le clergé grec chanta le symbole avec le Filioque. La constitution du concile sur le Saint-Esprit définit la procession « du Père et du Fils … non comme de deux principes, mais comme d’un seul principe ».<sup class="fn"><a id="fnr-ix-4-1" href="#fn-ix-4-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ cbad5f79 q
+L’union fut imposée à Constantinople contre une résistance acharnée. Le <button type="button" class="gl" data-term="patriarch">patriarche</button> unioniste Jean Beccos fut installé en 1275. Michel VIII fut excommunié par le pape Martin IV en 1281, pour des raisons politiques, et mourut en 1282. Son fils Andronic II répudia aussitôt l’union. Un concile aux Blachernes (1285) condamna Beccos et adopta le <em>Tomus</em> du patriarche Grégoire II de Chypre. Celui-ci reconnaissait une « manifestation » éternelle de l’Esprit par le Fils tout en rejetant le Filioque comme cause. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 550bd518
+<b>Chute de Constantinople</b> — Conquête ottomane de la capitale byzantine en 1453
+@ ce6df376
+Interlude : la controverse hésychaste (1337–1351)
+@ eca63cd6
+Barlaam de Calabre, un Grec d’Italie du Sud, attaqua la prétention des moines hésychastes de l’Athos à voir la lumière incréée de la Transfiguration du Christ. Grégoire Palamas les défendit en distinguant l’essence inconnaissable de Dieu (<em>ousia</em>) de ses <button type="button" class="gl" data-term="energies">énergies</button> incréées (<em>energeiai</em>), auxquelles on participe vraiment à Dieu. Des conciles tenus à Constantinople en 1341, 1347 et 1351 donnèrent raison à Palamas. Barlaam et Akindynos, qui citaient Thomas d’Aquin et la <button type="button" class="gl" data-term="scholasticism">scolastique</button> occidentale, furent condamnés. Le palamisme devint un élément caractéristique de la théologie orthodoxe et, plus tard, un point de différence théologique entre l’Orient et l’Occident (<a href="#ix-6">ch. 6</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 85241f53
+Ferrare-Florence (1438–1439)
+@ 984d4559
+Au XVe siècle, les Ottomans avaient réduit Byzance à Constantinople et à quelques territoires. L’empereur Jean VIII Paléologue, le patriarche Joseph II et une délégation de quelque 700 personnes, dont des évêques représentant les autres patriarches et l’Église russe (conduite par le <button type="button" class="gl" data-term="metropolitan">métropolite</button> Isidore de Kiev), vinrent en Italie. Le concile s’ouvrit à Ferrare en avril 1438 et se transporta à Florence en janvier 1439. Il devait aussi compter avec le concile rival de Bâle. À la différence de Lyon, il donna lieu à plus d’un an de véritable débat théologique sur le purgatoire, le Filioque (sa doctrine comme son ajout), les <button type="button" class="gl" data-term="azymes">azymes</button> et la primauté. Les figures majeures en furent Bessarion de Nicée, l’unioniste Isidore et Marc Eugénikos d’Éphèse, chef de l’opposition. Le patriarche Joseph II mourut à Florence le 10 juin 1439.<sup class="fn"><a id="fnr-ix-4-2" href="#fn-ix-4-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 1fa6a42e
+Le décret d’union, <em>Laetentur caeli</em>, fut signé et promulgué le 6 juillet 1439. En résumé <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> :
+@ 6686f15f q
+<strong>Filioque.</strong> La doctrine latine fut déclarée légitime, expliquée comme équivalente au « par le Fils » grec, le Père étant la source. L’ajout au symbole fut déclaré licite. Les Grecs n’étaient pas tenus de l’employer.
+@ 4c4b9cc2
+<strong>Le pain.</strong> Le pain levé comme le pain azyme sont valides.
+@ 3f62c693
+<strong>Le purgatoire.</strong> Les âmes qui meurent dans l’amour de Dieu avant d’avoir achevé la satisfaction sont purifiées après la mort et aidées par les prières des vivants. Le décret évita l’image du feu, à laquelle les Grecs s’opposaient.
+@ 6e7cccbe q
+<strong>La primauté.</strong> Le pontife romain détient la primauté sur le monde entier comme successeur de Pierre, avec plein pouvoir de gouverner l’Église universelle, « comme cela est contenu aussi dans les actes des conciles œcuméniques et dans les saints canons ». Les droits et privilèges des patriarches orientaux furent réservés.
+@ 2baf2fc7
+Marc d’Éphèse fut le seul des évêques grecs à refuser de signer. Il est vénéré comme saint dans l’Église orthodoxe. L’union fut rejetée par la plupart du clergé et du peuple de Constantinople et par Moscou, où Isidore fut arrêté à son retour en 1441. Elle ne fut proclamée à Sainte-Sophie que le 12 décembre 1452. Le 29 mai 1453, Constantinople tomba aux mains de Mehmed II. En 1454, le sultan installa comme patriarche Gennade Scholarios, ancien unioniste devenu adversaire de l’union. Un <button type="button" class="gl" data-term="synod">synode</button> de Constantinople en 1484 répudia formellement Florence.<sup class="fn"><a id="fnr-ix-4-3" href="#fn-ix-4-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 24be08e4
+Parmi les explications :
+@ 6f06ee34
+La mémoire populaire de 1204.
+@ ec968a1e
+Le sentiment que les Grecs avaient signé sous la contrainte politique et dans l’espoir d’une aide militaire venue trop tard (la croisade de Varna, 1444, finit en désastre).
+@ ef72820e
+La résistance des moines et du bas clergé menée par les disciples de Marc.
+@ f4dc2602
+L’ambiguïté du décret : les Latins y lurent l’acceptation par l’Orient de la doctrine latine ; les unionistes grecs, la reconnaissance par les Latins de la tradition orientale.
+@ af51bcde
+Il ne tint pas compte de la manière dont les Églises orientales reçoivent un concile : par l’acceptation de toute l’Église, et non par les seules signatures des délégués.<sup class="fn"><a id="fnr-ix-4-4" href="#fn-ix-4-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ cbeb5172
+<b>Bessarion</b> — Jean Bessarion (1395-1472) ; cardinal, théologien byzantin, humaniste, philosophe
+@ 655833c6
+Les unions ultérieures
+@ cc3db911
+Florence devint le modèle d’unions partielles ultérieures, dans lesquelles des communautés orientales entrèrent en communion avec Rome tout en gardant leur liturgie et leur discipline. Ainsi l’Union de Brest (1595–96) avec les évêques ruthènes de la République des Deux Nations, l’Union d’Oujhorod (1646) et la division <button type="button" class="gl" data-term="melkite">melkite</button> de 1724. Ces unions ont donné naissance aux Églises catholiques orientales actuelles. Les critiques orthodoxes appellent ces unions « <button type="button" class="gl" data-term="uniatism">uniatisme</button> ». Le document de Balamand (1993) de la Commission mixte rejeta l’uniatisme comme méthode pour l’avenir, tout en reconnaissant le droit à l’existence des Églises catholiques orientales existantes. En 1755, les patriarches de Constantinople, d’Alexandrie et de Jérusalem exigèrent que les convertis latins soient rebaptisés. C’était le signe de l’ampleur de l’éloignement. Ces évolutions sont traitées dans le volume XIII. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 7ad2dc0d
+Les échecs des réunions de Lyon et de Florence expliquent la prudence orthodoxe envers une union sans l’accord du peuple.
+@ efa0357b
+À retenir
+@ 8d055e5b
+<b>Le IIe concile de Lyon (1274).</b> Michel VIII était menacé par les projets de Charles d’Anjou de restaurer l’Empire latin.
+@ ff97360b
+<b>Interlude : la controverse hésychaste (1337–1351).</b> Barlaam de Calabre, un Grec d’Italie du Sud, attaqua la prétention des moines hésychastes de l’Athos à voir la lumière incréée de la Transfiguration du Christ.
+@ 7e781860
+<b>Ferrare-Florence (1438–1439).</b> Au XVe siècle, les Ottomans avaient réduit Byzance à Constantinople et à quelques territoires.
+@ 136add65
+La saison 9 en un coup d’œil

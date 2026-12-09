@@ -1,0 +1,63 @@
+# ix-4 · português · traduzido do inglês com ajuda de IA
+@ 48fbd117
+O II Concílio de Lyon (1274)
+@ 995fd418 q
+Miguel VIII via-se ameaçado pelos planos de Carlos de Anjou de restaurar o Império latino. Procurou a proteção papal através da união das Igrejas. Na quarta sessão do II Concílio de Lyon (6 de julho de 1274), os seus enviados, chefiados por Jorge Acropolita, apresentaram em seu nome uma profissão de fé. Aceitava o <button type="button" class="gl" data-term="filioque">Filioque</button>, o purgatório, os sete sacramentos e o <button type="button" class="gl" data-term="primacy">primado</button> romano, e o clero grego cantou o credo com o Filioque. A constituição do concílio sobre o Espírito Santo definiu a processão "do Pai e do Filho … não como de dois princípios, mas como de um só princípio".<sup class="fn"><a id="fnr-ix-4-1" href="#fn-ix-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ cbad5f79 q
+A união foi imposta em Constantinopla contra uma resistência feroz. O <button type="button" class="gl" data-term="patriarch">patriarca</button> unionista João Beccos foi instalado em 1275. Miguel VIII foi excomungado pelo papa Martinho IV em 1281, por razões políticas, e morreu em 1282. O seu filho Andrónico II repudiou a união de imediato. Um concílio em Blaquernas (1285) condenou Beccos e adotou o <em>Tomus</em> do patriarca Gregório II de Chipre. Este reconhecia uma "manifestação" eterna do Espírito por meio do Filho, rejeitando ao mesmo tempo o Filioque como causa. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 550bd518
+<b>Queda de Constantinopla</b> — Conquista otomana da capital bizantina em 1453
+@ ce6df376
+Interlúdio: a controvérsia hesicasta (1337–1351)
+@ eca63cd6
+Barlaão da Calábria, um grego do sul de Itália, atacou a pretensão dos monges hesicastas do Monte Atos de verem a luz incriada da Transfiguração de Cristo. Gregório Palamás defendeu-os distinguindo a essência incognoscível de Deus (<em>ousia</em>) das suas <button type="button" class="gl" data-term="energies">energias</button> incriadas (<em>energeiai</em>), nas quais Deus é verdadeiramente participado. Concílios em Constantinopla em 1341, 1347 e 1351 apoiaram Palamás. Barlaão e Acindino, que citavam Tomás de Aquino e a <button type="button" class="gl" data-term="scholasticism">escolástica</button> ocidental, foram condenados. O palamismo tornou-se um elemento definidor da teologia ortodoxa e, mais tarde, um ponto de diferença teológica entre Oriente e Ocidente (<a href="#ix-6">cap. 6</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 85241f53
+Ferrara-Florença (1438–1439)
+@ 984d4559
+No século XV os otomanos tinham reduzido Bizâncio a Constantinopla e a poucos territórios. O imperador João VIII Paleólogo, o patriarca José II e uma delegação de cerca de 700 pessoas, incluindo bispos que representavam os outros patriarcas e a Igreja russa (chefiada pelo <button type="button" class="gl" data-term="metropolitan">metropolita</button> Isidoro de Kiev), vieram a Itália. O concílio abriu em Ferrara em abril de 1438 e mudou-se para Florença em janeiro de 1439. Tinha também de enfrentar o concílio rival de Basileia. Ao contrário de Lyon, envolveu mais de um ano de verdadeiro debate teológico sobre o purgatório, o Filioque (tanto a doutrina como o acréscimo), os <button type="button" class="gl" data-term="azymes">ázimos</button> e o primado. As figuras principais foram Bessarião de Niceia, o unionista Isidoro e Marcos Eugénico de Éfeso, líder da oposição. O patriarca José II morreu em Florença a 10 de junho de 1439.<sup class="fn"><a id="fnr-ix-4-2" href="#fn-ix-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 1fa6a42e
+O decreto de união, <em>Laetentur caeli</em>, foi assinado e promulgado a 6 de julho de 1439. Em resumo <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>:
+@ 6686f15f q
+<strong>Filioque.</strong> A doutrina latina foi declarada legítima, explicada como equivalente ao "pelo Filho" grego, com o Pai como fonte. O acréscimo ao credo foi declarado lícito. Os gregos não foram obrigados a usá-lo.
+@ 4c4b9cc2
+<strong>O pão.</strong> Tanto o pão levedado como o ázimo são válidos.
+@ 3f62c693
+<strong>O purgatório.</strong> As almas que morrem no amor de Deus antes de completarem a satisfação são purificadas depois da morte e ajudadas pelas orações dos vivos. O decreto evitou a imagem do fogo, a que os gregos se opunham.
+@ 6e7cccbe q
+<strong>O primado.</strong> O romano pontífice tem o primado sobre todo o mundo como sucessor de Pedro, com pleno poder para governar a Igreja universal, "como se contém também nas atas dos concílios ecuménicos e nos sagrados cânones". Foram ressalvados os direitos e privilégios dos patriarcas orientais.
+@ 2baf2fc7
+Marcos de Éfeso foi o único dos bispos gregos que recusou assinar. É venerado como santo na Igreja ortodoxa. A união foi rejeitada pela maior parte do clero e do povo de Constantinopla e por Moscovo, onde Isidoro foi preso ao regressar em 1441. Só foi proclamada em Santa Sofia a 12 de dezembro de 1452. A 29 de maio de 1453 Constantinopla caiu perante Mehmed II. Em 1454 o sultão instalou como patriarca Genádio Escolário, antigo unionista tornado adversário da união. Um <button type="button" class="gl" data-term="synod">sínodo</button> de Constantinopla de 1484 repudiou formalmente Florença.<sup class="fn"><a id="fnr-ix-4-3" href="#fn-ix-4-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 24be08e4
+Entre as explicações contam-se:
+@ 6f06ee34
+A memória popular de 1204.
+@ ec968a1e
+A perceção de que os gregos tinham assinado sob coação política e na esperança de uma ajuda militar que chegou tarde demais (a cruzada de Varna, 1444, acabou em desastre).
+@ ef72820e
+A resistência dos monges e do baixo clero liderada pelos seguidores de Marcos.
+@ f4dc2602
+A ambiguidade do decreto: os latinos leram-no como aceitação oriental da doutrina latina; os unionistas gregos, como reconhecimento latino da tradição oriental.
+@ af51bcde
+Não teve em conta o modo como as Igrejas orientais recebem um concílio: pela aceitação de toda a Igreja, não só pelas assinaturas dos delegados.<sup class="fn"><a id="fnr-ix-4-4" href="#fn-ix-4-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ cbeb5172
+<b>Bessarião</b> — João Bessarião (1395-1472); cardeal, teólogo bizantino, humanista, filósofo
+@ 655833c6
+Uniões posteriores
+@ cc3db911
+Florença tornou-se o modelo de uniões parciais posteriores, em que comunidades orientais entraram em comunhão com Roma mantendo a sua liturgia e disciplina. Exemplos são a União de Brest (1595–96) com os bispos rutenos da República das Duas Nações, a União de Uzhhorod (1646) e a divisão <button type="button" class="gl" data-term="melkite">melquita</button> de 1724. Estas uniões deram origem às atuais Igrejas católicas orientais. Os críticos ortodoxos chamam a tais uniões "<button type="button" class="gl" data-term="uniatism">uniatismo</button>". O documento de Balamand (1993) da Comissão Mista rejeitou o uniatismo como método para o futuro, reconhecendo ao mesmo tempo o direito a existir das Igrejas católicas orientais existentes. Em 1755 os patriarcas de Constantinopla, Alexandria e Jerusalém exigiram que os convertidos latinos fossem rebatizados. Era um sinal de até onde tinha ido o afastamento. Estes desenvolvimentos são tratados no volume XIII. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 7ad2dc0d
+As reuniões falhadas de Lyon e Florença explicam a cautela ortodoxa perante uma união sem o acordo do povo.
+@ efa0357b
+Ideias principais
+@ 8d055e5b
+<b>O II Concílio de Lyon (1274).</b> Miguel VIII via-se ameaçado pelos planos de Carlos de Anjou de restaurar o Império latino.
+@ ff97360b
+<b>Interlúdio: a controvérsia hesicasta (1337–1351).</b> Barlaão da Calábria, um grego do sul de Itália, atacou a pretensão dos monges hesicastas do Monte Atos de verem a luz incriada da Transfiguração de Cristo.
+@ 7e781860
+<b>Ferrara-Florença (1438–1439).</b> No século XV os otomanos tinham reduzido Bizâncio a Constantinopla e a poucos territórios.
+@ 136add65
+A temporada 9 num relance
