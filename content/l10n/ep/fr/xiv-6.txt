@@ -1,0 +1,43 @@
+# xiv-6 · français · traduit de l’anglais avec l’aide de l’IA
+@ f2aa7920
+L’étude historico-critique de la Bible se développa à partir de Spinoza, de Richard Simon (prêtre catholique français, 1678) et des savants des Lumières, et s’épanouit dans les universités allemandes du XIXe siècle. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Principaux jalons :
+@ d6edffd1
+l’hypothèse documentaire du Pentateuque (Julius Wellhausen, 1878) ;
+@ 2b5baf5a
+la <em>Vie de Jésus</em> (1835) de David Friedrich Strauss, qui traitait les miracles des Évangiles comme des mythes ;
+@ dde88231
+la « quête du Jésus historique », passée en revue et close par Albert Schweitzer (1906).<sup class="fn"><a id="fnr-xiv-6-1" href="#fn-xiv-6-1" aria-label="Note 1">1</a></sup>
+@ 5e9ca1da
+<button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Les réponses couvrirent tout un éventail.
+@ 250d633d
+<strong>Le protestantisme libéral.</strong> Friedrich Schleiermacher (<em>De la religion</em>, 1799 ; <em>La Foi chrétienne</em>, 1821–22) fonda la religion sur le sentiment de dépendance absolue. Albrecht Ritschl et Adolf von Harnack (<em>L’Essence du christianisme</em>, 1900) insistèrent sur le royaume éthique de Dieu.<sup class="fn"><a id="fnr-xiv-6-2" href="#fn-xiv-6-2" aria-label="Note 2">2</a></sup>
+@ 8b0f570f
+<strong>Les réponses confessionnelles et conservatrices.</strong> Un confessionnalisme luthérien renouvelé ; la théologie de Princeton de Charles Hodge et B. B. Warfield, avec sa doctrine de l’inerrance de l’Écriture ; et plus tard les <em>Fundamentals</em> américains (1910–15), d’où le « fondamentalisme » tire son nom.
+@ 448cd1bf
+<strong>Les réponses catholiques.</strong> <em>Providentissimus Deus</em> (1893) de Léon XIII aborda prudemment l’étude biblique. Vint ensuite la « crise moderniste ». <em>Pascendi</em> (1907) de Pie X condamna le modernisme, et le serment antimoderniste (1910) fut imposé au clergé. Plus tard, <em>Divino afflante Spiritu</em> (1943) de Pie XII ouvrit la recherche catholique aux méthodes historiques.<sup class="fn"><a id="fnr-xiv-6-3" href="#fn-xiv-6-3" aria-label="Note 3">3</a></sup>
+@ 3100bd41
+<strong>La théologie orthodoxe</strong> aborda ces questions surtout à travers la philosophie religieuse russe (Khomiakov, Soloviev), puis le mouvement « néo-patristique » (<a href="#xv-6">XV.6</a>).
+@ dbba3500
+En profondeur
+@ 95c2964a
+De Reimarus aux Fundamentals
+@ 56526040
+La critique historique de la Bible naquit de questions du XVIIe siècle (Spinoza, Richard Simon) sur l’auteur du Pentateuque. En Allemagne, Lessing publia des fragments de Hermann Samuel Reimarus (1774–1778) soutenant que les disciples avaient inventé la résurrection. La Vie de Jésus (1835) de David Friedrich Strauss traita les miracles des Évangiles comme des mythes et lui coûta sa carrière. Les Prolégomènes (1878) de Julius Wellhausen donnèrent sa forme classique à l’hypothèse documentaire, qui voyait le Pentateuque composé de quatre sources (J, E, D, P), la loi sacerdotale étant tardive et non ancienne.
+@ 9f90d95c
+La théologie protestante libérale répondit en situant la religion dans l’expérience ou l’éthique. Friedrich Schleiermacher définit la religion comme le sentiment de dépendance absolue ; Albrecht Ritschl et Adolf von Harnack (L’Essence du christianisme, 1900) insistèrent sur le royaume de Dieu comme communauté éthique et sur la paternité de Dieu, et virent dans le dogme ultérieur une hellénisation de l’Évangile.
+@ 27ac1e51
+Les protestants conservateurs défendirent l’inspiration et l’autorité de l’Écriture. À Princeton, Charles Hodge et B. B. Warfield formulèrent la doctrine de l’inerrance des manuscrits originaux. Les Fundamentals (1910–1915), une série d’essais, donnèrent leur nom au mouvement fondamentaliste, et la controverse entre fondamentalistes et modernistes divisa presbytériens et baptistes américains dans les années 1920.
+@ c9ab5317
+Dans l’Église catholique, des savants comme Alfred Loisy furent condamnés lors de la crise moderniste : l’encyclique Pascendi (1907) de Pie X et le serment antimoderniste (1910) restreignirent la recherche critique jusqu’à ce que Divino afflante Spiritu (1943) de Pie XII accepte prudemment les méthodes historiques.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ bb2ead8b
+La manière dont les chrétiens lisent la Bible, critique ou traditionnelle, divise encore paroisses et dénominations.
+@ efa0357b
+À retenir
+@ c766893c
+L’étude historico-critique de la Bible se développa à partir de Spinoza, de Richard Simon (prêtre catholique français, 1678) et des savants des Lumières, et s’épanouit dans les universités allemandes du XIXe siècle.
+@ 8eb57e9a
+La saison 14 en un coup d’œil

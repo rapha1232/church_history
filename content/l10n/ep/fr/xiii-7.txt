@@ -1,0 +1,50 @@
+# xiii-7 · français · traduit de l’anglais avec l’aide de l’IA
+@ e923e1f8
+Les chrétiens du Kerala font remonter leur origine à l’apôtre Thomas, arrivé selon la tradition en 52 apr. J.-C. Cette tradition est ancienne, mais elle ne peut être confirmée par des sources contemporaines.<sup class="fn"><a id="fnr-xiii-7-1" href="#fn-xiii-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev trad" data-ev="trad" aria-label="Preuves : Tradition de l’Église">Tradition de l’Église</button> Ils sont attestés au plus tard au VIe siècle (Cosmas Indicopleustès), étaient liés à l’Église de l’Orient, qui leur fournissait des évêques, et détenaient des privilèges consignés sur des plaques de cuivre (v. 849). Ils utilisaient la liturgie syriaque orientale tout en vivant comme une communauté de haut rang aux coutumes locales. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ c154eabc
+Leur histoire après l’arrivée des Portugais fragmenta la communauté :
+@ 4020ed76
+<strong>La latinisation.</strong> Après l’arrivée des Portugais (1498), l’archevêque Aleixo de Menezes de Goa tint le <strong>synode de Diamper</strong> (Udayamperur, 1599). Il imposa des pratiques latines, condamna les livres « <button type="button" class="gl" data-term="nestorian">nestoriens</button> » (beaucoup furent brûlés) et plaça la communauté sous des évêques jésuites.<sup class="fn"><a id="fnr-xiii-7-2" href="#fn-xiii-7-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 96de71fc
+<strong>Le serment de la croix Coonan (1653).</strong> Beaucoup jurèrent à Mattancherry de ne jamais se soumettre aux jésuites. Rome envoya des carmes, et une grande partie de la communauté revint à la communion catholique ; elle devint l’Église syro-malabare. D’autres acceptèrent l’évêque syriaque occidental (syriaque orthodoxe) Grégorios (1665), formant la tradition malankare (<a href="#v-2">V.2</a>).<sup class="fn"><a id="fnr-xiii-7-3" href="#fn-xiii-7-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ cf530023
+<strong>Divisions ultérieures :</strong>
+<ul>
+<li>l’Église syrienne Mar Thoma, réformée au XIXe siècle sous l’influence de missionnaires anglicans ;</li>
+<li>l’Église syrienne indépendante de Malabar (Thozhiyur, 1772) ;</li>
+<li>la division entre orthodoxes malankars et jacobites (à partir de 1912) ;</li>
+<li>l’Église catholique syro-malankare (1930, Mar Ivanios) ;</li>
+<li>l’Église syrienne chaldéenne (Église assyrienne de l’Orient, à Thrissur).</li>
+</ul>
+@ c8ec00a2
+L’Église syro-malabare est aujourd’hui l’une des plus grandes Églises catholiques orientales. Une longue querelle sur l’orientation de la célébration de l’<button type="button" class="gl" data-term="eucharist">eucharistie</button> (la « querelle liturgique ») trouble l’archidiocèse d’Ernakulam-Angamaly depuis les années 2020. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 3068b654
+Comment les chrétiens de saint Thomas se sont divisés
+@ 909c819e
+Les chrétiens du Kerala font remonter leur origine à l’apôtre Thomas, qui serait arrivé en 52. La tradition ne peut être vérifiée, mais des communautés chrétiennes sont attestées sur la côte de Malabar au VIe siècle, lorsque le voyageur Cosmas Indicopleustès les mentionne. Une tradition de migration sous Thomas de Cana (datée selon les cas du IVe ou du VIIIe siècle) explique l’origine de la communauté knanaya. Des plaques de cuivre accordées par des souverains locaux au IXe siècle montrent les chrétiens comme un groupe marchand privilégié. Pendant des siècles, ils reçurent des évêques de l’Église de l’Orient et utilisèrent la liturgie syriaque orientale.
+@ b3c6fceb
+Les Portugais arrivèrent en 1498. L’archevêque Aleixo de Menezes de Goa tint en 1599 le <button type="button" class="gl" data-term="synod">synode</button> de Diamper (Udayamperur), qui plaça la communauté sous juridiction latine, condamna les livres « nestoriens » et latinisa ses pratiques. Le ressentiment conduisit au serment de la croix Coonan de 1653, par lequel beaucoup jurèrent de ne jamais se soumettre aux jésuites.
+@ 3e58cf77
+Ceux qui revinrent à Rome formèrent l’Église syro-malabare, aujourd’hui l’une des plus grandes Églises catholiques orientales, avec son propre archevêque majeur. Les autres reçurent en 1665 un évêque du <button type="button" class="gl" data-term="patriarch">patriarche</button> syriaque orthodoxe d’Antioche et adoptèrent la liturgie syriaque occidentale. Ils se divisèrent plus tard entre l’Église orthodoxe syrienne malankare (au <button type="button" class="gl" data-term="catholicos">catholicos</button> autocéphale) et l’Église chrétienne syrienne jacobite (sous le patriarche d’Antioche), dont le litige immobilier occupe les tribunaux indiens depuis un siècle.
+@ 9d5eb9d4
+D’autres groupes comprennent l’Église Mar Thoma, réformée sous influence anglicane au XIXe siècle ; l’Église catholique syro-malankare (1930) ; l’Église syrienne chaldéenne de l’Orient à Thrissur ; et l’Église syrienne indépendante de Malabar. Au total, la tradition de Thomas est aujourd’hui partagée par au moins sept Églises.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 19624496
+Les chrétiens de saint Thomas du Kerala comptent parmi les plus anciennes communautés chrétiennes et sont aujourd’hui une présence forte en Inde.
+@ efa0357b
+À retenir
+@ 112ba0cc
+Les chrétiens du Kerala font remonter leur origine à l’apôtre Thomas, arrivé selon la tradition en 52 apr. J.-C.
+@ c154eabc
+Leur histoire après l’arrivée des Portugais fragmenta la communauté :
+@ 266204c3
+L’Église syro-malabare est aujourd’hui l’une des plus grandes Églises catholiques orientales.
+@ b2219a9c
+La saison 13 en un coup d’œil

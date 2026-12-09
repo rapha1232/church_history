@@ -1,0 +1,63 @@
+# xiv-4 · français · traduit de l’anglais avec l’aide de l’IA
+@ b7a90398
+Le christianisme et l’esclavage
+@ adee2e00
+Des sociétés chrétiennes bâtirent et entretinrent la traite atlantique, qui déporta de force environ 12,5 millions d’Africains entre le XVIe et le XIXe siècle (estimations de la Trans-Atlantic Slave Trade Database).<sup class="fn"><a id="fnr-xiv-4-1" href="#fn-xiv-4-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> La complicité chrétienne prit de nombreuses formes :
+@ 1b54cc99
+Des théologiens justifièrent l’esclavage à partir de la Bible (la « malédiction de Cham » ; les instructions pauliniennes aux esclaves). La bulle <em>Dum diversas</em> (1452) de Nicolas V autorisa les Portugais à réduire « Sarrasins et païens » en servitude perpétuelle.
+@ 74f87547
+Des Églises et des ordres religieux possédèrent des esclaves. Les jésuites du Maryland vendirent 272 personnes réduites en esclavage en 1838, un acte que l’université de Georgetown a depuis reconnu.
+@ e73d3a71
+Les dénominations du sud des États-Unis se divisèrent sur l’esclavage : la Convention baptiste du Sud fut fondée en 1845, et les méthodistes se scindèrent en 1844. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 97de3edb
+Des chrétiens furent aussi au premier rang de l’abolition :
+@ 3995ade1
+les quakers (Assemblée annuelle de Philadelphie, 1758–76) ;
+@ b222abd3
+des anglicans évangéliques comme William Wilberforce et la secte de Clapham, et d’anciens esclaves comme Olaudah Equiano. La Grande-Bretagne abolit la traite en 1807 et l’esclavage dans ses colonies en 1833 ;
+@ e8bc048a
+les abolitionnistes américains, souvent animés par le revivalisme.
+@ 70bd3832
+Grégoire XVI condamna la traite dans <em>In supremo apostolatus</em> (1839), même si l’opinion catholique sur l’esclavage lui-même resta divisée. Des chrétiens noirs, esclaves et libres, bâtirent leurs propres Églises et des théologies de libération de la servitude. Richard Allen fonda l’Église méthodiste épiscopale africaine en 1816, et l’« institution invisible » de la religion des esclaves donna naissance aux negro spirituals. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 00977db2
+<b>Samuel Ajayi Crowther</b> — L’évêque anglican Samuel Ajayi Crowther, à la conférence de Lambeth, 1867
+@ 69c7434b
+Le mouvement missionnaire protestant
+@ f9b67e2a
+L’<em>Enquiry</em> (1792) de William Carey et la Société missionnaire baptiste furent suivies des sociétés missionnaires de Londres (1795), la Church Missionary Society (1799) et la société américaine (1810). Les missionnaires traduisirent la Bible en des centaines de langues. Ils fondèrent des écoles et des hôpitaux, et servirent aussi parfois des intérêts coloniaux. Les historiens soulignent aujourd’hui que l’essentiel du travail fut accompli par des évangélistes et traducteurs africains, asiatiques et océaniens. Ainsi Samuel Ajayi Crowther (1809–1891), esclave affranchi devenu en 1864 le premier évêque anglican africain, et le prophète libérien William Wadé Harris (v. 1860–1929), dont la prédication en Côte d’Ivoire suscita des dizaines de milliers de conversions. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> La relation entre mission et empire est débattue : collaboration, critique, ou les deux (Brian Stanley ; la thèse de Lamin Sanneh selon laquelle la traduction en langue vernaculaire renforça les cultures locales).<sup class="fn"><a id="fnr-xiv-4-2" href="#fn-xiv-4-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> La Conférence missionnaire mondiale d’Édimbourg (1910) marqua l’apogée de la confiance missionnaire occidentale et le début du mouvement œcuménique (<a href="#xv-4">XV.4</a>).
+@ 214fffc0
+Le déplacement du centre de gravité du christianisme
+@ 04939186
+En 1900, environ deux tiers ou plus des chrétiens vivaient en Europe et en Amérique du Nord. En 2020, selon le Pew Research Center, l’Afrique subsaharienne abritait la plus grande part des chrétiens du monde (31 %), devant l’Europe (22 %) (<a href="#xv-8">XV.8</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Le XIXe siècle posa les bases de ce déplacement par la mission, la migration et l’initiative africaine et asiatique.
+@ dbba3500
+En profondeur
+@ 26282b93
+<b>David Livingstone</b> — David Livingstone, 1813-1873, missionnaire et explorateur : tirage au charbon d’une photographie de Thomas Annan, 36,90 × 30,20 cm.
+@ 858683c4
+Missions, empire et le long combat contre l’esclavage
+@ a057addb
+Les missions espagnoles et portugaises accompagnèrent la conquête. Certains missionnaires défendirent les peuples autochtones : le dominicain Bartolomé de las Casas dénonça les abus et, en 1550–51, débattit à Valladolid avec Juan Ginés de Sepúlveda de la question de savoir si les Indiens pouvaient être justement soumis. La bulle Sublimis Deus (1537) du pape Paul III déclara que les Indiens étaient des êtres raisonnables qui ne devaient pas être réduits en esclavage.
+@ bbc3c25c
+La traite atlantique fit traverser l’océan à quelque 12,5 millions d’Africains entre le XVIe et le XIXe siècle. La plupart des Églises chrétiennes la tolérèrent ou la défendirent, et de nombreuses institutions ecclésiastiques possédaient des esclaves. L’opposition grandit d’abord chez les quakers : la protestation de Germantown en 1688, les campagnes de John Woolman et l’exclusion des propriétaires d’esclaves par la Société des Amis dans les années 1770.
+@ fcf5279f
+Des évangéliques comme William Wilberforce et la « secte de Clapham » menèrent la campagne britannique : la traite fut abolie en 1807 et l’esclavage dans la plupart des colonies britanniques en 1833. Aux États-Unis, des Églises noires comme l’Église méthodiste épiscopale africaine (1816) devinrent des centres de résistance ; l’esclavage n’y prit fin qu’avec la guerre de Sécession et le treizième amendement (1865).
+@ 762710ef
+Le mouvement missionnaire protestant, lancé véritablement par le voyage de William Carey en Inde (1793), s’étendit au XIXe siècle à l’Afrique, à l’Asie et au Pacifique, souvent aux côtés de la domination coloniale. Pourtant, les chrétiens africains et asiatiques furent de plus en plus les principaux évangélistes. Samuel Ajayi Crowther, esclave affranchi, devint en 1864 le premier évêque anglican africain.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 4716e718
+Des chrétiens furent à la tête à la fois de la défense et de l’abolition de l’esclavage ; les Églises affrontent encore aujourd’hui cet héritage.
+@ efa0357b
+À retenir
+@ 11f386f5
+<b>Le christianisme et l’esclavage.</b> Des sociétés chrétiennes bâtirent et entretinrent la traite atlantique, qui déporta de force environ 12,5 millions d’Africains entre le XVIe et le XIXe siècle (estimations de la Trans-Atlantic Slave Trade Database).
+@ d0e4f9e5
+<b>Le mouvement missionnaire protestant.</b> L’Enquiry (1792) de William Carey et la Société missionnaire baptiste furent suivies des sociétés missionnaires de Londres (1795), la Church Missionary Society (1799) et la société américaine (1810).
+@ 1302b16c
+<b>Le déplacement du centre de gravité du christianisme.</b> En 1900, environ deux tiers ou plus des chrétiens vivaient en Europe et en Amérique du Nord.
+@ 8eb57e9a
+La saison 14 en un coup d’œil

@@ -1,0 +1,35 @@
+# xiii-2 · español · traducido del inglés con ayuda de IA
+@ d5aa71be
+<strong>El bautismo de la Rus'.</strong> La princesa Olga de Kiev se bautizó en la década de 950. Su nieto Vladimiro adoptó el cristianismo bizantino h. 988, la fecha que da la <em>Crónica de Néstor</em>, y se casó con Ana, hermana del emperador. El relato de la <em>Crónica</em> sobre los enviados que comparan religiones es literario. La alianza política está bien atestiguada.<sup class="fn"><a id="fnr-xiii-2-1" href="#fn-xiii-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> El <button type="button" class="gl" data-term="metropolitan">metropolitano</button> de Kiev era nombrado desde Constantinopla, y solía ser griego.
+@ d2f526c2
+<strong>El dominio mongol</strong> (desde 1237–40) y el traslado de la residencia del metropolitano a Vladímir (1299) y después a Moscú (1325). La Iglesia obtuvo privilegios bajo los kanes. Sergio de Rádonezh (m. 1392) renovó el monacato.
+@ e358ecc1
+<strong>Autocefalia.</strong> Moscú rechazó la unión de Florencia y a su metropolitano, Isidoro (<a href="#ix-4">IX.4</a>). En 1448 un <button type="button" class="gl" data-term="synod">sínodo</button> ruso eligió metropolitano a Jonás sin la aprobación de Constantinopla, una <button type="button" class="gl" data-term="autocephaly">autocefalia</button> de hecho. El <strong>patriarcado de Moscú</strong> se creó en 1589 con el consentimiento del <button type="button" class="gl" data-term="patriarch">patriarca</button> Jeremías II, y fue confirmado por sínodos orientales en 1590 y 1593.<sup class="fn"><a id="fnr-xiii-2-2" href="#fn-xiii-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 11ad3211 q
+<strong>«Moscú, la Tercera Roma».</strong> El monje Filoteo de Pskov, en cartas fechadas por lo general en la década de 1520, escribió que dos Romas habían caído, que la tercera seguía en pie «y una cuarta no habrá». Los historiadores discuten cuánto influyó esta idea escatológica en la ideología del Estado. Algunos la ven como una retroproyección nacionalista posterior.<sup class="fn"><a id="fnr-xiii-2-3" href="#fn-xiii-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ a52317c7
+<strong>Los viejos creyentes.</strong> El patriarca Nikon (1652–58, depuesto en 1666) ajustó los ritos rusos a la práctica griega de su tiempo. Los cambios incluían santiguarse con tres dedos en lugar de dos y libros litúrgicos revisados. Los opositores, encabezados por el arcipreste Avvakum, se negaron. Los concilios de 1666–67 anatematizaron los ritos antiguos, y Avvakum fue quemado (1682). Los <button type="button" class="gl" data-term="old believers">viejos creyentes</button>, divididos en grupos con sacerdotes y sin sacerdotes, soportaron siglos de persecución. La Iglesia ortodoxa rusa levantó los anatemas en 1971.<sup class="fn"><a id="fnr-xiii-2-4" href="#fn-xiii-2-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 2f27cfd9
+<strong>El periodo sinodal.</strong> Pedro el Grande abolió el patriarcado y creó el Santo Sínodo (1721), supervisado por un funcionario laico. Esto duró hasta que el patriarcado se restauró en 1917. El periodo vio también misiones a través de Siberia hasta Alaska y Japón, el renacimiento espiritual en torno a los <em>startsy</em> (ancianos) de Óptina y a Serafín de Sarov, y la filosofía religiosa rusa. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> El siglo XX está en <a href="#xv-2">XV.2</a>.
+@ dbba3500
+En profundidad
+@ b7573536
+De Kiev a Moscú y al periodo sinodal
+@ e911ee40 q
+La Crónica de Néstor cuenta cómo el príncipe Vladimiro de Kiev envió emisarios a examinar el islam, el judaísmo, el cristianismo latino y el culto bizantino, y cómo los enviados dijeron de Santa Sofía que «no sabíamos si estábamos en el cielo o en la tierra». El relato es literario, pero el bautismo de Vladimiro y del pueblo de Kiev hacia 988, ligado a su matrimonio con Ana, hermana del emperador, es histórico. El metropolitano de Kiev era nombrado desde Constantinopla y solía ser griego hasta el siglo XV.
+@ b35478ad
+La conquista mongola (1237–1240) devastó Kiev. Los mongoles eximieron en general a la Iglesia de impuestos. El metropolitano se trasladó a Vladímir y después, en 1325, a Moscú, cuyos príncipes llegaron a dominar la región. El renacimiento monástico encabezado por Sergio de Rádonezh (m. 1392) extendió los monasterios por los bosques del norte.
+@ 01c9b4cf
+Moscú rechazó la unión de Florencia, depuso al metropolitano Isidoro, que la había firmado, y en 1448 eligió a su propio metropolitano sin la aprobación de Constantinopla: de hecho, la autocefalia. Después de 1453 algunos escritores rusos hablaron de Moscú como la «Tercera Roma». Constantinopla reconoció un patriarcado de Moscú en 1589.
+@ 897f4a43
+Las reformas del patriarca Nikon en la década de 1650 ajustaron los libros y prácticas litúrgicos rusos al uso griego de su tiempo (por ejemplo, santiguarse con tres dedos en lugar de dos). Los concilios de 1666–1667 condenaron a quienes se negaron, los viejos creyentes, que fueron perseguidos y se dividieron en muchos grupos. Pedro el Grande abolió el patriarcado y en 1721 puso la Iglesia bajo un Santo Sínodo supervisado por un funcionario laico, el oberprocurador. El patriarcado no se restauró hasta 1917, semanas antes de la toma del poder bolchevique.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ b2219a9c
+La temporada 13 de un vistazo
+@ 0893edce
+Por qué importa hoy
+@ 03c7b421
+La Iglesia ortodoxa rusa es la mayor Iglesia ortodoxa, y su relación con el Estado ruso vuelve a ser noticia.

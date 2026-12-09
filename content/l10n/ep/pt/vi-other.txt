@@ -1,0 +1,61 @@
+# vi-other · português · traduzido do inglês com ajuda de IA
+@ 1c643b5e
+Os ortodoxos orientais não contam estes concílios como ecuménicos. Vários deles são centrais na história da autoridade e da divisão.
+@ e430a21e
+Antioquia, "concílio da Dedicação" (341)
+@ fabb3d90
+Entre 90 e 97 bispos orientais reuniram-se para a dedicação da Igreja Dourada de Constantino. Produziram vários credos que evitavam o termo <em>homoousios</em> e rejeitaram Marcelo. Os seus cânones, talvez provenientes de um <button type="button" class="gl" data-term="synod">sínodo</button> antioqueno anterior (c. 328), entraram no direito canónico do Oriente e do Ocidente. Entre eles estão o cânone 9, sobre o sistema <button type="button" class="gl" data-term="metropolitan">metropolita</button>, e os cânones 4 e 12, sobre os bispos depostos que apelam ao imperador.<sup class="fn"><a id="fnr-vi-other-1" href="#fn-vi-other-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 8f6cab22
+Sárdica (c. 343)
+@ 24bebb12 q
+Convocado por Constante e Constâncio para resolver o caso de Atanásio. Os orientais recusaram sentar-se com Atanásio e Marcelo, reuniram-se à parte e excomungaram Júlio de Roma. Os ocidentais, sob Ósio, promulgaram cânones, entre eles os cânones 3–5 (a numeração latina varia), que permitiam a um bispo deposto apelar ao bispo de Roma, o qual podia ordenar um novo julgamento pelos bispos vizinhos:
+<blockquote class="src" data-q="Q25"><p>…se parecer bem à vossa caridade, honremos a memória do apóstolo Pedro, e que os que julgaram escrevam a Júlio, bispo de Roma, para que, se necessário, a causa seja julgada de novo pelos bispos das províncias vizinhas, e que ele nomeie árbitros…</p><cite>Sárdica, cânone 3 (grego). Traduzido por nós da versão inglesa de Percival, NPNF II/14 (1900), conferida. <a class="qreg T" href="#reg-Q25" title="Conferida com o texto da edição">Q25 · conferida</a></cite></blockquote>
+Roma citou mais tarde estes cânones como "nicenos", um erro desmascarado pelos bispos africanos no caso de Apiário (419). A Igreja oriental recebeu os cânones de Sárdica através do concílio Trulano (692).<sup class="fn"><a id="fnr-vi-other-2" href="#fn-vi-other-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ d9fbacd6
+Éfeso II (449)
+@ 4ab3d2b3
+Convocado como ecuménico e presidido por Dióscoro. Reabilitou Eutiques e depôs Flaviano, Domno, Ibas e Teodoreto. Foi anulado em Calcedónia. O termo de Leão, <em>latrocinium</em>, ficou. Os ortodoxos orientais não o contam entre os concílios ecuménicos, mas rejeitam a condenação de Dióscoro que se lhe seguiu. Ver <a href="#iv-12">vol. IV, cap. 12</a>.
+@ b3147f21
+Sínodo de Latrão (649)
+@ 518409c0
+Um sínodo romano sob Martinho I, com um contributo importante de Máximo e de monges gregos em Roma. Condenou o <button type="button" class="gl" data-term="monothelitism">monotelismo</button> e o <em>Typos</em> imperial (648). As suas atas foram redigidas em grego e em latim. A investigação recente (Riedinger) mostra que foram preparadas de antemão, em grande parte por monges gregos.<sup class="fn"><a id="fnr-vi-other-3" href="#fn-vi-other-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 8f98866c
+Quinissexto / concílio in Trullo (691–692)
+@ c4116ebb
+Convocado por Justiniano II para promulgar os cânones disciplinares que o quinto e o sexto concílios não tinham promulgado (daí "quinissexto"). Os seus 102 cânones formam a espinha dorsal do direito canónico ortodoxo. Vários criticavam práticas romanas: o cânone 13 defende os padres casados que vivem com as suas mulheres; o cânone 55 condena o jejum aos sábados da Quaresma tal como se praticava em Roma; o cânone 36 repete Constantinopla 3 e Calcedónia 28. O papa Sérgio I recusou assinar, e uma tentativa imperial de o prender foi frustrada por tropas italianas. Anastácio, o Bibliotecário (século IX), relata que Roma aceitou mais tarde os cânones apenas na medida em que não contradissessem os cânones anteriores, os decretos papais e os bons costumes. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 3c2b2897
+Hieria (754)
+@ e399a066
+Cerca de 338 bispos sob Constantino V condenaram as imagens. Nenhum patriarca esteve presente: a sé de Constantinopla estava vaga e as outras estavam sob domínio islâmico. A sua definição sobrevive porque foi citada para ser refutada em Niceia II. As suas decisões foram repudiadas em 787.
+@ b15c7e2e
+Frankfurt (794)
+@ a27dd2a3
+Um sínodo franco sob Carlos Magno, com legados papais presentes. Condenou o adocionismo hispânico e rejeitou o "sínodo grego" sobre as imagens, isto é, Niceia II tal como era conhecido através de uma tradução defeituosa. Ver <a href="#viii-3">vol. VIII, cap. 3</a>.
+@ bdfc2e7c
+Constantinopla 861, 869–870 e 879–880 (os concílios focianos)
+@ 01a067be
+<strong>861:</strong> com legados papais presentes, confirmou a deposição de Inácio e a eleição de Fócio. O papa Nicolau I desautorizou a atuação dos seus legados. <strong>869–870:</strong> sob Basílio I e na presença dos legados de Adriano II, condenou Fócio e restituiu Inácio. A Igreja católica conta-o como o <strong>oitavo concílio ecuménico (Constantinopla IV)</strong>, contagem que se firmou no direito canónico ocidental a partir do final do século XI. <strong>879–880:</strong> com os legados de João VIII, restituiu Fócio, anulou o concílio de 869–870 e reafirmou o credo sem acrescentos. Alguns teólogos ortodoxos chamam-lhe o "oitavo concílio ecuménico", embora não tenha sido formalmente proclamado como tal. Ver <a href="#viii-6">vol. VIII, cap. 6</a>. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 918a17b7
+Constantinopla 1341, 1347, 1351 (concílios hesicastas)
+@ 750dfc8b
+Apoiaram a distinção de Gregório Palamas entre a essência incognoscível de Deus e as suas <button type="button" class="gl" data-term="energies">energias</button> incriadas, contra Barlaão da Calábria e Gregório Akindinos. Têm autoridade na ortodoxia, e alguns autores ortodoxos chamam-lhes um "nono concílio ecuménico". Ver <a href="#ix-6">vol. IX, cap. 6</a>.
+@ 87d1d853
+Concílios medievais do Ocidente relevantes para as relações entre Oriente e Ocidente
+@ f3874f6b
+Latrão IV (1215: cânone 4, sobre as práticas gregas, e cânone 5, sobre a ordem patriarcal), Lyon II (1274) e Ferrara-Florença (1438–1445). Ver <a href="#ix-4">vol. IX, cap. 4</a>. O tratamento completo dos concílios medievais do Ocidente pertence ao volume X.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ ba49725d
+Concílios regionais como os de Cartago e Toledo produziram as listas canónicas e o Filioque, que ainda importam.
+@ efa0357b
+Ideias principais
+@ c6d30f77
+Os ortodoxos orientais não contam estes concílios como ecuménicos.
+@ 5aaadc76
+Entre 90 e 97 bispos orientais reuniram-se para a dedicação da Igreja Dourada de Constantino.
+@ d08cb4d4
+Convocado por Constante e Constâncio para resolver o caso de Atanásio.
+@ 5b096c54
+A temporada 6 num relance

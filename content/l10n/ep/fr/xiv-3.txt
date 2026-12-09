@@ -1,0 +1,41 @@
+# xiv-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ b0850c4a
+<strong>Le piétisme</strong>, dans l’Allemagne luthérienne, mit l’accent sur la foi du cœur, les groupes d’étude biblique et la charité pratique. Ses figures majeures furent Philipp Jakob Spener (<em>Pia desideria</em>, 1675) et August Hermann Francke à Halle. Le comte Zinzendorf renouvela l’Église morave à Herrnhut (1727), qui envoya des missionnaires pionniers dans les Caraïbes (1732) et au-delà.<sup class="fn"><a id="fnr-xiv-3-1" href="#fn-xiv-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 9e35fff1
+<strong>Le méthodisme</strong> naquit autour de John et Charles Wesley et de George Whitefield, clercs anglicans à Oxford. Le récit par John Wesley d’une réunion dans Aldersgate Street, à Londres, le 24 mai 1738 :
+@ ee5e1e57 q
+Je sentis mon cœur étrangement réchauffé.
+@ dd241985
+Wesley prêcha en plein air dans toute la Grande-Bretagne et organisa les convertis en sociétés, en classes et en une « connexion » de prédicateurs laïcs. Il enseigna une théologie arminienne, l’assurance du salut et la « perfection chrétienne ». Charles Wesley écrivit environ 6 000 cantiques. Wesley resta prêtre anglican, mais ses ordinations pour l’Amérique (1784) conduisirent à l’Église méthodiste épiscopale, organisée lors de la Conférence de Noël à Baltimore en décembre 1784. Le méthodisme britannique se sépara de l’Église d’Angleterre après sa mort (1791).<sup class="fn"><a id="fnr-xiv-3-2" href="#fn-xiv-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ d0c351cf
+<strong>Les Réveils.</strong> En Amérique, le « Grand Réveil » (années 1730–40) de Jonathan Edwards et Whitefield fut suivi du Second Grand Réveil (v. 1790–1840), avec ses camp meetings et les « nouvelles mesures » de Charles Finney. Baptistes et méthodistes crûrent rapidement, surtout chez les pauvres, sur la frontière et parmi les Afro-Américains. Les historiens débattent pour savoir si « Grand Réveil » désigne un événement cohérent ou une construction tardive (Jon Butler, 1982).<sup class="fn"><a id="fnr-xiv-3-3" href="#fn-xiv-3-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> L’<button type="button" class="gl" data-term="evangelicalism">évangélisme</button>, caractérisé par la conversion, la Bible, la croix et l’activisme (le quadrilatère de David Bebbington), devint la culture protestante dominante du monde anglophone.<sup class="fn"><a id="fnr-xiv-3-4" href="#fn-xiv-3-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ dbba3500
+En profondeur
+@ 7fe75ae2
+La religion du cœur : piétisme, méthodisme et réveil
+@ 4445b437
+Le <button type="button" class="gl" data-term="pietism">piétisme</button> luthérien commença avec les Pia Desideria (1675) de Philipp Jakob Spener, qui appelaient à de petits groupes d’étude biblique (collegia pietatis), à un laïcat plus actif et à une foi pratique et sentie. August Hermann Francke fit de Halle un centre d’enseignement, avec un orphelinat et des missions. Le comte Nikolaus von Zinzendorf accueillit des réfugiés moraves sur son domaine, qui devint Herrnhut (1722) ; un renouveau en 1727 y lança l’un des premiers mouvements missionnaires protestants.
+@ fcab6656 q
+En Angleterre, John Wesley, prêtre anglican, fut influencé par les moraves, et à Aldersgate, en mai 1738, « sentit son cœur étrangement réchauffé ». Avec son frère Charles, dont les cantiques diffusèrent la théologie du mouvement, et George Whitefield, il prêcha en plein air aux travailleurs. Wesley organisa les convertis en sociétés, classes et groupes, et fit appel à des prédicateurs laïcs. Il enseigna une théologie arminienne de la grâce universelle et de la perfection chrétienne. Le méthodisme se sépara de l’Église d’Angleterre après sa mort ; en Amérique, il devint une Église distincte en 1784.
+@ c5bcba7d
+Dans les colonies américaines, le Grand Réveil des années 1730–1740, associé à Jonathan Edwards et Whitefield, divisa les Églises congrégationalistes et presbytériennes entre partisans et critiques du réveil. Un Second Grand Réveil (v. 1790–1840) comprit des camp meetings comme celui de Cane Ridge, au Kentucky (1801), et les « nouvelles mesures » de Charles Finney. Il fit des méthodistes et des baptistes les plus grandes dénominations américaines et nourrit des mouvements de réforme comme l’abolitionnisme et la tempérance.
+@ ab37185d
+Le revivalisme définit le protestantisme évangélique : l’accent sur la conversion personnelle, la Bible, la croix et la mission active (les quatre marques de l’évangélisme selon David Bebbington).
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 4c1814ff
+Les mouvements évangéliques, méthodistes et de réveil d’aujourd’hui plongent leurs racines dans le piétisme et les Réveils.
+@ efa0357b
+À retenir
+@ 324e0c6c
+Le piétisme, dans l’Allemagne luthérienne, mit l’accent sur la foi du cœur, les groupes d’étude biblique et la charité pratique.
+@ 50e0b9c8
+Le méthodisme naquit autour de John et Charles Wesley et de George Whitefield, clercs anglicans à Oxford.
+@ 377558a7
+Wesley prêcha en plein air dans toute la Grande-Bretagne et organisa les convertis en sociétés, en classes et en une « connexion » de prédicateurs laïcs.
+@ 8eb57e9a
+La saison 14 en un coup d’œil
