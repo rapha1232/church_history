@@ -1,0 +1,55 @@
+# vii-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ 8d25365a
+Byzance était un modeste siège suffragant d’Héraclée de Thrace quand Constantin la refonda comme sa capitale (324–330). En un siècle, son évêque devint le plus puissant d’Orient. On peut en suivre les étapes :
+@ 58ed6165 q
+<strong>381.</strong> Constantinople I, canon 3 : « prérogative d’honneur après l’évêque de Rome, parce que Constantinople est la nouvelle Rome » (Q12). La justification est politique.
+@ abc95e8c
+<strong>v. 381–451.</strong> Les évêques de Constantinople tranchaient en pratique des litiges et consacraient des évêques en Thrace, en Asie et dans le Pont. Jean Chrysostome, par exemple, déposa des évêques d’Asie en 401–402. Le « <button type="button" class="gl" data-term="synod">synode</button> permanent » (<em>synodos endēmousa</em>) des évêques de passage dans la capitale devint un tribunal permanent.
+@ 1896cd6f q
+<strong>451.</strong> Chalcédoine, canons 9 et 17, autorisa les appels au « siège de Constantinople » (Q22). Le canon 28 confirma des « privilèges égaux » avec Rome et donna à Constantinople le droit d’ordonner les métropolites des diocèses du Pont, d’Asie et de Thrace (Q21).
+@ 3f890df7
+Léon rejette le canon 28
+@ 664c7b03
+Les légats romains protestèrent contre le canon 28 lors de la session 16. Léon refusa de le confirmer. Il écrivit à Marcien, à Pulchérie et à Anatole de Constantinople (lettres 104–106, mai 452) qu’il violait les canons de Nicée et les droits d’Alexandrie et d’Antioche :
+@ 12891bdf q
+Qu’il suffise à Anatole d’avoir obtenu, avec l’aide de votre piété et par ma faveur et mon approbation, l’épiscopat d’une si grande ville. Qu’il ne dédaigne pas une ville impériale, bien qu’il ne puisse en faire un siège apostolique…
+@ ca30246d q
+L’échange résume deux principes du rang ecclésiastique. Rome fondait le rang sur la fondation apostolique, avant tout celle de Pierre. Constantinople et une grande partie de la pratique orientale le fondaient sur la place d’une ville dans l’empire, tout en reconnaissant la préséance de Rome. L’Orient continua d’appliquer le canon 28, et le concile Quinisexte le promulgua de nouveau en 692 (canon 36).<sup class="fn"><a id="fnr-vii-3-1" href="#fn-vii-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Sur le sens des « privilèges égaux », voir le <a href="#vii-6">ch. 6</a>.
+@ 951e36bc
+<b>Sainte-Sophie</b> — Mosquée et ancienne église à Istanbul, Turquie
+@ c52a098f
+« Patriarche œcuménique »
+@ 6e7a1f43
+Dès la fin du Ve siècle ou le début du VIe, l’évêque de Constantinople fut appelé « <button type="button" class="gl" data-term="patriarch">patriarche</button> œcuménique » dans les documents impériaux et les actes synodaux. Le titre signifiait probablement « patriarche de la capitale impériale » plutôt qu’« évêque universel ». Quand Jean IV « le Jeûneur » l’employa dans des actes synodaux (587/588 et 595), le pape Grégoire Ier protesta vigoureusement (<a href="#vii-4">ch. 4</a>).<sup class="fn"><a id="fnr-vii-3-2" href="#fn-vii-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ cabd94a0 q
+La législation de Justinien donna une forme légale à l’ordre des sièges. Sa Novelle 131 (545) déclarait que le pape de l’ancienne Rome est « le premier de tous les prêtres » et que l’archevêque de Constantinople, la nouvelle Rome, occupe la deuxième place, selon les canons des conciles.<sup class="fn"><a id="fnr-vii-3-3" href="#fn-vii-3-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 987dd582
+La nouvelle Rome : comment Constantinople devint un grand siège
+@ be0f1c70 q
+Constantin inaugura sa nouvelle capitale le 11 mai 330. Son évêque relevait d’abord du <button type="button" class="gl" data-term="metropolitan">métropolite</button> d’Héraclée, mais le poids politique de la ville l’éleva rapidement. Le canon 3 du concile de Constantinople (381) donna à son évêque &#x27;la prérogative d’honneur après l’évêque de Rome, parce qu’elle est la nouvelle Rome&#x27;.
+@ 4860b931 q
+Le canon 28 de Chalcédoine (451) alla plus loin. Il donna à Constantinople juridiction sur les diocèses du Pont, d’Asie et de Thrace et des &#x27;privilèges égaux&#x27; à ceux de l’ancienne Rome, là encore en raison de son statut de ville impériale. Le pape Léon Ier rejeta le canon, soutenant que le rang des sièges reposait sur la fondation apostolique, non sur la politique. En pratique, il fut appliqué en Orient.
+@ 338bbe58 q
+Dès la fin du Ve siècle, les évêques de Constantinople employèrent le titre de &#x27;patriarche œcuménique&#x27;. Grégoire le Grand protesta quand Jean IV &#x27;le Jeûneur&#x27; l’utilisa vers 595, le qualifiant de titre orgueilleux qui ne convient à aucun évêque. Constantinople l’entendait comme désignant l’évêque de la capitale impériale (l’oikoumène), non une juridiction universelle.
+@ 54a080f4
+La législation de Justinien (Novelle 131, 545) ordonna les cinq grands sièges : Rome, Constantinople, Alexandrie, Antioche et Jérusalem, un schéma appelé plus tard <button type="button" class="gl" data-term="pentarchy">pentarchie</button>. Le concile in Trullo (692) reprit le canon 28.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 19086b76
+L’ascension de Constantinople explique le rôle actuel du Patriarcat œcuménique et ses tensions avec Moscou.
+@ efa0357b
+À retenir
+@ 17ceee7e
+<b>Léon rejette le canon 28.</b> Les légats romains protestèrent contre le canon 28 lors de la session 16.
+@ 3781dd9f
+<b>« Patriarche œcuménique ».</b> Dès la fin du Ve siècle ou le début du VIe, l’évêque de Constantinople fut appelé &quot;patriarche œcuménique&quot; dans les documents impériaux et les actes synodaux.
+@ 03d9da5b
+Byzance était un modeste siège suffragant d’Héraclée de Thrace quand Constantin la refonda comme sa capitale (324–330).
+@ 1486dd7f
+La saison 7 en un coup d’œil
