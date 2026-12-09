@@ -1,0 +1,48 @@
+# x-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ 23015cd7
+La « <button type="button" class="gl" data-term="scholasticism">scolastique</button> » est la méthode des écoles médiévales. On rassemblait les autorités et l’on relevait leurs contradictions. On posait des questions, on exposait les arguments pour et contre, et l’on résolvait les questions par le raisonnement.<sup class="fn"><a id="fnr-x-3-1" href="#fn-x-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 6293c77d q
+<strong>Anselme de Cantorbéry</strong> (1033–1109) décrivait sa théologie comme « la foi qui cherche à comprendre » (<em>fides quaerens intellectum</em>, titre original du <em>Proslogion</em>, 1077–78). Dans le <em>Proslogion</em>, il formula l’« argument ontologique » de l’existence de Dieu. Dans le <em>Cur Deus homo</em> (1098), il exposa la théorie de la satisfaction pour la rédemption. Au concile de Bari (1098), il défendit le <button type="button" class="gl" data-term="filioque">Filioque</button> (<a href="#ix-3">IX.3</a>).
+@ ec6c7657
+<strong>Pierre Abélard</strong> (1079–1142) écrivit le <em>Sic et non</em>, recueil d’autorités apparemment contradictoires. Bernard de Clairvaux le fit condamner à Sens (1141).
+@ 4c63729c
+L’ouvrage de <strong>Pierre Lombard</strong>, les <em>Sentences</em> (années 1150), devint le manuel de théologie de référence jusqu’au XVIe siècle.
+@ 12b9fb74
+<strong>La redécouverte d’Aristote</strong>, par des traductions latines de l’arabe et du grec aux XIIe–XIIIe siècles, souvent accompagnées des commentaires d’Averroès (Ibn Rushd), transforma la philosophie et suscita des conflits. En 1277, l’évêque de Paris condamna 219 propositions.
+@ 1482f8f9 q
+<strong>Thomas d’Aquin</strong> (1225–1274), dominicain, fit la synthèse d’Aristote et de la théologie chrétienne dans la <em>Summa theologiae</em> (inachevée à sa mort).
+<blockquote class="src" data-q="Q63"><p>Puisque donc la grâce ne détruit pas la nature mais la parfait, la raison naturelle doit servir la foi, comme l’inclination naturelle de la volonté sert la charité.</p><cite>Thomas d’Aquin, <em>Summa theologiae</em> I, q. 1, a. 8, ad 2. Traduit par nous de la version anglaise des Pères de la province dominicaine d’Angleterre (1911–25), vérifiée. <a class="qreg T" href="#reg-Q63" title="Vérifiée sur le texte de l’édition">Q63 · vérifiée</a></cite></blockquote>
+Ses « cinq voies » vont du monde à Dieu :
+<blockquote class="src" data-q="Q64"><p>Il est donc nécessaire d’arriver à un premier moteur qui ne soit mû par aucun autre ; et c’est lui que tous entendent par Dieu.</p><cite>Thomas d’Aquin, <em>ST</em> I, q. 2, a. 3. Traduit par nous de la même version anglaise, vérifiée. <a class="qreg T" href="#reg-Q64" title="Vérifiée sur le texte de l’édition">Q64 · vérifiée</a></cite></blockquote>
+@ 66e865e4
+<strong>Bonaventure</strong> (1221–1274), franciscain, écrivit l’<em>Itinéraire de l’esprit vers Dieu</em> et proposa une alternative plus augustinienne. <strong>Jean Duns Scot</strong> (m. 1308) défendit l’univocité de l’être et l’Immaculée Conception. <strong>Guillaume d’Ockham</strong> (m. v. 1347) fut associé au nominalisme et critiqua le pouvoir pontifical.
+@ 9f5a8150
+Certaines propositions de Thomas d’Aquin furent touchées par la condamnation de 1277. Il fut canonisé en 1323, et l’encyclique <em>Aeterni Patris</em> de Léon XIII (1879) en fit le modèle de la théologie catholique (<a href="#xiv-7">XIV.7</a>).<sup class="fn"><a id="fnr-x-3-2" href="#fn-x-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Les universités naquirent des écoles cathédrales et des corporations de maîtres et d’étudiants : Bologne (droit, traditionnellement 1088), Paris (théologie, v. 1200), Oxford (v. 1167), et bien d’autres vers 1500. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> L’affirmation souvent répétée selon laquelle l’Église médiévale s’opposait à l’étude de la nature est examinée dans <a href="#ref-myths">Idées reçues</a> et en <a href="#xiv-1">XIV.1</a>.
+@ dbba3500
+En profondeur
+@ 4f7e6af4
+Comment fonctionnait la théologie scolastique
+@ 9b571f40 q
+La scolastique désigne la méthode des écoles médiévales : on posait des questions, on exposait les autorités des deux côtés et l’on parvenait à une solution par une argumentation raisonnée. Anselme de Cantorbéry (m. 1109) décrivait la théologie comme « la foi qui cherche à comprendre » et, dans Pourquoi Dieu s’est fait homme, soutint que l’incarnation était nécessaire pour satisfaire pour le péché humain. Le Sic et non de Pierre Abélard (v. 1120) énumérait des textes patristiques apparemment contradictoires pour exercer les étudiants à les concilier.
+@ 9a87a117
+Les Sentences de Pierre Lombard (v. 1150), recueil ordonné d’opinions patristiques en quatre livres, devinrent le manuel de référence : tout maître en théologie devait les commenter jusqu’au XVIe siècle. Les universités naquirent des écoles cathédrales et des corporations de maîtres et d’étudiants : Bologne (droit) et Paris (théologie) vers 1200, Oxford peu après.
+@ 7555eec6
+La redécouverte des œuvres d’Aristote, par des traductions de l’arabe et du grec aux XIIe et XIIIe siècles, accompagnées des commentaires d’Avicenne et d’Averroès, posa la question de savoir jusqu’où la raison naturelle pouvait aller sans la révélation. Thomas d’Aquin (m. 1274) soutint que la grâce ne détruit pas la nature mais la parfait, si bien que raison et foi ne peuvent finalement se contredire. Sa Summa theologiae fut influente mais contestée : certaines de ses thèses furent touchées par les condamnations parisiennes de 1277.
+@ bfa02e09
+Les scolastiques ultérieurs prirent des voies différentes. Jean Duns Scot (m. 1308) souligna la liberté de la volonté divine et défendit l’Immaculée Conception. Guillaume d’Ockham (m. 1347) rejeta les universaux réels, position appelée nominalisme, et insista sur la puissance absolue de Dieu. La « voie moderne » (via moderna) influencée par Ockham fut la théologie dans laquelle Luther fut formé.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ da6743a6
+Les universités et la méthode qui argumente à partir de l’Écriture, de la raison et de l’autorité sont l’héritage durable de l’Église médiévale.
+@ efa0357b
+À retenir
+@ 21b1d7d4
+La « scolastique » est la méthode des écoles médiévales. On rassemblait les autorités et l’on relevait leurs contradictions.
+@ fa4a7f49
+Certaines propositions de Thomas d’Aquin furent touchées par la condamnation de 1277.
+@ abb2dd29
+La saison 10 en un coup d’œil
