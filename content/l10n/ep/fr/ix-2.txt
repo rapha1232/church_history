@@ -1,0 +1,63 @@
+# ix-2 · français · traduit de l’anglais avec l’aide de l’IA
+@ 235c7b52
+Les légats étaient le cardinal Humbert, Frédéric de Lorraine (chancelier de l’Église romaine, plus tard pape Étienne IX) et l’archevêque Pierre d’Amalfi. Ils arrivèrent à Constantinople en avril 1054. Leurs lettres, rédigées par Humbert, exigeaient que le <button type="button" class="gl" data-term="patriarch">patriarche</button> se soumette à Rome et lui refusaient le titre d’« œcuménique ». L’empereur les reçut avec honneur. Cérulaire refusa de traiter avec eux, mettant en doute leurs lettres de créance. Il soupçonnait une collusion entre eux et Argyros, son ennemi. Humbert débattit publiquement avec le moine Nicétas Stéthatos, qui rétracta son traité contre les Latins sous la pression impériale. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ faf16c69
+16 juillet 1054
+@ 943bfd35
+Le samedi 16 juillet 1054, alors que la liturgie de l’après-midi allait commencer, les légats entrèrent à Sainte-Sophie et déposèrent une bulle d’excommunication sur l’autel. Puis ils sortirent en secouant la poussière de leurs pieds. La bulle, écrite par Humbert, excommuniait Michel Cérulaire, Léon d’Ohrid, le dignitaire patriarcal Constantin et leurs partisans. Elle louait l’empereur et les citoyens de Constantinople comme orthodoxes. Parmi ses griefs, elle comparait les Grecs à une série d’hérétiques anciens. Elle les accusait aussi d’avoir <em>retiré</em> le <button type="button" class="gl" data-term="filioque">Filioque</button> du symbole, renversant l’histoire réelle.<sup class="fn"><a id="fnr-ix-2-1" href="#fn-ix-2-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ ccce7310
+Léon IX était mort trois mois plus tôt. Des canonistes ont soutenu que le mandat des légats avait pris fin à sa mort, si bien que l’excommunication était de validité douteuse. En 1054, aucun successeur n’avait encore été élu (Victor II entra en fonction en 1055). <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 951e36bc
+<b>Sainte-Sophie</b> — Mosquée et ancienne église à Istanbul, Turquie
+@ edd333d7
+La réponse du patriarche
+@ a1d95932
+Après l’échec d’une tentative de rappeler les légats pour une rencontre, des émeutes éclatèrent. L’empereur laissa agir Cérulaire. Un <button type="button" class="gl" data-term="synod">synode</button> à Constantinople (avec un document daté du 20/24 juillet) anathématisa les auteurs de la bulle et ceux qui les avaient aidés, et ordonna de brûler la bulle. Il n’anathématisa ni le pape ni l’Église latine.<sup class="fn"><a id="fnr-ix-2-2" href="#fn-ix-2-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 40f9e2a4
+Ce qui fut excommunié, et ce qui ne le fut pas
+@ 5b39a6b3
+Les deux sentences visaient des <strong>personnes</strong>, non des Églises.
+@ 386f32c3
+Aucun camp ne déclara l’autre Église hérétique dans son ensemble. Aucun n’exigea des autres patriarches qu’ils rompent la communion.
+@ 5ab73bf2
+Le patriarche Pierre III d’Antioche, consulté par Cérulaire, appela à la modération. Il écrivit que les Latins étaient des frères, que la plupart de leurs coutumes étaient tolérables et que seul le Filioque était grave.
+@ ccd19849
+En Occident, les contemporains prêtèrent peu d’attention à l’épisode. Beaucoup de chroniqueurs byzantins ne le mentionnent pas.
+@ ca4d75a2
+La déclaration commune de 1965 (<a href="#ix-5">ch. 5</a>) l’a reconnu. Elle a décrit les sentences comme visant des personnes et non destinées à rompre la communion ecclésiale entre les sièges. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ efa0357b
+À retenir
+@ d5370772
+1054 fut un échange d’excommunications personnelles entre un légat pontifical et un patriarche. Le pape qui avait envoyé le légat était déjà mort, et le patriarche n’anathématisa pas l’Église latine.
+@ d94d61e2
+L’événement ne devint symboliquement décisif que plus tard, quand on s’en souvint comme du début d’un schisme que les événements ultérieurs rendirent réel.
+@ dbba3500
+En profondeur
+@ 5f323e6e
+Le 16 juillet 1054 : ce qui se passa et ce que cela signifia
+@ 68308b05
+La délégation pontificale était menée par le cardinal Humbert, avec Frédéric de Lorraine (plus tard pape Étienne IX) et l’archevêque Pierre d’Amalfi. L’empereur Constantin IX les reçut chaleureusement, mais le patriarche Michel Cérulaire refusa de traiter avec eux. Le pape Léon IX mourut en avril 1054, ce qui mit sans doute fin à l’autorité des légats, mais ils restèrent.
+@ 83961b11
+Le samedi 16 juillet 1054, les légats déposèrent sur l’autel de Sainte-Sophie, pendant la liturgie, une bulle d’excommunication contre Cérulaire et ses partisans. Le texte les accusait de nombreuses erreurs, dont, ironiquement, d’avoir retiré le Filioque du symbole.
+@ 9ba75f60
+Le 24 juillet, un synode patriarcal condamna la bulle et anathématisa les légats qui l’avaient écrite, non le pape ni l’Église latine dans son ensemble. Aucun camp n’excommunia l’autre Église. Les contemporains ne virent pas 1054 comme une rupture définitive ; contacts, négociations et même communion se poursuivirent en bien des lieux.
+@ e9bf0a91 q
+Le 7 décembre 1965, le pape Paul VI et le patriarche Athénagoras Ier déclarèrent qu’ils « regrettent » et « livrent à l’oubli » les excommunications de 1054. Le geste effaça un symbole, mais les questions de fond sur l’autorité et la doctrine demeurent.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ c638fef5
+Les anathèmes de 1054 ont été levés en 1965 par le pape Paul VI et le patriarche Athénagoras, un geste renouvelé lors de rencontres ultérieures.
+@ efa0357b
+À retenir
+@ 7a010f9c
+<b>16 juillet 1054.</b> Le samedi 16 juillet 1054, alors que la liturgie de l’après-midi allait commencer, les légats entrèrent à Sainte-Sophie et déposèrent une bulle d’excommunication sur l’autel.
+@ 986520e1
+<b>La réponse du patriarche.</b> Après l’échec d’une tentative de rappeler les légats pour une rencontre, des émeutes éclatèrent.
+@ 8bfd3f47
+<b>Ce qui fut excommunié, et ce qui ne le fut pas.</b> Les deux sentences visaient des personnes, non des Églises.
+@ 136add65
+La saison 9 en un coup d’œil
