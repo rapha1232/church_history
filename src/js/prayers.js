@@ -274,10 +274,12 @@ setInterval(function(){ if(location.hash === "#prayers" && drawn){ var f = $(".p
 function mountHome(){
   var sh = $(".shelves"); if(!sh || $(".pr-home", sh)) return;
   var p = forHour(), ht = hourTheme(), box = document.createElement("section"); box.className = "pr-home"; box.setAttribute("aria-label", "A prayer for this hour");
-  box.innerHTML = '<p class="shelf-h">A prayer for '+esc(HOURNAME[ht])+'</p><h3>'+esc(p.t)+'</h3><div class="pr-text">'+(body(p.x))+'</div><p class="pr-src">'+esc(p.src)+'</p><div class="qbtns"><a class="btn-sm" href="#prayers">All prayers</a><button type="button" class="btn-sm" data-phm="'+ht+'">More for '+esc(TH[ht][1].toLowerCase())+'</button></div>';
+  var T = function(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; };   /* the labels follow the language; the prayer stays as its source gives it */
+  box.innerHTML = '<p class="shelf-h">'+esc(T("A prayer for "+HOURNAME[ht]))+'</p><h3>'+esc(p.t)+'</h3><div class="pr-text">'+(body(p.x))+'</div><p class="pr-src">'+esc(p.src)+'</p><div class="qbtns"><a class="btn-sm" href="#prayers">'+esc(T("All prayers"))+'</a><button type="button" class="btn-sm" data-phm="'+ht+'">'+esc(T("More for "+TH[ht][1].toLowerCase()))+'</button></div>';
   var v = $(".votd", sh); sh.insertBefore(box, v ? v.nextSibling : sh.firstChild);
   box.addEventListener("click", function(e){ var b = e.target.closest("[data-phm]"); if(b) HCCPrayers.theme(b.dataset.phm); });
 }
 mountHome(); setTimeout(mountHome, 600);
 addEventListener("hashchange", function(){ setTimeout(mountHome, 80); });
+addEventListener("hcc:lang", function(){ var o = $(".shelves .pr-home"); if(o){ o.remove(); mountHome(); } });   /* its labels follow the language */
 })();

@@ -1775,7 +1775,10 @@ function vIndex(){ var d = new Date(), a = Date.UTC(2026,0,1), b = Date.UTC(d.ge
 function mountVotd(){
   var sh = $(".shelves"); if(!sh || $(".votd", sh) || !VOTD.length) return;
   var k = vIndex(), box = document.createElement("section"); box.className = "votd"; box.setAttribute("aria-label", "Verse of the day");
-  function body(){ var v = VOTD[k]; return '<blockquote>'+esc(v.t)+'</blockquote><p class="qa"><b>'+esc(v.r)+'</b> · World English Bible</p>'; }
+  function body(){ var v = VOTD[k], l = !defEd() && window.HCCL10N && HCCL10N.votd(), x = l && l.v[k], g = x && HCCL10N.lang();
+    /* in another language, and no edition chosen: the verse from that language's public-domain Bible (tools/l10n.py) */
+    if(x) return '<blockquote lang="'+g+'"'+(g === "ar" ? ' dir="rtl"' : "")+'>'+esc(x[1])+'</blockquote><p class="qa" lang="'+g+'"><b>'+esc(x[0])+'</b> · '+esc(l.ed)+'</p>';
+    return '<blockquote>'+esc(v.t)+'</blockquote><p class="qa"><b>'+esc(v.r)+'</b> · World English Bible</p>'; }
   function inDef(){ var v = VOTD[k], d = defEd(), kk = k; if(!d || d === "web" || ED[d].idx[v.b] == null) return;
     var ch = xchap(d, v.b, v.c); load(ED[d].books[ED[d].idx[v.b]][1], v.b, function(dt){ if(kk !== k) return;
       var tx = (chapter(dt, ch) || []).filter(function(x){ return x[0] === v.v; }).map(function(x){ return x[1]; }).join(" ").replace(/\s+/g, " ").trim(); if(!tx) return;
@@ -1784,6 +1787,7 @@ function mountVotd(){
   var last = get("hcc.bible.last", null);
   if(last) box.innerHTML += '<a class="more" href="#bible">Continue reading: '+esc(last.l)+' ('+esc(last.ed)+') →</a>';
   var q = $(".qotd", sh); sh.insertBefore(box, q ? q.nextSibling : sh.firstChild); inDef();
+  addEventListener("hcc:l10n", function(){ var vb = $(".vbody", box); if(vb){ vb.innerHTML = body(); inDef(); } });
   box.addEventListener("click", function(e){
     var b = e.target.closest("[data-vv]"); if(!b) return;
     if(b.dataset.vv === "next"){ k = (k + 1 + Math.floor(Math.random()*(VOTD.length-1))) % VOTD.length; $(".vbody", box).innerHTML = body(); inDef(); haptic("tick"); }

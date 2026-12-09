@@ -55,6 +55,7 @@ function glossaryPage(){
 window.HCCL10N = {
   gloss: function(key){ var t = L && L.glossary[String(key).toLowerCase()]; return t ? '<div class="l10n-pop" lang="' + L.lang + '"' + dir() + '><b>' + esc(cap(t[0])) + '</b> ' + t[1] + '</div>' : ""; },
   ep: function(id){ return L && L.ep[id] ? L.ep[id] : null; },
+  votd: function(){ return L && L.votd || null; },   /* the verses of the day in the language's public-domain Bible: {ed, v: [[reference, text]]} */
   lang: function(){ return L ? L.lang : "en"; }
 };
 

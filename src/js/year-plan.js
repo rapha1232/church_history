@@ -42,7 +42,7 @@ function card(where){
   var h = '<p class="shelf-h">' + esc(t("The Church in a Year")) + ' · ' + esc(t("Day")) + ' ' + n + ' ' + esc(t("of")) + ' ' + DAYS + '</p>';
   if(!started && where === "today") h += '<p class="yr-intro">' + esc(t("A year through the whole story, one short episode at a time, with a Bible chapter, a psalm and a prayer each day. No streaks: skip a day and pick up where you left off.")) + '</p>';
   h += '<ul class="yr-items">' +
-    (e ? '<li><span class="yr-k">' + esc(t(d.epNew ? "Episode" : "Episode, continued")) + '</span><span class="yr-v"><a href="#' + esc(d.ep) + '">' + esc(e.t) + '</a> <small>' + esc(e.g) + ' · ' + (e.m || 3) + ' min</small></span></li>' : "") +
+    (e ? '<li><span class="yr-k">' + esc(t(d.epNew ? "Episode" : "Episode, continued")) + '</span><span class="yr-v"><a href="#' + esc(d.ep) + '">' + esc((window.HCCL10N && HCCL10N.ep(d.ep) || [e.t])[0]) + '</a> <small>' + esc(e.g) + ' · ' + (e.m || 3) + ' min</small></span></li>' : "") +
     '<li><span class="yr-k">' + esc(t("Bible")) + '</span><span class="yr-v"><a href="#bible" data-yrb="' + d.ch[0] + '~' + d.ch[2] + '">' + esc(d.ch[1]) + ' ' + d.ch[2] + '</a> · <a href="#bible" data-yrb="PSA~' + d.ps + '">' + esc(t("Psalm")) + ' ' + d.ps + '</a></span></li>' +
     (d.pr ? '<li><span class="yr-k">' + esc(t("Prayer")) + '</span><span class="yr-v"><a href="#prayers" data-yrp="' + esc(d.pr.id) + '">' + esc(d.pr.t) + '</a></span></li>' : "") + '</ul>';
   h += '<div class="yr-act"><button type="button" class="btn-sm' + (isDone ? '' : ' pri') + '" data-yrdone="' + n + '" aria-pressed="' + isDone + '">' + esc(t(isDone ? "Read ✓" : started ? "Mark as read" : "Start: mark day 1 as read")) + '</button>' +
@@ -62,6 +62,7 @@ function mount(){
   if(pl && !$("#ref-plans .yr-card")){ var c = document.createElement("section"); c.className = "yr-card yr-big"; c.dataset.where = "plans"; c.setAttribute("aria-label", t("The Church in a Year")); pl.parentNode.insertBefore(c, pl); }
   paint();
 }
+addEventListener("hcc:lang", paint); addEventListener("hcc:l10n", paint);   /* labels and episode titles follow the language */
 document.addEventListener("click", function(e){
   var b = e.target.closest("[data-yrb]");
   if(b){ e.preventDefault(); var p = b.dataset.yrb.split("~"); if(window.HCCBible && HCCBible.go) HCCBible.go(null, p[0], +p[1]); else location.hash = "bible"; return; }

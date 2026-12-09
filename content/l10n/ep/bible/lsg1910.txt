@@ -1,39 +1,707 @@
-# Louis Segond 1910 (ebible.org fraLSG), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+# Louis Segond 1910 (ebible.org fraLSG), public domain: the verses quoted in the translated episodes and the verses of the day, made by tools/l10n_ep.py --verses
+1CH 16:11 | Ayez recours à l’Éternel et à son appui, Cherchez continuellement sa face!
+1CH 16:34 | Louez l’Éternel, car il est bon, Car sa miséricorde dure à toujours!
+1CH 29:11 | A toi, Éternel, la grandeur, la force et la magnificence, l’éternité et la gloire, car tout ce qui est au ciel et sur la terre t’appartient; à toi, Éternel, le règne, car tu t’élèves souverainement au-dessus de tout!
+1CO 10:13 | Aucune tentation ne vous est survenue qui n’ait été humaine, et Dieu, qui est fidèle, ne permettra pas que vous soyez tentés au-delà de vos forces; mais avec la tentation il préparera aussi le moyen d’en sortir, afin que vous puissiez la supporter.
+1CO 10:31 | Soit donc que vous mangiez, soit que vous buviez, soit que vous fassiez quelque autre chose, faites tout pour la gloire de Dieu.
 1CO 12:27 | Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.
 1CO 12:28 | Et Dieu a établi dans l’Église premièrement des apôtres, secondement des prophètes, troisièmement des docteurs, ensuite ceux qui ont le don des miracles, puis ceux qui ont les dons de guérir, de secourir, de gouverner, de parler diverses langues.
+1CO 13:12 | Aujourd’hui nous voyons au moyen d’un miroir, d’une manière obscure, mais alors nous verrons face à face; aujourd’hui je connais en partie, mais alors je connaîtrai comme j’ai été connu.
+1CO 13:13 | Maintenant donc ces trois choses demeurent: la foi, l’espérance, la charité; mais la plus grande de ces choses, c’est la charité.
+1CO 13:4 | La charité est patiente, elle est pleine de bonté; la charité n’est point envieuse; la charité ne se vante point, elle ne s’enfle point d’orgueil,
+1CO 13:5 | elle ne fait rien de malhonnête, elle ne cherche point son intérêt, elle ne s’irrite point, elle ne soupçonne point le mal,
+1CO 13:6 | elle ne se réjouit point de l’injustice, mais elle se réjouit de la vérité;
+1CO 13:7 | elle excuse tout, elle croit tout, elle espère tout, elle supporte tout.
 1CO 15:3 | Je vous ai enseigné avant tout, comme je l’avais aussi reçu, que Christ est mort pour nos péchés, selon les Écritures;
 1CO 15:4 | qu’il a été enseveli, et qu’il est ressuscité le troisième jour, selon les Écritures;
 1CO 15:5 | et qu’il est apparu à Céphas, puis aux douze.
+1CO 15:55 | O mort, où est ta victoire? O mort, où est ton aiguillon?
+1CO 15:57 | Mais grâces soient rendues à Dieu, qui nous donne la victoire par notre Seigneur Jésus-Christ!
+1CO 15:58 | Ainsi, mes frères bien-aimés, soyez fermes, inébranlables, travaillant de mieux en mieux à l’œuvre du Seigneur, sachant que votre travail ne sera pas vain dans le Seigneur.
 1CO 15:6 | Ensuite, il est apparu à plus de cinq cents frères à la fois, dont la plupart sont encore vivants, et dont quelques-uns sont morts.
 1CO 15:7 | Ensuite, il est apparu à Jacques, puis à tous les apôtres.
+1CO 16:13 | Veillez, demeurez fermes dans la foi, soyez des hommes, fortifiez-vous.
+1CO 16:14 | Que tout ce que vous faites se fasse avec charité!
 1CO 16:2 | Que chacun de vous, le premier jour de la semaine, mette à part chez lui ce qu’il pourra, selon sa prospérité, afin qu’on n’attende pas mon arrivée pour recueillir les dons.
+1CO 1:18 | Car la prédication de la croix est une folie pour ceux qui périssent; mais pour nous qui sommes sauvés, elle est une puissance de Dieu.
+1CO 2:2 | Car je n’ai pas eu la pensée de savoir parmi vous autre chose que Jésus-Christ, et Jésus-Christ crucifié.
+1CO 2:9 | Mais, comme il est écrit, ce sont des choses que l’œil n’a point vues, que l’oreille n’a point entendues, et qui ne sont point montées au cœur de l’homme, des choses que Dieu a préparées pour ceux qui l’aiment.
+1CO 3:16 | Ne savez-vous pas que vous êtes le temple de Dieu, et que l’Esprit de Dieu habite en vous?
+1CO 6:19 | Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes?
+1CO 6:20 | Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu.
+1JO 1:5 | La nouvelle que nous avons apprise de lui, et que nous vous annonçons, c’est que Dieu est lumière, et qu’il n’y a point en lui de ténèbres.
+1JO 1:9 | Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité.
+1JO 3:1 | Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu! Et nous le sommes. Si le monde ne nous connaît pas, c’est qu’il ne l’a pas connu.
+1JO 3:18 | Petits enfants, n’aimons pas en paroles et avec la langue, mais en actions et avec vérité.
+1JO 4:10 | Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu’il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés.
+1JO 4:16 | Et nous, nous avons connu l’amour que Dieu a pour nous, et nous y avons cru. Dieu est amour; et celui qui demeure dans l’amour demeure en Dieu, et Dieu demeure en lui.
+1JO 4:18 | La crainte n’est pas dans l’amour, mais l’amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n’est pas parfait dans l’amour.
+1JO 4:19 | Pour nous, nous l’aimons, parce qu’il nous a aimés le premier.
+1JO 4:7 | Bien-aimés, aimons nous les uns les autres; car l’amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu.
+1JO 4:9 | L’amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui.
+1JO 5:14 | Nous avons auprès de lui cette assurance, que si nous demandons quelque chose selon sa volonté, il nous écoute.
+1JO 5:4 | parce que tout ce qui est né de Dieu triomphe du monde; et la victoire qui triomphe du monde, c’est notre foi.
+1KI 19:12 | Et après le tremblement de terre, un feu: l’Éternel n’était pas dans le feu. Et après le feu, un murmure doux et léger.
+1KI 8:23 | O Éternel, Dieu d’Israël! Il n’y a point de Dieu semblable à toi, ni en haut dans les cieux, ni en bas sur la terre: tu gardes l’alliance et la miséricorde envers tes serviteurs qui marchent en ta présence de tout leur cœur!
+1KI 8:56 | Béni soit l’Éternel, qui a donné du repos à son peuple d’Israël, selon toutes ses promesses! De toutes les bonnes paroles qu’il avait prononcées par Moïse, son serviteur, aucune n’est restée sans effet.
+1PE 1:24 | Car Toute chair est comme l’herbe, et toute sa gloire comme la fleur de l’herbe. L’herbe sèche, et la fleur tombe;
+1PE 1:25 | mais la parole du Seigneur demeure éternellement. Et cette parole est celle qui vous a été annoncée par l’Évangile.
+1PE 1:3 | Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, par la résurrection de Jésus-Christ d’entre les morts,
+1PE 1:8 | lui que vous aimez sans l’avoir vu, en qui vous croyez sans le voir encore, vous réjouissant d’une joie ineffable et glorieuse,
+1PE 2:24 | lui qui a porté lui-même nos péchés en son corps sur le bois, afin que morts aux péchés nous vivions pour la justice; lui par les meurtrissures duquel vous avez été guéris.
+1PE 2:9 | Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,
+1PE 3:15 | Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l’espérance qui est en vous,
+1PE 4:10 | Comme de bons dispensateurs des diverses grâces de Dieu, que chacun de vous mette au service des autres le don qu’il a reçu,
+1PE 4:8 | Avant tout, ayez les uns pour les autres une ardente charité, car La charité couvre une multitude de péchés.
+1PE 5:10 | Le Dieu de toute grâce, qui vous a appelés en Jésus-Christ à sa gloire éternelle, après que vous aurez souffert un peu de temps, vous perfectionnera lui-même, vous affermira, vous fortifiera, vous rendra inébranlables.
+1PE 5:6 | Humiliez-vous donc sous la puissante main de Dieu, afin qu’il vous élève au temps convenable;
+1PE 5:7 | et déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.
+1SA 12:24 | Craignez seulement l’Éternel, et servez-le fidèlement de tout votre cœur; car voyez quelle puissance il déploie parmi vous.
+1SA 16:7 | Et l’Éternel dit à Samuel: Ne prends point garde à son apparence et à la hauteur de sa taille, car je l’ai rejeté. L’Éternel ne considère pas ce que l’homme considère; l’homme regarde à ce qui frappe les yeux, mais l’Éternel regarde au cœur.
+1SA 17:47 | Et toute cette multitude saura que ce n’est ni par l’épée ni par la lance que l’Éternel sauve. Car la victoire appartient à l’Éternel. Et il vous livre entre nos mains.
+1SA 2:2 | Nul n’est saint comme l’Éternel; Il n’y a point d’autre Dieu que toi; Il n’y a point de rocher comme notre Dieu.
+1SA 3:10 | L’Éternel vint et se présenta, et il appela comme les autres fois: Samuel, Samuel! Et Samuel répondit: Parle, car ton serviteur écoute.
+1TH 4:16 | Car le Seigneur lui-même, à un signal donné, à la voix d’un archange, et au son de la trompette de Dieu, descendra du ciel, et les morts en Christ ressusciteront premièrement.
+1TH 4:17 | Ensuite, nous les vivants, qui serons restés, nous serons tous ensemble enlevés avec eux sur des nuées, à la rencontre du Seigneur dans les airs, et ainsi nous serons toujours avec le Seigneur.
+1TH 5:11 | C’est pourquoi exhortez-vous réciproquement, et édifiez-vous les uns les autres, comme en réalité vous le faites.
+1TH 5:16 | Soyez toujours joyeux.
+1TH 5:17 | Priez sans cesse.
+1TH 5:18 | Rendez grâces en toutes choses, car c’est à votre égard la volonté de Dieu en Jésus-Christ.
+1TH 5:23 | Que le Dieu de paix vous sanctifie lui-même tout entiers, et que tout votre être, l’esprit, l’âme et le corps, soit conservé irrépréhensible, lors de l’avènement de notre Seigneur Jésus-Christ!
+1TI 1:15 | C’est une parole certaine et entièrement digne d’être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je suis le premier.
+1TI 2:5 | Car il y a un seul Dieu, et aussi un seul médiateur entre Dieu et les hommes, Jésus-Christ homme,
+1TI 4:12 | Que personne ne méprise ta jeunesse; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté.
+1TI 6:12 | Combats le bon combat de la foi, saisis la vie éternelle, à laquelle tu as été appelé, et pour laquelle tu as fait une belle confession en présence d’un grand nombre de témoins.
+1TI 6:6 | C’est, en effet, une grande source de gain que la piété avec le contentement;
+2CH 16:9 | Car l’Éternel étend ses regards sur toute la terre, pour soutenir ceux dont le cœur est tout entier à lui. Tu as agi en insensé dans cette affaire, car dès à présent tu auras des guerres.
+2CH 20:15 | Et Jachaziel dit: Soyez attentifs, tout Juda et habitants de Jérusalem, et toi, roi Josaphat! Ainsi vous parle l’Éternel: Ne craignez point et ne vous effrayez point devant cette multitude nombreuse, car ce ne sera pas vous qui combattrez, ce sera Dieu.
+2CH 7:14 | si mon peuple sur qui est invoqué mon nom s’humilie, prie, et cherche ma face, et s’il se détourne de ses mauvaises voies, je l’exaucerai des cieux, je lui pardonnerai son péché, et je guérirai son pays.
+2CO 12:9 | et il m’a dit: Ma grâce te suffit, car ma puissance s’accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi.
+2CO 13:13 | Que la grâce du Seigneur Jésus-Christ, l’amour de Dieu, et la communication du Saint-Esprit, soient avec vous tous!
+2CO 1:3 | Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, le Père des miséricordes et le Dieu de toute consolation,
+2CO 1:4 | qui nous console dans toutes nos afflictions, afin que, par la consolation dont nous sommes l’objet de la part de Dieu, nous puissions consoler ceux qui se trouvent dans quelque affliction!
+2CO 3:17 | Or, le Seigneur c’est l’Esprit; et là où est l’Esprit du Seigneur, là est la liberté.
+2CO 4:16 | C’est pourquoi nous ne perdons pas courage. Et lors même que notre homme extérieur se détruit, notre homme intérieur se renouvelle de jour en jour.
+2CO 4:17 | Car nos légères afflictions du moment présent produisent pour nous, au-delà de toute mesure, un poids éternel de gloire,
+2CO 4:18 | parce que nous regardons, non point aux choses visibles, mais à celles qui sont invisibles; car les choses visibles sont passagères, et les invisibles sont éternelles.
+2CO 4:6 | Car Dieu, qui a dit: La lumière brillera du sein des ténèbres! a fait briller la lumière dans nos cœurs pour faire resplendir la connaissance de la gloire de Dieu sur la face de Christ.
+2CO 5:17 | Si quelqu’un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.
+2CO 5:21 | Celui qui n’a point connu le péché, il l’a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu.
+2CO 5:7 | car nous marchons par la foi et non par la vue,
+2CO 6:2 | Car il dit: Au temps favorable je t’ai exaucé, au jour du salut je t’ai secouru. Voici maintenant le temps favorable, voici maintenant le jour du salut.
+2CO 9:7 | Que chacun donne comme il l’a résolu en son cœur, sans tristesse ni contrainte; car Dieu aime celui qui donne avec joie.
+2CO 9:8 | Et Dieu peut vous combler de toutes sortes de grâces, afin que, possédant toujours en toutes choses de quoi satisfaire à tous vos besoins, vous ayez encore en abondance pour toute bonne œuvre,
+2KI 6:16 | Il répondit: Ne crains point, car ceux qui sont avec nous sont en plus grand nombre que ceux qui sont avec eux.
+2PE 1:3 | Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appelés par sa propre gloire et par sa vertu,
 2PE 3:16 | C’est ce qu’il fait dans toutes les lettres, où il parle de ces choses, dans lesquelles il y a des points difficiles à comprendre, dont les personnes ignorantes et mal affermies tordent le sens, comme celui des autres Écritures, pour leur propre ruine.
+2PE 3:18 | Mais croissez dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ. A lui soit la gloire, maintenant et pour l’éternité! Amen!
+2PE 3:9 | Le Seigneur ne tarde pas dans l’accomplissement de la promesse, comme quelques-uns le croient; mais il use de patience envers vous, ne voulant pas qu’aucun périsse, mais voulant que tous arrivent à la repentance.
+2SA 22:2 | Il dit: L’Éternel est mon rocher, ma forteresse, mon libérateur.
+2SA 22:3 | Dieu est mon rocher, où je trouve un abri, Mon bouclier et la force qui me sauve, Ma haute retraite et mon refuge. O mon Sauveur! Tu me garantis de la violence.
+2SA 22:31 | Les voies de Dieu sont parfaites, La parole de l’Éternel est éprouvée; Il est un bouclier pour tous ceux qui se confient en lui.
+2SA 7:22 | Que tu es donc grand, Éternel Dieu! car nul n’est semblable à toi, et il n’y a point d’autre Dieu que toi, d’après tout ce que nous avons entendu de nos oreilles.
+2TH 3:16 | Que le Seigneur de la paix vous donne lui-même la paix en tout temps, de toute manière! Que le Seigneur soit avec vous tous!
+2TH 3:3 | Le Seigneur est fidèle, il vous affermira et vous préservera du malin.
+2TI 1:7 | Car ce n’est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d’amour et de sagesse.
+2TI 2:13 | si nous sommes infidèles, il demeure fidèle, car il ne peut se renier lui-même.
+2TI 3:16 | Toute Écriture est inspirée de Dieu, et utile pour enseigner, pour convaincre, pour corriger, pour instruire dans la justice,
+2TI 3:17 | afin que l’homme de Dieu soit accompli et propre à toute bonne œuvre.
+2TI 4:7 | J’ai combattu le bon combat, j’ai achevé la course, j’ai gardé la foi.
+3JO 1:2 | Bien-aimé, je souhaite que tu prospères à tous égards et sois en bonne santé, comme prospère l’état de ton âme.
+ACT 10:34 | Alors Pierre, ouvrant la bouche, dit: En vérité, je reconnais que Dieu ne fait point acception de personnes,
+ACT 10:35 | mais qu’en toute nation celui qui le craint et qui pratique la justice lui est agréable.
 ACT 11:26 | et, l’ayant trouvé, il l’amena à Antioche. Pendant toute une année, ils se réunirent aux assemblées de l’Église, et ils enseignèrent beaucoup de personnes. Ce fut à Antioche que, pour la première fois, les disciples furent appelés chrétiens.
+ACT 16:31 | Paul et Silas répondirent: Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille.
+ACT 17:28 | car en lui nous avons la vie, le mouvement, et l’être. C’est ce qu’ont dit aussi quelques-uns de vos poètes: De lui nous sommes la race…
 ACT 19:5 | Sur ces paroles, ils furent baptisés au nom du Seigneur Jésus.
+ACT 1:8 | Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre.
+ACT 20:35 | Je vous ai montré de toutes manières que c’est en travaillant ainsi qu’il faut soutenir les faibles, et se rappeler les paroles du Seigneur, qui a dit lui-même: Il y a plus de bonheur à donner qu’à recevoir.
+ACT 2:38 | Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit.
+ACT 2:42 | Ils persévéraient dans l’enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain, et dans les prières.
+ACT 3:19 | Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés,
+ACT 4:12 | Il n’y a de salut en aucun autre; car il n’y a sous le ciel aucun autre nom qui ait été donné parmi les hommes, par lequel nous devions être sauvés.
+AMO 5:24 | Mais que la droiture soit comme un courant d’eau, Et la justice comme un torrent qui jamais ne tarit.
+COL 1:13 | qui nous a délivrés de la puissance des ténèbres et nous a transportés dans le royaume du Fils de son amour,
+COL 1:14 | en qui nous avons la rédemption, la rémission des péchés.
 COL 1:15 | Il est l’image du Dieu invisible, le premier-né de toute la création.
+COL 1:16 | Car en lui ont été créées toutes les choses qui sont dans les cieux et sur la terre, les visibles et les invisibles, trônes, dignités, dominations, autorités. Tout a été créé par lui et pour lui.
+COL 1:17 | Il est avant toutes choses, et toutes choses subsistent en lui.
+COL 2:6 | Ainsi donc, comme vous avez reçu le Seigneur Jésus-Christ, marchez en lui,
+COL 2:7 | étant enracinés et fondés en lui, et affermis par la foi, d’après les instructions qui vous ont été données, et abondez en actions de grâces.
+COL 3:12 | Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d’entrailles de miséricorde, de bonté, d’humilité, de douceur, de patience.
+COL 3:13 | Supportez-vous les uns les autres, et, si l’un a sujet de se plaindre de l’autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.
+COL 3:14 | Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection.
+COL 3:15 | Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants.
+COL 3:16 | Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l’inspiration de la grâce.
+COL 3:17 | Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père.
+COL 3:2 | Affectionnez-vous aux choses d’en haut, et non à celles qui sont sur la terre.
+COL 3:23 | Tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur et non pour des hommes,
+COL 4:2 | Persévérez dans la prière, veillez-y avec actions de grâces.
+DAN 12:3 | Ceux qui auront été intelligents brilleront comme la splendeur du ciel, et ceux qui auront enseigné la justice, à la multitude brilleront comme les étoiles, à toujours et à perpétuité.
+DAN 2:20 | Daniel prit la parole et dit: Béni soit le nom de Dieu, d’éternité en éternité! A lui appartiennent la sagesse et la force.
+DAN 2:21 | C’est lui qui change les temps et les circonstances, qui renverse et qui établit les rois, qui donne la sagesse aux sages et la science à ceux qui ont de l’intelligence.
+DAN 3:17 | Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi.
+DAN 3:18 | Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n’adorerons pas la statue d’or que tu as élevée.
+DAN 6:26 | J’ordonne que, dans toute l’étendue de mon royaume, on ait de la crainte et de la frayeur pour le Dieu de Daniel. Car il est le Dieu vivant, et il subsiste éternellement; son royaume ne sera jamais détruit, et sa domination durera jusqu’à la fin.
+DEU 10:12 | Maintenant, Israël, que demande de toi l’Éternel, ton Dieu, si ce n’est que tu craignes l’Éternel, ton Dieu, afin de marcher dans toutes ses voies, d’aimer et de servir l’Éternel, ton Dieu, de tout ton cœur et de toute ton âme;
+DEU 30:19 | J’en prends aujourd’hui à témoin contre vous le ciel et la terre: j’ai mis devant toi la vie et la mort, la bénédiction et la malédiction. Choisis la vie, afin que tu vives, toi et ta postérité,
+DEU 31:6 | Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l’Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t’abandonnera point.
+DEU 31:8 | L’Éternel marchera lui-même devant toi, il sera lui-même avec toi, il ne te délaissera point, il ne t’abandonnera point; ne crains point, et ne t’effraie point.
+DEU 32:4 | Il est le rocher; ses œuvres sont parfaites, Car toutes ses voies sont justes; C’est un Dieu fidèle et sans iniquité, Il est juste et droit.
+DEU 33:27 | Le Dieu d’éternité est un refuge, Et sous ses bras Éternels est une retraite. Devant toi il a chassé l’ennemi, Et il a dit: Extermine.
+DEU 4:29 | C’est de là aussi que tu chercheras l’Éternel, ton Dieu, et que tu le trouveras, si tu le cherches de tout ton cœur et de toute ton âme.
+DEU 6:4 | Écoute, Israël! L’Éternel, notre Dieu, est le seul Éternel.
+DEU 6:5 | Tu aimeras l’Éternel, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.
+DEU 7:9 | Sache donc que c’est l’Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu’à la millième génération envers ceux qui l’aiment et qui observent ses commandements.
+DEU 8:3 | Il t’a humilié, il t’a fait souffrir de la faim, et il t’a nourri de la manne, que tu ne connaissais pas et que n’avaient pas connue tes pères, afin de t’apprendre que l’homme ne vit pas de pain seulement, mais que l’homme vit de tout ce qui sort de la bouche de l’Éternel.
+ECC 12:15 | Écoutons la fin du discours: Crains Dieu et observe ses commandements. C’est là ce que doit faire tout homme.
+ECC 3:1 | Il y a un temps pour tout, un temps pour toute chose sous les cieux:
+ECC 3:11 | Il fait toute chose bonne en son temps; même il a mis dans leur cœur la pensée de l’éternité, bien que l’homme ne puisse pas saisir l’œuvre que Dieu fait, du commencement jusqu’à la fin.
+ECC 4:10 | Car, s’ils tombent, l’un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever!
+ECC 4:9 | Deux valent mieux qu’un, parce qu’ils retirent un bon salaire de leur travail.
+EPH 1:3 | Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui nous a bénis de toutes sortes de bénédictions spirituelles dans les lieux célestes en Christ!
+EPH 1:7 | En lui nous avons la rédemption par son sang, la rémission des péchés, selon la richesse de sa grâce,
+EPH 2:10 | Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d’avance, afin que nous les pratiquions.
+EPH 2:8 | Car c’est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c’est le don de Dieu.
+EPH 2:9 | Ce n’est point par les œuvres, afin que personne ne se glorifie.
+EPH 3:16 | afin qu’il vous donne, selon la richesse de sa gloire, d’être puissamment fortifiés par son Esprit dans l’homme intérieur,
+EPH 3:17 | en sorte que Christ habite dans vos cœurs par la foi; afin qu’étant enracinés et fondés dans l’amour,
+EPH 3:20 | Or, à celui qui peut faire, par la puissance qui agit en nous, infiniment au-delà de tout ce que nous demandons ou pensons,
+EPH 3:21 | à lui soit la gloire dans l’Église et en Jésus-Christ, dans toutes les générations, aux siècles des siècles! Amen!
+EPH 4:2 | en toute humilité et douceur, avec patience, vous supportant les uns les autres avec charité,
+EPH 4:29 | Qu’il ne sorte de votre bouche aucune parole mauvaise, mais, s’il y a lieu, quelque bonne parole, qui serve à l’édification et communique une grâce à ceux qui l’entendent.
+EPH 4:3 | vous efforçant de conserver l’unité de l’esprit par le lien de la paix.
+EPH 4:32 | Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.
+EPH 4:4 | Il y a un seul corps et un seul Esprit, comme aussi vous avez été appelés à une seule espérance par votre vocation;
+EPH 4:5 | il y a un seul Seigneur, une seule foi, un seul baptême,
+EPH 4:6 | un seul Dieu et Père de tous, qui est au-dessus de tous, et parmi tous, et en tous.
+EPH 5:1 | Devenez donc les imitateurs de Dieu, comme des enfants bien-aimés;
+EPH 5:2 | et marchez dans la charité, à l’exemple de Christ, qui nous a aimés, et qui s’est livré lui-même à Dieu pour nous comme une offrande et un sacrifice de bonne odeur.
+EPH 5:8 | Autrefois vous étiez ténèbres, et maintenant vous êtes lumière dans le Seigneur. Marchez comme des enfants de lumière!
+EPH 6:10 | Au reste, fortifiez-vous dans le Seigneur, et par sa force toute-puissante.
+EPH 6:11 | Revêtez-vous de toutes les armes de Dieu, afin de pouvoir tenir ferme contre les ruses du diable.
+EXO 14:14 | L’Éternel combattra pour vous; et vous, gardez le silence.
+EXO 15:11 | Qui est comme toi parmi les dieux, ô Éternel? Qui est comme toi magnifique en sainteté, Digne de louanges, Opérant des prodiges?
+EXO 15:2 | L’Éternel est ma force et le sujet de mes louanges; C’est lui qui m’a sauvé. Il est mon Dieu: je le célèbrerai; Il est le Dieu de mon père: je l’exalterai.
+EXO 19:5 | Maintenant, si vous écoutez ma voix, et si vous gardez mon alliance, vous m’appartiendrez entre tous les peuples, car toute la terre est à moi;
+EXO 20:2 | Je suis l’Éternel, ton Dieu, qui t’ai fait sortir du pays d’Égypte, de la maison de servitude.
+EXO 20:3 | Tu n’auras pas d’autres dieux devant ma face.
+EXO 33:14 | L’Éternel répondit: Je marcherai moi-même avec toi, et je te donnerai du repos.
+EXO 34:6 | Et l’Éternel passa devant lui, et s’écria: L’Éternel, l’Éternel, Dieu miséricordieux et compatissant, lent à la colère, riche en bonté et en fidélité,
+EXO 3:14 | Dieu dit à Moïse: Je suis celui qui suis. Et il ajouta: C’est ainsi que tu répondras aux enfants d’Israël: Celui qui s’appelle “je suis” m’a envoyé vers vous.
+EZE 11:19 | Je leur donnerai un même cœur, Et je mettrai en vous un esprit nouveau; J’ôterai de leur corps le cœur de pierre, Et je leur donnerai un cœur de chair,
+EZE 36:26 | Je vous donnerai un cœur nouveau, et je mettrai en vous un esprit nouveau; j’ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair.
+EZE 37:5 | Ainsi parle le Seigneur, l’Éternel, à ces os: Voici, je vais faire entrer en vous un esprit, et vous vivrez;
+EZR 8:22 | J’aurais eu honte de demander au roi une escorte et des cavaliers pour nous protéger contre l’ennemi pendant la route, car nous avions dit au roi: La main de notre Dieu est pour leur bien sur tous ceux qui le cherchent, mais sa force et sa colère sont sur tous ceux qui l’abandonnent.
 GAL 2:10 | Ils nous recommandèrent seulement de nous souvenir des pauvres, ce que j’ai bien eu soin de faire.
 GAL 2:11 | Mais lorsque Céphas vint à Antioche, je lui résistai en face, parce qu’il était répréhensible.
 GAL 2:12 | En effet, avant l’arrivée de quelques personnes envoyées par Jacques, il mangeait avec les païens; et, quand elles furent venues, il s’esquiva et se tint à l’écart, par crainte des circoncis.
 GAL 2:16 | Néanmoins, sachant que ce n’est pas par les œuvres de la loi que l’homme est justifié, mais par la foi en Jésus-Christ, nous aussi nous avons cru en Jésus-Christ, afin d’être justifiés par la foi en Christ et non par les œuvres de la loi, parce que nulle chair ne sera justifiée par les œuvres de la loi.
+GAL 2:20 | J’ai été crucifié avec Christ; et si je vis, ce n’est plus moi qui vis, c’est Christ qui vit en moi; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m’a aimé et qui s’est livré lui-même pour moi.
 GAL 2:9 | et ayant reconnu la grâce qui m’avait été accordée, Jacques, Céphas et Jean, qui sont regardés comme des colonnes, me donnèrent, à moi et à Barnabas, la main d’association, afin que nous allassions, nous vers les païens, et eux vers les circoncis.
 GAL 4:6 | Et parce que vous êtes fils, Dieu a envoyé dans nos cœurs l’Esprit de son Fils, lequel crie: Abba! Père!
+GAL 5:1 | C’est pour la liberté que Christ nous a affranchis. Demeurez donc fermes, et ne vous laissez pas mettre de nouveau sous le joug de la servitude.
+GAL 5:13 | Frères, vous avez été appelés à la liberté, seulement ne faites pas de cette liberté un prétexte de vivre selon la chair; mais rendez-vous, par la charité, serviteurs les uns des autres.
+GAL 5:22 | Mais le fruit de l’Esprit, c’est l’amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance;
+GAL 5:23 | la loi n’est pas contre ces choses.
+GAL 6:2 | Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.
+GAL 6:9 | Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.
+GEN 12:2 | Je ferai de toi une grande nation, et je te bénirai; je rendrai ton nom grand, et tu seras une source de bénédiction.
+GEN 12:3 | Je bénirai ceux qui te béniront, et je maudirai ceux qui te maudiront; et toutes les familles de la terre seront bénies en toi.
+GEN 15:6 | Abram eut confiance en l’Éternel, qui le lui imputa à justice.
+GEN 18:14 | Y a-t-il rien qui soit étonnant de la part de l’Éternel? Au temps fixé je reviendrai vers toi, à cette même époque; et Sara aura un fils.
+GEN 1:1 | Au commencement, Dieu créa les cieux et la terre.
+GEN 1:27 | Dieu créa l’homme à son image, il le créa à l’image de Dieu, il créa l’homme et la femme.
+GEN 28:15 | Voici, je suis avec toi, je te garderai partout où tu iras, et je te ramènerai dans ce pays; car je ne t’abandonnerai point, que je n’aie exécuté ce que je te dis.
+GEN 2:7 | L’Éternel Dieu forma l’homme de la poussière de la terre, il souffla dans ses narines un souffle de vie et l’homme devint un être vivant.
+GEN 50:20 | Vous aviez médité de me faire du mal: Dieu l’a changé en bien, pour accomplir ce qui arrive aujourd’hui, pour sauver la vie à un peuple nombreux.
+GEN 9:13 | j’ai placé mon arc dans la nue, et il servira de signe d’alliance entre moi et la terre.
+HAB 2:14 | Car la terre sera remplie de la connaissance de la gloire de l’Éternel, Comme le fond de la mer par les eaux qui le couvrent.
+HAB 3:17 | Car le figuier ne fleurira pas, La vigne ne produira rien, Le fruit de l’olivier manquera, Les champs ne donneront pas de nourriture; Les brebis disparaîtront du pâturage, Et il n’y aura plus de bœufs dans les étables.
+HAB 3:18 | Toutefois, je veux me réjouir en l’Éternel, Je veux me réjouir dans le Dieu de mon salut.
+HAB 3:19 | L’Éternel, le Seigneur, est ma force; Il rend mes pieds semblables à ceux des biches, Et il me fait marcher sur mes lieux élevés. Au chef des chantres. Avec instruments à cordes.
+HAG 2:9 | La gloire de cette dernière maison sera plus grande Que celle de la première, Dit l’Éternel des armées; Et c’est dans ce lieu que je donnerai la paix, Dit l’Éternel des armées.
+HEB 10:23 | Retenons fermement la profession de notre espérance, car celui qui a fait la promesse est fidèle.
+HEB 10:24 | Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes œuvres.
+HEB 10:25 | N’abandonnons pas notre assemblée, comme c’est la coutume de quelques-uns; mais exhortons-nous réciproquement, et cela d’autant plus que vous voyez s’approcher le jour.
+HEB 11:1 | Or la foi est une ferme assurance des choses qu’on espère, une démonstration de celles qu’on ne voit pas.
+HEB 11:6 | Or sans la foi il est impossible de lui être agréable; car il faut que celui qui s’approche de Dieu croie que Dieu existe, et qu’il est le rémunérateur de ceux qui le cherchent.
+HEB 12:1 | Nous donc aussi, puisque nous sommes environnés d’une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,
+HEB 12:11 | Il est vrai que tout châtiment semble d’abord un sujet de tristesse, et non de joie; mais il produit plus tard pour ceux qui ont été ainsi exercés un fruit paisible de justice.
+HEB 12:2 | ayant les regards sur Jésus, le chef et le consommateur de la foi, qui, en vue de la joie qui lui était réservée, a souffert la croix, méprisé l’ignominie, et s’est assis à la droite du trône de Dieu.
+HEB 13:5 | Ne vous livrez pas à l’amour de l’argent; contentez-vous de ce que vous avez; car Dieu lui-même a dit: Je ne te délaisserai point, et je ne t’abandonnerai point.
+HEB 13:8 | Jésus-Christ est le même hier, aujourd’hui, et éternellement.
+HEB 2:18 | car, ayant été tenté lui-même dans ce qu’il a souffert, il peut secourir ceux qui sont tentés.
+HEB 4:12 | Car la parole de Dieu est vivante et efficace, plus tranchante qu’une épée quelconque à deux tranchants, pénétrante jusqu’à partager âme et esprit, jointures et mœlles; elle juge les sentiments et les pensées du cœur.
+HEB 4:15 | Car nous n’avons pas un souverain sacrificateur qui ne puisse compatir à nos faiblesses; au contraire, il a été tenté comme nous en toutes choses, sans commettre de péché.
+HEB 4:16 | Approchons-nous donc avec assurance du trône de la grâce, afin d’obtenir miséricorde et de trouver grâce, pour être secourus dans nos besoins.
+HEB 6:19 | Cette espérance, nous la possédons comme une ancre de l’âme, sûre et solide; elle pénètre au-delà du voile,
+HOS 6:3 | Connaissons, cherchons à connaître l’Éternel; Sa venue est aussi certaine que celle de l’aurore. Il viendra pour nous comme la pluie, Comme la pluie du printemps qui arrose la terre.
+HOS 6:6 | Car j’aime la piété et non les sacrifices, Et la connaissance de Dieu plus que les holocaustes.
+ISA 11:6 | Le loup habitera avec l’agneau, Et la panthère se couchera avec le chevreau; Le veau, le lionceau, et le bétail qu’on engraisse, seront ensemble, Et un petit enfant les conduira.
+ISA 12:2 | Voici, Dieu est ma délivrance, Je serai plein de confiance, et je ne craindrai rien; Car l’Éternel, l’Éternel est ma force et le sujet de mes louanges; C’est lui qui m’a sauvé.
+ISA 12:4 | Et vous direz en ce jour-là: Louez l’Éternel, invoquez son nom, Publiez ses œuvres parmi les peuples, Rappelez la grandeur de son nom!
+ISA 1:18 | Venez et plaidons! Dit l’Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S’ils sont rouges comme la pourpre, ils deviendront comme la laine.
+ISA 25:1 | O Éternel! Tu es mon Dieu; Je t’exalterai, je célébrerai ton nom, Car tu as fait des choses merveilleuses; Tes desseins conçus à l’avance se sont fidèlement accomplis.
+ISA 25:8 | Il anéantit la mort pour toujours; Le Seigneur, l’Éternel, essuie les larmes de tous les visages, Il fait disparaître de toute la terre l’opprobre de son peuple; Car l’Éternel a parlé.
+ISA 26:3 | A celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu’il se confie en toi.
+ISA 26:4 | Confiez-vous en l’Éternel à perpétuité, Car l’Éternel, l’Éternel est le rocher des siècles.
+ISA 30:15 | Car ainsi a parlé le Seigneur, l’Éternel, le Saint d’Israël: C’est dans la tranquillité et le repos que sera votre salut, C’est dans le calme et la confiance que sera votre force. Mais vous ne l’avez pas voulu!
+ISA 30:18 | Cependant l’Éternel désire vous faire grâce, Et il se lèvera pour vous faire miséricorde; Car l’Éternel est un Dieu juste: Heureux tous ceux qui espèrent en lui!
+ISA 30:21 | Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche.
+ISA 32:17 | L’œuvre de la justice sera la paix, Et le fruit de la justice le repos et la sécurité pour toujours.
+ISA 35:4 | Dites à ceux qui ont le cœur troublé: Prenez courage, ne craignez point; Voici votre Dieu, la vengeance viendra, La rétribution de Dieu; Il viendra lui-même, et vous sauvera.
+ISA 40:11 | Comme un berger, il paîtra son troupeau, Il prendra les agneaux dans ses bras, Et les portera dans son sein; Il conduira les brebis qui allaitent.
+ISA 40:28 | Ne le sais-tu pas? Ne l’as-tu pas appris? C’est le Dieu d’éternité, l’Éternel, Qui a créé les extrémités de la terre; Il ne se fatigue point, il ne se lasse point; On ne peut sonder son intelligence.
+ISA 40:29 | Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.
+ISA 40:31 | Mais ceux qui se confient en l’Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.
+ISA 40:8 | L’herbe sèche, la fleur tombe; Mais la parole de notre Dieu subsiste éternellement.
+ISA 41:10 | Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.
+ISA 41:13 | Car je suis l’Éternel, ton Dieu, Qui fortifie ta droite, Qui te dis: Ne crains rien, Je viens à ton secours.
+ISA 42:16 | Je ferai marcher les aveugles sur un chemin qu’ils ne connaissent pas, Je les conduirai par des sentiers qu’ils ignorent; Je changerai devant eux les ténèbres en lumière, Et les endroits tortueux en plaine: Voilà ce que je ferai, et je ne les abandonnerai point.
+ISA 43:1 | Ainsi parle maintenant l’Éternel, qui t’a créé, ô Jacob! Celui qui t’a formé, ô Israël! Ne crains rien, car je te rachète, Je t’appelle par ton nom: tu es à moi!
+ISA 43:18 | Ne pensez plus aux événements passés, Et ne considérez plus ce qui est ancien.
+ISA 43:19 | Voici, je vais faire une chose nouvelle, sur le point d’arriver: Ne la connaîtrez-vous pas? Je mettrai un chemin dans le désert, Et des fleuves dans la solitude.
+ISA 43:2 | Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t’embrasera pas.
+ISA 43:25 | C’est moi, moi qui efface tes transgressions pour l’amour de moi, Et je ne me souviendrai plus de tes péchés.
+ISA 44:22 | J’efface tes transgressions comme un nuage, Et tes péchés comme une nuée; Reviens à moi, Car je t’ai racheté.
 ISA 45:1 | Ainsi parle l’Éternel à son oint, à Cyrus, Qu’il tient par la main, Pour terrasser les nations devant lui, Et pour relâcher la ceinture des rois, Pour lui ouvrir les portes, Afin qu’elles ne soient plus fermées;
 ISA 45:5 | Je suis l’Éternel, et il n’y en a point d’autre, Hors moi il n’y a point de Dieu; Je t’ai ceint, avant que tu me connusses.
+ISA 46:4 | Jusqu’à votre vieillesse je serai le même, Jusqu’à votre vieillesse je vous soutiendrai; Je l’ai fait, et je veux encore vous porter, Vous soutenir et vous sauver.
+ISA 49:15 | Une femme oublie-t-elle l’enfant qu’elle allaite? N’a-t-elle pas pitié du fruit de ses entrailles? Quand elle l’oublierait, Moi je ne t’oublierai point.
+ISA 49:16 | Voici, je t’ai gravée sur mes mains; Tes murs sont toujours devant mes yeux.
+ISA 52:7 | Qu’ils sont beaux sur les montagnes, Les pieds de celui qui apporte de bonnes nouvelles, Qui publie la paix! De celui qui apporte de bonnes nouvelles, Qui publie le salut! De celui qui dit à Sion: Ton Dieu règne!
+ISA 53:4 | Cependant, ce sont nos souffrances qu’il a portées, C’est de nos douleurs qu’il s’est chargé; Et nous l’avons considéré comme puni, Frappé de Dieu, et humilié.
+ISA 53:5 | Mais il était blessé pour nos péchés, Brisé pour nos iniquités; Le châtiment qui nous donne la paix est tombé sur lui, Et c’est par ses meurtrissures que nous sommes guéris.
+ISA 53:6 | Nous étions tous errants comme des brebis, Chacun suivait sa propre voie; Et l’Éternel a fait retomber sur lui l’iniquité de nous tous.
+ISA 54:10 | Quand les montagnes s’éloigneraient, Quand les collines chancelleraient, Mon amour ne s’éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l’Éternel, qui a compassion de toi.
+ISA 55:10 | Comme la pluie et la neige descendent des cieux, Et n’y retournent pas Sans avoir arrosé, fécondé la terre, et fait germer les plantes, Sans avoir donné de la semence au semeur Et du pain à celui qui mange,
+ISA 55:11 | Ainsi en est-il de ma parole, qui sort de ma bouche: Elle ne retourne point à moi sans effet, Sans avoir exécuté ma volonté Et accompli mes desseins.
+ISA 55:6 | Cherchez l’Éternel pendant qu’il se trouve; Invoquez-le, tandis qu’il est près.
+ISA 55:8 | Car mes pensées ne sont pas vos pensées, Et vos voies ne sont pas mes voies, Dit l’Éternel.
+ISA 55:9 | Autant les cieux sont élevés au-dessus de la terre, Autant mes voies sont élevées au-dessus de vos voies, Et mes pensées au-dessus de vos pensées.
+ISA 57:15 | Car ainsi parle le Très-Haut, Dont la demeure est éternelle et dont le nom est saint: J’habite dans les lieux élevés et dans la sainteté; Mais je suis avec l’homme contrit et humilié, Afin de ranimer les esprits humiliés, Afin de ranimer les cœurs contrits.
+ISA 58:11 | L’Éternel sera toujours ton guide, Il rassasiera ton âme dans les lieux arides, Et il redonnera de la vigueur à tes membres; Tu seras comme un jardin arrosé, Comme une source dont les eaux ne tarissent pas.
+ISA 60:1 | Lève-toi, sois éclairée, car ta lumière arrive, Et la gloire de l’Éternel se lève sur toi.
+ISA 61:1 | L’esprit du Seigneur, l’Éternel, est sur moi, Car l’Éternel m’a oint pour porter de bonnes nouvelles aux malheureux; Il m’a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;
+ISA 61:3 | Pour accorder aux affligés de Sion, Pour leur donner un diadème au lieu de la cendre, Une huile de joie au lieu du deuil, Un vêtement de louange au lieu d’un esprit abattu, Afin qu’on les appelle des térébinthes de la justice, Une plantation de l’Éternel, pour servir à sa gloire.
+ISA 64:7 | Cependant, ô Éternel, tu es notre père; Nous sommes l’argile, et c’est toi qui nous as formés, Nous sommes tous l’ouvrage de tes mains.
+ISA 65:24 | Avant qu’ils m’invoquent, je répondrai; Avant qu’ils aient cessé de parler, j’exaucerai.
+ISA 6:3 | Ils criaient l’un à l’autre, et disaient: Saint, saint, saint est l’Éternel des armées! Toute la terre est pleine de sa gloire!
+ISA 6:8 | J’entendis la voix du Seigneur, disant: Qui enverrai-je, et qui marchera pour nous? Je répondis: Me voici, envoie-moi.
+ISA 7:14 | C’est pourquoi le Seigneur lui-même vous donnera un signe, Voici, la jeune fille deviendra enceinte, elle enfantera un fils, Et elle lui donnera le nom d’Emmanuel.
+ISA 9:5 | Car un enfant nous est né, un fils nous est donné, Et la domination reposera sur son épaule; On l’appellera Admirable, Conseiller, Dieu puissant, Père éternel, Prince de la paix.
+JAM 1:12 | Heureux l’homme qui supporte patiemment la tentation; car, après avoir été éprouvé, il recevra la couronne de vie, que le Seigneur a promise à ceux qui l’aiment.
+JAM 1:17 | toute grâce excellente et tout don parfait descendent d’en haut, du Père des lumières, chez lequel il n’y a ni changement ni ombre de variation.
+JAM 1:19 | Sachez-le, mes frères bien-aimés. Ainsi, que tout homme soit prompt à écouter, lent à parler, lent à se mettre en colère;
+JAM 1:2 | Mes frères, regardez comme un sujet de joie complète les diverses épreuves auxquelles vous pouvez être exposés,
+JAM 1:22 | Mettez en pratique la parole, et ne vous bornez pas à l’écouter, en vous trompant vous-mêmes par de faux raisonnements.
+JAM 1:3 | sachant que l’épreuve de votre foi produit la patience.
+JAM 1:5 | Si quelqu’un d’entre vous manque de sagesse, qu’il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.
+JAM 2:17 | Il en est ainsi de la foi: si elle n’a pas les œuvres, elle est morte en elle-même.
+JAM 4:10 | Humiliez-vous devant le Seigneur, et il vous élèvera.
+JAM 4:7 | Soumettez-vous donc à Dieu; résistez au diable, et il fuira loin de vous.
+JAM 4:8 | Approchez-vous de Dieu, et il s’approchera de vous. Nettoyez vos mains, pécheurs; purifiez vos cœurs, hommes irrésolus.
+JAM 5:16 | Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.
+JDG 6:12 | L’ange de l’Éternel lui apparut, et lui dit: L’Éternel est avec toi, vaillant héros!
+JER 10:6 | Nul n’est semblable à toi, ô Éternel! Tu es grand, et ton nom est grand par ta puissance.
+JER 15:16 | J’ai recueilli tes paroles, et je les ai dévorées; Tes paroles ont fait la joie et l’allégresse de mon cœur; Car ton nom est invoqué sur moi, Éternel, Dieu des armées!
+JER 17:14 | Guéris-moi, Éternel, et je serai guéri; Sauve-moi, et je serai sauvé; Car tu es ma gloire.
+JER 17:7 | Béni soit l’homme qui se confie dans l’Éternel, Et dont l’Éternel est l’espérance!
+JER 17:8 | Il est comme un arbre planté près des eaux, Et qui étend ses racines vers le courant; Il n’aperçoit point la chaleur quand elle vient, Et son feuillage reste vert; Dans l’année de la sécheresse, il n’a point de crainte, Et il ne cesse de porter du fruit.
+JER 1:5 | Avant que je t’eusse formé dans le ventre de ta mère, je te connaissais, et avant que tu fusses sorti de son sein, je t’avais consacré, je t’avais établi prophète des nations.
+JER 23:24 | Quelqu’un se tiendra-t-il dans un lieu caché, Sans que je le voie? Dit l’Éternel. Ne remplis-je pas, moi, les cieux et la terre? Dit l’Éternel.
+JER 29:11 | Car je connais les projets que j’ai formés sur vous, dit l’Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l’espérance.
+JER 29:13 | Vous me chercherez, et vous me trouverez, si vous me cherchez de tout votre cœur.
+JER 31:3 | De loin l’Éternel se montre à moi: Je t’aime d’un amour éternel; C’est pourquoi je te conserve ma bonté.
+JER 31:33 | Mais voici l’alliance que je ferai avec la maison d’Israël, Après ces jours-là, dit l’Éternel: Je mettrai ma loi au-dedans d’eux, Je l’écrirai dans leur cœur; Et je serai leur Dieu, Et ils seront mon peuple.
+JER 32:17 | Ah! Seigneur Éternel, Voici, tu as fait les cieux et la terre Par ta grande puissance et par ton bras étendu: Rien n’est étonnant de ta part.
+JER 33:3 | Invoque-moi, et je te répondrai; Je t’annoncerai de grandes choses, des choses cachées, Que tu ne connais pas.
+JOB 19:25 | Mais je sais que mon rédempteur est vivant, Et qu’il se lèvera le dernier sur la terre.
+JOB 1:21 | et dit: Je suis sorti nu du sein de ma mère, et nu je retournerai dans le sein de la terre. L’Éternel a donné, et l’Éternel a ôté; que le nom de l’Éternel soit béni!
+JOB 23:10 | Il sait néanmoins quelle voie j’ai suivie; Et, s’il m’éprouvait, je sortirais pur comme l’or.
+JOB 38:4 | Où étais-tu quand je fondais la terre? Dis-le, si tu as de l’intelligence.
+JOB 42:2 | Je reconnais que tu peux tout, Et que rien ne s’oppose à tes pensées.
+JOE 2:13 | Déchirez vos cœurs et non vos vêtements, Et revenez à l’Éternel, votre Dieu; Car il est compatissant et miséricordieux, Lent à la colère et riche en bonté, Et il se repent des maux qu’il envoie.
+JOE 2:28 | Après cela, je répandrai mon esprit sur toute chair; Vos fils et vos filles prophétiseront, Vos vieillards auront des songes, Et vos jeunes gens des visions.
+JOH 10:10 | Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu’elles soient dans l’abondance.
+JOH 10:11 | Je suis le bon berger. Le bon berger donne sa vie pour ses brebis.
+JOH 10:27 | Mes brebis entendent ma voix; je les connais, et elles me suivent.
+JOH 10:28 | Je leur donne la vie éternelle; et elles ne périront jamais, et personne ne les ravira de ma main.
+JOH 11:25 | Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;
+JOH 11:26 | et quiconque vit et croit en moi ne mourra jamais. Crois-tu cela?
+JOH 12:46 | Je suis venu comme une lumière dans le monde, afin que quiconque croit en moi ne demeure pas dans les ténèbres.
+JOH 13:34 | Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.
+JOH 13:35 | A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l’amour les uns pour les autres.
+JOH 14:1 | Que votre cœur ne se trouble point. Croyez en Dieu, et croyez en moi.
+JOH 14:15 | Si vous m’aimez, gardez mes commandements.
+JOH 14:2 | Il y a plusieurs demeures dans la maison de mon Père. Si cela n’était pas, je vous l’aurais dit. Je vais vous préparer une place.
+JOH 14:27 | Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s’alarme point.
+JOH 14:3 | Et, lorsque je m’en serai allé, et que je vous aurai préparé une place, je reviendrai, et je vous prendrai avec moi, afin que là où je suis vous y soyez aussi.
+JOH 14:6 | Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.
+JOH 15:12 | C’est ici mon commandement: Aimez-vous les uns les autres, comme je vous ai aimés.
+JOH 15:13 | Il n’y a pas de plus grand amour que de donner sa vie pour ses amis.
+JOH 15:16 | Ce n’est pas vous qui m’avez choisi; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne.
 JOH 15:26 | Quand sera venu le consolateur, que je vous enverrai de la part du Père, l’Esprit de vérité, qui vient du Père, il rendra témoignage de moi;
+JOH 15:4 | Demeurez en moi, et je demeurerai en vous. Comme le sarment ne peut de lui-même porter du fruit, s’il ne demeure attaché au cep, ainsi vous ne le pouvez non plus, si vous ne demeurez en moi.
+JOH 15:5 | Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.
+JOH 15:9 | Comme le Père m’a aimé, je vous ai aussi aimés. Demeurez dans mon amour.
 JOH 16:14 | Il me glorifiera, parce qu’il prendra de ce qui est à moi, et vous l’annoncera.
+JOH 16:33 | Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j’ai vaincu le monde.
+JOH 17:21 | afin que tous soient un, comme toi, Père, tu es en moi, et comme je suis en toi, afin qu’eux aussi soient un en nous, pour que le monde croie que tu m’as envoyé.
+JOH 17:3 | Or, la vie éternelle, c’est qu’ils te connaissent, toi, le seul vrai Dieu, et celui que tu as envoyé, Jésus-Christ.
+JOH 1:1 | Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu.
+JOH 1:12 | Mais à tous ceux qui l’ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu, lesquels sont nés,
 JOH 1:14 | Et la parole a été faite chair, et elle a habité parmi nous, pleine de grâce et de vérité; et nous avons contemplé sa gloire, une gloire comme la gloire du Fils unique venu du Père.
+JOH 1:29 | Le lendemain, il vit Jésus venant à lui, et il dit: Voici l’Agneau de Dieu, qui ôte le péché du monde.
+JOH 1:5 | La lumière luit dans les ténèbres, et les ténèbres ne l’ont point reçue.
+JOH 20:29 | Parce que tu m’as vu, tu as cru. Heureux ceux qui n’ont pas vu, et qui ont cru!
+JOH 20:31 | Mais ces choses ont été écrites afin que vous croyiez que Jésus est le Christ, le Fils de Dieu, et qu’en croyant vous ayez la vie en son nom.
+JOH 21:17 | Il lui dit pour la troisième fois: Simon, fils de Jonas, m’aimes-tu? Pierre fut attristé de ce qu’il lui avait dit pour la troisième fois: M’aimes-tu? Et il lui répondit: Seigneur, tu sais toutes choses, tu sais que je t’aime. Jésus lui dit: Pais mes brebis.
+JOH 3:16 | Car Dieu a tant aimé le monde qu’il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu’il ait la vie éternelle.
+JOH 3:17 | Dieu, en effet, n’a pas envoyé son Fils dans le monde pour qu’il juge le monde, mais pour que le monde soit sauvé par lui.
+JOH 4:14 | mais celui qui boira de l’eau que je lui donnerai n’aura jamais soif, et l’eau que je lui donnerai deviendra en lui une source d’eau qui jaillira jusque dans la vie éternelle.
+JOH 4:24 | Dieu est Esprit, et il faut que ceux qui l’adorent l’adorent en esprit et en vérité.
+JOH 5:24 | En vérité, en vérité, je vous le dis, celui qui écoute ma parole, et qui croit à celui qui m’a envoyé, a la vie éternelle et ne vient point en jugement, mais il est passé de la mort à la vie.
+JOH 6:35 | Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n’aura jamais faim, et celui qui croit en moi n’aura jamais soif.
+JOH 6:68 | Simon Pierre lui répondit: Seigneur, à qui irions-nous? Tu as les paroles de la vie éternelle.
+JOH 7:38 | Celui qui croit en moi, des fleuves d’eau vive couleront de son sein, comme dit l’Écriture.
+JOH 8:12 | Jésus leur parla de nouveau, et dit: Je suis la lumière du monde; celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie.
+JOH 8:32 | vous connaîtrez la vérité, et la vérité vous affranchira.
+JOH 8:36 | Si donc le Fils vous affranchit, vous serez réellement libres.
+JON 2:10 | Pour moi, je t’offrirai des sacrifices avec un cri d’actions de grâces, J’accomplirai les vœux que j’ai faits: Le salut vient de l’Éternel.
+JOS 1:8 | Que ce livre de la loi ne s’éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c’est alors que tu auras du succès dans tes entreprises, c’est alors que tu réussiras.
+JOS 1:9 | Ne t’ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t’effraie point et ne t’épouvante point, car l’Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.
+JOS 24:15 | Et si vous ne trouvez pas bon de servir l’Éternel, choisissez aujourd’hui qui vous voulez servir, ou les dieux que servaient vos pères au-delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l’Éternel.
+JUD 1:24 | Or, à celui qui peut vous préserver de toute chute et vous faire paraître devant sa gloire irrépréhensibles et dans l’allégresse,
+JUD 1:25 | à Dieu seul, notre Sauveur, par Jésus-Christ notre Seigneur, soient gloire, majesté, force et puissance, dès avant tous les temps, et maintenant, et dans tous les siècles! Amen!
+LAM 3:22 | Les bontés de l’Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme;
+LAM 3:23 | Elles se renouvellent chaque matin. Oh! Que ta fidélité est grande!
+LAM 3:25 | L’Éternel a de la bonté pour qui espère en lui, Pour l’âme qui le cherche.
+LAM 3:26 | Il est bon d’attendre en silence Le secours de l’Éternel.
+LEV 19:18 | Tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple. Tu aimeras ton prochain comme toi-même. Je suis l’Éternel.
+LEV 20:26 | Vous serez saints pour moi, car je suis saint, moi, l’Éternel; je vous ai séparés des peuples, afin que vous soyez à moi.
+LUK 10:27 | Il répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, de toute ta force, et de toute ta pensée; et ton prochain comme toi-même.
+LUK 11:9 | Et moi, je vous dis: Demandez, et l’on vous donnera; cherchez, et vous trouverez; frappez, et l’on vous ouvrira.
+LUK 12:32 | Ne crains point, petit troupeau; car votre Père a trouvé bon de vous donner le royaume.
+LUK 12:34 | Car là où est votre trésor, là aussi sera votre cœur.
+LUK 12:7 | Et même les cheveux de votre tête sont tous comptés. Ne craignez donc point: vous valez plus que beaucoup de passereaux.
 LUK 14:23 | Et le maître dit au serviteur: Va dans les chemins et le long des haies, et ceux que tu trouveras, contrains-les d’entrer, afin que ma maison soit remplie.
+LUK 15:20 | Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa.
+LUK 15:7 | De même, je vous le dis, il y aura plus de joie dans le ciel pour un seul pécheur qui se repent, que pour quatre-vingt-dix-neuf justes qui n’ont pas besoin de repentance.
+LUK 18:27 | Jésus répondit: Ce qui est impossible aux hommes est possible à Dieu.
+LUK 19:10 | Car le Fils de l’homme est venu chercher et sauver ce qui était perdu.
+LUK 1:37 | Car rien n’est impossible à Dieu.
+LUK 1:46 | Et Marie dit: Mon âme exalte le Seigneur,
+LUK 1:47 | Et mon esprit se réjouit en Dieu, mon Sauveur,
+LUK 1:78 | Grâce aux entrailles de la miséricorde de notre Dieu, En vertu de laquelle le soleil levant nous a visités d’en haut,
+LUK 1:79 | Pour éclairer ceux qui sont assis dans les ténèbres et dans l’ombre de la mort, Pour diriger nos pas dans le chemin de la paix.
 LUK 22:42 | disant: Père, si tu voulais éloigner de moi cette coupe! Toutefois, que ma volonté ne se fasse pas, mais la tienne.
+LUK 23:34 | Jésus dit: Père, pardonne-leur, car ils ne savent ce qu’ils font. Ils se partagèrent ses vêtements, en tirant au sort.
+LUK 23:43 | Jésus lui répondit: Je te le dis en vérité, aujourd’hui tu seras avec moi dans le paradis.
+LUK 24:32 | Et ils se dirent l’un à l’autre: Notre cœur ne brûlait-il pas au-dedans de nous, lorsqu’il nous parlait en chemin et nous expliquait les Écritures?
 LUK 2:1 | En ce temps-là parut un édit de César Auguste, ordonnant un recensement de toute la terre.
+LUK 2:10 | Mais l’ange leur dit: Ne craignez point; car je vous annonce une bonne nouvelle, qui sera pour tout le peuple le sujet d’une grande joie:
+LUK 2:11 | c’est qu’aujourd’hui, dans la ville de David, il vous est né un Sauveur, qui est le Christ, le Seigneur.
+LUK 2:14 | Gloire à Dieu dans les lieux très hauts, Et paix sur la terre parmi les hommes qu’il agrée!
 LUK 2:2 | Ce premier recensement eut lieu pendant que Quirinius était gouverneur de Syrie.
+LUK 4:18 | L’Esprit du Seigneur est sur moi, Parce qu’il m’a oint pour annoncer une bonne nouvelle aux pauvres; Il m’a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés,
+LUK 6:27 | Mais je vous dis, à vous qui m’écoutez: Aimez vos ennemis, faites du bien à ceux qui vous haïssent,
+LUK 6:28 | bénissez ceux qui vous maudissent, priez pour ceux qui vous maltraitent.
+LUK 6:31 | Ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux.
+LUK 6:36 | Soyez donc miséricordieux, comme votre Père est miséricordieux.
+LUK 6:38 | Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis.
+LUK 9:23 | Puis il dit à tous: Si quelqu’un veut venir après moi, qu’il renonce à lui-même, qu’il se charge chaque jour de sa croix, et qu’il me suive.
+MAL 3:10 | Apportez à la maison du trésor toutes les dîmes, Afin qu’il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l’épreuve, Dit l’Éternel des armées. Et vous verrez si je n’ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance.
+MAL 3:6 | Car je suis l’Éternel, je ne change pas; Et vous, enfants de Jacob, vous n’avez pas été consumés.
+MAR 10:27 | Jésus les regarda, et dit: Cela est impossible aux hommes, mais non à Dieu: car tout est possible à Dieu.
+MAR 10:45 | Car le Fils de l’homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs.
+MAR 11:24 | C’est pourquoi je vous dis: Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir.
 MAR 12:17 | Alors il leur dit: Rendez à César ce qui est à César, et à Dieu ce qui est à Dieu. Et ils furent à son égard dans l’étonnement.
+MAR 12:30 | et: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, de toute ta pensée, et de toute ta force.
+MAR 12:31 | Voici le second: Tu aimeras ton prochain comme toi-même. Il n’y a pas d’autre commandement plus grand que ceux-là.
+MAR 16:6 | Il leur dit: Ne vous épouvantez pas; vous cherchez Jésus de Nazareth, qui a été crucifié; il est ressuscité, il n’est point ici; voici le lieu où on l’avait mis.
+MAR 1:15 | Il disait: Le temps est accompli, et le royaume de Dieu est proche. Repentez-vous, et croyez à la bonne nouvelle.
+MAR 8:36 | Et que sert-il à un homme de gagner tout le monde, s’il perd son âme?
+MAR 9:23 | Jésus lui dit: Si tu peux!… Tout est possible à celui qui croit.
+MAT 10:29 | Ne vend-on pas deux passereaux pour un sou? Cependant, il n’en tombe pas un à terre sans la volonté de votre Père.
+MAT 10:30 | Et même les cheveux de votre tête sont tous comptés.
+MAT 10:31 | Ne craignez donc point: vous valez plus que beaucoup de passereaux.
+MAT 11:28 | Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.
+MAT 11:29 | Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes.
+MAT 11:30 | Car mon joug est doux, et mon fardeau léger.
+MAT 14:27 | Jésus leur dit aussitôt: Rassurez-vous, c’est moi; n’ayez pas peur!
+MAT 16:24 | Alors Jésus dit à ses disciples: Si quelqu’un veut venir après moi, qu’il renonce à lui-même, qu’il se charge de sa croix, et qu’il me suive.
+MAT 16:26 | Et que servirait-il à un homme de gagner tout le monde, s’il perdait son âme? Ou, que donnerait un homme en échange de son âme?
+MAT 17:20 | C’est à cause de votre incrédulité, leur dit Jésus. Je vous le dis en vérité, si vous aviez de la foi comme un grain de sénevé, vous diriez à cette montagne: Transporte-toi d’ici là, et elle se transporterait; rien ne vous serait impossible.
+MAT 18:20 | Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d’eux.
 MAT 19:12 | Car il y a des eunuques qui le sont dès le ventre de leur mère; il y en a qui le sont devenus par les hommes; et il y en a qui se sont rendus tels eux-mêmes, à cause du royaume des cieux. Que celui qui peut comprendre comprenne.
+MAT 19:14 | Et Jésus dit: Laissez les petits enfants, et ne les empêchez pas de venir à moi; car le royaume des cieux est pour ceux qui leur ressemblent.
+MAT 19:26 | Jésus les regarda, et leur dit: Aux hommes cela est impossible, mais à Dieu tout est possible.
+MAT 22:37 | Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée.
+MAT 22:38 | C’est le premier et le plus grand commandement.
+MAT 22:39 | Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même.
+MAT 24:35 | Le ciel et la terre passeront, mais mes paroles ne passeront point.
+MAT 25:35 | Car j’ai eu faim, et vous m’avez donné à manger; j’ai eu soif, et vous m’avez donné à boire; j’étais étranger, et vous m’avez recueilli;
+MAT 25:36 | j’étais nu, et vous m’avez vêtu; j’étais malade, et vous m’avez visité; j’étais en prison, et vous êtes venus vers moi.
+MAT 25:40 | Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l’un de ces plus petits de mes frères, c’est à moi que vous les avez faites.
 MAT 26:26 | Pendant qu’ils mangeaient, Jésus prit du pain; et, après avoir rendu grâces, il le rompit, et le donna aux disciples, en disant: Prenez, mangez, ceci est mon corps.
 MAT 27:37 | Pour indiquer le sujet de sa condamnation, on écrivit au-dessus de sa tête: Celui-ci est Jésus, le roi des Juifs.
 MAT 28:19 | Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit,
+MAT 28:20 | et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu’à la fin du monde.
 MAT 2:1 | Jésus étant né à Bethléhem en Judée, au temps du roi Hérode, voici des mages d’Orient arrivèrent à Jérusalem,
+MAT 3:17 | Et voici, une voix fit entendre des cieux ces paroles: Celui-ci est mon Fils bien-aimé, en qui j’ai mis toute mon affection.
+MAT 4:19 | Il leur dit: Suivez-moi, et je vous ferai pêcheurs d’hommes.
+MAT 4:4 | Jésus répondit: Il est écrit: L’homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu.
+MAT 5:14 | Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée;
+MAT 5:16 | Que votre lumière luise ainsi devant les hommes, afin qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père qui est dans les cieux.
+MAT 5:3 | Heureux les pauvres en esprit, car le royaume des cieux est à eux!
+MAT 5:4 | Heureux les affligés, car ils seront consolés!
+MAT 5:44 | Mais moi, je vous dis: Aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent,
+MAT 5:5 | Heureux les débonnaires, car ils hériteront la terre!
+MAT 5:6 | Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés!
+MAT 5:7 | Heureux les miséricordieux, car ils obtiendront miséricorde!
+MAT 5:8 | Heureux ceux qui ont le cœur pur, car ils verront Dieu!
+MAT 5:9 | Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!
+MAT 6:10 | que ton règne vienne; que ta volonté soit faite sur la terre comme au ciel.
+MAT 6:11 | Donne-nous aujourd’hui notre pain quotidien;
+MAT 6:12 | pardonne-nous nos offenses, comme nous aussi nous pardonnons à ceux qui nous ont offensés;
+MAT 6:13 | ne nous induis pas en tentation, mais délivre-nous du malin. Car c’est à toi qu’appartiennent, dans tous les siècles, le règne, la puissance et la gloire. Amen!
+MAT 6:19 | Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent;
+MAT 6:20 | mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent.
+MAT 6:21 | Car là où est ton trésor, là aussi sera ton cœur.
+MAT 6:24 | Nul ne peut servir deux maîtres. Car, ou il haïra l’un, et aimera l’autre; ou il s’attachera à l’un, et méprisera l’autre. Vous ne pouvez servir Dieu et Mamon.
+MAT 6:26 | Regardez les oiseaux du ciel: ils ne sèment ni ne moissonnent, et ils n’amassent rien dans des greniers; et votre Père céleste les nourrit. Ne valez-vous pas beaucoup plus qu’eux?
+MAT 6:33 | Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.
+MAT 6:34 | Ne vous inquiétez donc pas du lendemain; car le lendemain aura soin de lui-même. A chaque jour suffit sa peine.
+MAT 6:6 | Mais quand tu pries, entre dans ta chambre, ferme ta porte, et prie ton Père qui est là dans le lieu secret; et ton Père, qui voit dans le secret, te le rendra.
+MAT 6:9 | Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;
+MAT 7:12 | Tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux, car c’est la loi et les prophètes.
+MAT 7:24 | C’est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.
+MAT 7:7 | Demandez, et l’on vous donnera; cherchez, et vous trouverez; frappez, et l’on vous ouvrira.
+MAT 9:37 | Alors il dit à ses disciples: La moisson est grande, mais il y a peu d’ouvriers.
+MAT 9:38 | Priez donc le maître de la moisson d’envoyer des ouvriers dans sa moisson.
+MIC 6:8 | On t’a fait connaître, ô homme, ce qui est bien; Et ce que l’Éternel demande de toi, C’est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu.
+MIC 7:18 | Quel Dieu est semblable à toi, Qui pardonnes l’iniquité, qui oublies les péchés Du reste de ton héritage? Il ne garde pas sa colère à toujours, Car il prend plaisir à la miséricorde.
+NAH 1:7 | L’Éternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui.
+NEH 1:5 | et je dis: O Éternel, Dieu des cieux, Dieu grand et redoutable, toi qui gardes ton alliance et qui fais miséricorde à ceux qui t’aiment et qui observent tes commandements!
+NEH 8:10 | Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n’ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l’Éternel sera votre force.
+NEH 9:6 | C’est toi, Éternel, toi seul, qui as fait les cieux, les cieux des cieux et toute leur armée, la terre et tout ce qui est sur elle, les mers et tout ce qu’elles renferment. Tu donnes la vie à toutes ces choses, et l’armée des cieux se prosterne devant toi.
+NUM 23:19 | Dieu n’est point un homme pour mentir, Ni fils d’un homme pour se repentir. Ce qu’il a dit, ne le fera-t-il pas? Ce qu’il a déclaré, ne l’exécutera-t-il pas?
+NUM 6:24 | Que l’Éternel te bénisse, et qu’il te garde!
+NUM 6:25 | Que l’Éternel fasse luire sa face sur toi, et qu’il t’accorde sa grâce!
+NUM 6:26 | Que l’Éternel tourne sa face vers toi, et qu’il te donne la paix!
 PHI 1:1 | Paul et Timothée, serviteurs de Jésus-Christ, à tous les saints en Jésus-Christ qui sont à Philippes, aux évêques et aux diacres:
+PHI 1:21 | car Christ est ma vie, et la mort m’est un gain.
+PHI 1:6 | Je suis persuadé que celui qui a commencé en vous cette bonne œuvre la rendra parfaite pour le jour de Jésus-Christ.
+PHI 2:10 | afin qu’au nom de Jésus tout genou fléchisse dans les cieux, sur la terre et sous la terre,
+PHI 2:11 | et que toute langue confesse que Jésus-Christ est Seigneur, à la gloire de Dieu le Père.
+PHI 2:3 | Ne faites rien par esprit de parti ou par vaine gloire, mais que l’humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes.
+PHI 2:4 | Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres.
+PHI 2:5 | Ayez en vous les sentiments qui étaient en Jésus-Christ,
+PHI 2:6 | lequel, existant en forme de Dieu, n’a point regardé comme une proie à arracher d’être égal avec Dieu,
+PHI 2:7 | mais s’est dépouillé lui-même, en prenant une forme de serviteur, en devenant semblable aux hommes; et ayant paru comme un simple homme,
+PHI 2:9 | C’est pourquoi aussi Dieu l’a souverainement élevé, et lui a donné le nom qui est au-dessus de tout nom,
+PHI 3:13 | Frères, je ne pense pas l’avoir saisi; mais je fais une chose: oubliant ce qui est en arrière et me portant vers ce qui est en avant,
+PHI 3:14 | je cours vers le but, pour remporter le prix de la vocation céleste de Dieu en Jésus-Christ.
+PHI 4:11 | Ce n’est pas en vue de mes besoins que je dis cela, car j’ai appris à être content de l’état où je me trouve.
+PHI 4:13 | Je puis tout par celui qui me fortifie.
+PHI 4:19 | Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ.
+PHI 4:4 | Réjouissez-vous toujours dans le Seigneur; je le répète, réjouissez-vous.
+PHI 4:6 | Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.
+PHI 4:7 | Et la paix de Dieu, qui surpasse toute intelligence, gardera vos cœurs et vos pensées en Jésus-Christ.
+PHI 4:8 | Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l’approbation, ce qui est vertueux et digne de louange, soit l’objet de vos pensées.
+PRO 10:12 | La haine excite des querelles, Mais l’amour couvre toutes les fautes.
+PRO 11:25 | L’âme bienfaisante sera rassasiée, Et celui qui arrose sera lui-même arrosé.
+PRO 12:25 | L’inquiétude dans le cœur de l’homme l’abat, Mais une bonne parole le réjouit.
+PRO 14:26 | Celui qui craint l’Éternel possède un appui ferme, Et ses enfants ont un refuge auprès de lui.
+PRO 15:1 | Une réponse douce calme la fureur, Mais une parole dure excite la colère.
+PRO 16:3 | Recommande à l’Éternel tes œuvres, Et tes projets réussiront.
+PRO 16:9 | Le cœur de l’homme médite sa voie, Mais c’est l’Éternel qui dirige ses pas.
+PRO 17:17 | L’ami aime en tout temps, Et dans le malheur il se montre un frère.
+PRO 18:10 | Le nom de l’Éternel est une tour forte; Le juste s’y réfugie, et se trouve en sûreté.
+PRO 19:21 | Il y a dans le cœur de l’homme beaucoup de projets, Mais c’est le dessein de l’Éternel qui s’accomplit.
+PRO 1:7 | La crainte de l’Éternel est le commencement de la science; Les insensés méprisent la sagesse et l’instruction.
+PRO 21:21 | Celui qui poursuit la justice et la bonté Trouve la vie, la justice et la gloire.
+PRO 22:6 | Instruis l’enfant selon la voie qu’il doit suivre; Et quand il sera vieux, il ne s’en détournera pas.
+PRO 27:17 | Comme le fer aiguise le fer, Ainsi un homme excite la colère d’un homme.
+PRO 2:6 | Car l’Éternel donne la sagesse; De sa bouche sortent la connaissance et l’intelligence;
+PRO 31:25 | Elle est revêtue de force et de gloire, Et elle se rit de l’avenir.
+PRO 3:5 | Confie-toi en l’Éternel de tout ton cœur, Et ne t’appuie pas sur ta sagesse;
+PRO 3:6 | Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.
+PRO 3:9 | Honore l’Éternel avec tes biens, Et avec les prémices de tout ton revenu:
+PRO 4:23 | Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie.
+PRO 9:10 | Le commencement de la sagesse, c’est la crainte de l’Éternel; Et la science des saints, c’est l’intelligence.
+PSA 100:4 | Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!
+PSA 100:5 | Car l’Éternel est bon; sa bonté dure toujours, Et sa fidélité de génération en génération.
+PSA 103:1 | De David. Mon âme, bénis l’Éternel! Que tout ce qui est en moi bénisse son saint nom!
+PSA 103:12 | Autant l’orient est éloigné de l’occident, Autant il éloigne de nous nos transgressions.
+PSA 103:2 | Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits!
+PSA 105:4 | Ayez recours à l’Éternel et à son appui, Cherchez continuellement sa face!
+PSA 107:1 | Louez l’Éternel, car il est bon, Car sa miséricorde dure à toujours!
+PSA 107:9 | Car il a satisfait l’âme altérée, Il a comblé de biens l’âme affamée.
+PSA 112:7 | Il ne craint point les mauvaises nouvelles; Son cœur est ferme, confiant en l’Éternel.
+PSA 113:3 | Du lever du soleil jusqu’à son couchant, Que le nom de l’Éternel soit célébré!
+PSA 115:1 | Non pas à nous, Éternel, non pas à nous, Mais à ton nom donne gloire, A cause de ta bonté, à cause de ta fidélité!
+PSA 116:1 | J’aime l’Éternel, car il entend Ma voix, mes supplications;
+PSA 117:1 | Louez l’Éternel, vous toutes les nations, Célébrez-le, vous tous les peuples!
+PSA 117:2 | Car sa bonté pour nous est grande, Et sa fidélité dure à toujours. Louez l’Éternel!
+PSA 118:24 | C’est ici la journée que l’Éternel a faite: Qu’elle soit pour nous un sujet d’allégresse et de joie!
+PSA 119:105 | Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.
+PSA 119:11 | Je serre ta parole dans mon cœur, Afin de ne pas pécher contre toi.
+PSA 119:114 | Tu es mon asile et mon bouclier; J’espère en ta promesse.
+PSA 119:9 | Comment le jeune homme rendra-t-il pur son sentier? En se dirigeant d’après ta parole.
+PSA 121:1 | Cantique des degrés. Je lève mes yeux vers les montagnes… D’où me viendra le secours?
+PSA 121:2 | Le secours me vient de l’Éternel, Qui a fait les cieux et la terre.
+PSA 121:7 | L’Éternel te gardera de tout mal, Il gardera ton âme;
+PSA 121:8 | L’Éternel gardera ton départ et ton arrivée, Dès maintenant et à jamais.
+PSA 126:5 | Ceux qui sèment avec larmes Moissonneront avec chants d’allégresse.
+PSA 127:1 | Cantique des degrés. De Salomon. Si l’Éternel ne bâtit la maison, Ceux qui la bâtissent travaillent en vain; Si l’Éternel ne garde la ville, Celui qui la garde veille en vain.
+PSA 130:5 | J’espère en l’Éternel, mon âme espère, Et j’attends sa promesse.
+PSA 133:1 | Cantique des degrés. De David. Voici, oh! Qu’il est agréable, qu’il est doux Pour des frères de demeurer ensemble!
+PSA 136:1 | Louez l’Éternel, car il est bon, Car sa miséricorde dure à toujours!
+PSA 138:8 | L’Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N’abandonne pas les œuvres de tes mains!
+PSA 139:13 | C’est toi qui as formé mes reins, Qui m’as tissé dans le sein de ma mère.
+PSA 139:14 | Je te loue de ce que je suis une créature si merveilleuse. Tes œuvres sont admirables, Et mon âme le reconnaît bien.
+PSA 139:23 | Sonde-moi, ô Dieu, et connais mon cœur! Éprouve-moi, et connais mes pensées!
+PSA 139:24 | Regarde si je suis sur une mauvaise voie, Et conduis-moi sur la voie de l’éternité!
+PSA 139:7 | Où irais-je loin de ton esprit, Et où fuirais-je loin de ta face?
+PSA 141:3 | Éternel, mets une garde à ma bouche, Veille sur la porte de mes lèvres!
+PSA 143:8 | Fais-moi dès le matin entendre ta bonté! Car je me confie en toi. Fais-moi connaître le chemin où je dois marcher! Car j’élève à toi mon âme.
+PSA 144:15 | Heureux le peuple pour qui il en est ainsi! Heureux le peuple dont l’Éternel est le Dieu!
+PSA 145:18 | L’Éternel est près de tous ceux qui l’invoquent, De tous ceux qui l’invoquent avec sincérité;
+PSA 145:8 | L’Éternel est miséricordieux et compatissant, Lent à la colère et plein de bonté.
+PSA 146:5 | Heureux celui qui a pour secours le Dieu de Jacob, Qui met son espoir en l’Éternel, son Dieu!
+PSA 147:3 | Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.
+PSA 150:6 | Que tout ce qui respire loue l’Éternel! Louez l’Éternel!
+PSA 16:11 | Tu me feras connaître le sentier de la vie; Il y a d’abondantes joies devant ta face, Des délices éternelles à ta droite.
+PSA 16:8 | J’ai constamment l’Éternel sous mes yeux; Quand il est à ma droite, je ne chancelle pas.
+PSA 17:8 | Garde-moi comme la prunelle de l’œil; Protège-moi, à l’ombre de tes ailes,
+PSA 18:3 | Éternel, mon rocher, ma forteresse, mon libérateur! Mon Dieu, mon rocher, où je trouve un abri! Mon bouclier, la force qui me sauve, ma haute retraite!
+PSA 19:15 | Reçois favorablement les paroles de ma bouche Et les sentiments de mon cœur, O Éternel, mon rocher et mon libérateur!
+PSA 19:2 | Les cieux racontent la gloire de Dieu, Et l’étendue manifeste l’œuvre de ses mains.
+PSA 1:1 | Heureux l’homme qui ne marche pas selon le conseil des méchants, Qui ne s’arrête pas sur la voie des pécheurs, Et qui ne s’assied pas en compagnie des moqueurs,
+PSA 1:2 | Mais qui trouve son plaisir dans la loi de l’Éternel, Et qui la médite jour et nuit!
+PSA 1:3 | Il est comme un arbre planté près d’un courant d’eau, Qui donne son fruit en sa saison, Et dont le feuillage ne se flétrit point: Tout ce qu’il fait lui réussit.
+PSA 20:8 | Ceux-ci s’appuient sur leurs chars, ceux-là sur leurs chevaux; Nous, nous invoquons le nom de l’Éternel, notre Dieu.
+PSA 23:1 | Cantique de David. L’Éternel est mon berger: je ne manquerai de rien.
+PSA 23:2 | Il me fait reposer dans de verts pâturages, Il me dirige près des eaux paisibles.
+PSA 23:3 | Il restaure mon âme, Il me conduit dans les sentiers de la justice, A cause de son nom.
+PSA 23:4 | Quand je marche dans la vallée de l’ombre de la mort, Je ne crains aucun mal, car tu es avec moi: Ta houlette et ton bâton me rassurent.
+PSA 23:6 | Oui, le bonheur et la grâce m’accompagneront Tous les jours de ma vie, Et j’habiterai dans la maison de l’Éternel Jusqu’à la fin de mes jours.
+PSA 24:1 | Psaume de David. A l’Éternel la terre et ce qu’elle renferme, Le monde et ceux qui l’habitent!
+PSA 25:4 | Éternel! fais-moi connaître tes voies, Enseigne-moi tes sentiers.
+PSA 25:5 | Conduis-moi dans ta vérité, et instruis-moi; Car tu es le Dieu de mon salut, Tu es toujours mon espérance.
+PSA 27:1 | De David. L’Éternel est ma lumière et mon salut: De qui aurais-je crainte? L’Éternel est le soutien de ma vie: De qui aurais-je peur?
+PSA 27:14 | Espère en l’Éternel! Fortifie-toi et que ton cœur s’affermisse! Espère en l’Éternel!
+PSA 27:4 | Je demande à l’Éternel une chose, que je désire ardemment: Je voudrais habiter toute ma vie dans la maison de l’Éternel, Pour contempler la magnificence de l’Éternel Et pour admirer son temple.
+PSA 28:7 | L’Éternel est ma force et mon bouclier; En lui mon cœur se confie, et je suis secouru; J’ai de l’allégresse dans le cœur, Et je le loue par mes chants.
+PSA 29:11 | L’Éternel donne la force à son peuple; L’Éternel bénit son peuple et le rend heureux.
+PSA 30:6 | Car sa colère dure un instant, Mais sa grâce toute la vie; Le soir arrivent les pleurs, Et le matin l’allégresse.
+PSA 31:25 | Fortifiez-vous et que votre cœur s’affermisse, Vous tous qui espérez en l’Éternel!
+PSA 32:8 | Je t’instruirai et te montrerai la voie que tu dois suivre; Je te conseillerai, j’aurai le regard sur toi.
+PSA 33:4 | Car la parole de l’Éternel est droite, Et toutes ses œuvres s’accomplissent avec fidélité;
+PSA 34:19 | L’Éternel est près de ceux qui ont le cœur brisé, Et il sauve ceux qui ont l’esprit dans l’abattement.
+PSA 34:9 | Sentez et voyez combien l’Éternel est bon! Heureux l’homme qui cherche en lui son refuge!
+PSA 36:10 | Car auprès de toi est la source de la vie; Par ta lumière nous voyons la lumière.
+PSA 36:6 | Éternel! Ta bonté atteint jusqu’aux cieux, Ta fidélité jusqu’aux nues.
+PSA 37:4 | Fais de l’Éternel tes délices, Et il te donnera ce que ton cœur désire.
+PSA 37:5 | Recommande ton sort à l’Éternel, Mets en lui ta confiance, et il agira.
+PSA 37:7 | Garde le silence devant l’Éternel, et espère en lui; Ne t’irrite pas contre celui qui réussit dans ses voies, Contre l’homme qui vient à bout de ses mauvais desseins.
+PSA 3:4 | Mais toi, ô Éternel! Tu es mon bouclier, Tu es ma gloire, et tu relèves ma tête.
+PSA 40:2 | J’avais mis en l’Éternel mon espérance; Et il s’est incliné vers moi, il a écouté mes cris.
+PSA 42:12 | Pourquoi t’abats-tu, mon âme, et gémis-tu au-dedans de moi? Espère en Dieu, car je le louerai encore; Il est mon salut et mon Dieu.
+PSA 42:2 | Comme une biche soupire après des courants d’eau, Ainsi mon âme soupire après toi, ô Dieu!
+PSA 46:11 | Arrêtez, et sachez que je suis Dieu: Je domine sur les nations, je domine sur la terre.
+PSA 46:2 | Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse.
+PSA 46:6 | Dieu est au milieu d’elle: elle n’est point ébranlée; Dieu la secourt dès l’aube du matin.
+PSA 4:2 | Quand je crie, réponds-moi, Dieu de ma justice! Quand je suis dans la détresse, sauve-moi! Aie pitié de moi, écoute ma prière!
+PSA 4:9 | Je me couche et je m’endors en paix, Car toi seul, ô Éternel! tu me donnes la sécurité dans ma demeure.
+PSA 50:15 | Et invoque-moi au jour de la détresse; Je te délivrerai, et tu me glorifieras.
+PSA 51:12 | O Dieu! Crée en moi un cœur pur, Renouvelle en moi un esprit bien disposé.
+PSA 51:14 | Rends-moi la joie de ton salut, Et qu’un esprit de bonne volonté me soutienne!
+PSA 55:23 | Remets ton sort à l’Éternel, et il te soutiendra, Il ne laissera jamais chanceler le juste.
+PSA 56:4 | Quand je suis dans la crainte, En toi je me confie.
+PSA 57:11 | Car ta bonté atteint jusqu’aux cieux, Et ta fidélité jusqu’aux nues.
+PSA 5:4 | Éternel! Le matin tu entends ma voix; Le matin je me tourne vers toi, et je regarde.
+PSA 61:3 | Du bout de la terre je crie à toi, le cœur abattu; Conduis-moi sur le rocher que je ne puis atteindre!
+PSA 62:2 | Oui, c’est en Dieu que mon âme se confie; De lui vient mon salut.
+PSA 62:9 | En tout temps, peuples, confiez-vous en lui, Répandez vos cœurs en sa présence! Dieu est notre refuge, — Pause.
+PSA 63:2 | O Dieu! Tu es mon Dieu, je te cherche; Mon âme a soif de toi, mon corps soupire après toi, Dans une terre aride, desséchée, sans eau.
+PSA 65:12 | Tu couronnes l’année de tes biens, Et tes pas versent l’abondance;
+PSA 66:20 | Béni soit Dieu, Qui n’a pas rejeté ma prière, Et qui ne m’a pas retiré sa bonté!
+PSA 68:20 | Béni soit le Seigneur chaque jour! Quand on nous accable, Dieu nous délivre. — Pause.
+PSA 71:5 | Car tu es mon espérance, Seigneur Éternel! En toi je me confie dès ma jeunesse.
+PSA 73:26 | Ma chair et mon cœur peuvent se consumer: Dieu sera toujours le rocher de mon cœur et mon partage.
+PSA 84:11 | Mieux vaut un jour dans tes parvis que mille ailleurs; Je préfère me tenir sur le seuil de la maison de mon Dieu, Plutôt que d’habiter sous les tentes de la méchanceté.
+PSA 84:12 | Car l’Éternel Dieu est un soleil et un bouclier, L’Éternel donne la grâce et la gloire, Il ne refuse aucun bien à ceux qui marchent dans l’intégrité.
+PSA 86:11 | Enseigne-moi tes voies, ô Éternel! Je marcherai dans ta fidélité. Dispose mon cœur à la crainte de ton nom.
+PSA 86:5 | Car tu es bon, Seigneur, tu pardonnes, Tu es plein d’amour pour tous ceux qui t’invoquent.
+PSA 89:2 | Je chanterai toujours les bontés de l’Éternel; Ma bouche fera connaître à jamais ta fidélité.
+PSA 8:4 | Quand je contemple les cieux, ouvrage de tes mains, La lune et les étoiles que tu as créées:
+PSA 8:5 | Qu’est-ce que l’homme, pour que tu te souviennes de lui? Et le fils de l’homme, pour que tu prennes garde à lui?
+PSA 90:12 | Enseigne-nous à bien compter nos jours, Afin que nous appliquions notre cœur à la sagesse.
+PSA 90:2 | Avant que les montagnes fussent nées, Et que tu eusses créé la terre et le monde, D’éternité en éternité tu es Dieu.
+PSA 91:1 | Celui qui demeure sous l’abri du Très-Haut Repose à l’ombre du Tout-Puissant.
+PSA 91:11 | Car il ordonnera à ses anges De te garder dans toutes tes voies;
+PSA 91:2 | Je dis à l’Éternel: Mon refuge et ma forteresse, Mon Dieu en qui je me confie!
+PSA 92:2 | Il est beau de louer l’Éternel, Et de célébrer ton nom, ô Très-Haut!
+PSA 92:3 | D’annoncer le matin ta bonté, Et ta fidélité pendant les nuits,
+PSA 94:19 | Quand les pensées s’agitent en foule au-dedans de moi, Tes consolations réjouissent mon âme.
+PSA 95:6 | Venez, prosternons-nous et humilions-nous, Fléchissons le genou devant l’Éternel, notre créateur!
+PSA 96:1 | Chantez à l’Éternel un cantique nouveau! Chantez à l’Éternel, vous tous, habitants de la terre!
+PSA 9:10 | L’Éternel est un refuge pour l’opprimé, Un refuge au temps de la détresse.
+PSA 9:11 | Ceux qui connaissent ton nom se confient en toi. Car tu n’abandonnes pas ceux qui te cherchent, ô Éternel!
+REV 19:6 | Et j’entendis comme une voix d’une foule nombreuse, comme un bruit de grosses eaux, et comme un bruit de forts tonnerres, disant: Alléluia! Car le Seigneur notre Dieu tout-puissant est entré dans son règne.
 REV 1:10 | Je fus ravi en esprit au jour du Seigneur, et j’entendis derrière moi une voix forte, comme le son d’une trompette,
+REV 1:8 | Je suis l’alpha et l’oméga, dit le Seigneur Dieu, celui qui est, qui était, et qui vient, le Tout-Puissant.
+REV 21:3 | Et j’entendis du trône une forte voix qui disait: Voici le tabernacle de Dieu avec les hommes! Il habitera avec eux, et ils seront son peuple, et Dieu lui-même sera avec eux.
+REV 21:4 | Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n’y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu.
+REV 21:5 | Et celui qui était assis sur le trône dit: Voici, je fais toutes choses nouvelles. Et il dit: Écris; car ces paroles sont certaines et véritables.
+REV 22:13 | Je suis l’alpha et l’oméga, le premier et le dernier, le commencement et la fin.
+REV 22:20 | Celui qui atteste ces choses dit: Oui, je viens bientôt. Amen! Viens, Seigneur Jésus!
+REV 3:20 | Voici, je me tiens à la porte, et je frappe. Si quelqu’un entend ma voix et ouvre la porte, j’entrerai chez lui, je souperai avec lui, et lui avec moi.
+REV 4:11 | Tu es digne, notre Seigneur et notre Dieu, de recevoir la gloire et l’honneur et la puissance; car tu as créé toutes choses, et c’est par ta volonté qu’elles existent et qu’elles ont été créées.
+REV 5:12 | Ils disaient d’une voix forte: L’agneau qui a été immolé est digne de recevoir la puissance, la richesse, la sagesse, la force, l’honneur, la gloire, et la louange.
+REV 7:17 | Car l’agneau qui est au milieu du trône les paîtra et les conduira aux sources des eaux de la vie, et Dieu essuiera toute larme de leurs yeux.
+ROM 10:17 | Ainsi la foi vient de ce qu’on entend, et ce qu’on entend vient de la parole de Christ.
+ROM 10:9 | Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l’a ressuscité des morts, tu seras sauvé.
+ROM 11:33 | O profondeur de la richesse, de la sagesse et de la science de Dieu! Que ses jugements sont insondables, et ses voies incompréhensibles! Car
+ROM 12:1 | Je vous exhorte donc, frères, par les compassions de Dieu, à offrir vos corps comme un sacrifice vivant, saint, agréable à Dieu, ce qui sera de votre part un culte raisonnable.
+ROM 12:10 | Par amour fraternel, soyez pleins d’affection les uns pour les autres; par honneur, usez de prévenances réciproques.
+ROM 12:12 | Réjouissez-vous en espérance. Soyez patients dans l’affliction. Persévérez dans la prière.
+ROM 12:18 | S’il est possible, autant que cela dépende de vous, soyez en paix avec tous les hommes.
+ROM 12:2 | Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l’intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.
+ROM 12:21 | Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien.
+ROM 13:10 | L’amour ne fait point de mal au prochain: l’amour est donc l’accomplissement de la loi.
+ROM 14:8 | Car si nous vivons, nous vivons pour le Seigneur; et si nous mourons, nous mourons pour le Seigneur. Soit donc que nous vivions, soit que nous mourions, nous sommes au Seigneur.
+ROM 15:13 | Que le Dieu de l’espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!
+ROM 15:4 | Or, tout ce qui a été écrit d’avance l’a été pour notre instruction, afin que, par la patience, et par la consolation que donnent les Écritures, nous possédions l’espérance.
 ROM 16:1 | Je vous recommande Phœbé, notre sœur, qui est diaconesse de l’Église de Cenchrées,
 ROM 16:5 | Saluez aussi l’Église qui est dans leur maison. Saluez Épaïnète, mon bien-aimé, qui a été pour Christ les prémices de l’Asie.
 ROM 16:7 | Saluez Andronicus et Junias, mes parents et mes compagnons de captivité, qui jouissent d’une grande considération parmi les apôtres, et qui même ont été en Christ avant moi.
+ROM 1:16 | Car je n’ai point honte de l’Évangile: c’est une puissance de Dieu pour le salut de quiconque croit, du Juif premièrement, puis du Grec,
+ROM 3:23 | Car tous ont péché et sont privés de la gloire de Dieu;
+ROM 3:24 | et ils sont gratuitement justifiés par sa grâce, par le moyen de la rédemption qui est en Jésus-Christ.
+ROM 5:1 | Étant donc justifiés par la foi, nous avons la paix avec Dieu par notre Seigneur Jésus-Christ,
+ROM 5:3 | Bien plus, nous nous glorifions même des afflictions, sachant que l’affliction produit la persévérance,
+ROM 5:4 | la persévérance la victoire dans l’épreuve, et cette victoire l’espérance.
+ROM 5:5 | Or, l’espérance ne trompe point, parce que l’amour de Dieu est répandu dans nos cœurs par le Saint-Esprit qui nous a été donné.
+ROM 5:8 | Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.
+ROM 6:23 | Car le salaire du péché, c’est la mort; mais le don gratuit de Dieu, c’est la vie éternelle en Jésus-Christ notre Seigneur.
+ROM 6:4 | Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie.
+ROM 8:1 | Il n’y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ.
+ROM 8:18 | J’estime que les souffrances du temps présent ne sauraient être comparées à la gloire à venir qui sera révélée pour nous.
+ROM 8:26 | De même aussi l’Esprit nous aide dans notre faiblesse, car nous ne savons pas ce qu’il nous convient de demander dans nos prières. Mais l’Esprit lui-même intercède par des soupirs inexprimables;
+ROM 8:28 | Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.
+ROM 8:31 | Que dirons-nous donc à l’égard de ces choses? Si Dieu est pour nous, qui sera contre nous?
+ROM 8:38 | Car j’ai l’assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir,
+ROM 8:39 | ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l’amour de Dieu manifesté en Jésus-Christ notre Seigneur.
+RUT 1:16 | Ruth répondit: Ne me presse pas de te laisser, de retourner loin de toi! Où tu iras j’irai, où tu demeureras je demeurerai; ton peuple sera mon peuple, et ton Dieu sera mon Dieu;
+SOL 8:6 | Mets-moi comme un sceau sur ton cœur, Comme un sceau sur ton bras; Car l’amour est fort comme la mort, La jalousie est inflexible comme le séjour des morts; Ses ardeurs sont des ardeurs de feu, Une flamme de l’Éternel.
+SOL 8:7 | Les grandes eaux ne peuvent éteindre l’amour, Et les fleuves ne le submergeraient pas; Quand un homme offrirait tous les biens de sa maison contre l’amour, Il ne s’attirerait que le mépris.
+TIT 2:11 | Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.
+TIT 3:5 | il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde, par le baptême de la régénération et le renouvellement du Saint-Esprit,
+ZEC 4:6 | Alors il reprit et me dit: C’est ici la parole que l’Éternel adresse à Zorobabel: Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées.
+ZEC 9:9 | Sois transportée d’allégresse, fille de Sion! Pousse des cris de joie, fille de Jérusalem! Voici, ton roi vient à toi; Il est juste et victorieux, Il est humble et monté sur un âne, Sur un âne, le petit d’une ânesse.
+ZEP 3:17 | L’Éternel, ton Dieu, est au milieu de toi, comme un héros qui sauve; Il fera de toi sa plus grande joie; Il gardera le silence dans son amour; Il aura pour toi des transports d’allégresse.
