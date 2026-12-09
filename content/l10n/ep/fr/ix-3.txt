@@ -1,0 +1,59 @@
+# ix-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ d7bae5f1
+Le contact se poursuit
+@ 80fc386c
+Les relations se poursuivirent après 1054. Grégoire VII envisagea d’envoyer de l’aide à Byzance après Manzikert (1071). En 1089, l’empereur Alexis Ier réunit un <button type="button" class="gl" data-term="synod">synode</button> à la demande du pape Urbain II. Selon le récit reconstitué par Walther Holtzmann, il ne trouva aucune trace écrite d’une rupture canonique avec Rome et se dit prêt à réinscrire le nom du pape dans les <button type="button" class="gl" data-term="diptychs">diptyques</button> dès que celui-ci enverrait une profession de foi.<sup class="fn"><a id="fnr-ix-3-1" href="#fn-ix-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Urbain prêcha la première croisade à Clermont en novembre 1095, en partie en réponse à la demande d’aide militaire d’Alexis.
+@ 5e5ead26
+<b>Quatrième croisade</b> — Prise de Constantinople par les croisés en 1204
+@ 7781defe
+Les croisades et le schisme local
+@ 9d05c721
+Les croisades mirent en contact, et souvent en conflit, un grand nombre de Latins et de Grecs. Le changement ecclésiastique décisif eut lieu dans les territoires conquis :
+@ ef6c60ff
+À Antioche (1098) et à Jérusalem (1099), les croisés installèrent des patriarches latins, et les patriarches grecs partirent en exil à Constantinople. Pour la première fois, il y eut des patriarches rivaux d’un même siège, l’un latin, l’autre grec. Steven Runciman a soutenu que c’est alors, plutôt qu’en 1054, que le schisme devint réel pour les chrétiens ordinaires d’Orient. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 8f0985d3
+Au concile de Bari (1098), Anselme de Cantorbéry défendit le <button type="button" class="gl" data-term="filioque">Filioque</button> devant des évêques grecs de l’Italie du Sud.
+@ 2fee3d75
+Au XIIe siècle, les échanges de débats théologiques (les débats d’Anselme de Havelberg à Constantinople en 1136) coexistèrent avec une hostilité populaire croissante.
+@ 8551b32a
+En 1182, la population latine (en grande partie italienne) de Constantinople fut massacrée lors d’un coup d’État.
+@ 78ae9f6e
+1204
+@ 0ee80173
+La quatrième croisade partit pour attaquer l’Égypte. Incapable de payer à Venise sa flotte, elle fut détournée d’abord vers la ville chrétienne de Zara (1202). Elle se rendit ensuite à Constantinople pour rétablir un prince byzantin déposé, Alexis IV, qui promettait de l’argent et l’union des Églises. Quand Alexis fut renversé et ses promesses non tenues, les croisés prirent la ville d’assaut les 12–13 avril 1204. Trois jours de pillage suivirent, dont la profanation de Sainte-Sophie. Le Vénitien Thomas Morosini fut installé comme <button type="button" class="gl" data-term="patriarch">patriarche</button> latin. Un Empire latin gouverna Constantinople jusqu’en 1261, quand Michel VIII Paléologue la reprit. Le gouvernement grec byzantin se maintint en exil à Nicée, en Épire et à Trébizonde.<sup class="fn"><a id="fnr-ix-3-2" href="#fn-ix-3-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 430554ec
+Innocent III avait interdit d’attaquer des chrétiens et condamna durement le sac quand il l’apprit. Il accepta néanmoins la nouvelle hiérarchie latine comme moyen de soumettre l’Église grecque à Rome. Le IVe concile du Latran (1215), canon 4, blâma les Grecs qui rebaptisaient les Latins ou lavaient les autels après les messes latines. Le canon 5 classa les patriarcats en plaçant Constantinople au deuxième rang, c’est-à-dire en pratique son patriarche latin. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ d96b5226
+La plupart des historiens tiennent 1204 pour l’événement qui rendit le schisme irréversible dans le sentiment populaire grec. L’union avec Rome en vint à signifier la soumission à ceux qui avaient saccagé la ville. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ dbba3500
+En profondeur
+@ 57c923c6
+<b>Chevaux de Saint-Marc</b> — Les chevaux originaux, à l’intérieur de la basilique Saint-Marc
+@ 93d9ce30
+Croisades, patriarches latins et la blessure de 1204
+@ 3d33c926
+En 1095, le pape Urbain II répondit à un appel à l’aide de l’empereur Alexis Ier par un appel aux armes à Clermont. La première croisade prit Antioche (1098) et Jérusalem (1099). Au lieu de rétablir les évêques grecs, les croisés installèrent des patriarches latins dans les deux villes, créant sur place des hiérarchies rivales.
+@ a697e527
+La méfiance grandit au cours du XIIe siècle. En 1182, une foule de Constantinople massacra nombre des résidents latins de la ville. Les Occidentaux soupçonnaient Byzance d’entraver les croisades ; les Byzantins voyaient les Latins comme arrogants et dangereux.
+@ a8c75b1e
+La quatrième croisade, lourdement endettée envers Venise, fut détournée d’abord vers la ville chrétienne de Zara (1202), puis vers Constantinople pour installer le jeune Alexis IV. Quand il ne put payer, les croisés prirent la ville d’assaut en avril 1204 et la pillèrent pendant trois jours, dépouillant églises, reliques et trésors. Un empire latin et un patriarche latin gouvernèrent la ville jusqu’en 1261. Pour les chrétiens orthodoxes, 1204 rendit le schisme réel.
+@ 998d9e15
+Des tentatives de réunion suivirent, à Lyon en 1274 et à Florence en 1439, mais aucune ne fut acceptée par les fidèles orthodoxes. En 2001, le pape Jean-Paul II exprima sa peine pour le sac, et en 2004 le patriarche Bartholomée accepta ces excuses.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 73f140f9
+Le sac de Constantinople en 1204 marque encore la mémoire orthodoxe ; Jean-Paul II en a demandé pardon en 2001.
+@ efa0357b
+À retenir
+@ 174a6529
+<b>Le contact se poursuit.</b> Les relations se poursuivirent après 1054. Grégoire VII envisagea d’envoyer de l’aide à Byzance après Manzikert (1071).
+@ 174bbcdf
+<b>Les croisades et le schisme local.</b> Les croisades mirent en contact, et souvent en conflit, un grand nombre de Latins et de Grecs.
+@ c2e37b11
+<b>1204.</b> La quatrième croisade partit pour attaquer l’Égypte. Incapable de payer à Venise sa flotte, elle fut détournée d’abord vers la ville chrétienne de Zara (1202).
+@ 136add65
+La saison 9 en un coup d’œil

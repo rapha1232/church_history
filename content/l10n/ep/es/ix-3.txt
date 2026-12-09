@@ -1,0 +1,59 @@
+# ix-3 · español · traducido del inglés con ayuda de IA
+@ d7bae5f1
+El contacto continúa
+@ 80fc386c
+Las relaciones continuaron después de 1054. Gregorio VII pensó en enviar ayuda a Bizancio tras Manzikert (1071). En 1089 el emperador Alejo I convocó un <button type="button" class="gl" data-term="synod">sínodo</button> a petición del papa Urbano II. Según el relato reconstruido por Walther Holtzmann, no encontró constancia escrita de una ruptura canónica con Roma y se mostró dispuesto a restituir el nombre del papa en los <button type="button" class="gl" data-term="diptychs">dípticos</button> en cuanto este enviara una profesión de fe.<sup class="fn"><a id="fnr-ix-3-1" href="#fn-ix-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Urbano predicó la primera cruzada en Clermont en noviembre de 1095, en parte en respuesta a la petición de ayuda militar de Alejo.
+@ 5e5ead26
+<b>Cuarta cruzada</b> — Conquista de Constantinopla por los cruzados en 1204
+@ 7781defe
+Las cruzadas y el cisma local
+@ 9d05c721
+Las cruzadas pusieron en contacto, y a menudo en conflicto, a gran número de latinos y griegos. El cambio eclesiástico decisivo se produjo en los territorios conquistados:
+@ ef6c60ff
+En Antioquía (1098) y Jerusalén (1099) los cruzados instalaron patriarcas latinos, y los patriarcas griegos marcharon al exilio en Constantinopla. Por primera vez hubo patriarcas rivales de una misma sede, uno latino y otro griego. Steven Runciman sostuvo que fue entonces, y no en 1054, cuando el cisma se hizo real para los cristianos corrientes de Oriente. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 8f0985d3
+En el concilio de Bari (1098), Anselmo de Canterbury defendió el <button type="button" class="gl" data-term="filioque">Filioque</button> ante obispos griegos del sur de Italia.
+@ 2fee3d75
+En el siglo XII, los intercambios de debate teológico (los debates de Anselmo de Havelberg en Constantinopla en 1136) coexistieron con una creciente hostilidad popular.
+@ 8551b32a
+En 1182 la población latina (en gran parte italiana) de Constantinopla fue masacrada durante un golpe político.
+@ 78ae9f6e
+1204
+@ 0ee80173
+La cuarta cruzada partió para atacar Egipto. Incapaz de pagar a Venecia su flota, fue desviada primero a la ciudad cristiana de Zara (1202). Luego se dirigió a Constantinopla para restaurar a un príncipe bizantino depuesto, Alejo IV, que prometió dinero y la unión de las Iglesias. Cuando Alejo fue derrocado y sus promesas quedaron sin pagar, los cruzados asaltaron la ciudad el 12–13 de abril de 1204. Siguieron tres días de saqueo, que incluyeron la profanación de Santa Sofía. El veneciano Tomás Morosini fue instalado como <button type="button" class="gl" data-term="patriarch">patriarca</button> latino. Un Imperio latino gobernó Constantinopla hasta 1261, cuando Miguel VIII Paleólogo la recuperó. El gobierno griego bizantino continuó en el exilio en Nicea, Epiro y Trebisonda.<sup class="fn"><a id="fnr-ix-3-2" href="#fn-ix-3-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 430554ec
+Inocencio III había prohibido atacar a cristianos y condenó el saqueo con dureza cuando tuvo noticia de él. Aun así aceptó la nueva jerarquía latina como medio de someter la Iglesia griega a Roma. El IV Concilio de Letrán (1215), canon 4, reprendió a los griegos que rebautizaban a latinos o lavaban los altares después de las misas latinas. El canon 5 ordenó los patriarcados con Constantinopla en segundo lugar, es decir, en la práctica, su patriarca latino. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ d96b5226
+La mayoría de los historiadores considera 1204 el acontecimiento que hizo irreversible el cisma en el sentir popular griego. La unión con Roma pasó a significar sumisión a quienes habían saqueado la ciudad. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ dbba3500
+En profundidad
+@ 57c923c6
+<b>Caballos de San Marcos</b> — Los caballos originales, dentro de la basílica de San Marcos
+@ 93d9ce30
+Cruzadas, patriarcas latinos y la herida de 1204
+@ 3d33c926
+En 1095 el papa Urbano II respondió a una petición de ayuda del emperador Alejo I con un llamamiento a las armas en Clermont. La primera cruzada tomó Antioquía (1098) y Jerusalén (1099). En lugar de restituir a los obispos griegos, los cruzados instalaron patriarcas latinos en ambas ciudades, creando jerarquías rivales sobre el terreno.
+@ a697e527
+La desconfianza creció a lo largo del siglo XII. En 1182 una multitud de Constantinopla masacró a muchos de los residentes latinos de la ciudad. Los occidentales sospechaban que Bizancio obstaculizaba las cruzadas; los bizantinos veían a los latinos como arrogantes y peligrosos.
+@ a8c75b1e
+La cuarta cruzada, muy endeudada con Venecia, fue desviada primero a la ciudad cristiana de Zara (1202) y luego a Constantinopla para instalar al joven Alejo IV. Cuando este no pudo pagar, los cruzados asaltaron la ciudad en abril de 1204 y la saquearon durante tres días, expoliando iglesias, reliquias y tesoros. Un imperio latino y un patriarca latino gobernaron la ciudad hasta 1261. Para los cristianos ortodoxos, 1204 hizo real el cisma.
+@ 998d9e15
+Siguieron intentos de reunión, en Lyon en 1274 y en Florencia en 1439, pero ninguno fue aceptado por los fieles ortodoxos. En 2001 el papa Juan Pablo II expresó su pesar por el saqueo, y en 2004 el patriarca Bartolomé aceptó la disculpa.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 73f140f9
+El saqueo de Constantinopla de 1204 sigue marcando la memoria ortodoxa; Juan Pablo II pidió perdón por él en 2001.
+@ efa0357b
+Lo esencial
+@ 174a6529
+<b>El contacto continúa.</b> Las relaciones continuaron después de 1054. Gregorio VII pensó en enviar ayuda a Bizancio tras Manzikert (1071).
+@ 174bbcdf
+<b>Las cruzadas y el cisma local.</b> Las cruzadas pusieron en contacto, y a menudo en conflicto, a gran número de latinos y griegos.
+@ c2e37b11
+<b>1204.</b> La cuarta cruzada partió para atacar Egipto. Incapaz de pagar a Venecia su flota, fue desviada primero a la ciudad cristiana de Zara (1202).
+@ 136add65
+La temporada 9 de un vistazo
