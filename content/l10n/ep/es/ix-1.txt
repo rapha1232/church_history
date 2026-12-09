@@ -1,0 +1,51 @@
+# ix-1 · español · traducido del inglés con ayuda de IA
+@ eed1e281
+¿Una ruptura silenciosa?
+@ c98db8df
+Una iglesia mostraba que estaba en comunión con otra conmemorando al obispo de esa iglesia en los <button type="button" class="gl" data-term="diptychs">dípticos</button>, las listas de nombres leídas en la <button type="button" class="gl" data-term="eucharist">eucaristía</button>. Las fuentes bizantinas cuentan que el nombre del papa dejó de conmemorarse en Constantinopla hacia 1009, bajo el papa Sergio IV. Una explicación propuesta es que su carta de entronización contenía el <button type="button" class="gl" data-term="filioque">Filioque</button>. Las pruebas son tardías y escasas, y no está claro si fue una ruptura deliberada o un descuido.<sup class="fn"><a id="fnr-ix-1-1" href="#fn-ix-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidencia: Incierto">Incierto</button> En la década de 1020, el <button type="button" class="gl" data-term="patriarch">patriarca</button> Eustacio y el papa Juan XIX discutieron una fórmula que reconocía la autonomía de Constantinopla dentro de su ámbito. Las negociaciones fracasaron ante la protesta reformista en Occidente. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 68829c9d
+<b>Miguel I Cerulario</b> — Entronización del patriarca Miguel Cerulario
+@ 072ee3da
+El papado reformista
+@ 334650e0 q
+Desde 1046 una serie de papas promovidos por los alemanes emprendió un programa de reforma. Sus blancos eran la simonía (la compra de cargos eclesiásticos) y el matrimonio del clero. Su objetivo era la "libertad de la Iglesia" frente al control laico. El movimiento lleva el nombre de su mayor representante, Gregorio VII (1073–1085). León IX (1049–1054) fue su primera gran figura. Viajó mucho y celebró sínodos. Su consejero más cercano era Humberto de Silva Candida, un cardenal lorenés culto y combativo. Los reformistas tenían una idea exaltada de la autoridad romana, alimentada en parte por falsificaciones como la <em>Donación de Constantino</em> y las decretales pseudoisidorianas. Tendían a ver las diferencias orientales, como los sacerdotes casados, como abusos que había que corregir.<sup class="fn"><a id="fnr-ix-1-2" href="#fn-ix-1-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ be1736b3
+El sur de Italia
+@ c027ff96
+Bizancio aún gobernaba Apulia y Calabria, donde comunidades de rito griego y latino vivían lado a lado. Aventureros normandos se labraban señoríos a costa tanto de Bizancio como de los príncipes lombardos locales. León IX se alió contra ellos con el gobernador bizantino Argiro. El 18 de junio de 1053, en Civitate, los normandos destruyeron el ejército papal y capturaron al papa. León estuvo retenido en Benevento hasta marzo de 1054 y murió en Roma el 19 de abril de 1054. Entretanto, el papado reformista introducía prácticas latinas, entre ellas los <button type="button" class="gl" data-term="azymes">ácimos</button> y el celibato, en las comunidades griegas del sur de Italia. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ d19887ad
+<b>Humberto de Silva Candida</b> — El cardenal Humberto en disputa con el patriarca Cerulario, 1054
+@ cb9a2834
+Miguel Cerulario y León de Ocrida
+@ facf5874 q
+Miguel Cerulario, patriarca de 1043 a 1058, era un aristócrata enérgico. Se cuenta que cerró las iglesias de rito latino de Constantinopla, probablemente en 1052–53, como reacción a la latinización del sur de Italia. En 1053 León, arzobispo de Ocrida, escribió una carta, probablemente a instancias de Cerulario, a Juan, obispo de Trani en Apulia, dirigida a "todos los obispos de los francos y al reverendísimo papa". Atacaba el uso latino del pan ácimo y el ayuno del sábado como prácticas judías. Humberto la tradujo al latín y compuso duras réplicas. Cerulario y el emperador Constantino IX, que necesitaba el apoyo papal contra los normandos, enviaron entonces cartas conciliadoras a Roma. León IX respondió enviando una legación.<sup class="fn"><a id="fnr-ix-1-3" href="#fn-ix-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ d8b8afe8
+Normandos, ácimos y papas reformistas
+@ 5849d066
+En la década de 1040 aventureros normandos conquistaron gran parte del sur de Italia, donde las iglesias de lengua griega llevaban mucho tiempo bajo Constantinopla. El papa León IX, un reformista de Alsacia, encabezó un ejército contra ellos y fue derrotado y capturado en Civitate en junio de 1053. Papa y emperador bizantino tenían ahora motivos para cooperar contra los normandos.
+@ 60da9dd5
+Las cuestiones eclesiásticas tiraban en sentido contrario. Mientras los normandos y los papas reformistas imponían costumbres latinas en el sur, el patriarca Miguel Cerulario cerró las iglesias latinas de Constantinopla. En 1053 el arzobispo León de Ocrida escribió una carta que atacaba las prácticas latinas, sobre todo el uso de pan sin levadura (ácimos) en la eucaristía, que los griegos consideraban judío, y el ayuno de los sábados.
+@ 48f870af
+El papado reformista, desde León IX, insistió con nueva energía en la autoridad de Roma sobre toda la Iglesia. El cardenal Humberto de Silva Candida, consejero de León, escribió duras réplicas en defensa de las costumbres latinas y del <button type="button" class="gl" data-term="primacy">primado</button> romano. Cada parte trataba su propia costumbre litúrgica como la norma y la de la otra como error.
+@ 4d9f3eb3
+León IX envió a Humberto a Constantinopla en 1054 para negociar. El fracaso de la misión produjo las famosas excomuniones, pero el conflicto sobre el pan, el Filioque y la autoridad venía gestándose desde hacía décadas.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ caad3603
+La reforma gregoriana y la política normanda muestran cómo la reforma eclesiástica puede agudizar las divisiones.
+@ efa0357b
+Lo esencial
+@ 5ea9d6ce
+<b>Una ruptura silenciosa.</b> Una iglesia mostraba que estaba en comunión con otra conmemorando al obispo de esa iglesia en los dípticos, las listas de nombres leídas en la eucaristía.
+@ fc321079
+<b>El papado reformista.</b> Desde 1046 una serie de papas promovidos por los alemanes emprendió un programa de reforma.
+@ 8e336b3e
+<b>El sur de Italia.</b> Bizancio aún gobernaba Apulia y Calabria, donde comunidades de rito griego y latino vivían lado a lado.
+@ 136add65
+La temporada 9 de un vistazo
