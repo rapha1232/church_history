@@ -1,0 +1,1179 @@
+# Nuestra traducción de las oraciones (hecha con ayuda de IA). Built by tools/l10n.py; see its docstring.
+
+@ our-father 9e502cc3
+t: El Padrenuestro
+src: Mateo 6:9–13; forma tradicional
+n: La doxología «Porque tuyo es el reino…» se dice en la mayor parte del uso protestante y ortodoxo, y en la misa tras el embolismo.
+x:
+Padre nuestro, que estás en el cielo,
+santificado sea tu Nombre.
+Venga a nosotros tu reino.
+Hágase tu voluntad
+en la tierra como en el cielo.
+Danos hoy nuestro pan de cada día.
+Y perdona nuestras ofensas,
+como también nosotros perdonamos a los que nos ofenden.
+Y no nos dejes caer en la tentación,
+y líbranos del mal.
+[Porque tuyo es el reino,
+el poder y la gloria,
+por siempre jamás.]
+Amén.
+
+@ glory-be 4ca441f6
+t: Gloria (la doxología menor)
+src: Forma tradicional de Occidente
+x:
+Gloria al Padre, y al Hijo, y al Espíritu Santo;
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+
+@ apostles-creed 826b5837
+t: El Credo de los Apóstoles
+src: El credo bautismal de la Iglesia de Roma; según el texto del Libro de Oración Común (1662)
+n: Los textos completos del Credo niceno y de otros credos están en la Biblioteca, en Textos y fuentes.
+x:
+Creo en Dios Padre Todopoderoso,
+Creador del cielo y de la tierra.
+
+Y en Jesucristo, su único Hijo, nuestro Señor,
+que fue concebido por obra del Espíritu Santo,
+nació de la Virgen María,
+padeció bajo el poder de Poncio Pilato,
+fue crucificado, muerto y sepultado,
+descendió a los infiernos,
+al tercer día resucitó de entre los muertos,
+subió a los cielos
+y está sentado a la derecha de Dios Padre Todopoderoso.
+Desde allí ha de venir a juzgar a los vivos y a los muertos.
+
+Creo en el Espíritu Santo,
+la santa Iglesia católica,
+la comunión de los santos,
+el perdón de los pecados,
+la resurrección de la carne
+y la vida eterna. Amén.
+
+@ jesus-prayer 2cdb091e
+t: La Oración de Jesús
+src: La oración de los Padres del desierto y de los hesicastas, a partir de Lucas 18:13 y Marcos 10:47
+n: Se repite despacio, a menudo al ritmo de la respiración, durante el tiempo que se quiera.
+x:
+Señor Jesucristo, Hijo de Dios, ten piedad de mí, pecador.
+
+@ kyrie a7cb6168
+t: Kyrie eleison
+src: Respuesta de las letanías griegas, usada en todas las liturgias antiguas
+x:
+Señor, ten piedad.
+Cristo, ten piedad.
+Señor, ten piedad.
+
+@ trisagion 9a74e9a9
+t: El Trisagio
+src: Liturgia bizantina, hacia el siglo V
+n: Se dice tres veces, y después «Gloria al Padre…».
+x:
+Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad de nosotros.
+
+@ trinity-prayer cf2d13ac
+t: Oración a la Santísima Trinidad
+src: Las oraciones del Trisagio de la Iglesia ortodoxa
+x:
+Santísima Trinidad, ten piedad de nosotros.
+Señor, purifícanos de nuestros pecados.
+Soberano, perdona nuestras transgresiones.
+Santo, visita y sana nuestras enfermedades, por amor de tu nombre.
+
+@ heavenly-king a9f42d14
+t: Rey celestial
+src: Oración ortodoxa al Espíritu Santo, dicha al comienzo de casi todos los oficios
+x:
+Rey celestial, Consolador, Espíritu de verdad,
+que estás presente en todas partes y lo llenas todo,
+Tesoro de bienes y Dador de vida:
+ven y habita en nosotros,
+purifícanos de toda mancha,
+y salva nuestras almas, tú que eres bueno.
+
+@ arisen-from-sleep d79ac1f0
+t: Levantados del sueño
+src: Tropario de las oraciones ortodoxas de la mañana
+x:
+Levantados del sueño, nos postramos ante ti, oh Bienaventurado,
+y te cantamos, oh Poderoso, el himno de los ángeles:
+Santo, Santo, Santo eres, oh Dios;
+por intercesión de la Madre de Dios, ten piedad de nosotros.
+
+@ macarius-morning 6e393d77
+t: Oración de la mañana de san Macario
+src: Atribuida a Macario el Grande (siglo IV); oraciones ortodoxas de la mañana
+x:
+Oh Dios, purifícame a mí, pecador, porque nunca he hecho nada bueno delante de ti;
+líbrame del maligno,
+y que tu voluntad se cumpla en mí,
+para que abra sin condenación mi boca indigna
+y alabe tu santo Nombre,
+del Padre, y del Hijo, y del Espíritu Santo,
+ahora y siempre, y por los siglos de los siglos. Amén.
+
+@ optina 920887b7
+t: Oración de la mañana de los Startsi de Óptina
+src: El monasterio de Óptina, Rusia, siglo XIX
+x:
+Señor, concédeme recibir con paz de espíritu todo lo que me traiga este día que comienza.
+Concédeme entregarme por completo a tu santa voluntad.
+En cada hora de este día, guíame y sostenme en todo.
+Cualquier noticia que me llegue a lo largo del día, enséñame a recibirla con el alma serena y con la firme convicción de que todo está sujeto a tu santa voluntad.
+Guía mis pensamientos y mis sentimientos en todas mis palabras y obras.
+En todo lo imprevisto, no me dejes olvidar que todo viene de ti.
+Enséñame a tratar con sinceridad y sabiduría a cada miembro de mi familia, sin turbar ni entristecer a nadie.
+Señor, dame fuerzas para soportar el cansancio de este día y todo lo que en él suceda.
+Guía mi voluntad y enséñame a orar, a creer, a esperar, a tener paciencia, a perdonar y a amar. Amén.
+
+@ orthodox-evening 8891f1f8
+t: Oración de la noche por el perdón y el descanso
+src: Oraciones ortodoxas de la noche
+x:
+Señor Dios nuestro, tú que eres bueno y amas a los hombres,
+perdóname lo que hoy he pecado de palabra, obra y pensamiento.
+Concédeme un sueño tranquilo y sin turbación.
+Envía a tu ángel custodio para que me proteja y me guarde de todo mal.
+Porque tú eres el guardián de nuestras almas y de nuestros cuerpos,
+y a ti te damos gloria:
+al Padre, y al Hijo, y al Espíritu Santo,
+ahora y siempre, y por los siglos de los siglos. Amén.
+
+@ into-thy-hands e920a913
+t: En tus manos
+src: La última de las oraciones ortodoxas de la noche, según Lucas 23:46
+x:
+En tus manos, Señor Jesucristo, Dios mío, encomiendo mi espíritu.
+Bendíceme, ten piedad de mí y concédeme la vida eterna. Amén.
+
+@ ephrem 3099d364
+t: La Oración de san Efrén
+src: Efrén el Sirio (c. 306–373); se dice con postraciones durante la Gran Cuaresma
+x:
+Señor y Soberano de mi vida,
+aparta de mí el espíritu de pereza, de desaliento, de ambición y de palabrería.
+
+Concede más bien a tu siervo el espíritu de castidad, de humildad, de paciencia y de amor.
+
+Sí, Señor y Rey,
+concédeme ver mis propias faltas
+y no juzgar a mi hermano,
+porque tú eres bendito por los siglos de los siglos. Amén.
+
+@ illumine dc4aa49e
+t: Ilumina nuestros corazones
+src: La oración antes del Evangelio en la Divina Liturgia de san Juan Crisóstomo
+x:
+Ilumina nuestros corazones, oh Soberano amigo de los hombres,
+con la luz pura de tu conocimiento divino.
+Abre los ojos de nuestra mente para que comprendamos las enseñanzas de tu Evangelio.
+Pon también en nosotros el temor de tus santos mandamientos,
+para que, venciendo todos los deseos de la carne,
+entremos en una manera de vivir espiritual,
+pensando y haciendo lo que te agrada.
+Porque tú eres la luz de nuestras almas y de nuestros cuerpos, oh Cristo Dios nuestro,
+y a ti te damos gloria,
+junto con tu Padre eterno
+y tu Espíritu santísimo, bueno y vivificador,
+ahora y siempre, y por los siglos de los siglos. Amén.
+
+@ orthodox-before-meals 008403ac
+t: Antes de comer
+src: Libro de oraciones ortodoxo, a partir del Salmo 145:15–16
+x:
+Los ojos de todos esperan en ti, Señor,
+y tú les das su alimento a su tiempo;
+abres tu mano y colmas de favor a todo viviente.
+
+Cristo Dios nuestro, bendice la comida y la bebida de tus siervos,
+porque tú eres santo, siempre, ahora y siempre, y por los siglos de los siglos. Amén.
+
+@ orthodox-after-meals fcb85a8e
+t: Después de comer
+src: Libro de oraciones ortodoxo
+x:
+Te damos gracias, Cristo Dios nuestro,
+porque nos has saciado con tus dones terrenales;
+no nos prives de tu reino celestial,
+y así como viniste en medio de tus discípulos, oh Salvador, y les diste la paz,
+ven a nosotros y sálvanos. Amén.
+
+@ chrysostom-communion 1f57daa8
+t: Antes de la comunión: Creo, Señor
+src: Atribuida a Juan Crisóstomo (c. 347–407); se dice antes de la comunión en la Divina Liturgia
+x:
+Creo, Señor, y confieso que tú eres verdaderamente el Cristo, el Hijo de Dios vivo,
+que vino al mundo a salvar a los pecadores, de los cuales yo soy el primero.
+Creo también que esto es verdaderamente tu purísimo Cuerpo
+y que esto es verdaderamente tu preciosa Sangre.
+Por eso te ruego: ten piedad de mí y perdona mis faltas, voluntarias e involuntarias,
+de palabra y de obra, conscientes e inconscientes;
+y hazme digno de participar sin condenación de tus purísimos Misterios,
+para el perdón de los pecados y para la vida eterna. Amén.
+
+@ axion-estin bde2e099
+t: Es verdaderamente digno (Axion estin)
+src: Himno bizantino a la Madre de Dios; la segunda mitad es de Cosme el Himnógrafo (siglo VIII)
+x:
+Es verdaderamente digno bendecirte, oh Madre de Dios,
+siempre bienaventurada y purísima, y Madre de nuestro Dios.
+Más venerable que los querubines
+e incomparablemente más gloriosa que los serafines,
+que sin mancha diste a luz a Dios el Verbo:
+verdadera Madre de Dios, te engrandecemos.
+
+@ orthodox-departed 465d53bd
+t: Por los difuntos: Dios de los espíritus
+src: Oficio ortodoxo de difuntos (Panijida)
+x:
+Dios de los espíritus y de toda carne,
+que has pisoteado la muerte y derribado al diablo,
+y has dado la vida a tu mundo:
+da descanso, Señor, al alma de tu siervo difunto N.,
+en un lugar de luz, un lugar de frescura, un lugar de reposo,
+de donde han huido todo dolor, todo gemido y toda tristeza.
+Perdónale toda falta cometida de palabra, de obra o de pensamiento,
+porque tú eres un Dios bueno y amas a los hombres;
+pues no hay nadie que viva y no peque: solo tú estás sin pecado.
+Porque tú eres la Resurrección, la Vida y el Reposo de tu siervo difunto N., oh Cristo Dios nuestro,
+y a ti te damos gloria, con tu Padre eterno
+y tu Espíritu santísimo, bueno y vivificador,
+ahora y siempre, y por los siglos de los siglos. Amén.
+
+@ paschal-troparion d5195c12
+t: Cristo ha resucitado
+src: El tropario de Pascua, cantado desde Pascua hasta la Ascensión
+x:
+Cristo ha resucitado de entre los muertos,
+con su muerte ha vencido a la muerte,
+¡y a los que estaban en los sepulcros les ha dado la vida!
+
+@ hail-mary 0c8fa85e
+t: Avemaría
+src: Lucas 1:28 y 1:42, con una súplica añadida hacia el siglo XV
+x:
+Dios te salve, María, llena eres de gracia, el Señor es contigo;
+bendita tú eres entre todas las mujeres,
+y bendito es el fruto de tu vientre, Jesús.
+Santa María, Madre de Dios,
+ruega por nosotros, pecadores,
+ahora y en la hora de nuestra muerte. Amén.
+
+@ morning-offering 446c0f5d
+t: El ofrecimiento de obras
+src: François-Xavier Gautrelet, Apostolado de la Oración (1844)
+x:
+Oh Jesús, por medio del Corazón Inmaculado de María,
+te ofrezco mis oraciones, obras, alegrías y sufrimientos de este día
+por todas las intenciones de tu Sagrado Corazón,
+en unión con el Santo Sacrificio de la Misa en todo el mundo,
+en reparación de mis pecados,
+por las intenciones de todos nuestros asociados
+y, en particular, por la intención del Santo Padre para este mes. Amén.
+
+@ angel-of-god 007038d8
+t: Ángel de Dios (al ángel de la guarda)
+src: Tradicional; de una oración latina del siglo XI
+x:
+Ángel de Dios, que eres mi custodio,
+pues la bondad divina me ha encomendado a ti,
+hoy acompáñame siempre a mi lado,
+ilumíname, guárdame, rígeme y gobiérname. Amén.
+
+@ angelus 0da192e5
+t: El Ángelus
+src: Se reza a las 6 de la mañana, a mediodía y a las 6 de la tarde al toque de la campana, desde el siglo XVI
+x:
+V. El Ángel del Señor anunció a María,
+R. Y concibió por obra del Espíritu Santo.
+Dios te salve, María…
+
+V. He aquí la esclava del Señor.
+R. Hágase en mí según tu palabra.
+Dios te salve, María…
+
+V. Y el Verbo se hizo carne,
+R. Y habitó entre nosotros.
+Dios te salve, María…
+
+V. Ruega por nosotros, santa Madre de Dios,
+R. Para que seamos dignos de alcanzar las promesas de Cristo.
+
+Oremos. Derrama, Señor, tu gracia en nuestros corazones,
+para que los que, por el anuncio del ángel, hemos conocido la encarnación de Cristo, tu Hijo,
+lleguemos por su pasión y su cruz a la gloria de la resurrección.
+Por el mismo Cristo nuestro Señor. Amén.
+
+@ memorare 2bf2e15c
+t: El Acordaos
+src: Siglo XV; difundido por Claude Bernard (1588–1641)
+x:
+Acordaos, oh piadosísima Virgen María,
+que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección,
+implorado vuestra asistencia o reclamado vuestro socorro haya sido abandonado.
+Animado con esta confianza, a vos acudo, oh Virgen de las vírgenes, Madre mía;
+a vos vengo, delante de vos me presento, pecador y afligido.
+Oh Madre del Verbo encarnado, no despreciéis mis súplicas,
+antes bien, escuchadlas y acogedlas benignamente. Amén.
+
+@ salve-regina 31378343
+t: La Salve (Salve Regina)
+src: Siglo XI; se canta al final de Completas
+x:
+Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra.
+A ti clamamos los desterrados hijos de Eva;
+a ti suspiramos, gimiendo y llorando en este valle de lágrimas.
+Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos;
+y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre.
+¡Oh clemente, oh piadosa, oh dulce Virgen María!
+
+V. Ruega por nosotros, santa Madre de Dios,
+R. Para que seamos dignos de alcanzar las promesas de Cristo.
+
+@ st-michael 0e7d4b0d
+t: Oración a san Miguel Arcángel
+src: El papa León XIII (1886)
+x:
+San Miguel Arcángel, defiéndenos en la lucha.
+Sé nuestro amparo contra la perversidad y las asechanzas del demonio.
+Reprímale Dios, pedimos suplicantes;
+y tú, Príncipe de la milicia celestial,
+con el poder divino, arroja al infierno a Satanás y a los demás espíritus malignos
+que andan por el mundo para la perdición de las almas. Amén.
+
+@ act-of-contrition 8e916879
+t: Acto de contrición
+src: Forma tradicional
+x:
+Dios mío, me pesa de todo corazón haberte ofendido,
+y aborrezco todos mis pecados por tus justos castigos,
+pero sobre todo porque te ofenden a ti, Dios mío,
+que eres todo bondad y digno de todo mi amor.
+Propongo firmemente, con la ayuda de tu gracia,
+no pecar más y evitar las ocasiones próximas de pecado. Amén.
+
+@ act-of-faith 464d0f9c
+t: Acto de fe
+src: Forma tradicional
+x:
+Dios mío, creo firmemente que eres un solo Dios en tres Personas divinas, Padre, Hijo y Espíritu Santo.
+Creo que tu Hijo divino se hizo hombre y murió por nuestros pecados,
+y que vendrá a juzgar a los vivos y a los muertos.
+Creo estas y todas las verdades que enseña la santa Iglesia católica,
+porque tú las has revelado, que no puedes engañarte ni engañarnos. Amén.
+
+@ act-of-hope a032237c
+t: Acto de esperanza
+src: Forma tradicional
+x:
+Dios mío, confiando en tu bondad infinita y en tus promesas,
+espero alcanzar el perdón de mis pecados, la ayuda de tu gracia y la vida eterna,
+por los méritos de Jesucristo, mi Señor y Redentor. Amén.
+
+@ act-of-love 083d2109
+t: Acto de amor
+src: Forma tradicional
+x:
+Dios mío, te amo sobre todas las cosas, con todo mi corazón y toda mi alma,
+porque eres todo bondad y digno de todo amor.
+Amo a mi prójimo como a mí mismo por amor a ti.
+Perdono a todos los que me han ofendido y pido perdón a todos los que he ofendido. Amén.
+
+@ anima-christi 3d9bdaec
+t: Alma de Cristo (Anima Christi)
+src: Siglo XIV; muy querida por Ignacio de Loyola
+x:
+Alma de Cristo, santifícame.
+Cuerpo de Cristo, sálvame.
+Sangre de Cristo, embriágame.
+Agua del costado de Cristo, lávame.
+Pasión de Cristo, confórtame.
+Oh buen Jesús, óyeme.
+Dentro de tus llagas, escóndeme.
+No permitas que me aparte de ti.
+Del enemigo malo, defiéndeme.
+En la hora de mi muerte, llámame
+y mándame ir a ti,
+para que con tus santos te alabe
+por los siglos de los siglos. Amén.
+
+@ spiritual-communion 0a21169c
+t: Acto de comunión espiritual
+src: Alfonso María de Ligorio (1696–1787)
+n: Para quienes no pueden recibir la comunión.
+x:
+Jesús mío, creo que estás presente en el Santísimo Sacramento.
+Te amo sobre todas las cosas y deseo recibirte en mi alma.
+Ya que ahora no puedo recibirte sacramentalmente,
+ven al menos espiritualmente a mi corazón.
+Te abrazo como si ya estuvieras allí y me uno del todo a ti.
+No permitas que jamás me separe de ti. Amén.
+
+@ come-holy-spirit 598889e4
+t: Ven, Espíritu Santo
+src: Antífona y colecta de Pentecostés
+x:
+Ven, Espíritu Santo, llena los corazones de tus fieles
+y enciende en ellos el fuego de tu amor.
+
+V. Envía tu Espíritu, y serán creados.
+R. Y renovarás la faz de la tierra.
+
+Oremos. Oh Dios, que instruiste los corazones de tus fieles con la luz del Espíritu Santo,
+concédenos, según el mismo Espíritu, conocer lo que es recto y gozar siempre de su consuelo.
+Por Cristo nuestro Señor. Amén.
+
+@ veni-creator a9d5a5b0
+t: Ven, Espíritu Creador
+src: Veni Creator Spiritus (siglo IX, atribuido a Rabano Mauro); traducido al inglés por John Cosin (1627), primeras estrofas
+n: Se canta en las ordenaciones y en Pentecostés en las iglesias católica y anglicana.
+x:
+Ven, Espíritu Santo, inspira nuestras almas,
+e ilumínalas con fuego celestial.
+Tú eres el Espíritu que unge,
+que repartes tus siete dones.
+
+Tu bendita unción de lo alto
+es consuelo, vida y fuego de amor.
+Alumbra con luz perpetua
+la torpeza de nuestra vista ciega.
+
+@ bless-us-o-lord 4281fcd0
+t: Bendición antes de comer
+src: Tradicional
+x:
+Bendícenos, Señor, y bendice estos dones
+que vamos a recibir de tu generosidad,
+por Cristo nuestro Señor. Amén.
+
+@ we-give-thee-thanks 1195a865
+t: Acción de gracias después de comer
+src: Tradicional
+x:
+Te damos gracias, Dios todopoderoso, por todos tus beneficios,
+tú que vives y reinas por los siglos de los siglos. Amén.
+
+Que las almas de los fieles difuntos, por la misericordia de Dios, descansen en paz. Amén.
+
+@ eternal-rest 5a4d8887
+t: Dales, Señor, el descanso eterno
+src: De la misa de réquiem, según 2 Esdras 2:34–35
+x:
+Dales, Señor, el descanso eterno,
+y brille para ellos la luz perpetua.
+Descansen en paz. Amén.
+
+Que sus almas y las almas de todos los fieles difuntos,
+por la misericordia de Dios, descansen en paz. Amén.
+
+@ suscipe ddb45fc0
+t: Tomad, Señor, y recibid (Suscipe)
+src: Ignacio de Loyola, Ejercicios espirituales (1548)
+x:
+Tomad, Señor, y recibid toda mi libertad,
+mi memoria, mi entendimiento y toda mi voluntad,
+todo mi haber y mi poseer.
+Vos me lo disteis;
+a vos, Señor, lo torno.
+Todo es vuestro: disponed de ello según toda vuestra voluntad.
+Dadme vuestro amor y gracia,
+que esta me basta.
+
+@ teach-us-good-lord 3c5dc49d
+t: Oración por la generosidad
+src: Atribuida a Ignacio de Loyola (1491–1556)
+x:
+Enséñanos, buen Señor, a servirte como mereces:
+a dar sin contar el costo,
+a luchar sin hacer caso de las heridas,
+a afanarnos sin buscar descanso,
+a trabajar sin pedir otra recompensa
+que saber que hacemos tu voluntad. Amén.
+
+@ st-francis-peace c80e1af6
+t: Hazme un instrumento de tu paz
+src: Anónima; impresa por primera vez en Francia en 1912, atribuida durante mucho tiempo a Francisco de Asís
+x:
+Señor, hazme un instrumento de tu paz:
+donde haya odio, ponga yo amor;
+donde haya ofensa, perdón;
+donde haya duda, fe;
+donde haya desesperación, esperanza;
+donde haya tinieblas, luz;
+donde haya tristeza, alegría.
+
+Oh divino Maestro, concédeme que no busque tanto
+ser consolado como consolar,
+ser comprendido como comprender,
+ser amado como amar.
+Porque dando es como se recibe,
+perdonando es como se es perdonado,
+y muriendo es como se nace a la vida eterna. Amén.
+
+@ aquinas-study 902a88e1
+t: Antes del estudio
+src: Tomás de Aquino (1225–1274), abreviada
+x:
+Creador de todas las cosas, verdadera fuente de luz y de sabiduría, origen excelso de todo ser,
+dígnate infundir un rayo de tu claridad en las tinieblas de mi entendimiento,
+y aparta de mí la doble oscuridad en que he nacido,
+la del pecado y la de la ignorancia.
+Dame agudeza para entender, memoria para retener
+y capacidad para comprender las cosas con exactitud y en su fundamento.
+Señala el comienzo, dirige el progreso y ayuda a la conclusión;
+por Cristo nuestro Señor. Amén.
+
+@ teresa-bookmark 2bcbb182
+t: Nada te turbe
+src: Teresa de Ávila (1515–1582), hallada en su breviario; en inglés en la traducción de Henry Wadsworth Longfellow
+x:
+Nada te turbe,
+nada te espante;
+todo se pasa;
+Dios no se muda;
+la paciencia
+todo lo alcanza;
+quien a Dios tiene
+nada le falta:
+solo Dios basta.
+
+@ newman-lead-kindly-light 75a51182
+t: Guíame, luz bondadosa
+src: John Henry Newman (1833), primera estrofa
+n: Newman la escribió siendo anglicano, con su barco detenido en el mar por la calma; más tarde se hizo católico.
+x:
+Guíame, luz bondadosa, en medio de la oscuridad que me rodea,
+¡guíame tú!
+La noche es oscura y estoy lejos de casa;
+¡guíame tú!
+Guarda mis pasos; no pido ver
+el paisaje lejano: un paso me basta.
+
+@ newman-evening 0809a72c
+t: Hasta que se alarguen las sombras
+src: John Henry Newman, sermón «Sabiduría e inocencia» (1843)
+x:
+Que él nos sostenga todo el día,
+hasta que se alarguen las sombras y llegue la tarde,
+y el mundo atareado se aquiete,
+y pase la fiebre de la vida, y nuestro trabajo esté hecho.
+Entonces, en su misericordia, que nos dé un refugio seguro,
+un santo descanso, y la paz al final. Amén.
+
+@ collect-for-grace a42db93a
+t: Colecta por la gracia (mañana)
+src: Libro de Oración Común (1662), Oración de la mañana
+x:
+Señor, Padre celestial nuestro, Dios todopoderoso y eterno,
+que nos has traído sanos y salvos al comienzo de este día:
+defiéndenos en él con tu poder;
+y concédenos que en este día no caigamos en pecado ni corramos peligro alguno,
+sino que todas nuestras obras sean ordenadas por tu gobierno,
+para hacer siempre lo que es justo a tus ojos;
+por Jesucristo nuestro Señor. Amén.
+
+@ collect-for-peace-morning 9da5c778
+t: Colecta por la paz (mañana)
+src: Libro de Oración Común (1662), Oración de la mañana; del Sacramentario gelasiano
+x:
+Oh Dios, autor de la paz y amante de la concordia,
+en cuyo conocimiento está nuestra vida eterna
+y cuyo servicio es perfecta libertad:
+defiéndenos a nosotros, tus humildes siervos, en todos los asaltos de nuestros enemigos,
+para que, confiando firmemente en tu defensa,
+no temamos el poder de adversario alguno;
+por el poder de Jesucristo nuestro Señor. Amén.
+
+@ collect-for-peace-evening bf733a98
+t: Colecta por la paz (tarde)
+src: Libro de Oración Común (1662), Oración de la tarde; del Sacramentario gelasiano
+x:
+Oh Dios, de quien proceden todos los santos deseos, todos los buenos consejos y todas las obras justas:
+da a tus siervos la paz que el mundo no puede dar,
+para que nuestros corazones se dispongan a obedecer tus mandamientos,
+y para que también, defendidos por ti del temor de nuestros enemigos,
+pasemos nuestro tiempo en descanso y tranquilidad;
+por los méritos de Jesucristo nuestro Salvador. Amén.
+
+@ lighten-our-darkness 519630b2
+t: Ilumina nuestras tinieblas
+src: Libro de Oración Común (1662), Oración de la tarde: la colecta para pedir ayuda contra todos los peligros
+x:
+Ilumina nuestras tinieblas, te suplicamos, Señor;
+y por tu gran misericordia defiéndenos de todos los peligros y riesgos de esta noche;
+por amor de tu único Hijo, nuestro Salvador, Jesucristo. Amén.
+
+@ general-thanksgiving f31b366b
+t: La Acción de gracias general
+src: Edward Reynolds; Libro de Oración Común (1662)
+x:
+Dios todopoderoso, Padre de todas las misericordias,
+nosotros, tus siervos indignos, te damos las más humildes y sinceras gracias
+por toda tu bondad y tu amor para con nosotros y para con todos los hombres.
+Te bendecimos por nuestra creación, nuestra conservación y todas las bendiciones de esta vida;
+pero sobre todo por tu inestimable amor en la redención del mundo por nuestro Señor Jesucristo,
+por los medios de gracia y por la esperanza de la gloria.
+Y te suplicamos que nos des el debido sentido de todas tus misericordias,
+para que nuestros corazones sean sinceramente agradecidos
+y proclamemos tu alabanza, no solo con nuestros labios, sino con nuestra vida,
+entregándonos a tu servicio
+y andando delante de ti en santidad y justicia todos nuestros días;
+por Jesucristo nuestro Señor,
+a quien, contigo y con el Espíritu Santo, sea todo honor y gloria, por los siglos de los siglos. Amén.
+
+@ general-confession df6c568b
+t: La Confesión general
+src: Libro de Oración Común (1662), Oración de la mañana y de la tarde
+x:
+Padre todopoderoso y misericordiosísimo:
+hemos errado y nos hemos extraviado de tus caminos como ovejas perdidas.
+Hemos seguido demasiado los designios y deseos de nuestro propio corazón.
+Hemos ofendido tus santas leyes.
+Hemos dejado de hacer lo que debíamos hacer,
+y hemos hecho lo que no debíamos hacer,
+y no hay salud en nosotros.
+Pero tú, Señor, ten piedad de nosotros, míseros pecadores.
+Perdona, oh Dios, a los que confiesan sus faltas.
+Restaura a los que se arrepienten,
+según tus promesas declaradas al género humano en Cristo Jesús nuestro Señor.
+Y concédenos, oh Padre misericordiosísimo, por amor de él,
+que en adelante vivamos una vida piadosa, justa y sobria,
+para gloria de tu santo Nombre. Amén.
+
+@ collect-for-purity 6f15d118
+t: Colecta por la pureza
+src: Libro de Oración Común (1662), Santa Comunión; del rito de Sarum del siglo XI
+x:
+Dios todopoderoso, para quien todos los corazones están abiertos y todos los deseos son conocidos,
+y para quien no hay secreto alguno escondido:
+purifica los pensamientos de nuestro corazón con la inspiración de tu Espíritu Santo,
+para que te amemos perfectamente y engrandezcamos dignamente tu santo Nombre;
+por Cristo nuestro Señor. Amén.
+
+@ humble-access f1bf2260
+t: La Oración de humilde acceso
+src: Thomas Cranmer; Libro de Oración Común (1662)
+x:
+No presumimos venir a esta tu Mesa, Señor misericordioso,
+confiando en nuestra propia justicia, sino en tus múltiples y grandes misericordias.
+No somos dignos ni siquiera de recoger las migajas debajo de tu Mesa.
+Pero tú eres el mismo Señor, cuya propiedad es tener siempre misericordia:
+concédenos, pues, Señor clemente,
+comer la carne de tu amado Hijo Jesucristo y beber su sangre de tal manera
+que nuestros cuerpos pecadores sean limpiados por su cuerpo,
+y nuestras almas lavadas por su preciosísima sangre,
+y que habitemos siempre en él, y él en nosotros. Amén.
+
+@ chrysostom-prayer 43226f2d
+t: Una oración de san Juan Crisóstomo
+src: Libro de Oración Común (1662); de la liturgia bizantina
+x:
+Dios todopoderoso, que nos has dado la gracia de dirigirte en este momento, de común acuerdo, nuestras súplicas;
+y que prometes que, cuando dos o tres se reúnan en tu Nombre, les concederás lo que pidan:
+cumple ahora, Señor, los deseos y peticiones de tus siervos, según más les convenga,
+dándonos en este mundo el conocimiento de tu verdad,
+y en el mundo venidero la vida eterna. Amén.
+
+@ fountain-of-wisdom 35501746
+t: La fuente de toda sabiduría
+src: Libro de Oración Común (1662), colectas después del ofertorio
+x:
+Dios todopoderoso, fuente de toda sabiduría,
+que conoces nuestras necesidades antes de que pidamos, y nuestra ignorancia al pedir:
+te suplicamos que tengas compasión de nuestras flaquezas;
+y aquello que por nuestra indignidad no nos atrevemos,
+y por nuestra ceguera no sabemos pedir,
+dígnate concedérnoslo por los méritos de tu Hijo Jesucristo nuestro Señor. Amén.
+
+@ hear-petitions d56019e9
+t: Que nuestras oraciones sean escuchadas
+src: Libro de Oración Común (1662), colectas después del ofertorio
+x:
+Dios todopoderoso, que has prometido escuchar las peticiones de los que piden en el Nombre de tu Hijo:
+te suplicamos que inclines misericordiosamente tus oídos a nosotros, que ahora te hemos dirigido nuestras oraciones y súplicas;
+y concede que lo que te hemos pedido con fe, conforme a tu voluntad,
+lo obtengamos de verdad, para remedio de nuestra necesidad
+y para manifestación de tu gloria;
+por Jesucristo nuestro Señor. Amén.
+
+@ prevent-us 0b7a0bc5
+t: Dirígenos, Señor
+src: Libro de Oración Común (1662), colectas después del ofertorio
+n: La forma antigua inglesa comienza «Prevent us, O Lord»: prevent significaba «ir delante».
+x:
+Dirígenos, Señor, en todas nuestras acciones con tu gracioso favor,
+y ayúdanos con tu auxilio continuo,
+para que en todas nuestras obras, comenzadas, continuadas y acabadas en ti,
+glorifiquemos tu santo Nombre
+y por fin, por tu misericordia, alcancemos la vida eterna;
+por Jesucristo nuestro Señor. Amén.
+
+@ blessed-lord-scripture 41d6ff0f
+t: Leer, notar, aprender
+src: Thomas Cranmer; Libro de Oración Común (1549), segundo domingo de Adviento
+x:
+Bendito Señor, que hiciste escribir todas las santas Escrituras para nuestra enseñanza:
+concédenos oírlas, leerlas, notarlas, aprenderlas y digerirlas interiormente de tal manera
+que, por la paciencia y el consuelo de tu santa Palabra,
+abracemos y retengamos siempre la bienaventurada esperanza de la vida eterna,
+que nos has dado en nuestro Salvador Jesucristo. Amén.
+
+@ visitation-sick 114dae8d
+t: Por un enfermo
+src: Libro de Oración Común (1662), la Visita a los enfermos
+x:
+Señor, mira desde el cielo, contempla, visita y alivia a este tu siervo.
+Míralo con los ojos de tu misericordia,
+dale consuelo y una confianza segura en ti,
+defiéndelo del peligro del enemigo
+y guárdalo en paz y seguridad perpetuas;
+por Jesucristo nuestro Señor. Amén.
+
+@ father-of-mercies-sick 0d6c232b
+t: Por los enfermos: Padre de las misericordias
+src: Libro de Oración Común (1928)
+x:
+Padre de las misericordias y Dios de todo consuelo, nuestra única ayuda en el tiempo de necesidad:
+te suplicamos humildemente que mires, visites y alivies a tu siervo enfermo N., por quien se piden nuestras oraciones.
+Míralo con los ojos de tu misericordia;
+consuélalo con el sentimiento de tu bondad;
+presérvalo de las tentaciones del enemigo;
+y dale paciencia en su aflicción.
+Cuando a ti te plazca, devuélvele la salud,
+y concédele vivir el resto de su vida en tu temor y para tu gloria;
+y concede que al fin habite contigo en la vida eterna;
+por Jesucristo nuestro Señor. Amén.
+
+@ sick-child 69f90a64
+t: Por un niño enfermo
+src: Libro de Oración Común (1979, dominio público)
+x:
+Padre celestial, vela con nosotros por tu hijo N.,
+y concede que sea restablecido en aquella salud perfecta
+que solo tú puedes dar;
+por Jesucristo nuestro Señor. Amén.
+
+@ keep-watch b4ce9b11
+t: Vela, Señor
+src: Libro de Oración Común (1979, dominio público), Completas; según Agustín
+x:
+Vela, Señor, con los que trabajan, velan o lloran esta noche,
+y encarga a tus ángeles el cuidado de los que duermen.
+Cuida a los enfermos, Señor Cristo; da descanso a los cansados,
+bendice a los moribundos, alivia a los que sufren, compadécete de los afligidos,
+protege a los alegres; y todo por amor de ti. Amén.
+
+@ be-present c7a68d85
+t: Quédate con nosotros, Dios misericordioso
+src: Libro de Oración Común (1979, dominio público), Completas
+x:
+Quédate con nosotros, Dios misericordioso, y protégenos durante las horas de esta noche,
+para que nosotros, cansados por los cambios y azares de esta vida,
+descansemos en tu eterna inmutabilidad;
+por Jesucristo nuestro Señor. Amén.
+
+@ visit-this-place 9374842a
+t: Visita, Señor, esta casa
+src: Libro de Oración Común (1979, dominio público), Completas
+x:
+Visita, Señor, este lugar y aleja de él todas las asechanzas del enemigo;
+que tus santos ángeles habiten con nosotros y nos guarden en paz;
+y que tu bendición esté siempre sobre nosotros;
+por Jesucristo nuestro Señor. Amén.
+
+@ guide-us-waking 1e8348ef
+t: Guíanos despiertos
+src: Antífona del Cántico de Simeón en Completas
+x:
+Guíanos, Señor, despiertos, y guárdanos dormidos,
+para que despiertos velemos con Cristo
+y dormidos descansemos en paz.
+
+@ noonday d1028c81
+t: A mediodía: Bendito Salvador
+src: Libro de Oración Común (1979, dominio público), Oración del mediodía
+x:
+Bendito Salvador, a esta hora colgabas de la cruz,
+extendiendo tus brazos amorosos:
+concede que todos los pueblos de la tierra te miren y se salven;
+por tu tierna misericordia. Amén.
+
+@ quiet-confidence eeab3a9c
+t: Por una confianza serena
+src: Libro de Oración Común (1928), según Isaías 30:15 y el Salmo 46:10
+x:
+Dios de paz, que nos has enseñado que en la conversión y el reposo seremos salvos,
+y que en la quietud y la confianza estará nuestra fuerza:
+por el poder de tu Espíritu elévanos, te rogamos, a tu presencia,
+donde podamos estar quietos y saber que tú eres Dios;
+por Jesucristo nuestro Señor. Amén.
+
+@ self-dedication 20d194f4
+t: Oración de entrega
+src: Libro de Oración Común (1928)
+x:
+Dios todopoderoso y eterno, atrae de tal modo nuestros corazones hacia ti,
+guía de tal modo nuestras mentes, llena nuestra imaginación y gobierna nuestra voluntad,
+que seamos del todo tuyos, enteramente consagrados a ti;
+y luego sírvete de nosotros, te rogamos, como quieras,
+y siempre para tu gloria y el bien de tu pueblo;
+por nuestro Señor y Salvador Jesucristo. Amén.
+
+@ for-families 1f2dd585
+t: Por las familias
+src: Libro de Oración Común (1928)
+x:
+Dios todopoderoso, Padre celestial nuestro, que das un hogar al solitario:
+encomendamos a tu cuidado continuo los hogares en que habita tu pueblo.
+Aleja de ellos, te suplicamos, toda raíz de amargura,
+el deseo de vanagloria y la soberbia de la vida.
+Llénalos de fe, virtud, conocimiento, templanza, paciencia y piedad.
+Une en constante afecto a quienes, en santo matrimonio, han sido hechos una sola carne.
+Vuelve el corazón de los padres hacia los hijos, y el corazón de los hijos hacia los padres;
+y enciende de tal modo una caridad ferviente entre todos nosotros
+que siempre nos amemos con cariño unos a otros;
+por Jesucristo nuestro Señor. Amén.
+
+@ care-of-children bce09c5d
+t: Por el cuidado de los hijos
+src: Libro de Oración Común (1979, dominio público)
+x:
+Dios todopoderoso, Padre celestial, que nos has bendecido con la alegría y el cuidado de los hijos:
+danos una fuerza serena y una sabiduría paciente al criarlos,
+para que les enseñemos a amar todo lo que es justo, verdadero y bueno,
+siguiendo el ejemplo de nuestro Salvador Jesucristo. Amén.
+
+@ those-we-love 00b67eb6
+t: Por los que amamos
+src: Libro de Oración Común (1928)
+x:
+Dios todopoderoso, confiamos a todos nuestros seres queridos a tu cuidado y a tu amor que nunca fallan,
+en esta vida y en la venidera,
+sabiendo que haces por ellos cosas mejores de las que podemos desear o pedir;
+por Jesucristo nuestro Señor. Amén.
+
+@ travellers b3ff4bb3
+t: Por los viajeros
+src: Libro de Oración Común (1979, dominio público)
+x:
+Oh Dios, Padre celestial nuestro, cuya gloria llena toda la creación
+y cuya presencia encontramos dondequiera que vamos:
+guarda a los que viajan;
+rodéalos de tu cuidado amoroso;
+protégelos de todo peligro
+y llévalos sanos y salvos al final de su viaje;
+por Jesucristo nuestro Señor. Amén.
+
+@ those-who-mourn cd9852e3
+t: Por los que lloran
+src: Libro de Oración Común (1979, dominio público)
+x:
+Dios todopoderoso, Padre de las misericordias y dador de consuelo:
+trata con bondad, te rogamos, a todos los que están de luto,
+para que, descargando en ti todas sus preocupaciones,
+conozcan el consuelo de tu amor;
+por Jesucristo nuestro Señor. Amén.
+
+@ te-deum 4fde667c
+t: A ti, oh Dios, te alabamos (Te Deum)
+src: Himno latino del siglo IV, unido por la tradición a Ambrosio y Agustín; según la traducción inglesa del Libro de Oración Común
+x:
+A ti, oh Dios, te alabamos: a ti, Señor, te reconocemos.
+A ti, eterno Padre: te venera toda la tierra.
+A ti todos los ángeles te aclaman: los cielos y todas las potestades.
+A ti los querubines y serafines: te cantan sin cesar:
+Santo, Santo, Santo: Señor Dios de los ejércitos;
+llenos están el cielo y la tierra: de la majestad de tu gloria.
+A ti te ensalza: el glorioso coro de los apóstoles.
+A ti te alaba: la multitud admirable de los profetas.
+A ti te alaba: el blanco ejército de los mártires.
+A ti la Iglesia santa, extendida por toda la tierra: te proclama:
+Padre: de inmensa majestad;
+Hijo único y verdadero: digno de adoración;
+Espíritu Santo: Defensor.
+Tú eres el Rey de la gloria: Cristo.
+Tú eres el Hijo eterno: del Padre.
+Tú, para liberar al hombre: no rehusaste el seno de la Virgen.
+Tú, rotas las cadenas de la muerte: abriste a los creyentes el reino de los cielos.
+Tú te sientas a la derecha de Dios: en la gloria del Padre.
+Creemos que un día has de venir: como juez.
+Te rogamos, pues, que vengas en ayuda de tus siervos: a quienes redimiste con tu preciosa sangre.
+Haz que en la gloria eterna: nos asociemos a tus santos.
+Salva a tu pueblo, Señor: y bendice tu heredad.
+Sé su pastor: y ensálzalo eternamente.
+Día tras día: te bendecimos;
+y alabamos tu Nombre: para siempre, por los siglos de los siglos.
+Dígnate, Señor, en este día: guardarnos del pecado.
+Ten piedad de nosotros, Señor: ten piedad de nosotros.
+Que tu misericordia, Señor, venga sobre nosotros: como lo esperamos de ti.
+En ti, Señor, confié: no me veré defraudado para siempre.
+
+@ gloria c2009837
+t: Gloria a Dios en el cielo (Gloria in excelsis)
+src: Himno griego del siglo IV, a partir de Lucas 2:14; según la traducción inglesa del Libro de Oración Común (1662)
+x:
+Gloria a Dios en el cielo, y en la tierra paz, buena voluntad para con los hombres.
+Te alabamos, te bendecimos, te adoramos, te glorificamos,
+te damos gracias por tu inmensa gloria,
+Señor Dios, Rey celestial, Dios Padre todopoderoso.
+
+Señor, Hijo único, Jesucristo;
+Señor Dios, Cordero de Dios, Hijo del Padre,
+tú que quitas el pecado del mundo, ten piedad de nosotros.
+Tú que quitas el pecado del mundo, ten piedad de nosotros.
+Tú que quitas el pecado del mundo, atiende nuestra súplica.
+Tú que estás sentado a la derecha de Dios Padre, ten piedad de nosotros.
+
+Porque solo tú eres santo, solo tú Señor,
+solo tú, oh Cristo, con el Espíritu Santo,
+eres altísimo en la gloria de Dios Padre. Amén.
+
+@ the-grace 98806755
+t: La gracia
+src: 2 Corintios 13:14, como se dice al final de la Oración de la mañana y de la tarde
+x:
+La gracia de nuestro Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo sean con todos nosotros para siempre. Amén.
+
+@ doxology-ken be5c02a5
+t: Alabad a Dios, de quien fluye toda bendición
+src: Thomas Ken (1674), la última estrofa de sus himnos de la mañana y de la tarde
+x:
+Alabad a Dios, de quien fluye toda bendición;
+alabadle, criaturas todas aquí abajo;
+alabadle en lo alto, huestes celestiales;
+alabad al Padre, al Hijo y al Espíritu Santo. Amén.
+
+@ richard-chichester f174b6c4
+t: Día tras día
+src: Ricardo de Chichester (1197–1253), dicha en su lecho de muerte
+x:
+Gracias te sean dadas, mi Señor Jesucristo,
+por todos los beneficios que me has concedido,
+por todos los dolores e insultos que has sufrido por mí.
+Oh Redentor misericordiosísimo, Amigo y Hermano,
+que te conozca con más claridad,
+te ame con más ternura
+y te siga más de cerca,
+día tras día. Amén.
+
+@ luther-morning fae3b0df
+t: La oración de la mañana de Lutero
+src: Martín Lutero, Catecismo Menor (1529)
+n: Lutero añade: «Y luego ve con alegría a tu trabajo, cantando un himno».
+x:
+Te doy gracias, Padre celestial, por Jesucristo, tu amado Hijo,
+porque me has guardado esta noche de todo daño y peligro;
+y te ruego que me guardes también este día del pecado y de todo mal,
+para que te agraden todas mis obras y mi vida.
+Pues en tus manos me encomiendo yo, mi cuerpo y mi alma, y todas las cosas.
+Que tu santo ángel esté conmigo, para que el maligno enemigo no tenga poder sobre mí. Amén.
+
+@ luther-evening 5aa15303
+t: La oración de la noche de Lutero
+src: Martín Lutero, Catecismo Menor (1529)
+n: Lutero añade: «Y luego duérmete en seguida y con buen ánimo».
+x:
+Te doy gracias, Padre celestial, por Jesucristo, tu amado Hijo,
+porque me has guardado con tu gracia este día;
+y te ruego que me perdones todos mis pecados, en lo que he obrado mal,
+y que me guardes con tu gracia esta noche.
+Pues en tus manos me encomiendo yo, mi cuerpo y mi alma, y todas las cosas.
+Que tu santo ángel esté conmigo, para que el maligno enemigo no tenga poder sobre mí. Amén.
+
+@ luther-table 8a6cca11
+t: La oración de mesa de Lutero
+src: Martín Lutero, Catecismo Menor (1529), con el Salmo 145:15–16
+x:
+Los ojos de todos esperan en ti, Señor,
+y tú les das su comida a su tiempo.
+Abres tu mano y colmas el deseo de todo ser viviente.
+
+Señor Dios, Padre celestial, bendícenos a nosotros y estos dones tuyos,
+que recibimos de tu generosa bondad,
+por Jesucristo nuestro Señor. Amén.
+
+@ come-lord-jesus f1465a33
+t: Ven, Señor Jesús, sé nuestro huésped
+src: Bendición de la mesa protestante alemana, muy usada por luteranos y moravos
+x:
+Ven, Señor Jesús, sé nuestro huésped,
+y bendice estos dones que nos das. Amén.
+
+@ god-is-great 99825800
+t: Dios es grande, Dios es bueno
+src: Bendición tradicional de los niños, Estados Unidos
+x:
+Dios es grande, Dios es bueno,
+y le damos gracias por nuestro alimento.
+Por sus manos todos somos alimentados;
+danos, Señor, nuestro pan de cada día. Amén.
+
+@ now-i-lay-me 84c8c7a0
+t: Ahora me acuesto a dormir
+src: The New England Primer (siglo XVIII)
+x:
+Ahora me acuesto a dormir,
+y pido al Señor que guarde mi alma;
+si muriera antes de despertar,
+pido al Señor que se lleve mi alma. Amén.
+
+@ calvin-scripture eb6d7389
+t: Antes de leer la Escritura: ilumina nuestras mentes
+src: Según la oración de iluminación de Juan Calvino en la liturgia de Ginebra
+x:
+Señor, Padre celestial, en quien está la plenitud de la luz y de la sabiduría:
+ilumina nuestras mentes con tu Espíritu Santo,
+y danos la gracia de recibir tu Palabra con reverencia y humildad,
+sin las cuales nadie puede comprender tu verdad;
+por amor de Cristo. Amén.
+
+@ wesley-covenant 91b6724b
+t: La oración del pacto
+src: El Culto del Pacto metodista, forma tradicional; a partir de palabras de Richard Alleine que John Wesley usó en 1755
+x:
+Ya no soy mío, sino tuyo.
+Ponme en lo que quieras, ponme junto a quien quieras.
+Ponme a obrar, ponme a sufrir.
+Que sea empleado para ti o apartado por ti,
+enaltecido por ti o humillado por ti.
+Que esté lleno, que esté vacío.
+Que lo tenga todo, que no tenga nada.
+Entrego libremente y de corazón todas las cosas a tu voluntad y disposición.
+Y ahora, Dios glorioso y bendito, Padre, Hijo y Espíritu Santo,
+tú eres mío, y yo soy tuyo. Así sea.
+Y el pacto que he hecho en la tierra,
+sea ratificado en el cielo. Amén.
+
+@ didache 39fe0473
+t: Como este pan estaba disperso
+src: La Didajé 9 (finales del siglo I); según la traducción inglesa de J. B. Lightfoot
+x:
+Te damos gracias, Padre nuestro, por la vida y el conocimiento que nos diste a conocer por medio de Jesús, tu Hijo;
+a ti la gloria por los siglos de los siglos.
+
+Como este pan partido estaba disperso sobre los montes y, reunido, se hizo uno,
+así sea reunida tu Iglesia desde los confines de la tierra en tu reino;
+porque tuya es la gloria y el poder por Jesucristo por los siglos de los siglos.
+
+@ clement-rome 325a9b70
+t: Sé nuestra ayuda y nuestro socorro
+src: Clemente de Roma, Primera carta a los Corintios 59 (c. 96); según la traducción inglesa de J. B. Lightfoot
+x:
+Te suplicamos, Señor y Soberano, que seas nuestra ayuda y nuestro socorro.
+Salva a los que entre nosotros están en tribulación;
+ten piedad de los humildes; levanta a los caídos;
+muéstrate a los necesitados; sana a los impíos;
+convierte a los extraviados de tu pueblo;
+alimenta a los hambrientos; libera a nuestros prisioneros;
+levanta a los débiles; consuela a los pusilánimes.
+Que todos los pueblos sepan que tú eres el único Dios,
+y que Jesucristo es tu Hijo,
+y que nosotros somos tu pueblo y ovejas de tu rebaño.
+
+@ phos-hilaron 32f9979d
+t: Luz gozosa (Phos hilaron)
+src: Himno griego del encendido de las lámparas, del siglo III o anterior; en inglés en la traducción de John Keble (1834)
+x:
+Luz gozosa de la santa gloria
+del Padre inmortal, celestial, bienaventurado,
+Santo de los santos, Jesucristo nuestro Señor:
+
+llegados a la hora en que el sol descansa,
+y brillando a nuestro alrededor las luces de la tarde,
+cantamos al Padre, al Hijo y al divino Espíritu Santo.
+
+Digno eres en todo tiempo de ser cantado
+con lengua sin mancha,
+Hijo de nuestro Dios, el único que da la vida;
+por eso el mundo entero, Señor, proclama tu gloria.
+
+@ sub-tuum 8e2a396c
+t: Bajo tu amparo (Sub tuum praesidium)
+src: La oración a María más antigua que se conoce, en un papiro egipcio del siglo III o IV
+x:
+Bajo tu amparo nos acogemos, santa Madre de Dios;
+no desprecies las súplicas que te dirigimos en nuestras necesidades,
+antes bien, líbranos siempre de todos los peligros,
+oh Virgen gloriosa y bendita. Amén.
+
+@ augustine-restless dc7b9394
+t: Nuestro corazón está inquieto
+src: Agustín de Hipona, Confesiones 1.1 (c. 397); en inglés en la traducción de E. B. Pusey
+x:
+Grande eres, Señor, y muy digno de alabanza;
+grande es tu poder, y tu sabiduría no tiene medida.
+Y quiere alabarte el hombre, pequeña parte de tu creación. …
+Tú nos mueves a deleitarnos en alabarte,
+porque nos hiciste para ti,
+y nuestro corazón está inquieto hasta que descanse en ti.
+
+@ augustine-breathe bdddd2bf
+t: Respira en mí, Espíritu Santo
+src: Atribuida a Agustín de Hipona (354–430)
+x:
+Respira en mí, Espíritu Santo, para que todos mis pensamientos sean santos.
+Obra en mí, Espíritu Santo, para que también mi trabajo sea santo.
+Atrae mi corazón, Espíritu Santo, para que solo ame lo que es santo.
+Fortaléceme, Espíritu Santo, para que defienda todo lo que es santo.
+Guárdame, pues, Espíritu Santo, para que yo sea siempre santo. Amén.
+
+@ breastplate 9f81390c
+t: Cristo conmigo (la Coraza de san Patricio)
+src: La Lorica de san Patricio (irlandés antiguo, siglo VIII o anterior); versión en verso inglés de Cecil Frances Alexander (1889)
+x:
+Cristo conmigo, Cristo dentro de mí,
+Cristo detrás de mí, Cristo delante de mí,
+Cristo a mi lado, Cristo para ganarme,
+Cristo para consolarme y restaurarme.
+Cristo debajo de mí, Cristo encima de mí,
+Cristo en la calma, Cristo en el peligro,
+Cristo en el corazón de todos los que me aman,
+Cristo en la boca del amigo y del extraño.
+
+@ lie-down-with-god a555508b
+t: Me acuesto esta noche con Dios
+src: Carmina Gadelica, recogida en las Tierras Altas de Escocia por Alexander Carmichael (1900)
+x:
+Me acuesto esta noche con Dios,
+y Dios se acostará conmigo;
+me acuesto esta noche con Cristo,
+y Cristo se acostará conmigo;
+me acuesto esta noche con el Espíritu,
+y el Espíritu se acostará conmigo;
+Dios y Cristo y el Espíritu
+estén acostados conmigo.
+
+@ deep-peace af78b846
+t: Paz profunda
+src: William Sharp («Fiona Macleod», m. 1905), según una runa gaélica
+x:
+Paz profunda de la ola que corre para ti.
+Paz profunda del aire que fluye para ti.
+Paz profunda de la tierra callada para ti.
+Paz profunda de las estrellas que brillan para ti.
+Paz profunda del Hijo de la Paz para ti.
+
+@ nerses 314216e9
+t: Confieso con fe
+src: Nersés el Agraciado (Nerses Shnorhali, 1102–1173), Iglesia armenia; la primera de sus 24 oraciones
+x:
+Confieso con fe y te adoro, oh Padre, Hijo y Espíritu Santo,
+naturaleza increada e inmortal,
+creador de los ángeles, de los hombres y de todo lo que existe.
+Ten piedad de tus criaturas, y de mí, gran pecador.
+
+@ coptic-thanksgiving 0827773a
+t: La oración de acción de gracias
+src: Iglesia ortodoxa copta, el comienzo de cada hora de la Agpeya
+x:
+Demos gracias al Dios bienhechor y misericordioso,
+Padre de nuestro Señor, Dios y Salvador Jesucristo,
+porque nos ha cubierto, nos ha ayudado, nos ha guardado,
+nos ha acogido junto a sí, nos ha perdonado, nos ha sostenido
+y nos ha traído hasta esta hora.
+

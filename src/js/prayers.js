@@ -25,6 +25,23 @@ P.list.forEach(function(p){ BY[p.id] = p; });
 var OWN = (get("hcc.prayers.own", []) || []).filter(function(p){ return p && p.id && p.t && p.x; }).map(function(p){
   p.tr = "own"; p.src = p.src || ""; p.th = (p.th || []).filter(function(t){ return TH[t]; }); BY[p.id] = p; return p; });
 function saveOwn(){ put("hcc.prayers.own", OWN.map(function(p){ return {id: p.id, t: p.t, x: p.x, src: p.src, th: p.th, c: p.c, u: p.u}; })); }
+/* in another language: our translation of each prayer (content/l10n/prayers, made with AI help, built by tools/l10n.py).
+   The English is kept in p._en; "EN" on a prayer shows it again. */
+var ENON = {};
+function relang(){
+  var X = window.HCCL10N && HCCL10N.prayers ? HCCL10N.prayers() : {}, lg = window.HCCL10N ? HCCL10N.lang() : "en";
+  P.list.forEach(function(p){
+    if(!p._en) p._en = {t: p.t, src: p.src, n: p.n, x: p.x};
+    var y = X[p.id], tr = !!(y && !ENON[p.id]), v = tr ? {t: y[0], src: y[1], n: y[2], x: y[3]} : p._en;
+    p.t = v.t; p.src = v.src; p.n = v.n; p.x = v.x; p._tr = !!y; p._l = tr ? lg : "en";
+  });
+}
+relang();
+function langAt(p){ var l = p._l || "en"; return ' lang="'+l+'"'+(l === "ar" ? ' dir="rtl"' : ""); }
+function enBtn(p){
+  var w = p._tr && window.HCCL10N && HCCL10N.words && HCCL10N.words(); if(!w) return "";
+  var on = !!ENON[p.id]; return '<button type="button" class="btn-sm" data-pra="en" aria-pressed="'+on+'" lang="'+(on ? HCCL10N.lang() : "en")+'">'+esc(on ? w[2] : w[1])+'</button>';
+}
 function ALL(){ return OWN.length ? OWN.concat(P.list) : P.list; }
 function srcOf(p){ return p.src || (p.tr === "own" ? "My prayer" : ""); }
 var S = get("hcc.prayers", {}) || {};          /* filters: th, tr, q, tab */
@@ -81,10 +98,10 @@ function filtered(){
 function card(p, open){
   var fav = FAV.indexOf(p.id) >= 0;
   return '<details class="pr-card" data-pid="'+p.id+'"'+(open ? " open" : "")+'><summary><span class="pr-tr">'+esc(TR[p.tr][1])+'</span><b class="pr-t">'+esc(p.t)+'</b>'+(fav ? '<span class="pr-star" aria-label="Saved">★</span>' : "")+'<span class="pr-first">'+esc(firstLines(p))+'</span></summary>'+
-    '<div class="pr-body"><div class="pr-text" lang="en">'+(p.x ? (body(p.x)) : '<div class="bib-load"><span></span><span></span><span></span></div>')+'</div>'+
+    '<div class="pr-body"><div class="pr-text"'+langAt(p)+'>'+(p.x ? (body(p.x)) : '<div class="bib-load"><span></span><span></span><span></span></div>')+'</div>'+
     '<p class="pr-src">'+esc(srcOf(p))+'</p>'+(p.n ? '<p class="pr-note">'+esc(p.n)+'</p>' : "")+
     '<p class="pr-themes">'+p.th.map(function(t){ return '<button type="button" class="lc-ref" data-prth="'+t+'">'+esc(TH[t][1])+'</button>'; }).join("")+'</p>'+
-    '<div class="pr-acts"><button type="button" class="btn-sm" data-pra="fav" aria-pressed="'+fav+'">'+(fav ? "★ Saved" : "☆ Save")+'</button><button type="button" class="btn-sm" data-pra="slow">Pray slowly</button><button type="button" class="btn-sm" data-pra="copy">Copy</button>'+(window.HCCRule ? '<button type="button" class="btn-sm" data-pra="rule">Add to my rule</button>' : "")+(window.HCCShareCard ? '<button type="button" class="btn-sm" data-pra="card">Share card</button>' : "")+(p.r ? '<button type="button" class="btn-sm" data-pra="ctx">Read in context</button>' : "")+(p.tr === "own" ? '<button type="button" class="btn-sm" data-pra="edit">Edit</button><button type="button" class="btn-sm" data-pra="del">Delete</button>' : "")+'</div></div></details>';
+    '<div class="pr-acts">'+enBtn(p)+'<button type="button" class="btn-sm" data-pra="fav" aria-pressed="'+fav+'">'+(fav ? "★ Saved" : "☆ Save")+'</button><button type="button" class="btn-sm" data-pra="slow">Pray slowly</button><button type="button" class="btn-sm" data-pra="copy">Copy</button>'+(window.HCCRule ? '<button type="button" class="btn-sm" data-pra="rule">Add to my rule</button>' : "")+(window.HCCShareCard ? '<button type="button" class="btn-sm" data-pra="card">Share card</button>' : "")+(p.r ? '<button type="button" class="btn-sm" data-pra="ctx">Read in context</button>' : "")+(p.tr === "own" ? '<button type="button" class="btn-sm" data-pra="edit">Edit</button><button type="button" class="btn-sm" data-pra="del">Delete</button>' : "")+'</div></div></details>';
 }
 function fillBible(scope){
   $$("details.pr-card[open]", scope || art).forEach(function(d){
@@ -205,7 +222,7 @@ function openSlow(p){
 }
 function drawSlow(){
   var p = slowList[slowI], many = slowList.length > 1;
-  slow.innerHTML = '<div class="pr-sin"><p class="eyebrow">'+esc(TR[p.tr][1])+'</p><h2 id="prSlowH">'+esc(p.t)+'</h2><div class="pr-stext">'+(p.x ? (body(p.x)) : '<div class="bib-load"><span></span><span></span><span></span></div>')+'</div><p class="pr-src">'+esc(srcOf(p))+'</p></div>'+
+  slow.innerHTML = '<div class="pr-sin"><p class="eyebrow">'+esc(TR[p.tr][1])+'</p><h2 id="prSlowH">'+esc(p.t)+'</h2><div class="pr-stext"'+langAt(p)+'>'+(p.x ? (body(p.x)) : '<div class="bib-load"><span></span><span></span><span></span></div>')+'</div><p class="pr-src">'+esc(srcOf(p))+'</p></div>'+
     '<div class="pr-snav">'+(many ? '<button type="button" class="btn-sm" data-ps="-1" aria-label="Previous prayer">←</button>' : "")+'<button type="button" class="btn-sm" data-ps="x">Close</button>'+(many ? '<button type="button" class="btn-sm" data-ps="1" aria-label="Next prayer">→</button>' : "")+'</div>';
   if(p.r) bibleText(p, function(t){ var b = $(".pr-stext", slow); if(b && slowList[slowI] === p) b.innerHTML = t ? '<p>'+esc(t.text.replace(/\[([^\]]{1,80})\]/g, "$1"))+'</p><p class="pr-ed">'+esc(t.label)+' · '+esc(t.ed)+'</p>' : ""; });
   var c = $('[data-ps="x"]', slow); if(c) c.focus();
@@ -227,6 +244,9 @@ mount.addEventListener("click", function(e){
       var on = FAV.indexOf(p.id) >= 0; $$('[data-pid="'+p.id+'"] [data-pra="fav"]', mount).forEach(function(b){ b.setAttribute("aria-pressed", String(on)); b.textContent = on ? "★ Saved" : "☆ Save"; });
       $$('[data-prtab="saved"]', mount).forEach(function(b){ b.textContent = "Saved · " + FAV.length; });
       toast(on ? "Prayer saved" : "Removed from saved", on ? {action: "View", run: function(){ S.tab = "saved"; S.th = ""; S.tr = ""; S.q = ""; saveS(); refresh(); toResults(); }} : null); return; }
+    if(a === "en"){ ENON[p.id] = !ENON[p.id]; relang(); var f = null;
+      $$('details.pr-card[data-pid="'+p.id+'"]', mount).forEach(function(o){ var w = document.createElement("div"); w.innerHTML = card(p, o.open); var n = w.firstChild; if(o.classList.contains("pr-feat")) n.classList.add("pr-feat"); o.parentNode.replaceChild(n, o); if(o === d) f = n; });
+      var fb = f && $('[data-pra="en"]', f); if(fb) fb.focus(); return; }
     if(a === "slow"){ openSlow(p); return; }
     if(a === "rule" && window.HCCRule){ HCCRule.add({k: "p", id: p.id}); return; }
     if(a === "edit" && p.tr === "own"){ openWrite(p); return; }
@@ -277,12 +297,13 @@ setInterval(function(){ if(location.hash === "#prayers" && drawn){ var f = $(".p
 function mountHome(){
   var sh = $(".shelves"); if(!sh || $(".pr-home", sh)) return;
   var p = forHour(), ht = hourTheme(), box = document.createElement("section"); box.className = "pr-home"; box.setAttribute("aria-label", "A prayer for this hour");
-  var T = function(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; };   /* the labels follow the language; the prayer stays as its source gives it */
-  box.innerHTML = '<p class="shelf-h">'+esc(T("A prayer for "+HOURNAME[ht]))+'</p><h3>'+esc(p.t)+'</h3><div class="pr-text">'+(body(p.x))+'</div><p class="pr-src">'+esc(p.src)+'</p><div class="qbtns"><a class="btn-sm" href="#prayers">'+esc(T("All prayers"))+'</a><button type="button" class="btn-sm" data-phm="'+ht+'">'+esc(T("More for "+TH[ht][1].toLowerCase()))+'</button></div>';
+  var T = function(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; };   /* the labels follow the language, and so does the prayer where we have translated it */
+  box.innerHTML = '<p class="shelf-h">'+esc(T("A prayer for "+HOURNAME[ht]))+'</p><h3>'+esc(p.t)+'</h3><div class="pr-text"'+langAt(p)+'>'+(body(p.x))+'</div><p class="pr-src">'+esc(p.src)+'</p><div class="qbtns"><a class="btn-sm" href="#prayers">'+esc(T("All prayers"))+'</a><button type="button" class="btn-sm" data-phm="'+ht+'">'+esc(T("More for "+TH[ht][1].toLowerCase()))+'</button></div>';
   var v = $(".votd", sh); sh.insertBefore(box, v ? v.nextSibling : sh.firstChild);
   box.addEventListener("click", function(e){ var b = e.target.closest("[data-phm]"); if(b) HCCPrayers.theme(b.dataset.phm); });
 }
 mountHome(); setTimeout(mountHome, 600);
 addEventListener("hashchange", function(){ setTimeout(mountHome, 80); });
-addEventListener("hcc:lang", function(){ var o = $(".shelves .pr-home"); if(o){ o.remove(); mountHome(); } });   /* its labels follow the language */
+function relangAll(){ relang(); var o = $(".shelves .pr-home"); if(o){ o.remove(); mountHome(); } if(drawn) render(); }
+addEventListener("hcc:lang", relangAll); addEventListener("hcc:l10n", relangAll);   /* the labels, and the prayers, follow the language */
 })();
