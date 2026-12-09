@@ -1,0 +1,529 @@
+# ref-people · português · traduzido do inglês com ajuda de IA
+@ db1c7845
+Referência
+@ 30f61d79
+262 figuras das quinze temporadas, com datas, quem ensinou, sucedeu e se opôs a quem, e uma ligação ao capítulo em que mais importam. As datas de nascimento são muitas vezes aproximadas.
+@ 8a9d0077
+Abgar V de Edessa
+@ f55a27b1
+Agatão
+@ 00dde067
+Alexandre de Alexandria
+@ 0dedad8c
+Alexandre, o Grande
+@ 96e27f91
+Aleixo I Comneno
+@ 0248f5c6
+Alopen (Aluoben)
+@ ab6f616e
+Ambrósio de Milão
+@ 80865116
+Anselmo de Cantuária
+@ 934a1d64
+Antíoco IV Epifânio
+@ b52cda58
+Antão do Egito
+@ a2dcb6a9
+Afraates
+@ 7be249ee
+Apolinário de Laodiceia
+@ 7ac08076
+Ário
+@ 0f220d50
+Atanásio
+@ e44eac0a
+Atenágoras I
+@ 26bcc6f5
+August Hermann Francke
+@ 584bb769
+Agostinho de Hipona
+@ 7c5ac2d9
+Augusto
+@ bd29cb02
+Babai, o Grande
+@ 76afa127
+Bardesanes
+@ 3daa1296
+Barnabé
+@ 6d75531d
+Bartolomeu I
+@ 1957413f
+Bartolomé de las Casas
+@ f09371f5
+Baruch Espinosa
+@ 346b4967
+Basílio de Cesareia
+@ 40065f9c
+Bento de Núrsia
+@ c07ed648
+Bento XV
+@ 3fbcce5f
+Bento XVI
+@ 481d6dc5
+Bernardo de Claraval
+@ fd36be5d
+Bessarião
+@ f43b30e5
+Billy Graham
+@ c24a2683
+Boaventura
+@ 083d895f
+Bonifácio VIII
+@ 5959fc59
+Bóris I da Bulgária
+@ 5ba5bdf1
+Caifás
+@ 60dff6c3
+Calisto I
+@ da3ccd79
+Catarina de Sena
+@ 86a6583a
+Celestino I
+@ 17b4d14a
+Celso
+@ 0f0736bc
+Carlos Magno
+@ 15116c40
+Carlos Borromeu
+@ 9bf9fd98
+Charles Parham
+@ e298a5d9
+Carlos V
+@ d2ea0377
+Charles Wesley
+@ 78bfe177
+Clara de Assis
+@ 4f7f2cbd
+Clemente de Alexandria
+@ 9a580dce
+Clemente de Roma
+@ 0bbef6b1
+Conrad Grebel
+@ 0994676e
+Constantino I
+@ d0705447
+Constantino V
+@ d89ed632
+Constâncio II
+@ 1c13310f
+Cipriano de Cartago
+@ 90ba9a5e
+Cirilo (Constantino) e Metódio
+@ ecf2ae42
+Cirilo Lucaris
+@ eba47303
+Cirilo de Alexandria
+@ 107bf686
+Ciro, o Grande
+@ daadb12c
+Dâmaso I
+@ d27937f9
+David
+@ e3a177a0
+David Livingstone
+@ 6d4cf90e
+Décio
+@ 29325d7f
+Dietrich Bonhoeffer
+@ cb1dfe10
+Diocleciano
+@ 597dc0a2
+Dióscoro
+@ f9c6f90a
+Domingos
+@ a47401c3
+Donato
+@ e6553995
+Isabel I
+@ 8223e6db
+Ellen G. White
+@ 49534527
+Efrém, o Sírio
+@ 051d30a3
+Erasmo de Roterdão
+@ c2574eed
+Eusébio de Cesareia
+@ 263aded2
+Eusébio de Nicomédia
+@ 5c30911e
+Êutiques
+@ 348cba4b
+Evágrio Pôntico
+@ f3515a7f
+Ezana
+@ 6af422b2
+Esdras
+@ d878f554
+Flaviano
+@ d8ded753
+Francisco
+@ 482880ff
+Francisco de Sales
+@ e703c4d9
+Francisco de Assis
+@ c6d1922e
+Francisco Xavier
+@ 7adb03d9
+Friedrich Schleiermacher
+@ 8a9ec116
+Frumêncio
+@ 279da277
+Galério
+@ 3d71c43c
+Galileu Galilei
+@ e4d8ace5
+Gelásio I
+@ ce08ce15
+Genádio Escolário
+@ d4f3e366
+George Whitefield
+@ 52d7ee3c
+Graciano
+@ 52d7ee3c
+Graciano
+@ 9ffad01b
+Gregório I, «o Grande»
+@ a1eceead
+Gregório de Nazianzo
+@ 67d3f7a3
+Gregório de Nissa
+@ 172ec843
+Gregório Palamas
+@ fe6015c5
+Gregório, o Iluminador
+@ 089e7c08
+Gregório VII
+@ e0001218
+Gustavo Gutiérrez
+@ 8eed60a9
+Heinrich Bullinger
+@ 743f32f1
+Henrique IV
+@ 051cc2c0
+Henrique VIII
+@ 8b888f3d
+Herodes Agripa I
+@ 3e762fae
+Herodes Antipas
+@ 694b22b3
+Herodes, o Grande
+@ 81687049
+Hilário de Poitiers
+@ 5f3dde45
+Hildegarda de Bingen
+@ 13414590
+Hipólito
+@ dc6030c6
+Honório I
+@ c4860538
+Hormisdas
+@ ad3f4a5b
+Ulrico Zuínglio
+@ dde67b1a
+Humberto de Silva Candida
+@ df384d16
+Inácio de Antioquia
+@ 1516888a
+Inácio de Loyola
+@ 12fab0c0
+Immanuel Kant
+@ 95ac8319
+Inocêncio III
+@ d3d44d42
+Ireneu de Lião
+@ 0925a173
+Irene
+@ 4ec4889a
+Jacó Baradeu
+@ 384c642c
+Jacó Armínio
+@ acdc07e9
+Tiago, irmão de Jesus
+@ 6f1278b9
+Jan Hus
+@ 72bd29b0
+Jerónimo
+@ de04d07f
+Jesus de Nazaré
+@ c6970f84
+Johann Tetzel
+@ dadd4193
+João Calvino
+@ 208e48fd
+João Cassiano
+@ 517307e3
+João Crisóstomo
+@ a0522795
+John Henry Newman
+@ 520f365a
+John Knox
+@ 5f4c07ad
+João Maron
+@ a0c072a9
+João de Antioquia
+@ 4d224214
+João Damasceno
+@ 32026d47
+João da Cruz
+@ 0168720d
+João Paulo II
+@ d0e2a79d
+João Batista
+@ 99347f91
+John Wesley
+@ 5c087f5a
+John Wycliffe
+@ 3ada1db3
+João XXIII
+@ 4227c797
+Jonathan Edwards
+@ a12218d0
+Flávio Josefo
+@ 3f9d13fd
+Judas Macabeu
+@ f3c06b77
+Juliana de Norwich
+@ b18c3b12
+Juliano, «o Apóstata»
+@ 1da34c3b
+Justino Mártir
+@ 9f4f638e
+Justiniano I
+@ 74ea0cda
+Karl Barth
+@ 02bb8138
+Cirilo de Moscovo
+@ 39d26880
+Lactâncio
+@ 1ef6eb88
+Leão I, «o Grande»
+@ f47a41a9
+Leão III
+@ b199ff0d
+Leão IX
+@ de76e5c8
+Leão X
+@ 01351312
+Leão XIII
+@ 6432f387
+Leão XIV
+@ 17c14cbe
+Licínio
+@ a988365f
+Lucas, o Evangelista
+@ 4147b489
+Macrina, a Jovem
+@ 26ecf2c6
+Mani
+@ ce9cc1fc
+Mar Dinkha IV
+@ c8f8a0ab
+Marcelo de Ancira
+@ b5bebc2f
+Marciano
+@ c1448c98
+Marcião
+@ 23a3a92f
+Marcos de Éfeso
+@ 8c247785
+Marcos, o Evangelista
+@ ed18975b
+Marão
+@ a1b497d6
+Martinho I
+@ 7ff73799
+Martinho Lutero
+@ 24e43af1
+Martinho de Tours
+@ b5e4027f
+Maria, mãe de Jesus
+@ af88192a
+Matatias
+@ 288fb833
+Matteo Ricci
+@ 0e50c63b
+Máximo, o Confessor
+@ d04f5d25
+Melitão de Sardes
+@ b7df85b4
+Menno Simons
+@ 6d83dc64
+Mesrop Mashtots
+@ 3275e392
+Miguel Cerulário
+@ cc059a70
+Miguel VIII Paleólogo
+@ cc5543fa
+Montano
+@ 0352447e
+Nero
+@ d048c1ba
+Nestório
+@ 40c44047
+Nicolau I
+@ 703a9844
+Nikolaus von Zinzendorf
+@ 7a43bf56
+Nikon
+@ ee6c16d4
+Nino da Geórgia
+@ 4499f4a7
+Novaciano
+@ 5fe49183
+Olga de Kiev
+@ 0285f6d3
+Orígenes
+@ fc94995c
+Óscar Romero
+@ 40e59d4d
+Ósio de Córdova
+@ 59387b79
+Pacómio
+@ 20ea81b5
+Pápias de Hierápolis
+@ 0057c32c
+Paulo III
+@ 5fb13d48
+Paulo de Samósata
+@ ad235032
+Paulo de Tarso
+@ 6bfa05ac
+Paulo VI
+@ 14bbf27e
+Pepino, o Breve
+@ 4350c63d
+Perpétua
+@ 54a09f63
+Pedro (Simão Cefas)
+@ 1d4402f6
+Pedro Abelardo
+@ a0914ae8
+Pedro III de Antioquia
+@ e456c167
+Pedro Lombardo
+@ b6aa6c0b
+Filipe Melanchthon
+@ 94146706
+Filipe Néri
+@ e5d5d39a
+Philipp Jakob Spener
+@ 9afd7e7f
+Fílon de Alexandria
+@ c7461ee8
+Fócio
+@ b2f32716
+Pio IX
+@ a7ca4840
+Pio V
+@ 68f42b05
+Pio X
+@ 6e6374e1
+Pio XII
+@ b460ffab
+Plínio, o Jovem
+@ ceaf8e01
+Policarpo de Esmirna
+@ 595b7f2d
+Pompeu
+@ 27c03aad
+Pôncio Pilatos
+@ 13f5e1cb
+Práxeas
+@ 439a097d
+Pulquéria
+@ aa6fc003
+Quirino
+@ bce33b80
+Rabban Sauma
+@ f288acba
+Rafqa (Rebeca) al-Rayes
+@ 60a6e7e8
+Roberto Belarmino
+@ a504c280
+Sabélio
+@ a6f5feb2
+Samuel Ajayi Crowther
+@ afa97097
+Sérgio I de Constantinopla
+@ 6836d289
+Sérgio de Radonej
+@ 8d68b0fe
+Severo de Antioquia
+@ ce0f8ca0
+Charbel Makhlouf
+@ 0aedcc76
+Shenouda III
+@ a3555854
+Simão bar Kokhba
+@ 92556992
+Salomão
+@ 010f6a31
+Estêvão
+@ edc26987
+Estêvão Douaihy
+@ 19f00ec5
+Tácito
+@ 9d79d625
+Tarásio
+@ 71d4ad7d
+Taciano
+@ eddee109
+Teresa de Ávila
+@ bdcb19b8
+Tertuliano
+@ 4bbdfd56
+Teodora
+@ 37d65bc4
+Teodoro de Mopsuéstia
+@ 2e32dd07
+Teodoro Estudita
+@ 9146131d
+Teodoreto de Ciro
+@ 8bf4b6aa
+Teodósio I
+@ 9f86f0e9
+Teodósio II
+@ a11aabf0
+Tomás de Aquino
+@ 9844f6de
+Thomas Cranmer
+@ 0a6edeca
+Tomás Morus
+@ 548b26eb
+Thomas Müntzer
+@ 8a6c82bf
+Tomé, o Apóstolo
+@ c33573d6
+Tikhon de Moscovo
+@ bab48e20
+Timóteo I
+@ 8833b3a5
+Tito
+@ e4265a0a
+Trajano
+@ 71e2b4d2
+Urbano II
+@ 8a1f1874
+Urbano VI
+@ 30c25e10
+Valente
+@ 370f10b1
+Valentim
+@ e575c4d8
+Vigílio
+@ c9d6cdfa
+Vladimir de Kiev
+@ b0eb289e
+Voltaire
+@ f67c902f
+William Carey
+@ ea3c3b65
+William J. Seymour
+@ 0a6b24d5
+Guilherme de Ockham
+@ 2fddda01
+William Tyndale
+@ 0793f1c4
+William Wilberforce
+@ 03be0270
+Yahballaha III
