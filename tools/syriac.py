@@ -5,6 +5,7 @@ Syriac and in the King James Version (site/bible/kjv), and the Lord's Prayer (Ma
   python3 tools/syriac.py PATH/TO/syrnt   write site/bible/syriac.js from a checkout of github.com/ETCBC/syrnt
   python3 tools/syriac.py --say           add or refresh how to say the words in the shipped file (no dataset needed)
   python3 tools/syriac.py --check         check the shipped file against the app's KJV and itself
+  python3 tools/syriac.py --fetch-audio   download the two Commons recordings (checked by SHA-1), make MP3 copies
 
 The Syriac text and its lexemes come from the ETCBC/syrnt Text-Fabric dataset (MIT; the Peshitta text is in the public
 domain; the lexical database is SEDRA by George A. Kiraz and James W. Bennett), read with the text-fabric package.
@@ -185,6 +186,26 @@ def say(d):
     return d
 
 
+def fetch_audio():
+    """Download the recordings from Wikimedia Commons, check each against the size and SHA-1 Commons gives and that
+    it is Ogg, then make the MP3 copy with ffmpeg. Commons refuses requests from some networks (HTTP 429); run it
+    from another one, then run --say and --check."""
+    import hashlib, subprocess, urllib.parse, urllib.request
+    ua = {'User-Agent': 'church-history-app/1.0 (build script)'}
+    os.makedirs(R + 'site/bible/audio', exist_ok=True)
+    for a in AUDIO:
+        q = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(
+            {'action': 'query', 'titles': 'File:' + a['title'], 'prop': 'imageinfo', 'iiprop': 'url|size|sha1', 'format': 'json'})
+        info = list(json.load(urllib.request.urlopen(urllib.request.Request(q, headers=ua)))['query']['pages'].values())[0]['imageinfo'][0]
+        b = urllib.request.urlopen(urllib.request.Request(info['url'].split('?')[0], headers=ua)).read()
+        if len(b) != info['size'] or hashlib.sha1(b).hexdigest() != info['sha1'] or b[:4] != b'OggS':
+            sys.exit('FAIL: %s is not the file on Commons' % a['title'])
+        f = R + 'site/bible/audio/' + a['file']
+        open(f, 'wb').write(b)
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', f, '-b:a', '64k', f[:-4] + '.mp3'], check=True)
+        print('fetched', a['title'], '->', a['file'], 'and', a['file'][:-4] + '.mp3')
+
+
 def dump(d): return '__SYRIAC(' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ');\n'
 
 
@@ -229,6 +250,7 @@ def check():
 
 if __name__ == '__main__':
     if '--check' in sys.argv: check()
+    elif '--fetch-audio' in sys.argv: fetch_audio()
     elif '--say' in sys.argv:                       # update how to say it in the shipped file, without the dataset
         t = open(OUT, encoding='utf-8').read(); d = json.loads(t[t.index('(') + 1:t.rindex(')')])
         for v in d['prayer']: v[1] = [w[:2] for w in v[1]]
