@@ -1,0 +1,535 @@
+# ref-succession · français · traduit de l’anglais avec l’aide de l’IA
+@ ef783ba4
+Référence · Églises
+@ 16b971a6
+Les listes d’évêques des grands sièges de l’Église ancienne, telles que les Églises elles-mêmes les conservent, des apôtres à aujourd’hui. Chaque liste montre où le témoignage est sûr et où il repose sur une tradition plus tardive, et où un siège s’est divisé en lignées rivales.
+@ 38b83c7b
+Vers 180, Hégésippe et Irénée dressaient des listes d’évêques pour montrer que l’enseignement des apôtres avait été transmis publiquement, d’un évêque au suivant, contre la prétention gnostique à une tradition secrète (voir <a href="#iii-5">Irénée : règle de foi, Écriture et succession</a>). Les listes anciennes témoignent de ce que les Églises croyaient de leur passé, pas toujours du passé lui-même.
+@ 33bf3804
+Évêques de Rome (papes)
+@ eda9c607
+Irénée de Lyon, écrivant vers 180, donne la première liste : des apôtres Pierre et Paul jusqu’à Éleuthère, l’évêque de son temps (<em>Contre les hérésies</em> 3.3.3). Hégésippe avait dressé une liste un peu plus tôt. Beaucoup d’historiens pensent que Rome fut dirigée par un collège de presbytres jusqu’au milieu du IIe siècle ; les noms antérieurs à Anicet sont donc traditionnels et leurs dates conjecturales. Les dates à partir de Victor Ier suivent l’<em>Annuario Pontificio</em>.
+@ 4125b119
+La liste ancienne
+@ bb25271c
+<a href="#ii-6">Pierre</a> <span>apôtre ; m. v. 64–67</span>
+@ e49fbc8f
+Lin
+@ c5f1396c
+Anaclet (Clet)
+@ 86f0a7dd
+<a href="#iii-1">Clément Ier</a> <span>fl. v. 96</span>
+@ a59bd0fe
+Évariste
+@ c9372ea6
+Alexandre Ier
+@ 06a55333
+Sixte Ier
+@ 82f7e238
+Télesphore <span>martyr</span>
+@ 8a37d022
+Hygin
+@ 2252a702
+Pie Ier
+@ 0163f0e9
+Anicet <span>v. 155–166</span>
+@ c1d610f3
+Soter <span>v. 166–174</span>
+@ 26a801ba
+Éleuthère <span>v. 174–189</span>
+@ 01332a7f
+Victor Ier <span>189–199</span>
+@ b14364cb
+Zéphyrin <span>199–217</span>
+@ 537b67bb
+Calixte Ier <span>217–222</span>
+@ 83844037
+Urbain Ier <span>222–230</span>
+@ 1082430a
+Pontien <span>230–235</span>
+@ 70a37b45
+Antère <span>235–236</span>
+@ f3c17dd3
+Fabien <span>236–250</span>
+@ f5686186
+Corneille <span>251–253</span>
+@ d17b0ca3
+Luce Ier <span>253–254</span>
+@ eb4491de
+Étienne Ier <span>254–257</span>
+@ f12431cf
+Sixte II <span>257–258</span>
+@ 41840917
+Denys <span>260–268</span>
+@ 4e25a70d
+Félix Ier <span>269–274</span>
+@ 0fd34017
+Eutychien <span>275–283</span>
+@ a14fef60
+Caïus <span>283–296</span>
+@ 35ee3c2a
+Marcellin <span>296–304</span>
+@ 4e8e3395
+Marcel Ier <span>308–309</span>
+@ 548b9dcb
+Eusèbe <span>309 ou 310</span>
+@ 6412b226
+Miltiade <span>311–314</span>
+@ 81d01562
+Sylvestre Ier <span>314–335</span>
+@ bbdbb228
+Marc <span>336</span>
+@ dafdba6b
+Jules Ier <span>337–352</span>
+@ aa886fcf
+Libère <span>352–366</span>
+@ 0181ee34
+<a href="#iv-9">Damase Ier</a> <span>366–384</span>
+@ 9b463a3a
+Sirice <span>384–399</span>
+@ 0c727fc5
+Anastase Ier <span>399–401</span>
+@ 041a1e6c
+Innocent Ier <span>401–417</span>
+@ 349def00
+Zosime <span>417–418</span>
+@ e3c4e56f
+Boniface Ier <span>418–422</span>
+@ 1e8aa6a8
+<a href="#iv-11">Célestin Ier</a> <span>422–432</span>
+@ 58307a2c
+Sixte III <span>432–440</span>
+@ f0bad190
+<a href="#vii-4">Léon Ier le Grand</a> <span>440–461</span>
+@ cf5885eb
+Des prétendants rivaux (« antipapes ») apparaissent à partir d’Hippolyte (217–235) et de Novatien (251).
+@ d53b5f01
+Quelques titulaires ultérieurs
+@ 36cd9bd0
+<a href="#vii-4">Grégoire Ier le Grand</a> <span>590–604</span>
+@ 826b607e
+<a href="#vi-6">Honorius Ier</a> <span>625–638</span>
+@ 26a9adb4
+<a href="#vi-other">Martin Ier</a> <span>649–655</span>
+@ fa498c33
+<a href="#viii-5">Léon III</a> <span>795–816</span>
+@ 88f517d4
+<a href="#viii-6">Nicolas Ier</a> <span>858–867</span>
+@ 4ceb4994
+<a href="#ix-1">Léon IX</a> <span>1049–1054</span>
+@ a2a5c1e8
+<a href="#x-1">Grégoire VII</a> <span>1073–1085</span>
+@ ba9f51b0
+<a href="#ix-3">Innocent III</a> <span>1198–1216</span>
+@ 83b80a08
+<a href="#x-6">Boniface VIII</a> <span>1294–1303</span>
+@ c74b21f5
+Les papes d’Avignon <span>1309–1377</span>
+@ ecdddf62
+Le Grand Schisme d’Occident : deux, puis trois lignées rivales <span>1378–1417</span>
+@ 089b8257
+Martin V <span>1417–1431</span>
+@ 8b007deb
+Léon X <span>1513–1521</span>
+@ 5575aa61
+Paul III <span>1534–1549</span>
+@ c2ccac5d
+<a href="#xiv-7">Pie IX</a> <span>1846–1878</span>
+@ 33d01934
+Léon XIII <span>1878–1903</span>
+@ 398974b6
+<a href="#xv-1">Pie XII</a> <span>1939–1958</span>
+@ 7e7a6dae
+<a href="#xv-5">Jean XXIII</a> <span>1958–1963</span>
+@ 667bc3ab
+<a href="#ix-5">Paul VI</a> <span>1963–1978</span>
+@ a4f4e1f4
+<a href="#xv-2">Jean-Paul II</a> <span>1978–2005</span>
+@ 69ceb4d7
+Benoît XVI <span>2005–2013</span>
+@ 4b0ed386
+<a href="#xv-5">François</a> <span>2013–2025</span>
+@ cb19ff76
+<a href="#ix-5">Léon XIV</a> <span>2025–</span>
+@ 24345a14
+Aujourd’hui
+@ c6c26d9f
+Église catholique
+@ 5daf210c
+<a href="#ix-5">Le pape Léon XIV, élu le 8 mai 2025, compté comme le 267e évêque de Rome.</a>
+@ 7b255861
+Pour aller plus loin : <a href="#vii-1">L’Église de Rome à ses débuts (v. 50–260)</a>
+@ 34a111d1
+Évêques et patriarches de Constantinople
+@ 4f47586d q
+Byzance devint Constantinople en 330. Une tradition plus tardive fit remonter son siège à l’apôtre André par Stachys (Romains 16:9), mais cette liste fut composée des siècles plus tard. La série fiable commence au IVe siècle. Le concile de 381 donna à l’évêque « la prérogative d’honneur après l’évêque de Rome » (canon 3), et Chalcédoine le confirma en 451 (canon 28, que Rome n’accepta pas). Le titre de « patriarche œcuménique » est employé à partir de la fin du VIe siècle.
+@ 4125b119
+La liste ancienne
+@ f2ad8dbd
+Métrophane <span>v. 306–314</span>
+@ 9fe8862d
+Alexandre <span>v. 314–337</span>
+@ 5ac50ead
+Paul Ier <span>337–350, avec des exils</span>
+@ 39da023d
+<a href="#iv-5">Eusèbe de Nicomédie</a> <span>339–341</span>
+@ 5744b501
+Macédonius Ier <span>342–346, 351–360</span>
+@ bbac9f6d
+Eudoxe <span>360–370</span>
+@ 4a182261
+Démophile <span>370–380</span>
+@ 37f13beb
+<a href="#iv-8">Grégoire de Nazianze</a> <span>379–381</span>
+@ c94b5120
+Nectaire <span>381–397</span>
+@ 4e927e86
+Jean Chrysostome <span>398–404</span>
+@ 5cf03d35
+Arsace <span>404–405</span>
+@ 05785a02
+Atticus <span>406–425</span>
+@ 85fccf3c
+Sisinnius Ier <span>426–427</span>
+@ 0dafee38
+<a href="#iv-11">Nestorius</a> <span>428–431</span>
+@ 3dd5e489
+Maximien <span>431–434</span>
+@ 8997eda1
+Proclus <span>434–446</span>
+@ 5d34e8bb
+<a href="#iv-12">Flavien</a> <span>446–449</span>
+@ 66daa407
+Anatole <span>449–458</span>
+@ d53b5f01
+Quelques titulaires ultérieurs
+@ 0ffe1732
+<a href="#vi-6">Serge Ier</a> <span>610–638</span>
+@ 7ad2fd43
+<a href="#viii-6">Photius</a> <span>858–867, 877–886</span>
+@ c4950fbc
+<a href="#ix-1">Michel Cérulaire</a> <span>1043–1058</span>
+@ 98acbd0d
+Gennade II Scholarios, le premier sous la domination ottomane <span>1454–1456</span>
+@ 6f316240
+<a href="#ix-5">Athénagoras Ier</a> <span>1948–1972</span>
+@ 3eb5deed
+<a href="#ix-5">Bartholomée Ier</a> <span>1991–</span>
+@ 24345a14
+Aujourd’hui
+@ 5fc9cff0
+Patriarcat œcuménique (Istanbul)
+@ e87c7264
+<a href="#ix-5">Bartholomée Ier, depuis 1991.</a>
+@ 7a699786
+Pour aller plus loin : <a href="#vii-3">L’ascension de Constantinople</a>
+@ 6efcb618
+Évêques et patriarches d’Alexandrie
+@ 030a9f57
+La tradition, rapportée par Eusèbe, désigne l’évangéliste Marc comme fondateur de l’Église d’Alexandrie et donne une liste de ses successeurs. Les noms antérieurs à Démétrius ne sont connus que par cette liste. L’évêque d’Alexandrie était appelé « pape » (papas) dès le IIIe siècle, avant que le titre ne s’applique à Rome. Le siège se divisa après Chalcédoine (451) : la majorité des chrétiens d’Égypte rejeta le concile et garda sa propre lignée, aujourd’hui les papes coptes orthodoxes ; la lignée qui l’accepta devint le patriarcat grec-orthodoxe.
+@ 4125b119
+La liste ancienne
+@ 2a8b4fff
+Marc l’évangéliste <span>fondateur selon la tradition</span>
+@ 91ba05ca
+Anien <span>selon la tradition à partir de v. 62</span>
+@ f715ce8b
+Avilius
+@ 9a6fa76d
+Cerdon
+@ c64ff2a8
+Primus
+@ c49516a8
+Juste
+@ c3a4ff7f
+Eumène
+@ 81c71e37
+Marc II
+@ c916c087
+Céladion
+@ 16b2664a
+Agrippin
+@ 29af024f
+Julien <span>v. 178–189</span>
+@ c4b6a9b9
+Démétrius <span>189–232</span>
+@ 58394dad
+Héraclas <span>232–248</span>
+@ 3904add8
+Denys le Grand <span>248–264</span>
+@ 85fb3b3d
+Maxime <span>264–282</span>
+@ 2110e1f5
+Théonas <span>282–300</span>
+@ 2b291fe6
+Pierre Ier <span>300–311, martyr</span>
+@ 2156712a
+Achillas <span>312–313</span>
+@ e09c6f58
+<a href="#iv-5">Alexandre Ier</a> <span>313–328</span>
+@ 149c64bf
+<a href="#iv-7">Athanase</a> <span>328–373, cinq exils</span>
+@ 17586f0b
+Pierre II <span>373–380</span>
+@ 5b40c099
+Timothée Ier <span>380–385</span>
+@ 7015a97a
+Théophile <span>385–412</span>
+@ bc97579d
+<a href="#iv-11">Cyrille</a> <span>412–444</span>
+@ 7811e930
+<a href="#iv-12">Dioscore Ier</a> <span>444–451, déposé à Chalcédoine</span>
+@ d41f497c
+Après Chalcédoine (451) : le siège se divise
+@ c018adc6
+<b>Lignée copte orthodoxe</b> Dioscore Ier, puis Timothée II Élure (457–477) et ses successeurs.
+@ 40aad601
+<b>Lignée chalcédonienne (grecque orthodoxe)</b> Protérius (451–457) et ses successeurs.
+@ 24345a14
+Aujourd’hui
+@ 29a848bf
+Église copte orthodoxe
+@ fdc75b34
+Pape Tawadros II, depuis 2012.
+@ 62c6c375
+Patriarcat grec-orthodoxe d’Alexandrie et de toute l’Afrique
+@ f9c1175f
+Théodore II, depuis 2004.
+@ 1f4496dc
+Église catholique copte
+@ a66384be
+Patriarche Ibrahim Isaac Sidrak, depuis 2013.
+@ 2cdefcf9
+Pour aller plus loin : <a href="#v-2">Les suites de Chalcédoine et les Églises orthodoxes orientales</a>
+@ a847b164
+Évêques et patriarches d’Antioche
+@ a019f218
+C’est à Antioche que les disciples furent appelés chrétiens pour la première fois (Actes 11:26). La tradition compte Pierre comme son premier évêque et Ignace, martyrisé à Rome vers 110, comme l’un de ses premiers successeurs. Eusèbe conserve la liste ; les dates sont incertaines avant le IIIe siècle. Aucun siège ne s’est autant divisé : aujourd’hui cinq Églises ont chacune un patriarche d’Antioche, et aucun ne réside à Antioche (Antakya, Turquie).
+@ 4125b119
+La liste ancienne
+@ 290eebc0
+Pierre <span>selon la tradition</span>
+@ 1184a33a
+Évode
+@ 03df3be2
+<a href="#iii-1">Ignace</a> <span>m. v. 110</span>
+@ ba18607f
+Héron
+@ 32dc6989
+Corneille
+@ afbcc6ed
+Éros
+@ 3afe9696
+Théophile <span>v. 169–182</span>
+@ 20c45578
+Maximin
+@ 7bb578c5
+Sérapion <span>v. 191–211</span>
+@ ae8cb92b
+Asclépiade
+@ a908a3df
+Philète
+@ 94843a94
+Zébin
+@ a96a56e1
+Babylas <span>martyr v. 250</span>
+@ 2ba7ad6d
+Fabius
+@ 0d755d94
+Démétrien
+@ ebf6e4de
+<a href="#iii-7">Paul de Samosate</a> <span>v. 260–268, déposé</span>
+@ c74b702f
+Domnus Ier
+@ 800280f5
+Timée
+@ a05c8409
+Cyrille
+@ 57ac61b3
+Tyran
+@ 78fc1ad9
+Vital
+@ 2827047e
+Philogone <span>v. 319–324</span>
+@ 2f8792fd
+Eustathe <span>v. 324–330, déposé</span>
+@ b5257658
+Mélèce <span>360–381, avec une lignée nicéenne rivale sous Paulin</span>
+@ 7482cd18
+Flavien Ier <span>381–404</span>
+@ dc8d80af
+<a href="#iv-11">Jean Ier</a> <span>428–442</span>
+@ 4b0c2935
+Domnus II <span>442–449</span>
+@ 5e243a5f
+Maxime II <span>449–455</span>
+@ d41f497c
+Après Chalcédoine (451) : le siège se divise
+@ 21528e63
+<b>Lignée syriaque orthodoxe</b> Depuis Sévère d’Antioche (512–518), qui rejeta Chalcédoine ; organisée par Jacques Baradée.
+@ e945843c
+<b>Lignée grecque orthodoxe</b> Les patriarches chalcédoniens, les « melkites » (le parti de l’empereur).
+@ d04ebf05
+<b>Lignée maronite</b> Les maronites la font remonter à Jean Maron, à la fin du VIIe siècle.
+@ 8e5e322b
+<b>Lignée grecque-catholique melkite</b> Depuis 1724, quand le patriarcat melkite se divisa et qu’une lignée entra en communion avec Rome.
+@ ce55bbef
+<b>Lignée syriaque catholique</b> En communion avec Rome ; une série continue depuis 1782.
+@ 373e193c
+Quelques patriarches maronites
+@ b88133e1
+<a href="#xiii-5">Jean Maron</a> <span>selon la tradition, fin du VIIe siècle</span>
+@ 92c045a8
+Jérémie al-Amshiti <span>1199–1230 ; au IVe concile du Latran, 1215</span>
+@ da3a6d39
+<a href="#xiii-5">Étienne Douaihy</a> <span>1670–1704 ; historien des maronites ; béatifié en 2024</span>
+@ 95d6db7a
+Élias Pierre Hoayek <span>1899–1931 ; conduisit la délégation libanaise qui obtint le Grand Liban en 1920</span>
+@ e0fa6eac
+Nasrallah Boutros Sfeir <span>1986–2011</span>
+@ bdf89907
+Béchara Boutros al-Raï <span>2011–</span>
+@ 24345a14
+Aujourd’hui
+@ eb0cd7fd
+Église maronite (Bkerké, Liban)
+@ 1d1f366e
+Patriarche Béchara Boutros al-Raï, depuis 2011 ; cardinal.
+@ ed647928
+Patriarcat grec-orthodoxe d’Antioche (Damas)
+@ 9fe5f16d
+Jean X, depuis 2012.
+@ ebf888cd
+Église syriaque orthodoxe (Damas)
+@ fe96e679
+Ignace Éphrem II, depuis 2014.
+@ ebd4cb0c
+Église grecque-catholique melkite (Damas)
+@ b090d5cc
+Youssef Absi, depuis 2017.
+@ fd08f534
+Église syriaque catholique (Beyrouth)
+@ 8dd7d09f
+Ignace Joseph III Younan, depuis 2009.
+@ 94386740
+Pour aller plus loin : <a href="#xiii-5">Les Églises d’Antioche et la tradition maronite</a>
+@ e6ca44f1
+Évêques et patriarches de Jérusalem
+@ 1a59a699
+Le premier responsable de l’Église de Jérusalem fut Jacques, le frère du Seigneur, tué en 62. Eusèbe, suivant Hégésippe, énumère quinze évêques « de la circoncision » jusqu’à la révolte de 132–135 ; ensuite Jérusalem devint la colonie romaine d’Aelia Capitolina et ses évêques furent des païens convertis. Jérusalem dépendit du métropolite de Césarée jusqu’à ce que Chalcédoine (451) en fasse un patriarcat, cinquième en rang.
+@ 4125b119
+La liste ancienne
+@ fe212a12
+<a href="#ii-6">Jacques, le frère du Seigneur</a> <span>m. 62</span>
+@ e0132605
+Syméon, fils de Clopas <span>m. v. 107</span>
+@ 04bd35a9
+Juste, Zachée, Tobie, Benjamin, Jean, Matthias, Philippe, Sénèque, Juste, Lévi, Éphrès, Joseph, Judas <span>jusqu’en 135, évêques judéo-chrétiens (Eusèbe, Histoire ecclésiastique 4.5)</span>
+@ 1331477a
+Marc <span>le premier évêque païen d’origine, à partir de 135</span>
+@ a35e7cbc
+Narcisse <span>v. 190</span>
+@ eecacaee
+Alexandre <span>m. 251 dans la persécution de Dèce</span>
+@ 4b51fe31
+Macaire Ier <span>v. 314–333 ; à Nicée</span>
+@ 8a0e0db0
+Cyrille <span>v. 350–386, avec des exils</span>
+@ da26eb0d
+Jean II <span>387–417</span>
+@ 3747bca0
+Juvénal <span>422–458 ; premier patriarche</span>
+@ 24345a14
+Aujourd’hui
+@ 3cea7b27
+Patriarcat grec-orthodoxe
+@ 91859692
+Théophile III, depuis 2005.
+@ cab3ea50
+Patriarcat latin (catholique)
+@ 00673a48
+Cardinal Pierbattista Pizzaballa, depuis 2020.
+@ 1f47cabe
+Patriarcat arménien
+@ ae0578ef
+Nourhan Manougian, depuis 2013.
+@ 579a77b1
+Pour aller plus loin : <a href="#ii-4">Jérusalem, Antioche et la question des païens</a>
+@ 6f38c8c8
+Archevêques de Cantorbéry
+@ 703a1b9a
+Grégoire le Grand envoya le moine Augustin au royaume anglo-saxon du Kent en 597. Ses successeurs à Cantorbéry dirigèrent l’Église d’Angleterre en communion avec Rome jusqu’à la rupture sous Henri VIII ; Reginald Pole fut le dernier archevêque en communion avec Rome. L’Église d’Angleterre compte une succession ininterrompue d’archevêques à travers la Réforme, et l’archevêque est le centre d’unité de la Communion anglicane dans le monde. Léon XIII jugea les ordinations anglicanes invalides en 1896 (<em>Apostolicae curae</em>) ; les archevêques de l’Église d’Angleterre répondirent en 1897.
+@ 8a29187e
+Les premiers archevêques
+@ 13946ca0
+Augustin <span>597–604</span>
+@ 1b82872c
+Laurent <span>604–619</span>
+@ 8ad19a2d
+Mellitus <span>619–624</span>
+@ 3d527da1
+Juste <span>624–627</span>
+@ eb549a4c
+Honorius <span>627–653</span>
+@ f010254e
+Deusdedit <span>655–664 ; le premier archevêque né en Angleterre</span>
+@ b120e1d9
+Théodore de Tarse <span>668–690</span>
+@ d53b5f01
+Quelques titulaires ultérieurs
+@ cf9bff65
+Dunstan <span>959–988</span>
+@ 29b1befb
+Lanfranc <span>1070–1089</span>
+@ 209fad82
+<a href="#x-3">Anselme</a> <span>1093–1109</span>
+@ fc7e23a5
+Thomas Becket <span>1162–1170</span>
+@ e66444c0
+Étienne Langton <span>1207–1228</span>
+@ bfc1a4a1
+<a href="#xi-5">Thomas Cranmer</a> <span>1533–1556</span>
+@ f6e164df
+Reginald Pole <span>1556–1558</span>
+@ 46bafbb2
+Matthew Parker <span>1559–1575</span>
+@ 33fccc1d
+William Laud <span>1633–1645</span>
+@ 1c72696e
+Michael Ramsey <span>1961–1974</span>
+@ 05d9496a
+Rowan Williams <span>2002–2012</span>
+@ 3742fda7
+Justin Welby <span>2013–2025</span>
+@ 0d1aa593
+Sarah Mullally <span>2026– ; la première femme</span>
+@ 24345a14
+Aujourd’hui
+@ 689d71c2
+Église d’Angleterre et Communion anglicane
+@ 1548d791
+Sarah Mullally, archevêque depuis 2026.
+@ f68097d5
+Pour aller plus loin : <a href="#xi-5">La Réforme anglaise</a>
+@ baee3681
+Autres Églises anciennes aujourd’hui
+@ e85345e0
+Église apostolique arménienne (Etchmiadzine)
+@ 081c094f
+Catholicos Karékine II, depuis 1999.
+@ 659d81b6
+Église assyrienne de l’Orient
+@ ea1018b6
+Catholicos-patriarche Mar Awa III, depuis 2021.
+@ 484865a9
+Église orthodoxe éthiopienne Tewahedo
+@ 1d01780e
+Patriarche Abuna Mathias, depuis 2013.
+@ d75b045e
+Église orthodoxe russe
+@ 68625cfc
+Patriarche Cyrille de Moscou, depuis 2009.
+@ a471b3f3
+Pour aller plus loin : <a href="#v-4">Comment se sont formées les familles d’Églises</a> et le <a href="#ref-churches">Répertoire des Églises</a>.
+@ 8087361b
+Titulaires en 2026. Listes anciennes : Irénée, <em>Contre les hérésies</em> 3.3.3 ; Eusèbe, <em>Histoire ecclésiastique</em> (livres 3–7) ; pour Rome, l’<em>Annuario Pontificio</em>. Là où les listes des Églises elles-mêmes divergent, comme souvent avant le IVe siècle, cette page suit Eusèbe.
