@@ -83,7 +83,7 @@ function show(k){
     (p.ep && p.ep.length && document.getElementById("ref-threads") ? '<p><a href="#ref-threads~pl-'+esc(k)+'">Follow '+esc(p.n)+' through the history</a></p>' : ""));
   if(p.co) h += sec("Councils held here", '<ul class="pl-list">' + p.co.map(function(c){ var x = CO[c]; if(!x) return ""; return '<li><a href="#'+esc(x.ep || "ref-councils")+'">'+esc(x.n)+'</a> <span>'+(x.s === x.e ? x.s : x.s + "–" + x.e)+'. '+esc(x.d)+'</span></li>'; }).join("") + '</ul><p class="pl-go"><a href="#ref-councilmap">Map of the councils</a></p>');
   if(p.sp) h += sec("How Christianity reached it", '<ul class="pl-list">' + p.sp.map(function(r){ return '<li><a href="#ref-spread~'+r[0]+'">'+esc(yr(r[0]))+'</a> <span>'+esc(r[1])+'</span></li>'; }).join("") + '</ul>');
-  if(p.pe) h += sec("People", '<p class="pl-people">' + p.pe.filter(function(i){ return PEOPLE[i]; }).map(function(i){ var q = PEOPLE[i]; return '<button type="button" class="prel" data-person="'+esc(i)+'">'+esc(q.name)+'</button> <span>'+esc(q.d)+'</span>'; }).join("<br>") + '</p>');
+  if(p.pe) h += sec("People", '<p class="pl-people">' + p.pe.filter(function(i){ return PEOPLE[i]; }).map(function(i){ var q = PEOPLE[i], t = window.HCCL10nPeople && HCCL10nPeople.get(i), lg = t ? ' lang="'+t.lang+'"' : ''; return '<button type="button" class="prel" data-person="'+esc(i)+'"'+lg+'>'+esc(t ? t.name : q.name)+'</button> <span'+lg+'>'+esc(t ? t.d : q.d)+'</span>'; }).join("<br>") + '</p>');
   if(p.tl) h += sec("In the chronology", '<ul class="pl-list">' + p.tl.map(function(r){ return '<li><b>'+esc(r[0])+'</b> <span>'+(r[2] ? '<a href="#'+esc(r[2])+'">'+esc(r[1])+'</a>' : esc(r[1]))+'</span></li>'; }).join("") + '</ul>');
   if(p.od) h += sec("On this day", '<ul class="pl-list">' + p.od.map(function(r){ return '<li><b>'+r[1]+' '+MON[r[0] - 1]+' '+esc(yr(r[2]))+'</b> <span>'+(r[4] ? '<a href="#'+esc(r[4])+'">'+esc(r[3])+'</a>' : esc(r[3]))+'</span></li>'; }).join("") + '</ul>');
   if(p.im) h += sec("Pictures", '<div class="pl-ims">' + p.im.filter(function(i){ return IMG[i]; }).map(function(i){ var m = IMG[i]; return '<button type="button" class="pl-im" data-img="'+esc(i)+'" aria-label="'+esc(m.t)+'"><img src="'+esc(m.src)+'" alt="" loading="lazy" decoding="async"><span>'+esc(m.t)+'</span></button>'; }).join("") + '</div>');
@@ -105,6 +105,7 @@ A.addEventListener("click", function(e){
 });
 A.addEventListener("change", function(e){ if(e.target.id === "plFrom"){ var k = e.target.value; st.near = k && P[k] ? {lat: P[k].lat, lon: P[k].lon, label: P[k].n, k: k} : null; list(); var h = $("#plNearH", A); if(h) h.focus(); } });
 addEventListener("hashchange", function(){ setTimeout(route, 20); }); setTimeout(route, 50);
+addEventListener("hcc:l10n", function(){ var k = decodeURIComponent(location.hash.slice(1)).split("~")[1]; if(/^#ref-places~/.test(location.hash) && k && P[k]) show(k); });   /* people's names in the reader's language */
 /* other pages can find a place by name: HCCPlaces.find("Nicaea") → "nicaea" */
 window.HCCPlaces = {find: function(name){ var n = norm(name); for(var k in P){ if(norm(P[k].n) === n || (P[k].aka || []).some(function(a){ return norm(a) === n; })) return k; } return null; }};
 })();

@@ -27,11 +27,13 @@ var EPW = {
   ar: ["تُرجمت هذه الحلقة من الإنجليزية بمساعدة الذكاء الاصطناعي. الاقتباسات من الكتاب المقدس مأخوذة من ترجمة في الملك العام؛ أما الاقتباسات الأخرى فهي من ترجمتنا: اضغط «EN» لترى الأصل الإنجليزي.", "EN", "العودة إلى الترجمة", "الكتاب المقدس:", "تُرجمت هذه الصفحة من الإنجليزية بمساعدة الذكاء الاصطناعي."]
 };
 function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
-window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); } };
+/* hcc:l10n tells pages drawn by script (places) that the reader's language data is ready, or gone, so they can redraw */
+function told(){ try{ dispatchEvent(new Event("hcc:l10n")); }catch(e){} }
+window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); told(); } };
 function load(){
   want = lang();
-  if(!HAS[want]){ L = null; clear(); return; }
-  if(loaded[want]){ L = loaded[want]; apply(); return; }
+  if(!HAS[want]){ var had = !!L; L = null; clear(); if(had) told(); return; }
+  if(loaded[want]){ L = loaded[want]; apply(); told(); return; }
   var s = document.createElement("script"); s.src = "l10n/" + want + ".js"; s.async = true;
   s.onerror = function(){ s.remove(); };
   document.head.appendChild(s);

@@ -61,6 +61,7 @@ function route(){
   if(k && BY[k]){ show(k); window.scrollTo(0, 0); } else list();
 }
 addEventListener("hashchange", function(){ setTimeout(route, 20); }); setTimeout(route, 60);
+addEventListener("hcc:l10n", function(){ var k = decodeURIComponent(location.hash.slice(1)).split("~")[1]; if(/^#ref-writers~/.test(location.hash) && k && BY[k]) show(k); });   /* the writer's name in the reader's language */
 /* the people directory and the texts can link here: HCCWriters.of("p-augustine-of-hippo") → "augustine-of-hippo" */
 window.HCCWriters = {of: function(pid){ for(var i = 0; i < W.length; i++) if(W[i].p === pid) return W[i].id; return null; }};
 })();
