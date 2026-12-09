@@ -1,0 +1,51 @@
+# v-3 · português · traduzido do inglês com ajuda de IA
+@ 06ef9334
+Durante séculos os autores ocidentais e bizantinos chamaram às Igrejas anti<button type="button" class="gl" data-term="chalcedonian">calcedonianas</button> "<button type="button" class="gl" data-term="monophysite">monofisitas</button>", isto é, "os que sustentam uma só natureza", e trataram-nas como seguidoras de Eutiques. A investigação histórica e ecuménica moderna rejeita ambas as identificações. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 3338f02e
+O prefixo conta. <em>Mia</em> (μία) significa "uma" no sentido de uma única realidade unida. <em>Monos</em> (μόνος) sugere "uma só, isolada". As Igrejas ortodoxas orientais usam "<button type="button" class="gl" data-term="miaphysite">miafisita</button>" e rejeitam "monofisita". A distinção não é uma desculpa moderna. Severo de Antioquia escreveu longamente contra o eutiquiano Sérgio, o Gramático, e contra os julianistas, que sustentavam que o corpo de Cristo era incorruptível antes da ressurreição. Ao fazê-lo, defendeu a realidade da natureza, da atividade e do sofrimento humanos de Cristo.<sup class="fn"><a id="fnr-v-3-1" href="#fn-v-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 4a1ce704
+Porque se deu a divisão?
+@ fd3fc5d1
+Os historiadores pesam vários fatores. A sua importância relativa continua em debate. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ deaa6d03
+<strong>Teologia e terminologia.</strong> As partes usavam <em>physis</em> em sentidos diferentes (<a href="#iv-terms">termos-chave</a>). Cada uma ouvia a fórmula da outra como heresia: "duas naturezas" como divisão <button type="button" class="gl" data-term="nestorian">nestoriana</button>, "uma natureza" como confusão eutiquiana. Os diálogos modernos concluíram que o desacordo era em grande parte verbal, embora reconheçam diferenças reais de ênfase.
+@ 6e4b346a
+<strong>Lealdade a Cirilo e a Alexandria.</strong> No Egito, a deposição de Dióscoro em Calcedónia foi sentida como um ataque à sé e ao legado de Cirilo.
+@ 71ce61f2
+<strong>Coerção imperial.</strong> A instalação à força de bispos calcedonianos, por vezes com tropas, endureceu a resistência e associou Calcedónia ao poder imperial. Daí o nome de "<button type="button" class="gl" data-term="melkite">melquitas</button>" ("imperiais") para os calcedonianos do Oriente.
+@ 2471746b
+<strong>Língua e identidade regional.</strong> Uma teoria antiga via os cismas como expressões de um "nacionalismo" copta e sírio contra o domínio grego. A. H. M. Jones e W. H. C. Frend debateram-no entre as décadas de 1950 e 1970, e a maioria dos historiadores considera-a hoje anacrónica. Líderes anticalcedonianos como Severo e Timóteo Eluro escreviam em grego e viam-se como a verdadeira Igreja do império. Ainda assim, a língua e a região marcaram a forma como as comunidades recordaram depois os concílios.<sup class="fn"><a id="fnr-v-3-2" href="#fn-v-3-2" aria-label="Nota 2">2</a></sup>
+@ 4845705c
+<strong>Jurisdição.</strong> O cânone 28 de Calcedónia e a sua reorganização das jurisdições de Antioquia e Jerusalém deram expressão doutrinal a queixas político-eclesiásticas.
+@ ad7e68e4
+<strong>As conquistas árabes</strong> congelaram a divisão ao pôr fim ao poder imperial de impor ou negociar a união.
+@ dbba3500
+Em profundidade
+@ 19bb62aa
+Uma natureza, duas naturezas: porque as palavras ainda contam
+@ 7f829495 q
+Cirilo de Alexandria usava muitas vezes a expressão &#x27;uma só natureza encarnada (mia <button type="button" class="gl" data-term="physis">physis</button>) do Deus Verbo&#x27;. Queria dizer que Cristo é uma só realidade viva, o Verbo eterno que se tornou plenamente humano, e não dois sujeitos unidos. A expressão, que Cirilo julgava ser de Atanásio, vinha na verdade de Apolinário.
+@ 9cd888a8 q
+Eutiques, arquimandrita de Constantinopla, foi mais longe ao dizer que depois da união a humanidade de Cristo não era &#x27;de uma mesma substância connosco&#x27;. Foi condenado em 448 e de novo em Calcedónia em 451, cuja definição confessou Cristo &#x27;em duas naturezas, sem confusão, sem mudança, sem divisão, sem separação&#x27;.
+@ fb9b3b3e
+As Igrejas que rejeitaram Calcedónia, entre elas as tradições copta, siríaca, arménia e etíope, rejeitaram também Eutiques. Sustentavam que &#x27;em duas naturezas&#x27; arriscava dividir Cristo, como parecia ter feito Nestório. Hoje os estudiosos chamam-lhes geralmente &#x27;miafisitas&#x27; e não &#x27;monofisitas&#x27;, termo que os adversários usavam para insinuar eutiquianismo. A Igreja do Oriente, que acentuava mais fortemente as duas naturezas, é chamada &#x27;<button type="button" class="gl" data-term="dyophysite">diofisita</button>&#x27;.
+@ d6d7d2e0
+Parte do problema era a linguagem: physis, <button type="button" class="gl" data-term="hypostasis">hipóstase</button> e <button type="button" class="gl" data-term="prosopon">prosopon</button> significavam coisas diferentes para autores diferentes, e os termos gregos, siríacos e coptas não se correspondiam com exatidão. A política também pesou: a rivalidade entre Alexandria e Constantinopla e a pressão imperial. Desde os anos 1960 os diálogos oficiais concluíram que as Igrejas calcedonianas e não calcedonianas confessam a mesma fé com palavras diferentes.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 0c2c153e
+Reconhecer que palavras diferentes podem exprimir a mesma fé é o método por trás dos acordos ecuménicos atuais.
+@ efa0357b
+Ideias principais
+@ b2c9b009
+<b>Porque se deu a divisão?</b> Os historiadores pesam vários fatores. A sua importância relativa continua em debate.
+@ 276295f8
+Durante séculos os autores ocidentais e bizantinos chamaram às Igrejas anticalcedonianas &quot;monofisitas&quot;, isto é, &quot;os que sustentam uma só natureza&quot;, e trataram-nas como seguidoras de Eutiques.
+@ 86b29a9b
+O prefixo conta. Mia (μία) significa &quot;uma&quot; no sentido de uma única realidade unida.
+@ 62b72f5d
+A temporada 5 num relance
