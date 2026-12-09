@@ -709,5 +709,7 @@ HCCSettings.add({
 "People and things you are praying for. Mark a prayer answered to keep a record of it. Your list stays on this device and is included in the backup.": ["Las personas y las cosas por las que reza. Marque una oración como escuchada para guardar constancia. Su lista se queda en este dispositivo y se incluye en la copia de seguridad.", "As pessoas e as coisas por que reza. Marque uma oração como atendida para guardar registo. A sua lista fica neste dispositivo e é incluída na cópia de segurança.", "Les personnes et les choses pour lesquelles vous priez. Marquez une prière comme exaucée pour en garder trace. Votre liste reste sur cet appareil et est incluse dans la sauvegarde.", "الأشخاص والأمور التي تصلّي من أجلها. ضع علامة «مستجابة» على صلاة لتحتفظ بسجلّها. تبقى قائمتك على هذا الجهاز وتُضمَّن في النسخة الاحتياطية."],
 "Praying for": ["Rezando por", "Rezando por", "Je prie pour", "أصلّي من أجل"],
 "Prayer beads": ["Cuentas de oración", "Contas de oração", "Chapelet et chotki", "المسبحة"],
+"(public domain)": ["(dominio público)", "(domínio público)", "(domaine public)", "(في الملك العام)"],
+"our translation, made with AI help": ["traducción nuestra, hecha con ayuda de IA", "tradução nossa, feita com ajuda de IA", "notre traduction, faite avec l’aide de l’IA", "ترجمتنا بمساعدة الذكاء الاصطناعي"],
 });
 })();

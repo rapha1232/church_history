@@ -56,7 +56,8 @@ window.HCCL10N = {
   gloss: function(key){ var t = L && L.glossary[String(key).toLowerCase()]; return t ? '<div class="l10n-pop" lang="' + L.lang + '"' + dir() + '><b>' + esc(cap(t[0])) + '</b> ' + t[1] + '</div>' : ""; },
   ep: function(id){ return L && L.ep[id] ? L.ep[id] : null; },
   votd: function(){ return L && L.votd || null; },
-  prayers: function(){ return L && L.prx || {}; },   /* our translations of the prayers: {id: [title, source, note, text]} */
+  prayers: function(){ return L && L.prx || {}; },
+  quotes: function(){ return L && L.qx || []; },   /* our translations of the quotes of the day, in their order: [text, author, work, chapter] or 0 */   /* our translations of the prayers: {id: [title, source, note, text]} */
   words: function(){ return L ? EPW[L.lang] : null; },   /* [note, "EN", "Back to the translation", "Bible:", page note] */   /* the verses of the day in the language's public-domain Bible: {ed, v: [[reference, text]]} */
   lang: function(){ return L ? L.lang : "en"; }
 };

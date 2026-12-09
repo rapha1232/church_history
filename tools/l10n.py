@@ -33,6 +33,14 @@ content/l10n/prayers/<lang>.txt:
   x:
   the text, line for line as the English: the same number of lines, the same blank lines, and "V. ", "R. ", "[", "]"
   and "N." where the English has them; every number in the English must be in the translation.
+
+The quotes of the day (X.quotes in src/data/X.json) are our translation too, made with AI help, in
+content/l10n/quotes/<lang>.txt:
+  ## names     English | translation   (the authors, the works and the chapter labels that are not made of words)
+  ## words     English | translation   (the words chapter labels are made of: "Book X, Chapter XII")
+  ## quotes    fingerprint | text      (the fingerprint is of the English quotation; every number in it must be kept)
+A quote without a translation, or whose English has changed, is shown in English. The collection it comes from
+(Nicene and Post-Nicene Fathers…) is a citation and stays in English.
 """
 import hashlib, json, os, re, sys
 from l10n_ep import BIBLES, LANG_BIBLE, verses
@@ -89,6 +97,45 @@ def bible(lang, books):
         if isinstance(what, int): v.append(x)
         else: pr[what] = x
     return {'ed': BIBLES[ed][0], 'v': v, 'pr': pr}
+
+def quotes(lang):
+    """Our translation of the quotes of the day, in the order of X.quotes: [text, author, work, chapter] or 0."""
+    f = os.path.join(SRC, 'quotes', lang + '.txt')
+    if not os.path.exists(f): return []
+    sec, T = None, {'names': {}, 'words': {}, 'quotes': {}}
+    for n, line in enumerate(open(f, encoding='utf-8'), 1):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('# '): continue
+        if line.startswith('## '): sec = line[3:].strip(); continue
+        k = line.split(' | ')
+        if sec not in T or len(k) != 2: sys.exit('l10n: %s: quotes.txt line %d: expected "English | translation" in a known section' % (lang, n))
+        k[0] = re.sub(r'\s+', ' ', k[0])   # a no-break space in the English is a space here
+        if k[0] in T[sec]: sys.exit('l10n: %s: quotes.txt line %d: %s is given twice' % (lang, n, k[0]))
+        T[sec][k[0]] = k[1]
+    Q = json.load(open(os.path.join(ROOT, 'src', 'data', 'X.json'), encoding='utf-8'))['quotes']
+    have = {fp(q['q']) for q in Q}
+    for h in T['quotes']:
+        if h not in have: sys.exit('l10n: %s: quotes.txt: no English quote has the fingerprint %s (changed or removed)' % (lang, h))
+    def part(x):
+        if x in T['names']: return T['names'][x]
+        miss = [w for w in re.findall(r"[A-Za-z’']+", x) if not re.fullmatch(r'[IVXLCDM]+', w) and w not in T['words']]
+        if miss: sys.exit('l10n: %s: quotes.txt has no translation for "%s" (in ## names, or the words %s in ## words)' % (lang, x, miss))
+        return re.sub(r"[A-Za-z’']+", lambda m: T['words'].get(m.group(0), m.group(0)), x)
+    def name(x):   # a whole name, or else each part between ", " and ".—" ("Book II, Chap. I.—On Eating")
+        x = re.sub(r'\s+', ' ', x or '')
+        if not x or x in T['names']: return T['names'].get(x, x)
+        y = ''.join(part(y) if i % 2 == 0 else y for i, y in enumerate(re.split(r'(, |\.—|\. \()', x)))
+        return (y[:1].upper() + y[1:]).replace(', ', '، ' if lang == 'ar' else ', ')
+    out = []
+    for q in Q:
+        t = T['quotes'].get(fp(q['q']))
+        if t is None: out.append(0); continue
+        got = re.findall(r'\d+', t)
+        for num in re.findall(r'(?<!\w)\d+(?!\w)', q['q']):
+            if num not in got: sys.exit('l10n: %s: the quote "%s…" has lost the number %s' % (lang, q['q'][:40], num))
+            got.remove(num)
+        out.append([t, name(q['a']), name(q['w']), name(q.get('c', ''))])
+    return out
 
 def prayers(lang):
     """Our translation of the prayers that have their own text: {id: [title, source, note, text]} (see above)."""
@@ -176,6 +223,7 @@ def build(lang):
             'otd': {x: t['days'][fp(x)][0] for x in OT if fp(x) in t['days']},
             'votd': bible(lang, t['books']) if t['books'] else None,
             'prx': prayers(lang),
+            'qx': quotes(lang),
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 

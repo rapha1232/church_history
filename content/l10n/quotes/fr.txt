@@ -1,0 +1,284 @@
+# Notre traduction des citations du jour (faite avec l’aide de l’IA). Built by tools/l10n.py; see its docstring.
+
+## names
+John Chrysostom | Jean Chrysostome
+Augustine of Hippo | Augustin d’Hippone
+Cyprian of Carthage | Cyprien de Carthage
+Basil of Caesarea | Basile de Césarée
+Clement of Alexandria | Clément d’Alexandrie
+John of Damascus | Jean Damascène
+Leo the Great | Léon le Grand
+Lactantius | Lactance
+Jerome | Jérôme
+Ambrose of Milan | Ambroise de Milan
+John Cassian | Jean Cassien
+Gregory the Great | Grégoire le Grand
+Gregory of Nazianzus | Grégoire de Nazianze
+Ephrem the Syrian | Éphrem le Syrien
+Cyril of Jerusalem | Cyrille de Jérusalem
+Clement of Rome | Clément de Rome
+Aphrahat | Aphraate
+Ignatius of Antioch | Ignace d’Antioche
+Hilary of Poitiers | Hilaire de Poitiers
+Origen | Origène
+Athanasius of Alexandria | Athanase d’Alexandrie
+Gregory of Nyssa | Grégoire de Nysse
+Tertullian | Tertullien
+Irenaeus of Lyon | Irénée de Lyon
+Epistle to Diognetus | Épître à Diognète
+Justin Martyr | Justin Martyr
+Polycarp of Smyrna | Polycarpe de Smyrne
+Vincent of Lérins | Vincent de Lérins
+Sulpicius Severus | Sulpice Sévère
+Homilies on the Statues | Homélies sur les statues
+Enchiridion | Enchiridion
+Homilies on Acts | Homélies sur les Actes
+On Patience | De la patience
+Epistles | Épîtres
+Letters | Lettres
+To the Senate of Samosata | Au sénat de Samosate
+Stromata | Stromates
+Confessions | Confessions
+The Instructor | Le Pédagogue
+An Exact Exposition of the Orthodox Faith | Exposition exacte de la foi orthodoxe
+Concerning Providence | De la providence
+Tractates on the Gospel of John | Traités sur l’Évangile de Jean
+On the Unity of the Church | De l’unité de l’Église
+Expositions on the Psalms | Commentaires sur les Psaumes
+Sermons | Sermons
+The Divine Institutes | Les Institutions divines
+The Epitome of the Divine Institutes | Épitomé des Institutions divines
+Soliloquies | Soliloques
+Concerning Virgins | Des vierges
+Conferences | Conférences
+Concerning Repentance | De la pénitence
+Pastoral Rule | Règle pastorale
+The Book of Pastoral Rule | Le livre de la Règle pastorale
+Orations | Discours
+The Oration on Holy Baptism | Discours sur le saint baptême
+Homilies on 2 Timothy | Homélies sur 2 Timothée
+Three Homilies | Trois homélies
+Homilies on the First Epistle of John | Homélies sur la Première Épître de Jean
+Homilies on Philippians | Homélies sur les Philippiens
+Catechetical Lectures | Catéchèses
+First Epistle to the Corinthians | Première lettre aux Corinthiens
+Immense is this | Immense est cette…
+Sermons on New Testament Lessons | Sermons sur des lectures du Nouveau Testament
+Homilies on Ephesians | Homélies sur les Éphésiens
+Demonstrations | Démonstrations
+An Address to Demetrianus | À Démétrien
+Of Monks | Des moines
+Homilies on 1 Timothy | Homélies sur 1 Timothée
+To Bosporius | À Bosporius
+Bishop of Colonia | évêque de Colonia
+Homilies on Matthew | Homélies sur Matthieu
+Institutes | Institutions
+Epistle to the Ephesians | Lettre aux Éphésiens
+The glory of the | La gloire du…
+On the Trinity | De la Trinité
+On the Holy Trinity | De la sainte Trinité
+On the Duties of the Clergy | Des devoirs des clercs
+De Trinitate or On the Trinity | De Trinitate ou De la Trinité
+Against Celsus | Contre Celse
+The City of God | La Cité de Dieu
+On the Holy Spirit | Du Saint-Esprit
+On the Incarnation | De l’incarnation
+On the Incarnation of the Word | De l’incarnation du Verbe
+On Works and Alms | Des œuvres et de l’aumône
+Nineteen Hymns on the Nativity | Dix-neuf hymnes sur la Nativité
+On the Mortality | De la mortalité
+On Virginity | De la virginité
+Apology | Apologétique
+Homilies on Hebrews | Homélies sur les Hébreux
+On the Lapsed | Des apostats (De lapsis)
+Against Heresies | Contre les hérésies
+Proof that God did not | Preuve que Dieu n’a pas…
+To Patrophilus | À Patrophile
+bishop of Ægæ | évêque d’Èges
+On Admonition and Repentance | De l’admonition et de la pénitence
+On the Arrival of the Egyptians | Sur l’arrivée des Égyptiens
+Life of Antony | Vie d’Antoine
+Vita Antoni.) | Vita Antoni.)
+God showed himself | Dieu s’est montré
+Homilies on Titus | Homélies sur Tite
+The relation of | La relation de…
+On the Advantage of Patience | Du bienfait de la patience
+First Apology | Première apologie
+The demons misrepresent | Les démons travestissent…
+To Ascholius | À Ascholius
+bishop of Thessalonica | évêque de Thessalonique
+Epistle to the Magnesians | Lettre aux Magnésiens
+Preserve harmony | Gardez la concorde
+To a Widow | À une veuve
+Homilies on the Corinthians | Homélies sur les lettres aux Corinthiens
+Homilies on Romans | Homélies sur les Romains
+On the Lord's Prayer | Sur l’Oraison dominicale
+Homilies on John | Homélies sur Jean
+On Eating | Du manger
+Exhortation to the Heathen | Protreptique (Exhortation aux païens)
+Admonition to the Young | Exhortation aux jeunes gens
+On Repentance | De la pénitence
+On Christian Doctrine | De la doctrine chrétienne
+On the Priesthood | Sur le sacerdoce
+On the Dress of Virgins | De la tenue des vierges
+Gimel | Guimel
+To the wife of Nectarius | À l’épouse de Nectaire
+On the Mysteries | Des mystères
+Epistle to the Philippians | Lettre aux Philippiens
+Exhortation to various | Exhortation à diverses…
+Let the members of | Que les membres de…
+Who Is the Rich Man That Shall Be Saved? | Quel riche sera sauvé ?
+Elucidations | Éclaircissements
+Let us admonish and | Exhortons-nous et…
+To Chilo | À Chilon
+his disciple | son disciple
+Homilies on Colossians | Homélies sur les Colossiens
+Basil to Gregory | Basile à Grégoire
+On the words | Sur les mots
+Crucified and Buried | Crucifié et enseveli
+First Lecture on the Mysteries | Première catéchèse mystagogique
+Commonitory | Commonitorium
+Against The Arians | Contre les ariens
+and Concerning Himself | et sur lui-même
+Let us also draw near | Approchons-nous aussi…
+Our Lord’s Sermon on the Mount | Le Sermon du Seigneur sur la montagne
+Let us do those things | Faisons ce qui…
+The Nisibene Hymns | Hymnes de Nisibe
+The order of ministers | L’ordre des ministres
+Against the Heathen | Contre les païens
+Contra Gentes | Contra Gentes
+Against the Heathen.) | Contre les païens.)
+To Sophronius | À Sophrone
+the bishop | l’évêque
+We must adhere to those | Il faut s’attacher à ceux qui…
+An exhortation to | Exhortation à…
+On Jealousy and Envy | De la jalousie et de l’envie
+Homilies on Philemon | Homélies sur Philémon
+On the Catechising of the Uninstructed | De la catéchèse des débutants
+To Eustathius the Physician | À Eustathe le médecin
+To a fallen virgin | À une vierge déchue
+Of wisdom and foolishness | De la sagesse et de la folie
+To Atarbius | À Atarbius
+Let us obey God | Obéissons à Dieu
+To Antiochus | À Antiochus
+Perfect knowledge | La connaissance parfaite
+Concerning Prescience and Predestination | De la prescience et de la prédestination
+On the Ten Points of Doctrine | Des dix points de la doctrine
+Concerning our Lord's Praying | De la prière de notre Seigneur
+Epistle to the Romans | Lettre aux Romains
+Allow me to fall a prey | Laissez-moi être la proie…
+To the monks harassed by the Arians | Aux moines harcelés par les ariens
+Continuation of the Discourse on the Holy Ghost | Suite du discours sur le Saint-Esprit
+Without address.  Commendatory | Sans destinataire. De recommandation
+To the heretic Simplicia | À l’hérétique Simplicia
+Life of St Martin | Vie de saint Martin
+On the Life of St. Martin | Sur la vie de saint Martin
+Deviations of heretics | Les déviations des hérétiques
+On Baptism | Du baptême
+
+## words
+Chapter | chapitre
+Chap | chap
+Book | livre
+Homily | homélie
+Letter | lettre
+Sermon | sermon
+Tractate | traité
+Division | division
+Oration | discours
+Hymn | hymne
+Section | section
+Sections | sections
+Part | partie
+Conference | conférence
+Epistle | épître
+Psalm | Psaume
+Lecture | catéchèse
+Demonstration | démonstration
+on | sur
+John | Jean
+Timothy | Timothée
+by | par
+and | et
+
+## quotes
+0f139c6d | Toi aussi, combats jusqu’à la mort pour la vérité, et Dieu combattra pour toi !
+920cbf18 | Il faut donc comprendre que les mérites de l’homme sont eux-mêmes un don de Dieu, de sorte que, lorsqu’ils obtiennent la récompense de la vie éternelle, ce n’est rien d’autre que grâce pour grâce.
+d683724f | Dieu ne cherche qu’une occasion de notre part, et il répand de ses greniers ses bénédictions.
+835b5014 | Crions donc avec l’esprit de charité, et jusqu’à ce que nous parvenions à l’héritage où nous demeurerons toujours, soyons patients dans la souffrance par l’amour qui convient aux enfants libres, non par la crainte qui convient aux esclaves.
+e36c06b3 | Nous accordons la paix, non pour le repos, mais pour le champ de bataille.
+c0f79eec | Pour tous ceux qui s’efforcent sincèrement vers quelque bien, l’affliction qu’ils endurent à cause de leur espérance en Dieu est comme la fournaise pour l’or.
+43ab5c52 | Dieu, qui est Père et bon par essence et le montre dans les faits, demeure immuable dans la même bonté.
+13ce4de2 | Seigneur mon Dieu, à qui je dois tout service humble et simple, par quelles suggestions subtiles l’ennemi me pousse à te demander quelque signe !
+16e5ac4b | Ô chœur de la paix, engendré par le Christ, ô peuple chaste, chantons ensemble le Dieu de la paix.
+d2b6e4f1 | Dieu est donc à la fois Créateur et Providence, et sa puissance de créer, de conserver et de pourvoir n’est rien d’autre que sa bonne volonté.
+cc728a96 | De même donc, nous aussi, repentants de nos péchés, renonçant à nos iniquités, purifiés par le baptême, nous revenons en hâte à la lumière éternelle, enfants vers le Père.
+20178d57 | Que les hommes ne se réjouissent pas d’une descendance temporelle, mais qu’ils exultent s’ils sont unis à Dieu en esprit.
+afed3d1d | Dieu est un, et le Christ est un, et son Église est une, et la foi est une, et le peuple est uni en l’unité solide d’un corps par le ciment de la concorde.
+1fe97b8e | Il faut implorer la miséricorde de Dieu, pour qu’il donne l’intelligence pour condamner ces choses, la volonté de les fuir et la miséricorde pour les pardonner.
+fa12d4cf | Souviens-toi que tu as été arraché à la puissance des ténèbres et conduit dans la lumière et le royaume de Dieu.
+98546668 | Nous parlons manifestement plus juste, nous qui disons que l’une est la voie de la vie, l’autre celle de la mort.
+bfe6aee4 | Je ne vois rien d’autre que l’âme, sinon Dieu, en quoi je croie que l’intelligence existe.
+38714313 | Tourne vers le Seigneur le corps et l’esprit, vaincs la colère par la patience, aime la connaissance de l’Écriture, et tu n’aimeras plus les péchés de la chair.
+9015883f | Fais l’aumône, rachète tes péchés, que le pauvre se réjouisse de ta générosité, afin que toi aussi tu te réjouisses de la grâce de Dieu.
+22646174 | Le juste jugement de Dieu contre le péché est annoncé pour que nous l’évitions par des œuvres de miséricorde et d’amour.
+fb9f55a3 | Moi donc, ô ma Louange et ma Vie, Dieu de mon cœur, laissant un instant de côté ses bonnes œuvres, dont je te rends grâce avec joie, je te supplie maintenant pour les péchés de ma mère.
+ba00cf8d | Je désire et je crains à la fois de mourir, car je ne rencontre pas la mort, je la cherche.
+962aea9f | Le Christ ne contraint donc personne, par l’obligation d’un commandement, à ces hauts sommets du bien, mais il les stimule par la puissance du libre arbitre et les y pousse par de sages conseils et le désir de la perfection.
+2332d2ef | Célébrons donc la fête avec de bonnes nourritures, faisant pénitence et pourtant joyeux de notre rédemption, car aucune nourriture n’est plus douce que la bonté et la douceur.
+abfbdd72 | Celui qui afflige son corps mais abandonne la concorde loue Dieu avec le tambourin, mais ne le loue pas avec le chœur.
+447aa2b1 | Rien n’est grand aux yeux de Dieu, sinon ce que le pauvre aussi peut donner, afin que, là encore, le pauvre ne soit pas devancé, car il ne peut rivaliser avec le riche.
+e17e2bb2 | Ne nous méprisons donc pas les uns les autres, car c’est une mauvaise école que celle qui nous apprend à mépriser Dieu.
+6f2ac588 | Notre Seigneur a lancé cette parole comme une flèche, et il a mis à sa pointe, comme barbelure, la réconciliation.
+6b9297e4 | Le mariage n’aurait pas été vénérable s’il n’avait porté pour Dieu et pour la vie un fruit virginal.
+8492f704 | Le Seigneur a versé son sang pour nous, nous a rachetés, a changé notre espérance.
+7b910cca | Versons des larmes qui soient les semences d’une grande joie, et ne rions pas de ce rire qui nous vaut le grincement de dents.
+fc7bbbf1 | Tout en étant sur la terre, tu es au ciel, si tu aimes Dieu.
+ebbc27e7 | Redresse ta raison vers la piété, soumets-toi aux commandements de Dieu, et aucun de ces membres ne péchera en agissant et en servant aux usages pour lesquels ils ont été faits.
+1a194fd6 | La vie dans l’immortalité, la splendeur dans la justice, la vérité dans la pleine confiance, la foi dans l’assurance, la maîtrise de soi dans la sainteté !
+b5aa3bfc | Écoutons, pour que les pécheurs ne désespèrent pas, pour qu’ils ne cessent pas de prier Dieu parce qu’ils ne sont pas sans péché.
+023ddce0 | Par le rejet obstiné de la grâce de Dieu, les hommes changent sa miséricorde en rigueur et en sévérité.
+82186d01 | La paix, lien d’une société sainte, union spirituelle, édifice de pierres vivantes.
+57a3cca6 | Le jeûne de l’oreille consiste à refuser d’accueillir les médisances et les calomnies.
+f92cb5dc | Ne crains pas quand tu es dans la détresse, comme si le Seigneur n’était pas avec toi.
+c528d9f4 | Le Christ est cette sanctification sans laquelle nul ne verra la face de Dieu.
+15bdc13c | Tout homme mauvais ou bien vit pour être corrigé, ou bien vit pour qu’un homme bon soit éprouvé par lui.
+6e3fc4c4 | Rien n’est plus noble que de souffrir quelque mal pour le Christ.
+f42f05cc | Apprenez donc, frères, à chercher la vie éternelle, où vous ne supporterez rien de tout cela, mais régnerez avec Dieu pour toujours.
+093bc253 | Les hommes droits, justes, bons et sages ne craignent ni ne tremblent devant la mort, à cause de la grande espérance qui est devant eux.
+b2d628ef | Toute âme qui se sait privée de tout secours, sauf de Dieu seul, est veuve.
+506083f9 | Armons-nous, frères bien-aimés, de toutes nos forces, et préparons-nous au combat avec un esprit incorruptible, une foi saine, un courage dévoué.
+23b20f41 | Le désir d’être craint et aimé des hommes, sans autre but que d’y goûter une joie qui n’en est pas une, est une vie misérable et une ostentation indigne.
+e77c9fff | Ne regardons pas ce qui est derrière, où le diable nous rappelle, mais ce qui est devant, où le Christ nous appelle.
+a2396ed7 | C’est en vain que le corps est épuisé par l’abstinence si l’esprit, livré aux passions désordonnées, se dissipe dans les vices.
+5c35496e | Le chemin de la miséricorde de Dieu est ouvert, et l’accès est facile à ceux qui cherchent et saisissent la vérité.
+fc2ce43d | Il nous est ordonné de ne pas rendre le mal pour le mal, mais de vaincre le mal par le bien, d’être rassasiés d’outrages et de tendre l’autre joue à celui qui frappe.
+a00261f3 | La vertu du corps consiste donc en ceci : sa soumission à l’âme, puisque la chair, d’elle-même, n’est ni bonne ni mauvaise.
+886a2a91 | Qu’il y ait la paix entre nous, afin que nous soyons appelés frères du Christ.
+30a20ef7 | Les désirs sont des épines, et comme celui qui touche des épines se déchire la main et se blesse, ainsi celui qui tombe dans ces convoitises en sera blessé et se transpercera l’âme de douleurs.
+5fd17911 | Je me retirerai vers Dieu, qui seul est pur et sans ruse.
+7f99c725 | L’homme qui s’est élevé en haut n’admirera plus rien dans les affaires de cette vie.
+47ab911a | Nous nous fions donc sans crainte à la parole de celui qui ne peut tromper.
+e45080fc | Ne crains donc pas que ton honneur soit rabaissé si tu t’abaisses, car c’est ainsi que ta gloire est plus élevée, c’est ainsi qu’elle grandit.
+c22233b0 | Nous n’aurons aucun ennemi extérieur à craindre si ce qui est au-dedans est vaincu et soumis à l’esprit.
+ccbe4a00 | Là où est la crainte, il y a le zèle de l’aumône, l’ardeur de la prière, des larmes chaudes et fréquentes, et des gémissements pleins de componction.
+e5c62299 | Prenons garde cependant que personne ne suppose que les péchés graves, tels qu’en commettent ceux qui n’hériteront pas du royaume de Dieu, puissent être commis chaque jour et expiés chaque jour par l’aumône.
+f8cf7828 | Que mon esprit soit compté pour rien à cause de la croix, qui est un scandale pour ceux qui ne croient pas, mais pour nous salut et vie éternelle.
+c85307f2 | Il nous faut donc trouver ce qui peut à juste titre s’appeler l’image de Dieu, non dans le fait de tenir, contempler et aimer cette foi qui n’existera pas toujours, mais dans ce qui existera toujours.
+7d9d3291 | Il faut garder un certain ordre dans la vie, en sorte que le fondement soit posé par nos premiers sentiments de modestie, car elle est l’amie et l’alliée de la tranquillité de l’âme.
+acdd8555 | Dieu est venu humblement, afin de guérir l’homme d’une si grande blessure d’orgueil.
+88557442 | Le corps, de lui-même, n’a d’autres larmes que celles qu’il verse sur l’ordre de l’âme affligée.
+cacdca2a | Le Christ nous a donc donné un commandement nouveau : que nous nous aimions les uns les autres, comme lui aussi nous a aimés.
+f3614f46 | Dieu le Verbe a été envoyé en effet comme médecin pour les pécheurs, mais comme maître des mystères divins pour ceux qui sont déjà purs et ne pèchent plus.
+bdb90e08 | Prends garde au lien de ta paix, prends garde à la promesse de ta vie.
+e8415d8d | Cachons donc nous aussi notre vie à l’exemple du Christ, fuyons la vantardise, ne désirons pas nous faire connaître.
+981ff33e | Le soldat du Christ avance à travers la bonne et la mauvaise réputation, l’une à sa droite, l’autre à sa gauche.
+c986bd74 | Que toute la joie soit dans l’espérance à venir, et tout le désir dans la vie éternelle.
+f0042a65 | Dieu a donné la sagesse à tous également, pour qu’ils puissent examiner ce qu’ils n’ont pas entendu et peser ce qu’ils ont entendu.
+e83dfec5 | Que la foi soit avec toi, et Dieu est avec toi dans ta détresse.
+7a9c4ad0 | La persécution ne diminue pas l’Église, elle l’accroît, et le champ du Seigneur se couvre d’une moisson toujours plus riche, tandis que les grains, tombant un à un, lèvent et se multiplient au centuple.
+d9c0fafc | Il nous est prescrit d’aimer ce bien de tout notre cœur, de toute notre âme, de toutes nos forces.
+cff62cdf | La colère combat contre la douceur, l’amour de l’argent contre son mépris, l’envie contre la bonté du cœur.
+662b3c80 | Crions, tant que nous sommes pauvres, jusqu’à ce que nous soyons enrichis de cet héritage.
+2125ef28 | Le corps mort que l’on revêt d’un vêtement fleuri n’en tire aucun profit, et quand un corps florissant revêt une âme morte, l’âme n’en tire aucun profit.
+1bdcc0dc | Les corps célestes n’exercent aucune domination les uns sur les autres, car l’ambition ne les meut pas, mais tous s’inclinent devant Dieu et lui rendent également la crainte qui lui est due comme Maître et la gloire qui lui revient comme Créateur.

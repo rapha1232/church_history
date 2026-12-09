@@ -1,0 +1,284 @@
+# Nuestra traducción de las citas del día (hecha con ayuda de IA). Built by tools/l10n.py; see its docstring.
+
+## names
+John Chrysostom | Juan Crisóstomo
+Augustine of Hippo | Agustín de Hipona
+Cyprian of Carthage | Cipriano de Cartago
+Basil of Caesarea | Basilio de Cesarea
+Clement of Alexandria | Clemente de Alejandría
+John of Damascus | Juan Damasceno
+Leo the Great | León Magno
+Lactantius | Lactancio
+Jerome | Jerónimo
+Ambrose of Milan | Ambrosio de Milán
+John Cassian | Juan Casiano
+Gregory the Great | Gregorio Magno
+Gregory of Nazianzus | Gregorio Nacianceno
+Ephrem the Syrian | Efrén el Sirio
+Cyril of Jerusalem | Cirilo de Jerusalén
+Clement of Rome | Clemente de Roma
+Aphrahat | Afraates
+Ignatius of Antioch | Ignacio de Antioquía
+Hilary of Poitiers | Hilario de Poitiers
+Origen | Orígenes
+Athanasius of Alexandria | Atanasio de Alejandría
+Gregory of Nyssa | Gregorio de Nisa
+Tertullian | Tertuliano
+Irenaeus of Lyon | Ireneo de Lyon
+Epistle to Diognetus | Epístola a Diogneto
+Justin Martyr | Justino Mártir
+Polycarp of Smyrna | Policarpo de Esmirna
+Vincent of Lérins | Vicente de Lerins
+Sulpicius Severus | Sulpicio Severo
+Homilies on the Statues | Homilías sobre las estatuas
+Enchiridion | Enquiridión
+Homilies on Acts | Homilías sobre los Hechos
+On Patience | Sobre la paciencia
+Epistles | Epístolas
+Letters | Cartas
+To the Senate of Samosata | Al senado de Samosata
+Stromata | Stromata
+Confessions | Confesiones
+The Instructor | El Pedagogo
+An Exact Exposition of the Orthodox Faith | Exposición exacta de la fe ortodoxa
+Concerning Providence | Sobre la providencia
+Tractates on the Gospel of John | Tratados sobre el Evangelio de Juan
+On the Unity of the Church | Sobre la unidad de la Iglesia
+Expositions on the Psalms | Comentarios a los Salmos
+Sermons | Sermones
+The Divine Institutes | Las instituciones divinas
+The Epitome of the Divine Institutes | Epítome de las instituciones divinas
+Soliloquies | Soliloquios
+Concerning Virgins | Sobre las vírgenes
+Conferences | Colaciones
+Concerning Repentance | Sobre la penitencia
+Pastoral Rule | Regla pastoral
+The Book of Pastoral Rule | El libro de la regla pastoral
+Orations | Discursos
+The Oration on Holy Baptism | Discurso sobre el santo bautismo
+Homilies on 2 Timothy | Homilías sobre 2 Timoteo
+Three Homilies | Tres homilías
+Homilies on the First Epistle of John | Homilías sobre la Primera Epístola de Juan
+Homilies on Philippians | Homilías sobre Filipenses
+Catechetical Lectures | Catequesis
+First Epistle to the Corinthians | Primera carta a los Corintios
+Immense is this | Inmensa es esta…
+Sermons on New Testament Lessons | Sermones sobre lecturas del Nuevo Testamento
+Homilies on Ephesians | Homilías sobre Efesios
+Demonstrations | Demostraciones
+An Address to Demetrianus | A Demetriano
+Of Monks | Sobre los monjes
+Homilies on 1 Timothy | Homilías sobre 1 Timoteo
+To Bosporius | A Bosporio
+Bishop of Colonia | obispo de Colonia
+Homilies on Matthew | Homilías sobre Mateo
+Institutes | Instituciones
+Epistle to the Ephesians | Carta a los Efesios
+The glory of the | La gloria del…
+On the Trinity | Sobre la Trinidad
+On the Holy Trinity | Sobre la Santísima Trinidad
+On the Duties of the Clergy | Sobre los deberes de los clérigos
+De Trinitate or On the Trinity | De Trinitate o Sobre la Trinidad
+Against Celsus | Contra Celso
+The City of God | La ciudad de Dios
+On the Holy Spirit | Sobre el Espíritu Santo
+On the Incarnation | Sobre la encarnación
+On the Incarnation of the Word | Sobre la encarnación del Verbo
+On Works and Alms | Sobre las obras y la limosna
+Nineteen Hymns on the Nativity | Diecinueve himnos sobre la Natividad
+On the Mortality | Sobre la mortalidad
+On Virginity | Sobre la virginidad
+Apology | Apología
+Homilies on Hebrews | Homilías sobre Hebreos
+On the Lapsed | Sobre los caídos
+Against Heresies | Contra las herejías
+Proof that God did not | Prueba de que Dios no…
+To Patrophilus | A Patrófilo
+bishop of Ægæ | obispo de Egas
+On Admonition and Repentance | Sobre la amonestación y la penitencia
+On the Arrival of the Egyptians | Sobre la llegada de los egipcios
+Life of Antony | Vida de Antonio
+Vita Antoni.) | Vita Antoni.)
+God showed himself | Dios se mostró
+Homilies on Titus | Homilías sobre Tito
+The relation of | La relación de…
+On the Advantage of Patience | Sobre el bien de la paciencia
+First Apology | Primera apología
+The demons misrepresent | Los demonios tergiversan…
+To Ascholius | A Ascolio
+bishop of Thessalonica | obispo de Tesalónica
+Epistle to the Magnesians | Carta a los Magnesios
+Preserve harmony | Conservad la concordia
+To a Widow | A una viuda
+Homilies on the Corinthians | Homilías sobre las cartas a los Corintios
+Homilies on Romans | Homilías sobre Romanos
+On the Lord's Prayer | Sobre el Padrenuestro
+Homilies on John | Homilías sobre Juan
+On Eating | Sobre el comer
+Exhortation to the Heathen | Exhortación a los paganos
+Admonition to the Young | Exhortación a los jóvenes
+On Repentance | Sobre la penitencia
+On Christian Doctrine | Sobre la doctrina cristiana
+On the Priesthood | Sobre el sacerdocio
+On the Dress of Virgins | Sobre el vestido de las vírgenes
+Gimel | Guímel
+To the wife of Nectarius | A la esposa de Nectario
+On the Mysteries | Sobre los misterios
+Epistle to the Philippians | Carta a los Filipenses
+Exhortation to various | Exhortación a diversas…
+Let the members of | Que los miembros de…
+Who Is the Rich Man That Shall Be Saved? | ¿Qué rico se salvará?
+Elucidations | Aclaraciones
+Let us admonish and | Amonestémonos y…
+To Chilo | A Quilón
+his disciple | su discípulo
+Homilies on Colossians | Homilías sobre Colosenses
+Basil to Gregory | Basilio a Gregorio
+On the words | Sobre las palabras
+Crucified and Buried | Crucificado y sepultado
+First Lecture on the Mysteries | Primera catequesis mistagógica
+Commonitory | Conmonitorio
+Against The Arians | Contra los arrianos
+and Concerning Himself | y sobre sí mismo
+Let us also draw near | Acerquémonos también…
+Our Lord’s Sermon on the Mount | El sermón de la montaña de nuestro Señor
+Let us do those things | Hagamos aquello…
+The Nisibene Hymns | Himnos nisibenos
+The order of ministers | El orden de los ministros
+Against the Heathen | Contra los paganos
+Contra Gentes | Contra Gentes
+Against the Heathen.) | Contra los paganos.)
+To Sophronius | A Sofronio
+the bishop | el obispo
+We must adhere to those | Debemos unirnos a los que…
+An exhortation to | Exhortación a…
+On Jealousy and Envy | Sobre los celos y la envidia
+Homilies on Philemon | Homilías sobre Filemón
+On the Catechising of the Uninstructed | Sobre la catequesis de los principiantes
+To Eustathius the Physician | A Eustacio el médico
+To a fallen virgin | A una virgen caída
+Of wisdom and foolishness | Sobre la sabiduría y la necedad
+To Atarbius | A Atarbio
+Let us obey God | Obedezcamos a Dios
+To Antiochus | A Antíoco
+Perfect knowledge | El conocimiento perfecto
+Concerning Prescience and Predestination | Sobre la presciencia y la predestinación
+On the Ten Points of Doctrine | Sobre los diez puntos de la doctrina
+Concerning our Lord's Praying | Sobre la oración de nuestro Señor
+Epistle to the Romans | Carta a los Romanos
+Allow me to fall a prey | Dejadme ser presa…
+To the monks harassed by the Arians | A los monjes acosados por los arrianos
+Continuation of the Discourse on the Holy Ghost | Continuación del discurso sobre el Espíritu Santo
+Without address.  Commendatory | Sin destinatario. De recomendación
+To the heretic Simplicia | A la hereje Simplicia
+Life of St Martin | Vida de san Martín
+On the Life of St. Martin | Sobre la vida de san Martín
+Deviations of heretics | Las desviaciones de los herejes
+On Baptism | Sobre el bautismo
+
+## words
+Chapter | capítulo
+Chap | cap
+Book | libro
+Homily | homilía
+Letter | carta
+Sermon | sermón
+Tractate | tratado
+Division | división
+Oration | discurso
+Hymn | himno
+Section | sección
+Sections | secciones
+Part | parte
+Conference | conferencia
+Epistle | epístola
+Psalm | Salmo
+Lecture | catequesis
+Demonstration | demostración
+on | sobre
+John | Juan
+Timothy | Timoteo
+by | por
+and | y
+
+## quotes
+0f139c6d | ¡Lucha tú también hasta la muerte por la verdad, y Dios luchará por ti!
+920cbf18 | Hemos de entender, pues, que los méritos del hombre son ellos mismos don de Dios, de modo que, cuando alcanzan la recompensa de la vida eterna, no es sino gracia dada por gracia.
+d683724f | Dios no busca más que una ocasión de nuestra parte, y derrama desde sus graneros sus bendiciones.
+835b5014 | Clamemos, pues, con el espíritu de la caridad, y hasta que lleguemos a la herencia en la que permaneceremos para siempre, seamos pacientes en el sufrimiento por el amor que conviene a los hijos libres, no por el temor que conviene a los esclavos.
+e36c06b3 | Concedemos la paz, no para el descanso, sino para el campo de batalla.
+c0f79eec | Para todos los que se esfuerzan de verdad por algún bien, la aflicción que soportan por su esperanza en Dios es como el horno para el oro.
+43ab5c52 | Dios, que es Padre y bueno por esencia y lo demuestra en los hechos, permanece inmutable en la misma bondad.
+13ce4de2 | ¡Señor Dios mío, a quien debo todo servicio humilde y sencillo, con qué sutiles sugerencias me empuja el enemigo a pedirte alguna señal!
+16e5ac4b | Oh coro de la paz, engendrado por Cristo, oh pueblo casto, cantemos juntos al Dios de la paz.
+d2b6e4f1 | Dios es, pues, Creador y Proveedor, y su poder de crear, de conservar y de proveer no es otra cosa que su buena voluntad.
+cc728a96 | Del mismo modo, pues, también nosotros, arrepentidos de nuestros pecados, renunciando a nuestras iniquidades, purificados por el bautismo, volvemos deprisa a la luz eterna, hijos hacia el Padre.
+20178d57 | No se alegren los hombres por una descendencia temporal, sino gócense si en espíritu están unidos a Dios.
+afed3d1d | Dios es uno, y Cristo es uno, y su Iglesia es una, y la fe es una, y el pueblo está unido en la unidad sólida de un cuerpo por el cemento de la concordia.
+1fe97b8e | Hay que implorar la misericordia de Dios, para que dé entendimiento para condenar estas cosas, voluntad para huir de ellas y misericordia para perdonarlas.
+fa12d4cf | Recuerda que fuiste rescatado del poder de las tinieblas y llevado a la luz y al reino de Dios.
+98546668 | Nosotros hablamos con evidente mayor exactitud cuando decimos que uno es el camino de la vida y el otro el de la muerte.
+bfe6aee4 | No veo nada, fuera del alma, excepto Dios, en lo que crea que exista el entendimiento.
+38714313 | Dirige el cuerpo y la mente al Señor, vence la ira con la paciencia, ama el conocimiento de la Escritura, y ya no amarás los pecados de la carne.
+9015883f | Da limosna, redime tus pecados, que el pobre se alegre de tu generosidad, para que también tú te alegres de la gracia de Dios.
+22646174 | Se anuncia el justo juicio de Dios contra el pecado para que lo evitemos con obras de misericordia y de amor.
+fb9f55a3 | Yo, pues, oh Alabanza mía y Vida mía, Dios de mi corazón, dejando por un momento a un lado sus buenas obras, por las que te doy gracias con alegría, te suplico ahora por los pecados de mi madre.
+ba00cf8d | Deseo y temo a la vez morir, porque no encuentro la muerte, sino que la busco.
+962aea9f | Cristo no obliga a nadie, con la imposición de un mandato, a esas altas cimas del bien, sino que los estimula con el poder del libre albedrío y los anima con sabios consejos y con el deseo de la perfección.
+2332d2ef | Celebremos, pues, la fiesta con buenos alimentos, haciendo penitencia y a la vez gozosos en nuestra redención, porque ningún alimento es más dulce que la bondad y la mansedumbre.
+abfbdd72 | Quien aflige su cuerpo pero abandona la concordia alaba a Dios con el pandero, pero no lo alaba con el coro.
+447aa2b1 | Nada es grande a los ojos de Dios sino lo que también el pobre puede dar, para que tampoco aquí el pobre quede atrás, pues no puede competir con el rico.
+e17e2bb2 | No nos despreciemos, pues, unos a otros, porque es mala escuela la que nos enseña a despreciar a Dios.
+6f2ac588 | Nuestro Señor lanzó esta palabra como una flecha, y puso en su punta, como lengüeta, la reconciliación.
+6b9297e4 | El matrimonio no habría sido venerable si no hubiera dado a Dios y a la vida un fruto virgen.
+8492f704 | El Señor derramó su sangre por nosotros, nos redimió, cambió nuestra esperanza.
+7b910cca | Derramemos lágrimas que sean semilla de gran alegría, y no riamos con esa risa que nos trae el rechinar de dientes.
+fc7bbbf1 | Aun estando en la tierra, estás en el cielo si amas a Dios.
+ebbc27e7 | Corrige tu razón hacia la piedad, sométete a los mandamientos de Dios, y ninguno de estos miembros pecará al obrar y servir en los usos para los que fueron hechos.
+1a194fd6 | ¡Vida en la inmortalidad, esplendor en la justicia, verdad en la confianza plena, fe en la seguridad, dominio de sí en la santidad!
+b5aa3bfc | Escuchemos, para que los pecadores no desesperen, para que no dejen de orar a Dios por no estar sin pecado.
+023ddce0 | Por el rechazo obstinado de la gracia de Dios, los hombres convierten su misericordia en rigor y severidad.
+82186d01 | La paz, vínculo de una sociedad santa, unión espiritual, edificio de piedras vivas.
+57a3cca6 | El ayuno del oído consiste en negarse a recibir maledicencias y calumnias.
+f92cb5dc | No temas cuando estés en apuros, como si el Señor no estuviera contigo.
+c528d9f4 | Cristo es aquella santificación sin la cual nadie verá el rostro de Dios.
+15bdc13c | Todo hombre malo o vive para ser corregido, o vive para que por él se ejercite un hombre bueno.
+6e3fc4c4 | Nada hay más noble que sufrir cualquier mal por amor de Cristo.
+f42f05cc | Aprended, pues, hermanos, a buscar la vida eterna, donde no soportaréis todo esto, sino que reinaréis con Dios para siempre.
+093bc253 | Los rectos, los justos, los buenos y los sabios no temen ni tiemblan ante la muerte, por la gran esperanza que tienen delante.
+b2d628ef | Toda alma que se sabe privada de toda ayuda, excepto la de Dios solo, es viuda.
+506083f9 | Armémonos, amados hermanos, con todas nuestras fuerzas, y preparémonos para la lucha con una mente incorrupta, con una fe sana, con un valor entregado.
+23b20f41 | El deseo de ser temido y amado por los hombres, sin otro fin que sentir en ello una alegría que no es alegría, es una vida miserable y una ostentación indecorosa.
+e77c9fff | No miremos lo que queda atrás, adonde el diablo nos llama, sino lo que está delante, adonde Cristo nos llama.
+a2396ed7 | En vano se consume el cuerpo con la abstinencia si la mente, entregada a pasiones desordenadas, se disipa en los vicios.
+5c35496e | El camino hacia la misericordia de Dios está abierto, y el acceso es fácil para los que buscan y alcanzan la verdad.
+fc2ce43d | Se nos manda no devolver mal por mal, sino vencer el mal con el bien, saciarnos de injurias y presentar la otra mejilla a quien nos golpea.
+a00261f3 | La virtud del cuerpo consiste, pues, en esto: en su sumisión al alma, ya que la carne por sí misma no es ni buena ni mala.
+886a2a91 | Haya paz entre nosotros, para que seamos llamados hermanos de Cristo.
+30a20ef7 | Los deseos son espinas, y así como quien toca espinas se hiere la mano y se hace llagas, así quien cae en estas concupiscencias será herido por ellas y traspasará su alma de dolores.
+5fd17911 | Me retiraré hacia Dios, el único que es puro y sin engaño.
+7f99c725 | El hombre que ha subido a lo alto ya no admirará nada de los asuntos de esta vida.
+47ab911a | Confiamos, pues, sin temor en la palabra de Aquel que no puede engañar.
+e45080fc | No temas, pues, que tu honor quede rebajado si te humillas, porque así tu gloria se eleva más, así se hace mayor.
+c22233b0 | No tendremos que temer a ningún enemigo de fuera si lo que está dentro es vencido y sometido al espíritu.
+ccbe4a00 | Donde hay temor, hay celo en dar limosna, intensidad en la oración, lágrimas cálidas y frecuentes, y gemidos llenos de compunción.
+e5c62299 | Hemos de cuidar, sin embargo, de que nadie suponga que los pecados graves, como los que cometen quienes no heredarán el reino de Dios, puedan cometerse cada día y expiarse cada día con limosnas.
+f8cf7828 | Sea mi espíritu tenido por nada por amor de la cruz, que es piedra de tropiezo para los que no creen, pero para nosotros salvación y vida eterna.
+c85307f2 | Hemos de hallar, pues, lo que con propiedad puede llamarse imagen de Dios, no en el tener, contemplar y amar esa fe que no existirá siempre, sino en aquello que existirá siempre.
+7d9d3291 | Hemos de guardar cierto orden en la vida, de modo que se ponga el fundamento con nuestros primeros sentimientos de modestia, porque esta es amiga y aliada de la serenidad del alma.
+acdd8555 | Dios vino humildemente, para sanar al hombre de tan gran herida de soberbia.
+88557442 | El cuerpo, por sí mismo, no tiene más lágrimas que las que derrama por orden del alma afligida.
+cacdca2a | Cristo nos ha dado, pues, un mandamiento nuevo: que nos amemos unos a otros, como también él nos ha amado.
+f3614f46 | Dios el Verbo fue enviado, en efecto, como médico para los pecadores, pero como maestro de los misterios divinos para los que ya son puros y no pecan más.
+bdb90e08 | Atiende al vínculo de tu paz, atiende a la promesa de tu vida.
+e8415d8d | Ocultemos, pues, también nosotros nuestra vida a ejemplo de Cristo, huyamos de la jactancia, no deseemos darnos a conocer.
+981ff33e | El soldado de Cristo avanza en la buena fama y en la mala, la una a la derecha y la otra a la izquierda.
+c986bd74 | Que toda la alegría sea de la esperanza futura, y todo el deseo, de la vida eterna.
+f0042a65 | Dios ha dado la sabiduría a todos por igual, para que puedan investigar lo que no han oído y sopesar lo que han oído.
+e83dfec5 | Que la fe esté contigo, y Dios estará contigo en tu aflicción.
+7a9c4ad0 | La persecución no disminuye la Iglesia, sino que la aumenta, y el campo del Señor se cubre de una cosecha cada vez más rica, mientras los granos, que caen uno a uno, brotan y se multiplican al ciento por uno.
+d9c0fafc | Se nos manda amar este bien con todo nuestro corazón, con toda nuestra alma, con todas nuestras fuerzas.
+cff62cdf | La ira lucha contra la mansedumbre, el amor al dinero contra su desprecio, la envidia contra la bondad de corazón.
+662b3c80 | Clamemos mientras somos pobres, hasta que seamos enriquecidos con aquella herencia.
+2125ef28 | Al cuerpo muerto que se viste con un ropaje florido no le aprovecha, y cuando un cuerpo lozano reviste un alma muerta, al alma no le aprovecha.
+1bdcc0dc | Los cuerpos celestes no ejercen dominio unos sobre otros, porque no los mueve la ambición, sino que todos se inclinan ante Dios y le rinden por igual el temor que se le debe como Señor y la gloria que le corresponde como Creador.
