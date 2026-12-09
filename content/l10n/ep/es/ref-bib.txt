@@ -1,0 +1,123 @@
+# ref-bib · español · traducido del inglés con ayuda de IA
+@ db1c7845
+Referencia
+@ f99dc662
+Bibliografía de las obras citadas, en estilo Chicago, con breves anotaciones. Filtra por tipo o tema, o busca. Cada entrada indica los capítulos que la citan.
+@ f566e6c0
+Cada entrada lleva una etiqueta con el tipo de fuente: <span class="stype off">Texto eclesial oficial</span> publicado por una Iglesia, un concilio o un organismo ecuménico; <span class="stype pri">Fuente primaria / edición</span> edición crítica o traducción de referencia de un texto primario; <span class="stype up">Editorial universitaria</span> publicado por una editorial universitaria tras revisión académica; <span class="stype pr">Revisado por pares</span> revisado por pares; <span class="stype ac">Editorial académica</span> editorial académica o teológica especializada; <span class="stype tr">Editorial general; autor especialista</span> obra de un especialista reconocido en una editorial general; se usa junto a obras académicas, nunca sola. Los criterios se explican en <a href="#method">Método y fuentes</a>.
+@ 34dfb5fa
+Fuentes primarias (ediciones y traducciones)
+@ ee90370c
+Traducción de la historia siríaca de Yahballaha III y Rabban Sauma.
+@ 488cb8ad
+Traducción moderna con comentario; preferible a la versión de los NPNF para un estudio detallado.
+@ bb41ecbd
+Texto siríaco y traducción francesa de los sínodos de la Iglesia del Oriente (410–775).
+@ 5ef3f089
+Dominio público.
+@ 93ee1545
+Los papiros de Elefantina.
+@ 84824260
+Contiene la Fórmula de Hormisdas y la correspondencia de 519.
+@ f914dd6c
+Edición moderna de referencia.
+@ 71055e8a
+Traducción de dominio público usada para las citas de Josefo.
+@ f416bcb2
+Edición y traducción de los certificados conservados.
+@ d8f96137
+Edición inglesa de referencia de las confesiones luteranas.
+@ 2c968b86
+Traducción de dominio público de la estela de Xi’an.
+@ 40bcc33f
+Estableció la autenticidad de la recensión media de Ignacio.
+@ 7a769d51
+La edición de Weimar (WA), citada por volumen y página; WA Br = cartas.
+@ c2638a72
+Traducción anotada con amplias introducciones; la base del estudio moderno de Calcedonia.
+@ 28fe6cda
+Traducciones del Cilindro de Ciro, de las listas de raciones de Joaquín y de otras inscripciones.
+@ 9f066d8c
+Traducciones de dominio público de escritores anteriores a Nicea, entre ellos Clemente, Ignacio, Ireneo, Cipriano y Lactancio.
+@ ef7a3e22
+Traducciones de dominio público usadas para la mayoría de las citas de esta obra. El vol. 14 (ed. H. R. Percival, 1900) contiene los concilios.
+@ 7c99414a
+Textos de dominio público de la Confesión de Augsburgo y de otras confesiones (en línea en CCEL).
+@ 0a802ad0
+La edición crítica de las actas de Éfeso, Calcedonia, Constantinopla II y concilios posteriores.
+@ 2e117e98
+Traducción de dominio público de los Anales 15.44.
+@ e861af2d
+Edición bilingüe de referencia de los decretos de los concilios que la Iglesia católica cuenta como ecuménicos (traducción con derechos de autor; no se cita aquí).
+@ ccb0c71f
+Traducción de dominio público.
+@ 12784c6a
+Los documentos de 1053–54, entre ellos la bula de Humberto y el decreto sinodal de Cerulario.
+@ d10ac7bc
+Estudios académicos
+@ b768ebe9
+La mejor historia breve.
+@ 7de8691a
+El estudio moderno más detallado de 1054.
+@ b3122660
+Su elevada estimación de la mortalidad es discutida.
+@ 61b74c0d
+Ensayo breve y decisivo sobre la terminología y la cristología.
+@ 398c3bfa
+Relato revisionista que pone en duda las fuentes narrativas iconófilas.
+@ e421f998
+Artículo revisado por pares.
+@ 10c5acba
+Un relato magistral de todo el proceso de distanciamiento.
+@ de385fe2
+Desmontó el relato occidental tradicional sobre Focio.
+@ da14439c
+Incluye el ensayo sobre el pan fermentado y el ácimo y el cisma.
+@ 195ccdc7
+Un clásico; hoy se evita su terminología («monofisita»).
+@ 3a3ddbcf
+La historia fundamental, en varios volúmenes, de la cristología.
+@ fb8e688c
+Estudio exhaustivo; fundamental para la revisión del relato «arriano».
+@ c6bbf1bf
+Usa definiciones más amplias que las encuestas basadas en censos; sus cifras son más altas que las de Pew.
+@ 4b0eba45
+Sigue siendo un panorama útil, aunque anticuado en algunos puntos.
+@ 346d235c
+Obra de referencia revisada por pares.
+@ 25ced2a9
+La historia de referencia en un solo volumen.
+@ dea1ba62
+Defiende el pasado monotelita de los maronitas; la historiografía maronita lo rechaza.
+@ 346d235c
+Obra de referencia revisada por pares.
+@ e421f998
+Artículo revisado por pares.
+@ e421f998
+Artículo revisado por pares.
+@ 9bbf9adc
+Argumento clásico de que fueron las Cruzadas, y no 1054, las que hicieron real el cisma.
+@ 371f1928
+Una historia concisa y crítica de un historiador católico de la Iglesia.
+@ 5fd93427
+La historia de referencia de la controversia, desde el Nuevo Testamento hasta el diálogo moderno.
+@ 9f2f9a36
+Fuente de estimaciones de crecimiento muy citadas; su método es discutido.
+@ e421f998
+Artículo revisado por pares.
+@ 346d235c
+Obra de referencia revisada por pares.
+@ 71cdeeec
+Introducción de referencia desde una perspectiva ortodoxa.
+@ 346d235c
+Obra de referencia revisada por pares.
+@ 087c461c
+Documentos eclesiales oficiales
+@ d157313c
+Citado por párrafo. En línea en vatican.va.
+@ a29b12ae
+Citado como DH con número de párrafo. La colección de referencia de textos doctrinales católicos, en latín/griego con inglés.
+@ 715600ea
+Ratificada después por el Consejo Metodista Mundial (2006), la Comunión Mundial de Iglesias Reformadas (2017) y otros.
+@ f614e511
+Fuente de la cifra de 1.406 millones de católicos bautizados a finales de 2023.

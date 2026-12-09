@@ -1,0 +1,123 @@
+# ref-bib · français · traduit de l’anglais avec l’aide de l’IA
+@ db1c7845
+Référence
+@ f99dc662
+Bibliographie des ouvrages cités, au style Chicago, avec de brèves annotations. Filtrez par type ou par thème, ou faites une recherche. Chaque entrée indique les chapitres qui la citent.
+@ f566e6c0
+Chaque entrée porte une étiquette indiquant le type de source : <span class="stype off">Texte ecclésial officiel</span> publié par une Église, un concile ou un organisme œcuménique; <span class="stype pri">Source primaire / édition</span> édition critique ou traduction de référence d’un texte primaire; <span class="stype up">Presses universitaires</span> publié par des presses universitaires après évaluation scientifique; <span class="stype pr">Évalué par les pairs</span> évalué par les pairs; <span class="stype ac">Éditeur universitaire</span> éditeur universitaire ou théologique spécialisé; <span class="stype tr">Éditeur généraliste ; auteur spécialiste</span> ouvrage d’un spécialiste reconnu chez un éditeur généraliste ; utilisé aux côtés d’ouvrages universitaires, jamais seul. Les critères sont expliqués dans <a href="#method">Méthode et sources</a>.
+@ 34dfb5fa
+Sources primaires (éditions et traductions)
+@ ee90370c
+Traduction de l’histoire syriaque de Yahballaha III et de Rabban Sauma.
+@ 488cb8ad
+Traduction moderne avec commentaire ; préférable à la version des NPNF pour une étude détaillée.
+@ bb41ecbd
+Texte syriaque et traduction française des synodes de l’Église de l’Orient (410–775).
+@ 5ef3f089
+Domaine public.
+@ 93ee1545
+Les papyrus d’Éléphantine.
+@ 84824260
+Contient la Formule d’Hormisdas et la correspondance de 519.
+@ f914dd6c
+Édition moderne de référence.
+@ 71055e8a
+Traduction du domaine public utilisée pour les citations de Josèphe.
+@ f416bcb2
+Édition et traduction des certificats conservés.
+@ d8f96137
+Édition anglaise de référence des confessions luthériennes.
+@ 2c968b86
+Traduction du domaine public de la stèle de Xi’an.
+@ 40bcc33f
+A établi l’authenticité de la recension moyenne d’Ignace.
+@ 7a769d51
+L’édition de Weimar (WA), citée par volume et page ; WA Br = lettres.
+@ c2638a72
+Traduction annotée avec d’amples introductions ; la base de l’étude moderne de Chalcédoine.
+@ 28fe6cda
+Traductions du Cylindre de Cyrus, des listes de rations de Joïakîn et d’autres inscriptions.
+@ 9f066d8c
+Traductions du domaine public des auteurs antérieurs à Nicée, dont Clément, Ignace, Irénée, Cyprien et Lactance.
+@ ef7a3e22
+Traductions du domaine public utilisées pour la plupart des citations de cet ouvrage. Le vol. 14 (éd. H. R. Percival, 1900) contient les conciles.
+@ 7c99414a
+Textes du domaine public de la Confession d’Augsbourg et d’autres confessions (en ligne sur CCEL).
+@ 0a802ad0
+L’édition critique des actes d’Éphèse, de Chalcédoine, de Constantinople II et des conciles suivants.
+@ 2e117e98
+Traduction du domaine public des Annales 15.44.
+@ e861af2d
+Édition bilingue de référence des décrets des conciles que l’Église catholique compte comme œcuméniques (traduction protégée par le droit d’auteur ; non citée ici).
+@ ccb0c71f
+Traduction du domaine public.
+@ 12784c6a
+Les documents de 1053–54, dont la bulle d’Humbert et le décret synodal de Cérulaire.
+@ d10ac7bc
+Études savantes
+@ b768ebe9
+La meilleure histoire brève.
+@ 7de8691a
+L’étude moderne la plus détaillée de 1054.
+@ b3122660
+Son estimation élevée de la mortalité est discutée.
+@ 61b74c0d
+Essai bref et décisif sur la terminologie et la christologie.
+@ 398c3bfa
+Récit révisionniste qui met en doute les sources narratives iconophiles.
+@ e421f998
+Article évalué par les pairs.
+@ 10c5acba
+Un récit magistral de tout le processus d’éloignement.
+@ de385fe2
+A renversé le récit occidental traditionnel sur Photius.
+@ da14439c
+Comprend l’essai sur le pain levé, le pain azyme et le schisme.
+@ 195ccdc7
+Un classique ; sa terminologie (« monophysite ») est aujourd’hui évitée.
+@ 3a3ddbcf
+L’histoire fondamentale, en plusieurs volumes, de la christologie.
+@ fb8e688c
+Étude complète ; fondamentale pour la révision du récit « arien ».
+@ c6bbf1bf
+Utilise des définitions plus larges que les enquêtes fondées sur les recensements ; ses chiffres sont plus élevés que ceux de Pew.
+@ 4b0eba45
+Reste un panorama utile, bien que daté par endroits.
+@ 346d235c
+Ouvrage de référence évalué par les pairs.
+@ 25ced2a9
+L’histoire de référence en un volume.
+@ dea1ba62
+Défend le passé monothélite des maronites ; contesté par l’historiographie maronite.
+@ 346d235c
+Ouvrage de référence évalué par les pairs.
+@ e421f998
+Article évalué par les pairs.
+@ e421f998
+Article évalué par les pairs.
+@ 9bbf9adc
+Thèse classique selon laquelle ce sont les croisades, et non 1054, qui ont rendu le schisme réel.
+@ 371f1928
+Une histoire concise et critique due à un historien catholique de l’Église.
+@ 5fd93427
+L’histoire de référence de la controverse, du Nouveau Testament au dialogue moderne.
+@ 9f2f9a36
+Source d’estimations de croissance très citées ; sa méthode est discutée.
+@ e421f998
+Article évalué par les pairs.
+@ 346d235c
+Ouvrage de référence évalué par les pairs.
+@ 71cdeeec
+Introduction de référence d’un point de vue orthodoxe.
+@ 346d235c
+Ouvrage de référence évalué par les pairs.
+@ 087c461c
+Documents ecclésiaux officiels
+@ d157313c
+Cité par paragraphe. En ligne sur vatican.va.
+@ a29b12ae
+Cité sous le sigle DH avec le numéro de paragraphe. Le recueil de référence des textes doctrinaux catholiques, en latin/grec avec l’anglais.
+@ 715600ea
+Approuvée ensuite par le Conseil méthodiste mondial (2006), la Communion mondiale d’Églises réformées (2017) et d’autres.
+@ f614e511
+Source du chiffre de 1,406 milliard de catholiques baptisés à la fin de 2023.
