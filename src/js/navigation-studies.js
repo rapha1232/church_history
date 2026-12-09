@@ -193,7 +193,7 @@ function renderSeries(){
   el.innerHTML = html;
 }
 function roman(n){ var r = "", m = [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]; m.forEach(function(p){ while(n >= p[0]){ r += p[1]; n -= p[0]; } }); return r; }
-function lede(id){ if(window.HCCPages) HCCPages.ready(id); var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
+function lede(id){ if(window.HCCPages) HCCPages.ready(id); var a = art(id), p = a ? (a.querySelector(".lede") || a.querySelector(":scope > p:not(.eyebrow)")) : null, s = p ? p.textContent.trim() : ""; var m1 = s.match(/^.*?[.!?](?=\s|$)/); if(m1) s = m1[0]; s = t(s); return s.length > 120 ? s.slice(0, 117).replace(/\s\S*$/, "") + "…" : s; }
 
 /* ====================================================================== Library page */
 /* Library, grouped by the reader's question (docs/product-audit/11 §2). Prayer moved to the Pray tab; the reader's own
@@ -209,7 +209,8 @@ var LIB = [
   ["About this app", ["method", "ref-charter", "ref-register", "ref-report", "ref-tools"]]
 ];
 window.HCCNav = {lib: LIB, sectionOf: sectionOf, title: titleOf, lede: lede, roman: roman};
-function rows(ids){ return '<ul class="ed21-rows">' + ids.map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul>'; }
+function rows(ids){ return '<ul class="ed21-rows">' + ids.map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(t(titleOf(id)))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul>'; }
+function epT(id){ var x = window.HCCL10N && HCCL10N.ep(id); return x ? x[0] : EP[id] ? EP[id].t : ""; }   /* an episode's title in the reader's language */
 function started(){
   var W = get("hcc.watch", {}) || {};
   return Object.keys(W).filter(function(id){ return EP[id] && W[id].p > 0.02 && W[id].p < 0.95; }).sort(function(x, y){ return (W[y].t || 0) - (W[x].t || 0); })[0];
@@ -217,10 +218,10 @@ function started(){
 function renderLibrary(){
   var el = art("library"); if(!el) return;
   var used = {library: 1, series: 1}, c = started();
-  var html = '<p class="eyebrow">Library</p><h2>Library</h2><p class="lede">The series, and reference tools grouped by the question you are asking: who, when, where, what the churches teach, and the sources themselves.</p>';
+  var html = '<p class="eyebrow">Library</p><h2>Library</h2><p class="lede">'+esc(t("The series, and reference tools grouped by the question you are asking: who, when, where, what the churches teach, and the sources themselves."))+'</p>';
   html += '<section class="ed21-lsec"><h3 class="ed21-h">The Series</h3><ul class="ed21-rows">' +
-    '<li><a href="#series"><b>'+esc(t("Fifteen seasons"))+'</b><span>From ancient Israel to today, in short episodes.</span></a></li>' +
-    (c ? '<li><a href="#'+c+'"><b>'+esc(t("Continue"))+'</b><span>'+esc(EP[c].t)+'</span></a></li>' : '<li><a href="#i-1"><b>'+esc(t("Start the story"))+'</b><span>'+esc(EP["i-1"] ? EP["i-1"].t : "")+'</span></a></li>') + '</ul></section>';
+    '<li><a href="#series"><b>'+esc(t("Fifteen seasons"))+'</b><span>'+esc(t("From ancient Israel to today, in short episodes."))+'</span></a></li>' +
+    (c ? '<li><a href="#'+c+'"><b>'+esc(t("Continue"))+'</b><span>'+esc(epT(c))+'</span></a></li>' : '<li><a href="#i-1"><b>'+esc(t("Start the story"))+'</b><span>'+esc(epT("i-1"))+'</span></a></li>') + '</ul></section>';
   LIB.forEach(function(g){
     var ids = g[1].filter(art); ids.forEach(function(id){ used[id] = 1; });
     if(ids.length) html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t(g[0]))+'</h3>' + rows(ids) + '</section>';
@@ -233,16 +234,16 @@ function renderLibrary(){
 function renderYou(){
   var el = art("you"); if(!el) return;
   var m = marks().filter(art), n = studies().length;
-  var html = '<p class="eyebrow">You</p><h2>You</h2><p class="lede">Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings.</p>';
+  var html = '<p class="eyebrow">You</p><h2>You</h2><p class="lede">'+esc(t("Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings."))+'</p>';
   html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t("Your work"))+'</h3><ul class="ed21-rows">' +
-    (art("ref-notebook") ? '<li><a href="#ref-notebook"><b>'+esc(titleOf("ref-notebook"))+'</b><span>'+esc(lede("ref-notebook"))+'</span></a></li>' : "") +
-    '<li><a href="#studies"><b>Studies</b><span>'+esc(n + " " + (n === 1 ? "study" : "studies"))+' · questions with the evidence for and against</span></a></li>' +
-    (art("ref-plans") ? '<li><a href="#ref-plans"><b>'+esc(titleOf("ref-plans"))+'</b><span>'+esc(lede("ref-plans"))+'</span></a></li>' : "") +
-    ["ref-memory", "ref-journal", "ref-workspaces"].filter(art).map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(titleOf(id))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul></section>';
-  html += '<section class="ed21-lsec"><h3 class="ed21-h">Bookmarks</h3>' + (m.length ? '<ul class="ed21-rows ed21-marks">' + m.map(function(id){ var a = art(id); return '<li><a href="#'+id+'"><b>'+esc(a.dataset.title)+'</b>'+(a.dataset.ep ? '<span>'+esc(a.dataset.ep)+'</span>' : "")+'</a></li>'; }).join("") + '</ul>' : '<p class="ed21-empty">No bookmarks yet. Use <b>Bookmark</b> at the top of any episode or reference page to keep it here.</p>') + '</section>';
+    (art("ref-notebook") ? '<li><a href="#ref-notebook"><b>'+esc(t(titleOf("ref-notebook")))+'</b><span>'+esc(lede("ref-notebook"))+'</span></a></li>' : "") +
+    '<li><a href="#studies"><b>'+esc(t("Studies"))+'</b><span>'+esc(t(n === 1 ? "{n} study" : "{n} studies").replace("{n}", n))+' · '+esc(t("questions with the evidence for and against"))+'</span></a></li>' +
+    (art("ref-plans") ? '<li><a href="#ref-plans"><b>'+esc(t(titleOf("ref-plans")))+'</b><span>'+esc(lede("ref-plans"))+'</span></a></li>' : "") +
+    ["ref-memory", "ref-journal", "ref-workspaces"].filter(art).map(function(id){ return '<li><a href="#'+id+'"><b>'+esc(t(titleOf(id)))+'</b><span>'+esc(lede(id))+'</span></a></li>'; }).join("") + '</ul></section>';
+  html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t("Bookmarks"))+'</h3>' + (m.length ? '<ul class="ed21-rows ed21-marks">' + m.map(function(id){ var a = art(id); return '<li><a href="#'+id+'"><b>'+esc(a.dataset.title)+'</b>'+(a.dataset.ep ? '<span>'+esc(a.dataset.ep)+'</span>' : "")+'</a></li>'; }).join("") + '</ul>' : '<p class="ed21-empty">No bookmarks yet. Use <b>Bookmark</b> at the top of any episode or reference page to keep it here.</p>') + '</section>';
   html += '<section class="ed21-lsec"><h3 class="ed21-h">'+esc(t("Settings"))+'</h3><ul class="ed21-rows">' +
-    '<li><a href="#ref-settings"><b>Settings</b><span>Look, tradition, language, backup, Bible editions, offline packs and updates</span></a></li>' +
-    '<li><a href="#ref-charter"><b>'+esc(titleOf("ref-charter"))+'</b><span>How texts are chosen and corrected; the app collects nothing.</span></a></li></ul></section>';
+    '<li><a href="#ref-settings"><b>'+esc(t("Settings"))+'</b><span>'+esc(t("Look, tradition, language, backup, Bible editions, offline packs and updates"))+'</span></a></li>' +
+    '<li><a href="#ref-charter"><b>'+esc(t(titleOf("ref-charter")))+'</b><span>'+esc(t("How texts are chosen and corrected; the app collects nothing."))+'</span></a></li></ul></section>';
   el.innerHTML = html;
 }
 
@@ -792,6 +793,10 @@ function onRoute(){
   syncNav(); pageTools(); hook();
 }
 window.addEventListener("hashchange", function(){ setTimeout(onRoute, 0); });
+/* the Library and You lists follow the language: draw them again once every script (and its words) has loaded, and on a change */
+function relang(){ var id = activeId(); if(id === "library") renderLibrary(); else if(id === "you") renderYou(); }
+if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", relang); else setTimeout(relang, 0);
+window.addEventListener("hcc:lang", relang); window.addEventListener("hcc:l10n", relang);
 document.addEventListener("click", function(e){
   var b = e.target.closest('[data-ed21="toc"]'); if(b){ openContents(); return; }
   var a = e.target.closest('[data-ed21="all"]'); if(a){ var ab = $("#allBtn"); if(ab) ab.click(); }
