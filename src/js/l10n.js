@@ -27,11 +27,13 @@ var EPW = {
   ar: ["تُرجمت هذه الحلقة من الإنجليزية بمساعدة الذكاء الاصطناعي. الاقتباسات من الكتاب المقدس مأخوذة من ترجمة في الملك العام؛ أما الاقتباسات الأخرى فهي من ترجمتنا: اضغط «EN» لترى الأصل الإنجليزي.", "EN", "العودة إلى الترجمة", "الكتاب المقدس:", "تُرجمت هذه الصفحة من الإنجليزية بمساعدة الذكاء الاصطناعي."]
 };
 function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
-window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); } };
+/* hcc:l10n tells pages drawn by script (places) that the reader's language data is ready, or gone, so they can redraw */
+function told(){ try{ dispatchEvent(new Event("hcc:l10n")); }catch(e){} }
+window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); told(); } };
 function load(){
   want = lang();
-  if(!HAS[want]){ L = null; clear(); return; }
-  if(loaded[want]){ L = loaded[want]; apply(); return; }
+  if(!HAS[want]){ var had = !!L; L = null; clear(); if(had) told(); return; }
+  if(loaded[want]){ L = loaded[want]; apply(); told(); return; }
   var s = document.createElement("script"); s.src = "l10n/" + want + ".js"; s.async = true;
   s.onerror = function(){ s.remove(); };
   document.head.appendChild(s);
@@ -64,6 +66,56 @@ function myths(){
     if(!box){ box = document.createElement("div"); box.className = "l10n-m"; m.appendChild(box); }
     box.setAttribute("lang", L.lang); if(L.lang === "ar") box.setAttribute("dir", "rtl"); else box.removeAttribute("dir");
     box.innerHTML = '<p class="l10n-k">' + esc(WORDS[L.lang][2]) + '</p><h4>' + esc(t[0]) + '</h4><p class="l10n-v">' + esc(t[1]) + '</p><p>' + t[2] + '</p>';
+  });
+}
+
+/* ---------- the people directory: each card's dates and role, its summary, and the relation labels and names ---------- */
+var REL = {
+  es: {"Learned from": "Aprendió de", "Taught": "Enseñó a", "Succeeded": "Sucedió a", "Succeeded by": "Le sucedió", "In conflict with": "En conflicto con", "Read more": "Leer más", "Life & times →": "Vida y época →", "Life & times": "Vida y época"},
+  pt: {"Learned from": "Aprendeu com", "Taught": "Ensinou", "Succeeded": "Sucedeu a", "Succeeded by": "Sucedido por", "In conflict with": "Em conflito com", "Read more": "Ler mais", "Life & times →": "Vida e época →", "Life & times": "Vida e época"},
+  fr: {"Learned from": "Maîtres :", "Taught": "A enseigné à", "Succeeded": "A succédé à", "Succeeded by": "A eu pour successeur", "In conflict with": "En conflit avec", "Read more": "Lire la suite", "Life & times →": "Vie et époque →", "Life & times": "Vie et époque"},
+  ar: {"Learned from": "تتلمذ على", "Taught": "علّم", "Succeeded": "خلف", "Succeeded by": "خلفه", "In conflict with": "في خلاف مع", "Read more": "اقرأ المزيد", "Life & times →": "الحياة والعصر ←", "Life & times": "الحياة والعصر"}
+};
+function swap(el, html, on, lang){
+  if(!el) return;
+  if(!ORIG.has(el)) ORIG.set(el, el.innerHTML);
+  el.innerHTML = on ? html : ORIG.get(el);
+  if(on){ el.setAttribute("lang", lang); if(lang === "ar") el.setAttribute("dir", "rtl"); else el.removeAttribute("dir"); }
+  else { el.removeAttribute("lang"); el.removeAttribute("dir"); }
+}
+/* for other scripts that show a person (the life-and-times sheet): the translation, or null in English */
+window.HCCL10nPeople = {
+  get: function(id){ var t = L && L.pe && L.pe[id]; return t ? {name: t[0], d: t[1], sum: t[2], lang: L.lang} : null; },
+  word: function(en){ return L && REL[L.lang] && REL[L.lang][en] || en; },
+  lang: function(){ return L && L.pe ? L.lang : ""; }
+};
+/* the cards translated so far: going back to English touches only these, and leaves no mark on the page
+   (tests/lazy_pages.js compares the English page built with and without lazy pages) */
+var PDONE = [], PTXT = typeof WeakMap === "function" ? new WeakMap() : null;
+function penglish(el){ return PTXT && PTXT.has(el) ? PTXT.get(el) : el.textContent; }
+function ptext(el, text, on){
+  if(!el || !PTXT) return;
+  if(on){ if(!PTXT.has(el)) PTXT.set(el, el.textContent); el.textContent = text; }
+  else if(PTXT.has(el)) el.textContent = PTXT.get(el);
+}
+function peoplePage(on){
+  var pe = on && L && L.pe, lang = on && L ? L.lang : "en";
+  if(on && !pe) return;
+  var cards = on ? $$("#ref-people .person") : PDONE.splice(0);
+  cards.forEach(function(c){
+    var t = pe && pe[c.id], body = $(".pbody", c); if(!body) return;
+    if(on && !t) return;
+    if(on && PDONE.indexOf(c) < 0) PDONE.push(c);
+    var d = $(":scope > .d", body), sm = d && d.nextElementSibling, go = sm && $("a.go", sm);
+    swap(d, t ? esc(t[1]) : "", !!t, lang);
+    if(sm){ var a = go ? go.outerHTML : ""; swap(sm, t ? esc(t[2]) + " " + a : "", !!t, lang); go = $("a.go", sm); if(go) go.setAttribute("aria-label", t ? REL[lang]["Read more"] : "Read more"); }
+    var lb = $(".lifebtn", body); if(lb) ptext(lb, on ? REL[lang][penglish(lb)] || penglish(lb) : "", on);
+    $$(".prels > span", body).forEach(function(r){
+      var i = $("i", r); if(!i) return;
+      ptext(i, on ? REL[lang][penglish(i)] || penglish(i) : "", on);
+      $$(".prel", r).forEach(function(b){ var u = pe && pe[b.dataset.person]; ptext(b, u ? u[0] : penglish(b), on); });
+      Array.prototype.forEach.call(r.childNodes, function(n){ if(n.nodeType === 3 && /^[,،] $/.test(n.nodeValue)) n.nodeValue = lang === "ar" ? "، " : ", "; });
+    });
   });
 }
 
@@ -150,12 +202,13 @@ function apply(){
   var a = $("main > article.active");
   if(a && a.id === "ref-glossary") glossaryPage();
   if(a && a.id === "ref-myths") myths();
+  if(a && a.id === "ref-people"){ if(window.HCCPages && HCCPages.when) HCCPages.when("ref-people", function(){ if(L) peoplePage(true); }); else peoplePage(true); }
   if(a && a.dataset.ep) episode(a);
   if(a) whole(a);   /* only pages with a whole translation (L.epx): episodes, Part III/IV, and the prose reference pages */
   if(a && /^vol-/.test(a.id)) season(a);
   cards(true);
 }
-function clear(){ unwhole(); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
+function clear(){ unwhole(); peoplePage(false); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
 addEventListener("hashchange", function(){ setTimeout(apply, 80); });
 addEventListener("hcc:lang", function(){ clear(); load(); });
 setTimeout(load, 400);

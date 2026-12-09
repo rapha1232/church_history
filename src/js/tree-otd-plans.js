@@ -107,7 +107,7 @@ document.addEventListener("click", function(e){
     var ev = (X2.otd||[]).filter(function(o){ return o[2] && o[2] >= b && o[2] <= d; }).sort(function(x,y){ return x[2]-y[2]; }).slice(0, 8);
     var ticks = ""; for(var y = a0; y <= a1; y += Math.max(50, Math.round(W/4/50)*50)) ticks += '<span class="tick" style="left:'+((y-a0)/W*100)+'%">'+fy(y)+'</span>';
     var div = document.createElement("div"); div.className = "life";
-    div.innerHTML = '<h4>Life & times</h4><div class="life-axis"><span class="span" style="left:'+((b-a0)/W*100)+'%;width:'+Math.max(1.5,(d-b)/W*100)+'%"></span>'+ticks+'</div>'+
+    div.innerHTML = '<h4>'+esc(window.HCCL10nPeople ? HCCL10nPeople.word("Life & times") : "Life & times")+'</h4><div class="life-axis"><span class="span" style="left:'+((b-a0)/W*100)+'%;width:'+Math.max(1.5,(d-b)/W*100)+'%"></span>'+ticks+'</div>'+
       (ev.length ? '<ul>'+ev.map(function(o){ return '<li><b>'+fy(o[2])+'</b><span>'+esc(o[3])+' <a href="#'+o[4]+'" data-bio-close>→</a></span></li>'; }).join("")+'</ul>' : '<p style="font:13px var(--font-ui);color:var(--muted)">'+fy(m.b)+(m.dd!=null?' – '+fy(m.dd):'')+'</p>');
     var sum = $(".bio-sum", card); if(sum) sum.parentNode.insertBefore(div, sum.nextSibling);
   }, 20);

@@ -1,0 +1,529 @@
+# ref-people · français · traduit de l’anglais avec l’aide de l’IA
+@ db1c7845
+Référence
+@ 30f61d79
+262 figures des quinze saisons, avec leurs dates, qui a enseigné, succédé ou s’est opposé à qui, et un lien vers le chapitre où elles comptent le plus. Les dates de naissance sont souvent approximatives.
+@ 8a9d0077
+Abgar V d’Édesse
+@ f55a27b1
+Agathon
+@ 00dde067
+Alexandre d’Alexandrie
+@ 0dedad8c
+Alexandre le Grand
+@ 96e27f91
+Alexis Ier Comnène
+@ 0248f5c6
+Alopen (Aluoben)
+@ ab6f616e
+Ambroise de Milan
+@ 80865116
+Anselme de Cantorbéry
+@ 934a1d64
+Antiochos IV Épiphane
+@ b52cda58
+Antoine d’Égypte
+@ a2dcb6a9
+Aphraate
+@ 7be249ee
+Apollinaire de Laodicée
+@ 7ac08076
+Arius
+@ 0f220d50
+Athanase
+@ e44eac0a
+Athénagoras Ier
+@ 26bcc6f5
+August Hermann Francke
+@ 584bb769
+Augustin d’Hippone
+@ 7c5ac2d9
+Auguste
+@ bd29cb02
+Babaï le Grand
+@ 76afa127
+Bardesane
+@ 3daa1296
+Barnabé
+@ 6d75531d
+Bartholomée Ier
+@ 1957413f
+Bartolomé de las Casas
+@ f09371f5
+Baruch Spinoza
+@ 346b4967
+Basile de Césarée
+@ 40065f9c
+Benoît de Nursie
+@ c07ed648
+Benoît XV
+@ 3fbcce5f
+Benoît XVI
+@ 481d6dc5
+Bernard de Clairvaux
+@ fd36be5d
+Bessarion
+@ f43b30e5
+Billy Graham
+@ c24a2683
+Bonaventure
+@ 083d895f
+Boniface VIII
+@ 5959fc59
+Boris Ier de Bulgarie
+@ 5ba5bdf1
+Caïphe
+@ 60dff6c3
+Calixte Ier
+@ da3ccd79
+Catherine de Sienne
+@ 86a6583a
+Célestin Ier
+@ 17b4d14a
+Celse
+@ 0f0736bc
+Charlemagne
+@ 15116c40
+Charles Borromée
+@ 9bf9fd98
+Charles Parham
+@ e298a5d9
+Charles Quint
+@ d2ea0377
+Charles Wesley
+@ 78bfe177
+Claire d’Assise
+@ 4f7f2cbd
+Clément d’Alexandrie
+@ 9a580dce
+Clément de Rome
+@ 0bbef6b1
+Conrad Grebel
+@ 0994676e
+Constantin Ier
+@ d0705447
+Constantin V
+@ d89ed632
+Constance II
+@ 1c13310f
+Cyprien de Carthage
+@ 90ba9a5e
+Cyrille (Constantin) et Méthode
+@ ecf2ae42
+Cyrille Loukaris
+@ eba47303
+Cyrille d’Alexandrie
+@ 107bf686
+Cyrus le Grand
+@ daadb12c
+Damase Ier
+@ d27937f9
+David
+@ e3a177a0
+David Livingstone
+@ 6d4cf90e
+Dèce
+@ 29325d7f
+Dietrich Bonhoeffer
+@ cb1dfe10
+Dioclétien
+@ 597dc0a2
+Dioscore
+@ f9c6f90a
+Dominique
+@ a47401c3
+Donat
+@ e6553995
+Élisabeth Ire
+@ 8223e6db
+Ellen G. White
+@ 49534527
+Éphrem le Syrien
+@ 051d30a3
+Érasme de Rotterdam
+@ c2574eed
+Eusèbe de Césarée
+@ 263aded2
+Eusèbe de Nicomédie
+@ 5c30911e
+Eutychès
+@ 348cba4b
+Évagre le Pontique
+@ f3515a7f
+Ezana
+@ 6af422b2
+Esdras
+@ d878f554
+Flavien
+@ d8ded753
+François
+@ 482880ff
+François de Sales
+@ e703c4d9
+François d’Assise
+@ c6d1922e
+François Xavier
+@ 7adb03d9
+Friedrich Schleiermacher
+@ 8a9ec116
+Frumence
+@ 279da277
+Galère
+@ 3d71c43c
+Galilée
+@ e4d8ace5
+Gélase Ier
+@ ce08ce15
+Gennade Scholarios
+@ d4f3e366
+George Whitefield
+@ 52d7ee3c
+Gratien
+@ 52d7ee3c
+Gratien
+@ 9ffad01b
+Grégoire Ier « le Grand »
+@ a1eceead
+Grégoire de Nazianze
+@ 67d3f7a3
+Grégoire de Nysse
+@ 172ec843
+Grégoire Palamas
+@ fe6015c5
+Grégoire l’Illuminateur
+@ 089e7c08
+Grégoire VII
+@ e0001218
+Gustavo Gutiérrez
+@ 8eed60a9
+Heinrich Bullinger
+@ 743f32f1
+Henri IV
+@ 051cc2c0
+Henri VIII
+@ 8b888f3d
+Hérode Agrippa Ier
+@ 3e762fae
+Hérode Antipas
+@ 694b22b3
+Hérode le Grand
+@ 81687049
+Hilaire de Poitiers
+@ 5f3dde45
+Hildegarde de Bingen
+@ 13414590
+Hippolyte
+@ dc6030c6
+Honorius Ier
+@ c4860538
+Hormisdas
+@ ad3f4a5b
+Ulrich Zwingli
+@ dde67b1a
+Humbert de Silva Candida
+@ df384d16
+Ignace d’Antioche
+@ 1516888a
+Ignace de Loyola
+@ 12fab0c0
+Emmanuel Kant
+@ 95ac8319
+Innocent III
+@ d3d44d42
+Irénée de Lyon
+@ 0925a173
+Irène
+@ 4ec4889a
+Jacques Baradée
+@ 384c642c
+Jacobus Arminius
+@ acdc07e9
+Jacques, frère de Jésus
+@ 6f1278b9
+Jan Hus
+@ 72bd29b0
+Jérôme
+@ de04d07f
+Jésus de Nazareth
+@ c6970f84
+Johann Tetzel
+@ dadd4193
+Jean Calvin
+@ 208e48fd
+Jean Cassien
+@ 517307e3
+Jean Chrysostome
+@ a0522795
+John Henry Newman
+@ 520f365a
+John Knox
+@ 5f4c07ad
+Jean Maron
+@ a0c072a9
+Jean d’Antioche
+@ 4d224214
+Jean Damascène
+@ 32026d47
+Jean de la Croix
+@ 0168720d
+Jean-Paul II
+@ d0e2a79d
+Jean le Baptiste
+@ 99347f91
+John Wesley
+@ 5c087f5a
+John Wyclif
+@ 3ada1db3
+Jean XXIII
+@ 4227c797
+Jonathan Edwards
+@ a12218d0
+Flavius Josèphe
+@ 3f9d13fd
+Judas Maccabée
+@ f3c06b77
+Julienne de Norwich
+@ b18c3b12
+Julien « l’Apostat »
+@ 1da34c3b
+Justin Martyr
+@ 9f4f638e
+Justinien Ier
+@ 74ea0cda
+Karl Barth
+@ 02bb8138
+Cyrille de Moscou
+@ 39d26880
+Lactance
+@ 1ef6eb88
+Léon Ier « le Grand »
+@ f47a41a9
+Léon III
+@ b199ff0d
+Léon IX
+@ de76e5c8
+Léon X
+@ 01351312
+Léon XIII
+@ 6432f387
+Léon XIV
+@ 17c14cbe
+Licinius
+@ a988365f
+Luc l’évangéliste
+@ 4147b489
+Macrine la Jeune
+@ 26ecf2c6
+Mani
+@ ce9cc1fc
+Mar Dinkha IV
+@ c8f8a0ab
+Marcel d’Ancyre
+@ b5bebc2f
+Marcien
+@ c1448c98
+Marcion
+@ 23a3a92f
+Marc d’Éphèse
+@ 8c247785
+Marc l’évangéliste
+@ ed18975b
+Maron
+@ a1b497d6
+Martin Ier
+@ 7ff73799
+Martin Luther
+@ 24e43af1
+Martin de Tours
+@ b5e4027f
+Marie, mère de Jésus
+@ af88192a
+Mattathias
+@ 288fb833
+Matteo Ricci
+@ 0e50c63b
+Maxime le Confesseur
+@ d04f5d25
+Méliton de Sardes
+@ b7df85b4
+Menno Simons
+@ 6d83dc64
+Mesrop Machtots
+@ 3275e392
+Michel Cérulaire
+@ cc059a70
+Michel VIII Paléologue
+@ cc5543fa
+Montan
+@ 0352447e
+Néron
+@ d048c1ba
+Nestorius
+@ 40c44047
+Nicolas Ier
+@ 703a9844
+Nicolas de Zinzendorf
+@ 7a43bf56
+Nikon
+@ ee6c16d4
+Nino de Géorgie
+@ 4499f4a7
+Novatien
+@ 5fe49183
+Olga de Kiev
+@ 0285f6d3
+Origène
+@ fc94995c
+Óscar Romero
+@ 40e59d4d
+Osius de Cordoue
+@ 59387b79
+Pacôme
+@ 20ea81b5
+Papias d’Hiérapolis
+@ 0057c32c
+Paul III
+@ 5fb13d48
+Paul de Samosate
+@ ad235032
+Paul de Tarse
+@ 6bfa05ac
+Paul VI
+@ 14bbf27e
+Pépin le Bref
+@ 4350c63d
+Perpétue
+@ 54a09f63
+Pierre (Simon Céphas)
+@ 1d4402f6
+Pierre Abélard
+@ a0914ae8
+Pierre III d’Antioche
+@ e456c167
+Pierre Lombard
+@ b6aa6c0b
+Philippe Melanchthon
+@ 94146706
+Philippe Néri
+@ e5d5d39a
+Philipp Jakob Spener
+@ 9afd7e7f
+Philon d’Alexandrie
+@ c7461ee8
+Photius
+@ b2f32716
+Pie IX
+@ a7ca4840
+Pie V
+@ 68f42b05
+Pie X
+@ 6e6374e1
+Pie XII
+@ b460ffab
+Pline le Jeune
+@ ceaf8e01
+Polycarpe de Smyrne
+@ 595b7f2d
+Pompée
+@ 27c03aad
+Ponce Pilate
+@ 13f5e1cb
+Praxéas
+@ 439a097d
+Pulchérie
+@ aa6fc003
+Quirinius
+@ bce33b80
+Rabban Sauma
+@ f288acba
+Rafqa (Rebecca) al-Rayes
+@ 60a6e7e8
+Robert Bellarmin
+@ a504c280
+Sabellius
+@ a6f5feb2
+Samuel Ajayi Crowther
+@ afa97097
+Serge Ier de Constantinople
+@ 6836d289
+Serge de Radonège
+@ 8d68b0fe
+Sévère d’Antioche
+@ ce0f8ca0
+Charbel Makhlouf
+@ 0aedcc76
+Chenouda III
+@ a3555854
+Simon bar Kokhba
+@ 92556992
+Salomon
+@ 010f6a31
+Étienne
+@ edc26987
+Étienne Douaihy
+@ 19f00ec5
+Tacite
+@ 9d79d625
+Taraise
+@ 71d4ad7d
+Tatien
+@ eddee109
+Thérèse d’Avila
+@ bdcb19b8
+Tertullien
+@ 4bbdfd56
+Théodora
+@ 37d65bc4
+Théodore de Mopsueste
+@ 2e32dd07
+Théodore Studite
+@ 9146131d
+Théodoret de Cyr
+@ 8bf4b6aa
+Théodose Ier
+@ 9f86f0e9
+Théodose II
+@ a11aabf0
+Thomas d’Aquin
+@ 9844f6de
+Thomas Cranmer
+@ 0a6edeca
+Thomas More
+@ 548b26eb
+Thomas Müntzer
+@ 8a6c82bf
+Thomas l’apôtre
+@ c33573d6
+Tikhon de Moscou
+@ bab48e20
+Timothée Ier
+@ 8833b3a5
+Titus
+@ e4265a0a
+Trajan
+@ 71e2b4d2
+Urbain II
+@ 8a1f1874
+Urbain VI
+@ 30c25e10
+Valens
+@ 370f10b1
+Valentin
+@ e575c4d8
+Vigile
+@ c9d6cdfa
+Vladimir de Kiev
+@ b0eb289e
+Voltaire
+@ f67c902f
+William Carey
+@ ea3c3b65
+William J. Seymour
+@ 0a6b24d5
+Guillaume d’Ockham
+@ 2fddda01
+William Tyndale
+@ 0793f1c4
+William Wilberforce
+@ 03be0270
+Yahballaha III

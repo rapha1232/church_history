@@ -1,0 +1,9 @@
+# bible-arcs · español · traducido del inglés con ayuda de IA
+@ 0094c4ba
+Biblioteca · Escritura
+@ f665f5f3
+Cada arco une dos capítulos que los lectores y el Treasury of Scripture Knowledge relacionan entre sí: más de ocho mil de las conexiones más fuertes de capítulo a capítulo, a partir de unos 170.000 enlaces entre versículos. El color indica la distancia: arcos cortos dentro de un libro, arcos largos entre los Testamentos. Toca la barra para elegir un capítulo.
+@ cab2d4a2
+Toca en cualquier punto de la barra para elegir un capítulo, o prueba: <button type="button" class="chip" data-bajump="GEN~1">Génesis 1</button> <button type="button" class="chip" data-bajump="ISA~53">Isaías 53</button> <button type="button" class="chip" data-bajump="PSA~22">Salmo 22</button> <button type="button" class="chip" data-bajump="JOH~1">Juan 1</button> <button type="button" class="chip" data-bajump="HEB~1">Hebreos 1</button>
+@ 6932348f
+Datos: referencias cruzadas de OpenBible.info (CC BY), agrupadas por capítulo.

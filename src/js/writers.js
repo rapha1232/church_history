@@ -34,8 +34,9 @@ function bars(w){
 function show(id){
   var w = BY[id]; if(!w){ list(); return; }
   var p = w.p && P[w.p], im = p && p.img && IMG[p.img];
+  var T = window.HCCL10nPeople, t = p && T && T.get(w.p), lg = t ? ' lang="'+t.lang+'"'+(t.lang === "ar" ? ' dir="rtl"' : '') : '';   /* the person in the reader's language (js/l10n.js) */
   var h = '<a class="st-back" href="#ref-writers">← All writers</a><header class="wr-head">' + (im ? '<button type="button" class="wr-ph" data-img="'+esc(p.img)+'" aria-label="'+esc(im.t)+'"><img src="'+esc(im.src)+'" alt="" decoding="async"></button>' : "") +
-    '<div><h3 class="wr-title">'+esc(p ? p.name : w.n)+'</h3><p class="wr-d">'+esc(p ? p.d : dates(w))+'</p>' + (p ? '<p>'+esc(p.sum)+'</p><p class="wr-acts"><button type="button" class="btn-sm" data-person="'+esc(w.p)+'">Who they learned from and taught</button>'+(p.link ? '<a class="btn-sm" href="#'+esc(p.link)+'">Read: '+esc(EP[p.link] ? EP[p.link].t : "the episode")+'</a>' : "")+'</p>' : "") + '</div></header>';
+    '<div><h3 class="wr-title"'+lg+'>'+esc(t ? t.name : p ? p.name : w.n)+'</h3><p class="wr-d"'+lg+'>'+esc(t ? t.d : p ? p.d : dates(w))+'</p>' + (p ? '<p'+lg+'>'+esc(t ? t.sum : p.sum)+'</p><p class="wr-acts"><button type="button" class="btn-sm" data-person="'+esc(w.p)+'">Who they learned from and taught</button>'+(p.link ? '<a class="btn-sm" href="#'+esc(p.link)+'">Read: '+esc(EP[p.link] ? EP[p.link].t : "the episode")+'</a>' : "")+'</p>' : "") + '</div></header>';
   if(w.tx) h += '<section class="gd-sec"><h4>Read in full</h4><ul class="ed21-rows" id="wrTx">' + w.tx.map(function(t){ return '<li><a href="#ref-fathers~'+esc(t)+'"><b>'+esc(t)+'</b></a></li>'; }).join("") + '</ul></section>';
   h += '<section class="gd-sec"><h4>On the Bible</h4><p>'+num(w.c)+' excerpts on '+w.bk.length+' book'+(w.bk.length === 1 ? "" : "s")+'. Choose a book or a chapter to read them in the Bible, with '+esc(w.n)+' selected.</p>' + bars(w) +
     '<h5 class="wr-h5">The chapters '+esc(w.n)+' comments on most</h5><p class="wr-chs">' + w.ch.map(function(c){ return '<button type="button" class="chip" data-wrgo="'+esc(c[0])+'~'+c[1]+'">'+esc(bk(c[0]))+' '+c[1]+' <span>'+c[2]+'</span></button>'; }).join("") + '</p>' +
@@ -60,6 +61,7 @@ function route(){
   if(k && BY[k]){ show(k); window.scrollTo(0, 0); } else list();
 }
 addEventListener("hashchange", function(){ setTimeout(route, 20); }); setTimeout(route, 60);
+addEventListener("hcc:l10n", function(){ var k = decodeURIComponent(location.hash.slice(1)).split("~")[1]; if(/^#ref-writers~/.test(location.hash) && k && BY[k]) show(k); });   /* the writer's name in the reader's language */
 /* the people directory and the texts can link here: HCCWriters.of("p-augustine-of-hippo") → "augustine-of-hippo" */
 window.HCCWriters = {of: function(pid){ for(var i = 0; i < W.length; i++) if(W[i].p === pid) return W[i].id; return null; }};
 })();
