@@ -1,0 +1,51 @@
+# xi-6 · português · traduzido do inglês com ajuda de IA
+@ 222f14e2
+As disputas da Reforma são muitas vezes resumidas pela fórmula posterior dos "solas": <em>sola scriptura</em>, <em>sola fide</em>, <em>sola gratia</em> (e, no uso do século XX, <em>solus Christus</em> e <em>soli Deo gloria</em>). A lista enquanto tal não é uma fórmula do século XVI.<sup class="fn"><a id="fnr-xi-6-1" href="#fn-xi-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 7d2a7bff
+A justificação
+@ 61dcccbe
+Luterana (Confissão de Augsburgo, 1530)
+@ e6b968c9 q
+Ensinam também que os homens não podem ser justificados [obter o perdão dos pecados e a justiça] diante de Deus pelas suas próprias forças, méritos ou obras, mas são justificados gratuitamente [pela graça] por causa de Cristo, mediante a fé, quando creem que são recebidos em graça e que os seus pecados lhes são perdoados por causa de Cristo, que pela sua morte satisfez pelos nossos pecados. Esta fé, Deus a imputa como justiça diante de si.
+@ 832ffb21
+Católica (Concílio de Trento, 1547)
+@ 1dce0056 q
+Se alguém disser que o ímpio é justificado só pela fé, de modo a entender que nada mais se requer que coopere para obter a graça da justificação, e que de modo nenhum é necessário que ele se prepare e disponha pelo movimento da sua própria vontade, seja <button type="button" class="gl" data-term="anathema">anátema</button>.
+@ 53f9a691 q
+Repare-se no que Trento condena. Não rejeita a justificação pela graça, que o seu decreto afirma ser imerecida (cap. 8). Rejeita a "só fé" entendida como exclusão da cooperação humana e da renovação interior. Os luteranos falavam de uma justiça <em>imputada</em> ao crente. Trento falava de uma justiça <em>infundida</em>, em que a justificação inclui a santificação. A <strong>Declaração Conjunta sobre a Doutrina da Justificação</strong> (assinada pela Federação Luterana Mundial e pela Igreja católica em Augsburgo a 31 de outubro de 1999; depois subscrita pelos metodistas em 2006, pela Comunhão Mundial de Igrejas Reformadas em 2017 e pela Comunhão anglicana) afirma um "consenso em verdades básicas". Declara que as condenações do século XVI não se aplicam ao ensino que apresenta, embora reconheça as diferenças que permanecem.<sup class="fn"><a id="fnr-xi-6-2" href="#fn-xi-6-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ abc1a4a1
+<b>Filipe Melanchthon</b> — Retrato de Filipe Melanchthon
+@ fe5bcde2
+A Ceia do Senhor
+@ dd7ac7f8
+Outras questões
+@ 9ea44718 q
+<strong>Escritura e tradição.</strong> Os reformadores tinham a Escritura por única regra infalível. Trento (sessão 4, 1546) recebeu a Escritura e as tradições apostólicas não escritas "com igual afeto de piedade", e definiu o cânone incluindo os livros <button type="button" class="gl" data-term="deuterocanonical">deuterocanónicos</button> (<a href="#ii-9">II.9</a>).
+@ 5c7b8517
+<strong>Sacramentos.</strong> Os católicos admitem sete. Luteranos e reformados admitem dois (o batismo e a Ceia), e os luteranos valorizam ainda a penitência ou absolvição. Os <button type="button" class="gl" data-term="anabaptists">anabatistas</button> falam de "ordenanças".
+@ 11006fe9
+<strong>Batismo.</strong> Católicos, luteranos, reformados e anglicanos mantiveram o batismo de crianças; os anabatistas e, mais tarde, os batistas rejeitaram-no.
+@ ec7dc450
+<strong>Predestinação.</strong> Todas as partes se apoiavam em Agostinho. A ortodoxia reformada (Dort) ensinou a eleição incondicional. Os luteranos afirmaram a eleição para a salvação, mas resistiram à dupla predestinação. Os arminianos e, mais tarde, os metodistas sublinharam que a graça pode ser resistida. No catolicismo, dominicanos e jesuítas debateram a graça e o livre-arbítrio (a controvérsia <em>de auxiliis</em>, 1597–1607), como mais tarde os jansenistas.
+@ e77dfd92
+<strong>Ministério e autoridade.</strong> O sacerdócio de todos os crentes; o ministério ordenado como ofício e não como sacramento (exceto para os anglicanos e alguns luteranos); a rejeição da autoridade papal; opiniões diversas sobre o episcopado.
+@ 0a5257a0
+<strong>Santos, Maria e purgatório.</strong> Os reformadores rejeitaram a invocação dos santos e o purgatório, mas em geral mantiveram o título de Maria <button type="button" class="gl" data-term="theotokos">Theotokos</button> e, no caso de Lutero, a sua virgindade perpétua.
+@ e91fc797
+Para uma comparação, tradição a tradição, de todos estes temas, ver a <a href="#p3-matrix">matriz comparativa da parte III</a>.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 68101bce
+A justificação, a eucaristia e a autoridade continuam a ser objeto de acordos ecuménicos como a Declaração Conjunta de 1999.
+@ efa0357b
+Ideias principais
+@ fc98b674
+<b>A justificação.</b> Repare-se no que Trento condena. Não rejeita a justificação pela graça, que o seu decreto afirma ser imerecida (cap. 8).
+@ 81aa705f
+<b>Outras questões.</b> Para uma comparação, tradição a tradição, de todos estes temas, ver a matriz comparativa da parte III.
+@ 64738dd0
+As disputas da Reforma são muitas vezes resumidas pela fórmula posterior dos &quot;solas&quot;: sola scriptura, sola fide, sola gratia (e, no uso do século XX, solus Christus e soli Deo gloria).
+@ 87463867
+A temporada 11 num relance
