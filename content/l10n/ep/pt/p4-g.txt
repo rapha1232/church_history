@@ -1,0 +1,31 @@
+# p4-g · português · traduzido do inglês com ajuda de IA
+@ 0149a1e3
+<strong>Origens.</strong> O islão surgiu na Arábia do século VII, uma região com comunidades cristãs (Najran; tribos árabes cristãs como os gassânidas) e comunidades judaicas. O Corão honra Jesus (ʿĪsā) como profeta e <button type="button" class="gl" data-term="messiah">Messias</button>, nascido da virgem Maria. Nega a sua divindade e, segundo a leitura habitual de 4:157, a sua crucifixão, e rejeita a Trindade tal como era entendida pelos seus ouvintes. Os estudiosos debatem que grupos e textos cristãos eram conhecidos no meio do Corão. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ e0a8a4e1
+<strong>Primeiros encontros.</strong> João Damasceno tratou o islão como uma «heresia» cristã (<em>Sobre as heresias</em> 100). Desenvolveu-se uma teologia cristã em árabe (Teodoro Abu Qurra; ʿAmmār al-Baṣrī). O <button type="button" class="gl" data-term="catholicos">catolicós</button> Timóteo I debateu com o califa al-Mahdi (c. 782); o relato do diálogo sobrevive.<sup class="fn"><a id="fnr-p4-g-1" href="#fn-p4-g-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dfda0de3
+<strong>A vida sob domínio islâmico.</strong> O estatuto de <em>dhimmī</em> (<a href="#xiii-3">XIII.3</a>). Conversões ao longo de séculos; os historiadores debatem o seu ritmo (os modelos da «curva de conversão» de Richard Bulliet). Os cristãos participaram no movimento de tradução (<a href="#v-1">V.1</a>).<sup class="fn"><a id="fnr-p4-g-2" href="#fn-p4-g-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 8e0e284e
+<strong>Conflito e intercâmbio.</strong> As cruzadas e a <em>Reconquista</em>; o avanço otomano e os cercos de Viena (1529, 1683); as traduções latinas da ciência e da filosofia árabes (<a href="#x-3">X.3</a>); Francisco e al-Kamil (<a href="#x-4">X.4</a>).
+@ f4a65c76
+<strong>Relações modernas.</strong> O colonialismo e a missão; <em>Nostra aetate</em> 3 (1965), sobre a estima pelos muçulmanos; <em>A Common Word</em> (2007), carta aberta de estudiosos muçulmanos a líderes cristãos; o Documento sobre a Fraternidade Humana (Abu Dhabi, 2019), assinado pelo papa Francisco e pelo grande imã de al-Azhar. A perseguição de cristãos em alguns Estados de maioria muçulmana, e de muçulmanos em alguns contextos de maioria cristã, continua a ser uma realidade (<a href="#xv-7">XV.7</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dbba3500
+Em profundidade
+@ 3496036a
+Cristãos e muçulmanos: encontros e argumentos
+@ 46a27c87
+O islão surgiu no século VII num ambiente árabe que incluía cristãos e judeus. O Corão honra Jesus (Isa) como profeta e Messias nascido da virgem Maria, mas nega que seja filho de Deus e, na maioria das leituras, que tenha sido crucificado (4:157). As comunidades cristãs da Síria, do Iraque e do Egito passaram para domínio muçulmano na década seguinte à morte do Profeta; foram a população maioritária em muitas regiões durante séculos.
+@ f040234f
+As primeiras respostas cristãs trataram o islão como uma heresia cristã, como fez João Damasceno na sua Fonte do conhecimento, ou enfrentaram-no em debate em árabe: o <button type="button" class="gl" data-term="patriarch">patriarca</button> Timóteo I da Igreja do Oriente debateu com o califa al-Mahdi por volta de 781, e tradutores cristãos como Hunayn ibn Ishaq tornaram a filosofia e a medicina gregas acessíveis em árabe.
+@ 041e770f
+A Europa Ocidental conheceu o islão sobretudo pela guerra (Espanha, as cruzadas, o avanço otomano), mas também pelo estudo: Pedro, o Venerável, de Cluny encomendou a primeira tradução latina do Corão (1143), e os filósofos muçulmanos marcaram a teologia escolástica. Francisco de Assis encontrou-se com o sultão al-Kamil no Egito em 1219.
+@ c795d9af q
+As relações modernas mudaram com a Nostra aetate do Vaticano II (1965), que disse que a Igreja «olha com estima» os muçulmanos, que «adoram o Deus único», e com iniciativas como a carta de estudiosos muçulmanos A Common Word Between Us and You (2007) e o Documento sobre a Fraternidade Humana assinado pelo papa Francisco e pelo grande imã de al-Azhar em Abu Dhabi (2019).
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 76bca3fe
+As relações entre cristãos e muçulmanos afetam a paz e a convivência em muitos países.

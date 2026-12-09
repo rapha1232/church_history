@@ -1,0 +1,31 @@
+# p4-g · français · traduit de l’anglais avec l’aide de l’IA
+@ 0149a1e3
+<strong>Origines.</strong> L’islam naquit dans l’Arabie du VIIe siècle, région qui comptait des communautés chrétiennes (Najran ; tribus arabes chrétiennes comme les Ghassanides) et des communautés juives. Le Coran honore Jésus (ʿĪsā) comme prophète et <button type="button" class="gl" data-term="messiah">Messie</button>, né de la vierge Marie. Il nie sa divinité et, selon la lecture habituelle de 4:157, sa crucifixion, et rejette la Trinité telle que la comprenaient ses auditeurs. Les spécialistes débattent des groupes et des textes chrétiens connus dans le milieu du Coran. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ e0a8a4e1
+<strong>Premières rencontres.</strong> Jean Damascène traita l’islam comme une « hérésie » chrétienne (<em>Sur les hérésies</em> 100). Une théologie chrétienne de langue arabe se développa (Théodore Abu Qurra ; ʿAmmār al-Baṣrī). Le <button type="button" class="gl" data-term="catholicos">catholicos</button> Timothée Ier débattit avec le calife al-Mahdi (v. 782) ; le récit du dialogue est conservé.<sup class="fn"><a id="fnr-p4-g-1" href="#fn-p4-g-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dfda0de3
+<strong>La vie sous domination islamique.</strong> Le statut de <em>dhimmī</em> (<a href="#xiii-3">XIII.3</a>). Des conversions sur plusieurs siècles, dont les historiens discutent le rythme (les modèles de la « courbe de conversion » de Richard Bulliet). Les chrétiens prirent part au mouvement de traduction (<a href="#v-1">V.1</a>).<sup class="fn"><a id="fnr-p4-g-2" href="#fn-p4-g-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 8e0e284e
+<strong>Conflit et échange.</strong> Les croisades et la <em>Reconquista</em> ; l’avancée ottomane et les sièges de Vienne (1529, 1683) ; les traductions latines de la science et de la philosophie arabes (<a href="#x-3">X.3</a>) ; François et al-Kamil (<a href="#x-4">X.4</a>).
+@ f4a65c76
+<strong>Relations modernes.</strong> Le colonialisme et la mission ; <em>Nostra aetate</em> 3 (1965), sur l’estime envers les musulmans ; <em>A Common Word</em> (2007), lettre ouverte de savants musulmans aux responsables chrétiens ; le Document sur la fraternité humaine (Abou Dabi, 2019), signé par le pape François et le grand imam d’al-Azhar. La persécution des chrétiens dans certains États à majorité musulmane, et des musulmans dans certains contextes à majorité chrétienne, reste une réalité (<a href="#xv-7">XV.7</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 3496036a
+Chrétiens et musulmans : rencontres et controverses
+@ 46a27c87
+L’islam naquit au VIIe siècle dans un environnement arabe qui comptait des chrétiens et des juifs. Le Coran honore Jésus (Isa) comme prophète et Messie né de la vierge Marie, mais nie qu’il soit le fils de Dieu et, selon la plupart des lectures, qu’il ait été crucifié (4:157). Les communautés chrétiennes de Syrie, d’Irak et d’Égypte passèrent sous domination musulmane dans la décennie qui suivit la mort du Prophète ; elles restèrent pendant des siècles la population majoritaire de nombreuses régions.
+@ f040234f
+Les premières réponses chrétiennes traitèrent l’islam comme une hérésie chrétienne, à l’exemple de Jean Damascène dans sa Source de la connaissance, ou l’affrontèrent dans le débat en arabe : le <button type="button" class="gl" data-term="patriarch">patriarche</button> Timothée Ier de l’Église de l’Orient débattit avec le calife al-Mahdi vers 781, et des traducteurs chrétiens comme Hunayn ibn Ishaq rendirent la philosophie et la médecine grecques accessibles en arabe.
+@ 041e770f
+L’Europe occidentale rencontra l’islam surtout par la guerre (Espagne, croisades, avancée ottomane), mais aussi par l’étude : Pierre le Vénérable, abbé de Cluny, fit faire la première traduction latine du Coran (1143), et les philosophes musulmans marquèrent la théologie scolastique. François d’Assise rencontra le sultan al-Kamil en Égypte en 1219.
+@ c795d9af q
+Les relations modernes furent transformées par Nostra aetate de Vatican II (1965), qui déclara que l’Église « regarde avec estime » les musulmans, qui « adorent le Dieu unique », et par des initiatives comme la lettre de savants musulmans A Common Word Between Us and You (2007) et le Document sur la fraternité humaine signé par le pape François et le grand imam d’al-Azhar à Abou Dabi (2019).
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 76bca3fe
+Les relations entre chrétiens et musulmans pèsent sur la paix et la coexistence dans de nombreux pays.
