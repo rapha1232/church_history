@@ -1,0 +1,57 @@
+# xii-2 · français · traduit de l’anglais avec l’aide de l’IA
+@ 3e17d667
+Des mouvements de réforme précédèrent Luther :
+@ 5667836b
+l’Oratoire du divin amour (Gênes, 1497 ; Rome, v. 1514–17) ;
+@ 40c132f1
+les réformes du cardinal Ximénès de Cisneros en Espagne, dont la Bible polyglotte d’Alcalá (imprimée en 1514–17) ;
+@ 2488babb
+les théatins (1524) ;
+@ cd8ab53c
+les capucins (1528), une branche réformée des franciscains.
+@ da7242b3
+<sup class="fn"><a id="fnr-xii-2-1" href="#fn-xii-2-1" aria-label="Note 1">1</a></sup><button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ a4f047bf
+La Compagnie de Jésus
+@ c61fc67b
+Ignace de Loyola (1491–1556), soldat basque converti pendant sa convalescence (1521), écrivit les <em>Exercices spirituels</em> et réunit des compagnons à Paris. Paul III approuva la Compagnie en 1540. Les jésuites prononçaient un vœu spécial d’obéissance au pape concernant les missions. Ils devinrent célèbres pour l’enseignement : des centaines de collèges vers 1600, sur un plan commun, la <em>Ratio studiorum</em> (1599). Ils furent aussi missionnaires, confesseurs des souverains et polémistes (Robert Bellarmin).<sup class="fn"><a id="fnr-xii-2-2" href="#fn-xii-2-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Leur succès leur valut des ennemis. L’ordre fut expulsé du Portugal (1759), de France (1764) et d’Espagne (1767), supprimé par Clément XIV (1773) et rétabli en 1814.<sup class="fn"><a id="fnr-xii-2-3" href="#fn-xii-2-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ d804f29b
+<b>Thérèse d’Avila</b> — Santa Teresa de Jesús
+@ c4d9eb64
+Mystiques et saints
+@ e5446dee
+<strong>Thérèse d’Avila</strong> (1515–1582) réforma le Carmel (les déchaussées, à partir de 1562) et écrivit <em>Le Château intérieur</em>. Elle fut proclamée docteur de l’Église en 1970.
+@ fd5c9c55
+<strong>Jean de la Croix</strong> (1542–1591), son collaborateur, écrivit <em>La Nuit obscure</em> et le <em>Cantique spirituel</em>. Il fut emprisonné par son propre ordre en 1577–78.
+@ 909d8799
+<strong>François de Sales</strong> (1567–1622) écrivit l’<em>Introduction à la vie dévote</em>, adressée aux laïcs. <strong>Vincent de Paul</strong> (m. 1660) et <strong>Louise de Marillac</strong> fondèrent les Filles de la Charité, une communauté de femmes non cloîtrées au service des pauvres. Les tentatives de Mary Ward pour fonder un ordre féminin actif sur le modèle jésuite furent supprimées en 1631.
+@ d05ff89c
+L’art et l’architecture baroques exprimèrent la spiritualité de l’époque et son affirmation des sens, des images et des sacrements : Bernin à Saint-Pierre, le Caravage, Rubens et les églises de l’Amérique espagnole. L’église du Gesù à Rome (consacrée en 1584) devint un modèle.<sup class="fn"><a id="fnr-xii-2-4" href="#fn-xii-2-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ dbba3500
+En profondeur
+@ 9be76733
+Les nouveaux ordres et les mystiques
+@ 2d9512c1
+Ignace de Loyola (1491–1556), soldat basque converti alors qu’il se remettait d’une blessure en 1521, écrivit les Exercices spirituels, un programme de méditation de quatre semaines visant à discerner la volonté de Dieu. Avec des compagnons de l’université de Paris, dont François Xavier et Pierre Favre, il fonda la Compagnie de Jésus, approuvée par Paul III en 1540. Les jésuites prononçaient un quatrième vœu d’obéissance au pape pour les missions, dirigeaient des centaines de collèges vers 1600 et s’illustrèrent comme confesseurs, théologiens et missionnaires.
+@ 4fa57a86
+D’autres ordres nouveaux reflétèrent le même mélange de sainteté personnelle et d’activité pastorale : les théatins (1524), les capucins (1528, une réforme des franciscains), les barnabites, les ursulines (1535, fondées par Angèle Merici pour l’éducation des filles) et l’Oratoire de Philippe Néri à Rome (reconnu en 1575).
+@ 018c2c56
+En Espagne, Thérèse d’Avila (1515–1582) réforma l’ordre du Carmel et décrivit les étapes de la prière dans Le Château intérieur (1577). Jean de la Croix (1542–1591), son collaborateur, écrivit des poèmes et des commentaires sur la « nuit obscure » de l’âme. Tous deux furent par moments l’objet d’enquêtes de l’<button type="button" class="gl" data-term="inquisition">Inquisition</button> ; tous deux furent plus tard déclarés docteurs de l’Église.
+@ 3071806a
+En France, François de Sales (Introduction à la vie dévote, 1609) et Vincent de Paul, qui fonda les lazaristes et, avec Louise de Marillac, les Filles de la Charité (1633), portèrent cette spiritualité aux laïcs et aux pauvres.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 00e61fa1
+Les écoles jésuites, la spiritualité carmélitaine et les mystiques de cette époque restent très lus et influents.
+@ efa0357b
+À retenir
+@ 053a6d07
+<b>La Compagnie de Jésus.</b> Ignace de Loyola (1491–1556), soldat basque converti pendant sa convalescence (1521), écrivit les Exercices spirituels et réunit des compagnons à Paris.
+@ 91c020ba
+<b>Mystiques et saints.</b> L’art et l’architecture baroques exprimèrent la spiritualité de l’époque et son affirmation des sens, des images et des sacrements : Bernin à Saint-Pierre, le Caravage, Rubens et les églises de l’Amérique espagnole.
+@ bc0a814a
+La saison 12 en un coup d’œil
