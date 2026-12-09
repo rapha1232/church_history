@@ -9,6 +9,8 @@ Les enseignements que les conciles et les Pères ont rejetés : ce que chacun af
 « Hérésie » (en grec <em>hairesis</em>, « choix » ou « parti ») est le mot du camp qui l’a emporté. Presque tout ce que nous savons de ces maîtres vient de leurs adversaires. Plusieurs groupes de cette liste refusent l’étiquette, et certains sont honorés par des Églises qui existent aujourd’hui ; chaque fiche le signale le cas échéant. Voir aussi l’<a href="#ref-controversies">Index des controverses</a> et <a href="#ref-doctrines">Comment les doctrines se sont développées</a>.
 @ da39a3ee
 
+@ ebf3d2da
+<span class="hx-d">fin du Ier–IIe siècle</span><span class="hx-n">Docétisme</span><span class="hx-t">Le Christ</span>
 @ 2576411b
 Le Christ n’a fait que paraître (en grec <em>dokein</em>) avoir un corps, souffrir et mourir.
 @ ea0841d9
@@ -33,6 +35,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ 53a5151b
 Pour aller plus loin : <a href="#iii-1">Les Pères apostoliques</a>
+@ 7e3e3d92
+<span class="hx-d">fin du Ier–IVe siècle</span><span class="hx-n">Ébionites</span><span class="hx-t">Le Christ</span>
 @ 220bf0de
 Jésus était le Messie humain, fils de Joseph et de Marie, choisi par Dieu pour sa justice. Les chrétiens doivent observer la Loi de Moïse. Ils utilisaient un seul Évangile apparenté à Matthieu et rejetaient Paul.
 @ ea0841d9
@@ -57,6 +61,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ 0d8d2b8e
 Pour aller plus loin : <a href="#ii-7">La guerre, le Temple et la séparation des chemins</a>
+@ 311381a4
+<span class="hx-d">IIe–IIIe siècle</span><span class="hx-n">Les maîtres « gnostiques » <small>valentiniens, séthiens, basilidiens</small></span><span class="hx-t">Matière et dualisme</span>
 @ 4d3eb7e2
 Le monde matériel a été fait par un créateur inférieur et ignorant (le démiurge), non par le Dieu suprême. Le Christ est venu apporter la connaissance salvatrice (<em>gnosis</em>) qui éveille l’étincelle divine chez certains.
 @ ea0841d9
@@ -83,6 +89,8 @@ Aucune communauté ne subsiste.
 Beaucoup de chercheurs évitent aujourd’hui le « gnosticisme » comme catégorie unique : les groupes différaient beaucoup, et l’étiquette vient surtout de leurs adversaires.
 @ 4bab4536
 Pour aller plus loin : <a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ 1bb4d45f
+<span class="hx-d">de 144 au Ve siècle</span><span class="hx-n">Marcionisme</span><span class="hx-t">Écriture et révélation</span>
 @ bd1c6276
 Le Dieu de l’Ancien Testament, créateur juste mais dur, n’est pas le Père bon révélé par Jésus. L’Église ne doit lire qu’un Évangile de Luc révisé et dix lettres de Paul.
 @ ea0841d9
@@ -107,6 +115,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ 4bab4536
 Pour aller plus loin : <a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ 591f5c92
+<span class="hx-d">v. 160 au VIe siècle</span><span class="hx-n">Montanisme <small>la Nouvelle Prophétie</small></span><span class="hx-t">Écriture et révélation</span>
 @ 0ad40b7d
 L’Esprit Saint (le Paraclet) parle à nouveau par les prophètes Montan, Priscille et Maximille, appelant à des jeûnes et une discipline plus stricts et à la disposition au martyre.
 @ ea0841d9
@@ -131,6 +141,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ 4bab4536
 Pour aller plus loin : <a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ 5d278671
+<span class="hx-d">fin du IIe–IIIe siècle</span><span class="hx-n">Adoptianisme <small>monarchianisme dynamique</small></span><span class="hx-t">Le Christ</span>
 @ 278b9e87
 Jésus était un homme sur qui la puissance de Dieu est venue, à son baptême, faisant de lui le Fils de Dieu par adoption.
 @ ea0841d9
@@ -155,6 +167,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ ffe719ae
 Pour aller plus loin : <a href="#iii-7">Le monarchianisme et le Logos</a>
+@ 36b9440e
+<span class="hx-d">v. 200–IVe siècle</span><span class="hx-n">Modalisme <small>sabellianisme, patripassianisme</small></span><span class="hx-t">Dieu et la Trinité</span>
 @ 87f885e4
 Le Père, le Fils et l’Esprit sont une seule personne sous trois noms ou modes, de sorte que le Père lui-même a souffert sur la croix.
 @ ea0841d9
@@ -179,6 +193,8 @@ Aujourd’hui
 Les pentecôtistes unicitaires (depuis 1913) tiennent une doctrine de Dieu semblable, bien qu’ils soient apparus de façon indépendante.
 @ ffe719ae
 Pour aller plus loin : <a href="#iii-7">Le monarchianisme et le Logos</a>
+@ 8924c158
+<span class="hx-d">de 251 au VIIe siècle</span><span class="hx-n">Novatianisme</span><span class="hx-t">Église et sacrements</span>
 @ e4194789
 L’Église n’a pas le pouvoir de réadmettre ceux qui ont renié la foi dans la persécution ; elle doit rester une Église des purs.
 @ ea0841d9
@@ -203,6 +219,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ cc16510c
 Pour aller plus loin : <a href="#iii-8">Ministère et culte : d’Ignace à Cyprien</a>
+@ 936e5470
+<span class="hx-d">de 311 au VIIe siècle</span><span class="hx-n">Donatisme</span><span class="hx-t">Église et sacrements</span>
 @ fd9c9055
 Les sacrements donnés par des clercs qui avaient livré les Écritures pendant la persécution (<em>traditores</em>) sont invalides. La vraie Église est l’Église des purs.
 @ ea0841d9
@@ -227,6 +245,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ a7d601b6
 Pour aller plus loin : <a href="#iv-4">La controverse donatiste</a>
+@ c5f28fc0
+<span class="hx-d">de 318 au VIIe siècle</span><span class="hx-n">Arianisme <small>avec les partis homéen et anoméen qui suivirent</small></span><span class="hx-t">Dieu et la Trinité</span>
 @ b61b3e04 q
 Le Fils est la première et la plus haute des créatures de Dieu : « il fut un temps où il n’était pas ». Il est Dieu en un sens dérivé, ni éternel ni du même être que le Père.
 @ ea0841d9
@@ -251,6 +271,8 @@ Aujourd’hui
 Les Témoins de Jéhovah enseignent une vision semblable du Christ, sans continuité historique.
 @ dbf1b000
 Pour aller plus loin : <a href="#iv-5">Arius et le déclenchement de la controverse</a>
+@ f560afa0
+<span class="hx-d">années 360–Ve siècle</span><span class="hx-n">Pneumatomaques <small>« ceux qui combattent l’Esprit », macédoniens</small></span><span class="hx-t">Dieu et la Trinité</span>
 @ 37414478
 Le Fils est divin, mais l’Esprit Saint n’est pas Dieu : c’est une créature ou une puissance de service.
 @ ea0841d9
@@ -275,6 +297,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ f5fa4bae
 Pour aller plus loin : <a href="#iv-9">Théodose, 380–381, et le règlement nicéen</a>
+@ ba3afacf
+<span class="hx-d">années 360–Ve siècle</span><span class="hx-n">Apollinarisme</span><span class="hx-t">Le Christ</span>
 @ 35843e2d
 Dans le Christ, le Verbe divin a pris la place d’un esprit humain : le Christ avait un corps et une âme humains, mais pas d’intellect humain.
 @ ea0841d9
@@ -301,6 +325,8 @@ Aucune communauté ne subsiste.
 La réponse de Grégoire de Nazianze devint une règle de la christologie : ce que le Christ n’a pas assumé, il ne l’a pas guéri.
 @ 474397b3
 Pour aller plus loin : <a href="#iv-8">Les Cappadociens et le langage de la Trinité</a>
+@ 58e5c8fe
+<span class="hx-d">v. 410–431</span><span class="hx-n">Pélagianisme</span><span class="hx-t">Péché et grâce</span>
 @ 1fc7de14
 Les êtres humains peuvent observer les commandements de Dieu par leur libre arbitre. Le péché d’Adam a nui à ses descendants par le mauvais exemple, non par une condition héritée. La grâce est la loi et l’enseignement de Dieu, non une force intérieure qui meut la volonté.
 @ ea0841d9
@@ -325,6 +351,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ 04291855
 Pour aller plus loin : <a href="#vi-3">Éphèse (431)</a>
+@ 49407145
+<span class="hx-d">Ve–VIe siècle</span><span class="hx-n">« Semi-pélagianisme » <small>la position des Marseillais</small></span><span class="hx-t">Péché et grâce</span>
 @ 26331ecd
 Le premier mouvement de la foi vient de la volonté humaine ; la grâce de Dieu l’aide ensuite. L’enseignement d’Augustin sur la prédestination est une nouveauté.
 @ ea0841d9
@@ -351,6 +379,8 @@ Aucune communauté ne subsiste.
 Le nom est une étiquette du XVIe siècle. Cassien et son cercle s’opposaient à Pélage et ne se sont jamais appelés ainsi.
 @ ba349aff
 Pour aller plus loin : <a href="#iv-10">L’essor du monachisme</a>
+@ 42f6edd6
+<span class="hx-d">à partir de 428</span><span class="hx-n">« Nestorianisme »</span><span class="hx-t">Le Christ</span>
 @ b396ab3a
 Selon l’accusation de Cyrille : le Christ est deux personnes, le Verbe et l’homme Jésus, unies seulement par une union morale, si bien que Marie ne doit pas être appelée Théotokos (« Mère de Dieu »).
 @ ea0841d9
@@ -377,6 +407,8 @@ L’Église de l’Orient honore Nestorius mais refuse le nom de « nestorienne 
 On discute pour savoir si Nestorius lui-même enseignait « deux fils ». Sa défense ultérieure, le Livre d’Héraclide, dit que non.
 @ dd0cb4a4
 Pour aller plus loin : <a href="#iv-11">Nestorius, Cyrille et Éphèse (428–433)</a>
+@ 40197219
+<span class="hx-d">448–451</span><span class="hx-n">Eutychianisme</span><span class="hx-t">Le Christ</span>
 @ efa02ef9
 Après l’union, le Christ a une seule nature, dans laquelle son humanité est absorbée et n’est pas du même être que la nôtre.
 @ ea0841d9
@@ -403,6 +435,8 @@ Aucune communauté ne subsiste.
 L’eutychianisme n’est pas la même chose que l’enseignement miaphysite (« une nature incarnée ») des Églises orthodoxes orientales, qui ont rejeté Chalcédoine pour d’autres raisons. Voir S5 · É3.
 @ 0fe2a87a
 Pour aller plus loin : <a href="#iv-12">D’Eutychès à Chalcédoine (448–451)</a>
+@ 2b7136b0
+<span class="hx-d">633–681</span><span class="hx-n">Monothélisme <small>et monoénergisme</small></span><span class="hx-t">Le Christ</span>
 @ e0590375
 Le Christ a deux natures, mais une seule activité (énergie) et une seule volonté. L’empereur Héraclius la proposa comme compromis avec les miaphysites.
 @ ea0841d9
@@ -427,6 +461,8 @@ Aujourd’hui
 Certains écrivains byzantins puis latins ont dit que les maronites le professaient. Les historiens maronites rejettent l’accusation, et la question reste débattue (S13 · É5).
 @ 23c3d467
 Pour aller plus loin : <a href="#vi-6">Constantinople III (680–681)</a>
+@ 6481d10c
+<span class="hx-d">VIIe–XVe siècle</span><span class="hx-n">Pauliciens et bogomiles</span><span class="hx-t">Matière et dualisme</span>
 @ 1b1394fa
 Un Dieu bon a fait le monde spirituel et une puissance mauvaise le monde matériel. Ils rejetaient les sacrements, la croix, les images et la hiérarchie.
 @ ea0841d9
@@ -451,6 +487,8 @@ Aujourd’hui
 Aucune communauté ne subsiste.
 @ 89ea504e
 Pour aller plus loin : <a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ f5343345
+<span class="hx-d">v. 730–787 et 815–843</span><span class="hx-n">Iconoclasme</span><span class="hx-t">Images</span>
 @ 165f579f
 Les images du Christ et des saints sont des idoles. On ne peut représenter le Christ sans séparer ou confondre ses natures ; l’eucharistie est la seule vraie image du Christ.
 @ ea0841d9
@@ -475,6 +513,8 @@ Aujourd’hui
 La plupart des Églises protestantes n’ont pas accepté le décret de Nicée II, et la tradition réformée a retiré les images des églises.
 @ f65343d7
 Pour aller plus loin : <a href="#viii-3">L’iconoclasme et la réaction occidentale</a>
+@ f166c979
+<span class="hx-d">v. 1140–1320</span><span class="hx-n">Cathares <small>albigeois</small></span><span class="hx-t">Matière et dualisme</span>
 @ 86e49e16
 Le monde matériel est l’œuvre d’un principe mauvais. Le salut vient par le <em>consolamentum</em>, une imposition des mains, après laquelle les « parfaits » renonçaient à la viande, au sexe et à la propriété.
 @ ea0841d9
@@ -501,6 +541,8 @@ Aucune communauté ne subsiste.
 Certains historiens soutiennent que l’idée d’une « Église cathare » unique et organisée a été en partie construite par ses persécuteurs.
 @ 89ea504e
 Pour aller plus loin : <a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ 01527dac
+<span class="hx-d">à partir de 1173 env.</span><span class="hx-n">Vaudois</span><span class="hx-t">Église et sacrements</span>
 @ d0db0a91
 Les laïcs, hommes et femmes, peuvent prêcher l’Évangile dans la pauvreté sans autorisation de l’évêque. Plus tard, ils rejetèrent le purgatoire, les serments et la peine de mort.
 @ ea0841d9
@@ -525,6 +567,8 @@ Aujourd’hui
 L’Église évangélique vaudoise subsiste en Italie, unie aux méthodistes depuis 1975.
 @ 89ea504e
 Pour aller plus loin : <a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ b5f4104f
+<span class="hx-d">années 1380–années 1620</span><span class="hx-n">Wyclif et les hussites</span><span class="hx-t">Église et sacrements</span>
 @ d393d281
 L’Écriture est l’autorité suprême. La vraie Église est le corps des prédestinés, non la hiérarchie visible. Les partisans de Hus donnaient la coupe aux laïcs à la communion.
 @ ea0841d9
@@ -551,6 +595,8 @@ L’Église morave (Unité des Frères) fait remonter son origine au mouvement h
 Les protestants voient en Wyclif et Hus des précurseurs de la Réforme plutôt que des hérétiques.
 @ aa800172
 Pour aller plus loin : <a href="#x-7">La Peste noire, Wyclif, Hus et la piété de la fin du Moyen Âge</a>
+@ 3ab76825
+<span class="hx-d">XVIe–XVIIe siècle</span><span class="hx-n">Antitrinitaires <small>sociniens</small></span><span class="hx-t">Dieu et la Trinité</span>
 @ 97e0e556
 La doctrine de la Trinité n’est pas dans l’Écriture. Jésus est un homme, ressuscité par Dieu et revêtu d’une autorité divine, mais non Dieu éternel.
 @ ea0841d9
@@ -575,6 +621,8 @@ Aujourd’hui
 Des Églises unitariennes existent aujourd’hui, mais la plupart ne fondent plus leur enseignement sur l’Écriture à la manière socinienne.
 @ e0826906
 Pour aller plus loin : <a href="#xi-4">La Réforme radicale</a>
+@ 2977743e
+<span class="hx-d">années 1640–XVIIIe siècle</span><span class="hx-n">Jansénisme</span><span class="hx-t">Péché et grâce</span>
 @ 53eef05e
 D’après l’<em>Augustinus</em> de Cornelius Jansen (1640) : l’humanité déchue ne peut résister à la grâce efficace, et le Christ n’est pas mort pour tous. En pratique, cela signifiait une piété rigoriste et une communion peu fréquente.
 @ ea0841d9

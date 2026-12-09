@@ -5,6 +5,7 @@ var $ = function(s,r){return (r||document).querySelector(s)};
 var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 var APP = window.HCCApp || null;
+function tt(en){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; }
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
 function active(){ return $("main article.active"); }
 function haptic(k){ try{ if(APP && APP.haptic) APP.haptic(k||"tick"); else if(navigator.vibrate && k==="strong") navigator.vibrate(12); }catch(e){} }
@@ -41,11 +42,11 @@ function openBio(pid, from){
   var im = IMG[p.img], a = active(), sc = a ? getComputedStyle(a).getPropertyValue("--sc") : "";
   var eps = (p.ep||[]).filter(function(e){return EP[e];});
   var T = window.HCCL10nPeople, t = T && T.get(pid), lg = t ? ' lang="'+t.lang+'"'+(t.lang === "ar" ? ' dir="rtl"' : '') : '';   /* the reader's language, where js/l10n.js has it */
-  $(".bio-card", bio).innerHTML = '<div class="bio-hd" style="--bsc:'+(sc||"#666")+'"><div class="bio-ph">'+(im?'<img src="'+im.src+'" alt="">':'')+'</div><div'+lg+'><h3>'+esc(t?t.name:p.name)+'</h3><p>'+esc(t?t.d:p.d)+'</p></div><button type="button" class="bio-x" aria-label="Close">✕</button></div>'+
+  $(".bio-card", bio).innerHTML = '<div class="bio-hd" style="--bsc:'+(sc||"#666")+'"><div class="bio-ph">'+(im?'<img src="'+im.src+'" alt="">':'')+'</div><div'+lg+'><h3>'+esc(t?t.name:p.name)+'</h3><p>'+esc(t?t.d:p.d)+'</p></div><button type="button" class="bio-x" aria-label="'+esc(tt("Close"))+'">✕</button></div>'+
     '<p class="bio-sum"'+lg+'>'+esc(t?t.sum:p.sum)+'</p>'+
-    (eps.length?'<div class="bio-eps"><h4>Appears in '+eps.length+' episode'+(eps.length>1?'s':'')+'</h4>'+eps.map(function(e){ return '<a href="#'+e+'" data-bio-close><b>'+esc(EP[e].g)+'</b><span>'+esc(EP[e].t)+'</span></a>'; }).join("")+'</div>':'')+
+    (eps.length?'<div class="bio-eps"><h4>'+esc(tt(eps.length>1 ? "Appears in {n} episodes" : "Appears in 1 episode").replace("{n}", eps.length))+'</h4>'+eps.map(function(e){ var x = window.HCCL10N && HCCL10N.ep(e); return '<a href="#'+e+'" data-bio-close><b>'+esc(EP[e].g)+'</b><span'+(x?lg:'')+'>'+esc(x?x[0]:EP[e].t)+'</span></a>'; }).join("")+'</div>':'')+
     relHTML(pid)+
-    (p.link?'<a class="bio-more" href="#'+p.link+'" data-bio-close>Read more →</a>':'')+'<a class="bio-more" href="#ref-people" data-bio-close>All people</a>';
+    (p.link?'<a class="bio-more" href="#'+p.link+'" data-bio-close>'+esc(tt("Read more →"))+'</a>':'')+'<a class="bio-more" href="#ref-people" data-bio-close>'+esc(tt("All people"))+'</a>';
   bio.hidden = false; requestAnimationFrame(function(){ bio.classList.add("on"); }); $(".bio-x", bio).focus(); haptic("tick");
 }
 /* who taught, succeeded and opposed whom (X.json people[].rel; the reverse is worked out here) */

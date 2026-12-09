@@ -25,7 +25,8 @@ if(hx){
   var apply = function(){
     var n = 0, cards = $$(".hx", hx);
     cards.forEach(function(c){ var ok = (!f.th || c.dataset.th === f.th) && (!f.era || c.dataset.era === f.era) && (!f.live || c.dataset.live === "1"); c.hidden = !ok; if(ok) n++; });
-    var out = $(".hx-count", hx); if(out) out.textContent = n === cards.length ? cards.length + " movements" : n + " of " + cards.length + " movements" + (n ? "" : ". Try fewer filters.");
+    var T = function(k, o){ var t = window.HCCSettings && HCCSettings.t ? HCCSettings.t(k) : k; return t.replace(/\{(\w+)\}/g, function(m, x){ return o[x]; }); };
+    var out = $(".hx-count", hx); if(out) out.textContent = n === cards.length ? T("{n} movements", {n: cards.length}) : T("{n} of {all} movements", {n: n, all: cards.length}) + (n ? "" : T(". Try fewer filters.", {}));
   };
   hx.addEventListener("click", function(e){
     var b = e.target.closest("[data-hth],[data-hera],[data-hlive]"); if(!b) return;
@@ -38,6 +39,7 @@ if(hx){
   });
   /* the page may be lazy (js/pages-lazy.js): count once its contents exist */
   if(window.HCCPages) HCCPages.when("ref-heresies", apply); else apply();
+  ["hcc:lang", "hcc:l10n"].forEach(function(ev){ addEventListener(ev, function(){ if($(".hx-count", hx)) apply(); }); });   /* the count in the reader's language */
 }
 
 /* ---------- in-page tabs (succession, buildings, icons): jump without leaving the page ---------- */

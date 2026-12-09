@@ -528,3 +528,110 @@ p-william-of-ockham | Guillermo de Ockham | c. 1287–1347 · Filósofo francisc
 p-william-tyndale | William Tyndale | c. 1494–1536 · Traductor | Tradujo el Nuevo Testamento del griego al inglés; quemado cerca de Bruselas.
 p-william-wilberforce | William Wilberforce | 1759–1833 · Abolicionista | Ley contra la trata de esclavos (1807).
 p-yahballaha-iii | Yahballaha III | 1245–1317 · Católicos 1281–1317 | Monje uigur/öngüt de China que llegó a ser patriarca.
+## days
+256a163e | Muerte de Basilio de Cesarea (fecha tradicional).
+4986af69 | El papa León X excomulga a Martín Lutero (Decet Romanum Pontificem).
+6f2a51ba | El papa Pablo VI y el patriarca Atenágoras I se encuentran en Jerusalén, el primer encuentro de este tipo en siglos.
+c441d6c8 | Epifanía: la manifestación de Cristo y, en Oriente, su bautismo.
+589131a8 | La Iglesia ortodoxa de Ucrania recibe de Constantinopla su tomos de autocefalia.
+ae59dd0e | Muerte de Antonio de Egipto, padre de los monjes (fecha tradicional).
+b7d456b2 | Primeros bautismos de adultos (de creyentes) en Zúrich: nace el movimiento anabaptista.
+26614f54 | El emperador Enrique IV comienza tres días de penitencia en la nieve de Canossa.
+82a3a69f | El papa Juan XXIII anuncia su proyecto de un concilio ecuménico (el Vaticano II).
+694dcc99 | Muerte de Enrique VIII de Inglaterra.
+294f307d | Bernadette Soubirous cuenta su primera visión en Lourdes.
+6f35516a | El papa Benedicto XVI anuncia su renuncia.
+84474df4 | El papa Francisco y el patriarca Cirilo de Moscú se encuentran en La Habana.
+85d01141 | Muere en Roma Constantino-Cirilo, apóstol de los eslavos.
+7012cfc6 | Muerte de Martín Lutero en Eisleben.
+d0d330f8 | Martirio de Policarpo de Esmirna (fecha tradicional; el año puede ser 156).
+881c213a | Los soldados de Diocleciano destruyen la iglesia de Nicomedia; comienza la Gran Persecución.
+a31b5903 | Los anabaptistas suizos adoptan la Confesión de Schleitheim.
+f0ce2efa | Martirio de Perpetua y Felicidad en Cartago (fecha tradicional).
+aa0e48f6 | Constantino hace del domingo un día público de descanso.
+3cb724b1 | Muerte de Tomás de Aquino.
+4097e0be | El «Triunfo de la Ortodoxia»: las imágenes vuelven a Constantinopla y termina la iconoclasia.
+77f9ae69 | Muerte del papa Gregorio Magno.
+46d707c7 | Jorge Mario Bergoglio es elegido papa con el nombre de Francisco.
+a25d413b | Muerte de Benito de Nursia (fecha tradicional).
+6ac578a6 | Tomás Cranmer muere en la hoguera en Oxford.
+2725b59d | El arzobispo Óscar Romero es asesinado de un disparo mientras celebra misa en San Salvador.
+e282616d | La Anunciación: el mensaje de Gabriel a María.
+6e140df8 | Fernando e Isabel firman el decreto que expulsa a los judíos de España.
+77db2d4e | Muerte del papa Juan Pablo II.
+655320ff | Unas reuniones de oración en Los Ángeles dan inicio al avivamiento de la calle Azusa.
+57bccacb | Dietrich Bonhoeffer es ejecutado en Flossenbürg.
+99c4d984 | Los cruzados saquean Constantinopla.
+99072565 | Lutero se niega a retractarse ante la Dieta de Worms.
+bb8ca675 | Muerte de Anselmo de Canterbury.
+03d90a46 | Muerte del papa Francisco el lunes de Pascua.
+35643adf | Se publica en Nicomedia el edicto de tolerancia de Galerio.
+5df07422 | Muerte de Atanasio de Alejandría.
+0b81ce2a | Se abre el II Concilio de Constantinopla.
+8d603934 | Robert Francis Prevost es elegido papa con el nombre de León XIV.
+5f135c33 | Constantino dedica Constantinopla, la «Nueva Roma».
+418a06aa | Se abre el Concilio de Nicea (fecha tradicional).
+d1be642c | John Wesley siente su corazón «extrañamente reconfortado» en Aldersgate Street.
+ec4c7477 | Muerte de Juan Calvino en Ginebra.
+6a6bbfe8 | Constantinopla cae ante el sultán otomano Mehmed II.
+f00c917b | La Iglesia Confesante adopta la Declaración de Barmen.
+24633977 | Muerte de Columba en Iona.
+a49117d9 | Se fija en Nicomedia la carta de Licinio que concede la tolerancia (el «Edicto de Milán»).
+addf96e7 | Se abre en Edimburgo la Conferencia Misionera Mundial.
+316da615 | Se adopta el Credo de Nicea (fecha tradicional).
+d75b45b5 | En Éfeso, el concilio de Cirilo depone a Nestorio.
+d0933c54 | Galileo abjura ante la Inquisición romana.
+115611cd | Se presenta a Carlos V la Confesión de Augsburgo.
+48b454b1 | Muerte de Cirilo de Alejandría.
+49803055 | Fiesta de los santos Pedro y Pablo.
+42a2ddeb | Jan Hus muere en la hoguera en el Concilio de Constanza.
+0722fa3d | El Concilio de Florencia proclama la unión de las Iglesias griega y latina (Laetentur caeli).
+f5ab71ce | Se clausura el I Concilio de Constantinopla.
+89e09223 | La Primera Cruzada toma Jerusalén.
+50966ee1 | Los legados papales depositan una bula de excomunión sobre el altar de Santa Sofía.
+746a5a45 | Comienza el gran incendio de Roma; Nerón culpa a los cristianos.
+843278a7 | El Vaticano I define la infalibilidad papal (Pastor aeternus).
+bd991617 | Muerte de Ignacio de Loyola.
+72e155eb | Se abre el «Sínodo de los ladrones» (II Concilio de Éfeso).
+00235d6b | Edith Stein (Teresa Benedicta de la Cruz) es asesinada en Auschwitz.
+04e8d65c | Muere en el exilio Máximo el Confesor.
+4719848a | La Dormición (Oriente) y la Asunción (Occidente) de María.
+839d0289 | Muerte de Bernardo de Claraval.
+588fa7f1 | Se funda en Ámsterdam el Consejo Mundial de Iglesias.
+f6ac200b | Los visigodos saquean Roma; Agustín empieza a pensar en La ciudad de Dios.
+2f813628 | Comienza en París la matanza de San Bartolomé.
+fb178c5a | Muerte de Agustín en Hipona, durante el asedio de los vándalos.
+1da1afab | Gregorio Magno es consagrado obispo de Roma.
+14c1ddb9 | Exaltación de la Santa Cruz.
+177bed82 | Muere en el exilio Juan Crisóstomo.
+3f846a59 | Se abre el II Concilio de Nicea.
+f3c1e524 | La Paz de Augsburgo: cuius regio, eius religio.
+b82e26a0 | El papa Pablo III aprueba la Compañía de Jesús.
+883d0378 | Muerte de Jerónimo en Belén (fecha tradicional).
+9882f859 | Muerte de Francisco de Asís.
+0bd8752a | Se abre el Concilio de Calcedonia.
+1608c2f6 | Ulrico Zuinglio muere en la batalla de Kappel.
+f5a57c80 | Se abre el Concilio Vaticano II.
+ad4cc1c7 | Karol Wojtyła es elegido papa con el nombre de Juan Pablo II.
+21026da7 | La Paz de Westfalia pone fin a la guerra de los Treinta Años.
+43ee7447 | Constantino vence a Majencio en el puente Milvio.
+1564856e | Lutero envía sus noventa y cinco tesis sobre las indulgencias.
+c4d69e89 | Luteranos y católicos firman la Declaración conjunta sobre la justificación.
+581976a0 | Todos los Santos.
+7bbadaf4 | El papa Pío XII define la Asunción de María.
+7ea59e77 | Se abre el III Concilio de Constantinopla.
+f631aa67 | Muerte del papa León Magno.
+2934b5d0 | Martín V es elegido en Constanza, lo que pone fin al Cisma de Occidente.
+3ae7e7f4 | Nacimiento de Agustín en Tagaste.
+6aee9ac8 | Bonifacio VIII publica la bula Unam sanctam.
+6c3b57a7 | El Vaticano II promulga Lumen gentium y el Decreto sobre el ecumenismo.
+cce3e7bb | Urbano II predica la cruzada en Clermont.
+75195860 | Se clausura el Concilio de Trento.
+c36c09ef | Roma y Constantinopla levantan las excomuniones de 1054.
+9d0ad9c8 | Pío IX define la Inmaculada Concepción.
+95d10245 | Se clausura el Concilio Vaticano II.
+51e83fdd | Lutero quema la bula papal que lo amenazaba con la excomunión.
+90fc3f6e | Fecha tradicional de la aparición de Nuestra Señora de Guadalupe.
+b65d7e9c | Se abre el Concilio de Trento.
+c0c869d5 | Navidad: el nacimiento de Cristo.
+f779ae20 | El papa León III corona emperador a Carlomagno en San Pedro.

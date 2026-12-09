@@ -9,6 +9,8 @@ Las enseñanzas que rechazaron los concilios y los Padres: qué afirmaba cada un
 «Herejía» (en griego <em>hairesis</em>, «elección» o «partido») es la palabra del bando que se impuso. Casi todo lo que sabemos de estos maestros procede de sus adversarios. Varios grupos de esta lista rechazan la etiqueta, y algunos son honrados por Iglesias que existen hoy; cada ficha lo indica cuando corresponde. Véase también el <a href="#ref-controversies">Índice de controversias</a> y <a href="#ref-doctrines">Cómo se desarrollaron las doctrinas</a>.
 @ da39a3ee
 
+@ ebf3d2da
+<span class="hx-d">finales del siglo I–siglo II</span><span class="hx-n">Docetismo</span><span class="hx-t">Cristo</span>
 @ 2576411b
 Cristo solo pareció (en griego <em>dokein</em>) tener cuerpo, sufrir y morir.
 @ ea0841d9
@@ -33,6 +35,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ 53a5151b
 Más información: <a href="#iii-1">Los Padres apostólicos</a>
+@ 7e3e3d92
+<span class="hx-d">finales del siglo I–siglo IV</span><span class="hx-n">Ebionitas</span><span class="hx-t">Cristo</span>
 @ 220bf0de
 Jesús fue el Mesías humano, hijo de José y María, elegido por Dios por su justicia. Los cristianos deben guardar la Ley de Moisés. Usaban un único Evangelio emparentado con Mateo y rechazaban a Pablo.
 @ ea0841d9
@@ -57,6 +61,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ 0d8d2b8e
 Más información: <a href="#ii-7">La guerra, el Templo y la separación de los caminos</a>
+@ 311381a4
+<span class="hx-d">siglos II–III</span><span class="hx-n">Los maestros «gnósticos» <small>valentinianos, setianos, basilidianos</small></span><span class="hx-t">Materia y dualismo</span>
 @ 4d3eb7e2
 El mundo material lo hizo un creador inferior e ignorante (el demiurgo), no el Dios supremo. Cristo vino a traer el conocimiento salvador (<em>gnosis</em>) que despierta la chispa divina en algunas personas.
 @ ea0841d9
@@ -83,6 +89,8 @@ No sobrevive ninguna comunidad.
 Muchos estudiosos evitan hoy el «gnosticismo» como categoría única: los grupos diferían mucho, y la etiqueta procede sobre todo de sus adversarios.
 @ 4bab4536
 Más información: <a href="#iii-4">Marción, el «gnosticismo» y el montanismo</a>
+@ 1bb4d45f
+<span class="hx-d">de 144 al siglo V</span><span class="hx-n">Marcionismo</span><span class="hx-t">Escritura y revelación</span>
 @ bd1c6276
 El Dios del Antiguo Testamento, un creador justo pero duro, no es el Padre bueno revelado por Jesús. La Iglesia solo debe leer un Evangelio de Lucas corregido y diez cartas de Pablo.
 @ ea0841d9
@@ -107,6 +115,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ 4bab4536
 Más información: <a href="#iii-4">Marción, el «gnosticismo» y el montanismo</a>
+@ 591f5c92
+<span class="hx-d">h. 160 al siglo VI</span><span class="hx-n">Montanismo <small>la Nueva Profecía</small></span><span class="hx-t">Escritura y revelación</span>
 @ 0ad40b7d
 El Espíritu Santo (el Paráclito) habla de nuevo por los profetas Montano, Priscila y Maximila, y pide ayunos y disciplina más estrictos y disposición a morir mártir.
 @ ea0841d9
@@ -131,6 +141,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ 4bab4536
 Más información: <a href="#iii-4">Marción, el «gnosticismo» y el montanismo</a>
+@ 5d278671
+<span class="hx-d">finales del siglo II–siglo III</span><span class="hx-n">Adopcionismo <small>monarquianismo dinámico</small></span><span class="hx-t">Cristo</span>
 @ 278b9e87
 Jesús fue un hombre sobre el que vino el poder de Dios en su bautismo, haciéndolo Hijo de Dios por adopción.
 @ ea0841d9
@@ -155,6 +167,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ ffe719ae
 Más información: <a href="#iii-7">El monarquianismo y el Logos</a>
+@ 36b9440e
+<span class="hx-d">h. 200–siglo IV</span><span class="hx-n">Modalismo <small>sabelianismo, patripasianismo</small></span><span class="hx-t">Dios y la Trinidad</span>
 @ 87f885e4
 El Padre, el Hijo y el Espíritu son una sola persona con tres nombres o modos, de modo que el propio Padre sufrió en la cruz.
 @ ea0841d9
@@ -179,6 +193,8 @@ Hoy
 Los pentecostales unicitarios (desde 1913) sostienen una doctrina de Dios parecida, aunque surgieron de forma independiente.
 @ ffe719ae
 Más información: <a href="#iii-7">El monarquianismo y el Logos</a>
+@ 8924c158
+<span class="hx-d">de 251 al siglo VII</span><span class="hx-n">Novacianismo</span><span class="hx-t">Iglesia y sacramentos</span>
 @ e4194789
 La Iglesia no tiene poder para readmitir a quienes negaron la fe en la persecución; debe seguir siendo una Iglesia de los puros.
 @ ea0841d9
@@ -203,6 +219,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ cc16510c
 Más información: <a href="#iii-8">Ministerio y culto: de Ignacio a Cipriano</a>
+@ 936e5470
+<span class="hx-d">de 311 al siglo VII</span><span class="hx-n">Donatismo</span><span class="hx-t">Iglesia y sacramentos</span>
 @ fd9c9055
 Los sacramentos dados por clérigos que habían entregado las Escrituras en la persecución (<em>traditores</em>) no son válidos. La verdadera Iglesia es la Iglesia de los puros.
 @ ea0841d9
@@ -227,6 +245,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ a7d601b6
 Más información: <a href="#iv-4">La controversia donatista</a>
+@ c5f28fc0
+<span class="hx-d">de 318 al siglo VII</span><span class="hx-n">Arrianismo <small>con los posteriores partidos homeo y anomeo</small></span><span class="hx-t">Dios y la Trinidad</span>
 @ b61b3e04 q
 El Hijo es la primera y más alta de las criaturas de Dios: «hubo un tiempo en que no existía». Es Dios en un sentido derivado, no eterno ni del mismo ser que el Padre.
 @ ea0841d9
@@ -251,6 +271,8 @@ Hoy
 Los testigos de Jehová enseñan una visión de Cristo parecida, sin continuidad histórica.
 @ dbf1b000
 Más información: <a href="#iv-5">Arrio y el estallido de la controversia</a>
+@ f560afa0
+<span class="hx-d">década de 360–siglo V</span><span class="hx-n">Pneumatómacos <small>«los que combaten al Espíritu», macedonianos</small></span><span class="hx-t">Dios y la Trinidad</span>
 @ 37414478
 El Hijo es divino, pero el Espíritu Santo no es Dios: es una criatura o una potencia servidora.
 @ ea0841d9
@@ -275,6 +297,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ f5fa4bae
 Más información: <a href="#iv-9">Teodosio, 380–381, y el arreglo niceno</a>
+@ ba3afacf
+<span class="hx-d">década de 360–siglo V</span><span class="hx-n">Apolinarismo</span><span class="hx-t">Cristo</span>
 @ 35843e2d
 En Cristo, el Verbo divino ocupó el lugar de una mente humana, de modo que Cristo tuvo cuerpo y alma humanos, pero no un intelecto humano.
 @ ea0841d9
@@ -301,6 +325,8 @@ No sobrevive ninguna comunidad.
 La respuesta de Gregorio Nacianceno se convirtió en una regla de la cristología: lo que Cristo no asumió, no lo sanó.
 @ 474397b3
 Más información: <a href="#iv-8">Los capadocios y el lenguaje de la Trinidad</a>
+@ 58e5c8fe
+<span class="hx-d">h. 410–431</span><span class="hx-n">Pelagianismo</span><span class="hx-t">Pecado y gracia</span>
 @ 1fc7de14
 Los seres humanos pueden cumplir los mandamientos de Dios con su propio libre albedrío. El pecado de Adán dañó a sus descendientes por el mal ejemplo, no por una condición heredada. La gracia es la ley y la enseñanza de Dios, no una fuerza interior que mueve la voluntad.
 @ ea0841d9
@@ -325,6 +351,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ 04291855
 Más información: <a href="#vi-3">Éfeso (431)</a>
+@ 49407145
+<span class="hx-d">siglos V–VI</span><span class="hx-n">«Semipelagianismo» <small>la postura de los marselleses</small></span><span class="hx-t">Pecado y gracia</span>
 @ 26331ecd
 El primer movimiento de la fe procede de la voluntad humana; después la gracia de Dios lo ayuda. La enseñanza de Agustín sobre la predestinación es una novedad.
 @ ea0841d9
@@ -351,6 +379,8 @@ No sobrevive ninguna comunidad.
 El nombre es una etiqueta del siglo XVI. Casiano y su círculo se opusieron a Pelagio y nunca se llamaron así.
 @ ba349aff
 Más información: <a href="#iv-10">El auge del monacato</a>
+@ 42f6edd6
+<span class="hx-d">desde 428</span><span class="hx-n">«Nestorianismo»</span><span class="hx-t">Cristo</span>
 @ b396ab3a
 Según la acusación de Cirilo: Cristo son dos personas, el Verbo y el hombre Jesús, unidas solo por una unión moral, de modo que a María no se la debe llamar Theotokos («Madre de Dios»).
 @ ea0841d9
@@ -377,6 +407,8 @@ La Iglesia del Oriente honra a Nestorio, pero rechaza el nombre de «nestoriana�
 Se discute si el propio Nestorio enseñó «dos hijos». Su defensa posterior, el Libro de Heráclides, dice que no.
 @ dd0cb4a4
 Más información: <a href="#iv-11">Nestorio, Cirilo y Éfeso (428–433)</a>
+@ 40197219
+<span class="hx-d">448–451</span><span class="hx-n">Eutiquianismo</span><span class="hx-t">Cristo</span>
 @ efa02ef9
 Después de la unión, Cristo tiene una sola naturaleza, en la que su humanidad queda absorbida y no es del mismo ser que la nuestra.
 @ ea0841d9
@@ -403,6 +435,8 @@ No sobrevive ninguna comunidad.
 El eutiquianismo no es lo mismo que la enseñanza miafisita («una naturaleza encarnada») de las Iglesias ortodoxas orientales, que rechazaron Calcedonia por otras razones. Véase T5 · E3.
 @ 0fe2a87a
 Más información: <a href="#iv-12">De Eutiques a Calcedonia (448–451)</a>
+@ 2b7136b0
+<span class="hx-d">633–681</span><span class="hx-n">Monotelismo <small>y monoenergismo</small></span><span class="hx-t">Cristo</span>
 @ e0590375
 Cristo tiene dos naturalezas, pero una sola actividad (energía) y una sola voluntad. El emperador Heraclio la propuso como compromiso con los miafisitas.
 @ ea0841d9
@@ -427,6 +461,8 @@ Hoy
 Algunos escritores bizantinos y latinos posteriores dijeron que los maronitas la sostenían. Los historiadores maronitas rechazan la acusación, y la cuestión sigue discutida (T13 · E5).
 @ 23c3d467
 Más información: <a href="#vi-6">Constantinopla III (680–681)</a>
+@ 6481d10c
+<span class="hx-d">siglos VII–XV</span><span class="hx-n">Paulicianos y bogomilos</span><span class="hx-t">Materia y dualismo</span>
 @ 1b1394fa
 Un Dios bueno hizo el mundo espiritual y un poder malo el material. Rechazaban los sacramentos, la cruz, las imágenes y la jerarquía.
 @ ea0841d9
@@ -451,6 +487,8 @@ Hoy
 No sobrevive ninguna comunidad.
 @ 89ea504e
 Más información: <a href="#x-5">El derecho canónico, la herejía y las inquisiciones</a>
+@ f5343345
+<span class="hx-d">h. 730–787 y 815–843</span><span class="hx-n">Iconoclasia</span><span class="hx-t">Imágenes</span>
 @ 165f579f
 Las imágenes de Cristo y de los santos son ídolos. Cristo no puede representarse sin separar o confundir sus naturalezas; la eucaristía es la única imagen verdadera de Cristo.
 @ ea0841d9
@@ -475,6 +513,8 @@ Hoy
 La mayoría de las Iglesias protestantes no aceptaron el decreto de Nicea II, y la tradición reformada retiró las imágenes de las iglesias.
 @ f65343d7
 Más información: <a href="#viii-3">La iconoclasia y la reacción occidental</a>
+@ f166c979
+<span class="hx-d">h. 1140–1320</span><span class="hx-n">Cátaros <small>albigenses</small></span><span class="hx-t">Materia y dualismo</span>
 @ 86e49e16
 El mundo material es obra de un principio malo. La salvación llega por el <em>consolamentum</em>, una imposición de manos, tras la cual los «perfectos» renunciaban a la carne, al sexo y a la propiedad.
 @ ea0841d9
@@ -501,6 +541,8 @@ No sobrevive ninguna comunidad.
 Algunos historiadores sostienen que la idea de una única «Iglesia cátara» organizada la construyeron en parte sus perseguidores.
 @ 89ea504e
 Más información: <a href="#x-5">El derecho canónico, la herejía y las inquisiciones</a>
+@ 01527dac
+<span class="hx-d">desde h. 1173</span><span class="hx-n">Valdenses</span><span class="hx-t">Iglesia y sacramentos</span>
 @ d0db0a91
 Los laicos, hombres y mujeres, pueden predicar el Evangelio en pobreza sin licencia del obispo. Más tarde rechazaron el purgatorio, los juramentos y la pena de muerte.
 @ ea0841d9
@@ -525,6 +567,8 @@ Hoy
 La Iglesia evangélica valdense sobrevive en Italia, unida a los metodistas desde 1975.
 @ 89ea504e
 Más información: <a href="#x-5">El derecho canónico, la herejía y las inquisiciones</a>
+@ b5f4104f
+<span class="hx-d">década de 1380–década de 1620</span><span class="hx-n">Wyclif y los husitas</span><span class="hx-t">Iglesia y sacramentos</span>
 @ d393d281
 La Escritura es la autoridad suprema. La verdadera Iglesia es el cuerpo de los predestinados, no la jerarquía visible. Los seguidores de Hus daban el cáliz a los laicos en la comunión.
 @ ea0841d9
@@ -551,6 +595,8 @@ La Iglesia morava (Unidad de los Hermanos) remonta su origen al movimiento husit
 Los protestantes ven a Wyclif y a Hus como precursores de la Reforma más que como herejes.
 @ aa800172
 Más información: <a href="#x-7">La peste negra, Wyclif, Hus y la piedad bajomedieval</a>
+@ 3ab76825
+<span class="hx-d">siglos XVI–XVII</span><span class="hx-n">Antitrinitarios <small>socinianos</small></span><span class="hx-t">Dios y la Trinidad</span>
 @ 97e0e556
 La doctrina de la Trinidad no está en la Escritura. Jesús es un hombre, resucitado por Dios y revestido de autoridad divina, pero no Dios eterno.
 @ ea0841d9
@@ -575,6 +621,8 @@ Hoy
 Hoy existen Iglesias unitarias, aunque la mayoría ya no basa su enseñanza en la Escritura al modo sociniano.
 @ e0826906
 Más información: <a href="#xi-4">La Reforma radical</a>
+@ 2977743e
+<span class="hx-d">década de 1640–siglo XVIII</span><span class="hx-n">Jansenismo</span><span class="hx-t">Pecado y gracia</span>
 @ 53eef05e
 Siguiendo el <em>Augustinus</em> de Cornelio Jansenio (1640): la humanidad caída no puede resistir a la gracia eficaz, y Cristo no murió por todos. En la práctica supuso una piedad rigorista y la comunión poco frecuente.
 @ ea0841d9

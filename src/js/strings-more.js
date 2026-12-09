@@ -5,6 +5,17 @@
    The descriptions of the pages and tools stay in English, like the reference pages themselves. */
 if(!window.HCCSettings || !HCCSettings.add) return;
 HCCSettings.add({
+"This week in church history": ["Esta semana en la historia de la Iglesia", "Esta semana na história da Igreja", "Cette semaine dans l’histoire de l’Église", "هذا الأسبوع في تاريخ الكنيسة"],
+"Full calendar →": ["Calendario completo →", "Calendário completo →", "Calendrier complet →", "التقويم الكامل ←"],
+"Read more": ["Leer más", "Ler mais", "Lire la suite", "اقرأ المزيد"],
+"Read more →": ["Leer más →", "Ler mais →", "Lire la suite →", "اقرأ المزيد ←"],
+"Include “On this day”": ["Incluir «Tal día como hoy»", "Incluir «Neste dia»", "Inclure « Ce jour-là »", "تضمين «في مثل هذا اليوم»"],
+"Appears in 1 episode": ["Aparece en 1 episodio", "Aparece em 1 episódio", "Apparaît dans 1 épisode", "يظهر في حلقة واحدة"],
+"Appears in {n} episodes": ["Aparece en {n} episodios", "Aparece em {n} episódios", "Apparaît dans {n} épisodes", "عدد الحلقات التي يظهر فيها: {n}"],
+"All people": ["Todas las personas", "Todas as pessoas", "Toutes les personnes", "كل الأشخاص"],
+"{n} movements": ["{n} movimientos", "{n} movimentos", "{n} mouvements", "عدد الحركات: {n}"],
+"{n} of {all} movements": ["{n} de {all} movimientos", "{n} de {all} movimentos", "{n} mouvements sur {all}", "{n} من أصل {all} حركة"],
+". Try fewer filters.": [". Pruebe con menos filtros.", ". Experimente menos filtros.", ". Essayez avec moins de filtres.", ". جرّب عددًا أقل من عوامل التصفية."],
 /* the "New in this version" card */
 "This list: every page and tool, and the ones you have not tried yet.": ["Esta lista: todas las páginas y herramientas, y las que aún no has probado.", "Esta lista: todas as páginas e ferramentas, e as que ainda não experimentou.", "Cette liste : toutes les pages et tous les outils, et ceux que vous n’avez pas encore essayés.", "هذه القائمة: كل الصفحات والأدوات، وما لم تجرّبه بعد."],
 "Baptism, the Eucharist, Mary, justification and authority: what each tradition teaches, in its own documents.": ["Bautismo, Eucaristía, María, justificación y autoridad: lo que enseña cada tradición, en sus propios documentos.", "Batismo, Eucaristia, Maria, justificação e autoridade: o que ensina cada tradição, nos seus próprios documentos.", "Baptême, eucharistie, Marie, justification et autorité : ce qu’enseigne chaque tradition, dans ses propres documents.", "المعمودية والإفخارستيا ومريم والتبرير والسلطة: ما يعلّمه كل تقليد، بكلمات وثائقه."],

@@ -12,6 +12,13 @@ function active(){ return $("main article.active"); }
 function hap(k){ if(window.__haptic) window.__haptic(k); }
 function fy(y){ return y == null ? "" : (y < 0 ? (-y)+" BC" : String(y)); }
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+/* the reader's language: an event's text (content/l10n/<lang>.txt, ## days), a sentence of the interface, a day and month */
+function day(en){ return window.HCCL10nPeople ? HCCL10nPeople.day(en) : en; }
+function tt(en){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; }
+function ilang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
+var DLOC = {es: "es", pt: "pt", fr: "fr", ar: "ar-LB-u-nu-latn"};   /* "pt": pt-PT writes a short month as a number */
+function dm(m, d){ var l = DLOC[ilang()]; return l ? new Date(2001, m-1, d).toLocaleDateString(l, {day: "numeric", month: "short"}) : d+" "+MON[m-1].slice(0,3); }
+function lattr(){ var l = ilang(); return DLOC[l] ? ' lang="'+l+'"'+(l === "ar" ? ' dir="rtl"' : '') : ''; }
 
 /* ---------- reading settings ---------- */
 var RS = load("hcc.read", {size:1, lh:0, dim:false});
@@ -108,7 +115,7 @@ document.addEventListener("click", function(e){
     var ticks = ""; for(var y = a0; y <= a1; y += Math.max(50, Math.round(W/4/50)*50)) ticks += '<span class="tick" style="left:'+((y-a0)/W*100)+'%">'+fy(y)+'</span>';
     var div = document.createElement("div"); div.className = "life";
     div.innerHTML = '<h4>'+esc(window.HCCL10nPeople ? HCCL10nPeople.word("Life & times") : "Life & times")+'</h4><div class="life-axis"><span class="span" style="left:'+((b-a0)/W*100)+'%;width:'+Math.max(1.5,(d-b)/W*100)+'%"></span>'+ticks+'</div>'+
-      (ev.length ? '<ul>'+ev.map(function(o){ return '<li><b>'+fy(o[2])+'</b><span>'+esc(o[3])+' <a href="#'+o[4]+'" data-bio-close>→</a></span></li>'; }).join("")+'</ul>' : '<p style="font:13px var(--font-ui);color:var(--muted)">'+fy(m.b)+(m.dd!=null?' – '+fy(m.dd):'')+'</p>');
+      (ev.length ? '<ul'+lattr()+'>'+ev.map(function(o){ return '<li><b>'+fy(o[2])+'</b><span>'+esc(day(o[3]))+' <a href="#'+o[4]+'" data-bio-close>→</a></span></li>'; }).join("")+'</ul>' : '<p style="font:13px var(--font-ui);color:var(--muted)">'+fy(m.b)+(m.dd!=null?' – '+fy(m.dd):'')+'</p>');
     var sum = $(".bio-sum", card); if(sum) sum.parentNode.insertBefore(div, sum.nextSibling);
   }, 20);
 });
@@ -117,23 +124,31 @@ document.addEventListener("click", function(e){
 function todays(){
   var t = new Date(), m = t.getMonth()+1, d = t.getDate(), all = X2.otd||[];
   var hit = all.filter(function(o){ return o[0]===m && o[1]===d; });
-  if(hit.length) return {label:"On this day", items:hit};
+  if(hit.length) return {label:tt("On this day"), items:hit};
   var near = [];
   for(var k=1;k<=4 && near.length<3;k++){ [k,-k].forEach(function(off){ var x = new Date(t.getFullYear(), t.getMonth(), t.getDate()+off); all.forEach(function(o){ if(o[0]===x.getMonth()+1 && o[1]===x.getDate()) near.push(o); }); }); }
-  return {label:"This week in church history", items:near.slice(0,3)};
+  return {label:tt("This week in church history"), items:near.slice(0,3)};
 }
-function otdLi(o){ return '<li class="k-'+o[5]+'"><b>'+o[1]+' '+MON[o[0]-1].slice(0,3)+'</b><span>'+(o[2]?'<i>'+fy(o[2])+'</i> · ':'')+esc(o[3])+' <a class="go" href="#'+o[4]+'" class="go" aria-label="Read more">→</a></span></li>'; }
+function otdLi(o){ return '<li class="k-'+o[5]+'"><b>'+esc(dm(o[0], o[1]))+'</b><span>'+(o[2]?'<i>'+fy(o[2])+'</i> · ':'')+esc(day(o[3]))+' <a class="go" href="#'+o[4]+'" aria-label="'+esc(tt("Read more"))+'">→</a></span></li>'; }
 function mountOTD(){
   var sh = $(".shelves"); if(!sh || $(".otd", sh)) return;
   var r = todays(); if(!r.items.length) return;
-  var box = document.createElement("section"); box.className = "otd"; box.setAttribute("aria-label", r.label);
-  box.innerHTML = '<p class="shelf-h">'+r.label+'</p><ul>'+r.items.map(otdLi).join("")+'</ul><a class="more" href="#ref-otd">Full calendar →</a>';
+  var box = document.createElement("section"); box.className = "otd"; drawOTD(box, r);
   var q = $(".qotd", sh); sh.insertBefore(box, q ? q.nextSibling : sh.firstChild);
 }
+function drawOTD(box, r){
+  box.setAttribute("aria-label", r.label);
+  box.innerHTML = '<p class="shelf-h">'+esc(r.label)+'</p><ul'+lattr()+'>'+r.items.map(otdLi).join("")+'</ul><a class="more" href="#ref-otd">'+esc(tt("Full calendar →"))+'</a>';
+}
+/* the reader changes language, or the language's content arrives: the box on Today, and the one on the calendar page */
+["hcc:lang", "hcc:l10n"].forEach(function(ev){ addEventListener(ev, function(){
+  var box = $(".shelves > .otd"); if(box){ var r = todays(); if(r.items.length) drawOTD(box, r); }
+  if($("#otdToday") && $("#otdToday").innerHTML) markToday();
+}); });
 function markToday(){
   var t = new Date(), key = (t.getMonth()+1)+"-"+t.getDate();
   $$("#ref-otd li").forEach(function(li){ li.classList.toggle("today", li.dataset.md === key); });
-  var r = todays(), box = $("#otdToday"); if(box) box.innerHTML = r.items.length ? '<div class="otd"><p class="shelf-h">'+r.label+'</p><ul>'+r.items.map(otdLi).join("")+'</ul></div>' : "";
+  var r = todays(), box = $("#otdToday"); if(box) box.innerHTML = r.items.length ? '<div class="otd"><p class="shelf-h">'+esc(r.label)+'</p><ul'+lattr()+'>'+r.items.map(otdLi).join("")+'</ul></div>' : "";
 }
 
 /* ---------- reading plans ---------- */
@@ -243,7 +258,7 @@ function addCardButtons(){
 /* ---------- app: on-this-day in notification ---------- */
 function appOTD(){
   if(!APP || !APP.getDaily || $("#qdOtd")) return; var on = $("#qdOn"); if(!on) return;
-  var row = document.createElement("div"); row.className = "setrow"; row.innerHTML = '<label for="qdOtd">Include “On this day”</label><input type="checkbox" class="switch" id="qdOtd">';
+  var row = document.createElement("div"); row.className = "setrow"; row.innerHTML = '<label for="qdOtd">'+esc(tt("Include “On this day”"))+'</label><input type="checkbox" class="switch" id="qdOtd">';
   on.closest(".setrow").parentNode.insertBefore(row, on.closest(".setrow").nextSibling);
   var cb = $("#qdOtd"); try{ var s = JSON.parse(APP.getDaily()||"{}"); cb.checked = s.otd !== false; }catch(e){ cb.checked = true; }
   cb.addEventListener("change", function(){ try{ APP.setOtd(cb.checked); }catch(e){} hap("tick"); });
