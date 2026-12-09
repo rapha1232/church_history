@@ -16,6 +16,8 @@ content/l10n/ep/<lang>/<id>.txt:
     @ <hash> [q] [b=<edition>]
     <the block's inner HTML in that language, on one or more lines>
     @ <hash> ...
+A reference page's file may also give its title, the article's <h2>, in a block headed "@ title <hash>" (anywhere in
+the file; it is not counted among the blocks).
 <hash> is the first 8 hex digits of the SHA-1 of the English block, so a block whose English has changed shows as
 stale. Flags: q = the block quotes a source that is not the Bible, in our own translation (the page offers the
 English); b=<edition>:<BOOK.c.v>[,<BOOK.c.v>…] = the block quotes those verses of the Bible in that public-domain
@@ -89,6 +91,12 @@ def english(eid):
     return order(p)
 
 
+def title(eid):
+    """the page's own title, the article's first <h2>, or '' (episodes take theirs from content/l10n/<lang>.txt)"""
+    m = re.search(r'<article[^>]*>\s*(?:<p class="eyebrow">.*?</p>\s*)?<h2>(.*?)</h2>', open(pages()[eid], encoding='utf-8').read(), re.S)
+    return m.group(1).strip() if m else ''
+
+
 def order(p):
     # blocks are recorded when they close; put them back in document order by where each starts
     return [b for _, b in sorted(p.out)]
@@ -105,17 +113,19 @@ def skeleton(b):
     return out
 
 
-def parse(path):
+def parse(path, head=None):
     blocks, cur = [], None
     for n, line in enumerate(open(path, encoding='utf-8'), 1):
         line = line.rstrip('\n')
         if line.startswith('@ '):
             f = line[2:].split()
+            if f[0] == 'title' and head is not None:   # the page title: kept aside, not a block
+                cur = {'h': f[1] if len(f) > 1 else '', 'lines': [], 'n': n}; head.append(cur); continue
             cur = {'h': f[0], 'q': 'q' in f[1:], 'b': next((x[2:] for x in f[1:] if x.startswith('b=')), ''), 'lines': [], 'n': n}
             blocks.append(cur)
         elif line.startswith('#') and cur is None: continue
         elif cur is not None: cur['lines'].append(line)
-    for b in blocks: b['html'] = '\n'.join(b['lines']).strip()
+    for b in blocks + (head or []): b['html'] = '\n'.join(b['lines']).strip()
     return blocks
 
 
@@ -158,7 +168,14 @@ def plain(b): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', b)).strip()
 
 def build(lang, eid):
     path = os.path.join(SRC, lang, eid + '.txt')
-    en, tr, bad = english(eid), parse(path), []
+    head = []
+    en, tr, bad = english(eid), parse(path, head), []
+    if head:
+        t, e = head[0], title(eid)
+        if len(head) > 1: bad.append('line %d: a second title' % head[1]['n'])
+        if not e: bad.append('line %d: the page has no <h2> title' % t['n'])
+        elif t['h'] != h(e): bad.append('line %d: the title is stale: the English title is now %s' % (t['n'], h(e)))
+        elif not t['html'] or skeleton(t['html']) != skeleton(e): bad.append('line %d: the title is empty or does not keep the English markup' % t['n'])
     if len(tr) != len(en): bad.append('%d blocks, the English has %d' % (len(tr), len(en)))
     for i, (e, t) in enumerate(zip(en, tr)):
         where = 'line %d (block %d)' % (t['n'], i + 1)
@@ -179,6 +196,7 @@ def build(lang, eid):
     if bad: sys.exit('l10n_ep: content/l10n/ep/%s/%s.txt:\n  %s' % (lang, eid, '\n  '.join(bad)))
     d = {'lang': lang, 'id': eid, 'n': len(en), 'b': [t['html'] for t in tr],
          'q': [i for i, t in enumerate(tr) if t['q']], 'bib': {str(i): BIBLES[t['b'].split(':')[0]][0] for i, t in enumerate(tr) if t['b']}}
+    if head: d['t'] = head[0]['html']
     return '__L10NEP(' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ');\n'
 
 
@@ -215,6 +233,8 @@ def main():
     if '--en' in sys.argv:
         eid = sys.argv[sys.argv.index('--en') + 1]
         print('# %s: the English blocks, to translate. Keep every tag and attribute; translate the text and aria-label.' % eid)
+        if title(eid) and any(pages()[eid].endswith(x) for x in PROSE):   # a reference page: its title too
+            print('@ title ' + h(title(eid))); print(title(eid))
         for b in english(eid): print('@ ' + h(b)); print(b.strip())
         return
     check, ok = '--check' in sys.argv, 0

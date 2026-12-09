@@ -1,4 +1,6 @@
 # ref-report · français · traduit de l’anglais avec l’aide de l’IA
+@ title 8db97e2c
+Rapport de vérification et d’édition
 @ fc558353
 Référence · Rapport
 @ e5c69d5e

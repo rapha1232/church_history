@@ -1,4 +1,6 @@
 # ref-report · español · traducido del inglés con ayuda de IA
+@ title 8db97e2c
+Informe de verificación y edición
 @ fc558353
 Referencia · Informe
 @ e5c69d5e

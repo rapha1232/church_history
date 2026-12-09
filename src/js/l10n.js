@@ -152,6 +152,8 @@ function whole(a){
       b.innerHTML = d.b[i] + (d.q.indexOf(i) >= 0 ? " " + en : "") + bibNote(d, i, lang);
       b.setAttribute("lang", lang); if(lang === "ar") b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
     });
+    var h2 = d.t && a.querySelector(":scope > h2");   /* a reference page's title, where its file gives one */
+    if(h2){ if(!ORIG.has(h2)) ORIG.set(h2, h2.innerHTML); h2.innerHTML = d.t; h2.setAttribute("lang", lang); if(lang === "ar") h2.setAttribute("dir", "rtl"); else h2.removeAttribute("dir"); }
     a.dataset.l10n = lang;
     var note = $(":scope > .l10n-sum .l10n-note", a);
     if(!note && !a.dataset.ep){   /* a reference page translated whole: say so at the top, as an episode does */
@@ -165,7 +167,7 @@ function whole(a){
 function bibNote(d, i, lang){ return d.bib[i] ? ' <small class="l10n-bib">' + esc(EPW[lang][3] + " " + d.bib[i]) + '</small>' : ""; }   /* which public-domain Bible the quotation is from */
 function unwhole(){
   $$("article[data-l10n]").forEach(function(a){
-    blocks(a).forEach(function(b){ if(ORIG.has(b)){ b.innerHTML = ORIG.get(b); b.removeAttribute("lang"); b.removeAttribute("dir"); } });
+    blocks(a).concat($$(":scope > h2", a)).forEach(function(b){ if(ORIG.has(b)){ b.innerHTML = ORIG.get(b); b.removeAttribute("lang"); b.removeAttribute("dir"); } });
     delete a.dataset.l10n;
   });
 }
