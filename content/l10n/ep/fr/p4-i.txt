@@ -1,0 +1,27 @@
+# p4-i · français · traduit de l’anglais avec l’aide de l’IA
+@ 7bdbf8cb
+Cette étude distingue les types de preuves et les types de violence. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ dbba3500
+En profondeur
+@ fbdcf4b9
+Persécutés et persécuteurs : un bilan sobre
+@ cce27803
+La persécution d’avant Constantin fut réelle mais intermittente. La plupart des historiens estiment le nombre des martyrs à quelques centaines ou quelques milliers, et non aux centaines de milliers jadis avancées ; la Grande Persécution de 303–311 fut la plus dure. Son souvenir façonna profondément l’identité chrétienne.
+@ 03994cf6
+Quelques décennies après avoir accédé au pouvoir, les chrétiens l’utilisèrent contre d’autres. Les lois théodosiennes des années 380 sanctionnèrent les hérétiques et les sacrifices païens. En 415, une foule chrétienne assassina à Alexandrie la philosophe Hypatie. Augustin, d’abord opposé à la contrainte, en vint à défendre la coercition impériale contre les donatistes, précédent invoqué plus tard pour justifier la force contre la dissidence.
+@ cf31c04e
+Le bilan médiéval et du début de l’époque moderne comprend la croisade des Albigeois (1209–1229), les inquisitions (à partir des années 1230, et l’<button type="button" class="gl" data-term="inquisition">Inquisition</button> espagnole à partir de 1478, dont la recherche moderne estime les exécutions à quelques milliers), les expulsions et massacres de Juifs, les guerres de religion culminant dans la guerre de Trente Ans (1618–1648) et les procès en sorcellerie, qui firent peut-être 40 000 à 60 000 morts, surtout des femmes, entre environ 1450 et 1750.
+@ c04c2d2b
+Des voix chrétiennes pour la tolérance se firent aussi entendre : Sébastien Castellion après l’exécution de Servet en 1553, Roger Williams au Rhode Island, la Lettre sur la tolérance de John Locke (1689) et la Déclaration sur la liberté religieuse du deuxième concile du Vatican (1965). Au XXe siècle, les chrétiens comptèrent de nouveau parmi les groupes les plus persécutés, sous les régimes soviétique, nazi et d’autres.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ b5d408c8
+Regarder en face les persécutions et les violences du passé fait partie de la recherche de réconciliation des Églises aujourd’hui.
+@ efa0357b
+À retenir
+@ a3c908c5
+Cette étude distingue les types de preuves et les types de violence.
