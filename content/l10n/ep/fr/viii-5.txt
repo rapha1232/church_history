@@ -1,0 +1,65 @@
+# viii-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ c7e598b4 q b=lsg1910:JOH.15.26
+Le Symbole de 381 dit que le Saint-Esprit procède du Père, d’après Jean 15:26 (« qui vient du Père »). L’Église latine en vint à ajouter <em>Filioque</em>, « et [du] Fils ». Ce seul mot devint la question doctrinale la plus persistante entre l’Orient et l’Occident. Deux questions ont toujours été mêlées :
+@ ca03eb7f
+La doctrine est-elle vraie ?
+@ 9355900a
+L’Église d’Occident avait-elle le droit de l’ajouter au symbole commun ?
+@ 820c3ebb
+Origines de la doctrine et de l’ajout
+@ f0685cbd q
+<strong>Théologie latine.</strong> Hilaire de Poitiers, Ambroise et surtout Augustin enseignèrent que l’Esprit procède du Père et du Fils. Augustin ajouta que l’Esprit procède « principalement » (<em>principaliter</em>) du Père, qui donne au Fils de spirer l’Esprit.<sup class="fn"><a id="fnr-viii-5-1" href="#fn-viii-5-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ ad9b86b1 q
+<strong>Théologie grecque.</strong> Des Pères grecs comme Grégoire de Nysse, Cyrille d’Alexandrie et Jean Damascène pouvaient parler de l’Esprit comme venant « par le Fils » ou comme « propre au Fils », tout en insistant sur le fait que le Père est l’unique cause (<em>aitia</em>) dans la Trinité.
+@ 47963ee6
+<strong>Maxime le Confesseur.</strong> Dans sa <em>Lettre à Marin</em> (v. 655), Maxime défendit l’usage romain de son temps. Il expliqua que les Latins ne faisaient pas du Fils une cause de l’Esprit, mais entendaient la sortie de l’Esprit par le Fils. Il suggéra que les difficultés venaient des limites du vocabulaire latin. Ce texte est central dans le dialogue moderne. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 52b205bf
+<strong>Espagne.</strong> L’expression apparaît dans des symboles associés au IIIe concile de Tolède (589), où le roi wisigoth Reccared renonça au christianisme <button type="button" class="gl" data-term="homoian">homéen</button>. Sa présence dans le texte original de ce concile a été mise en doute, mais la plupart des spécialistes admettent un usage espagnol précoce. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 5cbe8716
+<strong>Adoption franque.</strong> Les Francs adoptèrent dans leur liturgie le symbole espagnol avec le <button type="button" class="gl" data-term="filioque">Filioque</button> (fin du VIIIe siècle). Le concile de Frioul (796/797) le défendit. Des moines grecs accusèrent d’hérésie des moines francs de Jérusalem parce qu’ils le chantaient (808). Le concile d’Aix-la-Chapelle de Charlemagne (809) demanda alors au pape Léon III d’approuver l’ajout.
+@ 3b60c7ad
+<strong>Refus puis adoption de Rome.</strong> Léon III accepta la doctrine mais refusa de l’ajouter au symbole. Selon le <em>Liber Pontificalis</em>, il fit graver le symbole sans le Filioque, en grec et en latin, sur deux boucliers d’argent placés à Saint-Pierre. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Rome n’adopta le symbole chanté avec le Filioque qu’en 1014, à la demande de l’empereur Henri II, pour son couronnement par Benoît VIII. La source en est Bernon de Reichenau. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 924612c4
+<b>Pape Léon III</b> — Triclinium de saint Léon III à la basilique du Latran
+@ 2d61b8b3
+Les arguments
+@ 4a24abcd
+Objections orientales (depuis Photius)
+@ d11f721b q
+<strong>Canonique.</strong> Le canon 7 d’Éphèse interdit « une foi différente » (Q16). Une seule Église ne peut modifier un symbole commun sans concile œcuménique.
+@ cfe798af
+<strong>Théologique.</strong> Le Père est l’unique source (la « monarchie » du Père). Une procession à partir de deux sources introduit deux principes. Faire de la procession une propriété commune au Père et au Fils confond les personnes, ou laisse l’Esprit subordonné.
+@ b426c126 b=lsg1910:JOH.15.26
+<strong>Scripturaire.</strong> Jean 15:26 dit « du Père ». Les textes où le Fils « envoie » l’Esprit concernent sa mission dans le temps, non son origine éternelle.
+@ f38ac08d
+Défense occidentale (des Carolingiens à Florence)
+@ bd5cbec2 b=lsg1910:GAL.4.6,JOH.16.14
+<strong>Scripturaire.</strong> L’Esprit est « l’Esprit de son Fils » (Gal. 4:6) et « prendra de ce qui est à moi » (Jean 16:14). L’envoi de l’Esprit par le Fils reflète sa relation éternelle.
+@ 09f8a942
+<strong>Théologique.</strong> Les personnes ne se distinguent que par des relations opposées : si l’Esprit ne procédait pas du Fils, le Fils et l’Esprit ne seraient pas distingués. Le Père et le Fils spirent « comme un seul principe » (Lyon II, 1274 ; Florence, 1439), le Père étant la source de toute la divinité.
+@ 1604920e
+<strong>Canonique.</strong> L’ajout éclaire le symbole et n’en change pas la foi. Le canon 7 d’Éphèse interdit un symbole contraire, non un mot explicatif.
+@ e3ca8e68
+Clarifications modernes
+@ e8bb45da
+<strong>1995.</strong> Le document du Conseil pontifical pour la promotion de l’unité des chrétiens <em>Les traditions grecque et latine concernant la procession du Saint-Esprit</em> distingua l’<em>ekporeusis</em> grecque, l’origine de l’Esprit à partir du Père comme unique source, de la <em>processio</em> latine, terme plus large. Il affirma la monarchie du Père et la valeur normative du symbole grec de 381.
+@ 870708d6
+<strong>2003.</strong> La Consultation théologique orthodoxe–catholique d’Amérique du Nord, dans <em>Le Filioque : une question qui divise l’Église ?</em>, recommanda que l’Église catholique emploie le symbole original dans les textes catéchétiques et liturgiques. Elle proposa aussi que le Filioque n’ait pas à diviser l’Église.
+@ d9898a54
+<strong>Pratique liturgique.</strong> À plusieurs reprises, des papes ont récité le symbole sans le Filioque avec des patriarches orthodoxes, et les Églises catholiques orientales l’omettent couramment.
+@ 0a54d3fa
+<strong>Depuis 2024.</strong> La question est à l’ordre du jour de la Commission mixte internationale (<a href="#vii-6">vol. VII, ch. 6</a>).<sup class="fn"><a id="fnr-viii-5-2" href="#fn-viii-5-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 0ef2c3c5
+Schéma original : trois manières d’exprimer l’origine de l’Esprit. Simplifié ; chaque tradition comporte d’autres nuances.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ d29ab842
+Le Filioque reste la différence doctrinale la plus discutée entre catholiques et orthodoxes, et certaines Églises occidentales l’omettent aujourd’hui.
+@ efa0357b
+À retenir
+@ 1e4485de b=lsg1910:JOH.15.26
+Le Symbole de 381 dit que le Saint-Esprit procède du Père, d’après Jean 15:26 (« qui vient du Père »).
+@ 9237e73f
+La saison 8 en un coup d’œil
