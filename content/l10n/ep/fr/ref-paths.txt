@@ -1,0 +1,328 @@
+# ref-paths · français · traduit de l’anglais avec l’aide de l’IA
+@ 2af82586
+Référence · Étude
+@ 18affcfa
+Cinq courts parcours à travers la série. Chaque séance est un épisode, avec un passage de l’Écriture, un texte des Pères ou un document à lire en regard, et trois questions pour voir ce qui vous est resté. Chaque réponse est citée de l’épisode (traduite ici ; le bouton EN affiche l’original anglais).
+@ 55506ba7
+Les sept conciles
+@ cfd956f8
+De Nicée en 325 à Nicée II en 787 : ce qu’on demandait à chaque concile, ce qu’il a décidé et qui ne l’a pas accepté.
+@ 20a4e5a7
+7 séances
+@ 7ab702fe q
+<details class="pth-d"><summary><span class="pth-t">Nicée I (325)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-1">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="JOH~1~1">Jean 1:1</button> <button type="button" class="btn-sm" data-doc="nicaea325">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Que les anciennes coutumes de l’Égypte, de la Libye et de la Pentapole soient maintenues, de sorte que l’évêque d’Alexandrie ait juridiction sur toutes ces régions, puisque la même chose est d’usage aussi pour l’évêque de Rome.</p><cite>Nicée, canon 6. Trad. anglaise de Percival, NPNF II/14 (1900), vérifiée mot à mot sur le texte de la CCEL ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qui a convoqué le concile, et quel rôle y a-t-il joué ?</summary><p>« Constantin convoqua le concile, paya les voyages, l’ouvrit en personne et prit part au débat. » <a href="#vi-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Combien d’évêques vinrent ?</summary><p>« Entre 250 et 300 évêques environ, venus en écrasante majorité de l’Orient grec ; la tradition fixa plus tard leur nombre à 318. » <a href="#vi-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que soutenaient Arius et ses partisans au sujet du Père ?</summary><p>« seul le Père est inengendré et sans commencement » <a href="#vi-1">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-1"> Séance terminée</label></div></details>
+@ 633d9713 q
+<details class="pth-d"><summary><span class="pth-t">Constantinople I (381)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-2">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="JOH~15~26">Jean 15:26</button> <button type="button" class="btn-sm" data-doc="nicene">Lire le document</button></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Quels évêques occidentaux y assistèrent ?</summary><p>« Aucun évêque occidental et aucun légat romain. » <a href="#vi-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle était la principale question théologique ?</summary><p>« La divinité de l’Esprit Saint » <a href="#vi-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’accordait le canon 3 à Constantinople ?</summary><p>« donnant à Constantinople la deuxième place d’honneur après Rome » <a href="#vi-2">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-2"> Séance terminée</label></div></details>
+@ 1d67388b q
+<details class="pth-d"><summary><span class="pth-t">Éphèse (431)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-3">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="LUK~1~43">Luc 1:43</button> <button type="button" class="btn-sm" data-doc="cyril12">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>…le saint <button type="button" class="gl" data-term="synod">Synode</button> a décrété qu’il n’est permis à personne de présenter, d’écrire ou de composer une foi différente (<span lang="grc">ἑτέραν</span>) qui rivalise avec celle qu’ont établie les saints Pères réunis avec l’Esprit Saint à Nicée.</p><cite>Éphèse, canon 7. Trad. anglaise de Percival, NPNF II/14 (1900), vérifiée mot à mot sur le texte de la CCEL ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>À quel titre de Marie Nestorius s’opposait-il, et lequel préférait-il ?</summary><p>« Il refusait d’appeler Marie Theotokos ("Mère de Dieu"), préférant Christotokos ("Mère du Christ") » <a href="#vi-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle Église rejeta le concile ?</summary><p>« Rejeté par l’Église de l’Orient. » <a href="#vi-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’interdit le canon 7 ?</summary><p>« il n’est permis à personne de présenter, d’écrire ou de composer une [foi] différente » <a href="#vi-3">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-3"> Séance terminée</label></div></details>
+@ a1aa7913 q
+<details class="pth-d"><summary><span class="pth-t">Chalcédoine (451)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-4">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="JOH~1~14">Jean 1:14</button> <button type="button" class="btn-sm" data-doc="chalcedon">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Car les Pères ont à juste titre accordé des privilèges au siège de l’ancienne Rome, parce que c’était la ville impériale. Et les cent cinquante très pieux évêques, mus par la même considération, accordèrent des privilèges égaux (<span lang="grc">ἴσα πρεσβεῖα</span>) au très saint siège de la Nouvelle Rome, jugeant avec justice que la ville honorée de l’Empire et du Sénat, et jouissant de privilèges égaux à ceux de l’ancienne Rome impériale, devait aussi être élevée comme elle dans les affaires ecclésiastiques et venir au rang suivant après elle…</p><cite>Chalcédoine, canon 28. Trad. anglaise de Percival, NPNF II/14 (1900), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qui dirigea les débats ?</summary><p>« Environ 19 hauts fonctionnaires impériaux dirigèrent les débats. » <a href="#vi-4">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Où le concile fut-il rejeté ?</summary><p>« Rejeté par la plus grande partie de l’Égypte et une grande partie de la Syrie, et par l’Arménie (après 506/555). » <a href="#vi-4">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quel canon Rome refusa-t-elle ?</summary><p>« Accepté par Rome, qui rejeta le canon 28, et par l’Église grecque. » <a href="#vi-4">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-4"> Séance terminée</label></div></details>
+@ c5fa13f8 q
+<details class="pth-d"><summary><span class="pth-t">Constantinople II (553)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-5">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Si quelqu’un défend l’impie Théodore de Mopsueste, qui a dit que le Verbe de Dieu est une personne et que le Christ est une autre personne…</p><cite>Constantinople II, anathème 12 (début). Trad. anglaise de Percival, NPNF II/14 (1900), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’étaient les « Trois Chapitres » ?</summary><p>« la personne et les œuvres de Théodore, certains écrits de Théodoret contre Cyrille et une lettre d’Ibas à Mari le Perse » <a href="#vi-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle était l’objection occidentale à leur condamnation ?</summary><p>« condamner les morts était sans précédent » <a href="#vi-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Combien de temps dura le schisme en Italie du Nord ?</summary><p>« qui dura à Aquilée jusque vers 698–700 » <a href="#vi-5">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-5"> Séance terminée</label></div></details>
+@ d1792bd0 q
+<details class="pth-d"><summary><span class="pth-t">Constantinople III (680–681)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-6">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="MAT~26~39">Matthieu 26:39</button> <button type="button" class="btn-sm" data-doc="const3">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>…nous déclarons de même qu’il y a en lui deux volontés naturelles et deux opérations naturelles, sans division, sans changement, sans séparation, sans confusion, selon l’enseignement des saints Pères. Et ces deux volontés naturelles ne sont pas contraires l’une à l’autre (à Dieu ne plaise !), comme l’affirment les hérétiques impies, mais sa volonté humaine suit, non pas en résistant ni à contrecœur, mais plutôt soumise à sa volonté divine et toute-puissante.</p><cite>Constantinople III, Définition de foi (session 18, 16 septembre 681). Trad. anglaise de Percival, NPNF II/14 (1900), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qui mena l’opposition au monothélisme ?</summary><p>« L’opposition fut menée par Maxime le Confesseur et par Rome. » <a href="#vi-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quel était le point de départ dyothélite ?</summary><p>« la volonté est une propriété de la nature » <a href="#vi-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quel pape le concile condamna-t-il ?</summary><p>« Macaire d’Antioche et le pape Honorius » <a href="#vi-6">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-6"> Séance terminée</label></div></details>
+@ 4f1e62c3 q
+<details class="pth-d"><summary><span class="pth-t">Nicée II (787)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-7">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="COL~1~15">Colossiens 1:15</button> <button type="button" class="btn-sm" data-doc="nicaea2">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Car l’honneur rendu à l’image passe à ce que l’image représente, et celui qui vénère l’image vénère en elle celui qui y est représenté.</p><cite>Nicée II, Décret (Définition) du concile. Trad. anglaise de Percival, NPNF II/14 (1900), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Où va l’honneur rendu à une image ?</summary><p>« l’honneur rendu à l’image passe à ce que l’image représente » <a href="#vi-7">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle distinction les iconophiles faisaient-ils ?</summary><p>« La vénération (proskynēsis) est distincte de l’adoration (latreia), qui n’est due qu’à Dieu. » <a href="#vi-7">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quand les icônes furent-elles définitivement rétablies ?</summary><p>« La restauration décisive eut lieu le 11 mars 843 » <a href="#vi-7">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-7"> Séance terminée</label></div></details>
+@ 6d20ecd8
+Rencontrer les Pères
+@ ab833d98
+Les premiers écrivains chrétiens après les apôtres, lus en regard de leurs propres mots dans la bibliothèque.
+@ cfb11f82
+8 séances
+@ acf399fd q
+<details class="pth-d"><summary><span class="pth-t">Les Pères apostoliques</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-1">Regarder ou lire l’épisode</a> <a href="#ref-fathers~ign-smyrn~8">Ignace d’Antioche, Ign. Smyrn. 8</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Partout où paraît l’évêque, que là soit aussi la multitude [du peuple] ; de même que là où est Jésus-Christ, là est l’Église catholique.</p><cite>Ignace, <em>Aux Smyrniotes</em> 8.2 (v. 110). Trad. anglaise de Roberts et Donaldson, ANF 1 (1885), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’est-ce que l’étiquette « Pères apostoliques » ?</summary><p>« une étiquette du XVIIe siècle pour les plus anciens écrits chrétiens hors du Nouveau Testament » <a href="#iii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Pourquoi les lettres d’Ignace comptent-elles pour l’organisation de l’Église ?</summary><p>« Le premier témoignage clair d’un évêque unique avec presbytres et diacres dans chaque église » <a href="#iii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que signifie « catholique » chez Ignace ?</summary><p>« signifie "entière" ou "universelle", pas encore un nom de confession » <a href="#iii-1">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-1"> Séance terminée</label></div></details>
+@ 636fd15d q
+<details class="pth-d"><summary><span class="pth-t">Persécution et martyre (v. 100–311)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-2">Regarder ou lire l’épisode</a> <a href="#ref-fathers~mart-pol~9">L’Église de Smyrne, Mart. Pol. 9</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Voilà quatre-vingt-six ans que je le sers, et il ne m’a jamais fait de tort : comment pourrais-je blasphémer mon Roi et mon Sauveur ?</p><cite><em>Martyre de Polycarpe</em> 9.3. Trad. anglaise dans ANF 1 (1885), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Que dit Trajan à Pline ?</summary><p>« Il ne fallait pas rechercher les chrétiens, et les accusations anonymes devaient être ignorées. » <a href="#iii-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Pourquoi appelait-on les chrétiens « athées » ?</summary><p>« Ils refusaient d’honorer les dieux dont dépendait le bien de la cité » <a href="#iii-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’avait de nouveau la persécution de Dèce ?</summary><p>« La première obligation faite à tous les habitants de l’Empire de sacrifier. » <a href="#iii-2">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-2"> Séance terminée</label></div></details>
+@ 483c511a q
+<details class="pth-d"><summary><span class="pth-t">Les apologistes</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-3">Regarder ou lire l’épisode</a> <a href="#ref-fathers~justin-1apol~67">Justin martyr, Justin, 1 Apol. 67</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Et le jour qu’on appelle jour du soleil, tous ceux qui habitent les villes ou les campagnes se réunissent en un même lieu, et on lit les mémoires des apôtres ou les écrits des prophètes, autant que le temps le permet ; puis, quand le lecteur a fini, celui qui préside instruit de vive voix et exhorte à imiter ces belles choses.</p><cite>Justin martyr, <em>Première Apologie</em> 67.3–4 (v. 155). Trad. anglaise dans ANF 1 (1885), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>À quelles accusations les apologistes répondaient-ils ?</summary><p>« Les apologistes répondaient aux accusations d’athéisme, d’immoralité et de déloyauté. » <a href="#iii-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’entendait Justin par le « Verbe séminal » ?</summary><p>« toute vérité dite par les philosophes venait du Logos qui s’est incarné dans le Christ » <a href="#iii-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qui est « celui qui préside » dans le récit de Justin sur le dimanche ?</summary><p>« la personne qui préside, par opposition au lecteur » <a href="#iii-3">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-3"> Séance terminée</label></div></details>
+@ 0744d5a0 q
+<details class="pth-d"><summary><span class="pth-t">Irénée : règle de foi, Écriture et succession</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-5">Regarder ou lire l’épisode</a> <a href="#ref-fathers~iren-ah3~3">Irénée de Lyon, Iren. Haer. 3</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’était la règle de foi ?</summary><p>« un résumé de la foi en un seul Dieu créateur, au Christ incarné pour notre salut et en l’Esprit Saint » <a href="#iii-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Combien d’Évangiles Irénée acceptait-il ?</summary><p>« exactement quatre Évangiles » <a href="#iii-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’est-ce que la « récapitulation » ?</summary><p>« le Christ récapitule et restaure en lui-même toute l’histoire humaine » <a href="#iii-5">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-5"> Séance terminée</label></div></details>
+@ db57b484 q
+<details class="pth-d"><summary><span class="pth-t">Tertullien, Clément et Origène</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-6">Regarder ou lire l’épisode</a> <a href="#ref-fathers~tert-praescr~20">Tertullien, Tert. Praescr. 20</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>…qui distribue l’Unité en Trinité, plaçant dans leur ordre les trois Personnes — le Père, le Fils et le Saint-Esprit : trois, toutefois, non par la condition mais par le degré ; non par la substance mais par la forme ; non par la puissance mais par l’aspect ; et pourtant d’une seule substance, d’une seule condition et d’une seule puissance, puisqu’il est un seul Dieu…</p><cite>Tertullien, <em>Contre Praxéas</em> 2. Trad. anglaise de Peter Holmes, ANF 3 (1885), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Quels mots latins Tertullien a-t-il forgés ou répandus ?</summary><p>« trinitas, persona, substantia, sacramentum » <a href="#iii-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’était l’Hexaple ?</summary><p>« une comparaison en six colonnes de l’Ancien Testament hébreu et de ses traductions grecques » <a href="#iii-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelles réponses spéculatives Origène explora-t-il ?</summary><p>« la préexistence des âmes et la possible restauration finale de toutes choses » <a href="#iii-6">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-6"> Séance terminée</label></div></details>
+@ d672e9b6 q
+<details class="pth-d"><summary><span class="pth-t">Ministère et culte : d’Ignace à Cyprien</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-8">Regarder ou lire l’épisode</a> <a href="#ref-fathers~cyp-unity~6">Cyprien de Carthage, Cyprian, Unit. 6</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Quant à l’Action de grâce (<button type="button" class="gl" data-term="eucharist">Eucharistie</button>), rendez grâce ainsi. D’abord pour la coupe : Nous te rendons grâce, notre Père, pour la sainte vigne de David ton serviteur, que tu nous as fait connaître par Jésus ton Serviteur ; à toi la gloire pour les siècles.</p><cite><em>Didachè</em> 9.1–2. Trad. anglaise dans ANF 7 (1886), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>À partir de quand presque chaque église eut-elle un évêque unique ?</summary><p>« À la fin du IIe siècle, presque toutes les églises que nous connaissons avaient un évêque unique, avec des presbytres et des diacres. » <a href="#iii-8">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle fut la première des deux crises de Cyprien ?</summary><p>« comment réadmettre ceux qui avaient failli sous Dèce » <a href="#iii-8">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que disait Cyprien de ceux qui sont hors de l’Église ?</summary><p>« Il ne peut plus avoir Dieu pour Père, celui qui n’a pas l’Église pour mère » <a href="#iii-8">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-8"> Séance terminée</label></div></details>
+@ acbda13a q
+<details class="pth-d"><summary><span class="pth-t">Après Nicée : Athanase et les partis (325–361)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iv-7">Regarder ou lire l’épisode</a> <a href="#ref-fathers~ath-inc~54">Athanase d’Alexandrie, Ath. Inc. 54</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Car il s’est fait homme pour que nous soyons faits Dieu ; et il s’est manifesté par un corps pour que nous recevions l’idée du Père invisible.</p><cite>Athanase, <em>Sur l’Incarnation</em> 54.3, v. années 330 (date discutée). Trad. anglaise d’Archibald Robertson, NPNF II/4 (1892) ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Combien de fois Athanase fut-il exilé ?</summary><p>« Il fut exilé cinq fois » <a href="#iv-7">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Sur quoi reposait son argumentation théologique ?</summary><p>« Son argumentation théologique reposait sur le salut. » <a href="#iv-7">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quel empereur favorisa un règlement non nicéen ?</summary><p>« Constance II, seul souverain de 350 à 361, favorisa un large règlement non nicéen. » <a href="#iv-7">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iv-7"> Séance terminée</label></div></details>
+@ 36015957 q
+<details class="pth-d"><summary><span class="pth-t">L’essor du monachisme</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iv-10">Regarder ou lire l’épisode</a> <a href="#ref-fathers~ath-antony~1–2">Athanase d’Alexandrie, Ath. V. Ant. 1–2</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Que fonda Pacôme ?</summary><p>« Pacôme (v. 292–348) fonda des monastères communautaires en Haute-Égypte à partir des années 320 » <a href="#iv-10">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle conversion la Vie d’Antoine contribua-t-elle à provoquer ?</summary><p>« contribua à provoquer la conversion d’Augustin » <a href="#iv-10">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’a joint Basile à la vie ascétique ?</summary><p>« y compris le soin des pauvres et des malades » <a href="#iv-10">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iv-10"> Séance terminée</label></div></details>
+@ a998988d
+Comment l’Orient et l’Occident se sont séparés
+@ 0111978f
+La langue, les images, un mot du credo, deux excommunications et un sac : la longue séparation, et les pas de rapprochement depuis 1964.
+@ 20a4e5a7
+7 séances
+@ b2650f8b q
+<details class="pth-d"><summary><span class="pth-t">Deux mondes : langue et politique (v. 400–750)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-1">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Quand le latin devint-il la langue de l’Église de Rome ?</summary><p>« À la fin du IVe siècle, le latin était sa langue liturgique et théologique. » <a href="#viii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que Léon le Grand ne pouvait-il faire sans traducteurs ?</summary><p>« Léon le Grand ne pouvait lire le dossier d’Eutychès sans traducteurs » <a href="#viii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qui étaient beaucoup des papes de la « papauté byzantine » ?</summary><p>« Beaucoup de papes de la fin du VIIe et du début du VIIIe siècle parlaient grec ou syriaque » <a href="#viii-1">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-1"> Séance terminée</label></div></details>
+@ 03bfd2cd q
+<details class="pth-d"><summary><span class="pth-t">L’iconoclasme et la réaction occidentale</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-3">Regarder ou lire l’épisode</a> <button type="button" class="btn-sm" data-doc="nicaea2">Lire le document</button></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Où Jean Damascène écrivait-il ?</summary><p>« Il était moine à Mar Saba près de Jérusalem, et écrivait dans le califat, hors de portée de l’empereur. » <a href="#viii-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qui rétablit les icônes, et quand ?</summary><p>« L’impératrice Théodora rétablit les icônes le 11 mars 843. » <a href="#viii-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que pensaient les Francs que Nicée II exigeait ?</summary><p>« une traduction latine qui semblait exiger qu’on rende aux images la même adoration » <a href="#viii-3">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-3"> Séance terminée</label></div></details>
+@ 60f67acc q
+<details class="pth-d"><summary><span class="pth-t">Le Filioque</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-5">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="JOH~15~26">Jean 15:26</button> <button type="button" class="btn-sm" data-doc="nicene">Lire le document</button></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Pourquoi le Filioque compte-t-il tant ?</summary><p>« Ce seul mot devint la question doctrinale la plus persistante entre l’Orient et l’Occident. » <a href="#viii-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’ajouta Augustin au sujet du Père ?</summary><p>« qui donne au Fils de pouvoir spirer l’Esprit » <a href="#viii-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Comment Maxime le Confesseur expliquait-il l’usage latin ?</summary><p>« les Latins ne faisaient pas du Fils une cause de l’Esprit » <a href="#viii-5">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-5"> Séance terminée</label></div></details>
+@ 36655880 q
+<details class="pth-d"><summary><span class="pth-t">Photius, la Bulgarie et la crise du IXe siècle</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-6">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>En combien de temps Photius fut-il fait patriarche ?</summary><p>« ordonné à tous les degrés cléricaux en six jours » <a href="#viii-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que fit pour la première fois son Encyclique de 867 ?</summary><p>« pour la première fois officiellement, le Filioque comme hérésie » <a href="#viii-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’advint-il de la Bulgarie après le concile de 869–870 ?</summary><p>« l’empereur et les représentants orientaux attribuèrent la Bulgarie à la juridiction de Constantinople » <a href="#viii-6">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-6"> Séance terminée</label></div></details>
+@ 7dab2b37 q
+<details class="pth-d"><summary><span class="pth-t">Les événements de juillet 1054</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#ix-2">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Que firent les légats le 16 juillet 1054 ?</summary><p>« déposèrent une bulle d’excommunication sur l’autel » <a href="#ix-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Pourquoi doute-t-on de l’autorité des légats ?</summary><p>« Léon IX était mort trois mois plus tôt. » <a href="#ix-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qui les deux sentences condamnaient-elles ?</summary><p>« Les deux sentences visaient des personnes, non des Églises. » <a href="#ix-2">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~ix-2"> Séance terminée</label></div></details>
+@ 613f92b2 q
+<details class="pth-d"><summary><span class="pth-t">Après 1054 : les croisades et le sac de Constantinople</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#ix-3">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Que créèrent les croisés à Antioche et à Jérusalem ?</summary><p>« Pour la première fois, il y eut des patriarches rivaux d’un même siège, l’un latin et l’autre grec. » <a href="#ix-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quand Constantinople fut-elle prise d’assaut ?</summary><p>« les croisés prirent la ville d’assaut les 12–13 avril 1204 » <a href="#ix-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Combien de temps dura l’Empire latin ?</summary><p>« Un Empire latin gouverna Constantinople jusqu’en 1261 » <a href="#ix-3">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~ix-3"> Séance terminée</label></div></details>
+@ 0ccf9ee7 q
+<details class="pth-d"><summary><span class="pth-t">Vers la réconciliation (1964–2026)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#ix-5">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’eut de nouveau la rencontre de Jérusalem en 1964 ?</summary><p>« la première rencontre d’un pape et d’un patriarche œcuménique depuis 1439 » <a href="#ix-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que fit la déclaration de 1965 des excommunications ?</summary><p>« les effacer de la mémoire et du milieu de l’Église » <a href="#ix-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Où en sont les choses aujourd’hui ?</summary><p>« La pleine communion formelle n’a pas été rétablie. » <a href="#ix-5">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~ix-5"> Séance terminée</label></div></details>
+@ 6fbd71a2
+Réforme et Trente
+@ 4e0b8e20
+Les indulgences, Luther, Zwingli et Calvin, le règlement anglais, les disputes sur la justification et la réponse catholique à Trente.
+@ 88c33269
+6 séances
+@ f0b7f7f7 q
+<details class="pth-d"><summary><span class="pth-t">Contexte : indulgences, humanisme, imprimerie et politique</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-1">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’est-ce qu’une indulgence dans la théologie catholique ?</summary><p>« une remise de la peine temporelle due pour des péchés déjà pardonnés » <a href="#xi-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que publia Érasme en 1516 ?</summary><p>« Érasme publia le premier Nouveau Testament grec imprimé (1516) » <a href="#xi-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que démasqua Lorenzo Valla ?</summary><p>« Lorenzo Valla démasqua la Donation de Constantin (1440). » <a href="#xi-1">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-1"> Séance terminée</label></div></details>
+@ d1a72e6e q
+<details class="pth-d"><summary><span class="pth-t">Martin Luther et la Réforme luthérienne</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-2">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="ROM~1~17">Romains 1:17</button> <button type="button" class="btn-sm" data-doc="theses95">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p lang="la">Dominus et magister noster Iesus Christus dicendo ‘Penitentiam agite &amp;c.’ omnem vitam fidelium penitentiam esse voluit.</p><p class="tr">« Notre Seigneur et Maître Jésus-Christ, en disant "Faites pénitence", a voulu que toute la vie des fidèles soit pénitence. »</p><cite>Luther, Quatre-vingt-quinze thèses (1517), thèse 1. Latin vérifié mot à mot sur la Wikisource latine (orthographe des impressions de 1517) ; traduction de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Que fit Luther le 31 octobre 1517 ?</summary><p>« Le 31 octobre 1517, Luther envoya sa Dispute sur la puissance des indulgences à l’archevêque Albert. » <a href="#xi-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que dit la première thèse ?</summary><p>« a voulu que toute la vie des fidèles soit pénitence » <a href="#xi-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que dit Luther à Leipzig en 1519 ?</summary><p>« Luther dit que les papes et les conciles pouvaient errer » <a href="#xi-2">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-2"> Séance terminée</label></div></details>
+@ e2426fe0 q
+<details class="pth-d"><summary><span class="pth-t">Zwingli, Calvin et la tradition réformée</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-3">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="MAT~26~26">Matthieu 26:26</button> <button type="button" class="btn-sm" data-doc="heidelberg">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Notre sagesse, pour autant qu’elle doive être tenue pour vraie et solide Sagesse, consiste presque entièrement en deux parties : la connaissance de Dieu et de nous-mêmes.</p><cite>Calvin, <em>Institution</em> 1.1.1 (1559). Trad. anglaise de Henry Beveridge (1845), vérifiée mot à mot sur le texte de la CCEL ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Comment Zwingli lisait-il « Ceci est mon corps » ?</summary><p>« "est" dans "Ceci est mon corps" veut dire "signifie" » <a href="#xi-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Jusqu’où Luther et Zwingli s’accordèrent-ils à Marbourg ?</summary><p>« Luther et Zwingli s’accordèrent sur quatorze articles sur quinze, mais pas sur la Cène » <a href="#xi-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>De quelles deux parties se compose la sagesse, pour Calvin ?</summary><p>« la connaissance de Dieu et de nous-mêmes » <a href="#xi-3">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-3"> Séance terminée</label></div></details>
+@ 8d1a3cf8 q
+<details class="pth-d"><summary><span class="pth-t">La Réforme anglaise</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-5">Regarder ou lire l’épisode</a> <button type="button" class="btn-sm" data-doc="art39">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Nous sommes tenus pour justes devant Dieu uniquement à cause du mérite de notre Seigneur et Sauveur Jésus-Christ, par la foi, et non à cause de nos propres œuvres ou mérites…</p><cite>Trente-neuf articles, article XI (1571). Texte anglais vérifié sur le site de l’Église d’Angleterre ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Que fit l’Acte de suprématie ?</summary><p>« L’Acte de suprématie (1534) fit du roi le Chef suprême de l’Église d’Angleterre. » <a href="#xi-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qui introduisit le Livre de la prière commune ?</summary><p>« L’archevêque Thomas Cranmer introduisit le Livre de la prière commune » <a href="#xi-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que dit l’article XXI des conciles généraux ?</summary><p>« peuvent errer, et ont parfois erré » <a href="#xi-5">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-5"> Séance terminée</label></div></details>
+@ dd221619 q
+<details class="pth-d"><summary><span class="pth-t">Les disputes théologiques</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-6">Regarder ou lire l’épisode</a> <button type="button" class="btn-sm" data-doc="trent6">Lire le document</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Ils enseignent aussi que les hommes ne peuvent être justifiés [obtenir le pardon des péchés et la justice] devant Dieu par leurs propres forces, mérites ou œuvres, mais qu’ils sont justifiés gratuitement [par grâce] à cause du Christ par la foi, quand ils croient qu’ils sont reçus en grâce et que leurs péchés sont pardonnés à cause du Christ, qui par sa mort a satisfait pour nos péchés. Cette foi, Dieu l’impute à justice devant lui.</p><cite>Confession d’Augsbourg, art. IV. Texte anglais dans Philip Schaff, <em>Creeds of Christendom</em>, vol. 3 (1877), vérifié sur la CCEL ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Les « solas » sont-ils une liste du XVIe siècle ?</summary><p>« La liste en tant que telle n’est pas une formule du XVIe siècle. » <a href="#xi-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que rejette Trente dans « la foi seule » ?</summary><p>« comprise comme excluant la coopération humaine et le renouvellement intérieur » <a href="#xi-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qui signa la Déclaration commune de 1999 ?</summary><p>« signée par la Fédération luthérienne mondiale et l’Église catholique à Augsbourg, le 31 octobre 1999 » <a href="#xi-6">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-6"> Séance terminée</label></div></details>
+@ 507f8cc5 q
+<details class="pth-d"><summary><span class="pth-t">Le concile de Trente (1545–1563)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xii-1">Regarder ou lire l’épisode</a> <button type="button" class="btn-sm" data-doc="tridentine">Lire le document</button></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Quand le concile se réunit-il ?</summary><p>« Le concile de Trente se réunit en trois périodes (1545–47, 1551–52, 1562–63) » <a href="#xii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Pourquoi se tint-il à Trente ?</summary><p>« un compromis entre le souhait de l’empereur d’un lieu allemand et celui du pape d’un lieu italien » <a href="#xii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle réforme apporta la session 23 ?</summary><p>« Des séminaires dans chaque diocèse » <a href="#xii-1">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xii-1"> Séance terminée</label></div></details>
+@ 0135f0d3
+Rome et les autres Églises
+@ 4a99f922
+Pierre à Rome, les grands sièges, l’essor de Constantinople, et ce que la « primauté » a signifié pour les catholiques et les orthodoxes.
+@ 88c33269
+6 séances
+@ 6e588a9d q
+<details class="pth-d"><summary><span class="pth-t">L’Église de Rome primitive (v. 50–260)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-1">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="1PE~5~13">1 Pierre 5:13</button> <a href="#ref-fathers~1clem~5">Clément de Rome, 1 Clem. 5</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>En raison, chers frères, des malheurs soudains et successifs qui nous sont arrivés, nous sentons que nous avons un peu tardé à nous occuper des questions sur lesquelles vous nous avez consultés…</p><cite>1 Clément 1.1 (de Rome à Corinthe, v. 96). Trad. anglaise de Roberts et Donaldson, ANF 1 (1885), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Le Nouveau Testament dit-il que Pierre alla à Rome ?</summary><p>« Aucun texte du Nouveau Testament ne dit explicitement que Pierre alla à Rome. » <a href="#vii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’ont trouvé les fouilles sous Saint-Pierre ?</summary><p>« Les fouilles sous Saint-Pierre (années 1940–1950) ont mis au jour un modeste monument d’environ 160 » <a href="#vii-1">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>L’épiscopat de vingt-cinq ans de Pierre est-il attesté tôt ?</summary><p>« L’affirmation que Pierre fut le premier évêque de Rome et la gouverna vingt-cinq ans est une tradition plus tardive. » <a href="#vii-1">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-1"> Séance terminée</label></div></details>
+@ 7ce198b2 q
+<details class="pth-d"><summary><span class="pth-t">Métropolites, Nicée et Serdique</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-2">Regarder ou lire l’épisode</a> <button type="button" class="btn-sm" data-doc="nicaea325">Lire le document</button></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Sur quoi le canon 6 de Nicée fonde-t-il les pouvoirs des grands sièges ?</summary><p>« ni sur la fondation apostolique ni sur le rang civil » <a href="#vii-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Que permettaient à Rome les canons de Serdique ?</summary><p>« ordonner un nouveau procès par des évêques voisins » <a href="#vii-2">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Qu’ont trouvé les évêques africains en vérifiant les copies orientales ?</summary><p>« ne trouvèrent pas un tel canon » <a href="#vii-2">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-2"> Séance terminée</label></div></details>
+@ 1e8fdab9 q
+<details class="pth-d"><summary><span class="pth-t">L’essor de Constantinople</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-3">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>Qu’il suffise à Anatole d’avoir obtenu, avec l’aide de votre piété et par ma faveur et mon approbation, l’épiscopat d’une si grande ville. Qu’il ne dédaigne pas une ville qui est impériale, bien qu’il ne puisse en faire un Siège apostolique…</p><cite>Léon Ier, <em>Lettre</em> 104.3, à l’empereur Marcien (22 mai 452). Trad. anglaise de Feltoe, NPNF II/12 (1895), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’était Byzance avant Constantin ?</summary><p>« Byzance était un modeste siège suffragant d’Héraclée en Thrace » <a href="#vii-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Sur quoi repose le canon 3 de 381 ?</summary><p>« La justification est politique. » <a href="#vii-3">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Sur quoi Rome fondait-elle le rang ?</summary><p>« Rome fondait le rang sur la fondation apostolique, avant tout celle de Pierre. » <a href="#vii-3">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-3"> Séance terminée</label></div></details>
+@ 9dc07b35 q
+<details class="pth-d"><summary><span class="pth-t">La théorie papale de Damase à Grégoire le Grand</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-4">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="MAT~16~18">Matthieu 16:18</button></p>
+<p class="pth-h">Aux sources</p><blockquote class="src pth-x"><p>…que certains, établis dans les plus grandes villes, assument une responsabilité plus étendue, par qui le soin de l’Église universelle converge vers l’unique siège de Pierre, et que rien nulle part ne soit séparé de sa Tête.</p><cite>Léon Ier, <em>Lettre</em> 14.11, à Anastase de Thessalonique (v. 446). Trad. anglaise de Feltoe, NPNF II/12 (1895), vérifiée ; version française de cette édition.</cite></blockquote>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Qu’enseignait Léon le Grand dans ses sermons d’anniversaire ?</summary><p>« Pierre parle et agit dans son successeur » <a href="#vii-4">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quels deux pouvoirs Gélase nomma-t-il ?</summary><p>« l’autorité sacrée des pontifes et le pouvoir royal » <a href="#vii-4">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quand l’autorité de Léon était-elle reconnue en Orient ?</summary><p>« En Orient, son autorité était reconnue surtout quand elle soutenait l’orthodoxie orientale » <a href="#vii-4">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-4"> Séance terminée</label></div></details>
+@ 5025da3d q
+<details class="pth-d"><summary><span class="pth-t">La Pentarchie</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-5">Regarder ou lire l’épisode</a></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Dans quel ordre les cinq patriarcats étaient-ils énumérés ?</summary><p>« Rome, Constantinople, Alexandrie, Antioche et Jérusalem, dans cet ordre » <a href="#vii-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quelle image Pierre III d’Antioche employa-t-il ?</summary><p>« compara les cinq patriarches aux cinq sens d’un seul corps » <a href="#vii-5">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Comment la plupart des historiens voient-ils la Pentarchie ?</summary><p>« une théorie impériale idéalisée plutôt qu’une constitution effective » <a href="#vii-5">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-5"> Séance terminée</label></div></details>
+@ 7d7e4453 q
+<details class="pth-d"><summary><span class="pth-t">Primauté, suprématie et le dialogue moderne</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-6">Regarder ou lire l’épisode</a> <button type="button" class="sref" data-sref="JOH~21~15">Jean 21:15</button> <button type="button" class="btn-sm" data-doc="pastor">Lire le document</button></p>
+<p class="pth-h">Souvenez-vous</p><ol class="pth-q">
+<li><details><summary>Où la suprématie universelle fut-elle définie ?</summary><p>« Définie comme dogme catholique à Vatican I » <a href="#vii-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>La primauté d’honneur de Rome fut-elle contestée au premier millénaire ?</summary><p>« Universellement reconnue à Rome » <a href="#vii-6">Tiré de l’épisode</a></p></details></li>
+<li><details><summary>Quel pape fut condamné par un concile ?</summary><p>« Honorius fut condamné (681) » <a href="#vii-6">Tiré de l’épisode</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-6"> Séance terminée</label></div></details>
+@ 331f59a0
+Votre progression est conservée sur cet appareil uniquement, sous « hcc.paths », et figure dans les sauvegardes avec vos autres données.

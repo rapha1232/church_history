@@ -1,0 +1,328 @@
+# ref-paths · العربية · مترجم من الإنجليزية بمساعدة الذكاء الاصطناعي
+@ 2af82586
+مرجع · دراسة
+@ 18affcfa
+خمس دورات قصيرة عبر السلسلة. كل جلسة حلقة واحدة، مع مقطع من الكتاب المقدس أو نص للآباء أو وثيقة تُقرأ إلى جانبها، وثلاثة أسئلة لترى ما بقي معك. وكل جواب مقتبس من الحلقة نفسها (مترجم هنا؛ ويُظهر زر EN الأصل الإنجليزي).
+@ 55506ba7
+المجامع السبعة
+@ cfd956f8
+من نيقية سنة 325 إلى نيقية الثاني سنة 787: ما الذي طُلب من كل مجمع، وما الذي قرّره، ومن لم يقبله.
+@ 20a4e5a7
+7 جلسات
+@ 7ab702fe q
+<details class="pth-d"><summary><span class="pth-t">نيقية الأول (325)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-1">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="JOH~1~1">يوحنا 1:1</button> <button type="button" class="btn-sm" data-doc="nicaea325">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>لتسُد العادات القديمة في مصر وليبيا والمدن الخمس، فيكون لأسقف الإسكندرية سلطان عليها كلها، إذ إن مثل ذلك معتاد لأسقف روما أيضًا.</p><cite>نيقية، القانون 6. الترجمة الإنجليزية لبيرسيفال، NPNF II/14 (1900)، مطابَقة كلمة بكلمة مع نص CCEL؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>من دعا إلى المجمع، وما الدور الذي أدّاه فيه؟</summary><p>«دعا قسطنطين إلى المجمع، ودفع نفقات السفر، وافتتحه بنفسه، وشارك في النقاش.» <a href="#vi-1">من الحلقة</a></p></details></li>
+<li><details><summary>كم أسقفًا حضر؟</summary><p>«ما بين نحو 250 و300 أسقف، معظمهم الساحق من الشرق اليوناني؛ وحدّد التقليد لاحقًا عددهم بـ318.» <a href="#vi-1">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا كان آريوس وأنصاره يقولون عن الآب؟</summary><p>«الآب وحده غير مولود ولا بداية له» <a href="#vi-1">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-1"> اكتملت الجلسة</label></div></details>
+@ 633d9713 q
+<details class="pth-d"><summary><span class="pth-t">القسطنطينية الأول (381)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-2">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="JOH~15~26">يوحنا 15:26</button> <button type="button" class="btn-sm" data-doc="nicene">اقرأ الوثيقة</button></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>من حضر من أساقفة الغرب؟</summary><p>«لم يحضر أي أسقف غربي ولا أي مندوب روماني.» <a href="#vi-2">من الحلقة</a></p></details></li>
+<li><details><summary>ما المسألة اللاهوتية الرئيسية؟</summary><p>«ألوهية الروح القدس» <a href="#vi-2">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا أعطى القانون 3 للقسطنطينية؟</summary><p>«إعطاء القسطنطينية المرتبة الثانية في الكرامة بعد روما» <a href="#vi-2">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-2"> اكتملت الجلسة</label></div></details>
+@ 1d67388b q
+<details class="pth-d"><summary><span class="pth-t">أفسس (431)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-3">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="LUK~1~43">لوقا 1:43</button> <button type="button" class="btn-sm" data-doc="cyril12">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>…إن المجمع <button type="button" class="gl" data-term="synod">المقدس</button> قرّر أنه لا يجوز لأحد أن يقدّم أو يكتب أو يؤلّف إيمانًا مختلفًا (<span lang="grc">ἑτέραν</span>) منافسًا للإيمان الذي حدّده الآباء القديسون المجتمعون مع الروح القدس في نيقية.</p><cite>أفسس، القانون 7. الترجمة الإنجليزية لبيرسيفال، NPNF II/14 (1900)، مطابَقة كلمة بكلمة مع نص CCEL؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما اللقب الذي اعترض عليه نسطور لمريم، وما الذي فضّله؟</summary><p>«اعترض على تسمية مريم Theotokos ("والدة الإله")، مفضّلًا Christotokos ("والدة المسيح")» <a href="#vi-3">من الحلقة</a></p></details></li>
+<li><details><summary>أي كنيسة رفضت المجمع؟</summary><p>«رفضته كنيسة المشرق.» <a href="#vi-3">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا يحظر القانون 7؟</summary><p>«لا يجوز لأحد أن يقدّم أو يكتب أو يؤلّف [إيمانًا] مختلفًا» <a href="#vi-3">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-3"> اكتملت الجلسة</label></div></details>
+@ a1aa7913 q
+<details class="pth-d"><summary><span class="pth-t">خلقيدونية (451)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-4">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="JOH~1~14">يوحنا 1:14</button> <button type="button" class="btn-sm" data-doc="chalcedon">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>لأن الآباء منحوا بحق امتيازات لكرسي روما القديمة لأنها كانت المدينة الملكية. والأساقفة المئة والخمسون الأتقياء جدًا، مدفوعين بالاعتبار نفسه، أعطوا امتيازات مساوية (<span lang="grc">ἴσα πρεσβεῖα</span>) لكرسي روما الجديدة الكلي القداسة، حاكمين بالعدل أن المدينة المكرَّمة بالمُلك ومجلس الشيوخ، والتي تتمتع بامتيازات مساوية لروما الإمبراطورية القديمة، ينبغي أن تُعظَّم مثلها في الأمور الكنسية أيضًا وتأتي في المرتبة التالية بعدها…</p><cite>خلقيدونية، القانون 28. الترجمة الإنجليزية لبيرسيفال، NPNF II/14 (1900)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>من أدار الجلسات؟</summary><p>«أدار الجلسات نحو 19 من كبار المسؤولين الإمبراطوريين.» <a href="#vi-4">من الحلقة</a></p></details></li>
+<li><details><summary>أين رُفض المجمع؟</summary><p>«رفضه معظم مصر وجزء كبير من سوريا، وأرمينيا (بعد 506/555).» <a href="#vi-4">من الحلقة</a></p></details></li>
+<li><details><summary>أي قانون رفضته روما؟</summary><p>«قبلته روما، التي رفضت القانون 28، والكنيسة اليونانية.» <a href="#vi-4">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-4"> اكتملت الجلسة</label></div></details>
+@ c5fa13f8 q
+<details class="pth-d"><summary><span class="pth-t">القسطنطينية الثاني (553)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-5">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>إن دافع أحد عن ثيودوروس المصيصي الكافر، الذي قال إن كلمة الله أقنوم وإن المسيح أقنوم آخر…</p><cite>القسطنطينية الثاني، الحرم 12 (بدايته). الترجمة الإنجليزية لبيرسيفال، NPNF II/14 (1900)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما «الفصول الثلاثة»؟</summary><p>«شخص ثيودوروس ومؤلفاته، وبعض كتابات ثيودوريتوس ضد كيرلس، ورسالة من إيباس إلى ماري الفارسي» <a href="#vi-5">من الحلقة</a></p></details></li>
+<li><details><summary>ما كان اعتراض الغرب على إدانتها؟</summary><p>«إدانة الموتى لم يسبق لها مثيل» <a href="#vi-5">من الحلقة</a></p></details></li>
+<li><details><summary>كم دام الانشقاق في شمال إيطاليا؟</summary><p>«الذي دام في أكويليا حتى نحو 698–700» <a href="#vi-5">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-5"> اكتملت الجلسة</label></div></details>
+@ d1792bd0 q
+<details class="pth-d"><summary><span class="pth-t">القسطنطينية الثالث (680–681)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-6">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="MAT~26~39">متى 26:39</button> <button type="button" class="btn-sm" data-doc="const3">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>…ونعلن كذلك أن فيه مشيئتين طبيعيتين وفعلين طبيعيين، بلا انقسام ولا تحوّل ولا انفصال ولا اختلاط، بحسب تعليم الآباء القديسين. وهاتان المشيئتان الطبيعيتان ليستا متضادتين (حاشا!) كما يزعم الهراطقة الكفرة، بل مشيئته البشرية تتبع، لا مقاومةً ولا متمنّعةً، بل خاضعةً لمشيئته الإلهية الكلية القدرة.</p><cite>القسطنطينية الثالث، تحديد الإيمان (الجلسة 18، 16 أيلول 681). الترجمة الإنجليزية لبيرسيفال، NPNF II/14 (1900)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>من قاد المعارضة لعقيدة المشيئة الواحدة؟</summary><p>«قاد المعارضة مكسيموس المعترف وروما.» <a href="#vi-6">من الحلقة</a></p></details></li>
+<li><details><summary>ما نقطة انطلاق القائلين بالمشيئتين؟</summary><p>«المشيئة خاصية للطبيعة» <a href="#vi-6">من الحلقة</a></p></details></li>
+<li><details><summary>أي بابا أدانه المجمع؟</summary><p>«مكاريوس الأنطاكي والبابا هونوريوس» <a href="#vi-6">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-6"> اكتملت الجلسة</label></div></details>
+@ 4f1e62c3 q
+<details class="pth-d"><summary><span class="pth-t">نيقية الثاني (787)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vi-7">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="COL~1~15">كولوسي 1:15</button> <button type="button" class="btn-sm" data-doc="nicaea2">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>لأن الإكرام المقدَّم للصورة ينتقل إلى ما تمثّله الصورة، ومن يكرّم الصورة يكرّم فيها من تمثّله.</p><cite>نيقية الثاني، مرسوم المجمع (تحديده). الترجمة الإنجليزية لبيرسيفال، NPNF II/14 (1900)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>إلى أين يذهب الإكرام المقدَّم للصورة؟</summary><p>«الإكرام المقدَّم للصورة ينتقل إلى ما تمثّله الصورة» <a href="#vi-7">من الحلقة</a></p></details></li>
+<li><details><summary>ما التمييز الذي وضعه محبّو الأيقونات؟</summary><p>«الإكرام (proskynēsis) غير العبادة (latreia) التي لا تجب إلا لله.» <a href="#vi-7">من الحلقة</a></p></details></li>
+<li><details><summary>متى أُعيدت الأيقونات نهائيًا؟</summary><p>«جاءت الإعادة الحاسمة في 11 آذار 843» <a href="#vi-7">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="councils~vi-7"> اكتملت الجلسة</label></div></details>
+@ 6d20ecd8
+لقاء الآباء
+@ ab833d98
+أوائل الكتّاب المسيحيين بعد الرسل، يُقرؤون إلى جانب كلماتهم في المكتبة.
+@ cfb11f82
+8 جلسات
+@ acf399fd q
+<details class="pth-d"><summary><span class="pth-t">الآباء الرسوليون</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-1">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~ign-smyrn~8">إغناطيوس الأنطاكي، Ign. Smyrn. 8</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>حيثما ظهر الأسقف فلتكن هناك الجماعة [من الشعب] أيضًا؛ كما أنه حيثما كان يسوع المسيح فهناك الكنيسة الجامعة.</p><cite>إغناطيوس، <em>إلى أهل سميرنا</em> 8.2 (نحو 110). الترجمة الإنجليزية لروبرتس ودونالدسون، ANF 1 (1885)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما تسمية «الآباء الرسوليين»؟</summary><p>«تسمية من القرن السابع عشر لأقدم الكتابات المسيحية خارج العهد الجديد» <a href="#iii-1">من الحلقة</a></p></details></li>
+<li><details><summary>لماذا رسائل إغناطيوس مهمة لنظام الكنيسة؟</summary><p>«أول شاهد واضح على أسقف واحد مع كهنة وشمامسة في كل كنيسة» <a href="#iii-1">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا تعني «الجامعة» عند إغناطيوس؟</summary><p>«تعني "الكاملة" أو "الشاملة"، ولم تكن بعد اسمًا لطائفة» <a href="#iii-1">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-1"> اكتملت الجلسة</label></div></details>
+@ 636fd15d q
+<details class="pth-d"><summary><span class="pth-t">الاضطهاد والاستشهاد (نحو 100–311)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-2">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~mart-pol~9">كنيسة سميرنا، Mart. Pol. 9</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>ستة وثمانين عامًا خدمته ولم يسئ إليّ قط: فكيف أجدّف على ملكي ومخلّصي؟</p><cite><em>استشهاد بوليكاربوس</em> 9.3. الترجمة الإنجليزية في ANF 1 (1885)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا قال تراجان لبلينيوس؟</summary><p>«لا يُتعقَّب المسيحيون، وتُهمل الاتهامات المجهولة المصدر.» <a href="#iii-2">من الحلقة</a></p></details></li>
+<li><details><summary>لماذا سُمّي المسيحيون «ملحدين»؟</summary><p>«رفضوا تكريم الآلهة التي يتوقف عليها خير المدينة» <a href="#iii-2">من الحلقة</a></p></details></li>
+<li><details><summary>ما الجديد في اضطهاد داكيوس؟</summary><p>«أول إلزام على مستوى الإمبراطورية لجميع السكان بتقديم الذبائح.» <a href="#iii-2">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-2"> اكتملت الجلسة</label></div></details>
+@ 483c511a q
+<details class="pth-d"><summary><span class="pth-t">المدافعون</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-3">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~justin-1apol~67">يوستينوس الشهيد، Justin, 1 Apol. 67</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>وفي اليوم المسمّى يوم الشمس يجتمع في مكان واحد كل الساكنين في المدن أو في الريف، وتُقرأ مذكرات الرسل أو كتابات الأنبياء ما دام الوقت يسمح؛ ثم، حين يفرغ القارئ، يعلّم الرئيس بالكلام ويحثّ على الاقتداء بهذه الأمور الصالحة.</p><cite>يوستينوس الشهيد، <em>الدفاع الأول</em> 67.3–4 (نحو 155). الترجمة الإنجليزية في ANF 1 (1885)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>على أي تهم ردّ المدافعون؟</summary><p>«ردّ المدافعون على تهم الإلحاد والفجور وعدم الولاء.» <a href="#iii-3">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا قصد يوستينوس بـ«الكلمة الزارع للبذور»؟</summary><p>«كل حقّ نطق به الفلاسفة جاء من اللوغوس الذي تجسّد في المسيح» <a href="#iii-3">من الحلقة</a></p></details></li>
+<li><details><summary>من «الرئيس» في وصف يوستينوس ليوم الأحد؟</summary><p>«الشخص الذي يترأس، تمييزًا له عن القارئ» <a href="#iii-3">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-3"> اكتملت الجلسة</label></div></details>
+@ 0744d5a0 q
+<details class="pth-d"><summary><span class="pth-t">إيرينيئوس: قاعدة الإيمان والكتاب والخلافة</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-5">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~iren-ah3~3">إيرينيئوس الليوني، Iren. Haer. 3</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما قاعدة الإيمان؟</summary><p>«خلاصة الإيمان بإله واحد خالق، وبالمسيح المتجسّد لخلاصنا، وبالروح القدس» <a href="#iii-5">من الحلقة</a></p></details></li>
+<li><details><summary>كم إنجيلًا قبل إيرينيئوس؟</summary><p>«أربعة أناجيل بالضبط» <a href="#iii-5">من الحلقة</a></p></details></li>
+<li><details><summary>ما «الاستجماع»؟</summary><p>«يجمع المسيح في ذاته تاريخ البشرية كله ويجدّده» <a href="#iii-5">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-5"> اكتملت الجلسة</label></div></details>
+@ db57b484 q
+<details class="pth-d"><summary><span class="pth-t">ترتليانوس وإكليمنضس وأوريجانوس</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-6">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~tert-praescr~20">ترتليانوس، Tert. Praescr. 20</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>…التي توزّع الوحدة إلى ثالوث، فترتّب الأقانيم الثلاثة — الآب والابن والروح القدس: ثلاثة، لكن لا في الحال بل في الرتبة، ولا في الجوهر بل في الصورة، ولا في القدرة بل في المظهر؛ ومع ذلك من جوهر واحد وحال واحدة وقدرة واحدة، إذ هو إله واحد…</p><cite>ترتليانوس، <em>ضد براكسياس</em> 2. الترجمة الإنجليزية لبيتر هولمز، ANF 3 (1885)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما الكلمات اللاتينية التي صاغها ترتليانوس أو نشرها؟</summary><p>«trinitas، persona، substantia، sacramentum» <a href="#iii-6">من الحلقة</a></p></details></li>
+<li><details><summary>ما الهكسابلا؟</summary><p>«مقارنة في ستة أعمدة بين العهد القديم العبري وترجماته اليونانية» <a href="#iii-6">من الحلقة</a></p></details></li>
+<li><details><summary>ما الأجوبة التأملية التي استكشفها أوريجانوس؟</summary><p>«الوجود السابق للنفوس، وإمكان الإعادة النهائية لكل الأشياء» <a href="#iii-6">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-6"> اكتملت الجلسة</label></div></details>
+@ d672e9b6 q
+<details class="pth-d"><summary><span class="pth-t">الخدمة والعبادة: من إغناطيوس إلى كبريانوس</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iii-8">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~cyp-unity~6">كبريانوس القرطاجي، Cyprian, Unit. 6</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>وأما الشكر (<button type="button" class="gl" data-term="eucharist">الإفخارستيا</button>)، فاشكروا هكذا. أولًا على الكأس: نشكرك يا أبانا من أجل كرمة داود عبدك المقدسة التي عرّفتنا بها بيسوع فتاك؛ لك المجد إلى الأبد.</p><cite><em>الديداخي</em> 9.1–2. الترجمة الإنجليزية في ANF 7 (1886)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>متى صار لكل كنيسة تقريبًا أسقف واحد؟</summary><p>«بحلول أواخر القرن الثاني كان لكل كنيسة نعرفها تقريبًا أسقف واحد، مع كهنة وشمامسة.» <a href="#iii-8">من الحلقة</a></p></details></li>
+<li><details><summary>ما الأولى من أزمتي كبريانوس؟</summary><p>«كيف يُعاد قبول الذين سقطوا في عهد داكيوس» <a href="#iii-8">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا قال كبريانوس عمّن هم خارج الكنيسة؟</summary><p>«لا يستطيع أن يتّخذ الله أبًا من لا يتّخذ الكنيسة أمًّا» <a href="#iii-8">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iii-8"> اكتملت الجلسة</label></div></details>
+@ acbda13a q
+<details class="pth-d"><summary><span class="pth-t">بعد نيقية: أثناسيوس والأحزاب (325–361)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iv-7">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~ath-inc~54">أثناسيوس الإسكندري، Ath. Inc. 54</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>لأنه صار إنسانًا لكي نصير نحن آلهة؛ وأظهر نفسه بجسد لكي ننال معرفة الآب غير المنظور.</p><cite>أثناسيوس، <em>في التجسّد</em> 54.3، نحو ثلاثينيات القرن الرابع (التاريخ موضع خلاف). الترجمة الإنجليزية لأرشيبالد روبرتسون، NPNF II/4 (1892)؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>كم مرة نُفي أثناسيوس؟</summary><p>«نُفي خمس مرات» <a href="#iv-7">من الحلقة</a></p></details></li>
+<li><details><summary>على أي شيء قامت حجّته اللاهوتية؟</summary><p>«قامت حجّته اللاهوتية على الخلاص.» <a href="#iv-7">من الحلقة</a></p></details></li>
+<li><details><summary>أي إمبراطور فضّل تسوية غير نيقاوية؟</summary><p>«فضّل قسطنطيوس الثاني، الحاكم الأوحد من 350 إلى 361، تسوية واسعة غير نيقاوية.» <a href="#iv-7">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iv-7"> اكتملت الجلسة</label></div></details>
+@ 36015957 q
+<details class="pth-d"><summary><span class="pth-t">نشأة الرهبنة</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#iv-10">شاهد الحلقة أو اقرأها</a> <a href="#ref-fathers~ath-antony~1–2">أثناسيوس الإسكندري، Ath. V. Ant. 1–2</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا أسّس باخوميوس؟</summary><p>«أسّس باخوميوس (نحو 292–348) أديرة الشركة في صعيد مصر منذ عشرينيات القرن الرابع» <a href="#iv-10">من الحلقة</a></p></details></li>
+<li><details><summary>اهتداء من ساعدت سيرة أنطونيوس على إحداثه؟</summary><p>«ساعدت على اهتداء أوغسطينوس» <a href="#iv-10">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا أضاف باسيليوس إلى الحياة النسكية؟</summary><p>«بما في ذلك رعاية الفقراء والمرضى» <a href="#iv-10">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="fathers~iv-10"> اكتملت الجلسة</label></div></details>
+@ a998988d
+كيف افترق الشرق والغرب
+@ 0111978f
+اللغة والصور وكلمة واحدة في قانون الإيمان وحرمان ونهب: الافتراق الطويل، وخطوات التقارب منذ 1964.
+@ 20a4e5a7
+7 جلسات
+@ b2650f8b q
+<details class="pth-d"><summary><span class="pth-t">عالمان: اللغة والسياسة (نحو 400–750)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-1">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>متى صارت اللاتينية لغة كنيسة روما؟</summary><p>«بحلول أواخر القرن الرابع كانت اللاتينية لغتها الليتورجية واللاهوتية.» <a href="#viii-1">من الحلقة</a></p></details></li>
+<li><details><summary>ما الذي لم يستطع لاون الكبير فعله بلا مترجمين؟</summary><p>«لم يستطع لاون الكبير قراءة ملف أوطيخا بلا مترجمين» <a href="#viii-1">من الحلقة</a></p></details></li>
+<li><details><summary>من كان كثير من باباوات «البابوية البيزنطية»؟</summary><p>«كان كثير من باباوات أواخر القرن السابع وأوائل الثامن ناطقين باليونانية أو السريانية» <a href="#viii-1">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-1"> اكتملت الجلسة</label></div></details>
+@ 03bfd2cd q
+<details class="pth-d"><summary><span class="pth-t">حرب الأيقونات وردّ فعل الغرب</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-3">شاهد الحلقة أو اقرأها</a> <button type="button" class="btn-sm" data-doc="nicaea2">اقرأ الوثيقة</button></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>أين كتب يوحنا الدمشقي؟</summary><p>«كان راهبًا في دير مار سابا قرب أورشليم، يكتب في ظل الخلافة، بعيدًا عن متناول الإمبراطور.» <a href="#viii-3">من الحلقة</a></p></details></li>
+<li><details><summary>من أعاد الأيقونات، ومتى؟</summary><p>«أعادت الإمبراطورة ثيودورا الأيقونات في 11 آذار 843.» <a href="#viii-3">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا ظنّ الفرنجة أن نيقية الثاني يطلب؟</summary><p>«ترجمة لاتينية بدا أنها تطلب أن تُعطى الصور العبادة نفسها» <a href="#viii-3">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-3"> اكتملت الجلسة</label></div></details>
+@ 60f67acc q
+<details class="pth-d"><summary><span class="pth-t">الانبثاق من الابن (Filioque)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-5">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="JOH~15~26">يوحنا 15:26</button> <button type="button" class="btn-sm" data-doc="nicene">اقرأ الوثيقة</button></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>لماذا للـFilioque كل هذه الأهمية؟</summary><p>«صارت هذه الكلمة الواحدة أكثر المسائل العقائدية استمرارًا بين الشرق والغرب.» <a href="#viii-5">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا أضاف أوغسطينوس عن الآب؟</summary><p>«الذي يعطي الابن أن يبثق الروح» <a href="#viii-5">من الحلقة</a></p></details></li>
+<li><details><summary>كيف شرح مكسيموس المعترف الاستعمال اللاتيني؟</summary><p>«لم يجعل اللاتين الابن علّةً للروح» <a href="#viii-5">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-5"> اكتملت الجلسة</label></div></details>
+@ 36655880 q
+<details class="pth-d"><summary><span class="pth-t">فوتيوس وبلغاريا وأزمة القرن التاسع</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#viii-6">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>بأي سرعة صار فوتيوس بطريركًا؟</summary><p>«رُسم في كل الرتب الإكليريكية في ستة أيام» <a href="#viii-6">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا فعلت رسالته العامة سنة 867 لأول مرة؟</summary><p>«لأول مرة رسميًا، الـFilioque بوصفه هرطقة» <a href="#viii-6">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا حدث لبلغاريا بعد مجمع 869–870؟</summary><p>«ألحق الإمبراطور والممثلون الشرقيون بلغاريا بولاية القسطنطينية» <a href="#viii-6">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~viii-6"> اكتملت الجلسة</label></div></details>
+@ 7dab2b37 q
+<details class="pth-d"><summary><span class="pth-t">أحداث تموز 1054</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#ix-2">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا فعل المندوبون في 16 تموز 1054؟</summary><p>«وضعوا براءة حرم على المذبح» <a href="#ix-2">من الحلقة</a></p></details></li>
+<li><details><summary>لماذا يُشكّ في سلطة المندوبين؟</summary><p>«كان لاون التاسع قد توفي قبل ثلاثة أشهر.» <a href="#ix-2">من الحلقة</a></p></details></li>
+<li><details><summary>من أدان الحكمان؟</summary><p>«كان الحكمان موجّهين إلى أشخاص لا إلى كنائس.» <a href="#ix-2">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~ix-2"> اكتملت الجلسة</label></div></details>
+@ 613f92b2 q
+<details class="pth-d"><summary><span class="pth-t">بعد 1054: الحملات الصليبية ونهب القسطنطينية</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#ix-3">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا أنشأ الصليبيون في أنطاكية وأورشليم؟</summary><p>«لأول مرة كان للكرسي الواحد بطريركان متنافسان، أحدهما لاتيني والآخر يوناني.» <a href="#ix-3">من الحلقة</a></p></details></li>
+<li><details><summary>متى اقتُحمت القسطنطينية؟</summary><p>«اقتحم الصليبيون المدينة في 12–13 نيسان 1204» <a href="#ix-3">من الحلقة</a></p></details></li>
+<li><details><summary>كم دامت الإمبراطورية اللاتينية؟</summary><p>«حكمت إمبراطورية لاتينية القسطنطينية حتى 1261» <a href="#ix-3">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~ix-3"> اكتملت الجلسة</label></div></details>
+@ 0ccf9ee7 q
+<details class="pth-d"><summary><span class="pth-t">نحو المصالحة (1964–2026)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#ix-5">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما الجديد في لقاء أورشليم سنة 1964؟</summary><p>«أول لقاء بين بابا وبطريرك مسكوني منذ 1439» <a href="#ix-5">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا فعل إعلان 1965 بالحرمين؟</summary><p>«محوهما من الذاكرة ومن وسط الكنيسة» <a href="#ix-5">من الحلقة</a></p></details></li>
+<li><details><summary>أين تقف الأمور اليوم؟</summary><p>«لم تُستعد الشركة الكاملة الرسمية.» <a href="#ix-5">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="eastwest~ix-5"> اكتملت الجلسة</label></div></details>
+@ 6fbd71a2
+الإصلاح ومجمع ترنت
+@ 4e0b8e20
+صكوك الغفران، ولوثر، وزوينغلي وكالفن، والتسوية الإنجليزية، والخلافات حول التبرير، والجواب الكاثوليكي في ترنت.
+@ 88c33269
+6 جلسات
+@ f0b7f7f7 q
+<details class="pth-d"><summary><span class="pth-t">الخلفية: صكوك الغفران والنزعة الإنسانية والطباعة والسياسة</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-1">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ما الغفران في اللاهوت الكاثوليكي؟</summary><p>«إعفاء من العقوبة الزمنية المستحقة عن خطايا غُفرت» <a href="#xi-1">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا نشر إيراسموس سنة 1516؟</summary><p>«نشر إيراسموس أول عهد جديد يوناني مطبوع (1516)» <a href="#xi-1">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا كشف لورنزو فالا؟</summary><p>«كشف لورنزو فالا زيف هبة قسطنطين (1440).» <a href="#xi-1">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-1"> اكتملت الجلسة</label></div></details>
+@ d1a72e6e q
+<details class="pth-d"><summary><span class="pth-t">مارتن لوثر والإصلاح اللوثري</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-2">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="ROM~1~17">رومية 1:17</button> <button type="button" class="btn-sm" data-doc="theses95">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p lang="la">Dominus et magister noster Iesus Christus dicendo ‘Penitentiam agite &amp;c.’ omnem vitam fidelium penitentiam esse voluit.</p><p class="tr">«إن ربنا ومعلّمنا يسوع المسيح، بقوله "توبوا"، أراد أن تكون حياة المؤمنين كلها توبة.»</p><cite>لوثر، الأطروحات الخمس والتسعون (1517)، الأطروحة 1. النص اللاتيني مطابَق كلمة بكلمة مع ويكي مصدر اللاتينية (بإملاء طبعات 1517)؛ والترجمة من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا فعل لوثر في 31 تشرين الأول 1517؟</summary><p>«في 31 تشرين الأول 1517 أرسل لوثر مناظرته في قوة صكوك الغفران إلى رئيس الأساقفة ألبرشت.» <a href="#xi-2">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا تقول الأطروحة الأولى؟</summary><p>«أراد أن تكون حياة المؤمنين كلها توبة» <a href="#xi-2">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا قال لوثر في لايبزيغ سنة 1519؟</summary><p>«قال لوثر إن الباباوات والمجامع يمكن أن يخطئوا» <a href="#xi-2">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-2"> اكتملت الجلسة</label></div></details>
+@ e2426fe0 q
+<details class="pth-d"><summary><span class="pth-t">زوينغلي وكالفن والتقليد المصلح</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-3">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="MAT~26~26">متى 26:26</button> <button type="button" class="btn-sm" data-doc="heidelberg">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>حكمتنا، بقدر ما تستحق أن تُعدّ حكمة حقيقية راسخة، تقوم كلها تقريبًا على جزأين: معرفة الله ومعرفة أنفسنا.</p><cite>كالفن، <em>الأسس</em> 1.1.1 (1559). الترجمة الإنجليزية لهنري بيفريدج (1845)، مطابَقة كلمة بكلمة مع نص CCEL؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>كيف قرأ زوينغلي «هذا هو جسدي»؟</summary><p>«"هو" في "هذا هو جسدي" تعني "يرمز إلى"» <a href="#xi-3">من الحلقة</a></p></details></li>
+<li><details><summary>إلى أي حدّ اتفق لوثر وزوينغلي في ماربورغ؟</summary><p>«اتفق لوثر وزوينغلي على أربعة عشر بندًا من خمسة عشر، لا على العشاء» <a href="#xi-3">من الحلقة</a></p></details></li>
+<li><details><summary>من أي جزأين تتكوّن الحكمة عند كالفن؟</summary><p>«معرفة الله ومعرفة أنفسنا» <a href="#xi-3">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-3"> اكتملت الجلسة</label></div></details>
+@ 8d1a3cf8 q
+<details class="pth-d"><summary><span class="pth-t">الإصلاح الإنجليزي</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-5">شاهد الحلقة أو اقرأها</a> <button type="button" class="btn-sm" data-doc="art39">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>نُحسب أبرارًا أمام الله فقط بفضل استحقاق ربنا ومخلّصنا يسوع المسيح بالإيمان، لا بأعمالنا أو استحقاقاتنا…</p><cite>البنود التسعة والثلاثون، البند 11 (1571). النص الإنجليزي متحقَّق منه على موقع كنيسة إنجلترا؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا فعل قانون السيادة؟</summary><p>«جعل قانون السيادة (1534) الملك الرأس الأعلى لكنيسة إنجلترا.» <a href="#xi-5">من الحلقة</a></p></details></li>
+<li><details><summary>من أدخل كتاب الصلاة العامة؟</summary><p>«أدخل رئيس الأساقفة توماس كرانمر كتاب الصلاة العامة» <a href="#xi-5">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا يقول البند 21 عن المجامع العامة؟</summary><p>«يمكن أن تخطئ، وقد أخطأت أحيانًا» <a href="#xi-5">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-5"> اكتملت الجلسة</label></div></details>
+@ dd221619 q
+<details class="pth-d"><summary><span class="pth-t">الخلافات اللاهوتية</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xi-6">شاهد الحلقة أو اقرأها</a> <button type="button" class="btn-sm" data-doc="trent6">اقرأ الوثيقة</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>ويعلّمون أيضًا أن البشر لا يمكن أن يُبرَّروا [أي ينالوا غفران الخطايا والبرّ] أمام الله بقواهم أو استحقاقاتهم أو أعمالهم، بل يُبرَّرون مجانًا [بالنعمة] من أجل المسيح بالإيمان، حين يؤمنون أنهم قُبلوا في النعمة وأن خطاياهم غُفرت من أجل المسيح الذي وفى بموته عن خطايانا. وهذا الإيمان يحسبه الله برًّا أمامه.</p><cite>اعتراف أوغسبورغ، البند 4. النص الإنجليزي في فيليب شاف، <em>Creeds of Christendom</em>، المجلد 3 (1877)، متحقَّق منه على CCEL؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>هل «الـسولا» قائمة من القرن السادس عشر؟</summary><p>«القائمة بحدّ ذاتها ليست صيغة من القرن السادس عشر.» <a href="#xi-6">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا يرفض مجمع ترنت في «الإيمان وحده»؟</summary><p>«بمعنى استبعاد التعاون البشري والتجدد الداخلي» <a href="#xi-6">من الحلقة</a></p></details></li>
+<li><details><summary>من وقّع الإعلان المشترك سنة 1999؟</summary><p>«وقّعه الاتحاد اللوثري العالمي والكنيسة الكاثوليكية في أوغسبورغ، 31 تشرين الأول 1999» <a href="#xi-6">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xi-6"> اكتملت الجلسة</label></div></details>
+@ 507f8cc5 q
+<details class="pth-d"><summary><span class="pth-t">مجمع ترنت (1545–1563)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#xii-1">شاهد الحلقة أو اقرأها</a> <button type="button" class="btn-sm" data-doc="tridentine">اقرأ الوثيقة</button></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>متى انعقد المجمع؟</summary><p>«انعقد مجمع ترنت في ثلاث مراحل (1545–47، 1551–52، 1562–63)» <a href="#xii-1">من الحلقة</a></p></details></li>
+<li><details><summary>لماذا عُقد في ترنت؟</summary><p>«حلّ وسط بين رغبة الإمبراطور في مكان ألماني ورغبة البابا في مكان إيطالي» <a href="#xii-1">من الحلقة</a></p></details></li>
+<li><details><summary>ما الإصلاح الذي جاء مع الجلسة 23؟</summary><p>«إكليريكيات في كل أبرشية» <a href="#xii-1">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="reformation~xii-1"> اكتملت الجلسة</label></div></details>
+@ 0135f0d3
+روما والكنائس الأخرى
+@ 4a99f922
+بطرس في روما، والكراسي الكبرى، وصعود القسطنطينية، وما عنته «الأولية» للكاثوليك والأرثوذكس.
+@ 88c33269
+6 جلسات
+@ 6e588a9d q
+<details class="pth-d"><summary><span class="pth-t">كنيسة روما الأولى (نحو 50–260)</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-1">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="1PE~5~13">1 بطرس 5:13</button> <a href="#ref-fathers~1clem~5">إقليمس الروماني، 1 Clem. 5</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>بسبب المصائب المفاجئة المتتالية التي حلّت بنا، أيها الإخوة الأحباء، نشعر أننا تأخّرنا بعض الشيء في الالتفات إلى المسائل التي استشرتمونا فيها…</p><cite>1 إقليمس 1.1 (من روما إلى كورنثوس، نحو 96). الترجمة الإنجليزية لروبرتس ودونالدسون، ANF 1 (1885)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>هل يقول العهد الجديد إن بطرس ذهب إلى روما؟</summary><p>«لا يقول أي نص من العهد الجديد صراحةً إن بطرس ذهب إلى روما.» <a href="#vii-1">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا وجدت الحفريات تحت كاتدرائية القديس بطرس؟</summary><p>«وجدت الحفريات تحت كاتدرائية القديس بطرس (الأربعينيات والخمسينيات) مزارًا متواضعًا يعود إلى نحو سنة 160» <a href="#vii-1">من الحلقة</a></p></details></li>
+<li><details><summary>هل وُثّقت أسقفية بطرس ذات الخمسة والعشرين عامًا في وقت مبكر؟</summary><p>«القول بأن بطرس كان أول أسقف لروما وحكمها خمسة وعشرين عامًا تقليد لاحق.» <a href="#vii-1">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-1"> اكتملت الجلسة</label></div></details>
+@ 7ce198b2 q
+<details class="pth-d"><summary><span class="pth-t">المطارنة ونيقية وسرديكا</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-2">شاهد الحلقة أو اقرأها</a> <button type="button" class="btn-sm" data-doc="nicaea325">اقرأ الوثيقة</button></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>على أي أساس يبني القانون 6 من نيقية سلطات الكراسي الكبرى؟</summary><p>«لا على التأسيس الرسولي ولا على المرتبة المدنية» <a href="#vii-2">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا أجازت قوانين سرديكا لروما أن تفعل؟</summary><p>«أن تأمر بإعادة المحاكمة على يد أساقفة مجاورين» <a href="#vii-2">من الحلقة</a></p></details></li>
+<li><details><summary>ماذا وجد الأساقفة الأفارقة حين راجعوا النسخ الشرقية؟</summary><p>«لم يجدوا قانونًا كهذا» <a href="#vii-2">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-2"> اكتملت الجلسة</label></div></details>
+@ 1e8fdab9 q
+<details class="pth-d"><summary><span class="pth-t">صعود القسطنطينية</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-3">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>فليكفِ أناتوليوس أنه نال أسقفية مدينة بهذه العظمة بمعونة تقواك وبرضاي وموافقتي. فلا يزدرِ مدينةً ملكية، وإن لم يستطع أن يجعلها كرسيًا رسوليًا…</p><cite>لاون الأول، <em>الرسالة</em> 104.3، إلى الإمبراطور مركيانوس (22 أيار 452). الترجمة الإنجليزية لفلتو، NPNF II/12 (1895)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا كانت بيزنطة قبل قسطنطين؟</summary><p>«كانت بيزنطة كرسيًا تابعًا متواضعًا لهرقلية في تراقيا» <a href="#vii-3">من الحلقة</a></p></details></li>
+<li><details><summary>على أي أساس يقوم القانون 3 لسنة 381؟</summary><p>«المسوّغ سياسي.» <a href="#vii-3">من الحلقة</a></p></details></li>
+<li><details><summary>على أي شيء أسّست روما المرتبة؟</summary><p>«أسّست روما المرتبة على التأسيس الرسولي، ولا سيما تأسيس بطرس.» <a href="#vii-3">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-3"> اكتملت الجلسة</label></div></details>
+@ 9dc07b35 q
+<details class="pth-d"><summary><span class="pth-t">النظرية البابوية من داماسوس إلى غريغوريوس الكبير</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-4">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="MAT~16~18">متى 16:18</button></p>
+<p class="pth-h">من المصادر</p><blockquote class="src pth-x"><p>…أن يتولّى بعضُ من عُيّنوا في المدن الكبرى مسؤوليةً أوسع، فتتّجه عن طريقهم رعاية الكنيسة الجامعة نحو كرسي بطرس الواحد، ولا ينفصل شيء في أي مكان عن رأسه.</p><cite>لاون الأول، <em>الرسالة</em> 14.11، إلى أناستاسيوس التسالونيكي (نحو 446). الترجمة الإنجليزية لفلتو، NPNF II/12 (1895)، متحقَّق منها؛ والنص العربي من هذه الطبعة.</cite></blockquote>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>ماذا علّم لاون الكبير في عظات ذكرى تنصيبه؟</summary><p>«بطرس يتكلّم ويعمل في خليفته» <a href="#vii-4">من الحلقة</a></p></details></li>
+<li><details><summary>ما السلطتان اللتان سمّاهما جلاسيوس؟</summary><p>«السلطة المقدسة للأحبار والسلطة الملكية» <a href="#vii-4">من الحلقة</a></p></details></li>
+<li><details><summary>متى اعتُرف بسلطة لاون في الشرق؟</summary><p>«في الشرق اعتُرف بسلطته خصوصًا حين كانت تدعم الأرثوذكسية الشرقية» <a href="#vii-4">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-4"> اكتملت الجلسة</label></div></details>
+@ 5025da3d q
+<details class="pth-d"><summary><span class="pth-t">الخماسية البطريركية</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-5">شاهد الحلقة أو اقرأها</a></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>بأي ترتيب أُدرجت البطريركيات الخمس؟</summary><p>«روما، القسطنطينية، الإسكندرية، أنطاكية، أورشليم، بهذا الترتيب» <a href="#vii-5">من الحلقة</a></p></details></li>
+<li><details><summary>ما الصورة التي استعملها بطرس الثالث الأنطاكي؟</summary><p>«شبّه البطاركة الخمسة بالحواس الخمس لجسد واحد» <a href="#vii-5">من الحلقة</a></p></details></li>
+<li><details><summary>كيف يرى معظم المؤرخين الخماسية البطريركية؟</summary><p>«نظرية إمبراطورية مثالية أكثر منها دستورًا معمولًا به» <a href="#vii-5">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-5"> اكتملت الجلسة</label></div></details>
+@ 7d7e4453 q
+<details class="pth-d"><summary><span class="pth-t">الأولية والسيادة والحوار الحديث</span></summary><div class="pth-in">
+<p class="pth-read"><a class="btn-sm" href="#vii-6">شاهد الحلقة أو اقرأها</a> <button type="button" class="sref" data-sref="JOH~21~15">يوحنا 21:15</button> <button type="button" class="btn-sm" data-doc="pastor">اقرأ الوثيقة</button></p>
+<p class="pth-h">تذكّر</p><ol class="pth-q">
+<li><details><summary>أين حُدّدت السيادة الشاملة؟</summary><p>«حُدّدت عقيدةً كاثوليكية في المجمع الفاتيكاني الأول» <a href="#vii-6">من الحلقة</a></p></details></li>
+<li><details><summary>هل نوزعت أولية الكرامة لروما في الألفية الأولى؟</summary><p>«معترف بها لروما في كل مكان» <a href="#vii-6">من الحلقة</a></p></details></li>
+<li><details><summary>أي بابا أدانه مجمع؟</summary><p>«أُدين هونوريوس (681)» <a href="#vii-6">من الحلقة</a></p></details></li>
+</ol><label class="pth-done"><input type="checkbox" data-pth="rome~vii-6"> اكتملت الجلسة</label></div></details>
+@ 331f59a0
+يُحفظ تقدّمك على هذا الجهاز فقط، تحت «hcc.paths»، ويدخل في النسخ الاحتياطية مع بياناتك الأخرى.
