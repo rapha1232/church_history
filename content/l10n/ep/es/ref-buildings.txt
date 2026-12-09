@@ -36,6 +36,168 @@ La Reforma cambió estos espacios. Las iglesias luteranas conservaron en su mayo
 La eucaristía comparada
 @ c2c8957d
 Toda liturgia antigua tiene las mismas dos partes, ya visibles en la descripción que hace Justino Mártir del culto dominical en Roma hacia 155 (<em>Primera apología</em> 67): las lecturas y la predicación; después, la oración de acción de gracias sobre el pan y el vino, y la comunión. La tabla sigue la forma dominical habitual de cada rito hoy. Las filas se alinean por función, así que una celda queda vacía cuando un rito no tiene equivalente en ese punto.
+@ be7a3910
+El orden de la Eucaristía en cuatro tradiciones
+@ 88be9d62
+Parte
+@ e51bfe86
+Misa romana<small>Misal de Pablo VI, 1970</small>
+@ 13065053
+Divina Liturgia bizantina<small>de san Juan Crisóstomo</small>
+@ 31c47e73
+Qurbono maronita<small>Misal maronita</small>
+@ dacc305a
+Santa Comunión anglicana<small>Common Worship, 2000</small>
+@ fccc6193
+Antes del oficio
+@ b099795e
+Oraciones al revestirse en la sacristía
+@ 2582f725
+<b>Proskomidí</b>: el sacerdote corta el Cordero del prósforo fermentado y dispone partículas por la Madre de Dios y los santos
+@ 586569e6
+Preparación de las ofrendas
+@ da39a3ee
+
+@ f0acc036
+Reunión
+@ 7b7faca1
+Canto de entrada, señal de la cruz, saludo
+@ 76a8dc35 q
+«Bendito es el Reino»; la Gran Letanía; tres antífonas
+@ 4f507d7e
+Himno de entrada y oración inicial
+@ 449b762a
+Saludo; colecta por la pureza
+@ 2ce8ef21
+Penitencia
+@ 8acf5d63
+Acto penitencial; Kyrie eleison
+@ 5b3d3cd8
+(dentro de las letanías)
+@ f9ffe71e
+<b>Hoosoyo</b>, la oración del perdón con incienso: Proemion, Sedro, Qolo y Etro
+@ 854682c3
+Confesión y absolución; Kyrie
+@ b086be7d
+Himno
+@ 53a11811
+Gloria (los domingos fuera de Adviento y Cuaresma)
+@ 8dff9c81 q
+Pequeña Entrada con el Evangeliario; <b>Trisagio</b>: «Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad de nosotros»
+@ dbebf3c9
+<b>Trisagio</b>, cantado en siríaco (<i>Qadishat Aloho</i>)
+@ 90e9167d
+Gloria
+@ db2dd8d9
+Lecturas
+@ e8c283ef
+Antiguo Testamento, salmo responsorial, Nuevo Testamento, aclamación del Evangelio, Evangelio
+@ 9309ce8f
+Proquímeno, Epístola, Aleluya, Evangelio
+@ e8baf074
+<i>Mazmooro</i> (salmo), Epístola, Aleluya, Evangelio
+@ 0fd9132f
+Antiguo Testamento, salmo, Nuevo Testamento, Evangelio
+@ 2f6b69b7
+Predicación
+@ 707b225c
+Homilía
+@ 707b225c
+Homilía
+@ 707b225c
+Homilía
+@ 476b785c
+Sermón
+@ 0ea3594a
+Credo
+@ 97d60cb3
+Credo niceno
+@ 702f2b8b
+(después de la paz, más abajo)
+@ 54409faa
+(después del traslado de los dones, más abajo)
+@ 97d60cb3
+Credo niceno
+@ 225fd3d7
+Intercesiones
+@ b7d66432
+Oración universal
+@ 6fb0251d
+Letanías de súplica ferviente y por los catecúmenos
+@ faf7d87d
+(dentro del Hoosoyo y de la anáfora)
+@ e5588ea6
+Oraciones de intercesión
+@ 39470e6a
+Paz
+@ 844e3d4c
+(antes de la comunión, más abajo)
+@ da39a3ee
+
+@ da39a3ee
+
+@ bcbbc342
+La paz
+@ 3b2c3fdb
+Dones
+@ 806b6aaf
+Preparación de los dones
+@ 88912fcc
+<b>Gran Entrada</b> con el Himno querúbico; la paz; el Credo
+@ ec4b45da
+Traslado de los dones; el Credo; la paz al comienzo de la anáfora
+@ fbf6febd
+Preparación de la mesa
+@ 9c8b460c
+Plegaria eucarística
+@ 84118b87
+Una de las plegarias eucarísticas (la I es el antiguo Canon romano); el Espíritu se invoca <b>antes</b> de las palabras de Cristo
+@ 9113e513
+Anáfora de san Juan Crisóstomo (de san Basilio diez días al año); el Espíritu se invoca <b>después</b> de las palabras de Cristo (epíclesis)
+@ 463fdf3c
+Una de varias anáforas siríacas, como la de los Doce Apóstoles o la antigua Tercera Anáfora de san Pedro (<i>Sharar</i>); las palabras de la institución se cantan a menudo en siríaco
+@ 11ca91ae
+Una de las ocho plegarias eucarísticas (A–H)
+@ 54017b59
+Comunión
+@ bd16617d
+Padrenuestro; rito de la paz; Cordero de Dios; comunión, normalmente bajo la especie del pan
+@ 91e39135 q
+Padrenuestro; «Las cosas santas para los santos»; comunión con cucharilla, el pan en el vino
+@ 2535a2b9
+Padrenuestro; fracción; comunión, normalmente por intinción
+@ c02b15c9
+Padrenuestro; fracción del pan; comunión bajo las dos especies
+@ ceafde86
+Envío
+@ 5f507dee
+Bendición y despedida
+@ 5ae0c838
+Despedida; se da a todos el pan bendito (antídoron)
+@ aac661df
+Bendición final y despedida
+@ 5f507dee
+Bendición y despedida
+@ c61eb5df
+Pan
+@ e6eb96f0
+Ácimo
+@ b10b4f77
+Fermentado
+@ 0606cd08
+Ácimo, desde la Edad Media
+@ a601c3f6
+Cualquiera de los dos; las hostias son habituales
+@ 89b86ab0
+Lengua
+@ 170acfbd
+Latín o la lengua local
+@ 114f516e
+Griego, eslavo eclesiástico, árabe o la lengua local
+@ f7004a67
+Árabe con siríaco; la lengua local en el extranjero
+@ bd6321c6
+Inglés o la lengua local
 @ 32f257ef
 La columna maronita sigue el misal maronita usado en el Líbano y en la diáspora; se revisó después del Vaticano II para restaurar elementos siríacos que se habían latinizado, y la práctica parroquial varía. Las disputas sobre el pan fermentado y ázimo, el Filioque y el lugar de la epíclesis se tratan en <a href="#viii-4">Costumbres, disciplina y liturgia</a> y <a href="#ix-6">La doctrina católica y la ortodoxa comparadas</a>.
 @ 9b97bbd0

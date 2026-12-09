@@ -6,7 +6,7 @@ change"; episodes first).
     python3 tools/l10n_ep.py --check             fail if a translation is stale, has lost markup, or a built file is out of date
 
 An episode is translated block by block. A block is a paragraph, heading, list item or caption (p, h3, h4, li,
-figcaption, dt, dd; and table cells, th and td, on a page whose article is marked data-l10n-cells) that is not inside
+figcaption, dt, dd; and table cells and captions, th, td and caption, on a page whose article is marked data-l10n-cells) that is not inside
 another block, in document order, leaving out the parts that are not prose or
 are translated elsewhere: the opening (title and summary come from content/l10n/<lang>.txt), the cast, the picture
 strip, the notes, the sources and the "Up next" card. js/l10n.js picks the same blocks in the page.
@@ -37,7 +37,7 @@ SRC = os.path.join(ROOT, 'content', 'l10n', 'ep')
 OUT = os.path.join(ROOT, 'site', 'l10n', 'ep')
 LANGS = ['es', 'pt', 'fr', 'ar']
 BLOCK = {'p', 'h3', 'h4', 'li', 'figcaption', 'dt', 'dd'}
-CELLS = {'th', 'td'}   # blocks too on a page whose article is marked data-l10n-cells (its tables are translated)
+CELLS = {'th', 'td', 'caption'}   # blocks too on a page whose article is marked data-l10n-cells (its tables are translated)
 SKIP = {'coldopen', 'cast', 'strip', 'notes', 'quick', 'upnext', 'l10n-skip'}   # l10n-skip: a part the page fills in by script
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 # The public-domain Bible quoted in each language: name, and where its text comes from (an eBible.org VPL download,

@@ -87,6 +87,42 @@ Lea los poemas de san Efrén y de Afraates en la <a href="#ref-texts">biblioteca
 El año litúrgico
 @ aedee205
 El año maronita empieza a comienzos de noviembre con el domingo de la Consagración de la Iglesia y recorre ocho tiempos. Las fechas que siguen son las de este año.
+@ 62255f56
+Tiempo
+@ 791236e2
+Lo que celebra
+@ c63ade2d
+La Iglesia
+@ bc937cb4
+La Consagración y la Renovación de la Iglesia: el año comienza con la Iglesia como esposa de Cristo.
+@ 0bfd20f7
+El glorioso Nacimiento
+@ f3a61221
+Seis domingos de los Anuncios (a Zacarías, a María, la Visitación, el Nacimiento de Juan, la Revelación a José, la Genealogía), luego la Navidad y sus domingos.
+@ c72126c9
+La gloriosa Epifanía
+@ fc483760
+El bautismo de Cristo el 6 de enero y sus domingos; luego tres domingos de memoria: de los Sacerdotes, de los Justos y Rectos y de los Fieles Difuntos.
+@ 01ea4947
+La Gran Cuaresma
+@ 80890f0a
+Desde el domingo de Caná, con la ceniza el lunes siguiente: las curaciones del leproso, de la mujer con flujo de sangre, del paralítico y del ciego, y el hijo pródigo.
+@ 93ad5cd9
+La Pasión
+@ b183e356
+Del Domingo de Hosanna al Sábado Santo; el Viernes Santo, la adoración de la cruz y la sepultura de Cristo.
+@ b2c05daf
+La gloriosa Resurrección
+@ 285e27d2
+Cincuenta días desde la Pascua, con el Domingo Nuevo, la Ascensión y Nuestra Señora del Líbano en mayo.
+@ 0987b9c7
+El glorioso Pentecostés
+@ 4153aeba
+Desde Pentecostés y el domingo de la Trinidad durante el verano, con Pedro y Pablo, san Charbel y la Asunción.
+@ 4bb25dac
+La Santa Cruz
+@ e195c36f
+Desde el 14 de septiembre, mirando a la segunda venida de Cristo, hasta el domingo de Cristo Rey.
 @ 3b91a3e3
 Fiestas de la Iglesia maronita
 @ bc5d79e1

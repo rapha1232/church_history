@@ -36,6 +36,168 @@ La Réforme transforma ces espaces. Les églises luthériennes gardèrent pour l
 L’eucharistie comparée
 @ c2c8957d
 Toute liturgie ancienne a les deux mêmes parties, déjà visibles dans la description du culte dominical à Rome que donne Justin Martyr vers 155 (<em>Première Apologie</em> 67) : les lectures et la prédication ; puis la prière d’action de grâce sur le pain et le vin, et la communion. Le tableau suit la forme dominicale habituelle de chaque rite aujourd’hui. Les lignes sont alignées par fonction ; une case reste donc vide quand un rite n’a pas d’équivalent à ce moment.
+@ be7a3910
+L’ordre de l’Eucharistie dans quatre traditions
+@ 88be9d62
+Partie
+@ e51bfe86
+Messe romaine<small>Missel de Paul VI, 1970</small>
+@ 13065053
+Divine Liturgie byzantine<small>de saint Jean Chrysostome</small>
+@ 31c47e73
+Qurbono maronite<small>Missel maronite</small>
+@ dacc305a
+Sainte Communion anglicane<small>Common Worship, 2000</small>
+@ fccc6193
+Avant l’office
+@ b099795e
+Prières en revêtant les ornements à la sacristie
+@ 2582f725
+<b>Proscomidie</b> : le prêtre découpe l’Agneau dans la prosphore levée et dispose des parcelles pour la Mère de Dieu et les saints
+@ 586569e6
+Préparation des offrandes
+@ da39a3ee
+
+@ f0acc036
+Rassemblement
+@ 7b7faca1
+Chant d’entrée, signe de croix, salutation
+@ 76a8dc35 q
+« Béni soit le Règne » ; la grande litanie ; trois antiennes
+@ 4f507d7e
+Hymne d’entrée et prière d’ouverture
+@ 449b762a
+Salutation ; collecte pour la pureté
+@ 2ce8ef21
+Pénitence
+@ 8acf5d63
+Acte pénitentiel ; Kyrie eleison
+@ 5b3d3cd8
+(dans les litanies)
+@ f9ffe71e
+<b>Hoosoyo</b>, la prière du pardon avec encens : Proemion, Sedro, Qolo et Etro
+@ 854682c3
+Confession et absolution ; Kyrie
+@ b086be7d
+Hymne
+@ 53a11811
+Gloria (le dimanche hors de l’Avent et du Carême)
+@ 8dff9c81 q
+Petite Entrée avec l’Évangéliaire ; <b>Trisagion</b> : « Dieu saint, Saint fort, Saint immortel, aie pitié de nous »
+@ dbebf3c9
+<b>Trisagion</b>, chanté en syriaque (<i>Qadishat Aloho</i>)
+@ 90e9167d
+Gloria
+@ db2dd8d9
+Lectures
+@ e8c283ef
+Ancien Testament, psaume responsorial, Nouveau Testament, acclamation de l’Évangile, Évangile
+@ 9309ce8f
+Prokimenon, Épître, Alléluia, Évangile
+@ e8baf074
+<i>Mazmooro</i> (psaume), Épître, Alléluia, Évangile
+@ 0fd9132f
+Ancien Testament, psaume, Nouveau Testament, Évangile
+@ 2f6b69b7
+Prédication
+@ 707b225c
+Homélie
+@ 707b225c
+Homélie
+@ 707b225c
+Homélie
+@ 476b785c
+Sermon
+@ 0ea3594a
+Credo
+@ 97d60cb3
+Symbole de Nicée
+@ 702f2b8b
+(après la paix, plus bas)
+@ 54409faa
+(après le transfert des dons, plus bas)
+@ 97d60cb3
+Symbole de Nicée
+@ 225fd3d7
+Intercessions
+@ b7d66432
+Prière universelle
+@ 6fb0251d
+Litanies de supplication instante et pour les catéchumènes
+@ faf7d87d
+(dans le Hoosoyo et l’anaphore)
+@ e5588ea6
+Prières d’intercession
+@ 39470e6a
+Paix
+@ 844e3d4c
+(avant la communion, plus bas)
+@ da39a3ee
+
+@ da39a3ee
+
+@ bcbbc342
+La paix
+@ 3b2c3fdb
+Dons
+@ 806b6aaf
+Préparation des dons
+@ 88912fcc
+<b>Grande Entrée</b> avec l’hymne chérubique ; la paix ; le Credo
+@ ec4b45da
+Transfert des dons ; le Credo ; la paix au début de l’anaphore
+@ fbf6febd
+Préparation de la table
+@ 9c8b460c
+Prière eucharistique
+@ 84118b87
+L’une des prières eucharistiques (la Ire est l’ancien Canon romain) ; l’Esprit est invoqué <b>avant</b> les paroles du Christ
+@ 9113e513
+Anaphore de saint Jean Chrysostome (de saint Basile dix jours par an) ; l’Esprit est invoqué <b>après</b> les paroles du Christ (épiclèse)
+@ 463fdf3c
+L’une de plusieurs anaphores syriaques, comme celle des Douze Apôtres ou l’ancienne troisième anaphore de saint Pierre (<i>Sharar</i>) ; les paroles de l’institution sont souvent chantées en syriaque
+@ 11ca91ae
+L’une des huit prières eucharistiques (A–H)
+@ 54017b59
+Communion
+@ bd16617d
+Notre Père ; geste de paix ; Agneau de Dieu ; communion, d’ordinaire sous l’espèce du pain
+@ 91e39135 q
+Notre Père ; « Les choses saintes aux saints » ; communion à la cuillère, le pain dans le vin
+@ 2535a2b9
+Notre Père ; fraction ; communion, d’ordinaire par intinction
+@ c02b15c9
+Notre Père ; fraction du pain ; communion sous les deux espèces
+@ ceafde86
+Envoi
+@ 5f507dee
+Bénédiction et renvoi
+@ 5ae0c838
+Renvoi ; le pain bénit (antidoron) est donné à tous
+@ aac661df
+Bénédiction finale et renvoi
+@ 5f507dee
+Bénédiction et renvoi
+@ c61eb5df
+Pain
+@ e6eb96f0
+Azyme
+@ b10b4f77
+Levé
+@ 0606cd08
+Azyme, depuis le Moyen Âge
+@ a601c3f6
+L’un ou l’autre ; les hosties sont courantes
+@ 89b86ab0
+Langue
+@ 170acfbd
+Latin ou langue locale
+@ 114f516e
+Grec, slavon d’église, arabe ou langue locale
+@ f7004a67
+Arabe avec le syriaque ; la langue locale à l’étranger
+@ bd6321c6
+Anglais ou langue locale
 @ 32f257ef
 La colonne maronite suit le missel maronite en usage au Liban et dans la diaspora ; il a été révisé après Vatican II pour restaurer des éléments syriaques qui avaient été latinisés, et la pratique paroissiale varie. Les controverses sur le pain levé et azyme, le Filioque et la place de l’épiclèse sont traitées dans <a href="#viii-4">Coutumes, discipline et liturgie</a> et <a href="#ix-6">Doctrines catholique et orthodoxe comparées</a>.
 @ 9b97bbd0
