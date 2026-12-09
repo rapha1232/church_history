@@ -1,0 +1,59 @@
+# x-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ 8fc87fd5
+<strong>Droit canonique.</strong> Le <em>Decretum</em> de Gratien (v. 1140) ordonna un millénaire de textes conciliaires et pontificaux. On y ajouta les décrétales pontificales (le <em>Liber Extra</em>, 1234), formant le <em>Corpus iuris canonici</em>, qui resta en vigueur jusqu’au Code de 1917. Les canonistes élaborèrent des idées sur les corporations, la représentation et les droits naturels qui influencèrent la pensée juridique occidentale. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 1454eb13
+<strong>Latran IV (1215).</strong> Le plus grand concile médiéval. Parmi ses décisions :
+@ 8ab519f0
+le premier emploi conciliaire du langage de la <button type="button" class="gl" data-term="transubstantiation">transsubstantiation</button> : dans son credo (canon 1), le pain et le vin sont <em>transsubstantiatis</em>, « changés en leur substance » ;
+@ 59af9a31
+la confession annuelle et la communion pascale pour tous les fidèles (canon 21) ;
+@ 5a4f351f
+l’interdiction de nouveaux ordres religieux ;
+@ 030651b5
+des règles visant les Juifs (canons 67–70) ;
+@ d0ef6696
+un appel à la croisade.
+@ 6b50bd5d
+<sup class="fn"><a id="fnr-x-5-1" href="#fn-x-5-1" aria-label="Note 1">1</a></sup><button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ bafacc79
+La dissidence
+@ d9253f61
+Les mouvements religieux populaires se multiplièrent à partir du XIIe siècle. Les <strong>vaudois</strong> (à partir de v. 1170) étaient des prédicateurs laïcs de la pauvreté, excommuniés en 1184. Ils survécurent et rejoignirent plus tard le mouvement réformé. Les <strong>cathares</strong> du Midi de la France et d’Italie étaient décrits par leurs adversaires comme des dualistes dotés de leur propre clergé de « parfaits ». Certains historiens (par ex. R. I. Moore, Mark Pegg) ont soutenu que l’image d’une Église cathare organisée doit beaucoup aux constructions des inquisiteurs. D’autres défendent sa réalité substantielle.<sup class="fn"><a id="fnr-x-5-2" href="#fn-x-5-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 0721f528
+<b>Inquisition médiévale</b> — Système de tribunaux chargé d’imposer l’orthodoxie catholique
+@ 4120e476
+Les inquisitions
+@ f639f99a
+« L’<button type="button" class="gl" data-term="inquisition">Inquisition</button> » ne fut pas une institution unique. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ c951b3de
+Les récits populaires ont exagéré le nombre des victimes et les récits apologétiques l’ont minimisé. Les recherches d’archives sur l’Inquisition espagnole (par ex. Gustav Henningsen et Jaime Contreras) suggèrent que quelques milliers de personnes au total furent exécutées au cours de son histoire, la plupart avant 1530, sur des dizaines de milliers de jugées.<sup class="fn"><a id="fnr-x-5-3" href="#fn-x-5-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Les procédures n’en comportaient pas moins des accusateurs secrets, la torture et la peine de mort pour des croyances. L’Église catholique a depuis exprimé son repentir pour ces méthodes, notamment lors de la « Journée du pardon » de Jean-Paul II en 2000. Les autorités protestantes exécutèrent elles aussi des personnes pour hérésie, par exemple Servet à Genève (1553) et des <button type="button" class="gl" data-term="anabaptists">anabaptistes</button> dans plusieurs territoires (<a href="#xi-4">XI.4</a>).<sup class="fn"><a id="fnr-x-5-4" href="#fn-x-5-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ d55b5e48
+Comment les inquisitions fonctionnaient réellement
+@ 74c0d8eb
+Au Moyen Âge, « l’Inquisition » n’était pas une institution unique. Il existait des procédures inquisitoires employées par les évêques et, à partir des années 1230, des inquisiteurs mandatés par le pape, surtout dominicains et franciscains, actifs dans certaines régions comme le Languedoc et l’Italie du Nord. L’Inquisition espagnole (1478) et l’Inquisition romaine (1542) furent des organismes plus tardifs et plus centralisés.
+@ 94c3e1fd
+L’arrière-plan juridique fut la renaissance du droit romain et du droit canonique. Le Decretum de Gratien (v. 1140) et les Décrétales de Grégoire IX (1234) firent du droit canonique une discipline universitaire. La procédure « inquisitoire » signifiait qu’un juge enquêtait de sa propre initiative au lieu d’attendre un accusateur privé. L’Ad abolendam de Lucius III (1184) obligea les évêques à rechercher les hérétiques, et l’Ad extirpanda d’Innocent IV (1252) autorisa la torture dans certaines limites.
+@ 35f6a2a1
+Les manuels d’inquisiteurs, comme celui de Bernard Gui (v. 1324), décrivent la procédure : un temps de grâce pour les aveux volontaires, l’interrogatoire, et des peines allant du pèlerinage et du port de croix à la prison. L’Église livrait les hérétiques obstinés ou relaps aux autorités séculières pour être exécutés, le plus souvent par le bûcher.
+@ 2c6daed9
+Les recherches modernes fondées sur les registres conservés montrent que la plupart des affaires se terminaient par des pénitences plutôt que par la mort ; dans les sentences de Bernard Gui lui-même, par exemple, seule une minorité fut livrée pour exécution. Cette nuance ne change pas le fait fondamental que l’Église médiévale admettait comme légitime la mise à mort des hérétiques, position que l’Église catholique a depuis répudiée.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 933add9b
+Les inquisitions sont une mise en garde contre la contrainte en matière religieuse, et la source des principes modernes de procès équitable dans le droit de l’Église.
+@ efa0357b
+À retenir
+@ 4e86fe03
+<b>La dissidence.</b> Les mouvements religieux populaires se multiplièrent à partir du XIIe siècle.
+@ 8c2ca455
+Droit canonique. Le Decretum de Gratien (v. 1140) ordonna un millénaire de textes conciliaires et pontificaux.
+@ a4e08b03
+Latran IV (1215). Le plus grand concile médiéval. Parmi ses décisions :
+@ abb2dd29
+La saison 10 en un coup d’œil
