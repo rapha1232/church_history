@@ -1,0 +1,68 @@
+# vi-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ aaa65fd2
+A. Contexte historique
+@ 263f3eee
+Les objections de Nestorius au titre de Théotokos (428) ; la campagne de Cyrille ; le synode romain de Célestin (430). Récit au <a href="#iv-11">vol. IV, ch. 11</a>.
+@ 6c503800
+B. Participants
+@ 55bffac0
+Environ 150–200 évêques dans l’assemblée de Cyrille, avec Memnon d’Éphèse et les évêques d’Asie. Environ 43 dans le contre-concile de Jean d’Antioche. Les légats romains étaient les évêques Arcadius et Projectus et le prêtre Philippe. Nestorius était dans la ville mais refusa d’y assister.<sup class="fn"><a id="fnr-vi-3-1" href="#fn-vi-3-1" aria-label="Note 1">1</a></sup>
+@ 04f2d040
+C. Contexte politique
+@ cd8fcdc0
+Théodose II convoqua le concile. Son commissaire Candidien s’opposa à l’ouverture du 22 juin. Les factions de la cour, l’impératrice Pulchérie (favorable à Cyrille) et les cadeaux aux fonctionnaires pesèrent sur l’issue.
+@ c058b5e5
+D. Questions théologiques
+@ 3be813f0
+Si le Verbe éternel est le sujet unique de la vie incarnée, de sorte que Marie est vraiment <em>Theotokos</em> ; comment parler de l’union de la divinité et de l’humanité.
+@ 3036021b
+E. Arguments en présence
+@ d027aca6
+<strong>Cyrille :</strong> le Verbe lui-même est né, a souffert « dans la chair » et est mort ; le nier divise le Christ et vide le salut. <strong>Nestorius :</strong> la nature divine ne peut naître ni souffrir ; l’Écriture attribue ces choses à l’homme ; le Christ est un seul <em>prosopon</em> d’union de deux natures complètes ; Théotokos risque d’évoquer une « déesse mère » païenne et l’apollinarisme.
+@ 453e04da
+F. Décisions
+@ a15e656a
+Déposition de Nestorius. Approbation de la Deuxième lettre de Cyrille à Nestorius comme conforme à Nicée ; le statut de la Troisième lettre et des Douze anathématismes est débattu. Canon 7 contre « une autre foi ». Condamnation des messaliens et des partisans de Pélage.
+@ ff2d6b8c
+G. Réception
+@ 2dedd3c3
+Reconnu comme œcuménique par les Églises catholique, orthodoxe et orthodoxes orientales. Rejeté par l’Église de l’Orient. Sa réception dépendit de la réunion de 433, et Chalcédoine lut ensuite Éphèse comme incluant la Formule d’union.<sup class="fn"><a id="fnr-vi-3-2" href="#fn-vi-3-2" aria-label="Note 2">2</a></sup>
+@ 598872ab
+H. Conséquences
+@ a1df5981
+Précédent pour le terme Théotokos et pour la christologie du sujet unique. Rancœur dans les Églises antiochienne et perse. La question des « deux natures » resta ouverte et ressurgit en 448.
+@ 45c9a0c6
+I. Sources primaires
+@ ef1c286e q
+Q14 (premier anathématisme de Cyrille) ; Q15 (sentence contre Nestorius) ; canon 7 :
+<blockquote class="src" data-q="Q16"><p>…le saint <button type="button" class="gl" data-term="synod">synode</button> a décrété qu’il n’est permis à personne de présenter, d’écrire ou de composer une autre foi (<span lang="grc">ἑτέραν</span>) rivale de celle établie par les saints Pères réunis avec l’Esprit Saint à Nicée.</p><cite>Éphèse, canon 7. Traduit par nous de la version anglaise de Percival, NPNF II/14 (1900), vérifiée mot à mot sur le texte de la CCEL. <a class="qreg T" href="#reg-Q16" title="Vérifiée sur le texte de l’édition">Q16 · vérifiée</a></cite></blockquote>
+@ a663a886
+J. Controverses historiques
+@ e5208bb4
+Si l’assemblée de Cyrille fut un concile valide ou un synode partisan ; si Nestorius enseigna réellement « deux fils ». Son <em>Livre d’Héraclide</em>, plus tardif, redécouvert en syriaque en 1889, le montre acceptant une grande partie du langage de Chalcédoine.<sup class="fn"><a id="fnr-vi-3-3" href="#fn-vi-3-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Si les Douze anathématismes furent formellement adoptés.
+@ 99e6a826
+K. Héritage
+@ 04e2055d
+Théotokos devint le titre marial caractéristique des traditions chalcédoniennes et orthodoxes orientales (<a href="#iv-terms">termes clés</a>). Le concile reste le principal point de séparation avec l’Église de l’Orient, séparation adoucie par la <a href="#v-5">déclaration de 1994</a>.
+@ dbba3500
+En profondeur
+@ e584c4d8
+Le concile d’Éphèse (431) : un concile en deux moitiés
+@ 3c76fba4 q
+Nestorius, moine d’Antioche, devint évêque de Constantinople en 428. Il refusait d’appeler Marie <button type="button" class="gl" data-term="theotokos">Théotokos</button> (&#x27;Mère de Dieu&#x27;), préférant Christotokos (&#x27;Mère du Christ&#x27;), parce qu’il voulait éviter de dire que Dieu était né ou avait souffert. Cyrille d’Alexandrie répondit par des lettres et douze anathématismes, affirmant que le Verbe lui-même est né de Marie selon la chair.
+@ ee3362d4
+Le pape Célestin condamna Nestorius lors d’un synode romain en 430. L’empereur Théodose II convoqua alors un concile à Éphèse pour la Pentecôte 431. Le 22 juin, Cyrille l’ouvrit avant l’arrivée de Jean d’Antioche et des évêques syriens, et quelque 150 évêques déposèrent Nestorius le jour même. Les foules de la ville célébrèrent l’événement aux flambeaux.
+@ 63cee6e5
+Quand Jean arriva quelques jours plus tard, sa propre assemblée déposa Cyrille et Memnon d’Éphèse. Les légats pontificaux se rangèrent du côté de Cyrille. L’empereur confirma d’abord les deux dépositions et fit garder les chefs, avant de laisser Cyrille rentrer à Alexandrie. Nestorius se retira dans un monastère puis fut exilé en Égypte, où il écrivit une apologie, le Livre d’Héraclide, découvert dans une version syriaque en 1895.
+@ 15ec019f q
+La paix vint en 433 avec la Formule d’union, une déclaration rédigée par les Antiochiens et acceptée par Cyrille, qui confessait Marie comme Théotokos et parlait d’&#x27;une union de deux natures&#x27;. Les Églises de Perse, qui formèrent plus tard l’Église de l’Orient, n’acceptèrent jamais Éphèse.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 5b096c54
+La saison 6 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 25398362
+L’enseignement d’Éphèse sur Marie Mère de Dieu reste central dans la dévotion catholique et orthodoxe.
