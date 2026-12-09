@@ -89,21 +89,31 @@ window.HCCL10nPeople = {
   word: function(en){ return L && REL[L.lang] && REL[L.lang][en] || en; },
   lang: function(){ return L && L.pe ? L.lang : ""; }
 };
+/* the cards translated so far: going back to English touches only these, and leaves no mark on the page
+   (tests/lazy_pages.js compares the English page built with and without lazy pages) */
+var PDONE = [], PTXT = typeof WeakMap === "function" ? new WeakMap() : null;
+function penglish(el){ return PTXT && PTXT.has(el) ? PTXT.get(el) : el.textContent; }
+function ptext(el, text, on){
+  if(!el || !PTXT) return;
+  if(on){ if(!PTXT.has(el)) PTXT.set(el, el.textContent); el.textContent = text; }
+  else if(PTXT.has(el)) el.textContent = PTXT.get(el);
+}
 function peoplePage(on){
   var pe = on && L && L.pe, lang = on && L ? L.lang : "en";
   if(on && !pe) return;
-  $$("#ref-people .person").forEach(function(c){
+  var cards = on ? $$("#ref-people .person") : PDONE.splice(0);
+  cards.forEach(function(c){
     var t = pe && pe[c.id], body = $(".pbody", c); if(!body) return;
-    var d = $(":scope > .d", body), sm = d && d.nextElementSibling, go = sm && $("a.go", sm);
     if(on && !t) return;
+    if(on && PDONE.indexOf(c) < 0) PDONE.push(c);
+    var d = $(":scope > .d", body), sm = d && d.nextElementSibling, go = sm && $("a.go", sm);
     swap(d, t ? esc(t[1]) : "", !!t, lang);
     if(sm){ var a = go ? go.outerHTML : ""; swap(sm, t ? esc(t[2]) + " " + a : "", !!t, lang); go = $("a.go", sm); if(go) go.setAttribute("aria-label", t ? REL[lang]["Read more"] : "Read more"); }
-    var lb = $(".lifebtn", body); if(lb){ if(!lb.dataset.en) lb.dataset.en = lb.textContent; lb.textContent = on ? (REL[lang][lb.dataset.en] || lb.dataset.en) : lb.dataset.en; }
+    var lb = $(".lifebtn", body); if(lb) ptext(lb, on ? REL[lang][penglish(lb)] || penglish(lb) : "", on);
     $$(".prels > span", body).forEach(function(r){
       var i = $("i", r); if(!i) return;
-      if(!i.dataset.en) i.dataset.en = i.textContent;
-      i.textContent = on ? (REL[lang][i.dataset.en] || i.dataset.en) : i.dataset.en;
-      $$(".prel", r).forEach(function(b){ if(!b.dataset.en) b.dataset.en = b.textContent; var u = pe && pe[b.dataset.person]; b.textContent = u ? u[0] : b.dataset.en; });
+      ptext(i, on ? REL[lang][penglish(i)] || penglish(i) : "", on);
+      $$(".prel", r).forEach(function(b){ var u = pe && pe[b.dataset.person]; ptext(b, u ? u[0] : penglish(b), on); });
       Array.prototype.forEach.call(r.childNodes, function(n){ if(n.nodeType === 3 && /^[,،] $/.test(n.nodeValue)) n.nodeValue = lang === "ar" ? "، " : ", "; });
     });
   });
