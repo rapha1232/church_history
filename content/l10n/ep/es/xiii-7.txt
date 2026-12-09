@@ -1,0 +1,50 @@
+# xiii-7 · español · traducido del inglés con ayuda de IA
+@ e923e1f8
+Los cristianos de Kerala remontan su origen al apóstol Tomás, que según la tradición llegó en el año 52 d. C. Esta tradición es antigua, pero no puede confirmarse con fuentes contemporáneas.<sup class="fn"><a id="fnr-xiii-7-1" href="#fn-xiii-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev trad" data-ev="trad" aria-label="Evidencia: Tradición de la Iglesia">Tradición de la Iglesia</button> Están atestiguados a más tardar desde el siglo VI (Cosmas Indicopleustes), estaban vinculados a la Iglesia del Oriente, que les proporcionaba obispos, y tenían privilegios registrados en planchas de cobre (h. 849). Usaban la liturgia siríaca oriental, a la vez que vivían como una comunidad de alto rango con costumbres locales. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ c154eabc
+Su historia tras la llegada de los portugueses fragmentó la comunidad:
+@ 4020ed76
+<strong>Latinización.</strong> Tras la llegada de los portugueses (1498), el arzobispo Aleixo de Menezes de Goa celebró el <strong>sínodo de Diamper</strong> (Udayamperur, 1599). Impuso prácticas latinas, condenó los libros «<button type="button" class="gl" data-term="nestorian">nestorianos</button>» (muchos fueron quemados) y puso a la comunidad bajo obispos jesuitas.<sup class="fn"><a id="fnr-xiii-7-2" href="#fn-xiii-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 96de71fc
+<strong>El juramento de la Cruz Coonan (1653).</strong> Muchos juraron en Mattancherry no someterse nunca a los jesuitas. Roma envió carmelitas, y gran parte de la comunidad volvió a la comunión católica; se convirtió en la Iglesia siro-malabar. Otros aceptaron al obispo siríaco occidental (siro-ortodoxo) Gregorios (1665), formando la tradición malankar (<a href="#v-2">V.2</a>).<sup class="fn"><a id="fnr-xiii-7-3" href="#fn-xiii-7-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ cf530023
+<strong>Divisiones posteriores:</strong>
+<ul>
+<li>la Iglesia siria Mar Thoma, reformada en el siglo XIX bajo la influencia de misioneros anglicanos;</li>
+<li>la Iglesia siria independiente de Malabar (Thozhiyur, 1772);</li>
+<li>la división entre ortodoxos malankares y jacobitas (desde 1912);</li>
+<li>la Iglesia católica siro-malankar (1930, Mar Ivanios);</li>
+<li>la Iglesia siria caldea (Iglesia asiria del Oriente, en Thrissur).</li>
+</ul>
+@ c8ec00a2
+La Iglesia siro-malabar es hoy una de las mayores Iglesias católicas orientales. Una larga disputa sobre la orientación al celebrar la <button type="button" class="gl" data-term="eucharist">eucaristía</button> (la «disputa litúrgica») agita la archidiócesis de Ernakulam-Angamaly desde la década de 2020. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ 3068b654
+Cómo se dividieron los cristianos de santo Tomás
+@ 909c819e
+Los cristianos de Kerala remontan su origen al apóstol Tomás, que habría llegado en el año 52. La tradición no puede verificarse, pero hay comunidades cristianas atestiguadas en la costa de Malabar en el siglo VI, cuando las menciona el viajero Cosmas Indicopleustes. Una tradición de migración bajo Tomás de Caná (fechada unas veces en el siglo IV y otras en el VIII) explica el origen de la comunidad knanaya. Planchas de cobre concedidas por gobernantes locales en el siglo IX muestran a los cristianos como un grupo mercantil privilegiado. Durante siglos recibieron obispos de la Iglesia del Oriente y usaron la liturgia siríaca oriental.
+@ b3c6fceb
+Los portugueses llegaron en 1498. El arzobispo Aleixo de Menezes de Goa celebró en 1599 el <button type="button" class="gl" data-term="synod">sínodo</button> de Diamper (Udayamperur), que puso a la comunidad bajo jurisdicción latina, condenó los libros «nestorianos» y latinizó sus prácticas. El resentimiento llevó al juramento de la Cruz Coonan de 1653, en el que muchos juraron no someterse nunca a los jesuitas.
+@ 3e58cf77
+Los que volvieron a Roma formaron la Iglesia siro-malabar, hoy una de las mayores Iglesias católicas orientales, con su propio arzobispo mayor. Los demás recibieron en 1665 un obispo del <button type="button" class="gl" data-term="patriarch">patriarca</button> siro-ortodoxo de Antioquía y adoptaron la liturgia siríaca occidental. Más tarde se dividieron en la Iglesia ortodoxa siria malankar (con un <button type="button" class="gl" data-term="catholicos">catolicós</button> autocéfalo) y la Iglesia cristiana siria jacobita (bajo el patriarca de Antioquía), cuya disputa por las propiedades lleva un siglo en los tribunales indios.
+@ 9d5eb9d4
+Otros grupos son la Iglesia Mar Thoma, reformada bajo influencia anglicana en el siglo XIX; la Iglesia católica siro-malankar (1930); la Iglesia siria caldea del Oriente en Thrissur; y la Iglesia siria independiente de Malabar. En total, la tradición de Tomás la comparten hoy al menos siete Iglesias.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 19624496
+Los cristianos de santo Tomás de Kerala están entre las comunidades cristianas más antiguas y son hoy una presencia fuerte en la India.
+@ efa0357b
+Lo esencial
+@ 112ba0cc
+Los cristianos de Kerala remontan su origen al apóstol Tomás, que según la tradición llegó en el año 52 d. C.
+@ c154eabc
+Su historia tras la llegada de los portugueses fragmentó la comunidad:
+@ 266204c3
+La Iglesia siro-malabar es hoy una de las mayores Iglesias católicas orientales.
+@ b2219a9c
+La temporada 13 de un vistazo

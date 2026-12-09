@@ -1,0 +1,50 @@
+# xiii-7 · português · traduzido do inglês com ajuda de IA
+@ e923e1f8
+Os cristãos de Querala fazem remontar a sua origem ao apóstolo Tomé, que segundo a tradição chegou no ano 52 d.C. Esta tradição é antiga, mas não pode ser confirmada por fontes contemporâneas.<sup class="fn"><a id="fnr-xiii-7-1" href="#fn-xiii-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev trad" data-ev="trad" aria-label="Evidência: Tradição da Igreja">Tradição da Igreja</button> Estão atestados o mais tardar a partir do século VI (Cosmas Indicopleustes), estavam ligados à Igreja do Oriente, que lhes fornecia bispos, e tinham privilégios registados em placas de cobre (c. 849). Usavam a liturgia siríaca oriental, vivendo como uma comunidade de estatuto elevado com costumes locais. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ c154eabc
+A sua história após a chegada dos portugueses fragmentou a comunidade:
+@ 4020ed76
+<strong>Latinização.</strong> Depois da chegada dos portugueses (1498), o arcebispo D. Aleixo de Meneses, de Goa, realizou o <strong>sínodo de Diamper</strong> (Udayamperur, 1599). Impôs práticas latinas, condenou os livros «<button type="button" class="gl" data-term="nestorian">nestorianos</button>» (muitos foram queimados) e pôs a comunidade sob bispos jesuítas.<sup class="fn"><a id="fnr-xiii-7-2" href="#fn-xiii-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 96de71fc
+<strong>O juramento da Cruz Coonan (1653).</strong> Muitos juraram em Mattancherry nunca se submeter aos jesuítas. Roma enviou carmelitas, e grande parte da comunidade voltou à comunhão católica; tornou-se a Igreja siro-malabar. Outros aceitaram o bispo siríaco ocidental (siro-ortodoxo) Gregorios (1665), formando a tradição malankar (<a href="#v-2">V.2</a>).<sup class="fn"><a id="fnr-xiii-7-3" href="#fn-xiii-7-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ cf530023
+<strong>Divisões posteriores:</strong>
+<ul>
+<li>a Igreja síria Mar Thoma, reformada no século XIX sob a influência de missionários anglicanos;</li>
+<li>a Igreja síria independente do Malabar (Thozhiyur, 1772);</li>
+<li>a divisão entre ortodoxos malankares e jacobitas (a partir de 1912);</li>
+<li>a Igreja católica siro-malankar (1930, Mar Ivanios);</li>
+<li>a Igreja síria caldeia (Igreja assíria do Oriente, em Thrissur).</li>
+</ul>
+@ c8ec00a2
+A Igreja siro-malabar é hoje uma das maiores Igrejas católicas orientais. Uma longa disputa sobre a orientação na celebração da <button type="button" class="gl" data-term="eucharist">eucaristia</button> (a «disputa litúrgica») perturba a arquidiocese de Ernakulam-Angamaly desde a década de 2020. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dbba3500
+Em profundidade
+@ 3068b654
+Como se dividiram os cristãos de São Tomé
+@ 909c819e
+Os cristãos de Querala fazem remontar a sua origem ao apóstolo Tomé, que teria chegado no ano 52. A tradição não pode ser verificada, mas há comunidades cristãs atestadas na costa do Malabar no século VI, quando o viajante Cosmas Indicopleustes as menciona. Uma tradição de migração sob Tomé de Caná (datada ora do século IV ora do VIII) explica a origem da comunidade knanaya. Placas de cobre concedidas por governantes locais no século IX mostram os cristãos como um grupo mercantil privilegiado. Durante séculos receberam bispos da Igreja do Oriente e usaram a liturgia siríaca oriental.
+@ b3c6fceb
+Os portugueses chegaram em 1498. O arcebispo D. Aleixo de Meneses, de Goa, realizou em 1599 o <button type="button" class="gl" data-term="synod">sínodo</button> de Diamper (Udayamperur), que pôs a comunidade sob jurisdição latina, condenou os livros «nestorianos» e latinizou as suas práticas. O ressentimento levou ao juramento da Cruz Coonan de 1653, em que muitos juraram nunca se submeter aos jesuítas.
+@ 3e58cf77
+Os que voltaram a Roma formaram a Igreja siro-malabar, hoje uma das maiores Igrejas católicas orientais, com o seu próprio arcebispo-mor. Os restantes receberam em 1665 um bispo do <button type="button" class="gl" data-term="patriarch">patriarca</button> siro-ortodoxo de Antioquia e adotaram a liturgia siríaca ocidental. Mais tarde dividiram-se na Igreja ortodoxa síria malankar (com um <button type="button" class="gl" data-term="catholicos">catolicós</button> autocéfalo) e na Igreja cristã síria jacobita (sob o patriarca de Antioquia), cuja disputa de propriedades está há um século nos tribunais indianos.
+@ 9d5eb9d4
+Outros grupos incluem a Igreja Mar Thoma, reformada sob influência anglicana no século XIX; a Igreja católica siro-malankar (1930); a Igreja síria caldeia do Oriente em Thrissur; e a Igreja síria independente do Malabar. Ao todo, a tradição de Tomé é hoje partilhada por pelo menos sete Igrejas.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 19624496
+Os cristãos de São Tomé de Querala estão entre as comunidades cristãs mais antigas e são hoje uma presença forte na Índia.
+@ efa0357b
+Ideias principais
+@ 112ba0cc
+Os cristãos de Querala fazem remontar a sua origem ao apóstolo Tomé, que segundo a tradição chegou no ano 52 d.C.
+@ c154eabc
+A sua história após a chegada dos portugueses fragmentou a comunidade:
+@ 266204c3
+A Igreja siro-malabar é hoje uma das maiores Igrejas católicas orientais.
+@ b2219a9c
+A temporada 13 num relance
