@@ -1,0 +1,75 @@
+# ref-report · français · traduit de l’anglais avec l’aide de l’IA
+@ fc558353
+Référence · Rapport
+@ e5c69d5e
+Ce rapport rend compte honnêtement de ce que contient cette édition, de la manière dont elle a été vérifiée et de ce qui reste à faire. Les chiffres sont calculés à partir de l’édition elle-même au moment où la page est générée.
+@ 80e13549
+Couverture
+@ 16b843b7
+<strong>Chronologique :</strong> de l’émergence d’Israël (v. 1200 av. J.-C.) à 2026, en quinze volumes. La couverture la plus dense va de v. 30 à 1500 ; les volumes X–XV sont des panoramas de très longues périodes.
+@ 35b10cc8
+<strong>Géographique :</strong> la Méditerranée romaine et byzantine, l’Occident latin, la Perse et la Mésopotamie, l’Arménie, la Géorgie, l’Égypte, l’Éthiopie, l’Asie centrale, la Chine et l’Inde. L’Europe, les Amériques, l’Afrique et l’Asie dans les volumes X–XV. La couverture de la Nubie, de l’Arabie et du Pacifique est mince.
+@ c77f6ffe
+<strong>Périmètre désormais complet dans ses grandes lignes :</strong> les quinze volumes, la Partie III (profils et une matrice de 24 thèmes pour 12 traditions) et la Partie IV (études A–L). <strong>Domaines plus minces :</strong> l’histoire de l’Église en Amérique latine, en Asie et en Afrique après 1900 à l’échelle nationale ; l’histoire orthodoxe orientale et catholique orientale après 1500 dans le détail ; l’histoire des femmes au-delà des figures nommées ; le droit canonique orthodoxe et protestant ; le texte complet de la liturgie et des synodes maronites.
+@ 6cc826a1
+Comment les citations ont été vérifiées
+@ 24ded5fe
+Le texte contient 62 encadrés de citation distincts. Tous sont recensés dans le <a href="#ref-register">registre</a>. Toutes les traductions de sources primaires citées longuement sont du domaine public (1885–1900). Les documents modernes protégés par le droit d’auteur ne sont cités que par courtes expressions.
+@ f4f67c61
+Sources consultées directement pendant la préparation
+@ 0f308899
+<strong>Limite importante.</strong> Les travaux secondaires de la bibliographie n’ont <em>pas</em> été ouverts pendant la préparation. Les affirmations attribuées à des chercheurs modernes (Barnes, Hanson, Williams, Ayres, Brock, Dvornik, Runciman, Brubaker et Haldon, entre autres) et les étiquettes de statut « consensus » et « débattu » reflètent la connaissance que le compilateur a de cette littérature. Elles doivent être vérifiées dans les ouvrages eux-mêmes avant d’être citées. Pour la même raison, les travaux secondaires sont cités par chapitre ou de manière générale, jamais avec des numéros de page inventés.
+@ 90622412
+Édition 4 : vérification, notes et règles pour les sources
+@ c30167cf
+Toute l’édition a été revue chapitre par chapitre. Les chapitres peu annotés ont reçu des notes renvoyant aux textes primaires (l’Écriture, les auteurs anciens par livre et chapitre, les canons conciliaires, les documents pontificaux par numéro du Denzinger–Hünermann, les confessions de foi) et à des travaux évalués par les pairs ou publiés par des presses universitaires. Chaque chapitre se termine désormais par un encadré <em>Sources et liens rapides</em> qui recense les textes en ligne, les ouvrages cités et les entrées du registre de ce chapitre. Chaque entrée de la bibliographie porte désormais une étiquette indiquant son type de source ; la règle est exposée dans <a href="#method">Méthode et sources</a>.
+@ b1912942
+Les liens en ligne n’ont été ajoutés qu’après avoir ouvert la page et constaté qu’elle contenait le texte indiqué. Les références bibliographiques ont été vérifiées en ligne pour les articles de la Stanford Encyclopedia et les documents officiels. Les autres ouvrages ajoutés sont des titres classiques dont les références sont données de mémoire par le compilateur et doivent être confirmées avant citation. Les travaux secondaires modernes n’ont pas été relus ; ils sont donc cités comme ouvrages entiers ou par volume, sans numéro de chapitre ni de page.
+@ c67b78a5
+Corrections apportées pendant la révision
+@ ec000a54 q
+Édition 4 : la Formule d’Hormisdas n’a pas été signée par « quelque 250 évêques orientaux » ; le patriarche Jean II l’a signée le 28 mars 519, suivi par la plupart des évêques orientaux.
+@ 2b4ec36c
+Édition 4 : Trente s’est clos avec 255 signataires, dont environ 200 évêques (auparavant « environ 200 ont signé »).
+@ be7cbf1b
+Édition 4 : la mortalité de la guerre de Trente Ans est désormais estimée à peut-être un cinquième de la population de l’Empire, d’après Wilson (2009).
+@ 5135ba1f
+Édition 4 : le canon 1 de Latran IV emploie le participe <em>transsubstantiatis</em>, non le substantif ; la formulation a été corrigée.
+@ 0c9b8636
+Édition 4 : ajout des chefs de l’Église assyrienne et de l’Ancienne Église de l’Orient ; le nombre de catholiques mis à jour d’après l’Annuarium Statisticum Ecclesiae 2023 (1,406 milliard).
+@ ec57425c
+Édition 4 : l’entrée Q39 du registre cite désormais le texte officiel et non des articles de presse.
+@ b7ee7dd2
+Le premier anathème de Cyrille et la sentence d’Éphèse contre Nestorius ont été recités d’après le texte de l’édition, après qu’un premier brouillon eut mal attribué le sujet de « décrète ».
+@ 5f77e8c4
+L’attribution du canon 3 de Constantinople I a été vérifiée par les actes de Chalcédoine et par Socrate, car la page en ligne des canons ne pouvait pas être lue en entier.
+@ e1063053
+Irénée 3.3.2 : la paraphrase du passage « très fastidieux » a été corrigée selon la formulation exacte, et la variante latine <em>potiorem</em> a été signalée.
+@ 71215ae3
+La référence de page de la bulle d’Humbert dans Will (1861) a été retirée faute de pouvoir être vérifiée.
+@ addafc72
+Les affirmations sur Pierre de Jean Olivi et l’infaillibilité pontificale, la réception à Rome des canons du concile in Trullo et la rupture de 2018 entre Moscou et Constantinople ont été nuancées ou reformulées.
+@ c98f8d4f
+Édition 3 : une attribution savante du chapitre maronite a été retirée faute de confirmation ; une affirmation non confirmée sur la direction de l’Ancienne Église de l’Orient a été supprimée ; les thèses de Luther sont citées en latin (domaine public) avec une traduction de cette édition au lieu d’une version anglaise protégée ; le graphique régional de XV.8 ne montre que les deux pourcentages vérifiés, plus le reste.
+@ b4860e0e
+Questions débattues signalées dans le texte
+@ e2d7cc9a
+Notamment : la nature de la conversion de Constantin ; la date de la condamnation d’Arius ; l’origine du symbole de 381 ; « en » ou « de » deux natures à Chalcédoine ; l’authenticité des canons origénistes de 553 ; la question d’Honorius ; les origines de l’iconoclasme ; le Filioque à Tolède en 589 ; les lectures d’Irénée 3.3.2 et du « qui préside à la charité » d’Ignace ; le sens de la Pentarchie ; et la date du schisme. Chacune est marquée <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> là où elle apparaît.
+@ f54e135c
+Méthode et critères de révision
+@ 1c8ef86e
+Chaque chapitre a été écrit selon les exigences du projet : exactitude historique ; distinction entre histoire, tradition et doctrine ; citations vérifiées ; équité envers chaque tradition ; refus de l’anachronisme. L’édition a ensuite été revue pour la chronologie (dates recoupées entre les chapitres, la frise et le registre), la terminologie (cohérence avec le glossaire) et l’équité confessionnelle. Pour chaque point débattu, le critère appliqué était de savoir si un spécialiste de la tradition concernée reconnaîtrait la description.
+@ f648762f
+Prochaines étapes recommandées
+@ aa3acbbb
+Vérifier les attributions savantes dans les ouvrages secondaires et ajouter des références de page précises.
+@ 609b2b75
+Vérifier dans les éditions critiques les cinq affirmations clés au statut « non revérifié » (voir le filtre du registre). Chaque citation du registre a désormais été vérifiée dans une source.
+@ 837d5369
+Ajouter des photographies sous licence comme ressources téléversées.
+@ 90b3bbb7
+Approfondir les volumes X–XV au niveau des volumes IV–IX : en particulier le modèle conciliaire complet en onze points pour Latran IV, Constance, Florence, Trente, Vatican I et Vatican II, et des citations vérifiées des confessions de la Réforme dans des éditions critiques.
+@ b9ad734b
+Vérifier les autres chiffres d’effectifs de la Partie III (le chiffre catholique est désormais vérifié) d’après les statistiques officielles les plus récentes de chaque tradition.
+@ 5bc7aac1
+Ajouter des références de chapitre et de page aux ouvrages secondaires après les avoir vérifiées dans les livres eux-mêmes.
