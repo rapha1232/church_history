@@ -537,6 +537,22 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Passage guide (P1-03): in Study mode the panel follows the reading once its verse scrolls out of sight, at desk
+  // width (docked) and phone width (drawer); "Follow" off keeps the tapped verse
+  for (const [nm, vp] of [['desk', DESK], ['phone', PHONE]]) {
+    const p = await page(browser, 'guide-' + nm, vp);
+    await p.goto(URL + '#bible~web~JHN~1'); await p.waitForSelector('.bv[data-v="14"]');
+    await p.click('#bibBar [data-study="1"]'); await p.waitForTimeout(300);
+    await p.click('.bv[data-v="1"]'); await p.waitForTimeout(500);
+    const at = v => p.$eval('.bv[data-v="' + v + '"]', x => window.scrollTo(0, x.getBoundingClientRect().top + scrollY - 70)).then(() => p.waitForTimeout(500)).then(() => p.$eval('#vsH', x => x.textContent));
+    const a = await at(10), b0 = await p.$eval('#vsH', x => x.textContent);
+    await p.click('.vsheet [data-vs="follow"]'); const c = await at(14);
+    await p.click('.vsheet [data-vs="follow"]'); await p.waitForTimeout(300); const d = await p.$eval('#vsH', x => x.textContent);
+    if (a !== 'John 1:10' || c !== 'John 1:10' || d !== 'John 1:14') fail('guide', nm + ': followed ' + [a, b0, c, d].join(' / '));
+    await p.close();
+  }
+  if (!failures.some(f => f.startsWith('guide'))) console.log('  ok   passage guide');
+
   // How the churches read this (P2-03): the Commentary tab quotes each tradition's own documents; a source opens the
   // document over the verse sheet
   {

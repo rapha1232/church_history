@@ -163,6 +163,8 @@ body.chrome-off .tchip{opacity:0!important}
 .bpick{overflow:hidden}
 /* verse panel header: compact */
 .vsheet.in-bible [data-ctx]{display:none}
+.vsheet:not(.in-bible) .vs-follow{display:none}
+.vs-follow[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
 .vs-head{padding:14px 16px 6px}
 .vs-acts .btn-sm{min-height:34px;padding:6px 12px}
 .vs-mark{padding:2px 16px 10px;gap:8px;flex-wrap:nowrap}

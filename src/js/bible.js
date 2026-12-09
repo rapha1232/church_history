@@ -511,7 +511,7 @@ function lexEntry(id){
 /* the sheet */
 var sheet = document.createElement("div"); sheet.className = "vsheet"; sheet.hidden = true;
 sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "false"); sheet.setAttribute("aria-labelledby", "vsH");
-sheet.innerHTML = '<div class="vs-head"><div><p class="eyebrow" id="vsEd"></p><h3 id="vsH"></h3></div><div class="vs-acts"><button type="button" class="btn-sm" data-vs="copy">Copy</button><button type="button" class="btn-sm" data-vs="card">Share card</button><button type="button" class="vs-x" data-vs="x" aria-label="Close">✕</button></div></div>'+
+sheet.innerHTML = '<div class="vs-head"><div><p class="eyebrow" id="vsEd"></p><h3 id="vsH"></h3></div><div class="vs-acts"><button type="button" class="btn-sm vs-follow" data-vs="follow" aria-pressed="true" title="Follow the verse at the top of the page as you scroll">Follow</button><button type="button" class="btn-sm" data-vs="copy">Copy</button><button type="button" class="btn-sm" data-vs="card">Share card</button><button type="button" class="vs-x" data-vs="x" aria-label="Close">✕</button></div></div>'+
   '<div class="vs-tabs" role="tablist"><button type="button" role="tab" data-tab="orig" aria-selected="true">Original</button><button type="button" role="tab" data-tab="eds" aria-selected="false">Editions</button><button type="button" role="tab" data-tab="links" aria-selected="false">Links</button><button type="button" role="tab" data-tab="comm" aria-selected="false">Commentary</button></div>'+
   '<div class="vs-body" id="vsBody"></div>';
 document.body.appendChild(sheet);
@@ -520,7 +520,7 @@ function openSheet(el){
   $$(".bv.sel", view).forEach(function(x){ x.classList.remove("sel"); }); el.classList.add("sel");
   openAt(st.ed, st.b, st.c, +el.dataset.v, el.textContent.replace(/^\d+/, "").trim());
 }
-function openAt(ed, b, c, v, txt, quiet){
+function openAt(ed, b, c, v, txt, quiet, followed){
   cur = {ed: ed, b: b, c: c, v: v, txt: txt || ""};
   $("#vsEd", sheet).textContent = ED[ed].name;
   $("#vsH", sheet).textContent = shortName(ed, b) + " " + c + ":" + v;
@@ -528,7 +528,7 @@ function openAt(ed, b, c, v, txt, quiet){
   if(quiet) return;
   sheet.classList.toggle("in-bible", onBible());
   act.hidden = true; sheet.classList.toggle("docked", studyDock()); document.body.classList.toggle("vs-docked", studyDock());
-  sheet.hidden = false; document.body.classList.add("vs-open"); haptic("tick");
+  sheet.hidden = false; document.body.classList.add("vs-open"); followMark(); if(!followed) haptic("tick");
   var n = sheet.querySelector('[data-tab="links"]'); n.textContent = "Links";
   xrefsFor(cur, function(list){ if(list && list.length) n.textContent = "Links · " + list.length; });
   showTab(tab);
@@ -623,10 +623,27 @@ sheet.addEventListener("click", function(e){
   var a = b.dataset.vs; if(!a || !cur) return;
   var ref = shortName(cur.ed, cur.b)+" "+cur.c+":"+cur.v+" ("+ED[cur.ed].short+")";
   if(a === "x") closeSheet();
+  if(a === "follow"){ st.follow = st.follow === false; save(); followMark(); if(st.follow) follow(); haptic("tick"); return; }
   if(a === "copy"){ try{ navigator.clipboard.writeText("“"+cur.txt+"” — "+ref); b.textContent = "Copied"; setTimeout(function(){ b.textContent = "Copy"; }, 1200); }catch(err){} }
   if(a === "card" && window.HCCShareCard) window.HCCShareCard(cur.txt, ref, "");
 });
 document.addEventListener("keydown", function(e){ if(e.key === "Escape" && !sheet.hidden) closeSheet(); });
+/* passage guide (P1-03): while the panel is open beside or under the text and its verse has scrolled out of sight, it
+   moves to the first verse fully below the top bar; "Follow" off keeps it on the verse that was tapped */
+function followMark(){ var f = $('[data-vs="follow"]', sheet); if(f) f.setAttribute("aria-pressed", String(st.follow !== false)); }
+function follow(){
+  if(sheet.hidden || st.follow === false || !cur || mode !== "read" || st.il || !onBible() || cur.b !== st.b || cur.c !== st.c) return;
+  var tb = $(".topbar"), bar = tb ? Math.max(0, tb.getBoundingClientRect().bottom) : 56, el = null;
+  var low = sheet.classList.contains("docked") ? innerHeight : Math.min(innerHeight, sheet.getBoundingClientRect().top);
+  /* the panel stays on its verse while that verse can still be seen, so a tap is never undone by a small scroll */
+  var on = view.querySelector('.bv[data-v="' + cur.v + '"]'), r = on && on.getBoundingClientRect();
+  if(r && r.bottom > bar + 8 && r.top < low - 8) return;
+  Array.prototype.some.call(view.querySelectorAll(".bv[data-v]"), function(x){ if(x.getBoundingClientRect().top >= bar + 8){ el = x; return true; } return false; });
+  if(!el || +el.dataset.v === cur.v || el.getBoundingClientRect().top > low) return;
+  view.querySelectorAll(".bv.sel").forEach(function(x){ x.classList.remove("sel"); }); el.classList.add("sel");
+  openAt(st.ed, st.b, st.c, +el.dataset.v, el.textContent.replace(/^\d+/, "").trim(), false, true);
+}
+var fT = 0; addEventListener("scroll", function(){ if(sheet.hidden) return; clearTimeout(fT); fT = setTimeout(follow, 160); }, {passive: true});
 
 /* chapter connections */
 function conn(){
