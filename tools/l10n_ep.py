@@ -45,7 +45,7 @@ KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-p
 
 
 # Reference pages whose text is written in the page itself (not built by a script), translated the same way.
-PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-controversies.html'}
+PROSE = {'intro/method.html', 'reference/ref-charter.html'}
 
 
 def pages():
