@@ -1,0 +1,60 @@
+# ii-8 · português · traduzido do inglês com ajuda de IA
+@ 82a99411
+O culto
+@ 31447b2e
+Os primeiros cristãos reuniam-se em casas (Rm 16:5; 1 Cor 16:19).<sup class="fn"><a id="fnr-ii-8-1" href="#fn-ii-8-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> O seu culto incluía:
+@ 5b9f7530 q b=bpm:ACT.19.5
+<strong>O batismo</strong> "no nome do Senhor Jesus" ou no nome trinitário (Mt 28:19). A Didaqué prescreve-o:
+<blockquote class="src" data-q="Q51"><p>…batizai no nome do Pai, e do Filho, e do Espírito Santo, em água viva. Mas, se não tiveres água viva, batiza noutra água; e, se não puderes em água fria, em água quente.</p><cite><em>Didaqué</em> 7.1–2 (fim do século I ou início do II; data discutida). Traduzido por nós da versão inglesa de ANF 7 (1886), conferida. <a class="qreg T" href="#reg-Q51" title="Conferida com o texto da edição">Q51 · conferida</a></cite></blockquote>
+@ d88d4fce
+<strong>A Ceia do Senhor / Eucaristia</strong>, ligada a uma refeição comunitária (1 Cor 11:17–34). A Didaqué dá as orações eucarísticas mais antigas que se conservam (<a href="#iii-8">vol. III, cap. 8</a>).
+@ c1d84113 b=bpm:1CO.16.2,REV.1.10
+<strong>A reunião no "primeiro dia de cada semana"</strong>, o "dia do Senhor" (1 Cor 16:2; Ap 1:10). Os crentes judeus provavelmente continuaram a guardar o sábado.
+@ e52ef7d0
+<strong>Oração, Escritura, hinos e profecia.</strong> Possíveis fragmentos de hinos em Fl 2:6–11 e Cl 1:15–20 mostram Cristo honrado no culto duas décadas após a sua morte. Estudiosos como Larry Hurtado e Richard Bauckham defendem que esta "devoção a Cristo" foi um desenvolvimento precoce dentro do monoteísmo judaico.<sup class="fn"><a id="fnr-ii-8-2" href="#fn-ii-8-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 6887188e
+<b>Catacumbas de Roma</b> — Pintura da catacumba paleocristã de São Calisto
+@ 9e4d9a77
+O ministério
+@ 903a0ba5
+O Novo Testamento mostra vários tipos de liderança, sem uma única estrutura fixa.<sup class="fn"><a id="fnr-ii-8-3" href="#fn-ii-8-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 7394c8c9 b=bpm:1CO.12.28
+Paulo enumera "apóstolos, segundo profetas, terceiro mestres" e os dons de curas e de administração (1 Cor 12:28).
+@ 4791d196 b=bpm:PHI.1.1
+Filipenses saúda os "supervisores e servos" (<em>episkopoi</em>, <em>diakonoi</em>: bispos e diáconos) (Fl 1:1).
+@ e1b94413
+Os Atos e as Pastorais falam de "anciãos" (<em>presbyteroi</em>), que aparentemente se sobrepõem aos <em>episkopoi</em> (Atos 20:17, 28; Tito 1:5–7).
+@ c7492c19 b=bpm:ROM.16.7
+As mulheres exerciam funções de liderança. Febe é <em>diakonos</em> da igreja de Cencreia (Rm 16:1). Prisca é colaboradora de Paulo. Júnia está entre os que "são notáveis entre os apóstolos" (Rm 16:7). A maioria dos estudiosos lê hoje Júnia como nome de mulher, embora o sentido da expressão seja debatido.<sup class="fn"><a id="fnr-ii-8-4" href="#fn-ii-8-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 7b169823
+Como este modelo plural se tornou um único bispo a presidir a presbíteros e diáconos, o "ministério tríplice", é tratado no <a href="#iii-8">vol. III, cap. 8</a>. As Igrejas católica e ortodoxa ensinam que o episcopado é de instituição apostólica, recebido por sucessão (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>). Muitas tradições protestantes consideram a ordem eclesiástica mais flexível.
+@ dbba3500
+Em profundidade
+@ 4071e8ab
+Das reuniões em casas aos ministérios reconhecidos
+@ 0a53fab9 b=bpm:ROM.16.5
+Os primeiros cristãos reuniam-se em casas particulares. Paulo saúda Prisca e Áquila e "a igreja que está na casa deles" (Romanos 16:5), e a arqueologia encontrou em Dura-Europos, na Síria, uma casa adaptada ao culto por volta de 240. As reuniões combinavam uma refeição partilhada, a Ceia do Senhor (1 Coríntios 11), com oração, salmos, ensino e, em Corinto, dons extáticos como falar em línguas e profetizar (1 Coríntios 12–14).
+@ 4855e714
+A Didaqué, um manual eclesiástico provavelmente de cerca do ano 100, dá as instruções mais antigas fora do Novo Testamento. Prescreve o batismo em água corrente se possível, o jejum às quartas e sextas-feiras, o Pai-Nosso três vezes por dia e breves ações de graças eucarísticas sobre o cálice e o pão. Também adverte contra profetas itinerantes que pedem dinheiro.
+@ 80e5cfe0 b=bpm:PHI.1.1,ROM.16.1,ROM.16.7
+A liderança desenvolveu-se de forma desigual. Paulo escreve aos "supervisores e servos" (episkopoi, diakonoi) de Filipos (Filipenses 1:1). Outras comunidades eram dirigidas por anciãos (presbyteroi). As mulheres tinham funções reconhecidas: Paulo recomenda Febe, "serva da igreja que está em Cencreia" (Romanos 16:1; em grego diakonos), e saúda Júnia entre os que "são notáveis entre os apóstolos" (16:7). No tempo de Inácio (c. 110), um único bispo, com presbíteros e diáconos, dirigia as Igrejas a que escreveu.
+@ 03bd4fc7 q
+Um governador romano dá uma visão de fora. Por volta de 112, Plínio, o Jovem, informou Trajano de que os cristãos se reuniam antes do amanhecer num dia fixo para cantar "um hino a Cristo como a um deus", e mais tarde voltavam a reunir-se para uma refeição comum e inofensiva. Torturou duas escravas "a quem chamavam diaconisas" (ministrae) para saber mais.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 46c32897
+O batismo, a Eucaristia, o culto dominical e a forma do ministério atual defendem-se, cada um, a partir da prática das primeiras comunidades.
+@ efa0357b
+Ideias principais
+@ d128066f
+<b>O culto.</b> Os primeiros cristãos reuniam-se em casas (Rm 16:5; 1 Cor 16:19).
+@ ca940e90
+<b>O ministério.</b> O Novo Testamento mostra vários tipos de liderança, sem uma única estrutura fixa.
+@ f653ee55
+Como este modelo plural se tornou um único bispo a presidir a presbíteros e diáconos, o "ministério tríplice", é tratado no vol.
+@ 2e341f41
+A temporada 2 num relance

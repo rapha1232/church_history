@@ -1,0 +1,65 @@
+# iv-1 · português · traduzido do inglês com ajuda de IA
+@ 3ac883f8
+Por volta de 300, os cristãos eram uma minoria considerável no Império Romano, mais numerosos no Oriente de língua grega e no Norte de África do que no Ocidente latino.
+@ 8638cd44
+Por volta de 300, os cristãos eram uma minoria considerável no Império Romano, mais numerosos no Oriente de língua grega e no Norte de África do que no Ocidente latino. É impossível dar números precisos. As estimativas muitas vezes citadas (cerca de 10 por cento da população, talvez cinco a seis milhões de pessoas) vêm de modelos e não de contagens, e devem ser tomadas como ordens de grandeza.<sup class="fn"><a id="fnr-iv-1-1" href="#fn-iv-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ faf11986
+Antes de 303, a perseguição tinha sido intermitente e sobretudo local. As medidas de alcance imperial de Décio (250) e Valeriano (257–260) foram as principais exceções. Depois da captura de Valeriano pelos persas, o seu filho Galieno restituiu os bens confiscados, e a Igreja gozou de uns quarenta anos de tolerância de facto. Nesse período construíram-se igrejas abertamente, cristãos serviam na corte e no exército, e os bispos detinham bens reconhecidos pelo Estado.<sup class="fn"><a id="fnr-iv-1-2" href="#fn-iv-1-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 33887f32
+Os quatro éditos
+@ 769d894a
+A partir de fevereiro de 303, o governo tetrárquico de Diocleciano e dos seus coimperadores promulgou uma série de medidas:
+@ d98939ff
+<strong>Fevereiro de 303:</strong> as igrejas deviam ser destruídas, as Escrituras entregues e queimadas, e os cristãos de categoria privados dos seus privilégios. A igreja de Nicomédia, visível do palácio, foi demolida a 23 de fevereiro.
+@ 68899c85
+<strong>Mais tarde, em 303:</strong> o clero devia ser preso.
+@ 93d296fe
+<strong>Final de 303:</strong> o clero preso seria libertado se sacrificasse, e obrigado a fazê-lo se recusasse.
+@ 11caecc7
+<strong>Início de 304:</strong> uma ordem geral de sacrificar para todos os habitantes, atestada sobretudo no Oriente.
+@ 0b60c599
+<button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> As nossas principais fontes narrativas são Lactâncio, um retórico cristão de Nicomédia, e Eusébio de Cesareia, testemunha da perseguição na Palestina. Ambos escreveram como partidários, depois da queda dos perseguidores.<sup class="fn"><a id="fnr-iv-1-3" href="#fn-iv-1-3" aria-label="Nota 3">3</a></sup> A aplicação foi desigual. No Ocidente, onde Constâncio (o pai de Constantino) governava a Gália e a Britânia, parece não ter ido além da destruição de alguns edifícios. No Egito, na Palestina e nas províncias orientais sob Galério e depois Maximino Daia, foi dura e prolongada.
+@ bcc5015d
+A perseguição deixou, além de mártires, divisões duradouras dentro da Igreja. Quando terminou, foi preciso decidir o que fazer com os cristãos que tinham entregado as Escrituras (<em>traditores</em>) ou sacrificado (<em>lapsi</em>). No Norte de África esta questão produziu o <a href="#iv-4">cisma donatista</a>, e no Egito o cisma meleciano, de que o concílio de Niceia mais tarde se ocupou.
+@ a7be43be
+<b>Galério</b> — Cabeça-retrato em pórfiro do imperador Galério, do seu palácio de Romuliana (Gamzigrad).
+@ f1ce2171
+O édito de tolerância de Galério (311)
+@ acf590a9 q
+A perseguição não foi terminada por Constantino, mas pelo seu principal artífice. Mortalmente doente, Galério promulgou um édito em abril de 311, em seu nome e no dos seus coimperadores. Reconhecia que a tentativa de reconduzir os cristãos à religião dos antepassados tinha falhado. Permitia-lhes "existir de novo" e reconstruir os seus locais de reunião, desde que nada fizessem contra a ordem pública, e pedia-lhes que rezassem pela segurança dos imperadores.<sup class="fn"><a id="fnr-iv-1-4" href="#fn-iv-1-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Galério morreu poucos dias depois. No Oriente, Maximino Daia retomou a pressão sobre os cristãos até à sua derrota às mãos de Licínio em 313.
+@ efa0357b
+Ideias principais
+@ a7b81ec3
+A tolerância legal do cristianismo (311) veio antes do patrocínio de Constantino e não foi invenção sua.
+@ 8b256d41
+A dureza da "Grande Perseguição" dependeu muito da região e do governante.
+@ f941e556
+As suas consequências (o que fazer com os caídos) moldaram as divisões da Igreja durante um século.
+@ dbba3500
+Em profundidade
+@ 5986e339
+A Grande Perseguição: éditos, aplicação e sobreviventes
+@ e9728b7f
+A 23 de fevereiro de 303, os soldados de Diocleciano destruíram a nova igreja de Nicomédia, e no dia seguinte foi afixado o primeiro édito. Ordenava a destruição das igrejas, a entrega e queima das Escrituras e a privação dos cristãos da sua categoria e privilégios legais. Éditos posteriores ordenaram a prisão do clero, a sua libertação se sacrificassem e, em 304, exigiram que todos sacrificassem aos deuses.
+@ 7cfdc449
+A aplicação variou muito. No Ocidente, Constâncio I (o pai de Constantino) pouco mais fez do que demolir alguns edifícios. No Oriente, sob Galério e depois Maximino Daia, houve execuções, mutilações e condenações às minas. Eusébio, testemunha ocular na Palestina, registou os Mártires da Palestina; Lactâncio, que ensinara retórica em Nicomédia, escreveu Sobre a morte dos perseguidores.
+@ 7fa0dcb2
+A perseguição deixou divisões duradouras. Aos clérigos que tinham entregado as Escrituras chamou-se traditores ("os que entregaram"). No Norte de África, as disputas sobre a validade dos bispos ordenados por esses homens deram origem ao cisma donatista, que dividiu a Igreja africana durante mais de um século.
+@ 1446b032 q
+Em abril de 311, Galério, moribundo, promulgou um édito de tolerância: os cristãos podiam "existir de novo e realizar as suas reuniões", desde que rezassem pelo imperador. Maximino retomou a perseguição no Oriente até à sua derrota às mãos de Licínio em 313. O acordo de Constantino e Licínio em Milão nesse ano confirmou a tolerância para todos.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 8471fce4
+A perseguição de Diocleciano ainda enquadra a memória dos mártires e o ideal de uma Igreja que não depende do poder do Estado.
+@ efa0357b
+Ideias principais
+@ 7c29d0f8
+<b>Os quatro éditos.</b> A partir de fevereiro de 303, o governo tetrárquico de Diocleciano e dos seus coimperadores promulgou uma série de medidas:
+@ bc497b6d
+<b>O édito de tolerância de Galério (311).</b> A perseguição não foi terminada por Constantino, mas pelo seu principal artífice.
+@ 770c9dc9
+A temporada 4 num relance

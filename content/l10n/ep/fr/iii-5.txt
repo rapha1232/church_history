@@ -1,0 +1,37 @@
+# iii-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ b51fff9c
+Irénée venait d’Asie Mineure et, dans sa jeunesse, entendit Polycarpe.
+@ ea37bd02
+Irénée venait d’Asie Mineure et, dans sa jeunesse, entendit Polycarpe. Il devint évêque de Lyon après la persécution de 177. Son <em>Contre les hérésies</em> (v. 180) est la première réfutation complète de Valentin et d’autres maîtres. Il posa trois critères devenus fondamentaux pour le christianisme ultérieur. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 840569a2
+<strong>La règle de foi</strong> (<em>regula fidei</em>, en grec <em>kanōn tēs alētheias</em>) : un résumé de la foi en un seul Dieu Créateur, au Christ incarné pour notre salut et en l’Esprit Saint, gardé par les Églises partout (<em>AH</em> 1.10.1). C’est un précurseur des symboles de foi.<sup class="fn"><a id="fnr-iii-5-1" href="#fn-iii-5-1" aria-label="Note 1">1</a></sup>
+@ 3ec63c21
+<strong>Les Écritures</strong> des deux Testaments, avec exactement quatre Évangiles (Q57).
+@ 2f7fed08
+<strong>La succession apostolique.</strong> La succession publique des évêques dans les Églises fondées par des apôtres garantit que leur enseignement est celui des apôtres, à la différence des maîtres qui se réclamaient de traditions secrètes. Rome lui sert d’exemple type (Q28 ; voir <a href="#vii-1">VII.1</a>).
+@ db595fc6
+La théologie de la « récapitulation » d’Irénée tenait que le Christ résume et restaure en lui-même toute l’histoire humaine. Elle devint une ressource durable pour la théologie orientale et occidentale. Dans la querelle quartodécimane, il intervint aussi en médiateur face à Victor de Rome (<a href="#vii-1">VII.1</a>).<sup class="fn"><a id="fnr-iii-5-2" href="#fn-iii-5-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 8b2fe96a
+Les réponses d’Irénée aux gnostiques
+@ 0a29d016
+Irénée grandit à Smyrne, où il entendit Polycarpe, et devint évêque de Lyon après la persécution qui y eut lieu en 177. Ses cinq livres Contre les hérésies (v. 180) visaient surtout les maîtres valentiniens, dont les systèmes décrivaient une série d’émanations divines, un dieu créateur imparfait et une connaissance secrète qui sauve.
+@ 5484da5b
+Il employa trois arguments liés. D’abord, la <button type="button" class="gl" data-term="rule of faith">règle de foi</button> : un bref résumé de la foi en un seul Dieu, créateur de tout, au Christ qui s’est fait chair et en l’Esprit qui a parlé par les prophètes, enseigné à chaque Église au baptême. Ensuite, l’Écriture : Irénée est le premier auteur à insister sur exactement quatre Évangiles et à lire l’Ancien et le Nouveau Testament comme une seule histoire. Enfin, la succession : les apôtres ont transmis leur enseignement aux évêques des Églises qu’ils avaient fondées, qui enseignaient ouvertement ; il n’y avait aucune tradition secrète. Il l’illustra par la liste des évêques de Rome (voir VII.1).
+@ d1d3ce7f
+La théologie propre d’Irénée est centrée sur la « récapitulation ». Le Christ résume et reprend l’histoire humaine, réussissant là où Adam a échoué, pour que l’humanité puisse grandir jusqu’à la ressemblance de Dieu. Il souligne la bonté de la matière et du corps contre le mépris gnostique du monde matériel, ainsi que la résurrection de la chair. Sa formule célèbre « la gloire de Dieu, c’est l’homme vivant » (Contre les hérésies 4.20.7) vient de cette vision.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 4add47ce
+L’appel d’Irénée à l’Écriture, à la règle de foi et à la succession reste l’ossature de la manière dont les Églises décident de ce qui compte comme enseignement authentique.
+@ efa0357b
+À retenir
+@ e9479ef9
+La théologie de la « récapitulation » d’Irénée tenait que le Christ résume et restaure en lui-même toute l’histoire humaine.
+@ baec3bcf
+La saison 3 en un coup d’œil

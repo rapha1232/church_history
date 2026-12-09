@@ -1,0 +1,47 @@
+# iii-4 · português · traduzido do inglês com ajuda de IA
+@ c1448c98
+Marcião
+@ 37e78d47
+“Gnosticismo”
+@ 747cb58c
+O cristianismo do século II era diverso. Vários movimentos propuseram interpretações que a maioria das Igrejas acabou por rejeitar. Essa rejeição ajudou a definir o que veio a ser a "ortodoxia". <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> A influente tese de Walter Bauer (1934) defendia que, em certas regiões, a "heresia" precedeu muitas vezes a "ortodoxia". Foi muito criticada nos pormenores, mas mudou a forma como os historiadores abordam a questão.<sup class="fn"><a id="fnr-iii-4-1" href="#fn-iii-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 061f6923
+Marcião, um armador de Sinope, rompeu com a Igreja de Roma por volta de 144. Ensinava que o Deus do Antigo Testamento, um criador justo mas severo, era um ser diferente do Pai bom revelado por Jesus. Rejeitou as Escrituras judaicas e aceitou um só Evangelho, um Lucas editado, e dez cartas de Paulo. A sua Igreja espalhou-se amplamente e durou séculos no Oriente. O que sabemos vem sobretudo dos adversários, acima de tudo dos cinco livros de Tertuliano <em>Contra Marcião</em>. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 0e33dd1b
+Escritores eclesiásticos como Ireneu e Hipólito descreveram muitos mestres: Basílides, Valentim (em Roma c. 140–160) e os seus seguidores Ptolomeu e Heracleão, os "setianos" e outros. Estes mestres ofereciam um conhecimento secreto (<em>gnōsis</em>) da origem divina da alma e da sua fuga de um mundo material feito por um deus inferior, ignorante ou hostil (o demiurgo). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> A descoberta, em 1945, dos códices de Nag Hammadi, treze livros coptas do século IV, permitiu ler pela primeira vez estas tradições nas suas próprias palavras.
+@ c561fc03
+A investigação recente pergunta se "<button type="button" class="gl" data-term="gnosticism">gnosticismo</button>" designa uma religião coerente. Michael A. Williams defendeu que deveria ser "desmantelado" como categoria (1996). Karen King defendeu que o termo é uma construção da polémica moderna e antiga (2003). Outros, como David Brakke, preferem falar de uma "escola gnóstica" concreta.<sup class="fn"><a id="fnr-iii-4-2" href="#fn-iii-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> Por isso esta edição usa o termo com cautela.
+@ c31315ac
+Montanismo (“a Nova Profecia”)
+@ d6e483bf
+A partir das décadas de 160–170, na Frígia, o profeta Montano e as profetisas Prisca (Priscila) e Maximila proclamaram novas revelações do Paráclito (o Espírito Santo). Exigiam jejum e disciplina rigorosos e prontidão para o martírio. Sínodos da Ásia condenaram o movimento. Foi provavelmente uma das primeiras ocasiões para sínodos de bispos (<a href="#iii-11">cap. 11</a>). Tertuliano juntou-se mais tarde a um grupo rigorista simpatizante da Nova Profecia, embora se discuta se deixou formalmente a Igreja católica. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> O movimento levantou uma questão que voltaria a surgir: a autoridade do Espírito encontra-se na profecia, ou na Escritura e no ofício episcopal?
+@ dbba3500
+Em profundidade
+@ 0ad6f796
+Por que importaram as alternativas do século II
+@ f137f966
+Marcião, um rico armador de Sinope, no mar Negro, veio para Roma e foi expulso pela sua Igreja por volta de 144. Ensinava que o Deus do Antigo Testamento, um criador justo mas severo, era um ser diferente do Pai bom revelado por Jesus. A sua Escritura consistia num Evangelho de Lucas editado e em dez cartas de Paulo. A Igreja de Marcião espalhou-se amplamente e durou séculos.
+@ 0955d574
+Marcião obrigou as outras Igrejas a dizer que livros aceitavam e porquê. Muitos historiadores veem na sua lista um dos estímulos para definir o cânone do Novo Testamento e para insistir em que o Antigo Testamento pertencia à Escritura cristã.
+@ 64611a45
+O termo "gnosticismo" abrange vários movimentos do século II que ensinavam a salvação por um conhecimento secreto (gnose) de um mundo espiritual do qual as almas tinham caído na matéria. Quase tudo o que se sabia deles vinha dos seus adversários até 1945, quando se encontrou em Nag Hammadi, no Egito, um jarro de livros coptas do século IV. Continha o Evangelho de Tomé, o Evangelho da Verdade e muitos outros textos. Alguns estudiosos, como Michael Williams e Karen King, defendem que "gnosticismo" é um rótulo moderno que junta grupos bastante diferentes.
+@ fb172fde
+O <button type="button" class="gl" data-term="montanism">montanismo</button>, ou Nova Profecia, começou na Frígia na década de 170, quando Montano e duas mulheres, Priscila e Maximila, profetizaram em nome do Espírito Santo e exigiram uma disciplina estrita. O seu convertido mais famoso foi Tertuliano. O desafio do movimento ajudou a Igreja em geral a sublinhar a autoridade dos bispos e o encerramento da revelação na era apostólica.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ a9cae5e8
+As questões levantadas por Marcião e pelos gnósticos, sobre o Antigo Testamento, o corpo e o conhecimento secreto, ressurgem na espiritualidade moderna e em livros populares.
+@ efa0357b
+Ideias principais
+@ c27bb9bb
+<b>Marcião.</b> Marcião, um armador de Sinope, rompeu com a Igreja de Roma por volta de 144.
+@ 4efc20b6
+<b>“Gnosticismo”.</b> Escritores eclesiásticos como Ireneu e Hipólito descreveram muitos mestres: Basílides, Valentim (em Roma c. 140–160) e os seus seguidores Ptolomeu e Heracleão, os "setianos" e outros.
+@ dd21fccb
+<b>Montanismo (“a Nova Profecia”).</b> A partir das décadas de 160–170, na Frígia, o profeta Montano e as profetisas Prisca (Priscila) e Maximila proclamaram novas revelações do Paráclito (o Espírito Santo).
+@ baec3bcf
+A temporada 3 num relance

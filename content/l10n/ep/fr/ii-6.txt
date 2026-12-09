@@ -1,0 +1,39 @@
+# ii-6 · français · traduit de l’anglais avec l’aide de l’IA
+@ e7ce7971
+<strong>Jacques, fils de Zébédée,</strong> fut exécuté par Hérode Agrippa Iᵉʳ vers 44 (Actes 12,2). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ bb8bd3bb q
+<strong>Jacques, le frère de Jésus,</strong> fut tué en 62, pendant un interrègne entre deux gouverneurs romains, à l’initiative du grand prêtre Anan :
+<blockquote class="src" data-q="Q44"><p>…[il] fit comparaître devant eux le frère de Jésus, appelé Christ, dont le nom était Jacques, et quelques autres [ou : quelques-uns de ses compagnons] ; et, ayant formulé contre eux une accusation de transgression de la loi, il les livra pour être lapidés…</p><cite>Josèphe, <em>Antiquités juives</em> 20.9.1 (20.200). Traduit par nous de la version anglaise de Whiston, vérifiée mot à mot sur le texte de la CCEL ; les mots entre crochets sont de Whiston. <a class="qreg T" href="#reg-Q44" title="Vérifiée sur le texte de l’édition">Q44 · vérifiée</a></cite></blockquote>
+Hégésippe (IIᵉ siècle, chez Eusèbe, <em>HE</em> 2.23) donne un récit plus tardif et plus légendaire.<sup class="fn"><a id="fnr-ii-6-1" href="#fn-ii-6-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 9966fdf7 q
+<strong>Pierre et Paul à Rome.</strong> Les témoignages et leur évaluation sont présentés au <a href="#vii-1">vol. VII, chap. 1</a>. Le texte le plus ancien, 1 Clément 5 (env. 96), les commémore comme martyrs :
+<blockquote class="src" data-q="Q48"><p>Pierre, par une jalousie injuste, endura non pas une ou deux, mais de nombreuses épreuves, et, ayant enfin subi le martyre, s’en alla au lieu de gloire qui lui était dû.</p><cite>1 Clément 5.4. Traduit par nous de la version anglaise d’ANF 1 (1885), vérifiée. <a class="qreg T" href="#reg-Q48" title="Vérifiée sur le texte de l’édition">Q48 · vérifiée</a></cite></blockquote>
+La tradition selon laquelle Pierre fut crucifié (la tête en bas, dans les <em>Actes de Pierre</em>, plus tardifs) et Paul décapité est plus tardive. La crucifixion est peut-être évoquée en Jean 21,18–19.<sup class="fn"><a id="fnr-ii-6-2" href="#fn-ii-6-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev trad" data-ev="trad" aria-label="Preuves : Tradition de l’Église">Tradition de l’Église</button>
+@ 9e1feefa q
+<strong>La persécution de Néron (64).</strong> Après le grand incendie de Rome, Néron accusa les chrétiens, que Tacite appelle « une classe haïe pour ses abominations ». Beaucoup furent mis à mort cruellement dans les jardins impériaux (Tacite, <em>Annales</em> 15.44). C’est la première persécution documentée de l’État romain. Elle se limita à Rome.<sup class="fn"><a id="fnr-ii-6-3" href="#fn-ii-6-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 0cf8a119 q
+<strong>Jean.</strong> La tradition, attestée par Irénée, place Jean « le disciple du Seigneur » à Éphèse jusqu’au règne de Trajan. Ce Jean est-il le fils de Zébédée, l’auteur de l’Évangile, l’auteur de l’Apocalypse ou le « presbytre Jean » mentionné par Papias ? On en débattait déjà dans l’Antiquité (Eusèbe, <em>HE</em> 3.39). <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ e7efe52f
+<strong>Les autres apôtres.</strong> Des traditions associent Thomas à l’Inde, André à la Scythie et à la Grèce, Marc à Alexandrie, et d’autres à l’Éthiopie, à l’Arménie et à la Perse. Ces traditions sont pour la plupart tardives et invérifiables. Elles comptent comme récits de fondation d’Églises particulières (<a href="#v-1">vol. V, chap. 1</a> ; <a href="#vii-3">VII.3</a>). <button type="button" class="ev trad" data-ev="trad" aria-label="Preuves : Tradition de l’Église">Tradition de l’Église</button>
+@ dbba3500
+En profondeur
+@ 539a86c1
+Jacques, Pierre et Paul : ce que disent les sources sur leur mort
+@ c3cb251b
+Jacques, fils de Zébédée, l’un des Douze, fut décapité par Hérode Agrippa Iᵉʳ vers 44 (Actes 12,2). C’est le premier apôtre dont le Nouveau Testament rapporte la mort.
+@ 06d7ed37 q
+Jacques, « le frère du Seigneur », chef de l’Église de Jérusalem, fut lapidé en 62. L’historien juif Josèphe (Antiquités 20.200) rapporte que le grand prêtre Anan profita de la vacance entre deux gouverneurs romains pour faire condamner « Jacques, le frère de Jésus appelé Christ ». Josèphe dit que des citoyens équitables protestèrent et qu’Anan fut destitué. La tradition chrétienne ultérieure (Hégésippe) ajoute un récit plus légendaire.
+@ 440d2d0d q
+Ni les Actes ni aucun livre du Nouveau Testament ne racontent la mort de Pierre et de Paul. Le témoignage le plus ancien est 1 Clément 5 (env. 96), qui parle de leur constance et de leur martyre, puis Ignace d’Antioche (env. 110), qui les mentionne tous deux en lien avec Rome. Vers 200, le presbytre romain Gaïus désignait leurs « trophées » (mémoriaux) sur la colline du Vatican et sur la route d’Ostie. La tradition selon laquelle tous deux moururent sous Néron, Pierre crucifié et Paul décapité, est largement acceptée, bien que les détails soient plus tardifs.
+@ 7fc41c45
+Les fouilles menées sous la basilique Saint-Pierre dans les années 1940 ont mis au jour un modeste édicule construit vers 160 au-dessus d’un cimetière pauvre. Il montre que les chrétiens de Rome vénéraient cet endroit comme la tombe de Pierre au milieu du IIᵉ siècle. La présence de ses ossements reste débattue.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 2e341f41
+La saison 2 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 2bd5479b
+Rome a fondé ses prétentions sur les tombeaux de Pierre et de Paul ; les pèlerins les visitent encore, et la mémoire du martyre apostolique ancre l’idée de succession.

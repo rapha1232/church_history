@@ -1,12 +1,30 @@
 # Reina-Valera 1909 (ebible.org spaRV1909), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 12:27 | Pues vosotros sois el cuerpo de Cristo, y miembros en parte.
+1CO 12:28 | Y á unos puso Dios en la iglesia, primeramente apóstoles, luego profetas, lo tercero doctores; luego facultades; luego dones de sanidades, ayudas, gobernaciones, géneros de lenguas.
 1CO 15:3 | Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;
 1CO 15:4 | Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;
 1CO 15:5 | Y que apareció á Cefas, y después á los doce.
 1CO 15:6 | Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.
 1CO 15:7 | Después apareció á Jacobo; después á todos los apóstoles.
+1CO 16:2 | Cada primer día de la semana cada uno de vosotros aparte en su casa, guardando lo que por la bondad de Dios pudiere; para que cuando yo llegare, no se hagan entonces colectas.
+2PE 3:16 | Casi en todas [sus] epístolas, hablando en ellas de estas cosas; entre las cuales hay algunas difíciles de entender, las cuales los indoctos é inconstantes tuercen, como también las otras Escrituras, para perdición de sí mismos.
+ACT 11:26 | Y conversaron todo un año allí con la iglesia, y enseñaron á mucha gente; y los discípulos fueron llamados Cristianos primeramente en Antioquía.
+ACT 19:5 | Oído que hubieron esto, fueron bautizados en el nombre del Señor Jesús.
+GAL 2:10 | Solamente [nos pidieron] que nos acordásemos de los pobres; lo mismo que fuí también solícito en hacer.
+GAL 2:11 | Empero viniendo Pedro á Antioquía, le resistí en la cara, porque era de condenar.
+GAL 2:12 | Porque antes que viniesen unos [de parte] de Jacobo, comía con los Gentiles; mas después que vinieron, se retraía y apartaba, teniendo miedo de los que eran de la circuncisión.
+GAL 2:16 | Sabiendo que el hombre no es justificado por las obras de la ley, sino por la fe de Jesucristo, nosotros también hemos creído en Jesucristo, para que fuésemos justificados por la fe de Cristo, y no por las obras de la ley; por cuanto por las obras de la ley ninguna carne será justificada.
+GAL 2:9 | Y como vieron la gracia que me era dada, Jacobo y Cefas y Juan, que parecían ser las columnas, nos dieron las diestras de compañía á mí y á Bernabé, para que nosotros fuésemos á los Gentiles, y ellos á la circuncisión.
 ISA 45:1 | ASÍ dice Jehová á su ungido, á Ciro, al cual tomé yo por su mano derecha, para sujetar gentes delante de él y desatar lomos de reyes; para abrir delante de él puertas, y las puertas no se cerrarán:
 ISA 45:5 | Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;
 LUK 2:1 | Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.
 LUK 2:2 | Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.
+MAT 19:12 | Porque hay eunucos que nacieron así del vientre de su madre; y hay eunucos, que son hechos eunucos por los hombres; y hay eunucos que se hicieron á sí mismos eunucos por causa del reino de los cielos; el que pueda ser capaz de eso, séalo.
 MAT 27:37 | Y pusieron sobre su cabeza su causa escrita: ESTE ES JESUS EL REY DE LOS JUDIOS.
+MAT 28:19 | Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:
 MAT 2:1 | Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,
+PHI 1:1 | PABLO y Timoteo, siervos de Jesucristo, á todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos:
+REV 1:10 | Yo fuí en el Espíritu en el día del Señor, y oí detrás de mí una gran voz como de trompeta,
+ROM 16:1 | ENCOMIÉNDOOS empero á Febe nuestra hermana, la cual es diaconisa de la iglesia que está en Cencreas:
+ROM 16:5 | Asimismo á la iglesia de su casa. Saludad á Epeneto, amado mío, que es las primicias de Acaya en Cristo.
+ROM 16:7 | Saludad á Andrónico y á Junia, mis parientes, y mis compañeros en la cautividad, los que son insignes entre los apóstoles; los cuales también fueron antes de mí en Cristo.

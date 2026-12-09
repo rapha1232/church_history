@@ -95,13 +95,14 @@ function whole(a){
     B.forEach(function(b, i){
       if(!ORIG.has(b)) ORIG.set(b, b.innerHTML);
       var en = '<button type="button" class="l10n-en" data-l10nen="' + i + '" aria-pressed="false" lang="en">' + EPW[lang][1] + '</button>';
-      b.innerHTML = d.b[i] + (d.q.indexOf(i) >= 0 ? " " + en : "") + (d.bib[i] ? ' <small class="l10n-bib">' + esc(EPW[lang][3] + " " + d.bib[i]) + '</small>' : "");
+      b.innerHTML = d.b[i] + (d.q.indexOf(i) >= 0 ? " " + en : "") + bibNote(d, i, lang);
       b.setAttribute("lang", lang); if(lang === "ar") b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
     });
     a.dataset.l10n = lang;
     var note = $(":scope > .l10n-sum .l10n-note", a); if(note) note.textContent = EPW[lang][0];
   });
 }
+function bibNote(d, i, lang){ return d.bib[i] ? ' <small class="l10n-bib">' + esc(EPW[lang][3] + " " + d.bib[i]) + '</small>' : ""; }   /* which public-domain Bible the quotation is from */
 function unwhole(){
   $$("article[data-l10n]").forEach(function(a){
     blocks(a).forEach(function(b){ if(ORIG.has(b)){ b.innerHTML = ORIG.get(b); b.removeAttribute("lang"); b.removeAttribute("dir"); } });
@@ -112,7 +113,7 @@ document.addEventListener("click", function(e){
   var t = e.target.closest("[data-l10nen]"); if(!t) return;
   var b = t.parentElement, a = b.closest("article"), d = L && a && EPL[L.lang + "/" + a.id], i = +t.dataset.l10nen; if(!d) return;
   var on = t.getAttribute("aria-pressed") !== "true";
-  b.innerHTML = (on ? ORIG.get(b) : d.b[i]) + ' <button type="button" class="l10n-en" data-l10nen="' + i + '" aria-pressed="' + on + '" lang="' + (on ? L.lang : "en") + '">' + (on ? esc(EPW[L.lang][2]) : "EN") + '</button>';
+  b.innerHTML = (on ? ORIG.get(b) : d.b[i]) + ' <button type="button" class="l10n-en" data-l10nen="' + i + '" aria-pressed="' + on + '" lang="' + (on ? L.lang : "en") + '">' + (on ? esc(EPW[L.lang][2]) : "EN") + '</button>' + (on ? "" : bibNote(d, i, L.lang));
   b.setAttribute("lang", on ? "en" : L.lang); if(L.lang === "ar" && !on) b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
   var f = $("[data-l10nen]", b); if(f) f.focus();
 });

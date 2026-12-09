@@ -1,0 +1,39 @@
+# iv-3 · português · traduzido do inglês com ajuda de IA
+@ 4055628f
+Em fevereiro de 313, Constantino e Licínio, que governava os Balcãs e em breve tomaria o Oriente, encontraram-se em Milão.
+@ cff60e6e
+Em fevereiro de 313, Constantino e Licínio, que governava os Balcãs e em breve tomaria o Oriente, encontraram-se em Milão. Licínio casou com a meia-irmã de Constantino, e os dois acordaram uma política religiosa comum. Aquilo a que se chama "Édito de Milão" não foi um édito nem foi promulgado em Milão. O texto conservado é uma carta de instruções aos governadores provinciais que Licínio publicou no Oriente depois de derrotar Maximino Daia. Lactâncio dá a versão latina tal como foi afixada em Nicomédia em junho de 313; Eusébio dá uma versão grega.<sup class="fn"><a id="fnr-iv-3-1" href="#fn-iv-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 54b0748e q
+[Resolvemos] que os cristãos e todos os outros tivessem liberdade de seguir a forma de religião que a cada um parecesse melhor.
+@ f00dc234 q
+O documento destaca-se pelo seu princípio geral de liberdade religiosa, que se estende expressamente a "todos os outros", e por ordenar que os bens eclesiásticos confiscados fossem restituídos às comunidades cristãs, a expensas do Estado quando necessário. Não estabeleceu o cristianismo, não pôs fim ao culto pagão nem privilegiou a Igreja sobre outros cultos. Essas mudanças vieram gradualmente nos oitenta anos seguintes. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ efa0357b
+Ideias principais
+@ ffa22c74
+Nem édito, nem de Milão: uma carta de Licínio de 313 que regista uma política acordada em Milão.<sup class="fn"><a id="fnr-iv-3-2" href="#fn-iv-3-2" aria-label="Nota 2">2</a></sup>
+@ 7727d872
+Concedeu tolerância a todas as religiões e restituição aos cristãos. Não fez do cristianismo a religião do Estado.
+@ dbba3500
+Em profundidade
+@ 694b5cbf
+O que o acordo de 313 fez e não fez
+@ 57115aeb
+O nome "Édito de Milão" engana em três sentidos. Não foi promulgado em Milão: Constantino e Licínio encontraram-se ali em fevereiro de 313, e o que se conserva é a carta que Licínio mandou afixar em Nicomédia a 13 de junho de 313, depois de derrotar Maximino Daia. Não foi propriamente um édito, mas uma carta de instruções aos governadores provinciais. E não foi a primeira tolerância: Galério já pusera fim à perseguição em abril de 311 (IV.1).
+@ 58c1ccff q
+O que era novo era o alcance. O édito de Galério tolerava os cristãos a contragosto, pedindo-lhes que rezassem pelo imperador. A carta de 313 concede "aos cristãos e a todos os outros" a livre escolha de religião, diz que nenhuma religião deve perder nada da sua honra e ordena a devolução dos bens cristãos confiscados, com compensação do tesouro aos compradores. Conservam-se duas versões, em latim em Lactâncio e em grego em Eusébio; as diferenças são pequenas.
+@ 1ae1aaa5
+A carta não fez do cristianismo a religião do Estado. Isso só veio com Teodósio em 380 (IV.9). Mas marcou um ponto de viragem: em poucos anos Constantino isentava o clero de encargos cívicos, financiava igrejas e convocava bispos para resolver a disputa donatista. A linguagem de liberdade religiosa da carta voltaria a ser citada em circunstâncias muito diferentes na época moderna.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ b9b62a42
+A liberdade religiosa, a tolerância e a neutralidade do Estado em matéria de fé remontam a argumentos aqui apresentados pela primeira vez.
+@ efa0357b
+Ideias principais
+@ 49098619 q
+O documento destaca-se pelo seu princípio geral de liberdade religiosa, que se estende expressamente a "todos os outros", e por ordenar que os bens eclesiásticos confiscados fossem restituídos às comunidades cristãs, a expensas do Estado quando necessário.
+@ 770c9dc9
+A temporada 4 num relance

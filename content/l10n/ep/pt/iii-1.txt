@@ -1,0 +1,37 @@
+# iii-1 · português · traduzido do inglês com ajuda de IA
+@ aa251a95
+"<button type="button" class="gl" data-term="apostolic fathers">Padres apostólicos</button>" é um rótulo do século XVII para os escritos cristãos mais antigos fora do Novo Testamento, cujos autores se julgava terem conhecido os apóstolos. A coleção é convencional, não antiga.<sup class="fn"><a id="fnr-iii-1-1" href="#fn-iii-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 36cd265a
+As cartas de Inácio são cruciais para a história da ordem eclesiástica. Exorta à unidade em torno do bispo:
+@ 7d48116b q
+Onde quer que apareça o bispo, aí esteja também a multidão [do povo]; assim como, onde está Jesus Cristo, aí está a Igreja católica.
+@ 57e06218
+"Católica" (<em>katholikē</em>) significa aqui "inteira" ou "universal", ainda não um nome confessional (<a href="#ref-glossary">Glossário: católico</a>). A linguagem episcopal forte de Inácio pode refletir mais o seu ideal do que a realidade geral. A sua carta a Roma, de modo notável, não menciona nenhum bispo ali (<a href="#vii-1">VII.1</a>).<sup class="fn"><a id="fnr-iii-1-3" href="#fn-iii-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ dbba3500
+Em profundidade
+@ e309202a
+Os Padres apostólicos: o que nos diz cada escrito
+@ 0a2463a6
+"Padres apostólicos" é um rótulo moderno (do século XVII) para escritos cristãos antigos fora do Novo Testamento que se julgava virem de pessoas que tinham conhecido os apóstolos. A coleção inclui habitualmente: 1 Clemente, uma carta da Igreja de Roma a Corinto (c. 96); as sete cartas de Inácio de Antioquia, escritas a caminho do martírio em Roma (c. 110, embora alguns estudiosos defendam uma data posterior); a Carta de Policarpo aos Filipenses e o Martírio de Policarpo; a Didaqué, um manual eclesiástico; a Epístola de Barnabé; o Pastor de Hermas, um longo livro de visões vindo de Roma; a Epístola a Diogneto; e fragmentos de Papias.
+@ 67f50ed1
+Em conjunto mostram a segunda geração a lidar com questões práticas. 1 Clemente defende que os coríntios não devem depor os seus presbíteros, apelando à ordem e à sucessão a partir dos apóstolos. Inácio defende um único bispo em cada Igreja, com presbíteros e diáconos, como sinal de unidade contra mestres que negavam que Cristo tivesse realmente sofrido na carne (docetismo). A Didaqué descreve o batismo em água corrente, o jejum às quartas e sextas-feiras, uma oração eucarística e profetas itinerantes que devem ser postos à prova.
+@ a55a8fca
+Estes textos mostram também variedade. Roma, em 1 Clemente e em Hermas, parece ainda dirigida por um grupo de presbíteros, enquanto Inácio já pressupõe um único bispo na Ásia Menor. Barnabé lê o Antigo Testamento alegoricamente contra a interpretação judaica. Hermas admite uma única penitência depois do batismo, sinal precoce do posterior sistema penitencial.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 4095c72f
+A Didaqué, Clemente e Inácio são citados nos debates sobre os bispos, a Eucaristia e a ordem eclesiástica, como as testemunhas mais antigas depois dos apóstolos.
+@ efa0357b
+Ideias principais
+@ 6c957330
+"Padres apostólicos" é um rótulo do século XVII para os escritos cristãos mais antigos fora do Novo Testamento, cujos autores se julgava terem conhecido os apóstolos.
+@ 38f1e6ef
+As cartas de Inácio são cruciais para a história da ordem eclesiástica.
+@ b2e038e1
+"Católica" ( katholikē ) significa aqui "inteira" ou "universal", ainda não um nome confessional ( Glossário: católico ).
+@ baec3bcf
+A temporada 3 num relance

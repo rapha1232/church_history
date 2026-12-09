@@ -1,0 +1,65 @@
+# ii-4 · français · traduit de l’anglais avec l’aide de l’IA
+@ 3d4146e2
+Antioche
+@ 0bb9cd1e
+La communauté de Jérusalem
+@ acfabcc9 b=lsg1910:GAL.2.9
+Notre principale source narrative est le livre des Actes, écrit par l’auteur de Luc, probablement vers 80–90, bien que certains spécialistes le datent du début du IIᵉ siècle. Là où les Actes peuvent être comparés aux lettres de Paul, ils sont dans l’ensemble exacts sur les lieux et les personnes, mais diffèrent parfois sur des détails et des accents. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Les Actes racontent l’effusion de l’Esprit à la Pentecôte (Actes 2), une communauté de Jérusalem qui partageait ses biens et fréquentait le Temple, et la direction des Douze, avec Pierre pour porte-parole. Paul nomme de son côté trois « colonnes » à Jérusalem : Jacques le frère du Seigneur, Céphas (Pierre) et Jean (Ga 2,9). Dans les années 40, Jacques était la figure principale.<sup class="fn"><a id="fnr-ii-4-1" href="#fn-ii-4-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 808972af
+Les Actes distinguent les « Hébreux » des « <button type="button" class="gl" data-term="hellenists">Hellénistes</button> », croyants juifs de langue grecque. Les Sept, parmi lesquels Étienne et Philippe, dirigeaient les Hellénistes. La critique du Temple par Étienne entraîna sa mort (Actes 7) et une persécution qui dispersa les Hellénistes en Samarie, à Damas et à Antioche. Paul, pharisien de Tarse, était parmi les persécuteurs avant sa conversion (env. 33–36). <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 11ae99a2
+<b>Concile de Jérusalem</b> — Saint Paul, le Christ (Sauveur du monde) et saint Jacques le Mineur. Les panneaux inférieurs montrent saint Paul dictant, Jésus au Temple et saint Jacques au concile de…
+@ 8ff20907 b=lsg1910:ACT.11.26
+À Antioche, troisième ville de l’empire, des croyants commencèrent à prêcher aux non-Juifs, et c’est là que « pour la première fois, les disciples furent appelés chrétiens » (Actes 11,26). Antioche devint la base des missions de Barnabas et de Paul.<sup class="fn"><a id="fnr-ii-4-2" href="#fn-ii-4-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 77910e46
+La réunion de Jérusalem (env. 48–49)
+@ 3e089a93
+Les convertis non juifs devaient-ils être circoncis et observer toute la Torah ? Deux récits subsistent. Ils s’accordent sur le fond et diffèrent dans le détail. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ fe1fce8b
+Galates 2,1–10 (Paul, années 50)
+@ a33b44a9 b=lsg1910:GAL.2.10
+Une rencontre privée avec les colonnes. Tite, un non-Juif, ne fut pas contraint à la circoncision. Les colonnes reconnurent la mission de Paul auprès des païens et lui recommandèrent seulement « de nous souvenir des pauvres ».
+@ 49f86b6d
+Actes 15 (env. 80–90)
+@ 00de286f
+Une assemblée publique. Pierre et Jacques prennent la parole. Un décret demande aux croyants non juifs de s’abstenir des viandes sacrifiées aux idoles, du sang, des animaux étouffés et de l’immoralité sexuelle (<em>porneia</em>).
+@ c6471cde
+Les spécialistes débattent pour savoir si ces récits décrivent la même réunion et si Paul connaissait le « décret apostolique ». <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> La tradition chrétienne ultérieure vit dans Actes 15 le modèle d’un concile de l’Église (<a href="#vol-vi">vol. VI</a>).
+@ a31e2bbd b=lsg1910:GAL.2.12
+L’« incident d’Antioche » (Ga 2,11–14) montre que la question n’était pas réglée. Pierre cessa de partager la table des non-Juifs sous la pression de « quelques personnes envoyées par Jacques », et Paul s’opposa publiquement à lui. On ignore comment le différend prit fin.<sup class="fn"><a id="fnr-ii-4-3" href="#fn-ii-4-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 750c2096
+Pourquoi c’est important
+@ af49e8d8
+Accueillir les non-Juifs sans circoncision fit du christianisme, en quelques générations, un mouvement distinct et majoritairement non juif.
+@ a7a02dfc
+La tension entre « judéo-christianisme » et « pagano-christianisme » a façonné le Nouveau Testament lui-même.
+@ dbba3500
+En profondeur
+@ ccbcf3cd
+La communauté de table, la Loi et la première grande controverse
+@ 37be89b0 b=lsg1910:ACT.11.26
+Les premiers croyants étaient des Juifs qui observaient la Loi et priaient au Temple. La question était de savoir quoi exiger des non-Juifs qui croyaient en Jésus : la circoncision et toute la Loi, ou moins ? Les Actes montrent Pierre baptisant le centurion romain Corneille (Actes 10) et des croyants d’Antioche prêchant aux Grecs. C’est à Antioche, dit Actes 11,26, que « pour la première fois, les disciples furent appelés chrétiens ».
+@ 35709cbb
+Deux récits de la réunion qui s’ensuivit à Jérusalem subsistent. Dans Actes 15, Jacques propose que les non-Juifs ne soient pas tenus d’être circoncis, mais s’abstiennent des viandes sacrifiées aux idoles, du sang, des viandes étouffées et de l’immoralité sexuelle (le « décret apostolique »). Dans Galates 2, Paul dit que les responsables de Jérusalem, Jacques, Céphas et Jean, reconnurent sa mission et lui demandèrent seulement de se souvenir des pauvres. Les spécialistes débattent du rapport entre les deux récits.
+@ 06d6f8d0 b=lsg1910:GAL.2.11,GAL.2.12
+Peu après, à Antioche, Pierre cessa de manger avec les croyants non juifs quand arrivèrent « quelques personnes envoyées par Jacques », et Paul, dit-il, « je lui résistai en face » (Galates 2,11–14). La question était celle de la communauté de table : croyants juifs et non juifs pouvaient-ils partager les repas, y compris le repas du Seigneur, sans qu’un des groupes renonce à sa pratique ?
+@ 0d386c76
+La réponse de Paul, à savoir que les non-Juifs sont justifiés par la foi au Christ et n’ont pas besoin de devenir juifs, a façonné le christianisme de manière décisive. Sa collecte d’argent dans les Églises non juives pour les pauvres de Jérusalem se voulait un signe d’unité entre les deux ailes du mouvement.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 3810d0e6
+La première grande controverse de l’Église, sur les non-Juifs et la Loi, éclaire encore la manière dont les chrétiens articulent culture, identité et Évangile, et leur rapport au judaïsme.
+@ efa0357b
+À retenir
+@ 72fdd728
+<b>La communauté de Jérusalem.</b> Notre principale source narrative est le livre des Actes, écrit par l’auteur de Luc, probablement vers 80–90, bien que certains spécialistes le datent du début du IIᵉ siècle.
+@ 0bda7ad1 b=lsg1910:ACT.11.26
+<b>Antioche.</b> À Antioche, troisième ville de l’empire, des croyants commencèrent à prêcher aux non-Juifs, et c’est là que « pour la première fois, les disciples furent appelés chrétiens » (Actes 11,26).
+@ 1bb91dc4
+<b>La réunion de Jérusalem (env. 48–49).</b> Les convertis non juifs devaient-ils être circoncis et observer toute la Torah ?
+@ 2e341f41
+La saison 2 en un coup d’œil

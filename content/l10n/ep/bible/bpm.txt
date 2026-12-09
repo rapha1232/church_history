@@ -1,12 +1,30 @@
 # Bíblia Portuguesa Mundial (ebible.org porbrbsl), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses
+1CO 12:27 | Ora, vocês são o corpo de Cristo, e membros individualmente.
+1CO 12:28 | Deus estabeleceu alguns na igreja: primeiro apóstolos, segundo profetas, terceiro mestres, depois operadores de milagres, depois dons de curas, auxílios, administrações e diferentes tipos de línguas.
 1CO 15:3 | Pois eu lhes entreguei em primeiro lugar o que também recebi: que Cristo morreu pelos nossos pecados, segundo as Escrituras,
 1CO 15:4 | que foi sepultado, que ressuscitou ao terceiro dia, segundo as Escrituras,
 1CO 15:5 | e que apareceu a Cefas, e depois aos doze.
 1CO 15:6 | Depois apareceu a mais de quinhentos irmãos de uma só vez, a maioria dos quais continua viva até agora, mas alguns já adormeceram.
 1CO 15:7 | Depois apareceu a Tiago, e então a todos os apóstolos;
+1CO 16:2 | No primeiro dia de cada semana, cada um de vocês separe uma quantia conforme tiver prosperado, para que não sejam feitas coletas quando eu chegar.
+2PE 3:16 | como também em todas as suas cartas, falando nelas sobre estas coisas. Nelas, há algumas coisas difíceis de entender, as quais os ignorantes e instáveis distorcem, como também o fazem com as demais Escrituras, para a sua própria destruição.
+ACT 11:26 | Quando o encontrou, ele o levou para Antioquia. Durante um ano inteiro eles se reuniram com a igreja, e ensinaram a muita gente. Em Antioquia, os discípulos foram chamados cristãos pela primeira vez.
+ACT 19:5 | Quando ouviram isso, foram batizados no nome do Senhor Jesus.
+GAL 2:10 | Eles apenas nos pediram que nos lembrássemos dos pobres — exatamente o que eu também estava empenhado em fazer.
+GAL 2:11 | Mas quando Pedro veio a Antioquia, eu me opus a ele face a face, porque ele estava condenado.
+GAL 2:12 | Pois antes que chegassem algumas pessoas da parte de Tiago, ele comia com os gentios. Mas quando eles chegaram, ele recuou e se separou, temendo aqueles que eram da circuncisão.
+GAL 2:16 | sabendo, contudo, que o homem não é justificado pelas obras da lei, mas pela fé em Jesus Cristo, nós também cremos em Cristo Jesus, para que fôssemos justificados pela fé em Cristo e não pelas obras da lei, porque ninguém será justificado pelas obras da lei.
+GAL 2:9 | e quando perceberam a graça que me foi dada, Tiago, Cefas e João, aqueles que eram considerados colunas, estenderam a Barnabé e a mim a mão direita em sinal de comunhão, para que fôssemos aos gentios, e eles à circuncisão.
 ISA 45:1 | Assim diz o SENHOR ao seu ungido, a Ciro, cuja mão direita eu segurei para subjugar as nações diante dele e despojar os reis de suas armaduras, para abrir as portas diante dele, e os portões não se fecharão:
 ISA 45:5 | Eu sou o SENHOR, e não há nenhum outro. Além de mim, não há Deus. Eu o fortalecerei, embora você não me conhecesse,
 LUK 2:1 | Naqueles dias, saiu um decreto da parte de César Augusto para que todo o mundo fosse recenseado.
 LUK 2:2 | Este foi o primeiro recenseamento feito quando Quirino era governador da Síria.
+MAT 19:12 | Pois há eunucos que nasceram assim do ventre de suas mães; há eunucos que foram feitos eunucos pelos homens; e há eunucos que se fizeram eunucos por causa do Reino dos Céus. Aquele que é capaz de aceitar isso, que o aceite.”
 MAT 27:37 | Colocaram por cima de sua cabeça a acusação escrita contra ele: “ESTE É JESUS, O REI DOS JUDEUS.”
+MAT 28:19 | Vão e façam discípulos de todas as nações, batizando-os em nome do Pai e do Filho e do Espírito Santo,
 MAT 2:1 | Tendo Jesus nascido em Belém da Judeia, nos dias do rei Herodes, eis que magos do oriente chegaram a Jerusalém, dizendo:
+PHI 1:1 | Paulo e Timóteo, servos de Jesus Cristo, a todos os santos em Cristo Jesus que estão em Filipos, com os supervisores e servos:
+REV 1:10 | Eu estava no Espírito no dia do Senhor, e ouvi atrás de mim uma voz forte, como de trombeta,
+ROM 16:1 | Recomendo a vocês Febe, nossa irmã, que é serva da igreja que está em Cencreia,
+ROM 16:5 | Saúdem a igreja que está na casa deles. Saúdem Epêneto, meu amado, que foi das primícias da Acaia para Cristo.
+ROM 16:7 | Saúdem Andrônico e Júnia, meus parentes e meus companheiros de prisão, que são notáveis entre os apóstolos, os quais também estavam em Cristo antes de mim.

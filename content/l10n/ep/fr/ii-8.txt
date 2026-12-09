@@ -1,0 +1,60 @@
+# ii-8 · français · traduit de l’anglais avec l’aide de l’IA
+@ 82a99411
+Le culte
+@ 31447b2e
+Les premiers chrétiens se réunissaient dans des maisons (Rm 16,5 ; 1 Co 16,19).<sup class="fn"><a id="fnr-ii-8-1" href="#fn-ii-8-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Leur culte comprenait :
+@ 5b9f7530 q b=lsg1910:ACT.19.5
+<strong>Le baptême</strong> « au nom du Seigneur Jésus » ou au nom trinitaire (Mt 28,19). La Didachè le prescrit :
+<blockquote class="src" data-q="Q51"><p>…baptisez au nom du Père, et du Fils, et du Saint-Esprit, dans de l’eau vive. Si tu n’as pas d’eau vive, baptise dans une autre eau ; et si tu ne peux dans l’eau froide, dans l’eau chaude.</p><cite><em>Didachè</em> 7.1–2 (fin du Iᵉʳ ou début du IIᵉ siècle ; date débattue). Traduit par nous de la version anglaise d’ANF 7 (1886), vérifiée. <a class="qreg T" href="#reg-Q51" title="Vérifiée sur le texte de l’édition">Q51 · vérifiée</a></cite></blockquote>
+@ d88d4fce
+<strong>Le repas du Seigneur / l’Eucharistie</strong>, lié à un repas communautaire (1 Co 11,17–34). La Didachè donne les plus anciennes prières eucharistiques conservées (<a href="#iii-8">vol. III, chap. 8</a>).
+@ c1d84113 b=lsg1910:1CO.16.2,REV.1.10
+<strong>La réunion « le premier jour de la semaine »</strong>, le « jour du Seigneur » (1 Co 16,2 ; Ap 1,10). Les croyants juifs continuaient probablement d’observer le sabbat.
+@ e52ef7d0
+<strong>Prière, Écriture, hymnes et prophétie.</strong> D’éventuels fragments d’hymnes en Ph 2,6–11 et Col 1,15–20 montrent le Christ honoré dans le culte moins de vingt ans après sa mort. Des spécialistes comme Larry Hurtado et Richard Bauckham soutiennent que cette « dévotion au Christ » fut un développement précoce au sein du monothéisme juif.<sup class="fn"><a id="fnr-ii-8-2" href="#fn-ii-8-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 6887188e
+<b>Catacombes de Rome</b> — Peinture de la catacombe paléochrétienne de Saint-Calixte
+@ 9e4d9a77
+Le ministère
+@ 903a0ba5
+Le Nouveau Testament montre plusieurs formes de direction, sans structure unique et fixe.<sup class="fn"><a id="fnr-ii-8-3" href="#fn-ii-8-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 7394c8c9 b=lsg1910:1CO.12.28
+Paul énumère « des apôtres, secondement des prophètes, troisièmement des docteurs », ainsi que les dons de guérir et de gouverner (1 Co 12,28).
+@ 4791d196 b=lsg1910:PHI.1.1
+Philippiens s’adresse « aux évêques et aux diacres » (<em>episkopoi</em>, <em>diakonoi</em>) (Ph 1,1).
+@ e1b94413
+Les Actes et les Pastorales parlent d’« anciens » (<em>presbyteroi</em>), apparemment confondus avec les <em>episkopoi</em> (Actes 20,17.28 ; Tite 1,5–7).
+@ c7492c19 b=lsg1910:ROM.16.7
+Des femmes exerçaient des fonctions de direction. Phœbé est <em>diakonos</em> de l’Église de Cenchrées (Rm 16,1). Prisca est la collaboratrice de Paul. Junia est de ceux « qui jouissent d’une grande considération parmi les apôtres » (Rm 16,7). La plupart des spécialistes lisent aujourd’hui Junia comme un nom de femme (la Segond porte « Junias »), bien que le sens de l’expression soit débattu.<sup class="fn"><a id="fnr-ii-8-4" href="#fn-ii-8-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 7b169823
+La manière dont ce modèle pluriel devint un évêque unique présidant presbytres et diacres, le « ministère triple », est retracée au <a href="#iii-8">vol. III, chap. 8</a>. Les Églises catholique et orthodoxe enseignent que l’épiscopat est d’institution apostolique, reçu par succession (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>). Beaucoup de traditions protestantes considèrent l’organisation de l’Église comme plus souple.
+@ dbba3500
+En profondeur
+@ 4071e8ab
+Des réunions domestiques aux ministères reconnus
+@ 0a53fab9 b=lsg1910:ROM.16.5
+Les premiers chrétiens se réunissaient dans des maisons privées. Paul salue Prisca et Aquilas et « l’Église qui est dans leur maison » (Romains 16,5), et l’archéologie a découvert à Doura-Europos, en Syrie, une maison aménagée pour le culte vers 240. Les réunions associaient un repas partagé, le repas du Seigneur (1 Corinthiens 11), à la prière, aux psaumes, à l’enseignement et, à Corinthe, à des dons extatiques comme le parler en langues et la prophétie (1 Corinthiens 12–14).
+@ 4855e714
+La Didachè, manuel ecclésiastique datant probablement des environs de 100, donne les plus anciennes instructions extérieures au Nouveau Testament. Elle prescrit le baptême dans l’eau courante si possible, le jeûne le mercredi et le vendredi, le Notre Père trois fois par jour et de brèves actions de grâces eucharistiques sur la coupe et le pain. Elle met aussi en garde contre les prophètes itinérants qui demandent de l’argent.
+@ 80e5cfe0 b=lsg1910:PHI.1.1,ROM.16.1,ROM.16.7
+La direction se développa de manière inégale. Paul écrit « aux évêques et aux diacres » (episkopoi, diakonoi) de Philippes (Philippiens 1,1). D’autres communautés étaient dirigées par des anciens (presbyteroi). Des femmes avaient des fonctions reconnues : Paul recommande Phœbé, « diaconesse de l’Église de Cenchrées » (Romains 16,1), et salue Junia parmi ceux « qui jouissent d’une grande considération parmi les apôtres » (16,7). Au temps d’Ignace (env. 110), un évêque unique, avec des presbytres et des diacres, dirigeait les Églises auxquelles il écrivait.
+@ 03bd4fc7 q
+Un gouverneur romain offre un regard extérieur. Vers 112, Pline le Jeune rapporta à Trajan que les chrétiens se réunissaient avant l’aube à jour fixe pour chanter « un hymne au Christ comme à un dieu », puis se retrouvaient plus tard pour un repas ordinaire et inoffensif. Il fit torturer deux esclaves « qu’on appelait diaconesses » (ministrae) pour en savoir plus.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 46c32897
+Le baptême, l’eucharistie, le culte du dimanche et la forme actuelle du ministère se réclament tous de la pratique des premières communautés.
+@ efa0357b
+À retenir
+@ d128066f
+<b>Le culte.</b> Les premiers chrétiens se réunissaient dans des maisons (Rm 16,5 ; 1 Co 16,19).
+@ ca940e90
+<b>Le ministère.</b> Le Nouveau Testament montre plusieurs formes de direction, sans structure unique et fixe.
+@ f653ee55
+La manière dont ce modèle pluriel devint un évêque unique présidant presbytres et diacres, le « ministère triple », est retracée au vol.
+@ 2e341f41
+La saison 2 en un coup d’œil

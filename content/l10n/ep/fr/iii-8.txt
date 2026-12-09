@@ -1,0 +1,57 @@
+# iii-8 · français · traduit de l’anglais avec l’aide de l’IA
+@ 63499379
+Le ministère triple
+@ 793c86af
+À la fin du IIe siècle, presque toutes les Églises que nous connaissons avaient un seul évêque, avec des presbytres et des diacres. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> La manière dont on y est arrivé est débattue. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Trois explications ont été avancées :
+@ a9e6a7c2
+Les évêques sont apparus comme présidents de collèges de presbytres, à des rythmes différents selon les lieux. L’Asie d’Ignace fut précoce, Rome et peut-être Alexandrie plus tardives.
+@ 518f8a0f
+Les apôtres ont directement nommé des évêques uniques.
+@ 8404a0e1
+Ce modèle répondait au besoin d’unité face à la division.
+@ 06ad79b2
+L’enseignement catholique et orthodoxe tient que l’épiscopat est d’institution apostolique et divine (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Preuves : Affirmation doctrinale">Affirmation doctrinale</button>). Les historiens s’accordent à dire qu’à l’époque d’Irénée (v. 180) les Églises voyaient leurs évêques comme les successeurs des apôtres.
+@ 0d94f1f7
+D’autres ministères se développèrent à côté. Des lecteurs et des sous-diacres sont mentionnés à Rome vers 251, quand l’évêque Corneille comptait 46 presbytres, 7 diacres, 7 sous-diacres, 42 acolytes et 52 exorcistes, lecteurs et portiers, ainsi que plus de 1 500 veuves et pauvres secourus (Eusèbe, <em>HE</em> 6.43.11). Il existait aussi un ordre des veuves et, en Orient, des diaconesses (la <em>Didascalie</em>, IIIe siècle). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 6887188e
+<b>Catacombes de Rome</b> — Peinture dans la catacombe paléochrétienne de Saint-Calixte
+@ ae0b4979
+Cyprien et l’unité de l’épiscopat
+@ 3e911f58 q
+Cyprien, évêque de Carthage (248/9–258), affronta deux crises : comment réadmettre ceux qui avaient failli sous Dèce, et l’évêque rival de Rome, Novatien, qui refusait la réadmission et fonda une Église rigoriste. Le traité de Cyprien <em>De l’unité de l’Église</em> (251) enseignait que « l’épiscopat est un, et chacun en détient une part au nom du tout » (<em>De unit.</em> 5)<sup class="fn"><a id="fnr-iii-8-1" href="#fn-iii-8-1" aria-label="Note 1">1</a></sup>. Hors de l’Église, point de salut : « Il ne peut plus avoir Dieu pour Père, celui qui n’a pas l’Église pour mère » (<em>De unit.</em> 6, ANF 5 ; registre Q62). Son conflit avec Étienne de Rome sur le baptême des hérétiques est traité en <a href="#vii-1">VII.1</a>. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 82a99411
+Le culte
+@ 2c885d95
+La Didachè conserve d’anciennes prières eucharistiques :
+@ c431fedb q
+Quant à l’action de grâces (<button type="button" class="gl" data-term="eucharist">Eucharistie</button>), rendez grâces ainsi. D’abord pour la coupe : Nous te rendons grâces, notre Père, pour la sainte vigne de David ton serviteur, que tu nous as fait connaître par Jésus ton Serviteur ; à toi la gloire pour les siècles.
+@ f1af06f9 q
+Justin (v. 155) décrit l’Eucharistie comme une chose reçue « non comme un pain ordinaire ni une boisson ordinaire », mais comme « la chair et le sang de ce Jésus qui s’est fait chair » (<em>1 Apol.</em> 66 ; Q53). Le texte est cité dans les argumentations catholiques, orthodoxes et luthériennes en faveur de la présence réelle du Christ, et lu autrement par certains spécialistes réformés. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ f86c91c1 q
+Car nous ne recevons pas ces choses comme un pain ordinaire ni une boisson ordinaire ; mais de même que Jésus-Christ notre Sauveur, fait chair par la Parole de Dieu, a eu chair et sang pour notre salut, de même on nous a enseigné que la nourriture sur laquelle on a rendu grâces par la prière de sa parole … est la chair et le sang de ce Jésus qui s’est fait chair.
+@ 8acdef27
+Autres évolutions de cette période <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> :
+@ 463ae960
+<strong>Le baptême des enfants</strong> est attesté vers 200. Tertullien s’y opposa (<em>Sur le baptême</em> 18) ; Origène l’appela tradition apostolique.
+@ 5697998e
+<strong>L’initiation</strong> en vint à comprendre un long catéchuménat, la renonciation à Satan, la triple immersion accompagnée d’un interrogatoire sur le symbole de foi, l’onction et l’imposition des mains. Sa description la plus complète se trouve dans la <em>Tradition apostolique</em>, dont la date, l’origine et l’attribution à Hippolyte sont débattues.<sup class="fn"><a id="fnr-iii-8-2" href="#fn-iii-8-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ a0021b14
+<strong>Le plus ancien bâtiment d’église identifié avec certitude</strong> est la maison-église de Doura-Europos, sur l’Euphrate. Elle fut aménagée vers 232/233, avec un baptistère orné de peintures, et ensevelie en 256. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ d9949430
+<strong>Pâques</strong> était la grande fête. Sa date fut contestée (la querelle quartodécimane), et elle devint le moment principal du baptême.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 1ab31d0d
+Les débats entre Églises catholique, orthodoxe et protestantes sur les évêques, les presbytres et l’Eucharistie reviennent toujours à ces témoignages.
+@ efa0357b
+À retenir
+@ ecc825fa
+<b>Le ministère triple.</b> À la fin du IIe siècle, presque toutes les Églises que nous connaissons avaient un seul évêque, avec des presbytres et des diacres.
+@ 1468e7d9
+<b>Cyprien et l’unité de l’épiscopat.</b> Cyprien, évêque de Carthage (248/9–258), affronta deux crises : comment réadmettre ceux qui avaient failli sous Dèce, et l’évêque rival de Rome, Novatien, qui refusait la réadmission et fonda une Église rigoriste.
+@ 69a2d3bf
+<b>Le culte.</b> La Didachè conserve d’anciennes prières eucharistiques :
+@ baec3bcf
+La saison 3 en un coup d’œil

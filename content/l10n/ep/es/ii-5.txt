@@ -1,0 +1,43 @@
+# ii-5 · español · traducido del inglés con ayuda de IA
+@ 934b53b7
+Las cartas de Pablo son los documentos cristianos más antiguos, y una inscripción permite fechar en parte su trayectoria.
+@ 2b40cc52
+Las cartas de Pablo son los documentos cristianos más antiguos, y una inscripción permite fechar en parte su trayectoria. Una carta de Claudio hallada en Delfos nombra a Galión procónsul de Acaya y sitúa su mandato hacia 51–52. Hechos 18:12 pone a Pablo en Corinto ante Galión.<sup class="fn"><a id="fnr-ii-5-1" href="#fn-ii-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ c2aaf2b9
+¿Qué cartas escribió Pablo?
+@ 9930c5e4
+<strong>Indiscutidas (siete):</strong> Romanos, 1 y 2 Corintios, Gálatas, Filipenses, 1 Tesalonicenses, Filemón. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 3232cc31
+<strong>Discutidas:</strong> 2 Tesalonicenses, Colosenses y Efesios. Los estudiosos están divididos; Efesios es la que con más frecuencia se considera seudónima.<sup class="fn"><a id="fnr-ii-5-2" href="#fn-ii-5-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 1216c682
+<strong>Las Pastorales</strong> (1–2 Timoteo, Tito) son atribuidas por la mayoría de los estudiosos críticos a un seguidor posterior. Otros las defienden como paulinas, y como tales se enseñan en buena parte de la enseñanza cristiana tradicional. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 634068b0
+<strong>Hebreos</strong> es anónima. Su atribución a Pablo ya se puso en duda en la Antigüedad (Orígenes, citado en Eusebio, <em>HE</em> 6.25).
+@ b64718e4 b=rv1909:GAL.2.16,1CO.12.27
+La teología de Pablo se centraba en Cristo crucificado y resucitado; en la justificación por la fe, no por las "obras de la ley"; en la Iglesia como "cuerpo de Cristo"; en el Espíritu; y en la espera de la venida de Cristo. Se volvió central para todas las tradiciones posteriores. Se leyó de maneras muy distintas: por Agustín, por Lutero y por la llamada Nueva Perspectiva sobre Pablo (desde E. P. Sanders, 1977), que volvió a examinar qué quería decir Pablo con "obras de la ley".<sup class="fn"><a id="fnr-ii-5-3" href="#fn-ii-5-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ dbba3500
+En profundidad
+@ 74ed5e3a
+<b>Papiro 46</b> — Sección del Papiro 46 que contiene 2 Corintios 11,33–12,9
+@ c6e052f1
+La cronología de Pablo y el debate sobre su teología
+@ 7979a52e
+El anclaje más firme para la vida de Pablo es una inscripción hallada en Delfos que nombra a Galión procónsul de Acaya, lo que fecha su mandato hacia 51–52. Hechos 18 pone a Pablo ante Galión en Corinto, de modo que su primera estancia allí cae hacia 50–51. Contando hacia atrás con Gálatas 1–2 (tres años, luego catorce años), su conversión se sitúa entre comienzos y mediados de los años 30; contando hacia adelante, su arresto en Jerusalén cae a finales de los 50 y su muerte en Roma en los 60.
+@ a9d1bc32
+Siete cartas son aceptadas por casi todos los estudiosos como propias de Pablo: Romanos, 1 y 2 Corintios, Gálatas, Filipenses, 1 Tesalonicenses y Filemón. Son los escritos cristianos más antiguos que se conservan, escritos aproximadamente entre 50 y 57. 2 Tesalonicenses, Colosenses y Efesios son discutidas; las Cartas Pastorales (1–2 Timoteo, Tito) se consideran en general posteriores.
+@ 033aa97d b=rv1909:GAL.2.16
+Las cartas de Pablo eran ocasionales: se escribieron para resolver problemas, no para exponer un sistema. La cuestión central de Gálatas y Romanos es si los creyentes gentiles deben asumir la circuncisión y la ley judía. La Reforma leyó su "justificados por la fe de Cristo, y no por las obras de la ley" como respuesta a las angustias de la Baja Edad Media sobre el mérito. Desde E. P. Sanders (1977) y la "Nueva Perspectiva" (J. D. G. Dunn, N. T. Wright), muchos estudiosos sostienen que el judaísmo no era una religión de ganarse la salvación y que las "obras de la ley" significaban sobre todo los marcadores que separaban a los judíos de los gentiles. Los defensores de la lectura antigua responden que el contraste de Pablo entre la gracia y el logro humano sigue siendo fundamental. El debate sigue abierto y tiene consecuencias ecuménicas, porque la justificación dividió a católicos y protestantes (véase XI.6).
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 9902530a
+Las cartas de Pablo se leen en casi todos los cultos cristianos; la Reforma y los debates actuales sobre la gracia, la Ley y la Iglesia argumentan a partir de ellas.
+@ efa0357b
+Lo esencial
+@ d3b436c9 b=rv1909:GAL.2.16,1CO.12.27
+<b>Qué cartas escribió Pablo.</b> La teología de Pablo se centraba en Cristo crucificado y resucitado; en la justificación por la fe, no por las "obras de la ley"; en la Iglesia como "cuerpo de Cristo"; en el Espíritu; y en la espera de la venida de Cristo.
+@ 2e341f41
+La temporada 2 de un vistazo

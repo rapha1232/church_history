@@ -1,0 +1,38 @@
+# iii-7 · français · traduit de l’anglais avec l’aide de l’IA
+@ a3106909
+Comment peut-il y avoir un seul Dieu, la « monarchie » (principe unique), si le Fils est aussi Dieu ?
+@ 6d4e0ad3
+Comment peut-il y avoir un seul Dieu, la « monarchie » (principe unique), si le Fils est aussi Dieu ? Deux réponses « monarchiennes », rejetées plus tard, préparèrent le terrain des débats du IVe siècle.<sup class="fn"><a id="fnr-iii-7-1" href="#fn-iii-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 72b62736 q
+<strong>Modalisme</strong> (« <button type="button" class="gl" data-term="sabellianism">sabellianisme</button> », « patripassianisme ») : le Père, le Fils et l’Esprit sont des noms ou des modes d’une seule personne divine, de sorte que « le Père a souffert ». Noët de Smyrne, Praxéas et Sabellius en enseignèrent des variantes à Rome vers 190–220.
+<blockquote class="src" data-q="Q59"><p>Il prétendait que le Christ était le Père lui-même, et que le Père lui-même était né, avait souffert et était mort.</p><cite>Hippolyte, <em>Contre Noët</em> 1 (début du IIIe siècle ; attribution débattue). Traduit par nous de la version anglaise d’ANF 5 (1886). Le début de la phrase a été vérifié ; sa suite est citée d’après le même texte. <a class="qreg T" href="#reg-Q59" title="Vérifiée sur le texte de l’édition">Q59 · vérifiée</a></cite></blockquote>
+@ 7104a501
+<strong>Adoptianisme</strong> (« <button type="button" class="gl" data-term="monarchianism">monarchianisme</button> dynamique ») : Jésus était un homme investi de la puissance de Dieu. Théodote « le corroyeur » l’enseigna à Rome (v. 190). Paul de Samosate, évêque d’Antioche, fut déposé en 268 par un <button type="button" class="gl" data-term="synod">synode</button> pour avoir enseigné une idée voisine. Le synode aurait aussi rejeté le terme <em>homoousios</em> au sens où il l’entendait, ce qui compliqua plus tard son emploi à Nicée (<a href="#iv-6">IV.6</a>).
+@ eb4fb2d0
+Face à l’une et l’autre, les théologiens élaborèrent une « théologie du <button type="button" class="gl" data-term="logos">Logos</button> ». Le Verbe, distinct du Père, fut engendré pour la création et la révélation. Cela affirmait la distinction, mais plaçait souvent le Fils au-dessous du Père. À Rome, Hippolyte accusa de modalisme les évêques Zéphyrin et Calixte et semble avoir dirigé une communauté rivale. L’attribution des œuvres qui portent son nom, dont la <em>Tradition apostolique</em>, est aujourd’hui très débattue.<sup class="fn"><a id="fnr-iii-7-2" href="#fn-iii-7-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Dans les années 260, l’« affaire des deux Denys », évêques de Rome et d’Alexandrie, montra que l’Orient et l’Occident avaient déjà des inquiétudes différentes : Rome craignait le trithéisme, Alexandrie le modalisme.<sup class="fn"><a id="fnr-iii-7-3" href="#fn-iii-7-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 17fc4c3b
+Deux sortes de monarchianisme
+@ 45079654
+Le « monarchianisme » recouvre les tentatives de la fin du IIe siècle et du IIIe siècle pour protéger l’unicité (monarchia) de Dieu. Il en exista deux sortes très différentes.
+@ 11417280
+Le monarchianisme dynamique ou adoptianiste tenait que Jésus était un homme investi de la puissance de l’Esprit de Dieu ou adopté comme Fils. Théodote le corroyeur l’enseigna à Rome vers 190 et fut excommunié par l’évêque Victor. Son représentant le plus célèbre fut Paul de Samosate, évêque d’Antioche, déposé par un synode en 268. Ce synode aurait rejeté le mot <button type="button" class="gl" data-term="homoousios">homoousios</button> au sens de Paul, ce qui plus tard le rendit suspect à certains Orientaux à Nicée.
+@ 7bab0cd0
+Le monarchianisme modaliste tenait que le Père, le Fils et l’Esprit sont trois modes ou noms du Dieu unique, de sorte que le Père lui-même est né et a souffert (d’où l’étiquette de « patripassianisme »). Noët de Smyrne, Praxéas (la cible de Tertullien) et Sabellius en enseignèrent des variantes. Hippolyte accusa l’évêque Calixte de Rome d’y être favorable.
+@ 6b522151
+Les réponses ont façonné la doctrine ultérieure. Le Contre Praxéas de Tertullien (v. 213) introduisit des termes latins qui sont restés : Dieu est une seule substance (substantia) en trois personnes (personae), et il employa le mot trinitas. En Orient, Origène parla de trois hypostases. « Sabellianisme » devint l’accusation habituelle contre quiconque semblait confondre les trois, et les partisans de Nicée en furent régulièrement accusés.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ b2c4b357
+Chaque symbole de foi trinitaire récité aujourd’hui répond aux questions sur le Père, le Fils et le Verbe débattues pour la première fois à cette époque.
+@ efa0357b
+À retenir
+@ b24fae7d
+Face à l’une et l’autre, les théologiens élaborèrent une « théologie du Logos ».
+@ baec3bcf
+La saison 3 en un coup d’œil

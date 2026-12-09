@@ -1,0 +1,38 @@
+# iii-7 · español · traducido del inglés con ayuda de IA
+@ a3106909
+¿Cómo puede haber un solo Dios, la "monarquía" (gobierno único), si el Hijo también es Dios?
+@ 6d4e0ad3
+¿Cómo puede haber un solo Dios, la "monarquía" (gobierno único), si el Hijo también es Dios? Dos respuestas "monarquianas", rechazadas más tarde, prepararon el terreno para los debates del siglo IV.<sup class="fn"><a id="fnr-iii-7-1" href="#fn-iii-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 72b62736 q
+<strong>Modalismo</strong> ("<button type="button" class="gl" data-term="sabellianism">sabelianismo</button>", "patripasianismo"): el Padre, el Hijo y el Espíritu son nombres o modos de una sola persona divina, de modo que "el Padre sufrió". Noeto de Esmirna, Práxeas y Sabelio enseñaron versiones de esta idea en Roma hacia 190–220.
+<blockquote class="src" data-q="Q59"><p>Afirmaba que Cristo era el Padre mismo, y que el Padre mismo nació, padeció y murió.</p><cite>Hipólito, <em>Contra Noeto</em> 1 (comienzos del siglo III; atribución discutida). Traducido por nosotros de la versión inglesa de ANF 5 (1886). Se cotejó el comienzo de la frase; su continuación se cita del mismo texto. <a class="qreg T" href="#reg-Q59" title="Cotejada con el texto de la edición">Q59 · cotejada</a></cite></blockquote>
+@ 7104a501
+<strong>Adopcionismo</strong> ("<button type="button" class="gl" data-term="monarchianism">monarquianismo</button> dinámico"): Jesús era un hombre dotado de poder por Dios. Lo enseñó Teódoto "el curtidor" en Roma (c. 190). Pablo de Samosata, obispo de Antioquía, fue depuesto en 268 por un <button type="button" class="gl" data-term="synod">sínodo</button> por enseñar una idea afín. Según se cuenta, el sínodo rechazó además el término <em>homoousios</em> en el sentido que él le daba, lo que más tarde complicó su uso en Nicea (<a href="#iv-6">IV.6</a>).
+@ eb4fb2d0
+Frente a ambas, los teólogos desarrollaron una "teología del <button type="button" class="gl" data-term="logos">Logos</button>". La Palabra, distinta del Padre, fue engendrada para la creación y la revelación. Esto afirmaba la distinción, pero a menudo situaba al Hijo por debajo del Padre. En Roma, Hipólito acusó de modalismo a los obispos Ceferino y Calixto y parece haber encabezado una comunidad rival. La autoría de las obras que llevan su nombre, entre ellas la <em>Tradición apostólica</em>, es hoy muy discutida.<sup class="fn"><a id="fnr-iii-7-2" href="#fn-iii-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> En la década de 260, el "asunto de los dos Dionisios", obispos de Roma y de Alejandría, mostró que Oriente y Occidente tenían ya preocupaciones distintas: Roma temía el triteísmo; Alejandría, el modalismo.<sup class="fn"><a id="fnr-iii-7-3" href="#fn-iii-7-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ 17fc4c3b
+Dos clases de monarquianismo
+@ 45079654
+El "monarquianismo" abarca los intentos de finales del siglo II y del siglo III de proteger la unicidad (monarchia) de Dios. Hubo dos clases muy distintas.
+@ 11417280
+El monarquianismo dinámico o adopcionista sostenía que Jesús era un hombre dotado de poder por el Espíritu de Dios o adoptado como Hijo. Teódoto el curtidor lo enseñó en Roma hacia 190 y fue excomulgado por el obispo Víctor. Su representante más famoso fue Pablo de Samosata, obispo de Antioquía, depuesto por un sínodo en 268. Se dice que ese sínodo rechazó la palabra <button type="button" class="gl" data-term="homoousios">homoousios</button> en el sentido de Pablo, lo que más tarde la hizo sospechosa para algunos orientales en Nicea.
+@ 7bab0cd0
+El monarquianismo modalista sostenía que el Padre, el Hijo y el Espíritu son tres modos o nombres del único Dios, de modo que el Padre mismo nació y sufrió (de ahí la etiqueta de "patripasianismo"). Noeto de Esmirna, Práxeas (el blanco de Tertuliano) y Sabelio enseñaron versiones de esta idea. Hipólito acusó al obispo Calixto de Roma de simpatizar con ella.
+@ 6b522151
+Las respuestas moldearon la doctrina posterior. Contra Práxeas de Tertuliano (c. 213) introdujo términos latinos que perduraron: Dios es una sustancia (substantia) en tres personas (personae), y usó la palabra trinitas. En Oriente, Orígenes habló de tres hipóstasis. "Sabelianismo" se convirtió en la acusación habitual contra cualquiera que pareciera confundir a los tres, y los partidarios de Nicea fueron acusados de ello con frecuencia.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ b2c4b357
+Todo credo trinitario que se recita hoy es una respuesta a las preguntas sobre el Padre, el Hijo y la Palabra que se debatieron por primera vez en este periodo.
+@ efa0357b
+Lo esencial
+@ b24fae7d
+Frente a ambas, los teólogos desarrollaron una "teología del Logos".
+@ baec3bcf
+La temporada 3 de un vistazo
