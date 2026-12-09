@@ -71,7 +71,7 @@ function myths(){
 var REL = {
   es: {"Learned from": "Aprendió de", "Taught": "Enseñó a", "Succeeded": "Sucedió a", "Succeeded by": "Le sucedió", "In conflict with": "En conflicto con", "Read more": "Leer más", "Life & times →": "Vida y época →"},
   pt: {"Learned from": "Aprendeu com", "Taught": "Ensinou", "Succeeded": "Sucedeu a", "Succeeded by": "Sucedido por", "In conflict with": "Em conflito com", "Read more": "Ler mais", "Life & times →": "Vida e época →"},
-  fr: {"Learned from": "A appris de", "Taught": "A enseigné à", "Succeeded": "A succédé à", "Succeeded by": "A eu pour successeur", "In conflict with": "En conflit avec", "Read more": "Lire la suite", "Life & times →": "Vie et époque →"},
+  fr: {"Learned from": "Maîtres :", "Taught": "A enseigné à", "Succeeded": "A succédé à", "Succeeded by": "A eu pour successeur", "In conflict with": "En conflit avec", "Read more": "Lire la suite", "Life & times →": "Vie et époque →"},
   ar: {"Learned from": "تتلمذ على", "Taught": "علّم", "Succeeded": "خلف", "Succeeded by": "خلفه", "In conflict with": "في خلاف مع", "Read more": "اقرأ المزيد", "Life & times →": "الحياة والعصر ←"}
 };
 function swap(el, html, on, lang){
@@ -96,6 +96,7 @@ function peoplePage(on){
       if(!i.dataset.en) i.dataset.en = i.textContent;
       i.textContent = on ? (REL[lang][i.dataset.en] || i.dataset.en) : i.dataset.en;
       $$(".prel", r).forEach(function(b){ if(!b.dataset.en) b.dataset.en = b.textContent; var u = pe && pe[b.dataset.person]; b.textContent = u ? u[0] : b.dataset.en; });
+      Array.prototype.forEach.call(r.childNodes, function(n){ if(n.nodeType === 3 && /^[,،] $/.test(n.nodeValue)) n.nodeValue = lang === "ar" ? "، " : ", "; });
     });
   });
 }
