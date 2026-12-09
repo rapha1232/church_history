@@ -1,0 +1,35 @@
+# p4-e · português · traduzido do inglês com ajuda de IA
+@ 869f53ed
+<strong>Eucaristia.</strong> A <button type="button" class="gl" data-term="eucharist">eucaristia</button> passou de uma refeição nas casas (<a href="#ii-8">II.8</a>) a orações fixas presididas por um bispo ou presbítero. A Didaqué e Justino (século II) são as testemunhas mais antigas (<a href="#iii-8">III.8</a>). No século IV vieram as grandes basílicas e as anáforas fixas: na Síria, as liturgias de São Tiago e de Addai e Mari; em Bizâncio, as de São Basílio e São João Crisóstomo; em Alexandria, a de São Marcos; em Roma, o Cânone romano. O latim tornou-se a língua litúrgica de Roma no século IV. Os desenvolvimentos medievais do Ocidente incluíram as missas privadas, a elevação da hóstia (c. 1200) e a comunhão pouco frequente dos leigos; Latrão IV exigiu a comunhão uma vez por ano (<a href="#x-5">X.5</a>). Os reformadores restauraram a língua vernácula e a comunhão sob as duas espécies. Trento e o Missal de Pio V (1570) uniformizaram o rito romano, até à reforma do Vaticano II (1969/70).<sup class="fn"><a id="fnr-p4-e-1" href="#fn-p4-e-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 8efa8dbe
+<strong>Iniciação.</strong> Catecumenato de adultos e batismo na Páscoa (séculos III–IV). Mais tarde o batismo de crianças generalizou-se, e o Ocidente separou a confirmação do batismo. O Ritual da Iniciação Cristã dos Adultos (1972) restaurou o catecumenato. O batismo de crentes foi retomado por <button type="button" class="gl" data-term="anabaptists">anabatistas</button> e batistas (<a href="#xi-4">XI.4</a>).
+@ db1c04e9
+<strong>O ano litúrgico.</strong> A Páscoa é a festa mais antiga; a sua data foi disputada (quartodecimanos, <a href="#vii-1">VII.1</a>; Niceia, <a href="#iv-6">IV.6</a>). O Natal a 25 de dezembro está atestado em Roma por volta de 336 (o Cronógrafo de 354). A Epifania é mais antiga no Oriente. A Quaresma tomou forma no século IV. As festas dos santos nasceram dos aniversários dos mártires (<a href="#iii-2">III.2</a>). O calendário gregoriano (1582) dividiu a datação da Páscoa entre Oriente e Ocidente.<sup class="fn"><a id="fnr-p4-e-2" href="#fn-p4-e-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 31c72e51
+<strong>A oração diária.</strong> A Liturgia das Horas desenvolveu-se a partir dos ofícios monásticos e catedralícios. Cranmer simplificou-a na Oração da Manhã e da Tarde.
+@ cc391fb4
+<strong>Música.</strong> A salmodia; os hinos siríacos de Efrém; o canto bizantino; o canto gregoriano (uniformizado na época carolíngia, século IX); a polifonia (Notre-Dame, séculos XII–XIII); os corais de Lutero; os salmos métricos (Genebra); a hinódia inglesa (Watts, Wesley); os spirituals e a música gospel; Taizé; a música de louvor contemporânea. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 2aae2523
+<strong>Arquitetura e imagens.</strong> As igrejas domésticas (Dura Europos, <a href="#iii-8">III.8</a>); as basílicas; as igrejas bizantinas com cúpula; o românico e o gótico (<a href="#x-8">X.8</a>); as casas de reunião reformadas; o barroco (<a href="#xii-2">XII.2</a>); a arquitetura litúrgica moderna. Sobre as imagens, ver <a href="#viii-3">VIII.3</a> e <a href="#vi-7">VI.7</a>.
+@ 1da13df5
+<strong>Vestes.</strong> As vestes litúrgicas derivam do vestuário civil romano tardio, como a alva (túnica) e a casula (do manto <em>paenula</em>), e tornaram-se distintivas a partir do século VI aproximadamente. As sequências de cores foram uniformizadas no Ocidente na Idade Média. As Igrejas reformadas adotaram a toga académica.
+@ dbba3500
+Em profundidade
+@ 565f9799
+Das refeições nas casas às grandes liturgias
+@ 98e53983
+O culto cristão mais antigo juntava uma refeição comum com a Ceia do Senhor, a oração e o ensino. Por volta de 155 Justino Mártir descreve um esquema reconhecível para o domingo: leituras dos apóstolos e dos profetas, uma homilia, orações comuns, o beijo da paz, a ação de graças de quem preside sobre o pão e o vinho misturado com água, a comunhão e uma coleta para os necessitados.
+@ 9d1f1b19
+Depois de 313 os cristãos construíram basílicas, e o culto tornou-se público e cerimonial. Formaram-se famílias litúrgicas regionais: a romana, a galicana e a moçárabe no Ocidente; a bizantina, cujas Divinas Liturgias de João Crisóstomo e de Basílio ainda se usam; e os ritos siríaco ocidental, siríaco oriental, copta, etíope e arménio. O ano litúrgico desenvolveu-se em torno da Páscoa, e o Natal juntou-se-lhe no século IV.
+@ c93be31d
+No Ocidente medieval a missa era em latim, e as pessoas comuns muitas vezes comungavam raramente, talvez uma vez por ano depois de 1215. Os reformadores introduziram o culto em língua vernácula, o canto congregacional e a pregação frequente: a Missa alemã de Lutero (1526), a liturgia de Genebra de Calvino e o Livro de Oração Comum (1549). O Concílio de Trento respondeu com um Missal Romano uniforme (1570).
+@ e7f791ff q
+O movimento litúrgico do século XX conduziu à constituição Sacrosanctum Concilium do Concílio Vaticano II (1963), que permitiu a língua vernácula e encorajou uma «participação plena, consciente e ativa». Muitas Igrejas protestantes reviram as suas liturgias em paralelo, enquanto o culto pentecostal, com a sua espontaneidade e a sua música, se espalhou pelo mundo inteiro.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 6aa2935e
+A forma da liturgia, das orações eucarísticas ao ano litúrgico, continua a refletir a história do culto.

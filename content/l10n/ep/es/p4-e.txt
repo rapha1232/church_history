@@ -1,0 +1,35 @@
+# p4-e · español · traducido del inglés con ayuda de IA
+@ 869f53ed
+<strong>Eucaristía.</strong> La <button type="button" class="gl" data-term="eucharist">eucaristía</button> pasó de ser una comida en las casas (<a href="#ii-8">II.8</a>) a oraciones fijas presididas por un obispo o un presbítero. La Didaché y Justino (siglo II) son los testigos más antiguos (<a href="#iii-8">III.8</a>). En el siglo IV llegaron las grandes basílicas y las anáforas fijas: en Siria, las liturgias de Santiago y de Addai y Mari; en Bizancio, las de san Basilio y san Juan Crisóstomo; en Alejandría, la de san Marcos; en Roma, el Canon romano. El latín se convirtió en la lengua litúrgica de Roma en el siglo IV. Entre los desarrollos medievales de Occidente estuvieron las misas privadas, la elevación de la hostia (c. 1200) y la comunión poco frecuente de los laicos; Letrán IV exigió comulgar una vez al año (<a href="#x-5">X.5</a>). Los reformadores restauraron la lengua vernácula y la comunión bajo las dos especies. Trento y el Misal de Pío V (1570) uniformaron el rito romano, hasta la reforma del Vaticano II (1969/70).<sup class="fn"><a id="fnr-p4-e-1" href="#fn-p4-e-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 8efa8dbe
+<strong>Iniciación.</strong> Catecumenado de adultos y bautismo en Pascua (siglos III–IV). Más tarde el bautismo de niños se generalizó, y Occidente separó la confirmación del bautismo. El Ritual de la Iniciación Cristiana de Adultos (1972) restauró el catecumenado. El bautismo de creyentes fue recuperado por <button type="button" class="gl" data-term="anabaptists">anabaptistas</button> y bautistas (<a href="#xi-4">XI.4</a>).
+@ db1c04e9
+<strong>El año litúrgico.</strong> La Pascua es la fiesta más antigua; su fecha fue objeto de disputa (cuartodecimanos, <a href="#vii-1">VII.1</a>; Nicea, <a href="#iv-6">IV.6</a>). La Navidad el 25 de diciembre está atestiguada en Roma hacia 336 (el Cronógrafo de 354). La Epifanía es más antigua en Oriente. La Cuaresma tomó forma en el siglo IV. Las fiestas de los santos nacieron de los aniversarios de los mártires (<a href="#iii-2">III.2</a>). El calendario gregoriano (1582) dividió la datación de la Pascua entre Oriente y Occidente.<sup class="fn"><a id="fnr-p4-e-2" href="#fn-p4-e-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 31c72e51
+<strong>La oración diaria.</strong> La Liturgia de las Horas se desarrolló a partir de los oficios monásticos y catedralicios. Cranmer la simplificó en la Oración de la Mañana y de la Tarde.
+@ cc391fb4
+<strong>Música.</strong> La salmodia; los himnos siríacos de Efrén; el canto bizantino; el canto gregoriano (uniformado en época carolingia, siglo IX); la polifonía (Notre-Dame, siglos XII–XIII); los corales de Lutero; los salmos métricos (Ginebra); la himnodia inglesa (Watts, Wesley); los espirituales y la música gospel; Taizé; la música de alabanza contemporánea. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 2aae2523
+<strong>Arquitectura e imágenes.</strong> Las iglesias domésticas (Dura Europos, <a href="#iii-8">III.8</a>); las basílicas; las iglesias bizantinas con cúpula; el románico y el gótico (<a href="#x-8">X.8</a>); las casas de reunión reformadas; el barroco (<a href="#xii-2">XII.2</a>); la arquitectura litúrgica moderna. Sobre las imágenes, véase <a href="#viii-3">VIII.3</a> y <a href="#vi-7">VI.7</a>.
+@ 1da13df5
+<strong>Vestiduras.</strong> Las vestiduras derivan de la ropa civil romana tardía, como el alba (túnica) y la casulla (del manto <em>paenula</em>), y se volvieron distintivas a partir del siglo VI aproximadamente. Las secuencias de colores se uniformaron en Occidente en la Edad Media. Las Iglesias reformadas adoptaron la toga académica.
+@ dbba3500
+En profundidad
+@ 565f9799
+De las comidas en las casas a las grandes liturgias
+@ 98e53983
+El culto cristiano más antiguo unía una comida en común con la Cena del Señor, la oración y la enseñanza. Hacia el año 155 Justino Mártir describe un esquema reconocible para el domingo: lecturas de los apóstoles y los profetas, una homilía, oraciones comunes, el beso de la paz, la acción de gracias del que preside sobre el pan y el vino mezclado con agua, la comunión y una colecta para los necesitados.
+@ 9d1f1b19
+Después de 313 los cristianos construyeron basílicas, y el culto se volvió público y ceremonial. Tomaron forma familias litúrgicas regionales: la romana, la galicana y la mozárabe en Occidente; la bizantina, cuyas Divinas Liturgias de Juan Crisóstomo y de Basilio se usan todavía; y los ritos siríaco occidental, siríaco oriental, copto, etíope y armenio. El año litúrgico se desarrolló en torno a la Pascua, y la Navidad se añadió en el siglo IV.
+@ c93be31d
+En el Occidente medieval la misa era en latín, y la gente corriente comulgaba a menudo rara vez, quizá una vez al año después de 1215. Los reformadores introdujeron el culto en lengua vernácula, el canto congregacional y la predicación frecuente: la Misa alemana de Lutero (1526), la liturgia ginebrina de Calvino y el Libro de Oración Común (1549). El Concilio de Trento respondió con un Misal Romano uniforme (1570).
+@ e7f791ff q
+El movimiento litúrgico del siglo XX llevó a la constitución Sacrosanctum Concilium del Concilio Vaticano II (1963), que permitió la lengua vernácula y alentó una «participación plena, consciente y activa». Muchas Iglesias protestantes revisaron sus liturgias en paralelo, mientras que el culto pentecostal, con su espontaneidad y su música, se extendió por todo el mundo.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 6aa2935e
+La forma de la liturgia, desde las plegarias eucarísticas hasta el año litúrgico, sigue reflejando la historia del culto.
