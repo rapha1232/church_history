@@ -141,6 +141,11 @@ def bible_ok(html_, ed, refs, other=False):
     return ''
 
 
+# Scripts no translation is written in (Cyrillic, Greek, Hebrew, CJK): a letter from one of these that the
+# English block lacks is a slip of the keyboard or of the model, such as a Cyrillic а inside an Arabic word.
+FOREIGN = re.compile('[Ͱ-ϿЀ-ӿ֐-׿぀-ヿ一-鿿]')
+
+
 def plain(b): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', b)).strip()
 
 
@@ -153,6 +158,8 @@ def build(lang, eid):
         if t['h'] != h(e): bad.append('%s is stale or out of order: the English block is now %s' % (where, h(e)))
         if not t['html']: bad.append('%s is empty' % where)
         if skeleton(t['html']) != skeleton(e): bad.append('%s does not keep the English markup' % where)
+        stray = set(FOREIGN.findall(t['html'])) - set(FOREIGN.findall(e))
+        if stray: bad.append('%s has letters from another script that the English lacks: %s' % (where, ' '.join(sorted(stray))))
         a, b = len(plain(e)), len(plain(t['html']))
         if a >= 120 and not 0.35 <= b / a <= 2.2:
             bad.append('%s is %d characters for %d of English: is it the translation of this block?' % (where, b, a))
