@@ -1,0 +1,45 @@
+# xii-1 · español · traducido del inglés con ayuda de IA
+@ bd80d3d3
+El concilio de Trento se reunió en tres periodos (1545–47, 1551–52, 1562–63) bajo Pablo III, Julio III y Pío IV. Se reunió en Trento, ciudad imperial al sur de los Alpes, como término medio entre el deseo del emperador de una sede alemana y el del papa de una italiana. Al principio la asistencia fue escasa: unos 30 obispos lo abrieron; en la clausura, en diciembre de 1563, firmaron los decretos 255 padres, unos 200 de ellos obispos.<sup class="fn"><a id="fnr-xii-1-1" href="#fn-xii-1-1" aria-label="Nota 1">1</a></sup> La mayoría de los participantes eran italianos, con importantes grupos españoles. Hubo enviados protestantes brevemente en 1551–52, pero no participaron en pie de igualdad.<sup class="fn"><a id="fnr-xii-1-2" href="#fn-xii-1-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 37a063ff
+El concilio trabajó a la par sobre la doctrina y la reforma.<sup class="fn"><a id="fnr-xii-1-3" href="#fn-xii-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ a69b726a
+La obra del concilio se aplicó mediante:
+@ e79dbf04
+la Profesión de fe (1564);
+@ a3b12fc4
+el Catecismo romano (1566);
+@ 47e7f503
+el Breviario (1568) y el Misal (1570) de Pío V, que uniformaron el rito romano durante cuatro siglos;
+@ 2b7c38f7
+la Vulgata sixto-clementina (1592).
+@ 97f30c76
+Obispos reformadores ejemplares, como Carlos Borromeo en Milán (1564–84), mostraron lo que los decretos podían lograr. La aplicación fue lenta y desigual, y dependió de los gobernantes. Francia nunca recibió formalmente los decretos de reforma.<sup class="fn"><a id="fnr-xii-1-4" href="#fn-xii-1-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ dbba3500
+En profundidad
+@ 3858ca32
+Qué decidió Trento, sesión por sesión
+@ a49da470
+El concilio de Trento se reunió en tres periodos: 1545–1547 (trasladado brevemente a Bolonia), 1551–1552 y 1562–1563. Al principio la asistencia fue escasa, sobre todo obispos italianos y españoles; los protestantes que acudieron en 1551–1552 se marcharon sin un intercambio real. El concilio trató la doctrina y la reforma en paralelo, por insistencia del emperador Carlos V.
+@ fc70cc0a q
+En materia de doctrina decidió: que la revelación está contenida "en los libros escritos y en las tradiciones no escritas", y que la Vulgata es el texto latino auténtico para el uso público (sesión IV, 1546); sobre el pecado original (V); sobre la justificación (VI, 1547), su decreto más importante (véase el texto completo); sobre los siete sacramentos, el bautismo y la confirmación (VII); la <button type="button" class="gl" data-term="eucharist">eucaristía</button> y la <button type="button" class="gl" data-term="transubstantiation">transustanciación</button> (XIII, 1551); la penitencia y la unción (XIV); la comunión bajo una sola especie (XXI); el sacrificio de la misa (XXII, 1562); el orden (XXIII); el matrimonio (XXIV, 1563); y el purgatorio, los santos, las imágenes y las indulgencias (XXV).
+@ fa1a835a
+En materia de reforma exigió a los obispos residir en sus diócesis, prohibió acumular varios obispados, ordenó sínodos diocesanos y visitas periódicos, exigió la predicación y mandó a cada diócesis fundar un seminario para formar sacerdotes (sesión XXIII, canon 18). El decreto Tametsi (XXIV) hizo válido el matrimonio solo ante un sacerdote y testigos, y acabó con los matrimonios clandestinos.
+@ 2bb62efc
+El concilio dejó algunas tareas al papa, de las que salieron el Catecismo romano (1566), el Breviario (1568) y el Misal (1570) reformados, y la Vulgata sixto-clementina (1592). La misa "tridentina" de 1570 siguió siendo la liturgia romana ordinaria hasta 1969–1970.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ b1c19acd
+Trento dio forma al culto y la enseñanza católicos hasta el Vaticano II, y muchos de sus decretos siguen en vigor.
+@ efa0357b
+Lo esencial
+@ 938d281f
+El concilio de Trento se reunió en tres periodos (1545–47, 1551–52, 1562–63) bajo Pablo III, Julio III y Pío IV.
+@ b1ff9526
+Obispos reformadores ejemplares, como Carlos Borromeo en Milán (1564–84), mostraron lo que los decretos podían lograr.
+@ bc0a814a
+La temporada 12 de un vistazo

@@ -1,0 +1,45 @@
+# xii-1 · français · traduit de l’anglais avec l’aide de l’IA
+@ bd80d3d3
+Le concile de Trente se réunit en trois périodes (1545–47, 1551–52, 1562–63) sous Paul III, Jules III et Pie IV. Il siégea à Trente, ville impériale au sud des Alpes, par compromis entre le souhait de l’empereur d’un lieu allemand et celui du pape d’un lieu italien. L’assistance fut d’abord réduite : une trentaine d’évêques l’ouvrirent ; à la clôture, en décembre 1563, 255 pères signèrent les décrets, dont environ 200 évêques.<sup class="fn"><a id="fnr-xii-1-1" href="#fn-xii-1-1" aria-label="Note 1">1</a></sup> La plupart des participants étaient italiens, avec d’importants contingents espagnols. Des envoyés protestants furent brièvement présents en 1551–52 mais ne participèrent pas sur un pied d’égalité.<sup class="fn"><a id="fnr-xii-1-2" href="#fn-xii-1-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 37a063ff
+Le concile travailla de front sur la doctrine et sur la réforme.<sup class="fn"><a id="fnr-xii-1-3" href="#fn-xii-1-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ a69b726a
+L’œuvre du concile fut mise en œuvre par :
+@ e79dbf04
+la Profession de foi (1564) ;
+@ a3b12fc4
+le Catéchisme romain (1566) ;
+@ 47e7f503
+le Bréviaire (1568) et le Missel (1570) de Pie V, qui uniformisèrent le rite romain pour quatre siècles ;
+@ 2b7c38f7
+la Vulgate sixto-clémentine (1592).
+@ 97f30c76
+Des évêques réformateurs exemplaires, comme Charles Borromée à Milan (1564–84), montrèrent ce que les décrets pouvaient accomplir. L’application fut lente et inégale, et dépendit des souverains. La France ne reçut jamais formellement les décrets de réforme.<sup class="fn"><a id="fnr-xii-1-4" href="#fn-xii-1-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ dbba3500
+En profondeur
+@ 3858ca32
+Ce que Trente décida, session par session
+@ a49da470
+Le concile de Trente se réunit en trois périodes : 1545–1547 (brièvement transféré à Bologne), 1551–1552 et 1562–1563. L’assistance fut d’abord réduite, surtout des évêques italiens et espagnols ; les protestants venus en 1551–1552 repartirent sans véritable échange. Le concile traita la doctrine et la réforme en parallèle, sur l’insistance de l’empereur Charles Quint.
+@ fc70cc0a q
+En matière de doctrine, il décida : que la révélation est contenue « dans les livres écrits et dans les traditions non écrites », et que la Vulgate est le texte latin authentique pour l’usage public (session IV, 1546) ; sur le péché originel (V) ; sur la justification (VI, 1547), son décret le plus important (voir le texte intégral) ; sur les sept sacrements, le baptême et la confirmation (VII) ; l’<button type="button" class="gl" data-term="eucharist">eucharistie</button> et la <button type="button" class="gl" data-term="transubstantiation">transsubstantiation</button> (XIII, 1551) ; la pénitence et l’onction (XIV) ; la communion sous une seule espèce (XXI) ; le sacrifice de la messe (XXII, 1562) ; l’ordre (XXIII) ; le mariage (XXIV, 1563) ; et le purgatoire, les saints, les images et les indulgences (XXV).
+@ fa1a835a
+En matière de réforme, il imposa aux évêques de résider dans leur diocèse, interdit le cumul de plusieurs évêchés, prescrivit des synodes diocésains et des visites réguliers, exigea la prédication et ordonna à chaque diocèse de fonder un séminaire pour former les prêtres (session XXIII, canon 18). Le décret Tametsi (XXIV) ne rendit le mariage valide que devant un prêtre et des témoins, mettant fin aux mariages clandestins.
+@ 2bb62efc
+Le concile laissa certaines tâches au pape, d’où sortirent le Catéchisme romain (1566), le Bréviaire (1568) et le Missel (1570) réformés, et la Vulgate sixto-clémentine (1592). La messe « tridentine » de 1570 resta la liturgie romaine ordinaire jusqu’en 1969–1970.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ b1c19acd
+Trente a façonné le culte et l’enseignement catholiques jusqu’à Vatican II, et beaucoup de ses décrets restent en vigueur.
+@ efa0357b
+À retenir
+@ 938d281f
+Le concile de Trente se réunit en trois périodes (1545–47, 1551–52, 1562–63) sous Paul III, Jules III et Pie IV.
+@ b1ff9526
+Des évêques réformateurs exemplaires, comme Charles Borromée à Milan (1564–84), montrèrent ce que les décrets pouvaient accomplir.
+@ bc0a814a
+La saison 12 en un coup d’œil
