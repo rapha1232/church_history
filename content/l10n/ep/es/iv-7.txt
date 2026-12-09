@@ -1,10 +1,8 @@
 # iv-7 · español · traducido del inglés con ayuda de IA
-@ 0f220d50
-Atanasio
-@ ab59ecd2
-Nicea no puso fin a la controversia. Durante una generación, su credo apenas se invocó.
 @ 8f7017e3
 Nicea no puso fin a la controversia. Durante una generación, su credo apenas se invocó. La lucha que siguió tuvo tanto que ver con personas, concilios y favor imperial como con la doctrina.
+@ 0f220d50
+Atanasio
 @ c4740bb2
 Atanasio había asistido a Nicea como diácono de Alejandro y llegó a ser obispo de Alejandría en 328. Fue desterrado cinco veces: por Constantino en 335, después de que el concilio de Tiro fallara contra él por cargos disciplinarios; y de nuevo en 339, 356, 362 y 365. Pasó unos diecisiete de sus cuarenta y cinco años de episcopado lejos de su sede.<sup class="fn"><a id="fnr-iv-7-1" href="#fn-iv-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Su argumento teológico se apoyaba en la salvación. Solo quien es verdaderamente Dios puede unir la humanidad a Dios:
 @ 81dbc77d q
@@ -45,5 +43,7 @@ Lo esencial
 <b>Atanasio.</b> Atanasio había asistido a Nicea como diácono de Alejandro y llegó a ser obispo de Alejandría en 328.
 @ 670b512f
 <b>Los partidos teológicos.</b> Tras la muerte de Constantino (337), el imperio se repartió entre sus hijos.
+@ ab59ecd2
+Nicea no puso fin a la controversia. Durante una generación, su credo apenas se invocó.
 @ 770c9dc9
 La temporada 4 de un vistazo

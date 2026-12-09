@@ -1,10 +1,8 @@
 # iv-7 · français · traduit de l’anglais avec l’aide de l’IA
-@ 0f220d50
-Athanase
-@ ab59ecd2
-Nicée ne mit pas fin à la controverse. Pendant une génération, son symbole fut rarement invoqué.
 @ 8f7017e3
 Nicée ne mit pas fin à la controverse. Pendant une génération, son symbole fut rarement invoqué. La lutte qui suivit porta autant sur des personnes, des conciles et la faveur impériale que sur la doctrine.
+@ 0f220d50
+Athanase
 @ c4740bb2
 Athanase avait assisté à Nicée comme diacre d’Alexandre et devint évêque d’Alexandrie en 328. Il fut exilé cinq fois : par Constantin en 335, après que le concile de Tyr l’eut condamné pour des motifs disciplinaires ; puis en 339, 356, 362 et 365. Il passa environ dix-sept de ses quarante-cinq années d’épiscopat loin de son siège.<sup class="fn"><a id="fnr-iv-7-1" href="#fn-iv-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Son argument théologique reposait sur le salut. Seul celui qui est vraiment Dieu peut unir l’humanité à Dieu :
 @ 81dbc77d q
@@ -45,5 +43,7 @@ La position d’Athanase « contre le monde » est toujours invoquée par ceux q
 <b>Athanase.</b> Athanase avait assisté à Nicée comme diacre d’Alexandre et devint évêque d’Alexandrie en 328.
 @ 670b512f
 <b>Les partis théologiques.</b> Après la mort de Constantin (337), l’empire fut partagé entre ses fils.
+@ ab59ecd2
+Nicée ne mit pas fin à la controverse. Pendant une génération, son symbole fut rarement invoqué.
 @ 770c9dc9
 La saison 4 en un coup d’œil

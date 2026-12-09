@@ -1,6 +1,4 @@
 # ii-5 · português · traduzido do inglês com ajuda de IA
-@ 934b53b7
-As cartas de Paulo são os documentos cristãos mais antigos, e uma inscrição permite datar em parte o seu percurso.
 @ 2b40cc52
 As cartas de Paulo são os documentos cristãos mais antigos, e uma inscrição permite datar em parte o seu percurso. Uma carta de Cláudio encontrada em Delfos nomeia Galião procônsul da Acaia, datando o seu mandato de c. 51–52. Atos 18:12 situa Paulo em Corinto diante de Galião.<sup class="fn"><a id="fnr-ii-5-1" href="#fn-ii-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ c2aaf2b9
@@ -39,5 +37,7 @@ As cartas de Paulo são lidas em quase todos os cultos cristãos; a Reforma e os
 Ideias principais
 @ d3b436c9 b=bpm:GAL.2.16,1CO.12.27
 <b>Que cartas escreveu Paulo.</b> A teologia de Paulo centrava-se em Cristo crucificado e ressuscitado; na justificação pela fé, não pelas "obras da lei"; na Igreja como "corpo de Cristo"; no Espírito; e na expectativa da vinda de Cristo.
+@ 934b53b7
+As cartas de Paulo são os documentos cristãos mais antigos, e uma inscrição permite datar em parte o seu percurso.
 @ 2e341f41
 A temporada 2 num relance

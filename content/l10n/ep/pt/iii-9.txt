@@ -1,6 +1,4 @@
 # iii-9 · português · traduzido do inglês com ajuda de IA
-@ d4230aa1 b=bpm:MAT.19.12
-O celibato "por causa do Reino" e a pobreza voluntária estiveram presentes desde o início (Mt 19:12; 1 Cor 7).
 @ 6632b2fd b=bpm:MAT.19.12
 O celibato "por causa do Reino" e a pobreza voluntária estiveram presentes desde o início (Mt 19:12; 1 Cor 7). Nos séculos II e III estão atestadas as seguintes formas <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>:
 @ 4c9c59a2
@@ -33,6 +31,8 @@ Por que importa hoje
 A vida monástica, o celibato e o apelo à simplicidade, que ainda atraem muitas pessoas, começaram com estes primeiros ascetas.
 @ efa0357b
 Ideias principais
+@ d4230aa1 b=bpm:MAT.19.12
+O celibato "por causa do Reino" e a pobreza voluntária estiveram presentes desde o início (Mt 19:12; 1 Cor 7).
 @ b792489d
 The Body and Society (1988), de Peter Brown, continua a ser o estudo clássico sobre o modo como a renúncia sexual se tornou um ideal cristão definidor e uma fonte de autoridade.
 @ baec3bcf

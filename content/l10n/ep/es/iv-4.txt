@@ -1,12 +1,8 @@
 # iv-4 · español · traducido del inglés con ayuda de IA
-@ b9e2a8d4
-La primera disputa eclesiástica que se pidió a Constantino que resolviera no trataba de la Trinidad, sino de la santidad y la autoridad.
 @ f014675b
 La primera disputa eclesiástica que se pidió a Constantino que resolviera no trataba de la Trinidad, sino de la santidad y la autoridad. En 311 o 312, Ceciliano fue consagrado obispo de Cartago. Sus adversarios afirmaban que uno de sus consagrantes, Félix de Abtugni, había sido un <em>traditor</em> que entregó las Escrituras durante la persecución. Sostenían que los sacramentos administrados por tales hombres eran inválidos, y que una Iglesia que los toleraba había dejado de ser la verdadera Iglesia. Un concilio de obispos númidas eligió a un obispo rival, Mayorino. Pronto le sucedió Donato, cuyo nombre tomó el movimiento.<sup class="fn"><a id="fnr-iv-4-1" href="#fn-iv-4-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
 @ b44972b5
 Ambas partes apelaron al emperador. Constantino remitió el caso a un <button type="button" class="gl" data-term="synod">sínodo</button> presidido por el obispo Milcíades de Roma (octubre de 313) y luego a un concilio mayor en Arlés (1 de agosto de 314). Ambos fallaron a favor de Ceciliano. Félix fue absuelto más tarde por una investigación civil. Arlés dispuso además que el bautismo dado en el nombre de la Trinidad no debía repetirse, aunque lo hubieran dado herejes. Esto marcó una divergencia respecto de la práctica africana anterior, asociada a Cipriano. Tras nuevas apelaciones, Constantino intentó la coacción (317–321), fracasó y se conformó con la tolerancia. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
-@ 288aa996
-El cisma duró más de un siglo. Durante buena parte del siglo IV, los donatistas fueron probablemente la Iglesia mayoritaria en Numidia.
 @ d1d790f9
 El cisma duró más de un siglo. Durante buena parte del siglo IV, los donatistas fueron probablemente la Iglesia mayoritaria en Numidia. Agustín de Hipona llegó a ser su adversario más importante y desarrolló una teología en la que la Iglesia es un "cuerpo mixto" de santos y pecadores. En esta teología, la validez de un sacramento depende de Cristo, no de la santidad del ministro. Tras una conferencia imperial en Cartago en 411, los donatistas fueron proscritos, y Agustín llegó, no sin reparos, a justificar la coacción del Estado contra ellos. La investigación reciente subraya la violencia de ambas partes y las profundas raíces regionales de la disputa.<sup class="fn"><a id="fnr-iv-4-2" href="#fn-iv-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 750c2096
@@ -39,7 +35,11 @@ Por qué importa hoy
 La disputa donatista moldeó la enseñanza de que la validez de un sacramento no depende de la santidad del ministro, y todavía orienta las respuestas ante los escándalos.
 @ efa0357b
 Lo esencial
+@ b9e2a8d4
+La primera disputa eclesiástica que se pidió a Constantino que resolviera no trataba de la Trinidad, sino de la santidad y la autoridad.
 @ ef9be421
 Ambas partes apelaron al emperador. Constantino remitió el caso a un sínodo presidido por el obispo Milcíades de Roma (octubre de 313) y luego a un concilio mayor en Arlés (1 de agosto de 314).
+@ 288aa996
+El cisma duró más de un siglo. Durante buena parte del siglo IV, los donatistas fueron probablemente la Iglesia mayoritaria en Numidia.
 @ 770c9dc9
 La temporada 4 de un vistazo

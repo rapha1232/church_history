@@ -1,6 +1,4 @@
 # ii-4 · français · traduit de l’anglais avec l’aide de l’IA
-@ 3d4146e2
-Antioche
 @ 0bb9cd1e
 La communauté de Jérusalem
 @ acfabcc9 b=lsg1910:GAL.2.9
@@ -9,6 +7,8 @@ Notre principale source narrative est le livre des Actes, écrit par l’auteur 
 Les Actes distinguent les « Hébreux » des « <button type="button" class="gl" data-term="hellenists">Hellénistes</button> », croyants juifs de langue grecque. Les Sept, parmi lesquels Étienne et Philippe, dirigeaient les Hellénistes. La critique du Temple par Étienne entraîna sa mort (Actes 7) et une persécution qui dispersa les Hellénistes en Samarie, à Damas et à Antioche. Paul, pharisien de Tarse, était parmi les persécuteurs avant sa conversion (env. 33–36). <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 11ae99a2
 <b>Concile de Jérusalem</b> — Saint Paul, le Christ (Sauveur du monde) et saint Jacques le Mineur. Les panneaux inférieurs montrent saint Paul dictant, Jésus au Temple et saint Jacques au concile de…
+@ 3d4146e2
+Antioche
 @ 8ff20907 b=lsg1910:ACT.11.26
 À Antioche, troisième ville de l’empire, des croyants commencèrent à prêcher aux non-Juifs, et c’est là que « pour la première fois, les disciples furent appelés chrétiens » (Actes 11,26). Antioche devint la base des missions de Barnabas et de Paul.<sup class="fn"><a id="fnr-ii-4-2" href="#fn-ii-4-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ 77910e46

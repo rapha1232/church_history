@@ -1,6 +1,4 @@
 # iii-2 · español · traducido del inglés con ayuda de IA
-@ a9368d09
-La imaginación popular representa a los primeros cristianos escondidos, bajo una persecución constante.
 @ 84ccec5f
 La imaginación popular representa a los primeros cristianos escondidos, bajo una persecución constante. Los testimonios muestran otra cosa: largos periodos de tolerancia local, interrumpidos por estallidos locales de violencia y, después de 250, por unas pocas campañas en todo el imperio. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 08dfb276
@@ -46,5 +44,7 @@ Lo esencial
 <b>La situación jurídica.</b> Hacia el año 112, Plinio el Joven, gobernador de Bitinia-Ponto, preguntó al emperador Trajano cómo tratar a las personas acusadas de ser cristianas.
 @ 71c0fb17
 <b>Episodios principales.</b> No existe un total fiable. Los martirologios posteriores multiplicaron las cifras e inventaron relatos.
+@ a9368d09
+La imaginación popular representa a los primeros cristianos escondidos, bajo una persecución constante.
 @ baec3bcf
 La temporada 3 de un vistazo

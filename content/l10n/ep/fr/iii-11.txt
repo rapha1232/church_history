@@ -1,6 +1,4 @@
 # iii-11 · français · traduit de l’anglais avec l’aide de l’IA
-@ 62baa06d
-À l’époque de Constantin, l’Église avait déjà une structure institutionnelle reconnaissable, développée sans l’appui de l’État.
 @ 5654a330
 À l’époque de Constantin, l’Église avait déjà une structure institutionnelle reconnaissable, développée sans l’appui de l’État.<sup class="fn"><a id="fnr-iii-11-1" href="#fn-iii-11-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 368f0610
@@ -15,8 +13,6 @@
 <strong>Charité.</strong> Soin organisé des veuves, des orphelins, des malades, des prisonniers et des morts, comme à Rome en 251 (ch. 8). Des observateurs païens, dont l’empereur Julien un siècle plus tard, l’ont relevé.
 @ 39d1a8b4
 <strong>Taille.</strong> Vers 300, les chrétiens formaient peut-être un dixième de la population de l’empire, inégalement répartis. C’est une estimation, non un décompte (<a href="#iv-1">IV.1</a>).<sup class="fn"><a id="fnr-iii-11-2" href="#fn-iii-11-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Preuves : Incertain">Incertain</button>
-@ 1a8bd1c1
-Voilà l’Église que Constantin rencontra en 312 : organisée, divisée par ses propres querelles et habituée à les régler par des évêques réunis en concile.
 @ d7137537
 Voilà l’Église que Constantin rencontra en 312 : organisée, divisée par ses propres querelles et habituée à les régler par des évêques réunis en concile. Le <a href="#vol-iv">vol. IV</a> poursuit l’histoire.
 @ dbba3500
@@ -39,5 +35,9 @@ Pourquoi c’est important aujourd’hui
 L’articulation entre diocèses, métropolites et synodes reste une question vive dans le dialogue catholique-orthodoxe et dans les querelles ecclésiales sur l’autorité.
 @ efa0357b
 À retenir
+@ 62baa06d
+À l’époque de Constantin, l’Église avait déjà une structure institutionnelle reconnaissable, développée sans l’appui de l’État.
+@ 1a8bd1c1
+Voilà l’Église que Constantin rencontra en 312 : organisée, divisée par ses propres querelles et habituée à les régler par des évêques réunis en concile.
 @ baec3bcf
 La saison 3 en un coup d’œil

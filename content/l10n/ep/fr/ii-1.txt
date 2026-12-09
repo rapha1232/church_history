@@ -27,8 +27,6 @@ Christ, de qui vient ce nom, avait subi le dernier supplice sous le règne de Ti
 Pline le Jeune (env. 112) décrit des chrétiens de Bithynie qui se réunissent avant l’aube à jour fixe et chantent « un hymne au Christ comme à un dieu » (<em lang="la">carmenque Christo quasi deo dicere</em>, <em>Ep.</em> 10.96.7). Suétone (env. 120) rapporte que Claude chassa de Rome les Juifs pour des troubles « à l’instigation de Chrestus » (<em lang="la">impulsore Chresto</em>, <em>Claude</em> 25.4). C’est probablement une allusion déformée à des disputes au sujet du Christ (comparer Actes 18,2).<sup class="fn"><a id="fnr-ii-1-4" href="#fn-ii-1-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ ef136f10
 Bilan
-@ 1168173f
-Pratiquement tous les historiens de l’Antiquité, quelles que soient leurs convictions religieuses, s’accordent à dire que Jésus a existé.
 @ 5dec67d9
 Pratiquement tous les historiens de l’Antiquité, quelles que soient leurs convictions religieuses, s’accordent à dire que Jésus a existé. Ils s’accordent sur le fait qu’il fut un maître juif de Galilée, baptisé par Jean, entouré de disciples, et crucifié sous Pilate. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> La théorie du « Christ mythique », qui nie son existence, n’a que très peu de partisans parmi les spécialistes.<sup class="fn"><a id="fnr-ii-1-5" href="#fn-ii-1-5" aria-label="Note 5">5</a></sup>
 @ 8ec7f109
@@ -43,5 +41,7 @@ Toute affirmation sur Jésus, de la prédication au cinéma et à la recherche, 
 <b>Les sources non chrétiennes.</b> Le « Testimonium Flavianum » se lit dans tous les manuscrits grecs sous une forme qu’un auteur juif n’aurait guère écrite (« il était le Christ » ; « il leur apparut vivant de nouveau le troisième jour »).
 @ c2f25a8b q
 Pline le Jeune (env. 112) décrit des chrétiens de Bithynie qui se réunissent avant l’aube à jour fixe et chantent « un hymne au Christ comme à un dieu » ( carmenque Christo quasi deo dicere, Ep. 10.96.7).
+@ 1168173f
+Pratiquement tous les historiens de l’Antiquité, quelles que soient leurs convictions religieuses, s’accordent à dire que Jésus a existé.
 @ 2e341f41
 La saison 2 en un coup d’œil

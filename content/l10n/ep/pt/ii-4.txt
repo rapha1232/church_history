@@ -1,6 +1,4 @@
 # ii-4 · português · traduzido do inglês com ajuda de IA
-@ 3d4146e2
-Antioquia
 @ 0bb9cd1e
 A comunidade de Jerusalém
 @ acfabcc9 b=bpm:GAL.2.9
@@ -9,6 +7,8 @@ A nossa principal fonte narrativa são os Atos, escritos pelo autor de Lucas, pr
 Os Atos distinguem os "hebreus" dos "<button type="button" class="gl" data-term="hellenists">helenistas</button>", crentes judeus de língua grega. Os Sete, entre eles Estêvão e Filipe, dirigiam os helenistas. A crítica de Estêvão ao Templo levou à sua morte (Atos 7) e a uma perseguição que dispersou os helenistas pela Samaria, Damasco e Antioquia. Paulo, fariseu de Tarso, estava entre os perseguidores antes da sua conversão (c. 33–36). <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 11ae99a2
 <b>Concílio de Jerusalém</b> — São Paulo, Cristo (como Salvador do mundo) e São Tiago Menor. Os painéis inferiores mostram São Paulo a ditar, Jesus no Templo e São Tiago no Concílio de…
+@ 3d4146e2
+Antioquia
 @ 8ff20907 b=bpm:ACT.11.26
 Em Antioquia, a terceira cidade do império, os crentes começaram a pregar aos não judeus, e os discípulos foram "chamados cristãos pela primeira vez" (Atos 11:26). Antioquia tornou-se a base das missões de Barnabé e Paulo.<sup class="fn"><a id="fnr-ii-4-2" href="#fn-ii-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ 77910e46

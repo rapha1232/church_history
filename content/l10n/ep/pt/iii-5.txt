@@ -1,6 +1,4 @@
 # iii-5 · português · traduzido do inglês com ajuda de IA
-@ b51fff9c
-Ireneu vinha da Ásia Menor e na juventude ouviu Policarpo.
 @ ea37bd02
 Ireneu vinha da Ásia Menor e na juventude ouviu Policarpo. Tornou-se bispo de Lião depois da perseguição de 177. A sua obra <em>Contra as heresias</em> (c. 180) é a primeira refutação completa de Valentim e de outros mestres. Estabeleceu três critérios que se tornaram fundamentais para o cristianismo posterior. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ 840569a2
@@ -31,6 +29,8 @@ Por que importa hoje
 O apelo de Ireneu à Escritura, à regra de fé e à sucessão continua a ser a espinha dorsal do modo como as Igrejas decidem o que conta como ensino autêntico.
 @ efa0357b
 Ideias principais
+@ b51fff9c
+Ireneu vinha da Ásia Menor e na juventude ouviu Policarpo.
 @ e9479ef9
 A teologia da "recapitulação" de Ireneu defendia que Cristo resume e restaura em si mesmo toda a história humana.
 @ baec3bcf

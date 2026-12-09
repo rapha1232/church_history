@@ -1,6 +1,4 @@
 # ii-5 · español · traducido del inglés con ayuda de IA
-@ 934b53b7
-Las cartas de Pablo son los documentos cristianos más antiguos, y una inscripción permite fechar en parte su trayectoria.
 @ 2b40cc52
 Las cartas de Pablo son los documentos cristianos más antiguos, y una inscripción permite fechar en parte su trayectoria. Una carta de Claudio hallada en Delfos nombra a Galión procónsul de Acaya y sitúa su mandato hacia 51–52. Hechos 18:12 pone a Pablo en Corinto ante Galión.<sup class="fn"><a id="fnr-ii-5-1" href="#fn-ii-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
 @ c2aaf2b9
@@ -39,5 +37,7 @@ Las cartas de Pablo se leen en casi todos los cultos cristianos; la Reforma y lo
 Lo esencial
 @ d3b436c9 b=rv1909:GAL.2.16,1CO.12.27
 <b>Qué cartas escribió Pablo.</b> La teología de Pablo se centraba en Cristo crucificado y resucitado; en la justificación por la fe, no por las "obras de la ley"; en la Iglesia como "cuerpo de Cristo"; en el Espíritu; y en la espera de la venida de Cristo.
+@ 934b53b7
+Las cartas de Pablo son los documentos cristianos más antiguos, y una inscripción permite fechar en parte su trayectoria.
 @ 2e341f41
 La temporada 2 de un vistazo

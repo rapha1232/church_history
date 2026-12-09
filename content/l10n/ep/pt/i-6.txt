@@ -1,6 +1,4 @@
 # i-6 · português · traduzido do inglês com ajuda de IA
-@ 61bd0711
-Galileia
 @ 6c8118e6
 Com a morte de Herodes (4 a.C.), Augusto dividiu o seu reino entre três filhos.<sup class="fn"><a id="fnr-i-6-1" href="#fn-i-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
 @ 495c011e
@@ -19,6 +17,8 @@ Pôncio Pilatos foi prefeito da Judeia de c. 26 a 36 d.C. Uma inscrição dedica
 O recenseamento de Quirino: um problema de datação
 @ 5b29b089 b=bpm:LUK.2.2
 Lucas 2:1–2 liga o nascimento de Jesus a um recenseamento feito "quando Quirino era governador da Síria". Josefo data o recenseamento da Judeia sob Quirino em 6 d.C., dez anos depois da morte de Herodes. Mateus e Lucas situam ambos o nascimento sob Herodes, portanto antes de 4 a.C. As harmonizações propostas incluem um governo anterior de Quirino ou uma tradução diferente do grego de Lucas. Nenhuma obteve aceitação geral. A maioria dos historiadores conclui que a cronologia de Lucas é confusa neste ponto.<sup class="fn"><a id="fnr-i-6-3" href="#fn-i-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> O nascimento de Jesus costuma situar-se c. 6–4 a.C. A própria era cristã (a.C./d.C.) foi calculada por Dionísio, o Exíguo, no século VI e está desfasada alguns anos.
+@ 61bd0711
+Galileia
 @ f1396175
 A Galileia era uma região sobretudo judaica, de aldeias e de duas cidades novas construídas por Antipas, Séforis e Tiberíades, que os Evangelhos nunca dizem que Jesus visitou. A arqueologia em Nazaré, Cafarnaum e Magdala (incluindo uma sinagoga do século I encontrada em 2009) mostra uma vida de aldeia judaica observante: vasos de pedra para a pureza ritual e tanques de imersão. Os estudiosos debatem a situação económica dos camponeses galileus e até que ponto a urbanização a agravou. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
 @ efa0357b

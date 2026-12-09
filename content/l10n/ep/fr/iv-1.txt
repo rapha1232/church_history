@@ -1,6 +1,4 @@
 # iv-1 · français · traduit de l’anglais avec l’aide de l’IA
-@ 3ac883f8
-Vers 300, les chrétiens formaient une minorité importante dans l’Empire romain, plus nombreux dans l’Orient de langue grecque et en Afrique du Nord que dans l’Occident latin.
 @ 8638cd44
 Vers 300, les chrétiens formaient une minorité importante dans l’Empire romain, plus nombreux dans l’Orient de langue grecque et en Afrique du Nord que dans l’Occident latin. Il est impossible de donner des chiffres précis. Les estimations souvent citées (environ 10 pour cent de la population, peut-être cinq à six millions de personnes) viennent de modélisations et non de décomptes, et doivent être prises comme des ordres de grandeur.<sup class="fn"><a id="fnr-iv-1-1" href="#fn-iv-1-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Preuves : Incertain">Incertain</button>
 @ faf11986
@@ -61,5 +59,7 @@ La persécution de Dioclétien encadre toujours la mémoire des martyrs et l’i
 <b>Les quatre édits.</b> À partir de février 303, le gouvernement tétrarchique de Dioclétien et de ses coempereurs publia une série de mesures :
 @ bc497b6d
 <b>L’édit de tolérance de Galère (311).</b> Ce n’est pas Constantin qui mit fin à la persécution, mais son principal artisan.
+@ 3ac883f8
+Vers 300, les chrétiens formaient une minorité importante dans l’Empire romain, plus nombreux dans l’Orient de langue grecque et en Afrique du Nord que dans l’Occident latin.
 @ 770c9dc9
 La saison 4 en un coup d’œil

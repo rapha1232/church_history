@@ -1,6 +1,4 @@
 # iii-11 · português · traduzido do inglês com ajuda de IA
-@ 62baa06d
-No tempo de Constantino, a Igreja já tinha uma estrutura institucional reconhecível, desenvolvida sem apoio do Estado.
 @ 5654a330
 No tempo de Constantino, a Igreja já tinha uma estrutura institucional reconhecível, desenvolvida sem apoio do Estado.<sup class="fn"><a id="fnr-iii-11-1" href="#fn-iii-11-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
 @ 368f0610
@@ -15,8 +13,6 @@ No tempo de Constantino, a Igreja já tinha uma estrutura institucional reconhec
 <strong>Caridade.</strong> Cuidado organizado de viúvas, órfãos, doentes, presos e mortos, como em Roma em 251 (cap. 8). Observadores pagãos, incluindo o imperador Juliano um século depois, comentaram-no.
 @ 39d1a8b4
 <strong>Dimensão.</strong> Por volta de 300, os cristãos eram talvez um décimo da população do império, distribuídos de forma desigual. É uma estimativa, não uma contagem (<a href="#iv-1">IV.1</a>).<sup class="fn"><a id="fnr-iii-11-2" href="#fn-iii-11-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
-@ 1a8bd1c1
-Esta é a Igreja que Constantino encontrou em 312: organizada, dividida pelas suas próprias disputas e habituada a resolvê-las por meio de bispos reunidos em concílio.
 @ d7137537
 Esta é a Igreja que Constantino encontrou em 312: organizada, dividida pelas suas próprias disputas e habituada a resolvê-las por meio de bispos reunidos em concílio. O <a href="#vol-iv">vol. IV</a> continua a história.
 @ dbba3500
@@ -39,5 +35,9 @@ Por que importa hoje
 A relação entre dioceses, metropolitas e sínodos continua a ser uma questão viva no diálogo católico-ortodoxo e nas disputas eclesiais sobre a autoridade.
 @ efa0357b
 Ideias principais
+@ 62baa06d
+No tempo de Constantino, a Igreja já tinha uma estrutura institucional reconhecível, desenvolvida sem apoio do Estado.
+@ 1a8bd1c1
+Esta é a Igreja que Constantino encontrou em 312: organizada, dividida pelas suas próprias disputas e habituada a resolvê-las por meio de bispos reunidos em concílio.
 @ baec3bcf
 A temporada 3 num relance

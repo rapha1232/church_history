@@ -1,6 +1,4 @@
 # iii-3 · français · traduit de l’anglais avec l’aide de l’IA
-@ 359382e5
-Dès le règne d’Hadrien, des chrétiens cultivés adressèrent des « apologies » (défenses) aux empereurs et au public.
 @ 64fd5759
 Dès le règne d’Hadrien, des chrétiens cultivés adressèrent des « apologies » (défenses) aux empereurs et au public.<sup class="fn"><a id="fnr-iii-3-1" href="#fn-iii-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Parmi les principaux auteurs :
 @ aa9eab56
@@ -45,6 +43,8 @@ Pourquoi c’est important aujourd’hui
 Les apologistes ont ouvert le long dialogue du christianisme avec la philosophie et la raison publique, un dialogue que poursuit chaque tentative d’expliquer la foi en public.
 @ efa0357b
 À retenir
+@ 359382e5
+Dès le règne d’Hadrien, des chrétiens cultivés adressèrent des « apologies » (défenses) aux empereurs et au public.
 @ c473daf9
 Les apologistes répondirent aux accusations d’athéisme, d’immoralité et de déloyauté.
 @ 1eb7cbd1

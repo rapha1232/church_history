@@ -1,10 +1,6 @@
 # ii-7 · español · traducido del inglés con ayuda de IA
-@ fbba0bd7
-La revuelta judía contra Roma (66–73/74) terminó con la destrucción de Jerusalén y del Templo por Tito en el año 70.
 @ fd3f6ed0
 La revuelta judía contra Roma (66–73/74) terminó con la destrucción de Jerusalén y del Templo por Tito en el año 70. Josefo, que cambió de bando durante la guerra, es la fuente principal.<sup class="fn"><a id="fnr-ii-7-1" href="#fn-ii-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Una tradición posterior (Eusebio, <em>HE</em> 3.5) dice que los cristianos de Jerusalén huyeron a Pela, al otro lado del Jordán. Algunos estudiosos dudan de este relato.<sup class="fn"><a id="fnr-ii-7-2" href="#fn-ii-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
-@ b2d33417
-Sin el Templo, el judaísmo se reorganizó en torno al estudio de la Torá y a la sinagoga, bajo sabios asociados tradicionalmente con Yavne (Jamnia).
 @ 1a2dc8a1
 Sin el Templo, el judaísmo se reorganizó en torno al estudio de la Torá y a la sinagoga, bajo sabios asociados tradicionalmente con Yavne (Jamnia). Así nació el judaísmo rabínico. Una segunda revuelta bajo Simón bar Kosiba ("Bar Kojba", 132–135) llevó a Adriano a refundar Jerusalén como la colonia pagana Aelia Capitolina, en la que se prohibió entrar a los judíos.<sup class="fn"><a id="fnr-ii-7-3" href="#fn-ii-7-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Desde entonces la Iglesia de Jerusalén tuvo obispos gentiles (Eusebio, <em>HE</em> 4.6).
 @ 48d24389
@@ -43,5 +39,9 @@ La separación entre judíos y cristianos está detrás de siglos de tensión y 
 Lo esencial
 @ f2ef4b8c
 <b>Cómo y cuándo se separaron cristianismo y judaísmo.</b> Los relatos antiguos fechaban una ruptura decisiva hacia 85–90, citando un supuesto "Concilio de Jamnia" que habría fijado el canon hebreo, y la "Bendición contra los herejes" ( Birkat ha-Minim ) de la oración sinagogal, que se decía dirigida contra los cristianos.
+@ fbba0bd7
+La revuelta judía contra Roma (66–73/74) terminó con la destrucción de Jerusalén y del Templo por Tito en el año 70.
+@ b2d33417
+Sin el Templo, el judaísmo se reorganizó en torno al estudio de la Torá y a la sinagoga, bajo sabios asociados tradicionalmente con Yavne (Jamnia).
 @ 2e341f41
 La temporada 2 de un vistazo

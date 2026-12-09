@@ -1,0 +1,51 @@
+# v-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ 06ef9334
+Pendant des siècles, les auteurs occidentaux et byzantins ont appelé les Églises anti<button type="button" class="gl" data-term="chalcedonian">chalcédoniennes</button> « <button type="button" class="gl" data-term="monophysite">monophysites</button> », c’est-à-dire « ceux qui tiennent une seule nature », et les ont traitées comme des disciples d’Eutychès. La recherche historique et œcuménique moderne rejette ces deux identifications. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 3338f02e
+Le préfixe compte. <em>Mia</em> (μία) signifie « une » au sens d’une seule réalité unie. <em>Monos</em> (μόνος) suggère « une seule, isolée ». Les Églises orthodoxes orientales emploient « <button type="button" class="gl" data-term="miaphysite">miaphysite</button> » et rejettent « monophysite ». La distinction n’est pas un plaidoyer moderne. Sévère d’Antioche écrivit longuement contre l’eutychien Serge le Grammairien et contre les julianistes, qui tenaient que le corps du Christ était incorruptible avant la résurrection. Ce faisant, il défendit la réalité de la nature, de l’activité et de la souffrance humaines du Christ.<sup class="fn"><a id="fnr-v-3-1" href="#fn-v-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 4a1ce704
+Pourquoi la division s’est-elle produite ?
+@ fd3fc5d1
+Les historiens pèsent plusieurs facteurs. Leur importance relative reste débattue. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ deaa6d03
+<strong>Théologie et terminologie.</strong> Les partis employaient <em>physis</em> en des sens différents (<a href="#iv-terms">termes clés</a>). Chacun entendait la formule de l’autre comme une hérésie : « deux natures » comme division <button type="button" class="gl" data-term="nestorian">nestorienne</button>, « une nature » comme confusion eutychienne. Les dialogues modernes ont conclu que le désaccord était largement verbal, tout en reconnaissant de réelles différences d’accent.
+@ 6e4b346a
+<strong>Fidélité à Cyrille et à Alexandrie.</strong> En Égypte, la déposition de Dioscore à Chalcédoine fut ressentie comme une attaque contre le siège et l’héritage de Cyrille.
+@ 71ce61f2
+<strong>Contrainte impériale.</strong> L’installation forcée d’évêques chalcédoniens, parfois avec des troupes, durcit la résistance et associa Chalcédoine au pouvoir impérial. D’où le nom de « <button type="button" class="gl" data-term="melkite">melkites</button> » (« impériaux ») donné aux chalcédoniens d’Orient.
+@ 2471746b
+<strong>Langue et identité régionale.</strong> Une théorie ancienne voyait dans les schismes l’expression d’un « nationalisme » copte et syrien contre la domination grecque. A. H. M. Jones et W. H. C. Frend en ont débattu des années 1950 aux années 1970, et la plupart des historiens la jugent aujourd’hui anachronique. Des chefs antichalcédoniens comme Sévère et Timothée Élure écrivaient en grec et se voyaient comme la véritable Église de l’empire. La langue et la région ont toutefois marqué la manière dont les communautés se souvinrent ensuite des conciles.<sup class="fn"><a id="fnr-v-3-2" href="#fn-v-3-2" aria-label="Note 2">2</a></sup>
+@ 4845705c
+<strong>Juridiction.</strong> Le canon 28 de Chalcédoine et sa réorganisation des juridictions d’Antioche et de Jérusalem donnèrent une expression doctrinale à des griefs politico-ecclésiastiques.
+@ ad7e68e4
+<strong>Les conquêtes arabes</strong> figèrent la division en mettant fin au pouvoir impérial d’imposer ou de négocier l’union.
+@ dbba3500
+En profondeur
+@ 19bb62aa
+Une nature, deux natures : pourquoi les mots comptent encore
+@ 7f829495 q
+Cyrille d’Alexandrie employait souvent l’expression &#x27;une seule nature incarnée (mia <button type="button" class="gl" data-term="physis">physis</button>) du Dieu Verbe&#x27;. Il voulait dire que le Christ est une seule réalité vivante, le Verbe éternel devenu pleinement humain, et non deux sujets réunis. L’expression, que Cyrille croyait venir d’Athanase, provenait en fait d’Apollinaire.
+@ 9cd888a8 q
+Eutychès, archimandrite de Constantinople, alla plus loin en disant qu’après l’union l’humanité du Christ n’était pas &#x27;de même substance que nous&#x27;. Il fut condamné en 448, puis à Chalcédoine en 451, dont la définition confessa le Christ &#x27;en deux natures, sans confusion, sans changement, sans division, sans séparation&#x27;.
+@ fb9b3b3e
+Les Églises qui rejetèrent Chalcédoine, dont les traditions copte, syriaque, arménienne et éthiopienne, rejetèrent aussi Eutychès. Elles estimaient que &#x27;en deux natures&#x27; risquait de diviser le Christ, comme Nestorius avait paru le faire. Les savants les appellent aujourd’hui d’ordinaire &#x27;miaphysites&#x27; plutôt que &#x27;monophysites&#x27;, terme que leurs adversaires employaient pour insinuer l’eutychianisme. L’Église de l’Orient, qui insistait le plus fortement sur les deux natures, est dite &#x27;<button type="button" class="gl" data-term="dyophysite">dyophysite</button>&#x27;.
+@ d6d7d2e0
+Une partie du problème tenait au langage : physis, <button type="button" class="gl" data-term="hypostasis">hypostase</button> et <button type="button" class="gl" data-term="prosopon">prosopon</button> avaient des sens différents selon les auteurs, et les termes grecs, syriaques et coptes ne se correspondaient pas exactement. La politique compta aussi : la rivalité entre Alexandrie et Constantinople, et la pression impériale. Depuis les années 1960, les dialogues officiels ont conclu que les Églises chalcédoniennes et non chalcédoniennes confessent la même foi en des mots différents.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 0c2c153e
+Reconnaître que des mots différents peuvent exprimer la même foi est la méthode des accords œcuméniques d’aujourd’hui.
+@ efa0357b
+À retenir
+@ b2c9b009
+<b>Pourquoi la division s’est-elle produite ?</b> Les historiens pèsent plusieurs facteurs. Leur importance relative reste débattue.
+@ 823d24cc
+Pendant des siècles, les auteurs occidentaux et byzantins ont appelé les Églises antichalcédoniennes &quot;monophysites&quot;, c’est-à-dire &quot;ceux qui tiennent une seule nature&quot;, et les ont traitées comme des disciples d’Eutychès.
+@ 86b29a9b
+Le préfixe compte. Mia (μία) signifie &quot;une&quot; au sens d’une seule réalité unie.
+@ 62b72f5d
+La saison 5 en un coup d’œil

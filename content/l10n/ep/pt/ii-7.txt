@@ -1,10 +1,6 @@
 # ii-7 · português · traduzido do inglês com ajuda de IA
-@ fbba0bd7
-A revolta judaica contra Roma (66–73/74) terminou com a destruição de Jerusalém e do Templo por Tito no ano 70.
 @ fd3f6ed0
 A revolta judaica contra Roma (66–73/74) terminou com a destruição de Jerusalém e do Templo por Tito no ano 70. Josefo, que mudou de lado durante a guerra, é a fonte principal.<sup class="fn"><a id="fnr-ii-7-1" href="#fn-ii-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Uma tradição posterior (Eusébio, <em>HE</em> 3.5) diz que os cristãos de Jerusalém fugiram para Pela, do outro lado do Jordão. Alguns estudiosos duvidam deste relato.<sup class="fn"><a id="fnr-ii-7-2" href="#fn-ii-7-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
-@ b2d33417
-Sem o Templo, o judaísmo reorganizou-se em torno do estudo da Torá e da sinagoga, sob sábios tradicionalmente associados a Yavne (Jâmnia).
 @ 1a2dc8a1
 Sem o Templo, o judaísmo reorganizou-se em torno do estudo da Torá e da sinagoga, sob sábios tradicionalmente associados a Yavne (Jâmnia). Assim nasceu o judaísmo rabínico. Uma segunda revolta sob Simão bar Kosiba ("Bar Kochba", 132–135) levou Adriano a refundar Jerusalém como a colónia pagã Aelia Capitolina, onde os judeus foram proibidos de entrar.<sup class="fn"><a id="fnr-ii-7-3" href="#fn-ii-7-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> A partir daí a Igreja de Jerusalém teve bispos gentios (Eusébio, <em>HE</em> 4.6).
 @ 48d24389
@@ -43,5 +39,9 @@ A separação entre judeus e cristãos está por detrás de séculos de tensão 
 Ideias principais
 @ f2ef4b8c
 <b>Como e quando se separaram cristianismo e judaísmo.</b> Os relatos mais antigos datavam uma rutura decisiva de c. 85–90, citando um suposto "Concílio de Jâmnia" que teria fixado o cânone hebraico, e a "Bênção contra os hereges" ( Birkat ha-Minim ) da oração sinagogal, que se dizia visar os cristãos.
+@ fbba0bd7
+A revolta judaica contra Roma (66–73/74) terminou com a destruição de Jerusalém e do Templo por Tito no ano 70.
+@ b2d33417
+Sem o Templo, o judaísmo reorganizou-se em torno do estudo da Torá e da sinagoga, sob sábios tradicionalmente associados a Yavne (Jâmnia).
 @ 2e341f41
 A temporada 2 num relance

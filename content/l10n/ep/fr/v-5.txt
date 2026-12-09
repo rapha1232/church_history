@@ -1,0 +1,63 @@
+# v-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ c3c0cdef
+À partir des années 1960, des théologiens des Églises orientales séparées et de l’Église catholique réexaminèrent les controverses du Ve siècle. Ils trouvèrent un accord substantiel dans la foi derrière les formules opposées. Les dialogues n’ont pas rétabli la communion, car les questions de l’autorité, de la <button type="button" class="gl" data-term="reception">réception</button> des conciles et du statut des personnes anathématisées par l’une des parties restent ouvertes. Mais ils ont changé la position officielle de plusieurs Églises envers les autres. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ cb075e5c
+Orthodoxes byzantins et orthodoxes orientaux
+@ 337bba0b
+<strong>Aarhus (1964), Bristol (1967), Genève (1970), Addis-Abeba (1971).</strong> Des consultations non officielles, tenues en lien avec le Conseil œcuménique des Églises, conclurent que les deux familles partagent la même foi christologique.
+@ 2a392371
+<strong>Commission mixte officielle.</strong> Sa Première Déclaration commune (monastère d’Anba Bishoy, Égypte, 1989) et sa Seconde Déclaration commune (Chambésy, 1990) déclarèrent les deux familles fidèles à la même christologie orthodoxe. Elles proposèrent de lever les anathèmes prononcés contre les conciles et les pères de l’autre partie. En 2026, les Églises n’ont pas mis en œuvre cette proposition par un acte commun de réception.<sup class="fn"><a id="fnr-v-5-1" href="#fn-v-5-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ fe0c56fd
+Catholiques et orthodoxes orientaux
+@ 34dc3eaa
+<strong>10 mai 1973.</strong> Le pape Paul VI et le pape copte Chenouda III signèrent une déclaration commune de foi au Christ.
+@ 755132c0
+<strong>23 juin 1984.</strong> Le pape Jean-Paul II et le <button type="button" class="gl" data-term="patriarch">patriarche</button> syriaque orthodoxe Ignace Zakka Ier Iwas firent de même. Leur déclaration permettait aussi un partage sacramentel pastoral limité en cas de nécessité.
+@ 86fda0bc
+<strong>13 décembre 1996.</strong> Jean-Paul II et le <button type="button" class="gl" data-term="catholicos">catholicos</button> arménien Karékine Ier.
+@ 16c0d423
+<strong>Depuis 2003.</strong> Une Commission internationale mixte officielle se réunit régulièrement. Son comité exécutif s’est réuni à Rome les 12 et 13 mai 2026 pour faire le bilan de vingt ans de dialogue.<sup class="fn"><a id="fnr-v-5-2" href="#fn-v-5-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 1c109589
+Catholiques et Église assyrienne de l’Orient
+@ 32301bfe q
+Le 11 novembre 1994, le pape Jean-Paul II et le catholicos-patriarche Mar Dinkha IV signèrent une <em>Déclaration christologique commune</em>. Elle affirmait que le titre catholique « Mère de Dieu » et le titre assyrien « Mère du Christ notre Dieu et Sauveur » expriment la même foi :
+@ d18c02a2 q
+Nous reconnaissons tous deux la légitimité et la justesse de ces expressions de la même foi…
+@ efe99ac1
+La déclaration attribue surtout les divisions passées à des malentendus. Elle n’établit pas la pleine communion. En 2001, le Saint-Siège reconnut la validité de l’antique Anaphore d’Addaï et Mari, une prière eucharistique dépourvue de récit explicite de l’institution, dans des orientations pour le partage eucharistique entre l’Église catholique chaldéenne et l’Église assyrienne. Une commission mixte continue de se réunir ; sa dix-septième plénière s’est tenue à Rome les 27 et 28 octobre 2025.<sup class="fn"><a id="fnr-v-5-3" href="#fn-v-5-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dfb3437e
+Ce que les dialogues ont fait et n’ont pas fait
+@ ff835e67
+<strong>Ils ont :</strong> établi que les formules christologiques de 431 et 451 ne doivent pas forcément être lues comme des confessions contradictoires.
+@ 7f78faa1
+<strong>Ils n’ont pas :</strong> réglé le statut des conciles eux-mêmes, ni celui des figures vénérées par une partie et anathématisées par l’autre (Dioscore et Sévère ; Léon ; Nestorius et Théodore), ni les questions d’autorité dans l’Église.
+@ dbba3500
+En profondeur
+@ aa762616
+Comment les anciennes divisions christologiques ont été revisitées
+@ 0710c778 q
+Les consultations non officielles entre théologiens orthodoxes byzantins et orthodoxes orientaux commencèrent à Aarhus en 1964. Les déclarations communes de la commission mixte officielle de 1989 et 1990 (Chambésy) affirmèrent que les deux familles avaient &#x27;toujours loyalement gardé la même authentique foi christologique orthodoxe&#x27;, malgré des termes différents. Aucune des parties n’a encore formellement levé tous les anathèmes historiques.
+@ 4e65696b q
+En 1973, le pape Paul VI et le pape copte Chenouda III signèrent une déclaration commune confessant le Christ comme &#x27;Dieu parfait quant à sa divinité, homme parfait quant à son humanité&#x27;, unis &#x27;sans mélange, sans commixtion, sans confusion&#x27;. Des déclarations semblables suivirent avec le patriarche syriaque orthodoxe (1984) et le catholicos arménien (1996).
+@ 899c88e0
+En 1994, le pape Jean-Paul II et Mar Dinkha IV, de l’Église assyrienne de l’Orient, signèrent une Déclaration christologique commune. Chaque partie reconnut comme légitimes les expressions de foi au Christ de l’autre, tout en admettant que les Assyriens n’emploient pas le titre &#x27;Mère de Dieu&#x27;.
+@ 4c2395d4
+En 2001, Rome alla plus loin et reconnut la validité de l’<button type="button" class="gl" data-term="eucharist">eucharistie</button> célébrée avec l’antique Anaphore d’Addaï et Mari, qui ne comporte pas de paroles explicites de l’institution. Une commission internationale mixte entre l’Église catholique et les Églises orthodoxes orientales se réunit chaque année depuis 2003.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ d5383c4f
+Les dialogues menés depuis les années 1970 ont produit des déclarations communes sur le Christ entre des Églises divisées depuis le Ve siècle.
+@ efa0357b
+À retenir
+@ c9369913
+À partir des années 1960, des théologiens des Églises orientales séparées et de l’Église catholique réexaminèrent les controverses du Ve siècle.
+@ 70dc54d5
+Le 11 novembre 1994, le pape Jean-Paul II et le catholicos-patriarche Mar Dinkha IV signèrent une Déclaration christologique commune.
+@ 1255c50e
+La déclaration attribue surtout les divisions passées à des malentendus.
+@ 62b72f5d
+La saison 5 en un coup d’œil

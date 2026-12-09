@@ -1,10 +1,8 @@
 # iv-7 · português · traduzido do inglês com ajuda de IA
-@ 0f220d50
-Atanásio
-@ ab59ecd2
-Niceia não pôs fim à controvérsia. Durante uma geração, o seu credo raramente foi invocado.
 @ 8f7017e3
 Niceia não pôs fim à controvérsia. Durante uma geração, o seu credo raramente foi invocado. A luta que se seguiu teve tanto a ver com pessoas, concílios e favor imperial como com doutrina.
+@ 0f220d50
+Atanásio
 @ c4740bb2
 Atanásio assistira a Niceia como diácono de Alexandre e tornou-se bispo de Alexandria em 328. Foi exilado cinco vezes: por Constantino em 335, depois de o concílio de Tiro o ter condenado por acusações disciplinares; e de novo em 339, 356, 362 e 365. Passou cerca de dezassete dos seus quarenta e cinco anos de episcopado longe da sua sé.<sup class="fn"><a id="fnr-iv-7-1" href="#fn-iv-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> O seu argumento teológico assentava na salvação. Só quem é verdadeiramente Deus pode unir a humanidade a Deus:
 @ 81dbc77d q
@@ -45,5 +43,7 @@ Ideias principais
 <b>Atanásio.</b> Atanásio assistira a Niceia como diácono de Alexandre e tornou-se bispo de Alexandria em 328.
 @ 670b512f
 <b>Os partidos teológicos.</b> Após a morte de Constantino (337), o império foi dividido entre os seus filhos.
+@ ab59ecd2
+Niceia não pôs fim à controvérsia. Durante uma geração, o seu credo raramente foi invocado.
 @ 770c9dc9
 A temporada 4 num relance

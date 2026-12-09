@@ -1,14 +1,8 @@
 # ii-2 · español · traducido del inglés con ayuda de IA
-@ be043c8f
-La reconstrucción histórica de Jesús emplea criterios para sopesar el material de los Evangelios.
 @ da4a9300
 La reconstrucción histórica de Jesús emplea criterios para sopesar el material de los Evangelios. Los más conocidos son la atestación múltiple, la dificultad (lo que la Iglesia primitiva no habría inventado), la desemejanza, la coherencia y la verosimilitud en un ambiente judío del siglo I. En las últimas décadas varios estudiosos han criticado estos criterios por demasiado mecánicos y han propuesto enfoques basados en la memoria social. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Tres "búsquedas" sucesivas del Jesús histórico han producido retratos muy distintos: un profeta <button type="button" class="gl" data-term="apocalyptic">apocalíptico</button> (Albert Schweitzer; E. P. Sanders; Dale Allison), un maestro de sabiduría y crítico social (el Jesus Seminar; J. D. Crossan), un profeta de la restauración de Israel (N. T. Wright). Existe, sin embargo, una amplia zona de acuerdo.<sup class="fn"><a id="fnr-ii-2-1" href="#fn-ii-2-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
-@ a17a85b9
-Los cuatro Evangelios sitúan la crucifixión un viernes, en la Pascua.
 @ dba63a7f
 Los cuatro Evangelios sitúan la crucifixión un viernes, en la Pascua. Los sinópticos hacen de la Última Cena una cena pascual (15 de nisán). Juan sitúa la muerte en el día de la preparación (14 de nisán), cuando se sacrificaban los corderos pascuales. Los cálculos astronómicos del calendario judío dan como fechas más probables el 7 de abril del año 30 o el 3 de abril del año 33, teniendo en cuenta el mandato de Pilato (26–36) y el de Caifás (18–36). Los estudiosos están divididos. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
-@ e2e8cc6a
-La doctrina cristiana afirma más de lo que la historia puede mostrar: que Jesús era el Hijo eterno de Dios hecho carne, sin pecado, y que su muerte fue un sacrificio por el mundo.
 @ c899030b
 La doctrina cristiana afirma más de lo que la historia puede mostrar: que Jesús era el Hijo eterno de Dios hecho carne, sin pecado, y que su muerte fue un sacrificio por el mundo. Estas afirmaciones doctrinales (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidencia: Afirmación doctrinal">Afirmación doctrinal</button>) y su desarrollo son el tema de los volúmenes III–VI.
 @ dbba3500
@@ -33,5 +27,11 @@ Por qué importa hoy
 Los retratos de Jesús que hacen los historiadores moldean el debate público y el diálogo interreligioso, y desafían a los creyentes a relacionar al Jesús de la historia con el Cristo de la fe.
 @ efa0357b
 Lo esencial
+@ be043c8f
+La reconstrucción histórica de Jesús emplea criterios para sopesar el material de los Evangelios.
+@ a17a85b9
+Los cuatro Evangelios sitúan la crucifixión un viernes, en la Pascua.
+@ e2e8cc6a
+La doctrina cristiana afirma más de lo que la historia puede mostrar: que Jesús era el Hijo eterno de Dios hecho carne, sin pecado, y que su muerte fue un sacrificio por el mundo.
 @ 2e341f41
 La temporada 2 de un vistazo

@@ -1,6 +1,4 @@
 # iv-3 · español · traducido del inglés con ayuda de IA
-@ 4055628f
-En febrero de 313, Constantino y Licinio, que gobernaba los Balcanes y pronto tomaría Oriente, se reunieron en Milán.
 @ cff60e6e
 En febrero de 313, Constantino y Licinio, que gobernaba los Balcanes y pronto tomaría Oriente, se reunieron en Milán. Licinio se casó con la media hermana de Constantino, y ambos acordaron una política religiosa común. Lo que se llama "Edicto de Milán" no fue un edicto ni se promulgó en Milán. El texto conservado es una carta de instrucciones a los gobernadores provinciales que Licinio publicó en Oriente tras derrotar a Maximino Daya. Lactancio da la versión latina tal como se fijó en Nicomedia en junio de 313; Eusebio da una versión griega.<sup class="fn"><a id="fnr-iv-3-1" href="#fn-iv-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 54b0748e q
@@ -33,6 +31,8 @@ Por qué importa hoy
 La libertad religiosa, la tolerancia y la neutralidad del Estado en materia de fe se remontan a argumentos planteados aquí por primera vez.
 @ efa0357b
 Lo esencial
+@ 4055628f
+En febrero de 313, Constantino y Licinio, que gobernaba los Balcanes y pronto tomaría Oriente, se reunieron en Milán.
 @ 49098619 q
 El documento destaca por su principio general de libertad religiosa, que se extiende expresamente a "todos los demás", y por ordenar que los bienes eclesiásticos confiscados se devolvieran a las comunidades cristianas, a costa del Estado cuando fuera necesario.
 @ 770c9dc9

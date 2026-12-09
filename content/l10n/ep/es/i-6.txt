@@ -1,6 +1,4 @@
 # i-6 · español · traducido del inglés con ayuda de IA
-@ 61bd0711
-Galilea
 @ 6c8118e6
 A la muerte de Herodes (4 a. C.), Augusto repartió su reino entre tres hijos.<sup class="fn"><a id="fnr-i-6-1" href="#fn-i-6-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
 @ 495c011e
@@ -19,6 +17,8 @@ Poncio Pilato fue prefecto de Judea desde c. 26 hasta 36 d. C. Una inscripción 
 El censo de Quirinio: un problema de fechas
 @ 5b29b089 b=rv1909:LUK.2.2
 Lucas 2:1–2 vincula el nacimiento de Jesús con un empadronamiento hecho "siendo Cirenio gobernador de la Siria" (es decir, Quirinio). Josefo fecha el censo de Judea bajo Quirinio en el año 6 d. C., diez años después de la muerte de Herodes. Mateo y Lucas sitúan ambos el nacimiento bajo Herodes, es decir, antes del 4 a. C. Las armonizaciones propuestas incluyen un gobierno anterior de Quirinio o otra traducción del griego de Lucas. Ninguna ha logrado una aceptación general. La mayoría de los historiadores concluye que la cronología de Lucas es confusa en este punto.<sup class="fn"><a id="fnr-i-6-3" href="#fn-i-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> El nacimiento de Jesús suele situarse c. 6–4 a. C. La propia era cristiana (a. C./d. C.) la calculó Dionisio el Exiguo en el siglo VI, y tiene un desfase de unos pocos años.
+@ 61bd0711
+Galilea
 @ f1396175
 Galilea era una región mayoritariamente judía de aldeas y de dos ciudades nuevas construidas por Antipas, Séforis y Tiberíades, que según los Evangelios Jesús nunca visitó. La arqueología en Nazaret, Cafarnaún y Magdala (incluida una sinagoga del siglo I hallada en 2009) muestra una vida aldeana judía observante: vasijas de piedra para la pureza ritual y piscinas de inmersión. Los estudiosos discuten la situación económica de los campesinos galileos y hasta qué punto la urbanización la agravó. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
 @ efa0357b

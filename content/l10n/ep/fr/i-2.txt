@@ -1,6 +1,4 @@
 # i-2 · français · traduit de l'anglais avec l'aide de l'IA
-@ a37ad99b
-L’exil à Babylone (587/6–539 av. J.-C.) fut la crise fondatrice du judaïsme ancien.
 @ 8d84b9ed
 L’exil à Babylone (587/6–539 av. J.-C.) fut la crise fondatrice du judaïsme ancien. Sans terre, sans roi ni Temple, les exilés préservèrent leur identité par la loi, le sabbat, la circoncision, et par la collecte et la rédaction de leurs traditions. Beaucoup de spécialistes datent une grande partie de la rédaction de la Torah, des livres historiques et des prophètes de l’exil et de la période perse qui suivit. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 17c4f579 b=lsg1910:ISA.45.1
@@ -13,8 +11,6 @@ L’exil à Babylone (587/6–539 av. J.-C.) fut la crise fondatrice du judaïsm
 <strong>La diaspora.</strong> Beaucoup de Juifs restèrent en Babylonie, à l’origine d’un grand centre d’étude juif. D’autres s’établirent en Égypte. Les papyrus araméens d’Éléphantine, une garnison sur le Nil (Ve siècle av. J.-C.), montrent une communauté juive dotée de son propre temple, en correspondance avec Jérusalem.<sup class="fn"><a id="fnr-i-2-2" href="#fn-i-2-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ 0b0eadde
 <strong>Les Samaritains</strong> adoraient le même Dieu, s’en tenaient à la Torah et avaient leur propre sanctuaire sur le mont Garizim. La tension entre eux et les Judéens forme l’arrière-plan de récits évangéliques comme la parabole du bon Samaritain.<sup class="fn"><a id="fnr-i-2-3" href="#fn-i-2-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
-@ 98459f88
-À la fin de la période perse, la Torah (le Pentateuque) faisait très probablement autorité à Jérusalem.
 @ aa97017a
 À la fin de la période perse, la Torah (le Pentateuque) faisait très probablement autorité à Jérusalem. Le recueil des « Prophètes » prenait forme. D’autres écrits, les futurs « Écrits », circulaient sans liste fixe. La clôture du canon hébreu est traitée au <a href="#ii-9">vol. II, chap. 9</a>. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ dbba3500
@@ -39,5 +35,9 @@ Pourquoi c’est important aujourd’hui
 L’idée d’un peuple défini par l’Écriture, la synagogue et la loi plutôt que par le roi et le Temple, qui prit forme pendant l’exil, est le modèle du judaïsme et de l’Église.
 @ efa0357b
 À retenir
+@ a37ad99b
+L’exil à Babylone (587/6–539 av. J.-C.) fut la crise fondatrice du judaïsme ancien.
+@ 98459f88
+À la fin de la période perse, la Torah (le Pentateuque) faisait très probablement autorité à Jérusalem.
 @ f4231294
 La saison 1 en un coup d’œil

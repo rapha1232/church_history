@@ -1,6 +1,4 @@
 # i-5 · español · traducido del inglés con ayuda de IA
-@ 93e026b7
-La victoria de Augusto en Accio (31 a. C.) puso todo el Mediterráneo bajo un solo gobernante.
 @ b16c6415
 La victoria de Augusto en Accio (31 a. C.) puso todo el Mediterráneo bajo un solo gobernante. La primera misión cristiana dependió de lo que vino después: la "paz romana", las calzadas y las rutas marítimas, ciudades unidas por el comercio y el griego como lengua común (la <em>koiné</em>) de Roma a Siria.<sup class="fn"><a id="fnr-i-5-1" href="#fn-i-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 9e5cf988
@@ -53,6 +51,8 @@ El vocabulario cristiano sobre Dios, el alma y la virtud fue moldeado por la fil
 Ideas clave
 @ b552078d
 <b>La filosofía.</b> Las personas cultas buscaban en la filosofía respuestas sobre Dios, el alma y la vida buena.
+@ 93e026b7
+La victoria de Augusto en Accio (31 a. C.) puso todo el Mediterráneo bajo un solo gobernante.
 @ d25b1d7c
 Hasta qué punto el cristianismo se "helenizó" fue una cuestión célebre de la investigación antigua (Adolf von Harnack).
 @ f4231294

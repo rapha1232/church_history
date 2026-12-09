@@ -1,6 +1,4 @@
 # i-6 · français · traduit de l’anglais avec l’aide de l’IA
-@ 61bd0711
-La Galilée
 @ 6c8118e6
 À la mort d’Hérode (4 av. J.-C.), Auguste partagea son royaume entre trois fils.<sup class="fn"><a id="fnr-i-6-1" href="#fn-i-6-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ 495c011e
@@ -19,6 +17,8 @@ Ponce Pilate fut préfet de Judée d’env. 26 à 36 apr. J.-C. Une inscription 
 Le recensement de Quirinius : un problème de datation
 @ 5b29b089 b=lsg1910:LUK.2.2
 Luc 2,1–2 rattache la naissance de Jésus à un recensement qui eut lieu « pendant que Quirinius était gouverneur de Syrie ». Josèphe date le recensement de la Judée sous Quirinius de 6 apr. J.-C., dix ans après la mort d’Hérode. Matthieu et Luc placent tous deux la naissance sous Hérode, donc avant 4 av. J.-C. Parmi les harmonisations proposées figurent un gouvernement antérieur de Quirinius ou une autre traduction du grec de Luc. Aucune n’a été généralement acceptée. La plupart des historiens concluent que la chronologie de Luc est confuse sur ce point.<sup class="fn"><a id="fnr-i-6-3" href="#fn-i-6-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> On situe d’ordinaire la naissance de Jésus vers 6–4 av. J.-C. L’ère chrétienne elle-même (av./apr. J.-C.) fut calculée par Denys le Petit au VIᵉ siècle et se trompe de quelques années.
+@ 61bd0711
+La Galilée
 @ f1396175
 La Galilée était une région majoritairement juive, faite de villages et de deux villes nouvelles bâties par Antipas, Sepphoris et Tibériade, où les Évangiles ne mentionnent jamais de visite de Jésus. L’archéologie à Nazareth, Capharnaüm et Magdala (dont une synagogue du Iᵉʳ siècle découverte en 2009) montre une vie villageoise juive pratiquante : vases de pierre pour la pureté rituelle et bassins d’immersion. Les spécialistes débattent de la situation économique des paysans galiléens et de la mesure dans laquelle l’urbanisation l’a aggravée. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
 @ efa0357b

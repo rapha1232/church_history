@@ -1,6 +1,4 @@
 # ii-4 · español · traducido del inglés con ayuda de IA
-@ 3d4146e2
-Antioquía
 @ 0bb9cd1e
 La comunidad de Jerusalén
 @ acfabcc9 b=rv1909:GAL.2.9
@@ -9,6 +7,8 @@ Nuestra principal fuente narrativa son los Hechos, escritos por el autor de Luca
 Los Hechos distinguen a los "hebreos" de los "<button type="button" class="gl" data-term="hellenists">helenistas</button>", creyentes judíos de lengua griega. Los Siete, entre ellos Esteban y Felipe, dirigían a los helenistas. La crítica de Esteban al Templo le costó la muerte (Hechos 7) y provocó una persecución que dispersó a los helenistas hacia Samaria, Damasco y Antioquía. Pablo, fariseo de Tarso, estaba entre los perseguidores antes de su conversión (c. 33–36). <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
 @ 11ae99a2
 <b>Concilio de Jerusalén</b> — San Pablo, Cristo (como Salvador del mundo) y Santiago el Menor. Los paneles inferiores muestran a san Pablo dictando, a Jesús en el Templo y a Santiago en el Concilio de…
+@ 3d4146e2
+Antioquía
 @ 8ff20907 b=rv1909:ACT.11.26
 En Antioquía, la tercera ciudad del imperio, los creyentes empezaron a predicar a los no judíos, y los discípulos fueron llamados "Cristianos" por primera vez (Hechos 11:26). Antioquía se convirtió en la base de las misiones de Bernabé y Pablo.<sup class="fn"><a id="fnr-ii-4-2" href="#fn-ii-4-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
 @ 77910e46

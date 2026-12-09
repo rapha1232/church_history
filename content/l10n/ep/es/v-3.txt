@@ -1,0 +1,51 @@
+# v-3 · español · traducido del inglés con ayuda de IA
+@ 06ef9334
+Durante siglos los autores occidentales y bizantinos llamaron a las Iglesias anti<button type="button" class="gl" data-term="chalcedonian">calcedonianas</button> "<button type="button" class="gl" data-term="monophysite">monofisitas</button>", es decir, "los que sostienen una sola naturaleza", y las trataron como seguidoras de Eutiques. La investigación histórica y ecuménica moderna rechaza ambas identificaciones. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 3338f02e
+El prefijo importa. <em>Mia</em> (μία) significa "una" en el sentido de una única realidad unida. <em>Monos</em> (μόνος) sugiere "una sola, aislada". Las Iglesias ortodoxas orientales usan "<button type="button" class="gl" data-term="miaphysite">miafisita</button>" y rechazan "monofisita". La distinción no es una excusa moderna. Severo de Antioquía escribió extensamente contra el eutiquiano Sergio el Gramático y contra los julianistas, que sostenían que el cuerpo de Cristo era incorruptible antes de la resurrección. Al hacerlo defendió la realidad de la naturaleza, la actividad y el sufrimiento humanos de Cristo.<sup class="fn"><a id="fnr-v-3-1" href="#fn-v-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 4a1ce704
+¿Por qué se produjo la división?
+@ fd3fc5d1
+Los historiadores sopesan varios factores. Su importancia relativa sigue discutiéndose. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ deaa6d03
+<strong>Teología y terminología.</strong> Las partes usaban <em>physis</em> en sentidos distintos (<a href="#iv-terms">términos clave</a>). Cada una oía la fórmula de la otra como herejía: "dos naturalezas" como división <button type="button" class="gl" data-term="nestorian">nestoriana</button>, "una naturaleza" como confusión eutiquiana. Los diálogos modernos han concluido que el desacuerdo era en gran parte verbal, aunque reconocen diferencias reales de acento.
+@ 6e4b346a
+<strong>Lealtad a Cirilo y a Alejandría.</strong> En Egipto, la deposición de Dióscoro en Calcedonia se vivió como un ataque a la sede y al legado de Cirilo.
+@ 71ce61f2
+<strong>Coerción imperial.</strong> La instalación por la fuerza de obispos calcedonianos, a veces con tropas, endureció la resistencia y asoció Calcedonia con el poder imperial. De ahí el nombre de "<button type="button" class="gl" data-term="melkite">melquitas</button>" ("imperiales") para los calcedonianos de Oriente.
+@ 2471746b
+<strong>Lengua e identidad regional.</strong> Una teoría antigua veía los cismas como expresiones de un "nacionalismo" copto y sirio contra el dominio griego. A. H. M. Jones y W. H. C. Frend debatieron sobre ello entre las décadas de 1950 y 1970, y hoy la mayoría de los historiadores la consideran anacrónica. Dirigentes anticalcedonianos como Severo y Timoteo Eluro escribían en griego y se consideraban la verdadera Iglesia del imperio. Con todo, la lengua y la región sí marcaron cómo las comunidades recordaron después los concilios.<sup class="fn"><a id="fnr-v-3-2" href="#fn-v-3-2" aria-label="Nota 2">2</a></sup>
+@ 4845705c
+<strong>Jurisdicción.</strong> El canon 28 de Calcedonia y su reorganización de las jurisdicciones de Antioquía y Jerusalén dieron expresión doctrinal a agravios político-eclesiásticos.
+@ ad7e68e4
+<strong>Las conquistas árabes</strong> congelaron la división al acabar con el poder imperial para imponer o negociar la unión.
+@ dbba3500
+En profundidad
+@ 19bb62aa
+Una naturaleza, dos naturalezas: por qué las palabras siguen importando
+@ 7f829495 q
+Cirilo de Alejandría usaba a menudo la expresión &#x27;una sola naturaleza encarnada (mia <button type="button" class="gl" data-term="physis">physis</button>) del Dios Verbo&#x27;. Quería decir que Cristo es una sola realidad viva, el Verbo eterno que se hizo plenamente humano, no dos sujetos unidos. La expresión, que Cirilo creía de Atanasio, procedía en realidad de Apolinar.
+@ 9cd888a8 q
+Eutiques, archimandrita de Constantinopla, fue más lejos al decir que después de la unión la humanidad de Cristo no era &#x27;de una misma sustancia con nosotros&#x27;. Fue condenado en 448 y de nuevo en Calcedonia en 451, cuya definición confesó a Cristo &#x27;en dos naturalezas, sin confusión, sin cambio, sin división, sin separación&#x27;.
+@ fb9b3b3e
+Las Iglesias que rechazaron Calcedonia, entre ellas las tradiciones copta, siríaca, armenia y etíope, rechazaron también a Eutiques. Sostenían que &#x27;en dos naturalezas&#x27; corría el riesgo de dividir a Cristo, como parecía haber hecho Nestorio. Hoy los estudiosos suelen llamarlas &#x27;miafisitas&#x27; y no &#x27;monofisitas&#x27;, término que sus adversarios usaban para insinuar eutiquianismo. La Iglesia del Oriente, que subrayaba con más fuerza las dos naturalezas, se llama &#x27;<button type="button" class="gl" data-term="dyophysite">diofisita</button>&#x27;.
+@ d6d7d2e0
+Parte del problema era el lenguaje: physis, <button type="button" class="gl" data-term="hypostasis">hipóstasis</button> y <button type="button" class="gl" data-term="prosopon">prosopon</button> significaban cosas distintas para distintos autores, y los términos griegos, siríacos y coptos no se correspondían limpiamente entre sí. También pesó la política: la rivalidad entre Alejandría y Constantinopla y la presión imperial. Desde la década de 1960 los diálogos oficiales han concluido que las Iglesias calcedonianas y no calcedonianas confiesan la misma fe con palabras distintas.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 0c2c153e
+Reconocer que palabras distintas pueden expresar la misma fe es el método de los acuerdos ecuménicos actuales.
+@ efa0357b
+Lo esencial
+@ b2c9b009
+<b>¿Por qué se produjo la división?</b> Los historiadores sopesan varios factores. Su importancia relativa sigue discutiéndose.
+@ 823d24cc
+Durante siglos los autores occidentales y bizantinos llamaron a las Iglesias anticalcedonianas &quot;monofisitas&quot;, es decir, &quot;los que sostienen una sola naturaleza&quot;, y las trataron como seguidoras de Eutiques.
+@ 86b29a9b
+El prefijo importa. Mia (μία) significa &quot;una&quot; en el sentido de una única realidad unida.
+@ 62b72f5d
+La temporada 5 de un vistazo

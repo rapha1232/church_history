@@ -1,20 +1,14 @@
 # iii-10 · français · traduit de l’anglais avec l’aide de l’IA
-@ da6ce4d8
-Édesse (Urhay) devint le centre du christianisme de langue syriaque.
 @ f34ef62c
 La Syrie et Édesse
 @ 61dc66bc
 Édesse (Urhay) devint le centre du christianisme de langue syriaque. La correspondance du roi Abgar avec Jésus (Eusèbe, <em>HE</em> 1.13 ; la <em>Doctrine d’Addaï</em>) est légendaire. <button type="button" class="ev leg" data-ev="leg" aria-label="Preuves : Légende tardive">Légende tardive</button> Une église chrétienne à Édesse est mentionnée lors d’une inondation en 201, et le philosophe Bardesane (m. 222) écrivit à la cour royale. Le <em>Diatessaron</em> de Tatien fut l’évangile des Églises syriaques jusqu’au Ve siècle. La poésie syriaque ancienne (<em>Odes de Salomon</em>) révèle un christianisme sémitique original. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 700885aa
 La Mésopotamie et la Perse
-@ 9e4ce500
-Des communautés chrétiennes en Adiabène et en Mésopotamie à la fin du IIe ou au IIIe siècle ; des captifs romains déportés par Shapur Ier.
 @ 920b50cb
 Des communautés chrétiennes en Adiabène et en Mésopotamie à la fin du IIe ou au IIIe siècle ; des captifs romains déportés par Shapur Ier. Mani (216–274/277), fondateur du manichéisme, grandit dans une secte baptiste judéo-chrétienne (les elkasaïtes). Voir <a href="#v-1">V.1</a>.
 @ 1c39abf6
 L’Égypte
-@ 5579e9e2
-Les témoignages anciens sont rares jusqu’à l’évêque Démétrius (189–231/2), même si des papyrus chrétiens d’Oxyrhynque et d’ailleurs attestent la présence de chrétiens dès le IIe siècle.
 @ 6de79f45
 Les témoignages anciens sont rares jusqu’à l’évêque Démétrius (189–231/2), même si des papyrus chrétiens d’Oxyrhynque et d’ailleurs attestent la présence de chrétiens dès le IIe siècle. Des traductions coptes de l’Écriture existaient au IIIe siècle.<sup class="fn"><a id="fnr-iii-10-1" href="#fn-iii-10-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 85c21b50
@@ -51,5 +45,11 @@ Pourquoi c’est important aujourd’hui
 Le christianisme de Syrie, de Perse, d’Arménie et d’Afrique rappelle à l’Église mondiale qu’elle n’a jamais été seulement européenne.
 @ efa0357b
 À retenir
+@ da6ce4d8
+Édesse (Urhay) devint le centre du christianisme de langue syriaque.
+@ 9e4ce500
+Des communautés chrétiennes en Adiabène et en Mésopotamie à la fin du IIe ou au IIIe siècle ; des captifs romains déportés par Shapur Ier.
+@ 5579e9e2
+Les témoignages anciens sont rares jusqu’à l’évêque Démétrius (189–231/2), même si des papyrus chrétiens d’Oxyrhynque et d’ailleurs attestent la présence de chrétiens dès le IIe siècle.
 @ baec3bcf
 La saison 3 en un coup d’œil

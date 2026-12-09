@@ -1,6 +1,4 @@
 # iii-7 · français · traduit de l’anglais avec l’aide de l’IA
-@ a3106909
-Comment peut-il y avoir un seul Dieu, la « monarchie » (principe unique), si le Fils est aussi Dieu ?
 @ 6d4e0ad3
 Comment peut-il y avoir un seul Dieu, la « monarchie » (principe unique), si le Fils est aussi Dieu ? Deux réponses « monarchiennes », rejetées plus tard, préparèrent le terrain des débats du IVe siècle.<sup class="fn"><a id="fnr-iii-7-1" href="#fn-iii-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
 @ 72b62736 q
@@ -32,6 +30,8 @@ Pourquoi c’est important aujourd’hui
 Chaque symbole de foi trinitaire récité aujourd’hui répond aux questions sur le Père, le Fils et le Verbe débattues pour la première fois à cette époque.
 @ efa0357b
 À retenir
+@ a3106909
+Comment peut-il y avoir un seul Dieu, la « monarchie » (principe unique), si le Fils est aussi Dieu ?
 @ b24fae7d
 Face à l’une et l’autre, les théologiens élaborèrent une « théologie du Logos ».
 @ baec3bcf

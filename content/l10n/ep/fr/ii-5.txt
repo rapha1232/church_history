@@ -1,6 +1,4 @@
 # ii-5 · français · traduit de l’anglais avec l’aide de l’IA
-@ 934b53b7
-Les lettres de Paul sont les plus anciens documents chrétiens, et une inscription permet de dater en partie sa carrière.
 @ 2b40cc52
 Les lettres de Paul sont les plus anciens documents chrétiens, et une inscription permet de dater en partie sa carrière. Une lettre de Claude découverte à Delphes nomme Gallion proconsul d’Achaïe, ce qui date son mandat d’env. 51–52. Actes 18,12 place Paul à Corinthe devant Gallion.<sup class="fn"><a id="fnr-ii-5-1" href="#fn-ii-5-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
 @ c2aaf2b9
@@ -39,5 +37,7 @@ Les lettres de Paul sont lues dans presque tous les cultes chrétiens ; la Réfo
 À retenir
 @ d3b436c9 b=lsg1910:GAL.2.16,1CO.12.27
 <b>Quelles lettres Paul a-t-il écrites.</b> La théologie de Paul était centrée sur le Christ crucifié et ressuscité ; sur la justification par la foi, non par les « œuvres de la loi » ; sur l’Église comme « corps de Christ » ; sur l’Esprit ; et sur l’attente de la venue du Christ.
+@ 934b53b7
+Les lettres de Paul sont les plus anciens documents chrétiens, et une inscription permet de dater en partie sa carrière.
 @ 2e341f41
 La saison 2 en un coup d’œil
