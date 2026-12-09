@@ -54,8 +54,11 @@ function body(x){
 }
 var BTXT = {};
 function bibleText(p, cb){
+  var B = window.HCCBible, l = B && B.chosen && !B.chosen() && window.HCCL10N && HCCL10N.votd(), x = l && l.pr && l.pr[p.id];
+  /* in another language, and no edition chosen: the passage from that language's public-domain Bible (tools/l10n.py) */
+  if(x) return cb({text: x[1], ed: l.ed, label: x[0]});
   if(BTXT[p.id]) return cb(BTXT[p.id]);
-  var B = window.HCCBible; if(!B || !B.parse || !B.text){ cb(null); return; }
+  if(!B || !B.parse || !B.text){ cb(null); return; }
   var r = B.parse(p.r); if(!r){ cb(null); return; }
   B.text(r, function(t){ if(t) BTXT[p.id] = t; cb(t); });
 }
@@ -105,7 +108,7 @@ function render(){
   var c = counts(), list = filtered(), now = forHour(), ht = hourTheme(), act = active();
   var open = MINE.filter(function(m){ return !m.ans; }), done = MINE.filter(function(m){ return m.ans; });
   mount.innerHTML =
-    '<section class="pr-now"><p class="shelf-h">A prayer for '+esc(HOURNAME[ht])+'</p>' + card(now, true).replace('class="pr-card"', 'class="pr-card pr-feat"') + '<button type="button" class="btn-sm" data-prth="'+ht+'">More prayers for '+esc(TH[ht][1].toLowerCase())+'</button></section>'+
+    '<section class="pr-now"><p class="shelf-h">'+esc("A prayer for "+HOURNAME[ht])+'</p>' + card(now, true).replace('class="pr-card"', 'class="pr-card pr-feat"') + '<button type="button" class="btn-sm" data-prth="'+ht+'">'+esc("More prayers for "+TH[ht][1].toLowerCase())+'</button></section>'+
     '<section class="pr-find" aria-label="Find a prayer"><div class="pr-bar"><label for="prQ">Search prayers</label><input id="prQ" type="search" value="'+esc(S.q || "")+'" placeholder="peace, healing, Psalm 23, Luther…" autocomplete="off" enterkeyhint="search"></div>'+
       '<div class="pr-tabs" role="group" aria-label="Show">'+tabs()+'</div>'+
       '<form class="pr-write" id="prWrite" hidden novalidate></form>'+
@@ -114,7 +117,7 @@ function render(){
     '<section class="pr-results" id="prResults" aria-live="polite">'+results(list, act)+'</section>'+
     '<section class="pr-mine" id="prMine"><h3>My prayer list</h3><p class="pr-help">People and things you are praying for. Mark a prayer answered to keep a record of it. Your list stays on this device and is included in the backup.</p>'+
       '<form class="pr-add"><label for="prAdd">Pray for</label><textarea id="prAdd" rows="2" maxlength="600" placeholder="A name, a need, a hope…"></textarea><button type="submit" class="btn-sm pri">Add to my list</button></form>'+
-      '<div class="pr-tabs" role="group" aria-label="My prayers"><button type="button" class="chip" data-prm="open" aria-pressed="'+(S.mt !== "ans")+'">Praying for · '+open.length+'</button><button type="button" class="chip" data-prm="ans" aria-pressed="'+(S.mt === "ans")+'">Answered · '+done.length+'</button></div>'+
+      '<div class="pr-tabs" role="group" aria-label="My prayers"><button type="button" class="chip" data-prm="open" aria-pressed="'+(S.mt !== "ans")+'">'+esc(window.HCCSettings && HCCSettings.t ? HCCSettings.t("Praying for") : "Praying for")+' · '+open.length+'</button><button type="button" class="chip" data-prm="ans" aria-pressed="'+(S.mt === "ans")+'">Answered · '+done.length+'</button></div>'+
       '<ul class="pr-ml">'+mine(S.mt === "ans" ? done : open)+'</ul></section>';
   fillBible();
 }
