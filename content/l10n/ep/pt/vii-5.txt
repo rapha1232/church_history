@@ -1,0 +1,39 @@
+# vii-5 · português · traduzido do inglês com ajuda de IA
+@ a5896406
+A partir de meados do século VI, o direito e a teologia bizantinos descreviam o governo da Igreja como assente em cinco patriarcados: Roma, Constantinopla, Alexandria, Antioquia e Jerusalém, por esta ordem. Os historiadores modernos chamam a esta ideia "<button type="button" class="gl" data-term="pentarchy">pentarquia</button>". <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 455ddd3f
+<strong>Origens.</strong> A ordem combina o cânone 6 de Niceia (Roma, Alexandria, Antioquia), a elevação de Constantinopla (381, 451) e a de Jerusalém (451). Está exposta na legislação de Justiniano (<em>Novelas</em> 109, 123, 131).<sup class="fn"><a id="fnr-vii-5-1" href="#fn-vii-5-1" aria-label="Nota 1">1</a></sup>
+@ 861028aa
+<strong>Teologia.</strong> Teodoro Estudita (m. 826) e o concílio de 869–870 (cânone 21) trataram os cinco como responsáveis conjuntos pela Igreja. Teodoro, ao recorrer ao papa contra o imperador, descreveu a Igreja como um corpo "de cinco cabeças". O <button type="button" class="gl" data-term="patriarch">patriarca</button> Pedro III de Antioquia, escrevendo em 1054, comparou os cinco patriarcas aos cinco sentidos de um só corpo.<sup class="fn"><a id="fnr-vii-5-2" href="#fn-vii-5-2" aria-label="Nota 2">2</a></sup>
+@ 822a3e58
+<strong>Limites.</strong> A pentarquia descrevia a Igreja imperial. Ignorava a Igreja do Oriente e o <button type="button" class="gl" data-term="catholicos">católicos</button> da Arménia. Depois das conquistas árabes, três dos cinco patriarcas viviam sob domínio islâmico. Alexandria e Antioquia tinham cada uma patriarcas rivais anti<button type="button" class="gl" data-term="chalcedonian">calcedonianos</button>, que lideravam as comunidades maiores.
+@ 6630316c
+<strong>Interpretações.</strong> A eclesiologia ortodoxa vê na pentarquia um modelo de governo colegial ou conciliar com um <button type="button" class="gl" data-term="primacy">primado</button> de honra, que passou para Constantinopla quando Roma rompeu a comunhão. Os historiadores católicos sublinham que a pentarquia sempre colocou Roma em primeiro lugar e que os autores bizantinos reconheceram muitas vezes o papel de Roma como tribunal de recurso. A maioria dos historiadores vê a pentarquia como uma teoria imperial idealizada e não como uma constituição em funcionamento. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ dbba3500
+Em profundidade
+@ 0494daa4
+A pentarquia como ideia e como realidade
+@ 60fb7352
+A &#x27;pentarquia&#x27; (governo de cinco) é a ideia de que a Igreja é governada pelos cinco patriarcas de Roma, Constantinopla, Alexandria, Antioquia e Jerusalém. Foi formulada no século VI, sobretudo na legislação de Justiniano (a Novela 131 de 545 coloca Roma em primeiro e Constantinopla em segundo), e voltou a ser usada nos debates iconoclastas: Teodoro Estudita defendeu que um concílio sem os cinco patriarcas não podia ser ecuménico.
+@ e9467efd
+A classificação tinha crescido passo a passo. Niceia (325) reconheceu as antigas primazias regionais; Constantinopla (381) colocou a nova capital em segundo lugar; Calcedónia (451) deu a Jerusalém estatuto patriarcal e, no cânone 28, alargou a jurisdição de Constantinopla, o que Roma rejeitou. O concílio Quinissexto (692), cânone 36, estabeleceu a ordem completa dos cinco.
+@ c2d99347
+Na prática o sistema nunca esteve completo. Depois de 451 a maioria não calcedoniana do Egito e de boa parte da Síria tinha os seus próprios patriarcas, e os patriarcas calcedonianos dali representavam minorias. Depois das conquistas árabes das décadas de 630–640, os três patriarcados orientais viviam sob domínio muçulmano. A Igreja do Oriente, com o seu próprio católicos na Pérsia, ficava totalmente fora do esquema.
+@ 48fba49c
+A teoria continuava a importar. Os autores ortodoxos usaram-na depois para defender que a Igreja é governada colegialmente e que o primado de Roma era de honra entre iguais; os autores latinos defenderam que as outras sés derivavam a sua autoridade de Pedro. Hoje o mundo ortodoxo organiza-se em Igrejas autocéfalas, várias delas patriarcados mais recentes (Moscovo, Sérvia, Roménia, Bulgária, Geórgia).
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 4b3adf4a
+A ideia dos cinco patriarcados continua a moldar a visão ortodoxa do governo da Igreja e do lugar de Roma nele.
+@ efa0357b
+Ideias principais
+@ f14f49ab
+A partir de meados do século VI, o direito e a teologia bizantinos descreviam o governo da Igreja como assente em cinco patriarcados: Roma, Constantinopla, Alexandria, Antioquia e Jerusalém, por esta ordem.
+@ 2c40578f
+Interpretações. A eclesiologia ortodoxa vê na pentarquia um modelo de governo colegial ou conciliar com um primado de honra, que passou para Constantinopla quando Roma rompeu a comunhão.
+@ 1486dd7f
+A temporada 7 num relance

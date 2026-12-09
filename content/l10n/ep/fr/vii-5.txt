@@ -1,0 +1,39 @@
+# vii-5 · français · traduit de l’anglais avec l’aide de l’IA
+@ a5896406
+À partir du milieu du VIe siècle, le droit et la théologie byzantins décrivirent le gouvernement de l’Église comme reposant sur cinq patriarcats : Rome, Constantinople, Alexandrie, Antioche et Jérusalem, dans cet ordre. Les historiens modernes appellent cette idée la « <button type="button" class="gl" data-term="pentarchy">pentarchie</button> ». <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 455ddd3f
+<strong>Origines.</strong> L’ordre combine le canon 6 de Nicée (Rome, Alexandrie, Antioche), l’élévation de Constantinople (381, 451) et celle de Jérusalem (451). Il est exposé dans la législation de Justinien (<em>Novelles</em> 109, 123, 131).<sup class="fn"><a id="fnr-vii-5-1" href="#fn-vii-5-1" aria-label="Note 1">1</a></sup>
+@ 861028aa
+<strong>Théologie.</strong> Théodore Studite (m. 826) et le concile de 869–870 (canon 21) traitèrent les cinq comme conjointement responsables de l’Église. Théodore, tout en en appelant au pape contre l’empereur, décrivit l’Église comme un corps « à cinq têtes ». Le <button type="button" class="gl" data-term="patriarch">patriarche</button> Pierre III d’Antioche, écrivant en 1054, compara les cinq patriarches aux cinq sens d’un seul corps.<sup class="fn"><a id="fnr-vii-5-2" href="#fn-vii-5-2" aria-label="Note 2">2</a></sup>
+@ 822a3e58
+<strong>Limites.</strong> La pentarchie décrivait l’Église impériale. Elle ignorait l’Église de l’Orient et le <button type="button" class="gl" data-term="catholicos">catholicos</button> d’Arménie. Après les conquêtes arabes, trois des cinq patriarches vivaient sous domination islamique. Alexandrie et Antioche avaient chacune des patriarches rivaux anti<button type="button" class="gl" data-term="chalcedonian">chalcédoniens</button>, qui dirigeaient les communautés les plus nombreuses.
+@ 6630316c
+<strong>Interprétations.</strong> L’ecclésiologie orthodoxe voit dans la pentarchie un modèle de gouvernement collégial ou conciliaire avec une <button type="button" class="gl" data-term="primacy">primauté</button> d’honneur, passée à Constantinople quand Rome rompit la communion. Les historiens catholiques soulignent que la pentarchie a toujours placé Rome en premier et que les auteurs byzantins reconnurent souvent le rôle de Rome comme cour d’appel. La plupart des historiens voient dans la pentarchie une théorie impériale idéalisée plutôt qu’une constitution effective. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ dbba3500
+En profondeur
+@ 0494daa4
+La pentarchie, idée et réalité
+@ 60fb7352
+La &#x27;pentarchie&#x27; (gouvernement des cinq) est l’idée que l’Église est gouvernée par les cinq patriarches de Rome, Constantinople, Alexandrie, Antioche et Jérusalem. Elle fut formulée au VIe siècle, surtout dans la législation de Justinien (la Novelle 131 de 545 place Rome en premier et Constantinople en second), et reprise dans les débats iconoclastes : Théodore Studite soutint qu’un concile sans les cinq patriarches ne pouvait être œcuménique.
+@ e9467efd
+Le classement s’était formé pas à pas. Nicée (325) reconnut les anciennes primautés régionales ; Constantinople (381) plaça la nouvelle capitale en second ; Chalcédoine (451) donna à Jérusalem le rang patriarcal et, par le canon 28, étendit la juridiction de Constantinople, ce que Rome rejeta. Le concile Quinisexte (692), canon 36, fixa l’ordre complet des cinq.
+@ c2d99347
+En pratique, le système ne fut jamais complet. Après 451, la majorité non chalcédonienne d’Égypte et d’une grande partie de la Syrie avait ses propres patriarches, et les patriarches chalcédoniens y représentaient des minorités. Après les conquêtes arabes des années 630–640, les trois patriarcats orientaux vivaient sous domination musulmane. L’Église de l’Orient, avec son propre catholicos en Perse, restait entièrement en dehors du schéma.
+@ 48fba49c
+La théorie gardait de l’importance. Les auteurs orthodoxes s’en servirent plus tard pour soutenir que l’Église est gouvernée collégialement et que la primauté de Rome était une primauté d’honneur entre égaux ; les auteurs latins soutinrent que les autres sièges tenaient leur autorité de Pierre. Aujourd’hui, le monde orthodoxe est organisé en Églises autocéphales, dont plusieurs sont des patriarcats plus récents (Moscou, Serbie, Roumanie, Bulgarie, Géorgie).
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 4b3adf4a
+L’idée des cinq patriarcats façonne encore la vision orthodoxe du gouvernement de l’Église et de la place de Rome en son sein.
+@ efa0357b
+À retenir
+@ f14f49ab
+À partir du milieu du VIe siècle, le droit et la théologie byzantins décrivirent le gouvernement de l’Église comme reposant sur cinq patriarcats : Rome, Constantinople, Alexandrie, Antioche et Jérusalem, dans cet ordre.
+@ 2c40578f
+Interprétations. L’ecclésiologie orthodoxe voit dans la pentarchie un modèle de gouvernement collégial ou conciliaire avec une primauté d’honneur, passée à Constantinople quand Rome rompit la communion.
+@ 1486dd7f
+La saison 7 en un coup d’œil
