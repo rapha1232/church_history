@@ -154,6 +154,8 @@ if(tl){
      introduction gives more than one view; "dc" is one doctrine's dated witnesses (bible/doctrines.js, chosen in the
      bar); "sp" is where the faith had reached (SPREAD). Below the line, the span in view is listed lane by lane. */
   if(lanesOn.nt == null) lanesOn.nt = 1; if(lanesOn.sp == null) lanesOn.sp = 1;
+  /* the timeline's own wording in the reader's language (js/strings-more.js) */
+  function tt(en, o){ var x = window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; return x.replace(/\{(\w+)\}/g, function(m, k){ return o && o[k] != null ? o[k] : m; }); }
   var LANES = [["ep", "Episodes"], ["nt", "New Testament written"], ["co", "Councils"], ["dc", "Doctrine"], ["pe", "People"], ["sp", "Spread"], ["ev", "Events"]];
   var NT = ["MAT","MAR","LUK","JOH","ACT","ROM","1CO","2CO","GAL","EPH","PHI","COL","1TH","2TH","1TI","2TI","TIT","PHM","HEB","JAM","1PE","2PE","1JO","2JO","3JO","JUD","REV"];
   /* "c. 80–90 on the majority view; 60s on the traditional view" -> 60..90, disputed; "As 1 Timothy." -> 1 Timothy's */
@@ -167,9 +169,9 @@ if(tl){
   function span(p){ var n = String(p || "").replace(/–/g, "-").match(/-?\d+/g); if(!n) return null; var a = +n[0], b = n.length > 1 ? +n[1] : a; if(/BC/.test(p) && a > 0){ a = -a; if(n.length > 1 && !/AD/.test(p)) b = -b; } if(b < a && String(b).length < String(a).length) b = +(String(a).slice(0, String(a).length - String(b).length) + b); return [a, Math.max(a, b)]; }
   function collect(){
     items = [];
-    $$("main article[data-ep]").forEach(function(a){ var s = span(a.dataset.period); if(!s || !EP[a.id]) return; items.push({l: "ep", a: s[0], b: s[1], t: EP[a.id].t, g: EP[a.id].g, href: "#" + a.id}); });
+    $$("main article[data-ep]").forEach(function(a){ var s = span(a.dataset.period); if(!s || !EP[a.id]) return; var T = window.HCCL10N && HCCL10N.ep(a.id); items.push({l: "ep", a: s[0], b: s[1], t: T ? T[0] : EP[a.id].t, g: T ? T[1] : EP[a.id].g, href: "#" + a.id}); });
     Object.keys(X3.councils || {}).forEach(function(id){ var c = X3.councils[id]; items.push({l: "co", a: c.s, b: c.e, t: c.n, g: c.pl, href: "#ref-councilmap", cg: id}); });
-    Object.keys(X.people || {}).forEach(function(id){ var p = X.people[id]; if(p.b == null) return; items.push({l: "pe", a: p.b, b: p.dd != null ? p.dd : p.b + 40, t: p.name, g: p.d, person: id}); });
+    Object.keys(X.people || {}).forEach(function(id){ var p = X.people[id]; if(p.b == null) return; var T = window.HCCL10nPeople && HCCL10nPeople.get(id); items.push({l: "pe", a: p.b, b: p.dd != null ? p.dd : p.b + 40, t: T ? T.name : p.name, g: T ? T.d : p.d, person: id}); });   /* in the reader's language where js/l10n.js has it */
     var IN = ((window.__BIBX__ || {}).intro) || {}, ed = (get("hcc.bible", {}) || {}).ed || "kjv";
     NT.forEach(function(b){ var t = IN[b]; if(!t) return; var d = /^As (.+?)\.?$/.exec(t[2]), src = t, sp;
       if(d){ NT.forEach(function(o){ if(bname(o) === d[1]) src = IN[o]; }); }
@@ -188,12 +190,12 @@ if(tl){
     var html = "", top = 34;
     var seasonsBand = SE.map(function(s){ var a = Infinity, b = -Infinity; s.e.forEach(function(e){ var el = document.getElementById(e), sp = el && span(el.dataset.period); if(sp){ a = Math.min(a, sp[0]); b = Math.max(b, sp[1]); } }); return [s, a, b]; }).filter(function(x){ return isFinite(x[1]); });
     var srow = [];
-    html += '<div class="tl-lane-h" style="top:4px">Seasons</div>' + seasonsBand.map(function(x, i){ var l = X_(x[1]), w = Math.max(4, X_(x[2]) - l), r = 0; while(srow[r] != null && srow[r] > l) r++; srow[r] = l + Math.max(w, 90); return '<a class="tl-season s'+(i%2)+'" href="#'+x[0].id+'" style="left:'+l+'px;width:'+w+'px;top:'+(20 + r * 26)+'px" title="'+esc(x[0].l)+'"><span>'+esc(x[0].l)+'</span></a>'; }).join("");
+    html += '<div class="tl-lane-h" style="top:4px">'+esc(tt("Seasons"))+'</div>' + seasonsBand.map(function(x, i){ var l = X_(x[1]), w = Math.max(4, X_(x[2]) - l), r = 0; while(srow[r] != null && srow[r] > l) r++; srow[r] = l + Math.max(w, 90); return '<a class="tl-season s'+(i%2)+'" href="#'+x[0].id+'" style="left:'+l+'px;width:'+w+'px;top:'+(20 + r * 26)+'px" title="'+esc(x[0].l)+'"><span>'+esc(x[0].l)+'</span></a>'; }).join("");
     top = 24 + srow.length * 26;
     LANES.forEach(function(L){
       if(!lanesOn[L[0]]) return;
       var its = items.filter(function(i){ return i.l === L[0]; }).sort(function(a, b){ return a.a - b.a; }), rows = [], cap = L[0] === "nt" ? 28 : 10;   /* the 27 books overlap in time: every one gets a row */
-      html += '<div class="tl-lane-h" style="top:'+(top + 4)+'px">'+L[1]+'</div>'; top += 22;
+      html += '<div class="tl-lane-h" style="top:'+(top + 4)+'px">'+esc(tt(L[1]))+'</div>'; top += 22;
       its.forEach(function(it){
         var x = X_(it.a), w = Math.max(8, X_(it.b) - x), lw = Math.min(w, 2000) + 6 + Math.min(280, it.t.length * 7) + 16, r = 0;
         while(rows[r] != null && rows[r] > x - 4) r++; rows[r] = x + lw; if(r > cap - 1) return;
@@ -210,14 +212,14 @@ if(tl){
   function syncList(){
     if(!sync || !built) return;
     var a = Math.round(wrap.scrollLeft / scale + Y0), b = Math.round((wrap.scrollLeft + wrap.clientWidth) / scale + Y0);
-    var h = '<h3 class="tl-sync-h">' + esc(fy(a)) + ' to ' + esc(fy(b).replace(/^AD /, "")) + ', side by side</h3><div class="tl-cols">';
+    var h = '<h3 class="tl-sync-h">' + esc(tt("{a} to {b}, side by side", {a: fy(a), b: fy(b).replace(/^AD /, "")})) + '</h3><div class="tl-cols">';
     LANES.forEach(function(L){
       if(!lanesOn[L[0]]) return;
       var its = items.filter(function(i){ return i.l === L[0] && i.b >= a && i.a <= b; }).sort(function(x, y){ return x.a - y.a; });
       if(!its.length) return;
-      h += '<section class="tl-col" data-lane="' + L[0] + '"><h4>' + esc(L[1]) + ' <small>' + its.length + '</small></h4><ul>' + (all[L[0]] ? its : its.slice(0, 8)).map(function(it){
+      h += '<section class="tl-col" data-lane="' + L[0] + '"><h4>' + esc(tt(L[1])) + ' <small>' + its.length + '</small></h4><ul>' + (all[L[0]] ? its : its.slice(0, 8)).map(function(it){
         return '<li><button type="button" class="tl-row" data-ti="' + items.indexOf(it) + '"><span>' + esc(fy(it.a).replace(/^AD /, "") + (it.b !== it.a ? "–" + fy(it.b).replace(/^AD /, "") : "")) + '</span> ' + esc(it.t) + (it.disp ? ' <em>disputed</em>' : "") + '</button></li>'; }).join("") +
-        (its.length > 8 && !all[L[0]] ? '<li><button type="button" class="btn-sm tl-more" data-tall="' + L[0] + '">Show all ' + its.length + '</button></li>' : "") + '</ul></section>';
+        (its.length > 8 && !all[L[0]] ? '<li><button type="button" class="btn-sm tl-more" data-tall="' + L[0] + '">' + esc(tt("Show all {n}", {n: its.length})) + '</button></li>' : "") + '</ul></section>';
     });
     sync.innerHTML = h + '</div>';
   }
@@ -241,6 +243,7 @@ if(tl){
   function goYear(y){ wrap.scrollLeft = X_(y) - wrap.clientWidth / 2; }
   function build(){ if(built) return; built = true; collect(); layout(); goYear(300); syncSoon(); docSelect(); }
   wrap.addEventListener("scroll", syncSoon, {passive: true});
+  addEventListener("hcc:l10n", function(){ if(!built) return; collect(); if(doc) setDoc(doc); else layout(); syncSoon(); });
   tl.addEventListener("change", function(e){ if(e.target.id === "tlDoc") setDoc(e.target.value); });
   tl.addEventListener("click", function(e){
     var t;
@@ -250,8 +253,8 @@ if(tl){
     if((t = e.target.closest("[data-tr]"))){ var r = t.dataset.tr.split(","); scale = Math.max(0.12, Math.min(14, wrap.clientWidth / (+r[1] - +r[0]))); layout(); wrap.scrollLeft = X_(+r[0]); return; }
     if((t = e.target.closest("[data-tl]"))){ lanesOn[t.dataset.tl] = !lanesOn[t.dataset.tl]; put("hcc.tl", lanesOn); t.setAttribute("aria-pressed", String(!!lanesOn[t.dataset.tl])); layout(); return; }
     if((t = e.target.closest("[data-ti]"))){ var it = items[+t.dataset.ti]; $$(".tl-it.on", tl).forEach(function(x){ x.classList.remove("on"); }); t.classList.add("on");
-      card.innerHTML = '<p class="eyebrow">'+esc({ep: "Episode", nt: "New Testament book", co: "Council", dc: "Witness to a doctrine", pe: "Person", sp: "The spread of the faith", ev: "Event"}[it.l])+(it.disp ? " · dating disputed" : "")+' · '+fy(it.a)+(it.b !== it.a ? "–" + fy(it.b).replace(/^AD /, "") : "")+'</p><h3>'+esc(it.t)+'</h3><p>'+esc(it.g || "")+'</p>'+
-        (it.person ? '<button type="button" class="btn-sm" data-person="'+esc(it.person)+'">Life &amp; times</button>' : it.cg ? '<a class="btn-sm" href="#ref-councilmap" data-cgo2="'+esc(it.cg)+'">Open on the council map</a>' : it.href ? '<a class="btn-sm" href="'+esc(it.href)+'">Open</a>' : "");
+      card.innerHTML = '<p class="eyebrow">'+esc(tt({ep: "Episode", nt: "New Testament book", co: "Council", dc: "Witness to a doctrine", pe: "Person", sp: "The spread of the faith", ev: "Event"}[it.l]))+(it.disp ? " · " + esc(tt("dating disputed")) : "")+' · '+fy(it.a)+(it.b !== it.a ? "–" + fy(it.b).replace(/^AD /, "") : "")+'</p><h3>'+esc(it.t)+'</h3><p>'+esc(it.g || "")+'</p>'+
+        (it.person ? '<button type="button" class="btn-sm" data-person="'+esc(it.person)+'">'+esc(window.HCCL10nPeople ? HCCL10nPeople.word("Life & times") : "Life & times")+'</button>' : it.cg ? '<a class="btn-sm" href="#ref-councilmap" data-cgo2="'+esc(it.cg)+'">'+esc(tt("Open on the council map"))+'</a>' : it.href ? '<a class="btn-sm" href="'+esc(it.href)+'">'+esc(tt("Open"))+'</a>' : "");
       card.hidden = false; if(t.classList.contains("tl-row")) card.scrollIntoView({block: "nearest"}); hap(); return; }
     if((t = e.target.closest("[data-cgo2]"))){ var id = t.dataset.cgo2; setTimeout(function(){ var g = $('[data-cgo="'+id+'"]'); if(g) g.click(); }, 450); }
   });
