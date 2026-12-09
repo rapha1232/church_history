@@ -1,0 +1,29 @@
+# xiii-1 · español · traducido del inglés con ayuda de IA
+@ b0600e6f
+La misión de Cirilo y Metodio en Moravia (863) y su liturgia eslava se describen en <a href="#viii-6">VIII.6</a>. Expulsados de Moravia, sus discípulos Clemente y Naum llevaron la tradición a Bulgaria. Allí las escuelas de Preslav y Ohrid desarrollaron la literatura en eslavo eclesiástico antiguo y la escritura cirílica, llamada así en honor de Cirilo pero creada probablemente en Bulgaria h. 890–900. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> La Iglesia de Bulgaria obtuvo un patriarcado, reconocido por Constantinopla en 927. Serbia recibió un arzobispado autocéfalo con san Sava (1219). El patriarcado serbio se estableció en 1346, fue abolido por los otomanos en 1766 y restaurado en 1920. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Croatas, eslovenos, checos y polacos entraron en la Iglesia latina. La línea entre el cristianismo latino y el eslavo-bizantino atravesaba Europa central y sigue siendo una falla cultural.<sup class="fn"><a id="fnr-xiii-1-1" href="#fn-xiii-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ dbba3500
+En profundidad
+@ 20da7a21
+Cirilo, Metodio y la liturgia eslava
+@ e280a08f
+En 862 el príncipe Rastislav de la Gran Moravia pidió a Constantinopla maestros que pudieran instruir a su pueblo en su propia lengua, en parte para reducir la influencia del clero franco. El emperador Miguel III y el <button type="button" class="gl" data-term="patriarch">patriarca</button> Focio enviaron a dos hermanos de Tesalónica, Constantino (que tomó el nombre monástico de Cirilo poco antes de morir) y Metodio, que conocían el dialecto eslavo de la región de Tesalónica.
+@ f4dc5ab7
+Constantino creó el alfabeto glagolítico y tradujo los Evangelios y textos litúrgicos. Los obispos francos objetaron que solo el hebreo, el griego y el latín eran dignos del culto. Los hermanos fueron a Roma, donde el papa Adriano II aprobó la liturgia eslava (h. 868). Cirilo murió en Roma en 869; Metodio fue consagrado arzobispo de Sirmio, encarcelado más de dos años por obispos bávaros, y tras su muerte en 885 sus discípulos fueron expulsados de Moravia.
+@ e0e3d81a
+La obra sobrevivió en Bulgaria. Boris I se había bautizado hacia 864–865 y, tras coquetear con Roma, eligió Constantinopla. Discípulos como Clemente y Naum fundaron escuelas en Ohrid y Preslav, y allí se desarrolló, a finales del siglo IX o a comienzos del X, el alfabeto cirílico, basado en las letras griegas. El eslavo eclesiástico antiguo se convirtió en la lengua litúrgica y literaria de Bulgaria, Serbia y la Rus'.
+@ 15f5497a
+La Iglesia de Serbia se hizo autocéfala con san Sava en 1219. Las Iglesias eslavas heredaron la teología y la liturgia bizantinas, pero en su propia lengua, lo que hizo de la ortodoxia una parte central de la identidad nacional en los Balcanes y en Europa oriental. Juan Pablo II nombró a Cirilo y Metodio copatronos de Europa en 1980.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 68169f2a
+Cirilo y Metodio, patronos de Europa, son la razón de que las Iglesias eslavas celebren el culto en su propia lengua.
+@ efa0357b
+Lo esencial
+@ 55e551ea
+La misión de Cirilo y Metodio en Moravia (863) y su liturgia eslava se describen en VIII.6.
+@ b2219a9c
+La temporada 13 de un vistazo
