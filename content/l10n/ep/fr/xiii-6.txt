@@ -1,0 +1,49 @@
+# xiii-6 · français · traduit de l’anglais avec l’aide de l’IA
+@ 1a83c1ab
+L’Église catholique comprend aujourd’hui 23 Églises catholiques orientales <em>sui iuris</em>. Elles sont régies par le <em>Code des canons des Églises orientales</em> (1990), et plusieurs sont dirigées par des patriarches ou des archevêques majeurs.<sup class="fn"><a id="fnr-xiii-6-1" href="#fn-xiii-6-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Elles sont nées de différentes façons :
+@ 2fabd059
+Certaines n’ont jamais eu d’équivalent séparé non catholique : les maronites, selon leur propre récit (<a href="#xiii-5">ch. 5</a>), et les Italo-Albanais.
+@ 9765794b
+La plupart sont nées d’unions avec des parties de communautés orthodoxes, orthodoxes orientales ou de l’Église de l’Orient :
+<ul>
+<li>l’union de Brest (1595–96)<sup class="fn"><a id="fnr-xiii-6-2" href="#fn-xiii-6-2" aria-label="Note 2">2</a></sup>, les Ruthènes, aujourd’hui les gréco-catholiques ukrainiens et biélorusses ;</li>
+<li>Oujhorod (1646) ;</li>
+<li>Alba Iulia (1698–1700), les Roumains ;</li>
+<li>les melkites (1724) ;</li>
+<li>les Arméniens catholiques (1742) ;</li>
+<li>les chaldéens (1553/1830) ;</li>
+<li>les syriaques catholiques ;</li>
+<li>les coptes catholiques (1824/1895) ;</li>
+<li>les Églises catholiques éthiopienne et érythréenne ;</li>
+<li>les Églises syro-malabare et syro-malankare (1930).</li>
+</ul>
+@ 03cac3ed
+Leur histoire comporte une forte latinisation, à laquelle résistèrent des figures comme le <button type="button" class="gl" data-term="metropolitan">métropolite</button> Andrei Chepytsky en Ukraine. Le décret <em>Orientalium Ecclesiarum</em> (1964) de Vatican II affirma leur droit à leurs propres traditions. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Sous le communisme, l’Église gréco-catholique ukrainienne fut absorbée de force dans l’Église orthodoxe russe lors du pseudo-<button type="button" class="gl" data-term="synod">synode</button> de Lviv (1946) et survécut dans la clandestinité jusqu’à sa légalisation (1989). L’Église gréco-catholique roumaine fut supprimée en 1948. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> Les Églises orthodoxes voient depuis longtemps dans ces unions (« <button type="button" class="gl" data-term="uniatism">uniatisme</button> ») un obstacle au dialogue. Le document de Balamand de 1993 rejeta l’uniatisme comme méthode de recherche de l’unité tout en reconnaissant aux Églises catholiques orientales existantes le droit d’exister et d’assurer la pastorale de leurs fidèles (<a href="#ix-4">IX.4</a>).<sup class="fn"><a id="fnr-xiii-6-3" href="#fn-xiii-6-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 914831f4
+Comment sont nées les Églises catholiques orientales
+@ d43ba330
+Les Églises catholiques orientales sont des communautés qui gardent une liturgie, un droit canonique et une tradition spirituelle orientaux tout en étant en pleine communion avec Rome. Elles sont aujourd’hui 23 (sui iuris). La plupart sont nées, à partir du XVIe siècle, d’unions avec des groupes de chrétiens orthodoxes ou orientaux ; les maronites (XIII.5) et les Italo-Albanais affirment n’avoir jamais rompu la communion.
+@ ebcdbe35
+Parmi les principales unions figurent : l’Église catholique chaldéenne, issue d’un groupe de l’Église de l’Orient qui élut un <button type="button" class="gl" data-term="patriarch">patriarche</button> uni à Rome en 1552 (la lignée se stabilisa en 1830) ; l’union de Brest (1595–1596), par laquelle la plupart des évêques orthodoxes de la République des Deux Nations acceptèrent Rome, créant l’Église ruthène (aujourd’hui gréco-catholique ukrainienne) ; l’union d’Oujhorod (1646) ; les gréco-catholiques roumains (1698–1700) ; les grecs-catholiques <button type="button" class="gl" data-term="melkite">melkites</button>, après une élection patriarcale contestée à Antioche en 1724 ; les Arméniens catholiques (1742) ; les syriaques catholiques (1783) ; et les catholiques syro-malankars en Inde (1930).
+@ 5ce796a6
+Pour les orthodoxes, ces unions, appelées « uniatisme », furent vécues comme une division de leurs Églises et souvent comme une contrainte, surtout là où intervenait le pouvoir de l’État. En sens inverse, les catholiques orientaux d’Union soviétique et de Roumanie furent fusionnés de force dans des Églises orthodoxes après 1945 — l’Église gréco-catholique ukrainienne en 1946 — et ne furent de nouveau légalisés qu’en 1989–1990, ce qui entraîna d’âpres disputes autour des églises.
+@ 2336d583
+Le décret Orientalium Ecclesiarum (1964) de Vatican II affirma que les catholiques orientaux devaient préserver leurs propres traditions et qualifia la latinisation de déformation. Le Code des canons des Églises orientales (1990) leur donna leur propre droit. La déclaration de Balamand (1993) accepta leur existence mais rejeta l’uniatisme comme modèle pour une réunion future.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 4191b78a
+Les Églises catholiques orientales sont un cas d’école de l’unité dans la diversité, et un point de tension avec les orthodoxes.
+@ efa0357b
+À retenir
+@ d0ceba76
+L’Église catholique comprend aujourd’hui 23 Églises catholiques orientales sui iuris.
+@ 98600e66
+Leur histoire comporte une forte latinisation, à laquelle résistèrent des figures comme le métropolite Andrei Chepytsky en Ukraine.
+@ b2219a9c
+La saison 13 en un coup d’œil
