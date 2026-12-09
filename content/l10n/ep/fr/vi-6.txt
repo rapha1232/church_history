@@ -1,0 +1,54 @@
+# vi-6 · français · traduit de l’anglais avec l’aide de l’IA
+@ aaa65fd2
+A. Contexte historique
+@ a3d6f328
+Pour regagner les antichalcédoniens des provinces menacées par la Perse puis par les Arabes, le patriarche Serge de Constantinople et l’empereur Héraclius promurent la formule d’« une seule activité » (<em>energeia</em>) dans le Christ (monoénergisme, années 630). Après des protestations menées par Sophrone de Jérusalem, elle devint la formule d’« une seule volonté » (<em>thelēma</em>), exposée dans l’<em>Ecthèse</em> (638) (monothélisme). Le pape Honorius (625–638), dans sa correspondance avec Serge, avait parlé d’« une seule volonté » dans le Christ. L’opposition fut menée par Maxime le Confesseur et par Rome. Le synode du Latran de 649, sous le pape Martin Ier, condamna le monothélisme. L’empereur Constant II fit arrêter Martin et l’exila à Cherson, où il mourut (655). Maxime fut mutilé et exilé, et mourut en 662.
+@ 6c503800
+B. Participants
+@ 7f6b82aa
+Environ 150 évêques à la session finale (moins au début). L’empereur Constantin IV présida de nombreuses sessions. Les légats pontificaux apportèrent la lettre du pape Agathon et celle d’un synode romain. Le patriarche Georges de Constantinople finit par accepter le dyothélisme. Macaire d’Antioche défendit le monothélisme et fut déposé.<sup class="fn"><a id="fnr-vi-6-1" href="#fn-vi-6-1" aria-label="Note 1">1</a></sup>
+@ 04f2d040
+C. Contexte politique
+@ 9117d588
+En 680, l’Égypte et la Syrie avaient été perdues au profit du califat arabe, si bien que les concessions destinées à gagner les antichalcédoniens n’avaient plus de but politique. Constantin IV rechercha la réconciliation avec Rome.
+@ c058b5e5
+D. Questions théologiques
+@ e1c2f227
+Si la volonté et l’activité appartiennent à la personne (donc une seule dans le Christ) ou à la nature (donc deux dans le Christ). Si deux volontés impliquent un conflit dans le Christ.
+@ 3036021b
+E. Arguments en présence
+@ aee21352 q b=lsg1910:LUK.22.42
+<strong>Monothélites :</strong> un seul sujet doit avoir une seule volonté ; deux volontés signifieraient deux sujets voulants en conflit (Gethsémani étant lu comme la volonté humaine suivant la divine sans résistance). <strong>Dyothélites (Maxime, Agathon) :</strong> la volonté est une propriété de la nature ; si le Christ a une nature humaine complète, il a une volonté humaine ; « ce qui n’est pas assumé n’est pas guéri », et cela vaut pour la volonté humaine. À Gethsémani (« que ma volonté ne se fasse pas, mais la tienne ») la volonté humaine se soumet librement à la divine.
+@ 453e04da
+F. Décisions
+@ 9ce94f98
+Une définition affirmant deux volontés naturelles et deux activités naturelles. Condamnation de Serge, Pyrrhus, Paul et Pierre de Constantinople, Cyrus d’Alexandrie, Macaire d’Antioche et du pape Honorius.
+@ ff2d6b8c
+G. Réception
+@ 99a265fb
+Accepté à Rome par le pape Léon II (682), qui confirma la condamnation d’Honorius, et par l’Église grecque. Sa réception chez les maronites est une question historique débattue (<a href="#xiii-5">vol. XIII, ch. 5</a>). Non reçu par les Églises orthodoxes orientales ni par l’Église de l’Orient, qui n’y étaient pas parties.<sup class="fn"><a id="fnr-vi-6-2" href="#fn-vi-6-2" aria-label="Note 2">2</a></sup>
+@ 598872ab
+H. Conséquences
+@ 83ba3bb5
+La fin des tentatives impériales de compromis christologique. L’unité doctrinale entre Rome et Constantinople, rétablie pour un temps. La condamnation d’un pape par un concile œcuménique devint un point majeur des débats du XIXe siècle sur l’infaillibilité pontificale.
+@ 45c9a0c6
+I. Sources primaires
+@ 137f2489 q
+<blockquote class="src" data-q="Q33"><p>…nous déclarons de même qu’il y a en lui deux volontés naturelles et deux opérations naturelles, indivisiblement, inconvertiblement, inséparablement, sans confusion, selon l’enseignement des saints Pères. Et ces deux volontés naturelles ne sont pas contraires l’une à l’autre (à Dieu ne plaise !), comme l’affirment les hérétiques impies, mais sa volonté humaine suit, et cela non en résistant ni à contrecœur, mais plutôt en étant soumise à sa volonté divine et toute-puissante.</p><cite>Constantinople III, Définition de foi (session 18, 16 septembre 681). Traduit par nous de la version anglaise de Percival, NPNF II/14 (1900), vérifiée. <a class="qreg T" href="#reg-Q33" title="Vérifiée sur le texte de l’édition">Q33 · vérifiée</a></cite></blockquote><div class="afterq"><button type="button" class="txtbtn" data-doc="const3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 10.5h6"/></svg><span>Lire le texte intégral (en anglais) : Définition de foi de Constantinople III</span></button></div>
+La sentence de la session 13 rejette les lettres de Serge et d’« Honorius, jadis pape de l’ancienne Rome » comme « étrangères aux dogmes apostoliques » (Q34, vérifiée).
+@ a663a886
+J. Controverses historiques
+@ f7ab0687
+La « question d’Honorius ». Honorius fut-il condamné comme hérétique, ou pour négligence à réprimer l’hérésie ? La confirmation de Léon II dit qu’il a laissé souiller la foi, et les apologistes catholiques de 1870 insistèrent sur ce point. Ses lettres visaient-elles une unité morale de volonté plutôt qu’une seule faculté ? Les critiques de l’infaillibilité pontificale à Vatican I (notamment Döllinger et Hefele) soutinrent que la condamnation était incompatible avec la doctrine.<sup class="fn"><a id="fnr-vi-6-3" href="#fn-vi-6-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 99e6a826
+K. Héritage
+@ fe2d8fe4
+Acheva le règlement christologique classique. Maxime le Confesseur devint une figure centrale de la théologie orthodoxe comme de la théologie catholique.
+@ 8ec7f109
+Où se passe cet épisode
+@ 5b096c54
+La saison 6 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ d2471e6d
+L’enseignement selon lequel le Christ a une volonté humaine éclaire la façon dont les chrétiens comprennent son obéissance, sa prière et son agonie.
