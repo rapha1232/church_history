@@ -1,0 +1,193 @@
+# ref-controversies · español · traducido del inglés con ayuda de IA
+@ db1c7845
+Referencia
+@ 775a5a1e
+Controversia
+@ 842b7b5d
+Fechas
+@ 002ff598
+Cuestión
+@ f97a4f54
+Concilios
+@ d3f06106
+Resultado
+@ 1a7356ca
+<a href="#iv-4">Donatista</a>
+@ 9b79e7a5
+311–411+
+@ 125ffee9
+Validez de los sacramentos administrados por clérigos indignos; la santidad de la Iglesia
+@ ec25669b
+Roma 313; Arlés 314; Cartago 411
+@ 9f470811
+Donatistas proscritos; teología de Agustín sobre la Iglesia y los sacramentos
+@ 62fd878b
+<a href="#iv-5">Arriana</a>
+@ b7d90e62
+c. 318–381
+@ 75cde20c
+¿Es el Hijo eterno y de la misma sustancia que el Padre?
+@ e2c1a2a0
+Nicea 325; Constantinopla 381
+@ 25e1b750
+Ortodoxia nicena; el cristianismo homeo perduró entre los pueblos germánicos hasta c. 589
+@ c47ba59a
+<a href="#iv-1">Meleciana</a>
+@ 747c2eb9
+306–s. IV
+@ 0ed9b895
+Readmisión de los caídos; jurisdicción episcopal en Egipto
+@ fb8f252a
+Nicea 325
+@ bc305ee1
+Acuerdo de compromiso
+@ a4f53d30
+<a href="#iv-8">Pneumatómaca</a>
+@ 1adcd84f
+c. 360–381
+@ c2bd4ea7
+Divinidad del Espíritu Santo
+@ abf532d9
+Constantinopla 381
+@ 7eadaa1e
+Credo de 381
+@ 4336ef7d
+<a href="#iv-8">Apolinarista</a>
+@ 1adcd84f
+c. 360–381
+@ c68838ab
+¿Tenía Cristo una mente humana?
+@ 4b921097
+Roma 377; Constantinopla 381
+@ d43758ad
+Condenada
+@ b93412e3
+<a href="#iv-11">Nestoriana</a>
+@ 672a3c32
+428–433
+@ bac09c33
+Unidad de Cristo; Theotokos
+@ 0906e242
+Éfeso 431
+@ 179b8ca8
+Nestorio depuesto; Fórmula de Unión; alejamiento de la Iglesia del Oriente
+@ f30af103
+<a href="#iv-12">Eutiquiana</a>
+@ 5e822e71
+448–451
+@ c8adca73
+¿Dos naturalezas después de la unión?
+@ be7d9857
+Constantinopla 448; Éfeso 449; Calcedonia 451
+@ f8ee74a1
+Definición de Calcedonia
+@ 587c6535
+<a href="#v-2">Calcedonianos / miafisitas</a>
+@ c6ec7943
+451–s. VI
+@ 5626d40a
+¿«En dos naturalezas» o «una sola naturaleza encarnada»?
+@ 7cf86934
+Calcedonia; Henotikon 482; Constantinopla 553
+@ 50534128
+Separación de los ortodoxos orientales; diálogos modernos
+@ 0a0ffe3c
+<a href="#v-2">Cisma acaciano</a>
+@ ad4c0102
+484–519
+@ 2d53cb4b
+Compromiso imperial y autoridad papal
+@ 1b93795b
+—
+@ 925cf6e6
+Fórmula de Hormisdas
+@ 033aa2a1
+<a href="#vi-5">Tres Capítulos</a>
+@ ad010bf9
+543–c. 700
+@ 94c0ab81
+Condenar a maestros difuntos aceptados en Calcedonia
+@ 75322637
+Constantinopla 553
+@ eba5b678
+Cisma occidental de Aquilea
+@ 71bf1902
+<a href="#vi-5">Origenista</a>
+@ 31e2cc6b
+s. IV–VI
+@ d74192e5
+Preexistencia de las almas; restauración universal
+@ 6c56850d
+Constantinopla 543, 553
+@ d43758ad
+Condenada
+@ 5970edf7
+<a href="#vi-6">Monotelita</a>
+@ 0bec1f5e
+633–681
+@ 0c69a829
+¿Una o dos voluntades y operaciones en Cristo?
+@ acf7d760
+Letrán 649; Constantinopla 680–81
+@ febb7552
+Diotelismo; Honorio condenado
+@ 3955add0
+<a href="#viii-3">Iconoclasta</a>
+@ 52eee124
+c. 726/730–843
+@ b981c4c0
+Legitimidad de las imágenes y de su veneración
+@ d34fa20b
+Hieria 754; Nicea 787; Fráncfort 794
+@ 3567c5d3
+Triunfo de la Ortodoxia 843
+@ 915e7739
+<a href="#viii-5">Filioque</a>
+@ 784bcdbd
+589–hoy
+@ 64dba95e
+Procesión del Espíritu; modificación del credo
+@ 5a733605
+Toledo 589; Aquisgrán 809; Lyon 1274; Florencia 1439
+@ 40fc3802
+Sin resolver; en diálogo
+@ 6cc7e66a
+<a href="#viii-6">Fociana</a>
+@ 10bcda9e
+858–886
+@ d267a2a7
+Legitimidad patriarcal; Bulgaria; autoridad papal
+@ 8556a4af
+861; 863; 867; 869–70; 879–80
+@ da10897e
+Focio restituido y reconciliado
+@ 33d308d9
+<a href="#viii-4">Ácimos</a>
+@ 9017c5db
+1053–1439
+@ 4efd7c80
+Pan eucarístico fermentado o sin fermentar
+@ e2a3a5ce
+Florencia 1439
+@ c753684c
+Ambos declarados válidos
+@ d2059531
+<a href="#ix-4">Hesicasta</a>
+@ 498da82f
+1337–1351
+@ 27c1e71f
+Esencia y energías; conocimiento de Dios
+@ 171368f9
+Constantinopla 1341–51
+@ ddbf2ce0
+Palamismo afirmado en la ortodoxia
+@ f6d62522
+<a href="#vii-6">Primado</a>
+@ 3ff12139
+s. II–hoy
+@ 60326533
+Autoridad del obispo de Roma
+@ fcad00c0
+Sárdica; Calcedonia, canon 28; Vaticano I
+@ 40fc3802
+Sin resolver; en diálogo
