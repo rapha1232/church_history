@@ -122,15 +122,18 @@ function srcOpen(){
   $$(".sref", a).forEach(function(b){ var k = b.dataset.sref; if(!refs[k]) refs[k] = b.textContent.trim(); });
   $$(".notes li", a).forEach(function(li){ notes.push([li.id, li.textContent.replace(/↩/g, "").trim()]); });
   var cast = $$(".cast [data-person]", a).map(function(b){ var n = $("b", b); return n ? n.textContent.trim() : ""; }).filter(Boolean);
-  var quotes = (X.quotes || []).filter(function(q){ return cast.some(function(n){ return q.a && (q.a.indexOf(n) === 0 || n.indexOf(q.a) === 0); }); }).slice(0, 6);
+  var quotes = (X.quotes || []).map(function(q, k){ return [q, k]; }).filter(function(p){ var q = p[0]; return cast.some(function(n){ return q.a && (q.a.indexOf(n) === 0 || n.indexOf(q.a) === 0); }); }).slice(0, 6)
+    .map(function(p){ return window.HCCQuoteView ? HCCQuoteView(p[1]) : p[0]; });   /* in the reader's language where translated */
+  var T = function(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; };
   var h = "";
   if(Object.keys(docs).length) h += '<p class="shelf-h">Documents in the library</p><div class="src-docs">' + Object.keys(docs).map(function(id){ return '<button type="button" class="btn-sm" data-doc="'+esc(id)+'">'+esc(docs[id])+'</button>'; }).join("") + '</div>';
   if(Object.keys(refs).length) h += '<p class="shelf-h">Scripture cited</p><div class="src-docs">' + Object.keys(refs).map(function(k){ return '<button type="button" class="sref chip" data-sref="'+esc(k)+'">'+esc(refs[k])+'</button>'; }).join("") + '</div>';
-  if(quotes.length) h += '<p class="shelf-h">In their own words</p>' + quotes.map(function(q){ return '<blockquote class="src-q"><p>“'+esc(q.q)+'”</p><cite><b>'+esc(q.a)+'</b> · '+esc(q.w)+(q.c ? ", " + esc(q.c) : "")+'<small>'+esc(q.s)+'</small></cite></blockquote>'; }).join("");
-  if(notes.length) h += '<p class="shelf-h">Notes and references ('+notes.length+')</p><ol class="src-notes">' + notes.map(function(n){ return '<li><button type="button" class="linkbtn" data-fn="'+esc(n[0])+'">'+esc(n[1].slice(0, 260))+(n[1].length > 260 ? "…" : "")+'</button></li>'; }).join("") + '</ol>';
+  if(quotes.length) h += '<p class="shelf-h">In their own words</p>' + quotes.map(function(q){ var l = q.l || "en"; return '<blockquote class="src-q" lang="'+l+'"'+(l === "ar" ? ' dir="rtl"' : "")+'><p>“'+esc(q.q)+'”</p><cite><b>'+esc(q.a)+'</b> · '+esc(q.w)+(q.c ? (l === "ar" ? "، " : ", ") + esc(q.c) : "")+'<small><span lang="en">'+esc(q.s)+'</span>'+(q.tr && l !== "en" ? ' · '+esc(T("our translation, made with AI help")) : "")+'</small></cite></blockquote>'; }).join("");
+  if(notes.length) h += '<p class="shelf-h">'+esc(T("Notes and references"))+' ('+notes.length+')</p><ol class="src-notes">' + notes.map(function(n){ return '<li><button type="button" class="linkbtn" data-fn="'+esc(n[0])+'">'+esc(n[1].slice(0, 260))+(n[1].length > 260 ? "…" : "")+'</button></li>'; }).join("") + '</ol>';
   if(!h) h = '<p class="vs-none">No sources are listed for this page.</p>';
   h += '<p class="vs-cite">Full texts are given where the library holds them (creeds, confessions, conciliar definitions); other works are cited in the notes.</p>';
-  $("#srcH", sd).textContent = "Sources · " + (a.dataset.ep || "") + " " + (a.dataset.title || "");
+  var et = window.HCCL10N && HCCL10N.ep ? HCCL10N.ep(a.id) : null;   /* the episode's title in the reader's language */
+  $("#srcH", sd).textContent = T("Sources") + " · " + (a.dataset.ep || "") + " " + (et ? et[0] : a.dataset.title || "");
   $("#srcBody", sd).innerHTML = h; sd.hidden = false; document.body.classList.add("bpick-open"); hap();
 }
 function srcClose(){ sd.hidden = true; document.body.classList.remove("bpick-open"); }

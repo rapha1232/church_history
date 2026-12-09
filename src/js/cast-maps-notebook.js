@@ -365,6 +365,7 @@ function qview(k){
   var D = {es: ["h.", "m."], pt: ["c.", "m."], fr: ["v.", "m."], ar: ["نحو", "ت."]}[L.lang()] || ["c.", "d."];   /* circa, died */
   return {q: t[0], a: t[1], d: q.d && q.d.replace(/^c\. /, D[0] + " ").replace(/^d\. /, D[1] + " "), w: t[2], c: t[3], s: q.s, l: L.lang(), tr: true};
 }
+window.HCCQuoteView = qview;   /* the episode Sources drawer shows quotes the same way */
 function qhtml(k){
   var q = qview(k), w = q.tr && window.HCCL10N && HCCL10N.words ? HCCL10N.words() : null, ar = q.l === "ar" ? ' dir="rtl"' : "";
   return '<blockquote lang="'+q.l+'"'+ar+'>'+esc(q.q)+'</blockquote><p class="qa"><b>'+esc(q.a)+'</b>'+(q.d?' ('+esc(q.d)+')':'')+' · <i>'+esc(q.w)+'</i>'+(q.c?(q.l === "ar" ? "، " : ", ")+esc(q.c):'')+'<br><small><span lang="en">'+esc(q.s)+'</span> '+esc(qT("(public domain)"))+(q.tr && !QEN ? ' · '+esc(qT("our translation, made with AI help")) : "")+'</small>'+

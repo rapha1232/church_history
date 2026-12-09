@@ -711,5 +711,12 @@ HCCSettings.add({
 "Prayer beads": ["Cuentas de oración", "Contas de oração", "Chapelet et chotki", "المسبحة"],
 "(public domain)": ["(dominio público)", "(domínio público)", "(domaine public)", "(في الملك العام)"],
 "our translation, made with AI help": ["traducción nuestra, hecha con ayuda de IA", "tradução nossa, feita com ajuda de IA", "notre traduction, faite avec l’aide de l’IA", "ترجمتنا بمساعدة الذكاء الاصطناعي"],
+"Sources": ["Fuentes", "Fontes", "Sources", "المصادر"],
+"Documents in the library": ["Documentos en la biblioteca", "Documentos na biblioteca", "Documents dans la bibliothèque", "وثائق في المكتبة"],
+"Scripture cited": ["Escritura citada", "Escritura citada", "Écriture citée", "الكتاب المقدس المستشهد به"],
+"In their own words": ["En sus propias palabras", "Nas suas próprias palavras", "Dans leurs propres mots", "بكلماتهم"],
+"Notes and references": ["Notas y referencias", "Notas e referências", "Notes et références", "ملاحظات ومراجع"],
+"No sources are listed for this page.": ["No se indican fuentes para esta página.", "Não há fontes indicadas para esta página.", "Aucune source n’est indiquée pour cette page.", "لا توجد مصادر مذكورة لهذه الصفحة."],
+"Full texts are given where the library holds them (creeds, confessions, conciliar definitions); other works are cited in the notes.": ["Se dan los textos completos cuando la biblioteca los tiene (credos, confesiones, definiciones conciliares); las demás obras se citan en las notas.", "Os textos completos são dados quando a biblioteca os tem (credos, confissões, definições conciliares); as outras obras são citadas nas notas.", "Les textes complets sont donnés quand la bibliothèque les contient (credo, confessions, définitions conciliaires) ; les autres œuvres sont citées dans les notes.", "تُعطى النصوص الكاملة حيث تحتويها المكتبة (قوانين الإيمان، والاعترافات، والتحديدات المجمعية)؛ أما الأعمال الأخرى فيُستشهد بها في الملاحظات."],
 });
 })();
