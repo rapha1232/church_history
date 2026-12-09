@@ -1,0 +1,601 @@
+# ref-heresies · français · traduit de l’anglais avec l’aide de l’IA
+@ b9ff2971
+Référence · Doctrine
+@ 4e30f716
+Les enseignements que les conciles et les Pères ont rejetés : ce que chacun affirmait, qui l’a enseigné, quel concile ou synode lui a répondu, qui a écrit contre lui, et si quelque chose de semblable subsiste aujourd’hui.
+@ 9f64a539
+« Hérésie » (en grec <em>hairesis</em>, « choix » ou « parti ») est le mot du camp qui l’a emporté. Presque tout ce que nous savons de ces maîtres vient de leurs adversaires. Plusieurs groupes de cette liste refusent l’étiquette, et certains sont honorés par des Églises qui existent aujourd’hui ; chaque fiche le signale le cas échéant. Voir aussi l’<a href="#ref-controversies">Index des controverses</a> et <a href="#ref-doctrines">Comment les doctrines se sont développées</a>.
+@ da39a3ee
+
+@ 2576411b
+Le Christ n’a fait que paraître (en grec <em>dokein</em>) avoir un corps, souffrir et mourir.
+@ ea0841d9
+Enseigné par
+@ 481928fd
+Une tendance plutôt qu’un parti ; enseignée par certains maîtres gnostiques
+@ c518fc2e
+Réponse de
+@ be3a6922
+Aucun concile
+@ d84de878
+Réfuté par écrit par
+@ 8dfd1837
+<a href="#iii-1">Ignace d’Antioche</a>, les lettres de Jean (1 Jean 4,2–3 ; 2 Jean 7)
+@ 7661e659
+Ce qu’il advint
+@ dd0837cc
+Absorbé dans les systèmes gnostiques du IIe siècle.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 53a5151b
+Pour aller plus loin : <a href="#iii-1">Les Pères apostoliques</a>
+@ 220bf0de
+Jésus était le Messie humain, fils de Joseph et de Marie, choisi par Dieu pour sa justice. Les chrétiens doivent observer la Loi de Moïse. Ils utilisaient un seul Évangile apparenté à Matthieu et rejetaient Paul.
+@ ea0841d9
+Enseigné par
+@ 384bcb91
+On ne connaît aucun fondateur. « Ébion » est une invention plus tardive tirée du nom, qui signifie « les pauvres ».
+@ c518fc2e
+Réponse de
+@ 3aa22c2d
+Aucun concile ; décrits comme hérétiques par les écrivains du IIe siècle
+@ d84de878
+Réfuté par écrit par
+@ 4af6bacb
+<a href="#iii-5">Irénée</a>, <a href="#iii-6">Origène</a>, Épiphane
+@ 7661e659
+Ce qu’il advint
+@ 7eecda11
+S’éteignirent vers le Ve siècle avec la disparition du judéo-christianisme.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 0d8d2b8e
+Pour aller plus loin : <a href="#ii-7">La guerre, le Temple et la séparation des chemins</a>
+@ 4d3eb7e2
+Le monde matériel a été fait par un créateur inférieur et ignorant (le démiurge), non par le Dieu suprême. Le Christ est venu apporter la connaissance salvatrice (<em>gnosis</em>) qui éveille l’étincelle divine chez certains.
+@ ea0841d9
+Enseigné par
+@ d6186386
+Basilide, <a href="#iii-4">Valentin</a>, Ptolémée, Héracléon
+@ c518fc2e
+Réponse de
+@ 81832c4f
+Aucun concile ; exclus par les Églises locales
+@ d84de878
+Réfuté par écrit par
+@ a16b3efb
+<a href="#iii-5">Irénée</a>, Hippolyte, <a href="#iii-6">Tertullien</a>, <a href="#iii-6">Clément d’Alexandrie</a>
+@ 7661e659
+Ce qu’il advint
+@ 9e8181b3
+Déclinèrent à partir du IIIe siècle. Beaucoup de leurs écrits ont été redécouverts à Nag Hammadi, en Égypte, en 1945.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ fcd58830
+Beaucoup de chercheurs évitent aujourd’hui le « gnosticisme » comme catégorie unique : les groupes différaient beaucoup, et l’étiquette vient surtout de leurs adversaires.
+@ 4bab4536
+Pour aller plus loin : <a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ bd1c6276
+Le Dieu de l’Ancien Testament, créateur juste mais dur, n’est pas le Père bon révélé par Jésus. L’Église ne doit lire qu’un Évangile de Luc révisé et dix lettres de Paul.
+@ ea0841d9
+Enseigné par
+@ 0b754230
+<a href="#iii-4">Marcion de Sinope</a>
+@ c518fc2e
+Réponse de
+@ e3368e1d
+Exclu par l’Église de Rome en 144
+@ d84de878
+Réfuté par écrit par
+@ 86b8d28b
+<a href="#iii-3">Justin Martyr</a>, <a href="#iii-5">Irénée</a>, <a href="#iii-6">Tertullien</a>, Contre Marcion (cinq livres)
+@ 7661e659
+Ce qu’il advint
+@ 80a47933
+Les Églises marcionites durèrent en Orient jusqu’au Ve siècle. Le défi de Marcion poussa les autres Églises à définir leur propre canon.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 4bab4536
+Pour aller plus loin : <a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ 0ad40b7d
+L’Esprit Saint (le Paraclet) parle à nouveau par les prophètes Montan, Priscille et Maximille, appelant à des jeûnes et une discipline plus stricts et à la disposition au martyre.
+@ ea0841d9
+Enseigné par
+@ a84fa411
+<a href="#iii-4">Montan</a>, Priscille, Maximille, <a href="#iii-6">Tertullien, à partir de 207 environ</a>
+@ c518fc2e
+Réponse de
+@ a3c59909
+Des synodes d’évêques en Asie Mineure, parmi les premiers connus
+@ d84de878
+Réfuté par écrit par
+@ b2d48faf
+Apollinaire de Hiérapolis, Miltiade, l’écrivain anonyme cité par Eusèbe (Histoire ecclésiastique 5.16)
+@ 7661e659
+Ce qu’il advint
+@ bc0b6701
+Survécut en Phrygie jusqu’à la persécution de Justinien au VIe siècle.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 4bab4536
+Pour aller plus loin : <a href="#iii-4">Marcion, le « gnosticisme » et le montanisme</a>
+@ 278b9e87
+Jésus était un homme sur qui la puissance de Dieu est venue, à son baptême, faisant de lui le Fils de Dieu par adoption.
+@ ea0841d9
+Enseigné par
+@ e186f654
+Théodote le Corroyeur, <a href="#iii-7">Paul de Samosate</a>
+@ c518fc2e
+Réponse de
+@ a0b89296
+Théodote excommunié par Victor de Rome (v. 190) ; les synodes d’Antioche, 264–268, déposent Paul
+@ d84de878
+Réfuté par écrit par
+@ e38c96b1
+Hippolyte, la lettre synodale de 268
+@ 7661e659
+Ce qu’il advint
+@ 90d89cfd
+Les partisans de Paul formaient encore un groupe à part à Nicée (canon 19). Un autre « adoptianisme » apparut dans l’Espagne du VIIIe siècle et fut condamné à Francfort en 794.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ ffe719ae
+Pour aller plus loin : <a href="#iii-7">Le monarchianisme et le Logos</a>
+@ 87f885e4
+Le Père, le Fils et l’Esprit sont une seule personne sous trois noms ou modes, de sorte que le Père lui-même a souffert sur la croix.
+@ ea0841d9
+Enseigné par
+@ 476da0e7
+Noët de Smyrne, Praxéas, Sabellius
+@ c518fc2e
+Réponse de
+@ ed5593a4
+Sabellius excommunié par Calixte de Rome (v. 220)
+@ d84de878
+Réfuté par écrit par
+@ 24f772f9
+Hippolyte, Contre Noët, <a href="#iii-6">Tertullien, Contre Praxéas</a>, Denys d’Alexandrie
+@ 7661e659
+Ce qu’il advint
+@ e8de6ff4
+A surtout survécu comme accusation : les deux camps des débats du IVe siècle se la jetaient mutuellement.
+@ 24345a14
+Aujourd’hui
+@ 96443b18
+Les pentecôtistes unicitaires (depuis 1913) tiennent une doctrine de Dieu semblable, bien qu’ils soient apparus de façon indépendante.
+@ ffe719ae
+Pour aller plus loin : <a href="#iii-7">Le monarchianisme et le Logos</a>
+@ e4194789
+L’Église n’a pas le pouvoir de réadmettre ceux qui ont renié la foi dans la persécution ; elle doit rester une Église des purs.
+@ ea0841d9
+Enseigné par
+@ 4aadc01b
+<a href="#iii-8">Novatien</a>
+@ c518fc2e
+Réponse de
+@ 4411a402
+Synode romain de 251
+@ d84de878
+Réfuté par écrit par
+@ 7a5bf712
+Corneille de Rome, <a href="#iii-8">Cyprien de Carthage</a>, Denys d’Alexandrie
+@ 7661e659
+Ce qu’il advint
+@ d2e13c01
+Des Églises novatiennes, avec leurs propres évêques, existèrent jusqu’au VIIe siècle. Nicée (canon 8) fixa les conditions de l’accueil de leur clergé.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ cc16510c
+Pour aller plus loin : <a href="#iii-8">Ministère et culte : d’Ignace à Cyprien</a>
+@ fd9c9055
+Les sacrements donnés par des clercs qui avaient livré les Écritures pendant la persécution (<em>traditores</em>) sont invalides. La vraie Église est l’Église des purs.
+@ ea0841d9
+Enseigné par
+@ efdef400
+Donat des Cases-Noires, Parménien
+@ c518fc2e
+Réponse de
+@ 874a9810
+Synode de Rome (313) et concile d’Arles (314) ; Conférence de Carthage (411), suivie de lois impériales
+@ d84de878
+Réfuté par écrit par
+@ 177a531c
+Optat de Milève, <a href="#iv-4">Augustin</a>
+@ 7661e659
+Ce qu’il advint
+@ e5678c4b
+Resta l’Église majoritaire dans certaines parties de l’Afrique du Nord jusqu’à la conquête arabe. La réponse d’Augustin (les sacrements sont ceux du Christ, non du ministre) devint l’enseignement occidental.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ a7d601b6
+Pour aller plus loin : <a href="#iv-4">La controverse donatiste</a>
+@ b61b3e04 q
+Le Fils est la première et la plus haute des créatures de Dieu : « il fut un temps où il n’était pas ». Il est Dieu en un sens dérivé, ni éternel ni du même être que le Père.
+@ ea0841d9
+Enseigné par
+@ 190e6e71
+<a href="#iv-5">Arius</a>, <a href="#iv-5">Eusèbe de Nicomédie</a>, Eunome, Wulfila, missionnaire des Goths
+@ c518fc2e
+Réponse de
+@ 6d651f21
+Nicée (325) ; Constantinople (381)
+@ d84de878
+Réfuté par écrit par
+@ df1bc5f5
+<a href="#iv-5">Alexandre d’Alexandrie</a>, <a href="#iv-7">Athanase</a>, <a href="#iv-8">Basile de Césarée</a>, <a href="#iv-8">Grégoire de Nazianze</a>, Hilaire de Poitiers
+@ 7661e659
+Ce qu’il advint
+@ 922e8e84
+Le christianisme homéen resta la foi des Goths, des Vandales et des Lombards. Les Wisigoths d’Espagne acceptèrent Nicée au IIIe concile de Tolède, en 589.
+@ 24345a14
+Aujourd’hui
+@ a12fd6e0
+Les Témoins de Jéhovah enseignent une vision semblable du Christ, sans continuité historique.
+@ dbf1b000
+Pour aller plus loin : <a href="#iv-5">Arius et le déclenchement de la controverse</a>
+@ 37414478
+Le Fils est divin, mais l’Esprit Saint n’est pas Dieu : c’est une créature ou une puissance de service.
+@ ea0841d9
+Enseigné par
+@ 799d8d96
+Eustathe de Sébaste, les partisans de Macédonius
+@ c518fc2e
+Réponse de
+@ 9cdb3fd2 q
+Constantinople (381), dont le symbole appelle l’Esprit « Seigneur qui donne la vie … adoré et glorifié » avec le Père et le Fils
+@ d84de878
+Réfuté par écrit par
+@ 98d0a70a
+<a href="#iv-7">Athanase, Lettres à Sérapion</a>, <a href="#iv-8">Basile, Sur le Saint-Esprit</a>, <a href="#iv-8">Grégoire de Nazianze</a>
+@ 7661e659
+Ce qu’il advint
+@ 2c9c5eea
+Disparut au Ve siècle.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ f5fa4bae
+Pour aller plus loin : <a href="#iv-9">Théodose, 380–381, et le règlement nicéen</a>
+@ 35843e2d
+Dans le Christ, le Verbe divin a pris la place d’un esprit humain : le Christ avait un corps et une âme humains, mais pas d’intellect humain.
+@ ea0841d9
+Enseigné par
+@ ac4946be
+<a href="#iv-8">Apollinaire de Laodicée</a>
+@ c518fc2e
+Réponse de
+@ 6cf82a49
+Synodes romains (377–382) ; Constantinople (381), canon 1
+@ d84de878
+Réfuté par écrit par
+@ 07d0e049
+<a href="#iv-8">Grégoire de Nazianze</a>, <a href="#iv-8">Grégoire de Nysse</a>
+@ 7661e659
+Ce qu’il advint
+@ dfe44019
+S’éteignit au Ve siècle, bien que certains écrits d’Apollinaire aient circulé sous le nom de Pères orthodoxes.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 3a61df96
+La réponse de Grégoire de Nazianze devint une règle de la christologie : ce que le Christ n’a pas assumé, il ne l’a pas guéri.
+@ 474397b3
+Pour aller plus loin : <a href="#iv-8">Les Cappadociens et le langage de la Trinité</a>
+@ 1fc7de14
+Les êtres humains peuvent observer les commandements de Dieu par leur libre arbitre. Le péché d’Adam a nui à ses descendants par le mauvais exemple, non par une condition héritée. La grâce est la loi et l’enseignement de Dieu, non une force intérieure qui meut la volonté.
+@ ea0841d9
+Enseigné par
+@ e65d0c7b
+Pélage, Célestius, Julien d’Éclane
+@ c518fc2e
+Réponse de
+@ 50b4015c
+Concile de Carthage (418) ; Éphèse (431), qui condamna Célestius
+@ d84de878
+Réfuté par écrit par
+@ 768dd849
+<a href="#iv-4">Augustin</a>, Jérôme, Prosper d’Aquitaine
+@ 7661e659
+Ce qu’il advint
+@ af5dfb53
+Condamné en Occident et en Orient.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 04291855
+Pour aller plus loin : <a href="#vi-3">Éphèse (431)</a>
+@ 26331ecd
+Le premier mouvement de la foi vient de la volonté humaine ; la grâce de Dieu l’aide ensuite. L’enseignement d’Augustin sur la prédestination est une nouveauté.
+@ ea0841d9
+Enseigné par
+@ 368b6856
+Jean Cassien, Fauste de Riez
+@ c518fc2e
+Réponse de
+@ 48c902e2
+Concile d’Orange (529), confirmé par le pape Boniface II
+@ d84de878
+Réfuté par écrit par
+@ fc75ef17
+Prosper d’Aquitaine, Césaire d’Arles
+@ 7661e659
+Ce qu’il advint
+@ 052d9cd5
+Orange régla la question en Occident pour des siècles ; ses canons furent redécouverts et cités au XVIe siècle.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ e946e8dc
+Le nom est une étiquette du XVIe siècle. Cassien et son cercle s’opposaient à Pélage et ne se sont jamais appelés ainsi.
+@ ba349aff
+Pour aller plus loin : <a href="#iv-10">L’essor du monachisme</a>
+@ b396ab3a
+Selon l’accusation de Cyrille : le Christ est deux personnes, le Verbe et l’homme Jésus, unies seulement par une union morale, si bien que Marie ne doit pas être appelée Théotokos (« Mère de Dieu »).
+@ ea0841d9
+Enseigné par
+@ a0b6e17a
+<a href="#iv-11">Nestorius</a>
+@ c518fc2e
+Réponse de
+@ 2bbeb04a
+Éphèse (431) ; Chalcédoine (451)
+@ d84de878
+Réfuté par écrit par
+@ 8cece40e
+<a href="#iv-11">Cyrille d’Alexandrie</a>, <a href="#iv-11">Célestin de Rome</a>
+@ 7661e659
+Ce qu’il advint
+@ 4e98325f
+Nestorius mourut en exil. L’Église de l’Orient, hors de l’empire, n’accepta jamais Éphèse.
+@ 24345a14
+Aujourd’hui
+@ 2371cc03
+L’Église de l’Orient honore Nestorius mais refuse le nom de « nestorienne ». La Déclaration christologique commune avec Rome (1994) reconnaît une foi partagée dans le Christ.
+@ 4f21dc97
+On discute pour savoir si Nestorius lui-même enseignait « deux fils ». Sa défense ultérieure, le Livre d’Héraclide, dit que non.
+@ dd0cb4a4
+Pour aller plus loin : <a href="#iv-11">Nestorius, Cyrille et Éphèse (428–433)</a>
+@ efa02ef9
+Après l’union, le Christ a une seule nature, dans laquelle son humanité est absorbée et n’est pas du même être que la nôtre.
+@ ea0841d9
+Enseigné par
+@ a0ae7507
+<a href="#iv-12">Eutychès</a>
+@ c518fc2e
+Réponse de
+@ 234bfea3
+Synode permanent de Constantinople (448) ; Chalcédoine (451), après que le « brigandage » d’Éphèse (449) l’eut réhabilité
+@ d84de878
+Réfuté par écrit par
+@ e0678b3f
+<a href="#iv-12">Flavien de Constantinople</a>, <a href="#vii-4">Léon le Grand, Tome</a>
+@ 7661e659
+Ce qu’il advint
+@ f579103b
+Condamné par tous les camps : les Églises orthodoxes orientales anathématisent elles aussi Eutychès.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 7d3962df
+L’eutychianisme n’est pas la même chose que l’enseignement miaphysite (« une nature incarnée ») des Églises orthodoxes orientales, qui ont rejeté Chalcédoine pour d’autres raisons. Voir S5 · É3.
+@ 0fe2a87a
+Pour aller plus loin : <a href="#iv-12">D’Eutychès à Chalcédoine (448–451)</a>
+@ e0590375
+Le Christ a deux natures, mais une seule activité (énergie) et une seule volonté. L’empereur Héraclius la proposa comme compromis avec les miaphysites.
+@ ea0841d9
+Enseigné par
+@ 7ba88877
+<a href="#vi-6">Serge Ier de Constantinople</a>, Cyrus d’Alexandrie, <a href="#vi-6">Honorius Ier de Rome, qui accepta la formule</a>
+@ c518fc2e
+Réponse de
+@ 91605fa6
+Synode du Latran (649) ; Constantinople III (680–681), qui condamna aussi Honorius
+@ d84de878
+Réfuté par écrit par
+@ 86ee4924
+<a href="#vi-6">Maxime le Confesseur</a>, Sophrone de Jérusalem, <a href="#vi-other">Martin Ier de Rome</a>
+@ 7661e659
+Ce qu’il advint
+@ 0fc9c5af
+Officiellement abandonné en 681 ; brièvement ranimé par l’empereur Philippicos (711–713).
+@ 24345a14
+Aujourd’hui
+@ 0b0704f4
+Certains écrivains byzantins puis latins ont dit que les maronites le professaient. Les historiens maronites rejettent l’accusation, et la question reste débattue (S13 · É5).
+@ 23c3d467
+Pour aller plus loin : <a href="#vi-6">Constantinople III (680–681)</a>
+@ 1b1394fa
+Un Dieu bon a fait le monde spirituel et une puissance mauvaise le monde matériel. Ils rejetaient les sacrements, la croix, les images et la hiérarchie.
+@ ea0841d9
+Enseigné par
+@ cf6c50cf
+Constantin-Silvain (pauliciens, Arménie et Asie Mineure), le prêtre Bogomil (Bulgarie, Xe siècle)
+@ c518fc2e
+Réponse de
+@ 2dee8925
+Campagnes et procès impériaux byzantins
+@ d84de878
+Réfuté par écrit par
+@ ccfb17bf
+Pierre de Sicile, Cosmas le Prêtre, Euthyme Zigabène
+@ 7661e659
+Ce qu’il advint
+@ 33c1baee
+Les pauliciens furent déportés dans les Balkans ; les bogomiles s’étendirent jusqu’en Bosnie et influencèrent les cathares d’Occident.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 89ea504e
+Pour aller plus loin : <a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ 165f579f
+Les images du Christ et des saints sont des idoles. On ne peut représenter le Christ sans séparer ou confondre ses natures ; l’eucharistie est la seule vraie image du Christ.
+@ ea0841d9
+Enseigné par
+@ bceea612
+L’empereur Léon III, l’empereur Constantin V, le concile de Hiéreia (754)
+@ c518fc2e
+Réponse de
+@ 9770f74b
+Nicée II (787) ; la restauration de 843, fêtée comme le dimanche de l’Orthodoxie
+@ d84de878
+Réfuté par écrit par
+@ 21b0d453
+<a href="#viii-3">Jean Damascène</a>, Théodore Studite, le patriarche Germain Ier
+@ 7661e659
+Ce qu’il advint
+@ cbafdcf4
+Vaincu en 843. Les Libri Carolini francs et le concile de Francfort (794) critiquèrent Nicée II sous un autre angle.
+@ 24345a14
+Aujourd’hui
+@ b6052ed6
+La plupart des Églises protestantes n’ont pas accepté le décret de Nicée II, et la tradition réformée a retiré les images des églises.
+@ f65343d7
+Pour aller plus loin : <a href="#viii-3">L’iconoclasme et la réaction occidentale</a>
+@ 86e49e16
+Le monde matériel est l’œuvre d’un principe mauvais. Le salut vient par le <em>consolamentum</em>, une imposition des mains, après laquelle les « parfaits » renonçaient à la viande, au sexe et à la propriété.
+@ ea0841d9
+Enseigné par
+@ 21a6394c
+Les « bons hommes » (perfecti) du Languedoc et de l’Italie du Nord
+@ c518fc2e
+Réponse de
+@ f2dbab0b
+IIIe concile du Latran (1179) ; la croisade des Albigeois (1209–1229) ; les inquisitions à partir des années 1230 ; Montségur tomba en 1244
+@ d84de878
+Réfuté par écrit par
+@ 73c18cf9
+<a href="#x-2">Dominique</a>, Bernard de Clairvaux, les légats cisterciens
+@ 7661e659
+Ce qu’il advint
+@ 8595f32e
+Détruits au début du XIVe siècle.
+@ 24345a14
+Aujourd’hui
+@ 054b19fb
+Aucune communauté ne subsiste.
+@ 16bc998e
+Certains historiens soutiennent que l’idée d’une « Église cathare » unique et organisée a été en partie construite par ses persécuteurs.
+@ 89ea504e
+Pour aller plus loin : <a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ d0db0a91
+Les laïcs, hommes et femmes, peuvent prêcher l’Évangile dans la pauvreté sans autorisation de l’évêque. Plus tard, ils rejetèrent le purgatoire, les serments et la peine de mort.
+@ ea0841d9
+Enseigné par
+@ 47629607
+Valdès (Pierre Valdo) de Lyon
+@ c518fc2e
+Réponse de
+@ be83e908
+Condamnés à Vérone (1184, Ad abolendam)
+@ d84de878
+Réfuté par écrit par
+@ f839245b
+les inquisiteurs du XIIIe siècle
+@ 7661e659
+Ce qu’il advint
+@ 315566dd
+Survécurent à la persécution dans les vallées alpines du Piémont ; rejoignirent les Églises réformées au synode de Chanforan en 1532.
+@ 24345a14
+Aujourd’hui
+@ 08fe5334
+L’Église évangélique vaudoise subsiste en Italie, unie aux méthodistes depuis 1975.
+@ 89ea504e
+Pour aller plus loin : <a href="#x-5">Droit canonique, hérésie et inquisitions</a>
+@ d393d281
+L’Écriture est l’autorité suprême. La vraie Église est le corps des prédestinés, non la hiérarchie visible. Les partisans de Hus donnaient la coupe aux laïcs à la communion.
+@ ea0841d9
+Enseigné par
+@ f6723e20
+<a href="#x-7">John Wyclif</a>, <a href="#x-7">Jan Hus</a>, Jérôme de Prague
+@ c518fc2e
+Réponse de
+@ 2ef67339
+Concile de Constance (1415), qui fit brûler Hus
+@ d84de878
+Réfuté par écrit par
+@ aa88c095
+le concile de Constance, Jean Gerson
+@ 7661e659
+Ce qu’il advint
+@ d39a9611
+Les guerres hussites (1419–1434) ; l’Église utraquiste fut tolérée en Bohême jusqu’en 1620.
+@ 24345a14
+Aujourd’hui
+@ e52273db
+L’Église morave (Unité des Frères) fait remonter son origine au mouvement hussite.
+@ 4409f15d
+Les protestants voient en Wyclif et Hus des précurseurs de la Réforme plutôt que des hérétiques.
+@ aa800172
+Pour aller plus loin : <a href="#x-7">La Peste noire, Wyclif, Hus et la piété de la fin du Moyen Âge</a>
+@ 97e0e556
+La doctrine de la Trinité n’est pas dans l’Écriture. Jésus est un homme, ressuscité par Dieu et revêtu d’une autorité divine, mais non Dieu éternel.
+@ ea0841d9
+Enseigné par
+@ 70f4803b
+Michel Servet, Fauste Socin, la Petite Église réformée de Pologne (Catéchisme de Rakow, 1605)
+@ c518fc2e
+Réponse de
+@ 16f3c746
+Condamné par les catholiques comme par les Églises luthériennes et réformées ; Servet fut brûlé à Genève en 1553
+@ d84de878
+Réfuté par écrit par
+@ 5c8cf49c
+<a href="#xi-3">Jean Calvin</a>, <a href="#xi-2">Philippe Melanchthon</a>
+@ 7661e659
+Ce qu’il advint
+@ 100b772d
+Expulsés de Pologne en 1658 ; influencèrent l’unitarisme anglais et américain.
+@ 24345a14
+Aujourd’hui
+@ f920b136
+Des Églises unitariennes existent aujourd’hui, mais la plupart ne fondent plus leur enseignement sur l’Écriture à la manière socinienne.
+@ e0826906
+Pour aller plus loin : <a href="#xi-4">La Réforme radicale</a>
+@ 53eef05e
+D’après l’<em>Augustinus</em> de Cornelius Jansen (1640) : l’humanité déchue ne peut résister à la grâce efficace, et le Christ n’est pas mort pour tous. En pratique, cela signifiait une piété rigoriste et une communion peu fréquente.
+@ ea0841d9
+Enseigné par
+@ fd50ca7b
+Cornelius Jansen, Antoine Arnauld, les religieuses de Port-Royal, Pasquier Quesnel
+@ c518fc2e
+Réponse de
+@ a9d03623
+Innocent X, Cum occasione (1653) ; Clément XI, Unigenitus (1713)
+@ d84de878
+Réfuté par écrit par
+@ 754b4099
+les jésuites ; Blaise Pascal prit le parti des jansénistes
+@ 7661e659
+Ce qu’il advint
+@ 4125185c
+Port-Royal fut détruit en 1710 ; le mouvement nourrit des conflits ultérieurs dans l’Église de France.
+@ 24345a14
+Aujourd’hui
+@ 2f9b585f
+L’Église vieille-catholique d’Utrecht, séparée de Rome en 1723, fut façonnée par des réfugiés jansénistes.
+@ 486cb87f
+Pour aller plus loin : <a href="#xi-6">Les disputes théologiques</a>
+@ 5fb99385
+Les thèses sont résumées dans leurs propres termes quand leurs écrits subsistent (les lettres d’Arius, les textes de Nag Hammadi, le Livre d’Héraclide, l’<em>Augustinus</em> de Jansen), sinon d’après les adversaires qui les rapportent, surtout Irénée, Hippolyte, Eusèbe et Épiphane.

@@ -1,0 +1,40 @@
+# ref-buildings · português · traduzido do inglês com ajuda de IA
+@ 3a522eae
+Referência · Culto
+@ 8aeb1798
+Como a forma de uma igreja segue aquilo que acontece dentro dela. Três plantas (a basílica primitiva, a igreja bizantina de cruz inscrita e a catedral gótica) e depois a eucaristia tal como quatro tradições a celebram hoje, passo a passo.
+@ d709901a
+A basílica cristã primitiva
+@ a65fe674
+Antes de Constantino, os cristãos reuniam-se em casas, algumas adaptadas para o culto, como a casa-igreja de Dura-Europos (c. 240). A partir de 312, Constantino pagou grandes igrejas em Roma, Jerusalém e Constantinopla. Os seus construtores escolheram a basílica, a sala romana usada para tribunais e mercados, e não o templo: uma igreja tinha de acolher uma assembleia, ao passo que um templo albergava um deus. A antiga Basílica de São Pedro (iniciada c. 319) e São Paulo Extramuros mantiveram esta planta; Santa Sabina, em Roma (c. 425), ainda a mostra quase intacta.
+@ 6bb68b55
+<ol class="fp-key"><li><b>Átrio</b>: um pátio com uma fonte para lavagem; aqui podiam ficar os não batizados.</li><li><b>Nártex</b>: o pórtico ao longo da fachada.</li><li><b>Nave</b>: aqui ficava de pé o povo, muitas vezes homens e mulheres separados.</li><li><b>Naves laterais</b>, separadas da nave central por colunatas.</li><li><b>Transepto</b>: uma nave transversal à frente da abside, construída em São Pedro para as multidões junto ao túmulo do apóstolo.</li><li><b>Altar</b>, muitas vezes sobre o túmulo de um mártir, sob um baldaquino (cibório).</li><li><b>Abside</b>, com a cadeira do bispo (cátedra) e bancos para os presbíteros ao longo da curva.</li></ol>
+<p class="gd-pics"><button type="button" class="btn-sm" data-img="ice1f33c9e">Antiga São Pedro</button> <button type="button" class="btn-sm" data-img="ic0f62125e">São Paulo Extramuros</button></p>
+@ 94498c1c
+O bispo presidia a partir da abside, de frente para o povo por cima do altar, e em Roma as antigas basílicas ainda estão viradas a oeste, de modo que o sacerdote fica atrás do altar a olhar para leste por cima da assembleia. A maioria das igrejas posteriores foi construída virada a leste, para o sol nascente, como sinal de Cristo ressuscitado (Malaquias 4:2; Lucas 1:78). Ver <a href="#iv-2">A conversão de Constantino</a> e <a href="#p4-e">A história do culto cristão</a>.
+@ b6af6936
+A igreja bizantina de cruz inscrita
+@ 4bd9cba1
+A Santa Sofia de Justiniano (537) colocou uma enorme cúpula sobre uma basílica. A partir do século IX, a igreja bizantina habitual era mais pequena e centrada: um quadrado com uma cúpula assente em quatro colunas, de onde partem os braços de uma cruz sob abóbadas de berço. O interior era uma imagem do cosmos: Cristo Pantocrator na cúpula como o céu, a Mãe de Deus na abside entre o céu e a terra, os santos e as festas nas paredes em baixo. Na Igreja russa, a partir do século XV, a baixa barreira do santuário cresceu até se tornar uma parede de ícones com várias filas de altura, a iconóstase.
+@ e447ef59
+<ol class="fp-key"><li><b>Nártex</b>, onde outrora ficavam os catecúmenos e os penitentes.</li><li><b>Naos</b>, o corpo da igreja: o povo está de pé, com poucos ou nenhuns assentos.</li><li><b>Cúpula</b> sobre quatro colunas, com Cristo Pantocrator.</li><li><b>Iconóstase</b>, com as Portas Reais (Santas) ao centro.</li><li><b>Mesa santa</b> (altar) no santuário (bema), onde só entram o clero e os acólitos.</li><li><b>Prótese</b> (norte): a mesa onde se preparam o pão e o vinho antes da liturgia.</li><li><b>Diacónico</b> (sul): a sacristia.</li><li><b>Absides</b>; a central, com o synthronon, o trono do bispo e os bancos do clero.</li></ol>
+<p class="gd-pics"><button type="button" class="btn-sm" data-img="i4a948ea00">Santa Sofia</button> <button type="button" class="btn-sm" data-img="i5114db7cc">São Vital, Ravena</button></p>
+@ 6d98a421
+Na iconóstase, Cristo está sempre à direita das Portas Reais (para quem as olha de frente) e a Mãe de Deus com o Menino à esquerda; a Anunciação e os quatro evangelistas costumam estar nas próprias portas. Ver <a href="#ref-icons">Como ler um ícone</a> e <a href="#viii-3">A iconoclastia</a>.
+@ 64c6bb2c
+A catedral gótica
+@ deb68b19
+A partir do coro do abade Suger em Saint-Denis (consagrado em 1144), os construtores do norte de França combinaram o arco quebrado, a abóbada de nervuras e o arcobotante. As paredes já não tinham de suportar a abóbada, pelo que podiam abrir-se em vitrais coloridos. A planta manteve a cruz latina da basílica, mas alongou a cabeceira, onde os cónegos cantavam o ofício diário, e envolveu-a num deambulatório para que os peregrinos pudessem passar pelos relicários sem os perturbar. Ver <a href="#x-8">Catedrais, arte e a Igreja bizantina sob pressão</a>.
+@ 97ebeff7
+<ol class="fp-key"><li><b>Fachada ocidental</b>, com torres e portais esculpidos do Juízo Final.</li><li><b>Nave</b>, para os leigos.</li><li><b>Naves laterais</b>.</li><li><b>Cruzeiro</b>, muitas vezes sob uma torre ou flecha.</li><li><b>Transeptos</b>, os braços da cruz.</li><li><b>Divisória do coro</b> (púlpito ou tribuna do crucifixo), que separava o coro do clero da nave.</li><li><b>Coro</b>, com o cadeiral para o ofício diário.</li><li><b>Altar-mor</b> e o deambulatório atrás dele.</li><li><b>Capelas radiantes</b>, muitas vezes com uma capela de Nossa Senhora no extremo oriental.</li></ol>
+<p class="gd-pics"><button type="button" class="btn-sm" data-img="i285894b52">Catedral de Chartres</button></p>
+@ 748517fb
+A Reforma mudou estes espaços. As igrejas luteranas mantiveram, na maioria, os altares e as imagens; as reformadas retiraram as imagens e puseram ao centro o púlpito e a mesa da comunhão; a Igreja de Inglaterra manteve as suas catedrais e coros, mas desmontou as tribunas do crucifixo. Depois de Trento, as igrejas católicas retiraram muitas divisórias de coro para que o povo pudesse ver o altar, e o Concílio Vaticano II levou aos altares isolados, virados para o povo.
+@ cf1666de
+A eucaristia comparada
+@ c2c8957d
+Todas as liturgias antigas têm as mesmas duas partes, já visíveis na descrição que Justino Mártir faz do culto dominical em Roma por volta de 155 (<em>Primeira Apologia</em> 67): as leituras e a pregação; depois, a oração de ação de graças sobre o pão e o vinho, e a comunhão. A tabela segue a forma dominical habitual de cada rito hoje. As linhas alinham-se por função, por isso uma célula fica vazia quando um rito não tem equivalente nesse ponto.
+@ 32f257ef
+A coluna maronita segue o missal maronita usado no Líbano e na diáspora; foi revisto depois do Vaticano II para restaurar elementos siríacos que tinham sido latinizados, e a prática paroquial varia. As disputas sobre o pão levedado e ázimo, o Filioque e o lugar da epiclese são tratadas em <a href="#viii-4">Costumes, disciplina e liturgia</a> e <a href="#ix-6">A doutrina católica e a ortodoxa comparadas</a>.
+@ 9b97bbd0
+Sobre a construção das primeiras igrejas: Richard Krautheimer, <em>Early Christian and Byzantine Architecture</em>. Sobre as liturgias: o Missal Romano atual, o <em>Hieratikon</em> da Igreja ortodoxa, o missal maronita (Bkerké) e <em>Common Worship</em>. As plantas são esquemas simplificados, sem escala.

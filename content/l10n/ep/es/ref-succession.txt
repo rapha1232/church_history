@@ -1,0 +1,535 @@
+# ref-succession · español · traducido del inglés con ayuda de IA
+@ ef783ba4
+Referencia · Iglesias
+@ 16b971a6
+Las listas de obispos de las grandes sedes de la Iglesia antigua, tal como las conservan las propias Iglesias, desde los apóstoles hasta hoy. Cada lista muestra dónde el registro es seguro y dónde descansa en una tradición posterior, y dónde una sede se dividió en líneas rivales.
+@ 38b83c7b
+Hacia 180, Hegesipo e Ireneo elaboraban listas de obispos para mostrar que la enseñanza de los apóstoles se había transmitido públicamente, de un obispo al siguiente, frente a la pretensión gnóstica de una tradición secreta (véase <a href="#iii-5">Ireneo: regla de fe, Escritura y sucesión</a>). Las listas antiguas son testimonio de lo que las Iglesias creían sobre su pasado, no siempre del pasado mismo.
+@ 33bf3804
+Obispos de Roma (papas)
+@ eda9c607
+Ireneo de Lyon, que escribía hacia 180, da la primera lista: desde los apóstoles Pedro y Pablo hasta Eleuterio, el obispo de su tiempo (<em>Contra las herejías</em> 3.3.3). Hegesipo había elaborado una lista poco antes. Muchos historiadores creen que Roma estuvo dirigida por un grupo de presbíteros hasta mediados del siglo II, de modo que los nombres anteriores a Aniceto son tradicionales y sus fechas, conjeturales. Las fechas desde Víctor I siguen el <em>Annuario Pontificio</em>.
+@ 4125b119
+La lista antigua
+@ bb25271c
+<a href="#ii-6">Pedro</a> <span>apóstol; m. h. 64–67</span>
+@ e49fbc8f
+Lino
+@ c5f1396c
+Anacleto (Cleto)
+@ 86f0a7dd
+<a href="#iii-1">Clemente I</a> <span>fl. h. 96</span>
+@ a59bd0fe
+Evaristo
+@ c9372ea6
+Alejandro I
+@ 06a55333
+Sixto I
+@ 82f7e238
+Telesforo <span>mártir</span>
+@ 8a37d022
+Higinio
+@ 2252a702
+Pío I
+@ 0163f0e9
+Aniceto <span>h. 155–166</span>
+@ c1d610f3
+Sotero <span>h. 166–174</span>
+@ 26a801ba
+Eleuterio <span>h. 174–189</span>
+@ 01332a7f
+Víctor I <span>189–199</span>
+@ b14364cb
+Ceferino <span>199–217</span>
+@ 537b67bb
+Calixto I <span>217–222</span>
+@ 83844037
+Urbano I <span>222–230</span>
+@ 1082430a
+Ponciano <span>230–235</span>
+@ 70a37b45
+Antero <span>235–236</span>
+@ f3c17dd3
+Fabián <span>236–250</span>
+@ f5686186
+Cornelio <span>251–253</span>
+@ d17b0ca3
+Lucio I <span>253–254</span>
+@ eb4491de
+Esteban I <span>254–257</span>
+@ f12431cf
+Sixto II <span>257–258</span>
+@ 41840917
+Dionisio <span>260–268</span>
+@ 4e25a70d
+Félix I <span>269–274</span>
+@ 0fd34017
+Eutiquiano <span>275–283</span>
+@ a14fef60
+Cayo <span>283–296</span>
+@ 35ee3c2a
+Marcelino <span>296–304</span>
+@ 4e8e3395
+Marcelo I <span>308–309</span>
+@ 548b9dcb
+Eusebio <span>309 o 310</span>
+@ 6412b226
+Milcíades <span>311–314</span>
+@ 81d01562
+Silvestre I <span>314–335</span>
+@ bbdbb228
+Marcos <span>336</span>
+@ dafdba6b
+Julio I <span>337–352</span>
+@ aa886fcf
+Liberio <span>352–366</span>
+@ 0181ee34
+<a href="#iv-9">Dámaso I</a> <span>366–384</span>
+@ 9b463a3a
+Siricio <span>384–399</span>
+@ 0c727fc5
+Anastasio I <span>399–401</span>
+@ 041a1e6c
+Inocencio I <span>401–417</span>
+@ 349def00
+Zósimo <span>417–418</span>
+@ e3c4e56f
+Bonifacio I <span>418–422</span>
+@ 1e8aa6a8
+<a href="#iv-11">Celestino I</a> <span>422–432</span>
+@ 58307a2c
+Sixto III <span>432–440</span>
+@ f0bad190
+<a href="#vii-4">León I el Grande</a> <span>440–461</span>
+@ cf5885eb
+Desde Hipólito (217–235) y Novaciano (251) aparecen pretendientes rivales («antipapas»).
+@ d53b5f01
+Algunos titulares posteriores
+@ 36cd9bd0
+<a href="#vii-4">Gregorio I Magno</a> <span>590–604</span>
+@ 826b607e
+<a href="#vi-6">Honorio I</a> <span>625–638</span>
+@ 26a9adb4
+<a href="#vi-other">Martín I</a> <span>649–655</span>
+@ fa498c33
+<a href="#viii-5">León III</a> <span>795–816</span>
+@ 88f517d4
+<a href="#viii-6">Nicolás I</a> <span>858–867</span>
+@ 4ceb4994
+<a href="#ix-1">León IX</a> <span>1049–1054</span>
+@ a2a5c1e8
+<a href="#x-1">Gregorio VII</a> <span>1073–1085</span>
+@ ba9f51b0
+<a href="#ix-3">Inocencio III</a> <span>1198–1216</span>
+@ 83b80a08
+<a href="#x-6">Bonifacio VIII</a> <span>1294–1303</span>
+@ c74b21f5
+Los papas de Aviñón <span>1309–1377</span>
+@ ecdddf62
+El Cisma de Occidente: dos y luego tres líneas rivales <span>1378–1417</span>
+@ 089b8257
+Martín V <span>1417–1431</span>
+@ 8b007deb
+León X <span>1513–1521</span>
+@ 5575aa61
+Pablo III <span>1534–1549</span>
+@ c2ccac5d
+<a href="#xiv-7">Pío IX</a> <span>1846–1878</span>
+@ 33d01934
+León XIII <span>1878–1903</span>
+@ 398974b6
+<a href="#xv-1">Pío XII</a> <span>1939–1958</span>
+@ 7e7a6dae
+<a href="#xv-5">Juan XXIII</a> <span>1958–1963</span>
+@ 667bc3ab
+<a href="#ix-5">Pablo VI</a> <span>1963–1978</span>
+@ a4f4e1f4
+<a href="#xv-2">Juan Pablo II</a> <span>1978–2005</span>
+@ 69ceb4d7
+Benedicto XVI <span>2005–2013</span>
+@ 4b0ed386
+<a href="#xv-5">Francisco</a> <span>2013–2025</span>
+@ cb19ff76
+<a href="#ix-5">León XIV</a> <span>2025–</span>
+@ 24345a14
+Hoy
+@ c6c26d9f
+Iglesia católica
+@ 5daf210c
+<a href="#ix-5">El papa León XIV, elegido el 8 de mayo de 2025, contado como el 267.º obispo de Roma.</a>
+@ 7b255861
+Más información: <a href="#vii-1">La Iglesia de Roma primitiva (c. 50–260)</a>
+@ 34a111d1
+Obispos y patriarcas de Constantinopla
+@ 4f47586d q
+Bizancio se convirtió en Constantinopla en 330. Una tradición posterior remontó su sede al apóstol Andrés a través de Estaquis (Romanos 16:9), pero esa lista se compuso siglos después. La serie fiable empieza en el siglo IV. El concilio de 381 dio al obispo «la prerrogativa de honor después del obispo de Roma» (canon 3), y Calcedonia lo confirmó en 451 (canon 28, que Roma no aceptó). El título de «patriarca ecuménico» se usa desde finales del siglo VI.
+@ 4125b119
+La lista antigua
+@ f2ad8dbd
+Metrófanes <span>h. 306–314</span>
+@ 9fe8862d
+Alejandro <span>h. 314–337</span>
+@ 5ac50ead
+Pablo I <span>337–350, con destierros</span>
+@ 39da023d
+<a href="#iv-5">Eusebio de Nicomedia</a> <span>339–341</span>
+@ 5744b501
+Macedonio I <span>342–346, 351–360</span>
+@ bbac9f6d
+Eudoxio <span>360–370</span>
+@ 4a182261
+Demófilo <span>370–380</span>
+@ 37f13beb
+<a href="#iv-8">Gregorio Nacianceno</a> <span>379–381</span>
+@ c94b5120
+Nectario <span>381–397</span>
+@ 4e927e86
+Juan Crisóstomo <span>398–404</span>
+@ 5cf03d35
+Arsacio <span>404–405</span>
+@ 05785a02
+Ático <span>406–425</span>
+@ 85fccf3c
+Sisinio I <span>426–427</span>
+@ 0dafee38
+<a href="#iv-11">Nestorio</a> <span>428–431</span>
+@ 3dd5e489
+Maximiano <span>431–434</span>
+@ 8997eda1
+Proclo <span>434–446</span>
+@ 5d34e8bb
+<a href="#iv-12">Flaviano</a> <span>446–449</span>
+@ 66daa407
+Anatolio <span>449–458</span>
+@ d53b5f01
+Algunos titulares posteriores
+@ 0ffe1732
+<a href="#vi-6">Sergio I</a> <span>610–638</span>
+@ 7ad2fd43
+<a href="#viii-6">Focio</a> <span>858–867, 877–886</span>
+@ c4950fbc
+<a href="#ix-1">Miguel Cerulario</a> <span>1043–1058</span>
+@ 98acbd0d
+Genadio II Escolario, el primero bajo dominio otomano <span>1454–1456</span>
+@ 6f316240
+<a href="#ix-5">Atenágoras I</a> <span>1948–1972</span>
+@ 3eb5deed
+<a href="#ix-5">Bartolomé I</a> <span>1991–</span>
+@ 24345a14
+Hoy
+@ 5fc9cff0
+Patriarcado ecuménico (Estambul)
+@ e87c7264
+<a href="#ix-5">Bartolomé I, desde 1991.</a>
+@ 7a699786
+Más información: <a href="#vii-3">El ascenso de Constantinopla</a>
+@ 6efcb618
+Obispos y patriarcas de Alejandría
+@ 030a9f57
+La tradición, recogida por Eusebio, nombra al evangelista Marcos fundador de la Iglesia de Alejandría y da una lista de sus sucesores. Los nombres anteriores a Demetrio solo se conocen por esa lista. Al obispo de Alejandría se le llamaba «papa» (papas) ya en el siglo III, antes de que el título se usara para Roma. La sede se dividió después de Calcedonia (451): la mayoría de los cristianos de Egipto rechazó el concilio y mantuvo su propia línea, hoy los papas coptos ortodoxos; la línea que lo aceptó se convirtió en el patriarcado griego ortodoxo.
+@ 4125b119
+La lista antigua
+@ 2a8b4fff
+Marcos el Evangelista <span>fundador según la tradición</span>
+@ 91ba05ca
+Aniano <span>según la tradición desde h. 62</span>
+@ f715ce8b
+Abilio
+@ 9a6fa76d
+Cerdón
+@ c64ff2a8
+Primo
+@ c49516a8
+Justo
+@ c3a4ff7f
+Eumenes
+@ 81c71e37
+Marcos II
+@ c916c087
+Celadión
+@ 16b2664a
+Agripino
+@ 29af024f
+Julián <span>h. 178–189</span>
+@ c4b6a9b9
+Demetrio <span>189–232</span>
+@ 58394dad
+Heraclas <span>232–248</span>
+@ 3904add8
+Dionisio el Grande <span>248–264</span>
+@ 85fb3b3d
+Máximo <span>264–282</span>
+@ 2110e1f5
+Teonás <span>282–300</span>
+@ 2b291fe6
+Pedro I <span>300–311, mártir</span>
+@ 2156712a
+Aquilas <span>312–313</span>
+@ e09c6f58
+<a href="#iv-5">Alejandro I</a> <span>313–328</span>
+@ 149c64bf
+<a href="#iv-7">Atanasio</a> <span>328–373, cinco destierros</span>
+@ 17586f0b
+Pedro II <span>373–380</span>
+@ 5b40c099
+Timoteo I <span>380–385</span>
+@ 7015a97a
+Teófilo <span>385–412</span>
+@ bc97579d
+<a href="#iv-11">Cirilo</a> <span>412–444</span>
+@ 7811e930
+<a href="#iv-12">Dióscoro I</a> <span>444–451, depuesto en Calcedonia</span>
+@ d41f497c
+Después de Calcedonia (451): la sede se divide
+@ c018adc6
+<b>Línea copta ortodoxa</b> Dióscoro I, después Timoteo II Eluro (457–477) y sus sucesores.
+@ 40aad601
+<b>Línea calcedonense (griega ortodoxa)</b> Proterio (451–457) y sus sucesores.
+@ 24345a14
+Hoy
+@ 29a848bf
+Iglesia copta ortodoxa
+@ fdc75b34
+Papa Teodoro II (Tawadros II), desde 2012.
+@ 62c6c375
+Patriarcado griego ortodoxo de Alejandría y de toda África
+@ f9c1175f
+Teodoro II, desde 2004.
+@ 1f4496dc
+Iglesia católica copta
+@ a66384be
+Patriarca Ibrahim Isaac Sidrak, desde 2013.
+@ 2cdefcf9
+Más información: <a href="#v-2">Las secuelas de Calcedonia y las Iglesias ortodoxas orientales</a>
+@ a847b164
+Obispos y patriarcas de Antioquía
+@ a019f218
+En Antioquía los discípulos fueron llamados cristianos por primera vez (Hechos 11:26). La tradición cuenta a Pedro como su primer obispo y a Ignacio, martirizado en Roma hacia 110, como uno de sus primeros sucesores. Eusebio conserva la lista; las fechas son inciertas antes del siglo III. Ninguna sede se ha dividido más: hoy cinco Iglesias tienen cada una un patriarca de Antioquía, y ninguno vive en Antioquía (Antakya, Turquía).
+@ 4125b119
+La lista antigua
+@ 290eebc0
+Pedro <span>según la tradición</span>
+@ 1184a33a
+Evodio
+@ 03df3be2
+<a href="#iii-1">Ignacio</a> <span>m. h. 110</span>
+@ ba18607f
+Herón
+@ 32dc6989
+Cornelio
+@ afbcc6ed
+Eros
+@ 3afe9696
+Teófilo <span>h. 169–182</span>
+@ 20c45578
+Maximino
+@ 7bb578c5
+Serapión <span>h. 191–211</span>
+@ ae8cb92b
+Asclepíades
+@ a908a3df
+Fileto
+@ 94843a94
+Zebino
+@ a96a56e1
+Bábilas <span>mártir h. 250</span>
+@ 2ba7ad6d
+Fabio
+@ 0d755d94
+Demetriano
+@ ebf6e4de
+<a href="#iii-7">Pablo de Samosata</a> <span>h. 260–268, depuesto</span>
+@ c74b702f
+Domno I
+@ 800280f5
+Timeo
+@ a05c8409
+Cirilo
+@ 57ac61b3
+Tirano
+@ 78fc1ad9
+Vital
+@ 2827047e
+Filogonio <span>h. 319–324</span>
+@ 2f8792fd
+Eustacio <span>h. 324–330, depuesto</span>
+@ b5257658
+Melecio <span>360–381, con una línea nicena rival bajo Paulino</span>
+@ 7482cd18
+Flaviano I <span>381–404</span>
+@ dc8d80af
+<a href="#iv-11">Juan I</a> <span>428–442</span>
+@ 4b0c2935
+Domno II <span>442–449</span>
+@ 5e243a5f
+Máximo II <span>449–455</span>
+@ d41f497c
+Después de Calcedonia (451): la sede se divide
+@ 21528e63
+<b>Línea siríaca ortodoxa</b> Desde Severo de Antioquía (512–518), que rechazó Calcedonia; organizada por Jacobo Baradeo.
+@ e945843c
+<b>Línea griega ortodoxa</b> Los patriarcas calcedonenses, los «melquitas» (el partido del emperador).
+@ d04ebf05
+<b>Línea maronita</b> Los maronitas la remontan a Juan Marón, a finales del siglo VII.
+@ 8e5e322b
+<b>Línea greco-católica melquita</b> Desde 1724, cuando el patriarcado melquita se dividió y una línea entró en comunión con Roma.
+@ ce55bbef
+<b>Línea católica siríaca</b> En comunión con Roma; una serie continua desde 1782.
+@ 373e193c
+Algunos patriarcas maronitas
+@ b88133e1
+<a href="#xiii-5">Juan Marón</a> <span>según la tradición, finales del siglo VII</span>
+@ 92c045a8
+Jeremías al-Amshiti <span>1199–1230; en el IV Concilio de Letrán, 1215</span>
+@ da3a6d39
+<a href="#xiii-5">Esteban Douaihy</a> <span>1670–1704; historiador de los maronitas; beatificado en 2024</span>
+@ 95d6db7a
+Elías Pedro Hoayek <span>1899–1931; encabezó la delegación libanesa que obtuvo el Gran Líbano en 1920</span>
+@ e0fa6eac
+Nasrallah Boutros Sfeir <span>1986–2011</span>
+@ bdf89907
+Bechara Boutros al-Rahi <span>2011–</span>
+@ 24345a14
+Hoy
+@ eb0cd7fd
+Iglesia maronita (Bkerké, Líbano)
+@ 1d1f366e
+Patriarca Bechara Boutros al-Rahi, desde 2011; cardenal.
+@ ed647928
+Patriarcado griego ortodoxo de Antioquía (Damasco)
+@ 9fe5f16d
+Juan X, desde 2012.
+@ ebf888cd
+Iglesia siríaca ortodoxa (Damasco)
+@ fe96e679
+Ignacio Efrén II, desde 2014.
+@ ebd4cb0c
+Iglesia greco-católica melquita (Damasco)
+@ b090d5cc
+Youssef Absi, desde 2017.
+@ fd08f534
+Iglesia católica siríaca (Beirut)
+@ 8dd7d09f
+Ignacio José III Younan, desde 2009.
+@ 94386740
+Más información: <a href="#xiii-5">Las Iglesias de Antioquía y la tradición maronita</a>
+@ e6ca44f1
+Obispos y patriarcas de Jerusalén
+@ 1a59a699
+El primer dirigente de la Iglesia de Jerusalén fue Santiago, el hermano del Señor, muerto en 62. Eusebio, siguiendo a Hegesipo, enumera quince obispos «de la circuncisión» hasta la revuelta de 132–135; después, Jerusalén se convirtió en la colonia romana de Aelia Capitolina y sus obispos fueron gentiles. Jerusalén dependió del metropolitano de Cesarea hasta que Calcedonia (451) la hizo patriarcado, el quinto en rango.
+@ 4125b119
+La lista antigua
+@ fe212a12
+<a href="#ii-6">Santiago, el hermano del Señor</a> <span>m. 62</span>
+@ e0132605
+Simeón, hijo de Cleofás <span>m. h. 107</span>
+@ 04bd35a9
+Justo, Zaqueo, Tobías, Benjamín, Juan, Matías, Felipe, Séneca, Justo, Leví, Efrén, José, Judas <span>hasta 135, obispos judeocristianos (Eusebio, Historia eclesiástica 4.5)</span>
+@ 1331477a
+Marcos <span>el primer obispo gentil, desde 135</span>
+@ a35e7cbc
+Narciso <span>h. 190</span>
+@ eecacaee
+Alejandro <span>m. 251 en la persecución de Decio</span>
+@ 4b51fe31
+Macario I <span>h. 314–333; en Nicea</span>
+@ 8a0e0db0
+Cirilo <span>h. 350–386, con destierros</span>
+@ da26eb0d
+Juan II <span>387–417</span>
+@ 3747bca0
+Juvenal <span>422–458; primer patriarca</span>
+@ 24345a14
+Hoy
+@ 3cea7b27
+Patriarcado griego ortodoxo
+@ 91859692
+Teófilo III, desde 2005.
+@ cab3ea50
+Patriarcado latino (católico)
+@ 00673a48
+Cardenal Pierbattista Pizzaballa, desde 2020.
+@ 1f47cabe
+Patriarcado armenio
+@ ae0578ef
+Nourhan Manougian, desde 2013.
+@ 579a77b1
+Más información: <a href="#ii-4">Jerusalén, Antioquía y la cuestión de los gentiles</a>
+@ 6f38c8c8
+Arzobispos de Canterbury
+@ 703a1b9a
+Gregorio Magno envió al monje Agustín al reino anglosajón de Kent en 597. Sus sucesores en Canterbury dirigieron la Iglesia inglesa en comunión con Roma hasta la ruptura bajo Enrique VIII; Reginald Pole fue el último arzobispo en comunión con Roma. La Iglesia de Inglaterra cuenta una sucesión ininterrumpida de arzobispos a través de la Reforma, y el arzobispo es el centro de unidad de la Comunión anglicana en todo el mundo. León XIII declaró inválidas las órdenes anglicanas en 1896 (<em>Apostolicae curae</em>); los arzobispos de la Iglesia de Inglaterra respondieron en 1897.
+@ 8a29187e
+Los primeros arzobispos
+@ 13946ca0
+Agustín <span>597–604</span>
+@ 1b82872c
+Lorenzo <span>604–619</span>
+@ 8ad19a2d
+Melito <span>619–624</span>
+@ 3d527da1
+Justo <span>624–627</span>
+@ eb549a4c
+Honorio <span>627–653</span>
+@ f010254e
+Deusdedit <span>655–664; el primer arzobispo nacido en Inglaterra</span>
+@ b120e1d9
+Teodoro de Tarso <span>668–690</span>
+@ d53b5f01
+Algunos titulares posteriores
+@ cf9bff65
+Dunstan <span>959–988</span>
+@ 29b1befb
+Lanfranco <span>1070–1089</span>
+@ 209fad82
+<a href="#x-3">Anselmo</a> <span>1093–1109</span>
+@ fc7e23a5
+Tomás Becket <span>1162–1170</span>
+@ e66444c0
+Esteban Langton <span>1207–1228</span>
+@ bfc1a4a1
+<a href="#xi-5">Thomas Cranmer</a> <span>1533–1556</span>
+@ f6e164df
+Reginald Pole <span>1556–1558</span>
+@ 46bafbb2
+Matthew Parker <span>1559–1575</span>
+@ 33fccc1d
+William Laud <span>1633–1645</span>
+@ 1c72696e
+Michael Ramsey <span>1961–1974</span>
+@ 05d9496a
+Rowan Williams <span>2002–2012</span>
+@ 3742fda7
+Justin Welby <span>2013–2025</span>
+@ 0d1aa593
+Sarah Mullally <span>2026–; la primera mujer</span>
+@ 24345a14
+Hoy
+@ 689d71c2
+Iglesia de Inglaterra y Comunión anglicana
+@ 1548d791
+Sarah Mullally, arzobispa desde 2026.
+@ f68097d5
+Más información: <a href="#xi-5">La Reforma inglesa</a>
+@ baee3681
+Otras Iglesias antiguas hoy
+@ e85345e0
+Iglesia apostólica armenia (Echmiadzín)
+@ 081c094f
+Católicos Karekin II, desde 1999.
+@ 659d81b6
+Iglesia asiria del Oriente
+@ ea1018b6
+Católicos-patriarca Mar Awa III, desde 2021.
+@ 484865a9
+Iglesia ortodoxa etíope Tewahedo
+@ 1d01780e
+Patriarca Abune Matías, desde 2013.
+@ d75b045e
+Iglesia ortodoxa rusa
+@ 68625cfc
+Patriarca Cirilo de Moscú, desde 2009.
+@ a471b3f3
+Más información: <a href="#v-4">Cómo se formaron las familias de Iglesias</a> y el <a href="#ref-churches">Directorio de Iglesias</a>.
+@ 8087361b
+Titulares a 2026. Listas antiguas: Ireneo, <em>Contra las herejías</em> 3.3.3; Eusebio, <em>Historia eclesiástica</em> (libros 3–7); para Roma, el <em>Annuario Pontificio</em>. Donde las listas de las propias Iglesias discrepan, como ocurre a menudo antes del siglo IV, esta página sigue a Eusebio.

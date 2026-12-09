@@ -1,0 +1,27 @@
+# ref-councils · français · traduit de l’anglais avec l’aide de l’IA
+@ db1c7845
+Référence
+@ bf20bb0c
+Quelles traditions reconnaissent quels conciles. « Reconnaissance » désigne ici l’acceptation formelle comme œcuménique ou faisant autorité. Elle se distingue d’un accord théologique plus large : les Églises luthériennes, réformées et anglicanes, par exemple, affirment souvent la doctrine des quatre premiers conciles sans attribuer l’infaillibilité aux conciles. Choisissez une tradition pour mettre sa colonne en évidence. Le nom de chaque concile renvoie à son analyse complète.
+@ 5d519f46
+<span class="rec e">✓</span> Œcuménique / faisant autorité <span class="rec r">≈</span> Reçu en partie ou avec réserves <span class="rec x">✕</span> Rejeté <span class="rec n">—</span> Non partie / non compté
+@ 60b5ac4d
+C = catholique ; EO = orthodoxe (byzantine) ; OO = orthodoxes orientales (non chalcédoniennes) ; ACE = Église assyrienne de l’Orient ; P = traditions luthérienne, réformée et anglicane (qui varient en leur sein). L’Église catholique compte 21 conciles œcuméniques en tout ; ceux qui suivent Florence sont hors de la période de cette édition.
+@ 13d421d7
+Fiches des conciles
+@ 29f452b0
+<a href="#vi-1">Nicée I (325)</a>
+@ c7d4784d
+<a href="#vi-2">Constantinople I (381)</a>
+@ 25a8134e
+<a href="#vi-3">Éphèse (431)</a>
+@ d222933d
+<a href="#vi-4">Chalcédoine (451)</a>
+@ 2aa44979
+<a href="#vi-5">Constantinople II (553)</a>
+@ 37e09849
+<a href="#vi-6">Constantinople III (680–681)</a>
+@ 06f5b890
+<a href="#vi-7">Nicée II (787)</a>
+@ 2c1a748a
+<a href="#vi-other">Autres conciles : Antioche 341, Sardique, Éphèse 449, Latran 649, in Trullo, Hiéreia, Francfort, les conciles photiens, les conciles hésychastes</a>

@@ -1,0 +1,145 @@
+# ref-maronite · português · traduzido do inglês com ajuda de IA
+@ 3a522eae
+Referência · Culto
+@ 57c841bd
+A Igreja siro-maronita de Antioquia reza na tradição dos cristãos de língua siríaca de Antioquia e das montanhas do Líbano, em plena comunhão com a Igreja de Roma, uma comunhão que os maronitas afirmam nunca ter rompido. Esta página mostra como se ordena a sua Eucaristia, a santa Qurbono, como decorre a sua oração diária e como gira o seu ano, com a celebração e as leituras de hoje.
+@ e54ff9d9
+Hoje no ano maronita
+@ 9a26ead1
+<button type="button" class="btn-sm" data-mropen="today">Leituras de hoje</button><a class="btn-sm" href="#ref-calendar~maronite">Todos os domingos do ano</a>
+@ c63ade2d
+A Igreja
+@ 21d7526a
+Os maronitas tiram o nome de são Marão, um sacerdote eremita que viveu ao ar livre numa colina perto de Ciro, no norte da Síria, e morreu por volta de 410. Os seus discípulos fundaram o mosteiro de São Marão junto ao Orontes, e a comunidade que cresceu à sua volta manteve-se fiel ao Concílio de Calcedónia numa região onde muitos não o fizeram. No final do século VII, estando vaga a sé de Antioquia, a comunidade escolheu o seu próprio patriarca; a tradição aponta são João Marão como o primeiro. Pressionados pela guerra e pela controvérsia, os maronitas fixaram-se nos vales do monte Líbano, que se tornou o coração da Igreja.
+@ 1473e9a9
+Hoje o Patriarca de Antioquia e de todo o Oriente reside em Bkerke, a norte de Beirute, no inverno, e em Dimane, no vale da Qadisha, no verão. Há mais maronitas fora do Líbano do que dentro: existem eparquias nas Américas, na Austrália, na Europa e em África. A Igreja é uma das Igrejas católicas orientais, com direito, liturgia e sínodo de bispos próprios; os seus padres podem casar antes da ordenação.
+@ f3e88eb1
+A sua língua litúrgica é o siríaco, o aramaico de Edessa, que conserva muitas das palavras que Jesus pronunciou; a maior parte do ofício diz-se hoje em árabe ou na língua do povo, mas as palavras da instituição, muitos hinos e as grandes respostas continuam muitas vezes a ser cantados em siríaco.
+@ 0fc6c888
+A ordem da Qurbono
+@ 17bf14ac
+Qurbono (em árabe Quddas) significa «oferenda». A ordem abaixo segue o missal maronita hoje em uso; as paróquias variam no que se canta e no que se diz.
+@ aed8feeb
+<b>A preparação das oferendas</b> O sacerdote prepara o pão e o vinho no altar antes de começar o ofício, com orações que recordam o sacrifício de Cristo.
+@ 49d00df0 q
+<b>A entrada</b> A procissão até ao altar, o hino de abertura e a glória à Trindade; o celebrante saúda o povo com «A paz esteja convosco».
+@ f82293fc
+<b>O Hoosoyo</b> A «oração do perdão», centro do ofício siríaco da Palavra: uma introdução (o Proemion), uma longa oração de louvor e súplica (o Sedro) enquanto sobe o incenso, um hino (o Qolo) e a oração do incenso (o Etro).
+@ 828fe9be q
+<b>O Triságio</b> «Santo és, ó Deus; santo és, Todo-Poderoso; santo és, Imortal», cantado três vezes, muitas vezes em siríaco: Qadeeshat Aloho.
+@ 001264a7
+<b>O Mazmooro</b> Um salmo cantado antes da Epístola.
+@ 5c9c1862
+<b>A Epístola</b> Uma leitura de são Paulo (ou de outro apóstolo); aos domingos pode vir primeiro uma leitura do Antigo Testamento.
+@ 3506374b
+<b>O Aleluia e o Evangelho</b> O Evangelho é anunciado com incenso e velas e lido pelo sacerdote ou pelo diácono; segue-se uma homilia.
+@ a7fb01a4
+<b>O Credo</b> O Credo niceno, dito por todos.
+@ e5084bf3
+<b>A transladação dos dons</b> O celebrante leva os dons para o centro do altar e diz a Oração do Véu; depois lava as mãos e pede ao povo que reze por ele.
+@ 8ded6669
+<b>O beijo da paz</b> A paz é tomada do altar e passa do celebrante para os acólitos e de pessoa para pessoa por toda a igreja, de mão em mão.
+@ eb5dd343 q
+<b>A anáfora</b> A grande oração de oferenda: a ação de graças e o Sanctus, as palavras do Senhor sobre o pão e o cálice, o memorial da sua morte e ressurreição, a invocação do Espírito Santo (o povo responde «Aneen, Moran», «Responde-nos, Senhor») e as intercessões pelos vivos e pelos defuntos.
+@ 1b8f87ee
+<b>A fração e a consignação</b> O sacerdote parte o pão consagrado e assinala com ele o cálice, orando sobre a união do corpo e do sangue.
+@ 51c4e59b q
+<b>O pai-nosso e a elevação</b> «As coisas santas para os santos», e a resposta: um só Pai santo, um só Filho santo, um só Espírito Santo.
+@ 4e772d97
+<b>A comunhão</b> Normalmente por intinção: a hóstia é molhada no precioso sangue e dada na língua.
+@ 0241f39a
+<b>Ação de graças e despedida</b> Uma oração de ação de graças, a despedida e a bênção, e muitas vezes o adeus do sacerdote ao altar, que ele beija ao sair.
+@ f66f7719
+Anáforas
+@ e79e8a2a
+Como as outras Igrejas siríacas, a Igreja maronita conserva várias anáforas, cada uma com o nome de um apóstolo ou de um Padre da Igreja; o missal dá algumas para uso regular. As mais conhecidas são a anáfora dos Doze Apóstolos e a de São Tiago, irmão do Senhor, que as Igrejas siríacas partilham. A mais antiga é a Terceira Anáfora de São Pedro, chamada Sharrar pela sua primeira palavra («Confirma…»): é muito próxima da anáfora de Addai e Mari da Igreja do Oriente, uma das orações eucarísticas mais antigas ainda em uso.
+@ 812ec557
+A oração diária
+@ 48cedb23
+O Ofício divino, em siríaco Shhimto («simples», o livro dos dias comuns) e Fenqitho (o livro das festas), segue a antiga ordem siríaca das horas. O dia começa ao fim da tarde.
+@ 5d6a82d6
+Ramsho
+@ d5d76bf3
+Oração da tarde, ao pôr do sol.
+@ 02654f8e
+Sootoro
+@ f182bd66
+Oração da noite antes de dormir («proteção»).
+@ dd3ae170
+Lilyo
+@ 68b43eba
+A vigília noturna.
+@ 5d724acd
+Safro
+@ ac21783b
+Oração da manhã, ao romper do dia.
+@ df461a0b
+Horas terça, sexta e noa
+@ c81f6458
+Orações breves ao longo do dia, muitas vezes ditas juntas ao meio-dia.
+@ 99260074
+Cada hora é construída com as mesmas partes do ofício da Palavra: salmos, o Hoosoyo com o seu Sedro e incenso, os hinos Qolo e o Bo‘utho, súplicas nos metros de santo Efrém e de Jacob de Sarug. Muitos maronitas rezam também o terço e o ângelus.
+@ bf8fafec
+Leia os poemas de santo Efrém e de Afraates na <a href="#ref-texts">biblioteca de textos</a>.
+@ de0bf35e
+O ano litúrgico
+@ aedee205
+O ano maronita começa no início de novembro com o domingo da Consagração da Igreja e percorre oito tempos. As datas abaixo são as deste ano.
+@ 3b91a3e3
+Festas da Igreja maronita
+@ bc5d79e1
+<b>9 de fevereiro</b> São Marão, pai da Igreja.
+@ 652198f0
+<b>2 de março</b> São João Marão, primeiro patriarca.
+@ 43a7a807
+<b>23 de março</b> Santa Rafqa (Rebeca), monja de Himlaya, canonizada em 2001.
+@ a1b0216f
+<b>Primeiro domingo de maio</b> Nossa Senhora do Líbano, no santuário de Harissa.
+@ 019f7172
+<b>Terceiro domingo de julho</b> São Charbel Makhlouf, eremita de Annaya (morreu em 1898).
+@ ee3e02d4
+<b>15 de agosto</b> A Assunção, Nossa Senhora da Vinha (da colheita).
+@ 0935f661
+<b>14 de setembro</b> A Exaltação da Santa Cruz, que abre o último tempo.
+@ 24b90b89
+<b>14 de dezembro</b> São Nimatullah Kassab Al-Hardini, monge e mestre.
+@ 8f38660b
+Há mais santos em <a href="#ref-calendar">Santos e festas</a>: escolha aí o calendário maronita para ver os domingos do ano, cada um com as suas leituras.
+@ be47b281
+Palavras que vai ouvir
+@ cead680c
+Qurbono
+@ c5ce0931
+A Eucaristia («oferenda»).
+@ fc7b6363
+Qadeeshat Aloho
+@ dbb51f8b q
+«Santo és, ó Deus», o Triságio.
+@ a2624965
+Hoosoyo
+@ 9b273139
+A oração do perdão, com incenso.
+@ 59df7f13
+Sedro
+@ 2bcf9264
+A sua longa oração central («fila, ordem»).
+@ b911e106
+Mazmooro
+@ 40746ba1
+O salmo antes da Epístola.
+@ 71d9c1db
+Barekhmor
+@ f96d89c1
+«Abençoa, meu senhor»: o acólito pede a bênção do celebrante.
+@ 9a553c8d
+Aneen, Moran
+@ 0a7f7379 q
+«Responde-nos, Senhor», na invocação do Espírito.
+@ 3931bc2f
+Bkerke
+@ 2fd00706
+A sede do patriarca.
+@ 57ecc3ca
+O mesmo em quatro tradições: <a href="#ref-rites">Um rito, muitos nomes</a> · <a href="#ref-buildings">A Eucaristia comparada</a>.
+@ 9dee1f3b
+Escrito para esta edição a partir da ordem publicada do missal maronita e de descrições correntes do rito siríaco; não se reproduz nenhum texto litúrgico. Calendário e leituras: os calendários litúrgicos da eparquia maronita de São Marão de Brooklyn e da eparquia de São Marão do Canadá, que seguem a Comissão Litúrgica Patriarcal.

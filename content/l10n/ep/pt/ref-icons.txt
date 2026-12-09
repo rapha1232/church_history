@@ -1,0 +1,107 @@
+# ref-icons · português · traduzido do inglês com ajuda de IA
+@ 79f47f7f
+Referência · Imagens
+@ 7d451f62
+Um ícone não é um retrato nem uma ilustração, mas uma imagem para a oração, pintada segundo uma tradição de tipos, cores e gestos. Quando se conhecem as convenções, a maioria dos ícones pode ler-se como um texto: quem é mostrado, que momento e o que significa.
+@ 5701e5b1
+Porquê os ícones
+@ 21d04643
+As imagens cristãs mais antigas estão nas catacumbas romanas e na casa-igreja de Dura-Europos, no século III. Conservam-se painéis pintados de Cristo e dos santos desde o século VI, sobretudo no Mosteiro de Santa Catarina, no Sinai, que escapou à destruição do período iconoclasta (c. 730–843). O segundo Concílio de Niceia (787) defendeu as imagens com base na Encarnação: porque o Deus invisível se tornou visível em Cristo, Cristo pode ser representado. Distinguiu a honra ou veneração (<i>proskynesis</i>) prestada a uma imagem da adoração (<i>latreia</i>) devida só a Deus e, seguindo Basílio Magno, ensinou que a honra prestada à imagem passa para aquele que ela representa. Ver <a href="#viii-3">A iconoclastia e a reação ocidental</a> e <a href="#vi-7">Niceia II</a>.
+@ 66cdb589
+<button type="button" class="btn-sm" data-img="ib5d35ddb3">O Triunfo da Ortodoxia (843)</button> <button type="button" class="btn-sm" data-img="i318afe211">Ícone do Concílio de Niceia</button>
+@ 39644682
+Ler a imagem
+@ c57604db
+O ouro
+@ e7f0f858
+O fundo de ouro não é um céu nem uma parede, mas a luz incriada, a glória de Deus. As figuras não estão tanto num lugar como na eternidade.
+@ a36ef8ab
+A luz
+@ cb37e061
+Há poucas sombras projetadas. A luz parece vir de dentro das figuras, e os rostos são construídos do escuro para o claro em camadas sucessivas.
+@ cc68ebe6
+A perspetiva
+@ 0517872c
+Os edifícios e os móveis são muitas vezes desenhados em perspetiva «invertida», alargando-se à medida que se afastam do observador, de modo que a cena se abre para quem reza em vez de se afastar dele. Os edifícios ao fundo indicam que a cena se passa num interior; um pano vermelho estendido entre eles diz o mesmo.
+@ 0d3ab77e
+Rostos e corpos
+@ bbca815d
+Os olhos são grandes e serenos, o nariz longo e fino, a boca pequena e fechada: os sentidos voltados para Deus. Os santos olham para o observador ou aparecem a três quartos; em geral só são desenhadas de perfil as figuras que se afastaram de Deus, como Judas ou os demónios.
+@ 3e69f54e
+Inscrições
+@ dda3881a
+Um ícone tem nome. ΙϹ ΧϹ (<i>IC XC</i>) abrevia em grego Jesus Cristo; ΜΡ ΘΥ (<i>MP ΘY</i>) significa Mãe de Deus; no nimbo de Cristo, as três letras Ο ὬΝ (<i>ho ōn</i>, aquele que é) lembram o nome de Deus revelado a Moisés (Êxodo 3:14). Os santos são nomeados por extenso, muitas vezes com um título.
+@ 1f8e3c7c
+As mãos
+@ 6fa7cc92
+Cristo abençoa com os dedos dispostos a formar as letras IC XC, ou com dois dedos erguidos e o polegar unido aos outros dois (a forma mais antiga, mantida pelos velhos crentes). Uma mão erguida com a palma para fora é um gesto de falar ou de testemunhar; as mãos abertas e erguidas aos lados são a antiga postura de oração (<i>orans</i>).
+@ eb4e9125
+As cores
+@ 6c3c1978
+Os significados são convenções, não um código fixo, e variam entre escolas. Cristo veste habitualmente uma túnica vermelha ou castanha sob um manto azul: a divindade revestida de humanidade. A Mãe de Deus veste o inverso, uma túnica azul sob um véu vermelho-escuro (<i>maphorion</i>) com três estrelas, pela sua virgindade antes, durante e depois do nascimento de Cristo. O branco é usado para Cristo transfigurado e ressuscitado, e para as vestes dos anjos.
+@ 9b250fc2
+Rolos e livros
+@ e1ac273a
+Um profeta segura um rolo aberto com a sua profecia; um evangelista, um evangeliário fechado ou aberto; um bispo, o Evangelho e uma estola com cruzes (<i>omophorion</i>); um monge, um rolo com uma sentença do seu ensino.
+@ c8afa871
+Cristo
+@ f2daca83
+<b>Pantocrator</b> («Soberano de tudo»): Cristo a meio corpo, a abençoar com a mão direita e a segurar o evangeliário com a esquerda. O ícone do século VI no Sinai, um dos mais antigos que se conservam, tem um rosto subtilmente diferente de cada lado, muitas vezes lido como as suas duas naturezas. Numa igreja com cúpula, olha do alto da cúpula. <button type="button" class="btn-sm" data-img="i4a3aaf7ef">Pantocrator do Sinai</button>
+@ 862108c2
+<b>A imagem não feita por mãos humanas</b> (Mandylion): só o rosto de Cristo num pano, segundo a lenda do rei Abgar de Edessa. Tradicionalmente, é o primeiro ícone que um pintor aprende.
+@ ab6db4eb
+<b>Emanuel</b>: Cristo como um rapaz de testa alta, o Verbo eterno feito criança.
+@ d0099323
+<b>Cristo, grande sumo sacerdote</b> e <b>Cristo entronizado</b>: Cristo com vestes de bispo ou num trono, muitas vezes ao centro da Deesis.
+@ 03feab56
+<b>Deesis</b> («súplica»): Cristo entronizado entre a Mãe de Deus e João Batista, que se voltam para ele em intercessão. É a fila central de uma grande iconóstase.
+@ 840b2df1
+A Mãe de Deus
+@ 2461c159
+Quase todos os ícones de Maria a mostram com o Menino, porque ela é honrada como Theotokos, aquela que deu à luz Deus (Éfeso, 431).
+@ 1b159a0f
+<b>Hodegetria</b> (aquela que mostra o caminho): Maria segura o Menino num braço e aponta para ele com a outra mão. A tradição fazia remontar o tipo a um retrato do evangelista Lucas guardado em Constantinopla. O ícone de Kazan é uma Hodegetria. <button type="button" class="btn-sm" data-img="i04f400227">Nossa Senhora de Kazan</button>
+@ 59b8aea8
+<b>Eleousa</b> («da ternura»): o Menino encosta a face à da mãe. O ícone de Vladimir, pintado em Constantinopla no século XII e levado depois para a Rússia, é o mais famoso.
+@ c754ed96
+<b>Platytera</b> (mais ampla que os céus): Maria com os braços erguidos em oração e o Menino num medalhão diante dela. Preenche a abside por cima do altar, porque trouxe no seu seio aquele que os céus não podem conter.
+@ cbe295aa
+As grandes festas
+@ 6e06ba9d
+A fila festiva de uma iconóstase mostra as doze grandes festas do ano, com a Páscoa por cima. Cada cena tem uma composição fixa, com pormenores que transmitem o significado.
+@ 41519319
+Natividade
+@ 10ee431a
+Cristo numa manjedoura em forma de túmulo, enfaixado como um corpo para a sepultura, numa gruta escura: nasce na escuridão do mundo para morrer. O boi e o jumento vêm de Isaías 1:3. José está sentado à parte, muitas vezes tentado a duvidar por um velho, enquanto parteiras lavam o Menino.
+@ 757c069a
+Teofania
+@ a7bb2209
+Cristo está de pé no Jordão, cujas águas são desenhadas como uma gruta escura ou um túmulo; a voz do Pai é um raio que sai de um segmento do céu e o Espírito desce como uma pomba.
+@ 99a054ea
+Transfiguração
+@ e7770490
+Cristo de branco numa mandorla de luz, Moisés e Elias ao seu lado, e os três discípulos lançados por terra em baixo.
+@ 2b689adc
+Crucifixão
+@ c5c01f5a
+Cristo não está pendente em agonia, mas na quietude da morte, de cabeça inclinada; o crânio de Adão jaz na gruta sob o Gólgota.
+@ 376a8b1e
+Ressurreição (Anástasis)
+@ 4be50ffb
+Os Evangelhos não descrevem o momento da ressurreição, por isso o ícone bizantino mostra a descida ao Hades: Cristo está de pé sobre as portas quebradas da morte, com chaves e fechaduras espalhadas, e puxa Adão e Eva dos seus túmulos pelo pulso.
+@ 7577921f
+Pentecostes
+@ f93e4568
+Os apóstolos estão sentados em semicírculo, Paulo entre eles, embora não tenha estado lá, sinal de toda a Igreja. No arco escuro em baixo, um velho rei coroado, «Cosmos», segura um pano com doze rolos: o mundo à espera da pregação dos apóstolos.
+@ 81d09c21
+Dormição
+@ c5e7ae21
+Maria jaz no seu leito fúnebre entre os apóstolos; Cristo, de pé atrás, segura a alma dela como uma criança pequena vestida de branco, invertendo a imagem da Natividade.
+@ d56bd221
+Oriente e Ocidente
+@ d4e2900f
+O Ocidente partilhou as mesmas imagens até ao século XII; os mosaicos de Roma, Ravena e da Sicília são ícones em tudo menos no nome. A partir do século XIII, a pintura ocidental avançou para o espaço natural, as sombras e o retrato, e as estátuas tornaram-se comuns, algo que as Igrejas ortodoxas evitam no culto. Os teólogos francos dos <em>Libri Carolini</em> (c. 790) aceitaram as imagens como decoração e ensino, mas rejeitaram a sua veneração. As Igrejas reformadas retiraram as imagens do culto; os luteranos mantiveram muitas. Hoje também se pintam ícones e se reza com eles em muitas igrejas católicas e protestantes. As Igrejas católicas orientais mantêm a tradição bizantina, e as igrejas maronitas combinam imagens siríacas, bizantinas e latinas.
+@ 39b87a0f
+<button type="button" class="btn-sm" data-img="i3d99ab295">Mosaico de Justiniano, São Vital</button> <button type="button" class="btn-sm" data-img="id2c290e3b">Gregório Palamas</button> <button type="button" class="btn-sm" data-img="mdfc3cb686">Máximo, o Confessor</button>
+@ 33904285
+Sobre a teologia dos ícones: o decreto de Niceia II (787); João Damasceno, <em>Sobre as imagens divinas</em>; Leonid Ouspensky e Vladimir Lossky, <em>The Meaning of Icons</em>. As convenções variam entre escolas (bizantina, russa, cretense, copta, etíope) e épocas; esta página descreve a tradição bizantina comum.

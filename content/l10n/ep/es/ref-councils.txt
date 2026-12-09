@@ -1,0 +1,27 @@
+# ref-councils · español · traducido del inglés con ayuda de IA
+@ db1c7845
+Referencia
+@ bf20bb0c
+Qué tradiciones reconocen qué concilios. «Reconocimiento» significa aquí la aceptación formal como ecuménico o con autoridad. Es distinto de un acuerdo teológico más amplio: las Iglesias luteranas, reformadas y anglicanas, por ejemplo, suelen afirmar la doctrina de los cuatro primeros concilios sin atribuir infalibilidad a los concilios. Elija una tradición para resaltar su columna. El nombre de cada concilio enlaza con su análisis completo.
+@ 5d519f46
+<span class="rec e">✓</span> Ecuménico / con autoridad <span class="rec r">≈</span> Recibido en parte o con reservas <span class="rec x">✕</span> Rechazado <span class="rec n">—</span> No fue parte / no se cuenta
+@ 60b5ac4d
+C = católica; EO = ortodoxa oriental (bizantina); OO = ortodoxas orientales (no calcedonianas); ACE = Iglesia Asiria del Oriente; P = tradiciones luterana, reformada y anglicana (que varían internamente). La Iglesia católica cuenta 21 concilios ecuménicos en total; los posteriores a Florencia quedan fuera del periodo de esta edición.
+@ 13d421d7
+Fichas de los concilios
+@ 29f452b0
+<a href="#vi-1">Nicea I (325)</a>
+@ c7d4784d
+<a href="#vi-2">Constantinopla I (381)</a>
+@ 25a8134e
+<a href="#vi-3">Éfeso (431)</a>
+@ d222933d
+<a href="#vi-4">Calcedonia (451)</a>
+@ 2aa44979
+<a href="#vi-5">Constantinopla II (553)</a>
+@ 37e09849
+<a href="#vi-6">Constantinopla III (680–681)</a>
+@ 06f5b890
+<a href="#vi-7">Nicea II (787)</a>
+@ 2c1a748a
+<a href="#vi-other">Otros concilios: Antioquía 341, Sárdica, Éfeso 449, Letrán 649, Trullo, Hieria, Fráncfort, los concilios focianos, los concilios hesicastas</a>

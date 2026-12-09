@@ -34,7 +34,7 @@ SRC = os.path.join(ROOT, 'content', 'l10n', 'ep')
 OUT = os.path.join(ROOT, 'site', 'l10n', 'ep')
 LANGS = ['es', 'pt', 'fr', 'ar']
 BLOCK = {'p', 'h3', 'h4', 'li', 'figcaption', 'dt', 'dd'}
-SKIP = {'coldopen', 'cast', 'strip', 'notes', 'quick', 'upnext'}
+SKIP = {'coldopen', 'cast', 'strip', 'notes', 'quick', 'upnext', 'l10n-skip'}   # l10n-skip: a part the page fills in by script
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 # The public-domain Bible quoted in each language: name, and where its text comes from (an eBible.org VPL download,
 # or the app's own copy). Only the verses the episodes quote are kept, in content/l10n/ep/bible/<edition>.txt.
@@ -44,11 +44,15 @@ LANG_BIBLE = {'es': 'rv1909', 'fr': 'lsg1910', 'pt': 'bpm', 'ar': 'svd'}
 KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-place', 'data-sref', 'class')
 
 
+# Reference pages whose text is written in the page itself (not built by a script), translated the same way.
+PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html', 'reference/ref-maronite.html', 'reference/ref-report.html', 'reference/ref-succession.html', 'reference/ref-originals.html'}
+
+
 def pages():
     out = {}
     for line in open(os.path.join(ROOT, 'src', 'pages', 'order.txt'), encoding='utf-8'):
         p = line.strip()
-        if (p.startswith('seasons/') or p.startswith('parts/p')) and not os.path.basename(p).startswith('vol-'):
+        if (p.startswith('seasons/') or p.startswith('parts/p') or p in PROSE) and not os.path.basename(p).startswith('vol-'):
             out[os.path.basename(p)[:-5]] = os.path.join(ROOT, 'src', 'pages', p)
     return out
 
@@ -156,7 +160,7 @@ def build(lang, eid):
     for i, (e, t) in enumerate(zip(en, tr)):
         where = 'line %d (block %d)' % (t['n'], i + 1)
         if t['h'] != h(e): bad.append('%s is stale or out of order: the English block is now %s' % (where, h(e)))
-        if not t['html']: bad.append('%s is empty' % where)
+        if not t['html'] and e.strip(): bad.append('%s is empty' % where)   # an empty English block (filled in by script) stays empty
         if skeleton(t['html']) != skeleton(e): bad.append('%s does not keep the English markup' % where)
         stray = set(FOREIGN.findall(t['html'])) - set(FOREIGN.findall(e))
         if stray: bad.append('%s has letters from another script that the English lacks: %s' % (where, ' '.join(sorted(stray))))
