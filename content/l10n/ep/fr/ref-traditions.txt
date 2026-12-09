@@ -1,0 +1,329 @@
+# ref-traditions · français · traduit de l’anglais avec l’aide de l’IA
+@ db1c7845
+Référence
+@ e7f98558
+Six questions qui divisent et unissent les chrétiens, auxquelles chaque tradition répond avec les mots de sa propre confession ou de son catéchisme. Les résumés décrivent ce que chaque Église enseigne ; ils ne le jugent pas. Chaque citation reprend mot pour mot un document que vous pouvez ouvrir dans la bibliothèque ; elle est donnée ici dans notre traduction, et le bouton « EN » montre l’original.
+@ c579627f
+Écriture et tradition
+@ 6569bbc2
+D’où vient l’enseignement de l’Église, et qui l’interprète ?
+@ afc6df8b
+Catholique
+@ f52fa387
+L’Écriture et la Tradition apostolique ensemble, interprétées par l’Église, à qui seule il revient de juger du vrai sens de l’Écriture.
+@ 3f3a165a q
+« J’admets et j’embrasse très fermement les traditions apostoliques et ecclésiastiques »
+@ 5b121170 q
+« à qui il appartient de juger du vrai sens et de l’interprétation des Écritures »
+@ dcf84e6a
+Orthodoxe
+@ 2dadaa84
+La sainte Tradition, la foi transmise dans l’Église, dont l’Écriture est la partie écrite ; l’Église en est la gardienne sûre.
+@ 39dbf06b q
+« Par le nom de sainte tradition, on entend la doctrine de la foi, la loi de Dieu, les sacrements et le rite, tels que les vrais croyants et adorateurs de Dieu les ont transmis par la parole et par l’exemple, de l’un à l’autre et de génération en génération. »
+@ 8828bd26 q
+« elle est le dépositaire sûr de la sainte tradition »
+@ 422802b8
+Luthérienne
+@ e1a32442
+L’Écriture est la norme ; les coutumes de l’Église peuvent varier d’un lieu à l’autre, mais l’unité ne demande l’accord que sur l’Évangile et les sacrements.
+@ 921a579f q
+« il suffit d’être d’accord sur la doctrine de l’Évangile et l’administration des sacrements »
+@ 2d8730ec
+Réformée et presbytérienne
+@ d981f954
+L’Écriture seule, suffisante et souveraine : rien ne doit y être ajouté par de nouvelles révélations ou des traditions humaines.
+@ 8e90c348 q
+« à laquelle rien ne doit jamais être ajouté, que ce soit par de nouvelles révélations de l’Esprit ou par des traditions des hommes »
+@ ea583614 q
+« ne peut être autre que le Saint-Esprit parlant dans l’Écriture »
+@ ccd15d3a
+Anglicane
+@ 6301253c
+L’Écriture contient tout ce qui est nécessaire au salut ; les conciles peuvent errer, et ce qu’ils décrètent n’oblige que si cela est prouvé par l’Écriture.
+@ 2b44753b q
+« La Sainte Écriture contient toutes les choses nécessaires au salut »
+@ 7cdf3494 q
+« ils peuvent errer, et ont parfois erré, même dans les choses qui touchent à Dieu »
+@ 7a036b02
+Baptiste
+@ a58fdf1c
+L’Écriture seule, comme dans la Confession de Westminster.
+@ aacf1f8d
+La Confession baptiste reprend ici la Confession de Westminster et ne change que ce que les baptistes tiennent autrement. <button type="button" class="txtbtn sm" data-doc="westminster">Confession de Westminster</button>
+@ c086b0d8
+Méthodiste
+@ ff99f375
+Wesley a gardé l’article anglican : l’Écriture contient tout ce qui est nécessaire au salut.
+@ 1e1c4096 q
+« Les Saintes Écritures contiennent toutes les choses nécessaires au salut »
+@ f71b265d
+Le baptême
+@ 824a3cd2
+Que fait le baptême, et qui l’Église doit-elle baptiser ?
+@ afc6df8b
+Catholique
+@ 1d6199b9
+L’un des sept sacrements qui donnent la grâce ; le baptême ôte le péché et fait le chrétien, et l’on baptise les enfants. Il n’est jamais réitéré.
+@ 1a7467a1 q
+« le baptême, la confirmation et l’ordre ne peuvent être réitérés sans sacrilège »
+@ dcf84e6a
+Orthodoxe
+@ 0f42489b
+Un sacrement de nouvelle naissance, par triple immersion ; on baptise les enfants, comme on circoncisait les enfants, et ils reçoivent aussitôt la chrismation et la communion.
+@ 4148688c q
+« meurt à la vie charnelle du péché et naît de nouveau du Saint-Esprit à une vie spirituelle et sainte »
+@ ab618a47 q
+« Le baptême, dans le Nouveau Testament, tient la place de la circoncision ; par conséquent, les enfants aussi doivent être baptisés »
+@ 422802b8
+Luthérienne
+@ 42d4b5c7
+Nécessaire au salut : la grâce de Dieu y est offerte et donnée, et les enfants doivent être baptisés.
+@ fe769174 q
+« Il opère la rémission des péchés, délivre de la mort et du diable, et donne le salut éternel à tous ceux qui croient »
+@ 5f9cf307 q
+« les enfants doivent être baptisés »
+@ 2d8730ec
+Réformée et presbytérienne
+@ faa471f7
+Un signe et sceau de l’alliance de grâce, à donner aux croyants et aux enfants des croyants.
+@ 8ab8fb4b q
+« un signe et sceau de l’alliance de grâce »
+@ 82cc2b16 q
+« les enfants d’un ou des deux parents croyants doivent être baptisés »
+@ ccd15d3a
+Anglicane
+@ 44c5474b
+Un signe de régénération par lequel ceux qui reçoivent le baptême comme il convient sont greffés sur l’Église ; le baptême des enfants est maintenu.
+@ e971b852 q
+« ceux qui reçoivent le baptême comme il convient sont greffés sur l’Église »
+@ 1186fd2f q
+« Le baptême des petits enfants doit en tout état de cause être maintenu dans l’Église »
+@ 7a036b02
+Baptiste
+@ 0e5cb9f3
+Une ordonnance, non un moyen de grâce au sens sacramentel : seulement pour ceux qui professent la repentance et la foi, et par immersion.
+@ 4b3d5cc0 q
+« Ceux qui professent effectivement la repentance envers Dieu, la foi en notre Seigneur Jésus et l’obéissance envers lui sont les seuls sujets appropriés de cette ordonnance. »
+@ 25086720 q
+« L’immersion, c’est-à-dire le fait de plonger la personne dans l’eau, est nécessaire à la juste administration de cette ordonnance. »
+@ c086b0d8
+Méthodiste
+@ f3f4f1f3
+Un signe de la nouvelle naissance autant que de la profession de foi ; les petits enfants sont baptisés.
+@ 5043d21f q
+« c’est aussi un signe de régénération, ou de la nouvelle naissance. Le baptême des petits enfants doit être maintenu dans l’Église. »
+@ f68ed2d1
+L’eucharistie
+@ 5349f1ea
+Comment le Christ est-il présent dans la Cène, et est-elle un sacrifice ?
+@ afc6df8b
+Catholique
+@ a7c6a931
+Le pain et le vin deviennent le corps et le sang du Christ (transsubstantiation) ; la messe est un vrai sacrifice offert pour les vivants et les morts.
+@ bb8c3d34 q
+« il se fait un changement de toute la substance du pain en la substance du corps, et de toute la substance du vin en la substance du sang ; changement que l’Église catholique appelle transsubstantiation »
+@ 913376c1 q
+« un sacrifice vrai, proprement dit et propitiatoire pour les vivants et les morts »
+@ dcf84e6a
+Orthodoxe
+@ 271aedd6
+Le pain et le vin deviennent vraiment le corps et le sang du Christ à l’invocation de l’Esprit ; la manière dont cela se fait reste un mystère.
+@ 634f9599 q
+« le pain et le vin sont changés, ou transsubstantiés, en le vrai Corps du Christ et en le vrai Sang du Christ »
+@ 9fd5f86a q
+« car nul ne peut le comprendre, sinon Dieu »
+@ 422802b8
+Luthérienne
+@ c875cdea
+Le vrai corps et le vrai sang du Christ sont présents dans, avec et sous le pain et le vin, et donnés avec le pardon des péchés ; les luthériens rejettent la transsubstantiation et le sacrifice de la messe.
+@ 918a9db3 q
+« C’est le vrai corps et le vrai sang de notre Seigneur Jésus-Christ, sous le pain et le vin, donnés à nous chrétiens pour manger et pour boire »
+@ f94b03b6 q
+« le [vrai] corps et le sang du Christ sont vraiment présents »
+@ 2d8730ec
+Réformée et presbytérienne
+@ ab570a50
+Le Christ est réellement mais spirituellement présent à la foi ; les croyants se nourrissent de lui par l’Esprit. La transsubstantiation est rejetée.
+@ 9342c281 q
+« et pourtant aussi réellement, mais spirituellement, présent à la foi des croyants dans cette ordonnance »
+@ 7d9386f6 q
+« est contraire non seulement à l’Écriture, mais même au sens commun et à la raison »
+@ ccd15d3a
+Anglicane
+@ 34b81628
+Le corps du Christ est donné et reçu d’une manière céleste et spirituelle, par la foi ; la transsubstantiation est rejetée.
+@ b448fdd6 q
+« Le corps du Christ est donné, pris et mangé dans la Cène seulement d’une manière céleste et spirituelle »
+@ 8c4b8eae q
+« La transsubstantiation (ou changement de la substance du pain et du vin) dans la Cène du Seigneur ne peut être prouvée par la Sainte Écriture »
+@ 7a036b02
+Baptiste
+@ 9c48a243
+Une ordonnance du Christ, gardée dans l’Église jusqu’à la fin du monde ; sur la présence du Christ, la Confession suit Westminster.
+@ 99b8efbb q
+« Le baptême et la Cène du Seigneur sont des ordonnances d’institution positive et souveraine, établies par le Seigneur Jésus, le seul Législateur, pour être maintenues dans son Église jusqu’à la fin du monde. »
+@ aacf1f8d
+La Confession baptiste reprend ici la Confession de Westminster et ne change que ce que les baptistes tiennent autrement. <button type="button" class="txtbtn sm" data-doc="westminster">Confession de Westminster</button>
+@ c086b0d8
+Méthodiste
+@ 07909116
+Wesley a gardé le rejet anglican de la transsubstantiation.
+@ 18f548fd q
+« ne peut être prouvée par la Sainte Écriture, mais est contraire aux paroles claires de l’Écriture »
+@ 7d2a7bff
+La justification
+@ b48dedec
+Comment un pécheur est-il rendu juste devant Dieu : par la foi, par les œuvres, ou par les deux ?
+@ afc6df8b
+Catholique
+@ 92b56d61
+Par la grâce, reçue dans la foi ; la foi est le commencement, et la justification renouvelle intérieurement la personne, de sorte que la foi agit par l’amour. La « foi seule », comprise comme excluant cela, est rejetée.
+@ 529da111 q
+« la foi est le commencement du salut de l’homme, le fondement et la racine de toute justification »
+@ d937eb62 q
+« Si quelqu’un dit que l’impie est justifié par la seule foi, en ce sens que rien d’autre n’est requis pour coopérer »
+@ dcf84e6a
+Orthodoxe
+@ 4b81d5fd
+Le salut est par grâce au moyen de la foi, mais d’une foi qui vit dans l’amour et les bonnes œuvres ; la justification fait partie d’une vie de sanctification.
+@ 3ba94846 q
+« la foi sans l’amour et les bonnes œuvres est inactive et morte, et ne peut donc conduire à la vie éternelle »
+@ 422802b8
+Luthérienne
+@ 60dd6dca
+Par la grâce seule, par la foi seule, à cause du Christ : Dieu compte la foi comme justice.
+@ c08d997b q
+« sont justifiés gratuitement [par grâce] à cause du Christ par la foi »
+@ ffd5e877 q
+« Cette foi, Dieu l’impute comme justice devant lui. »
+@ 2d8730ec
+Réformée et presbytérienne
+@ 76689a79
+Dieu pardonne et accepte les pécheurs en leur imputant la justice du Christ, reçue par la foi seule.
+@ c2c55b2d q
+« en leur imputant l’obéissance et la satisfaction du Christ, eux le recevant et se reposant sur lui et sur sa justice par la foi »
+@ ccd15d3a
+Anglicane
+@ 9e91be02
+Par la foi seule, pour le mérite du Christ et non pour nos propres œuvres.
+@ 086e8615 q
+« que nous sommes justifiés par la foi seule est une doctrine très salutaire et pleine de consolation »
+@ 7a036b02
+Baptiste
+@ 903bed32
+Par la foi seule, comme dans la Confession de Westminster.
+@ aacf1f8d
+La Confession baptiste reprend ici la Confession de Westminster et ne change que ce que les baptistes tiennent autrement. <button type="button" class="txtbtn sm" data-doc="westminster">Confession de Westminster</button>
+@ c086b0d8
+Méthodiste
+@ 6358f54a
+Par la foi seule ; les méthodistes y ajoutent un fort accent sur la sanctification qui suit.
+@ b51608b6 q
+« que nous sommes justifiés par la foi seule est une doctrine très salutaire et pleine de consolation »
+@ d225ad7c
+Marie et les saints
+@ 90b81a75
+Qu’enseigne-t-on sur la Vierge Marie, et pouvons-nous demander aux saints de prier pour nous ?
+@ afc6df8b
+Catholique
+@ 9c92b07b
+Marie est Mère de Dieu, toujours vierge et conçue sans péché originel (défini en 1854) ; les saints sont honorés et l’on peut leur demander de prier pour nous.
+@ baadf4c4 q
+« a été préservée intacte de toute souillure du péché originel »
+@ bb1d1f46 q
+« les saints qui règnent avec le Christ doivent être honorés et invoqués, et ils offrent à Dieu des prières pour nous »
+@ dcf84e6a
+Orthodoxe
+@ 305e0d01
+Marie est Mère de Dieu et toujours vierge ; l’Église sur terre invoque les saints du ciel pour qu’ils prient avec elle. L’Immaculée Conception n’est pas enseignée.
+@ 790deb30 q
+« Elle est demeurée et demeure vierge avant l’enfantement, pendant l’enfantement et après l’enfantement du Sauveur ; c’est pourquoi on l’appelle toujours vierge. »
+@ d0179719 q
+« appellent en même temps à leur aide les saints qui appartiennent à l’Église du ciel »
+@ 422802b8
+Luthérienne
+@ 83bbfb31
+On se souvient des saints comme d’exemples de foi, mais l’Écriture n’enseigne pas de les invoquer : le Christ est l’unique médiateur.
+@ f80722ee q
+« a pris la nature humaine dans le sein de la bienheureuse Vierge Marie »
+@ 194fa9f3 q
+« l’Écriture n’enseigne pas à invoquer les saints ni à leur demander de l’aide, car elle nous propose un seul Christ Médiateur »
+@ 2d8730ec
+Réformée et presbytérienne
+@ c3cfaade
+Le Christ est né de la Vierge Marie ; le culte et la prière n’appartiennent qu’à Dieu, par le Christ seul.
+@ 61425548 q
+« non aux anges, aux saints ni à aucune autre créature »
+@ ccd15d3a
+Anglicane
+@ 803210c9
+Le Christ a pris sa nature humaine de la Vierge ; les Articles rejettent l’invocation des saints, bien que les saints soient gardés dans le calendrier.
+@ 78040731 q
+« a pris la nature humaine dans le sein de la bienheureuse Vierge, de sa substance »
+@ f9c53895 q
+« l’invocation des saints est une chose vaine, inventée sans fondement »
+@ 7a036b02
+Baptiste
+@ 62a6f095
+Comme dans la Confession de Westminster.
+@ aacf1f8d
+La Confession baptiste reprend ici la Confession de Westminster et ne change que ce que les baptistes tiennent autrement. <button type="button" class="txtbtn sm" data-doc="westminster">Confession de Westminster</button>
+@ c086b0d8
+Méthodiste
+@ 71f7deeb
+Wesley a gardé ici aussi les articles anglicans.
+@ 14214502 q
+« l’invocation des saints est une chose vaine, inventée sans fondement »
+@ 0f4e7aa6
+L’Église et son autorité
+@ 4ec81155
+Qui gouverne l’Église, et quelle est la place du pape ?
+@ afc6df8b
+Catholique
+@ 2e125a33
+Les évêques en communion avec le pape, successeur de Pierre, qui détient une primauté de juridiction et, quand il définit ex cathedra, l’infaillibilité.
+@ aa9c8b5c q
+« quand il parle ex cathedra »
+@ 790cae47 q
+« Je promets et jure vraie obéissance à l’évêque de Rome, successeur de saint Pierre »
+@ dcf84e6a
+Orthodoxe
+@ 33333634
+Le Christ seul est la tête de l’Église ; elle est gouvernée par les évêques réunis en conciles, les conciles œcuméniques parlant pour toute l’Église.
+@ 7ffc5e08 q
+« L’Église, devant demeurer à travers toutes les générations, a aussi besoin d’une tête qui demeure toujours ; et telle est Jésus-Christ seul. »
+@ 5494da3f q
+« le moyen par lequel l’Église œcuménique prononce ses décisions est un concile œcuménique »
+@ 422802b8
+Luthérienne
+@ 74409af9
+L’Église est là où l’Évangile est prêché purement et les sacrements administrés comme il convient ; les évêques sont gardés là où ils servent l’Évangile.
+@ df2eab03 q
+« l’Église est l’assemblée des saints [l’assemblée de tous les croyants], dans laquelle l’Évangile est enseigné correctement [prêché purement] et les sacrements administrés comme il convient »
+@ 2d8730ec
+Réformée et presbytérienne
+@ e8c07c75
+Le Christ est la seule tête ; les Églises sont gouvernées par des anciens (consistoires et synodes). La Confession appelle le pape l’Antéchrist.
+@ c2f3a550 q
+« Il n’y a pas d’autre tête de l’Église que le Seigneur Jésus-Christ »
+@ ccd15d3a
+Anglicane
+@ 78cfcf3b
+Des évêques dans la succession historique, sous la Couronne en Angleterre ; le pape n’y a aucune juridiction.
+@ 88448dfe q
+« L’évêque de Rome n’a aucune juridiction dans ce royaume d’Angleterre. »
+@ 7a036b02
+Baptiste
+@ 708f710d
+Chaque assemblée réunie de croyants professants tient du Christ l’autorité dont elle a besoin ; elle choisit ses propres pasteurs et diacres.
+@ 5b0fe6bb q
+« Le Seigneur Jésus-Christ est la tête de l’Église »
+@ de08bf9e q
+« il leur a donné tout le pouvoir et toute l’autorité qui sont de quelque manière nécessaires »
+@ c086b0d8
+Méthodiste
+@ 5aceee79
+Connexionnelle : des conférences et (en Amérique) des évêques ; les Articles reprennent la vue anglicane de l’Écriture et des conciles.
+@ 47dbb897
+Les Églises orthodoxes orientales, l’Église de l’Orient, les pentecôtistes et bien d’autres ne figurent pas dans ce tableau : elles n’ont pas de confession propre dans la bibliothèque du domaine public que cite cette édition. Leur enseignement est présenté dans les épisodes et dans le Répertoire des Églises. <a href="#ref-churches">Répertoire des Églises</a> · <a href="#ref-texts">Symboles et confessions</a> · <a href="#ref-doctrines">Comment les doctrines se sont développées</a>

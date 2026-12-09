@@ -1,0 +1,329 @@
+# ref-traditions · español · traducido del inglés con ayuda de IA
+@ db1c7845
+Referencia
+@ e7f98558
+Seis cuestiones que dividen y unen a los cristianos, respondidas por cada tradición con las palabras de su propia confesión o catecismo. Los resúmenes describen lo que enseña cada Iglesia; no lo juzgan. Cada cita procede literalmente de un documento que puede abrir en la biblioteca; aquí se da en traducción nuestra, y el botón «EN» muestra el original.
+@ c579627f
+Escritura y tradición
+@ 6569bbc2
+¿De dónde procede la enseñanza de la Iglesia y quién la interpreta?
+@ afc6df8b
+Católica
+@ f52fa387
+La Escritura y la Tradición apostólica juntas, interpretadas por la Iglesia, a la que solo corresponde juzgar el verdadero sentido de la Escritura.
+@ 3f3a165a q
+«Admito y abrazo firmísimamente las tradiciones apostólicas y eclesiásticas»
+@ 5b121170 q
+«a la cual corresponde juzgar del verdadero sentido e interpretación de las Escrituras»
+@ dcf84e6a
+Ortodoxa
+@ 2dadaa84
+La santa Tradición, la fe transmitida en la Iglesia, de la que la Escritura es la parte escrita; la Iglesia es su guardiana segura.
+@ 39dbf06b q
+«Por el nombre de santa tradición se entiende la doctrina de la fe, la ley de Dios, los sacramentos y el rito, tal como los han transmitido los verdaderos creyentes y adoradores de Dios, de palabra y con el ejemplo, de uno a otro y de generación en generación.»
+@ 8828bd26 q
+«ella es el depósito seguro de la santa tradición»
+@ 422802b8
+Luterana
+@ e1a32442
+La Escritura es la norma; las costumbres eclesiásticas pueden variar de un lugar a otro, pero la unidad solo requiere acuerdo en el Evangelio y los sacramentos.
+@ 921a579f q
+«basta con estar de acuerdo en la doctrina del Evangelio y en la administración de los sacramentos»
+@ 2d8730ec
+Reformada y presbiteriana
+@ d981f954
+Solo la Escritura, suficiente y suprema: no se le ha de añadir nada por nuevas revelaciones ni por tradiciones humanas.
+@ 8e90c348 q
+«a la cual nada se ha de añadir en ningún tiempo, ya sea por nuevas revelaciones del Espíritu o por tradiciones de los hombres»
+@ ea583614 q
+«no puede ser otro que el Espíritu Santo que habla en la Escritura»
+@ ccd15d3a
+Anglicana
+@ 6301253c
+La Escritura contiene todo lo necesario para la salvación; los concilios pueden errar, y lo que decretan solo obliga si se prueba por la Escritura.
+@ 2b44753b q
+«La Sagrada Escritura contiene todas las cosas necesarias para la salvación»
+@ 7cdf3494 q
+«pueden errar, y a veces han errado, incluso en cosas que pertenecen a Dios»
+@ 7a036b02
+Bautista
+@ a58fdf1c
+Solo la Escritura, como en la Confesión de Westminster.
+@ aacf1f8d
+La Confesión bautista repite aquí la Confesión de Westminster y solo cambia lo que los bautistas sostienen de otro modo. <button type="button" class="txtbtn sm" data-doc="westminster">Confesión de Westminster</button>
+@ c086b0d8
+Metodista
+@ ff99f375
+Wesley conservó el artículo anglicano: la Escritura contiene todo lo necesario para la salvación.
+@ 1e1c4096 q
+«Las Sagradas Escrituras contienen todas las cosas necesarias para la salvación»
+@ f71b265d
+El bautismo
+@ 824a3cd2
+¿Qué hace el bautismo y a quién debe bautizar la Iglesia?
+@ afc6df8b
+Católica
+@ 1d6199b9
+Uno de los siete sacramentos que dan la gracia; el bautismo quita el pecado y hace cristiano, y se bautiza a los niños. Nunca se repite.
+@ 1a7467a1 q
+«el bautismo, la confirmación y el orden no pueden reiterarse sin sacrilegio»
+@ dcf84e6a
+Ortodoxa
+@ 0f42489b
+Un sacramento de nuevo nacimiento, por triple inmersión; se bautiza a los niños, como a los niños se los circuncidaba, y enseguida se los crisma y se les da la comunión.
+@ 4148688c q
+«muere a la vida carnal del pecado y nace de nuevo del Espíritu Santo a una vida espiritual y santa»
+@ ab618a47 q
+«El bautismo, en el Nuevo Testamento, ocupa el lugar de la circuncisión; por consiguiente, también deben bautizarse los niños»
+@ 422802b8
+Luterana
+@ 42d4b5c7
+Necesario para la salvación: en él se ofrece y se da la gracia de Dios, y se ha de bautizar a los niños.
+@ fe769174 q
+«Obra el perdón de los pecados, libra de la muerte y del diablo y da la salvación eterna a todos los que creen»
+@ 5f9cf307 q
+«se ha de bautizar a los niños»
+@ 2d8730ec
+Reformada y presbiteriana
+@ faa471f7
+Un signo y sello de la alianza de gracia, que se ha de dar a los creyentes y a los hijos de los creyentes.
+@ 8ab8fb4b q
+«un signo y sello de la alianza de gracia»
+@ 82cc2b16 q
+«los niños de uno o ambos padres creyentes han de ser bautizados»
+@ ccd15d3a
+Anglicana
+@ 44c5474b
+Un signo de regeneración por el cual los que reciben debidamente el bautismo son injertados en la Iglesia; se mantiene el bautismo de niños.
+@ e971b852 q
+«los que reciben el bautismo debidamente son injertados en la Iglesia»
+@ 1186fd2f q
+«El bautismo de los niños pequeños se ha de mantener en todo caso en la Iglesia»
+@ 7a036b02
+Bautista
+@ 0e5cb9f3
+Una ordenanza, no un medio de gracia en sentido sacramental: solo para quienes profesan arrepentimiento y fe, y por inmersión.
+@ 4b3d5cc0 q
+«Los que realmente profesan arrepentimiento para con Dios, fe en nuestro Señor Jesús y obediencia a él son los únicos sujetos apropiados de esta ordenanza.»
+@ 25086720 q
+«La inmersión, o sumergir a la persona en el agua, es necesaria para la debida administración de esta ordenanza.»
+@ c086b0d8
+Metodista
+@ f3f4f1f3
+Un signo del nuevo nacimiento además de profesión de fe; se bautiza a los niños pequeños.
+@ 5043d21f q
+«es también un signo de regeneración, o del nuevo nacimiento. El bautismo de los niños pequeños se ha de mantener en la Iglesia.»
+@ f68ed2d1
+La eucaristía
+@ 5349f1ea
+¿Cómo está presente Cristo en la Cena del Señor, y es un sacrificio?
+@ afc6df8b
+Católica
+@ a7c6a931
+El pan y el vino se convierten en el cuerpo y la sangre de Cristo (transustanciación); la misa es un verdadero sacrificio ofrecido por los vivos y los difuntos.
+@ bb8c3d34 q
+«se hace una conversión de toda la sustancia del pan en el cuerpo, y de toda la sustancia del vino en la sangre; conversión que la Iglesia católica llama transustanciación»
+@ 913376c1 q
+«un sacrificio verdadero, propio y propiciatorio por los vivos y los difuntos»
+@ dcf84e6a
+Ortodoxa
+@ 271aedd6
+El pan y el vino se convierten verdaderamente en el cuerpo y la sangre de Cristo en la invocación del Espíritu; el modo en que ocurre queda como misterio.
+@ 634f9599 q
+«el pan y el vino se cambian, o se transustancian, en el verdadero Cuerpo de Cristo y en la verdadera Sangre de Cristo»
+@ 9fd5f86a q
+«pues esto nadie puede entenderlo sino Dios»
+@ 422802b8
+Luterana
+@ c875cdea
+El verdadero cuerpo y la verdadera sangre de Cristo están presentes en, con y bajo el pan y el vino, y se dan con el perdón de los pecados; los luteranos rechazan la transustanciación y el sacrificio de la misa.
+@ 918a9db3 q
+«Es el verdadero cuerpo y la verdadera sangre de nuestro Señor Jesucristo, bajo el pan y el vino, dados a nosotros los cristianos para comer y beber»
+@ f94b03b6 q
+«el [verdadero] cuerpo y la sangre de Cristo están verdaderamente presentes»
+@ 2d8730ec
+Reformada y presbiteriana
+@ ab570a50
+Cristo está presente real pero espiritualmente para la fe; los creyentes se alimentan de él por el Espíritu. Se rechaza la transustanciación.
+@ 9342c281 q
+«y sin embargo tan real, pero espiritualmente, presente a la fe de los creyentes en esa ordenanza»
+@ 7d9386f6 q
+«es contraria no solo a la Escritura, sino incluso al sentido común y a la razón»
+@ ccd15d3a
+Anglicana
+@ 34b81628
+El cuerpo de Cristo se da y se recibe de manera celestial y espiritual, por la fe; se rechaza la transustanciación.
+@ b448fdd6 q
+«El cuerpo de Cristo se da, se toma y se come en la Cena solo de una manera celestial y espiritual»
+@ 8c4b8eae q
+«La transustanciación (o cambio de la sustancia del pan y del vino) en la Cena del Señor no puede probarse por la Sagrada Escritura»
+@ 7a036b02
+Bautista
+@ 9c48a243
+Una ordenanza de Cristo, que se guarda en la Iglesia hasta el fin del mundo; sobre la presencia de Cristo, la Confesión sigue a Westminster.
+@ 99b8efbb q
+«El bautismo y la Cena del Señor son ordenanzas de institución positiva y soberana, establecidas por el Señor Jesús, el único Legislador, para que continúen en su Iglesia hasta el fin del mundo.»
+@ aacf1f8d
+La Confesión bautista repite aquí la Confesión de Westminster y solo cambia lo que los bautistas sostienen de otro modo. <button type="button" class="txtbtn sm" data-doc="westminster">Confesión de Westminster</button>
+@ c086b0d8
+Metodista
+@ 07909116
+Wesley conservó el rechazo anglicano de la transustanciación.
+@ 18f548fd q
+«no puede probarse por la Sagrada Escritura, sino que es contraria a las palabras claras de la Escritura»
+@ 7d2a7bff
+La justificación
+@ b48dedec
+¿Cómo queda justo ante Dios un pecador: por la fe, por las obras o por ambas?
+@ afc6df8b
+Católica
+@ 92b56d61
+Por la gracia, recibida en la fe; la fe es el comienzo, y la justificación renueva interiormente a la persona, de modo que la fe obra por el amor. Se rechaza la «sola fe» entendida como exclusión de esto.
+@ 529da111 q
+«la fe es el principio de la salvación humana, el fundamento y la raíz de toda justificación»
+@ d937eb62 q
+«Si alguno dijere que el impío se justifica por la sola fe, de modo que entienda que no se requiere ninguna otra cosa que coopere»
+@ dcf84e6a
+Ortodoxa
+@ 4b81d5fd
+La salvación es por gracia mediante la fe, pero una fe que vive en el amor y las buenas obras; la justificación forma parte de una vida de santificación.
+@ 3ba94846 q
+«la fe sin amor y sin buenas obras es inactiva y muerta, y por tanto no puede conducir a la vida eterna»
+@ 422802b8
+Luterana
+@ 60dd6dca
+Solo por gracia, solo por la fe, por causa de Cristo: Dios cuenta la fe como justicia.
+@ c08d997b q
+«son justificados gratuitamente [por gracia] por causa de Cristo mediante la fe»
+@ ffd5e877 q
+«Esta fe la imputa Dios como justicia delante de él.»
+@ 2d8730ec
+Reformada y presbiteriana
+@ 76689a79
+Dios perdona y acepta a los pecadores imputándoles la justicia de Cristo, recibida solo por la fe.
+@ c2c55b2d q
+«imputándoles la obediencia y la satisfacción de Cristo, mientras ellos lo reciben y descansan en él y en su justicia por la fe»
+@ ccd15d3a
+Anglicana
+@ 9e91be02
+Solo por la fe, por el mérito de Cristo y no por nuestras propias obras.
+@ 086e8615 q
+«que somos justificados solo por la fe es una doctrina muy saludable y muy llena de consuelo»
+@ 7a036b02
+Bautista
+@ 903bed32
+Solo por la fe, como en la Confesión de Westminster.
+@ aacf1f8d
+La Confesión bautista repite aquí la Confesión de Westminster y solo cambia lo que los bautistas sostienen de otro modo. <button type="button" class="txtbtn sm" data-doc="westminster">Confesión de Westminster</button>
+@ c086b0d8
+Metodista
+@ 6358f54a
+Solo por la fe; los metodistas añaden un fuerte énfasis en la santificación posterior.
+@ b51608b6 q
+«que somos justificados solo por la fe es una doctrina muy saludable y muy llena de consuelo»
+@ d225ad7c
+María y los santos
+@ 90b81a75
+¿Qué se enseña sobre la Virgen María, y podemos pedir a los santos que oren por nosotros?
+@ afc6df8b
+Católica
+@ 9c92b07b
+María es Madre de Dios, siempre virgen y concebida sin pecado original (definido en 1854); los santos son honrados y se les puede pedir que oren por nosotros.
+@ baadf4c4 q
+«fue preservada inmune de toda mancha de pecado original»
+@ bb1d1f46 q
+«los santos que reinan con Cristo han de ser honrados e invocados, y ofrecen a Dios oraciones por nosotros»
+@ dcf84e6a
+Ortodoxa
+@ 305e0d01
+María es Madre de Dios y siempre virgen; la Iglesia en la tierra invoca a los santos del cielo para que oren con ella. No se enseña la Inmaculada Concepción.
+@ 790deb30 q
+«Permaneció y permanece virgen antes del parto, durante el parto y después del parto del Salvador; y por eso se la llama siempre virgen.»
+@ d0179719 q
+«invocan a la vez en su ayuda a los santos que pertenecen a la Iglesia del cielo»
+@ 422802b8
+Luterana
+@ 83bbfb31
+Se recuerda a los santos como ejemplos de fe, pero la Escritura no enseña que debamos invocarlos: Cristo es el único mediador.
+@ f80722ee q
+«tomó la naturaleza humana en el seno de la bienaventurada Virgen María»
+@ 194fa9f3 q
+«la Escritura no enseña a invocar a los santos ni a pedir ayuda a los santos, porque nos propone un solo Cristo Mediador»
+@ 2d8730ec
+Reformada y presbiteriana
+@ c3cfaade
+Cristo nació de la Virgen María; el culto y la oración pertenecen solo a Dios, solo por medio de Cristo.
+@ 61425548 q
+«no a los ángeles, a los santos ni a ninguna otra criatura»
+@ ccd15d3a
+Anglicana
+@ 803210c9
+Cristo tomó su naturaleza humana de la Virgen; los Artículos rechazan la invocación de los santos, aunque los santos se mantienen en el calendario.
+@ 78040731 q
+«tomó la naturaleza humana en el seno de la bienaventurada Virgen, de su sustancia»
+@ f9c53895 q
+«la invocación de los santos es cosa vana, inventada sin fundamento»
+@ 7a036b02
+Bautista
+@ 62a6f095
+Como en la Confesión de Westminster.
+@ aacf1f8d
+La Confesión bautista repite aquí la Confesión de Westminster y solo cambia lo que los bautistas sostienen de otro modo. <button type="button" class="txtbtn sm" data-doc="westminster">Confesión de Westminster</button>
+@ c086b0d8
+Metodista
+@ 71f7deeb
+Wesley conservó también aquí los artículos anglicanos.
+@ 14214502 q
+«la invocación de los santos es cosa vana, inventada sin fundamento»
+@ 0f4e7aa6
+La Iglesia y su autoridad
+@ 4ec81155
+¿Quién gobierna la Iglesia y cuál es el lugar del papa?
+@ afc6df8b
+Católica
+@ 2e125a33
+Los obispos en comunión con el papa, sucesor de Pedro, que tiene un primado de jurisdicción y, cuando define ex cathedra, la infalibilidad.
+@ aa9c8b5c q
+«cuando habla ex cathedra»
+@ 790cae47 q
+«Prometo y juro verdadera obediencia al obispo de Roma, sucesor de san Pedro»
+@ dcf84e6a
+Ortodoxa
+@ 33333634
+Solo Cristo es cabeza de la Iglesia; la gobiernan los obispos en concilios, y los concilios ecuménicos hablan por toda la Iglesia.
+@ 7ffc5e08 q
+«La Iglesia, que ha de permanecer a través de todas las generaciones, necesita también una cabeza que permanezca siempre; y esta es solo Jesucristo.»
+@ 5494da3f q
+«el medio por el que la Iglesia ecuménica pronuncia sus decisiones es un concilio ecuménico»
+@ 422802b8
+Luterana
+@ 74409af9
+La Iglesia está donde el Evangelio se predica con pureza y los sacramentos se administran debidamente; se mantienen los obispos donde sirven al Evangelio.
+@ df2eab03 q
+«la Iglesia es la congregación de los santos [la asamblea de todos los creyentes], en la que el Evangelio se enseña rectamente [se predica con pureza] y los sacramentos se administran debidamente»
+@ 2d8730ec
+Reformada y presbiteriana
+@ e8c07c75
+Cristo es la única cabeza; las Iglesias se gobiernan por ancianos (presbiterios y sínodos). La Confesión llama al papa Anticristo.
+@ c2f3a550 q
+«No hay otra cabeza de la Iglesia sino el Señor Jesucristo»
+@ ccd15d3a
+Anglicana
+@ 78cfcf3b
+Obispos en la sucesión histórica, bajo la Corona en Inglaterra; el papa no tiene jurisdicción allí.
+@ 88448dfe q
+«El obispo de Roma no tiene jurisdicción en este reino de Inglaterra.»
+@ 7a036b02
+Bautista
+@ 708f710d
+Cada congregación reunida de creyentes que profesan la fe tiene de Cristo la autoridad que necesita; elige a sus propios pastores y diáconos.
+@ 5b0fe6bb q
+«El Señor Jesucristo es la cabeza de la Iglesia»
+@ de08bf9e q
+«les ha dado todo el poder y la autoridad que de algún modo sean necesarios»
+@ c086b0d8
+Metodista
+@ 5aceee79
+Conexional: conferencias y (en América) obispos; los Artículos retoman la visión anglicana de la Escritura y de los concilios.
+@ 47dbb897
+Las Iglesias ortodoxas orientales, la Iglesia del Oriente, los pentecostales y muchas otras no figuran en esta tabla: no tienen una confesión propia en la biblioteca de dominio público que cita esta edición. Su enseñanza se cuenta en los episodios y en el Directorio de Iglesias. <a href="#ref-churches">Directorio de Iglesias</a> · <a href="#ref-texts">Credos y confesiones</a> · <a href="#ref-doctrines">Cómo se desarrollaron las doctrinas</a>
