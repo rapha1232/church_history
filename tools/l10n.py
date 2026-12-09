@@ -18,8 +18,14 @@ content/l10n/<lang>.txt has three sections, fields separated by " | ":
   ## days       fingerprint | text   (every dated event of the on-this-day calendar, X2.otd in src/data/X2.json; the
                 fingerprint is the first 8 hex digits of the SHA-1 of the English text, so an event whose English changes
                 must be translated again; every year in the English must be in the translation)
+  ## books      book id | name   (the Bible's books, named as in the language's public-domain Bible)
+
+The verse of the day (src/data/VOTD.json) is given in each language's public-domain Bible (LANG_BIBLE in tools/l10n_ep.py),
+word for word from content/l10n/ep/bible/<edition>.txt; the check fails if a verse or a book name is missing. Louis Segond
+numbers some chapters differently from the English Bibles (the Psalms' titles are verses there): VERS moves those verses.
 """
 import hashlib, json, os, re, sys
+from l10n_ep import BIBLES, LANG_BIBLE, verses
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SRC = os.path.join(ROOT, 'content', 'l10n')
@@ -36,16 +42,33 @@ def english():
     OT = [o[3] for o in json.load(open(os.path.join(ROOT, 'src', 'data', 'X2.json'), encoding='utf-8'))['otd']]
     return D['glossary'], EP, myths, SE, PE, OT
 
+# Louis Segond 1910 against the English numbering, for the chapters of the verses of the day that differ: (book, chapter): shift.
+# The Psalms with a title count it as verse 1 (or 1 and 2); found by comparing each chapter's verses with the KJV and Reina-Valera.
+VERS = {'lsg1910': {('PSA', c): 1 for c in (3, 4, 5, 8, 9, 18, 19, 20, 30, 31, 34, 36, 40, 42, 46, 55, 56, 57, 61, 62, 63, 65, 68, 84, 89, 92)}}
+VERS['lsg1910'].update({('PSA', 51): 2, ('ECC', 12): 2, ('ISA', 9): -1, ('ISA', 64): -1, ('JON', 2): 1, ('2CO', 13): -1})
+
+def votd(lang, books):
+    """The verses of the day in the language's public-domain Bible: [reference, text], in the order of VOTD.json."""
+    ed = LANG_BIBLE[lang]; have, out = verses(ed), []
+    for x in json.load(open(os.path.join(ROOT, 'src', 'data', 'VOTD.json'), encoding='utf-8')):
+        m = re.fullmatch(r'.+ (\d+):(\d+)(?:-(\d+))?', x['r']); c, a = int(m.group(1)), int(m.group(2)); z = int(m.group(3) or a)
+        d = VERS.get(ed, {}).get((x['b'], c), 0); ks = ['%s %d:%d' % (x['b'], c, v + d) for v in range(a, z + 1)]
+        miss = [k for k in ks if k not in have]
+        if miss: sys.exit('l10n: %s: the verse of the day %s is not in content/l10n/ep/bible/%s.txt (%s)' % (lang, x['r'], ed, miss))
+        if x['b'] not in books: sys.exit('l10n: %s: no name for the book %s' % (lang, x['b']))
+        out.append(['%s %d:%d%s' % (books[x['b']][0], c, a + d, '-%d' % (z + d) if z > a else ''), ' '.join(have[k] for k in ks)])
+    return {'ed': BIBLES[ed][0], 'v': out}
+
 def fp(text): return hashlib.sha1(text.encode('utf-8')).hexdigest()[:8]
 
 def parse(lang):
-    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}, 'seasons': {}, 'people': {}, 'days': {}}
+    sec, out = None, {'glossary': {}, 'myths': {}, 'episodes': {}, 'seasons': {}, 'people': {}, 'days': {}, 'books': {}}
     for n, line in enumerate(open(os.path.join(SRC, lang + '.txt'), encoding='utf-8'), 1):
         line = line.rstrip('\n')
         if not line.strip() or line.startswith('# '): continue
         if line.startswith('## '): sec = line[3:].strip(); continue
         f = [x.strip() for x in line.split(' | ')]
-        want = {'glossary': 3, 'myths': 4, 'episodes': 3, 'seasons': 3, 'people': 4, 'days': 2}[sec]
+        want = {'glossary': 3, 'myths': 4, 'episodes': 3, 'seasons': 3, 'people': 4, 'days': 2, 'books': 2}[sec]
         if len(f) != want: sys.exit('l10n: %s.txt line %d: %d fields, expected %d' % (lang, n, len(f), want))
         out[sec][f[0]] = f[1:]
     return out
@@ -81,6 +104,7 @@ def build(lang):
             'ep': {k: t['episodes'][k] for k in EP}, 'se': {k: t['seasons'][k] for k in SE},
             'pe': {k: t['people'][k] for k in PE if k in t['people']},
             'otd': {x: t['days'][fp(x)][0] for x in OT if fp(x) in t['days']},
+            'votd': votd(lang, t['books']) if t['books'] else None,
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 

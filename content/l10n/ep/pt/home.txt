@@ -1,0 +1,91 @@
+# home · português · traduzido do inglês com ajuda de IA
+@ 635db0ef
+Uma enciclopédia histórica
+@ 5e685a4f
+A história completa do cristianismo e da Igreja cristã
+@ e6655f32
+Quinze volumes, do mundo em que o cristianismo nasceu às Igrejas de 2026, com um guia comparativo das tradições atuais e estudos especializados sobre o culto, Maria, o islão, o judaísmo, a violência, a Igreja e o Estado, e a transmissão dos textos.
+@ 83db47ef
+c. 1200 a.C. – 2026 d.C. · Volumes I–XV · Partes III–IV · Atualizado em novembro de 2026
+@ 64cffe75
+O que é esta edição
+@ ab6b2de2
+<strong>A edição 5</strong> acrescenta um novo esquema de leitura, secções «Em profundidade» em 90 capítulos e uma biblioteca de 25 credos, definições conciliares e confissões completos, com um leitor integrado. Cada capítulo que trata um destes textos remete agora diretamente para ele.
+@ d7fd134c
+Esta edição contém os quinze volumes previstos:
+@ 00993410
+<strong>Volumes I–III:</strong> o contexto do cristianismo, Jesus e a era apostólica, e a Igreja antes de Constantino.
+@ c44775a4
+<strong>Volumes IV–IX:</strong> a Igreja imperial, os concílios e o cisma entre o Oriente e o Ocidente. São os volumes mais detalhados, e cada concílio é analisado sob onze rubricas.
+@ d83d487f
+<strong>Volumes X–XV:</strong> a Igreja medieval, as Reformas protestante e católica, o cristianismo oriental para além de Constantinopla (com um capítulo dedicado às Igrejas antioquena e maronita), o mundo moderno e os séculos XX e XXI.
+@ 6ab42339
+<strong>A Parte III</strong> apresenta quinze tradições cristãs e compara doze delas em vinte e quatro temas. <strong>A Parte IV</strong> reúne estudos especializados. Os volumes X–XV abrangem períodos muito longos e são escritos com a profundidade de uma visão de conjunto. O relatório editorial explica o que foi verificado e o que resta aprofundar.
+@ 5fd5b49a
+O objetivo é uma compreensão histórica apoiada em provas, não a defesa de uma religião. O texto procura sempre separar três coisas que os relatos populares costumam confundir:
+@ 53d9ce8d
+<strong>O que mostram as fontes conservadas</strong>: documentos, atas conciliares, cartas, inscrições.
+@ e4a56f93
+<strong>O que os historiadores deduzem</strong>, incluindo onde concordam e onde discordam.
+@ a476461d
+<strong>O que ensinam Igrejas concretas</strong> sobre estes acontecimentos. Estes ensinamentos são expostos com exatidão e nos seus próprios termos, mas não são apresentados como conclusões históricas.
+@ 70c0a768
+Como ler as etiquetas de evidência
+@ 5e17d23a
+As afirmações importantes têm uma pequena etiqueta que indica que tipo de afirmação são. Toque numa etiqueta, ou passe o cursor sobre ela, para ver a sua definição.
+@ 1ecda76a
+<button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 00a0e62c
+Apoiado por fontes contemporâneas ou quase contemporâneas cuja autenticidade não é seriamente contestada.
+@ 1e17a7c7
+<button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 575a11aa
+Uma dedução aceite por uma clara maioria de especialistas, embora as fontes deixem margem para debate.
+@ ee948914
+<button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 635dc8e9
+Uma questão sobre a qual historiadores qualificados discordam ativamente. Resumem-se ambas as posições, ou todas.
+@ c622dfdb
+<button type="button" class="ev trad" data-ev="trad" aria-label="Evidência: Tradição da Igreja">Tradição da Igreja</button>
+@ 82805e83
+Um relato conservado na própria tradição de uma Igreja que não pode ser confirmado de forma independente por fontes antigas. Isto não é um juízo de que seja falso.
+@ 480f703e
+<button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>
+@ d68d2503
+Uma posição doutrinal ensinada oficialmente por uma Igreja. É apresentada como ensinamento dessa Igreja, não como conclusão histórica.
+@ 46239af7
+<button type="button" class="ev leg" data-ev="leg" aria-label="Evidência: Lenda tardia">Lenda tardia</button>
+@ 73d3d96d
+Um relato atestado pela primeira vez muito depois dos acontecimentos que descreve.
+@ d9df7b06
+<button type="button" class="ev unc" data-ev="unc" aria-label="Evidência: Incerto">Incerto</button>
+@ 2316aa13
+As provas são demasiado escassas para sustentar uma conclusão segura num sentido ou noutro.
+@ 087c0d28
+Como se orientar
+@ 50e84fee
+<strong>Conteúdo</strong> (barra lateral esquerda, ou o botão ☰ nos telemóveis) lista todos os volumes e capítulos e indica onde se encontra.
+@ ee543096
+<strong>Pesquisar</strong> (barra superior, ou prima <kbd>/</kbd>) pesquisa no texto completo, no glossário, no diretório de pessoas e nos concílios.
+@ 19f64b34
+<strong>Épocas</strong> leva a um período histórico. <strong>Temas</strong> reúne capítulos sobre concílios, cismas, autoridade, cristologia e a Trindade.
+@ 76fccff9
+Os termos sublinhados, como <button type="button" class="gl" data-term="hypostasis">hipóstase</button>, abrem uma definição do glossário sem sair da página. Os números sobrescritos abrem a nota no próprio lugar; cada capítulo lista também as suas notas no fim.
+@ b4b3a748
+As caixas cinzentas marcadas <em>Debate académico</em> abrem-se para apresentar os argumentos mais técnicos.
+@ 870f47ae
+O <strong>Atlas</strong>, a <strong>Cronologia</strong> e a <strong>Tabela dos concílios</strong> são ferramentas de consulta interativas, acessíveis a partir da secção Referência do conteúdo.
+@ 99b9641a
+Use ☆ para marcar um capítulo neste navegador. Imprimir a partir do navegador dá uma cópia limpa, formatada para impressão, do capítulo atual, ou de tudo, se primeiro escolher «Mostrar todos os capítulos».
+@ 91ae4fa3
+Nota sobre as citações e as traduções
+@ 90d245ef
+As fontes primárias são citadas a partir de traduções do domínio público, sobretudo os <em>Ante-Nicene Fathers</em> (1885–96) e os <em>Nicene and Post-Nicene Fathers</em> (1886–1900). O seu inglês é antiquado e por vezes pouco rigoroso, mas os textos são de livre acesso, pelo que cada citação pode ser confrontada com eles. Cada caixa de citação indica o tradutor e o volume. Quando uma tradução crítica moderna difere de forma significativa, a nota indica-o. Os documentos eclesiásticos modernos ainda protegidos por direitos de autor são citados apenas em frases curtas e, de resto, resumidos. Todas as citações constam do <a href="#ref-register">Registo de verificação</a> com o seu estado de verificação.
+@ 4a3995fe
+Limites honestos desta edição
+@ 493685d7
+As citações marcadas como «verificadas» foram comparadas palavra por palavra com uma edição durante a preparação. As outras afirmações assentam nos estudos de referência indicados na <a href="#ref-bib">bibliografia</a>, mas nem todas foram verificadas de novo uma a uma. O <a href="#ref-report">relatório editorial</a> dá os números exatos.
+@ f79eb67b
+As obras secundárias são citadas por autor, título e capítulo ou secção, e não por número de página. Não se indicou nenhum número de página que não pudesse ser verificado.
+@ ee024dc1
+Este ambiente de alojamento não consegue mostrar fotografias alojadas noutros servidores. Os mapas e diagramas são desenhos originais feitos para esta edição, e a página <a href="#ref-images">Fontes visuais</a> remete para imagens de museus e arquivos dos objetos tratados.

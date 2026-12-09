@@ -6,7 +6,7 @@ change"; episodes first).
     python3 tools/l10n_ep.py --check             fail if a translation is stale, has lost markup, or a built file is out of date
 
 An episode is translated block by block. A block is a paragraph, heading, list item or caption (p, h3, h4, li,
-figcaption, dt, dd; and table cells, captions and summaries, th, td, caption and summary, on a page whose article is marked data-l10n-cells) that is not inside
+figcaption, dt, dd; and table cells, captions and summaries, th, td, caption and summary, on a page whose article is marked data-l10n-cells; and h1 and h2 on one marked data-l10n-heads) that is not inside
 another block, in document order, leaving out the parts that are not prose or
 are translated elsewhere: the opening (title and summary come from content/l10n/<lang>.txt), the cast, the picture
 strip, the notes, the sources and the "Up next" card. js/l10n.js picks the same blocks in the page.
@@ -49,7 +49,7 @@ KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-p
 
 
 # Reference pages whose text is written in the page itself (not built by a script), translated the same way.
-PROSE = {'intro/method.html', 'reference/ref-debates.html', 'reference/ref-otd.html', 'reference/ref-easter.html', 'reference/ref-controversies.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html', 'reference/ref-maronite.html', 'reference/ref-report.html', 'reference/ref-succession.html', 'reference/ref-originals.html', 'reference/ref-rites.html', 'reference/ref-paths.html', 'bible/bible-arcs.html', 'reference/ref-gallery.html', 'reference/ref-images.html', 'reference/ref-bib.html', 'reference/ref-people.html'}
+PROSE = {'intro/method.html', 'intro/home.html', 'reference/ref-debates.html', 'reference/ref-otd.html', 'reference/ref-easter.html', 'reference/ref-controversies.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html', 'reference/ref-maronite.html', 'reference/ref-report.html', 'reference/ref-succession.html', 'reference/ref-originals.html', 'reference/ref-rites.html', 'reference/ref-paths.html', 'bible/bible-arcs.html', 'reference/ref-gallery.html', 'reference/ref-images.html', 'reference/ref-bib.html', 'reference/ref-people.html'}
 
 
 def pages():
@@ -74,6 +74,7 @@ class Blocks(html.parser.HTMLParser):
         if tag in VOID: return
         cls = set((dict(attrs).get('class') or '').split())
         if tag == 'article' and 'data-l10n-cells' in dict(attrs): self.block = BLOCK | CELLS
+        if tag == 'article' and 'data-l10n-heads' in dict(attrs): self.block = self.block | {'h1', 'h2'}   # headings below the title are blocks too (the home page)
         skip = any(s[2] for s in self.stack) or bool(cls & SKIP)
         inside = any(s[0] in self.block for s in self.stack)
         self.stack.append((tag, self.at() + len(self.get_starttag_text()), skip, tag in self.block and not skip and not inside))
@@ -227,7 +228,7 @@ def main():
         if miss: sys.exit('l10n_ep: not found in %s: %s' % (ed, miss))
         os.makedirs(os.path.join(SRC, 'bible'), exist_ok=True)
         with open(os.path.join(SRC, 'bible', ed + '.txt'), 'w', encoding='utf-8') as o:
-            o.write('# %s (%s), public domain: the verses quoted in the translated episodes, made by tools/l10n_ep.py --verses\n' % BIBLES[ed])
+            o.write('# %s (%s), public domain: the verses quoted in the translated episodes and the verses of the day, made by tools/l10n_ep.py --verses\n' % BIBLES[ed])
             for k in sorted(have): o.write('%s | %s\n' % (k, have[k]))
         print('kept', len(have), 'verses of', ed); return
     if '--en' in sys.argv:

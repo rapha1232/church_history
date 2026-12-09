@@ -135,7 +135,6 @@ article.wide>.dv-further{max-width:none}
 .l10n-m h4{margin:2px 0 4px}
 .l10n-v{font:600 13px var(--font-ui);color:var(--muted)}
 .l10n-pop{margin-top:8px;padding-top:8px;border-top:1px solid var(--rule)}
-.l10n-t{display:block;font:13px/1.35 var(--font-ui);color:var(--muted);margin-top:2px}
 
 /* Arabic interface (roadmap P2-12): the app's own chrome reads right to left (the top bar and the tab bar, whose order
    mirrors, and the back arrow, which points right). The history, the Bible in English and other English text stay left

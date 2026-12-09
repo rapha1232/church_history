@@ -55,6 +55,7 @@ function glossaryPage(){
 window.HCCL10N = {
   gloss: function(key){ var t = L && L.glossary[String(key).toLowerCase()]; return t ? '<div class="l10n-pop" lang="' + L.lang + '"' + dir() + '><b>' + esc(cap(t[0])) + '</b> ' + t[1] + '</div>' : ""; },
   ep: function(id){ return L && L.ep[id] ? L.ep[id] : null; },
+  votd: function(){ return L && L.votd || null; },   /* the verses of the day in the language's public-domain Bible: {ed, v: [[reference, text]]} */
   lang: function(){ return L ? L.lang : "en"; }
 };
 
@@ -134,7 +135,7 @@ function episode(a){
 /* ---------- whole episodes (tools/l10n_ep.py): the same blocks, in document order, as the build picks ---------- */
 var EPL = {}, EPWAIT = {}, BLK = "p, h3, h4, li, figcaption, dt, dd", NOT = ".coldopen, .cast, .strip, .notes, .quick, .upnext, .l10n-sum, .dv-further, .l10n-skip";
 /* a page marked data-l10n-cells also has its table cells translated, as blocks of their own (tools/l10n_ep.py) */
-function blocks(a){ var k = a.hasAttribute("data-l10n-cells") ? BLK + ", th, td, caption, summary" : BLK; return $$(k, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(k)); }); }
+function blocks(a){ var k = a.hasAttribute("data-l10n-cells") ? BLK + ", th, td, caption, summary" : BLK; if(a.hasAttribute("data-l10n-heads")) k += ", h1, h2"; return $$(k, a).filter(function(b){ return !b.closest(NOT) && !(b.parentElement && b.parentElement.closest(k)); }); }
 window.__L10NEP = function(d){ var k = d.lang + "/" + d.id; EPL[k] = d; (EPWAIT[k] || []).forEach(function(f){ f(d); }); EPWAIT[k] = []; };
 function epLoad(lang, id, cb){
   var k = lang + "/" + id; if(EPL[k]) return cb(EPL[k]); (EPWAIT[k] = EPWAIT[k] || []).push(cb); if(EPWAIT[k].length > 1) return;
@@ -196,9 +197,54 @@ function cards(on){
   $$("a.ep[data-epid]").forEach(function(c){
     var syn = $(".epsyn", c), tt = $(".eptitle", c), t = on && L.ep[c.dataset.epid];
     if(syn && ORIG){ if(!ORIG.has(syn)) ORIG.set(syn, syn.textContent); syn.textContent = t ? t[1] : ORIG.get(syn); if(t) syn.setAttribute("lang", L.lang); else syn.removeAttribute("lang"); }
-    var sub = tt && $(".l10n-t", c);
-    if(t && tt){ if(!sub){ sub = document.createElement("span"); sub.className = "l10n-t"; tt.insertAdjacentElement("afterend", sub); } sub.textContent = t[0]; sub.setAttribute("lang", L.lang); }
-    else if(sub) sub.remove();
+    if(tt && ORIG){ if(!ORIG.has(tt)) ORIG.set(tt, tt.textContent); tt.textContent = t ? t[0] : ORIG.get(tt); if(t) tt.setAttribute("lang", L.lang); else tt.removeAttribute("lang"); }   /* the title itself, in the reader's language */
+  });
+}
+/* ---------- the home page's parts drawn from the seasons (its prose is translated whole, content/l10n/ep/<lang>/home.txt):
+   the billboard, its index, the season posters and the volume rail take each season's translated title and introduction;
+   dates and labels come from the interface's dictionary (js/strings-more.js) ---------- */
+function tr(en, o){ var x = window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; return x.replace(/\{(\w+)\}/g, function(m, k){ return o && o[k] != null ? o[k] : m; }); }
+function put(el, text, on, html){
+  if(!el || !ORIG) return;
+  if(!ORIG.has(el)) ORIG.set(el, el.innerHTML);
+  if(on && text != null){ if(html) el.innerHTML = text; else el.textContent = text; el.setAttribute("lang", L.lang); }
+  else { el.innerHTML = ORIG.get(el); el.removeAttribute("lang"); }
+}
+function en0(el){ return ORIG && ORIG.has(el) ? ORIG.get(el) : el.innerHTML; }   /* the English, as first drawn */
+function kick(en){   /* "Season 3", "Part IV", "Volume II" */
+  var m = /^(Season|Part|Volume) (\w+)$/.exec(en); return m ? tr(m[1] + " {n}", {n: m[2]}) : tr(en);
+}
+function meta(en){   /* "c. 100–313 · 11 episodes" */
+  return en.split(" · ").map(function(x){ var m = /^(\d+) episodes?$/.exec(x); return m ? tr("{n} episodes", {n: m[1]}) : tr(x); }).join(" · ");
+}
+function homePage(on){
+  var h = $("#home"); if(!h || !ORIG) return;
+  var se = on && L && L.se;
+  $$(".bb-s", h).forEach(function(sl){
+    var a = $('a[href^="#vol-"]', sl), t = se && a && se[a.getAttribute("href").slice(1)];
+    $$(".co-kick span", sl).forEach(function(x){ put(x, on ? kick(en0(x)) : null, on); });
+    var ti = $(".co-title", sl); if(ti) put(ti, t ? t[0].split(" ").map(function(w, i){ return '<span class="w"><span style="--i:' + i + '">' + esc(w) + '</span></span>'; }).join(" ") : null, !!t, true);
+    var sy = $(".co-syn", sl);
+    if(sy){ var n = en0(sy).replace(/<[^>]+>/g, "").length, x = t ? t[1].replace(/<[^>]+>/g, "") : "";
+      if(x.length > n){ x = x.slice(0, n); x = x.slice(0, x.lastIndexOf(" ")) + "…"; }   /* as long as the English, cut at a word */
+      put(sy, t ? x : null, !!t); }
+    var pl = $(".btn-play span", sl); if(pl) put(pl, on ? tr("Play {e}", {e: en0(pl).replace(/^Play /, "")}) : null, on);
+  });
+  $$(".bb-dots button", h).forEach(function(d){   /* the index beside the billboard (js/home-nav.js) */
+    var sl = $$(".bb-s", h)[+d.dataset.k], a = sl && $('a[href^="#vol-"]', sl), t = se && a && se[a.getAttribute("href").slice(1)];
+    put($(".hn-dl > span", d), t ? t[0] : null, !!t);
+    var sm = $(".hn-dl small", d); if(sm) put(sm, on ? tr(en0(sm)) : null, on);
+  });
+  $$("a.poster[data-season]", h).forEach(function(p){
+    var t = se && se[p.dataset.season];
+    put($(".pt", p), t ? t[0] : null, !!t);
+    var pk = $(".pk", p); if(pk) put(pk, on ? kick(en0(pk)) : null, on);
+    var pm = $(".pm", p); if(pm) put(pm, on ? meta(en0(pm)) : null, on);
+  });
+  $$("a.era-card", h).forEach(function(c){
+    var t = se && se[c.getAttribute("href").slice(1)], v = $(".ec > span", c);
+    put($(".ec > b", c), t ? t[0] : null, !!t);
+    if(v) put(v, on ? kick(en0(v)) : null, on);
   });
 }
 function apply(){
@@ -210,9 +256,9 @@ function apply(){
   if(a && a.dataset.ep) episode(a);
   if(a) whole(a);   /* only pages with a whole translation (L.epx): episodes, Part III/IV, and the prose reference pages */
   if(a && /^vol-/.test(a.id)) season(a);
-  cards(true);
+  cards(true); homePage(true);
 }
-function clear(){ unwhole(); peoplePage(false); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); }
+function clear(){ unwhole(); peoplePage(false); $$(".l10n-g, .l10n-m, .l10n-sum").forEach(function(x){ x.remove(); }); cards(false); homePage(false); }
 addEventListener("hashchange", function(){ setTimeout(apply, 80); });
 addEventListener("hcc:lang", function(){ clear(); load(); });
 setTimeout(load, 400);
