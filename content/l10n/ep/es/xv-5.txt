@@ -1,0 +1,59 @@
+# xv-5 · español · traducido del inglés con ayuda de IA
+@ 99a7c850
+Juan XXIII anunció un concilio en enero de 1959. El <strong>Concilio Vaticano II</strong> se reunió en cuatro sesiones del 11 de octubre de 1962 al 8 de diciembre de 1965, con unos 2400 obispos y observadores protestantes y ortodoxos. Sus dieciséis documentos incluyeron cuatro constituciones<sup class="fn"><a id="fnr-xv-5-1" href="#fn-xv-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>:
+@ a2707b65
+<em>Sacrosanctum concilium</em> (1963), la reforma litúrgica y las lenguas vernáculas;
+@ ed607cb6
+<em>Lumen gentium</em> (1964), la Iglesia como pueblo de Dios y la colegialidad episcopal. Dice que la Iglesia de Cristo «subsiste en» la Iglesia católica, una expresión cuya interpretación se discute;
+@ 8530121a
+<em>Dei verbum</em> (1965), sobre la revelación, la Escritura y la tradición;
+@ cd15cbd9
+<em>Gaudium et spes</em> (1965), sobre la Iglesia en el mundo actual.
+@ 5a59c8f7
+Entre sus decretos y declaraciones estaban:
+@ c4bf04ab
+<em>Unitatis redintegratio</em> (1964), sobre el <button type="button" class="gl" data-term="ecumenism">ecumenismo</button>;
+@ 31806f97
+<em>Orientalium Ecclesiarum</em> (1964), sobre las Iglesias católicas orientales;
+@ 05d1f21c
+<em>Dignitatis humanae</em> (1965), sobre la libertad religiosa;
+@ 77890b51
+<em>Nostra aetate</em> (1965), sobre las religiones no cristianas y los judíos.
+@ 4567b42c q
+La aplicación trajo la misa de Pablo VI (1969/70) y las lenguas vernáculas. La interpretación ha sido objeto de controversia: la «hermenéutica de la reforma en la continuidad» (Benedicto XVI, 2005) frente a las lecturas de «ruptura», y el rechazo tradicionalista de la Fraternidad San Pío X del arzobispo Lefebvre, cuyos obispos fueron excomulgados en 1988 y cuyas excomuniones se levantaron en 2009. Las normas<sup class="fn"><a id="fnr-xv-5-2" href="#fn-xv-5-2" aria-label="Nota 2">2</a></sup> sobre la liturgia preconciliar se liberalizaron (2007) y luego se restringieron (<em>Traditionis custodes</em>, 2021).<sup class="fn"><a id="fnr-xv-5-3" href="#fn-xv-5-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 64963ba7
+La doctrina social católica y la teología de la liberación
+@ c4c72003 q
+Desde <em>Rerum novarum</em> (1891), pasando por <em>Quadragesimo anno</em> (1931), <em>Pacem in terris</em> (1963), <em>Populorum progressio</em> (1967) y <em>Centesimus annus</em> (1991), hasta <em>Laudato si'</em> (2015), sobre el medio ambiente, los papas desarrollaron una enseñanza sobre la dignidad del trabajo, el bien común, la subsidiariedad y la solidaridad.<sup class="fn"><a id="fnr-xv-5-4" href="#fn-xv-5-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> En América Latina, la conferencia episcopal de Medellín (1968) habló del pecado estructural y de una «opción preferencial por los pobres». La <em>Teología de la liberación</em> de Gustavo Gutiérrez (1971) recurrió al análisis social, incluidas categorías marxistas. La Congregación para la Doctrina de la Fe criticó algunos de sus aspectos (1984) y afirmó otros (1986). El arzobispo Óscar Romero fue asesinado en 1980 y canonizado en 2018.<sup class="fn"><a id="fnr-xv-5-5" href="#fn-xv-5-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> El papa Francisco (2013–2025) puso el acento en la misericordia, la sinodalidad y los pobres. Murió el 21 de abril de 2025, y León XIV (Robert Prevost) fue elegido el 8 de mayo de 2025.<sup class="fn"><a id="fnr-xv-5-6" href="#fn-xv-5-6" aria-label="Nota 6">6</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ 306a34d3
+<b>Papa Juan XXIII</b> — Retrato de Juan XXIII (1881 – 1963)
+@ 635914fc
+Lo que cambió el Vaticano II
+@ 94ab10c2
+Juan XXIII anunció un concilio en enero de 1959. El Concilio Vaticano II se reunió en cuatro sesiones de otoño, de 1962 a 1965, con unos 2500 obispos, muchos de África, Asia y América Latina, y observadores protestantes y ortodoxos. Pablo VI lo clausuró.
+@ 9e81abee q
+Produjo dieciséis documentos, de los que cuatro constituciones son centrales. Sacrosanctum concilium (1963), sobre la liturgia, pidió una «participación plena, consciente y activa» y permitió las lenguas vernáculas; el Misal Romano reformado siguió en 1969–1970. Lumen gentium (1964), sobre la Iglesia, la describió como pueblo de Dios, enseñó la colegialidad de los obispos con el papa y bajo él, y dijo que la Iglesia de Cristo «subsiste en» la Iglesia católica, mientras que fuera de ella existen elementos de santificación. Dei Verbum (1965), sobre la revelación, trató la Escritura y la Tradición como una sola fuente que mana de Dios y alentó el estudio bíblico. Gaudium et spes (1965) se ocupó de la Iglesia en el mundo actual.
+@ 0aba9a16
+Otros decretos transformaron las relaciones fuera de la Iglesia: Unitatis redintegratio, sobre el ecumenismo; Nostra aetate, sobre las religiones no cristianas, que repudió la acusación de que los judíos fueran colectivamente culpables de la muerte de Cristo; y Dignitatis humanae, sobre la libertad religiosa, que revirtió el rechazo de esta en el siglo XIX.
+@ 809e62f2 q
+La interpretación del concilio ha sido discutida desde entonces: una «hermenéutica de la continuidad» (Benedicto XVI) frente a lecturas que subrayan un nuevo comienzo, y una minoría tradicionalista, en particular la Fraternidad San Pío X del arzobispo Marcel Lefebvre, que rechazó partes de él.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ bdd7130a
+El Vaticano II dio forma a la Iglesia católica moderna; la doctrina social católica y la teología de la liberación siguen orientando el trabajo por la justicia.
+@ efa0357b
+Lo esencial
+@ 2f28ce58
+<b>La doctrina social católica y la teología de la liberación.</b> Desde Rerum novarum (1891), pasando por Quadragesimo anno (1931), Pacem in terris (1963), Populorum progressio (1967) y Centesimus annus (1991), hasta Laudato si' (2015), sobre el medio ambiente, los papas desarrollaron una enseñanza sobre la dignidad del trabajo, el bien común, la subsidiariedad y la solidaridad.
+@ 9fe02403
+Juan XXIII anunció un concilio en enero de 1959. El Concilio Vaticano II se reunió en cuatro sesiones del 11 de octubre de 1962 al 8 de diciembre de 1965, con unos 2400 obispos y observadores protestantes y ortodoxos.
+@ 332524a2
+La aplicación trajo la misa de Pablo VI (1969/70) y las lenguas vernáculas.
+@ 8a86c17b
+La temporada 15 de un vistazo

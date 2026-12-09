@@ -1,0 +1,35 @@
+# p4-e · français · traduit de l’anglais avec l’aide de l’IA
+@ 869f53ed
+<strong>Eucharistie.</strong> L’<button type="button" class="gl" data-term="eucharist">eucharistie</button> passa d’un repas dans les maisons (<a href="#ii-8">II.8</a>) à des prières fixes présidées par un évêque ou un presbytre. La Didachè et Justin (IIe siècle) en sont les plus anciens témoins (<a href="#iii-8">III.8</a>). Le IVe siècle apporta les grandes basiliques et les anaphores fixes : en Syrie, les liturgies de saint Jacques et d’Addaï et Mari ; à Byzance, celles de saint Basile et de saint Jean Chrysostome ; à Alexandrie, celle de saint Marc ; à Rome, le Canon romain. Le latin devint la langue liturgique de Rome au IVe siècle. Les évolutions médiévales en Occident comprennent les messes privées, l’élévation de l’hostie (v. 1200) et une communion rare des laïcs ; Latran IV imposa la communion une fois l’an (<a href="#x-5">X.5</a>). Les réformateurs rétablirent la langue vernaculaire et la communion sous les deux espèces. Trente et le Missel de Pie V (1570) uniformisèrent le rite romain, jusqu’à la réforme de Vatican II (1969/70).<sup class="fn"><a id="fnr-p4-e-1" href="#fn-p4-e-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 8efa8dbe
+<strong>L’initiation.</strong> Catéchuménat des adultes et baptême à Pâques (IIIe–IVe siècles). Plus tard, le baptême des enfants se généralisa, et l’Occident sépara la confirmation du baptême. Le Rituel de l’initiation chrétienne des adultes (1972) rétablit le catéchuménat. Le baptême des croyants fut remis à l’honneur par les <button type="button" class="gl" data-term="anabaptists">anabaptistes</button> et les baptistes (<a href="#xi-4">XI.4</a>).
+@ db1c04e9
+<strong>L’année liturgique.</strong> Pâques est la plus ancienne fête ; sa date fut disputée (quartodécimans, <a href="#vii-1">VII.1</a> ; Nicée, <a href="#iv-6">IV.6</a>). Noël le 25 décembre est attesté à Rome dès 336 (le Chronographe de 354). L’Épiphanie est plus ancienne en Orient. Le Carême prit forme au IVe siècle. Les fêtes des saints naquirent des anniversaires des martyrs (<a href="#iii-2">III.2</a>). Le calendrier grégorien (1582) divisa la datation de Pâques entre l’Orient et l’Occident.<sup class="fn"><a id="fnr-p4-e-2" href="#fn-p4-e-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 31c72e51
+<strong>La prière quotidienne.</strong> La liturgie des Heures se développa à partir des offices monastiques et cathédraux. Cranmer la simplifia en prière du matin et prière du soir.
+@ cc391fb4
+<strong>La musique.</strong> La psalmodie ; les hymnes syriaques d’Éphrem ; le chant byzantin ; le chant grégorien (uniformisé à l’époque carolingienne, IXe siècle) ; la polyphonie (Notre-Dame, XIIe–XIIIe siècles) ; les chorals de Luther ; les psaumes rimés (Genève) ; l’hymnodie anglaise (Watts, Wesley) ; les negro spirituals et le gospel ; Taizé ; la musique de louange contemporaine. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 2aae2523
+<strong>Architecture et images.</strong> Les maisons-églises (Doura Europos, <a href="#iii-8">III.8</a>) ; les basiliques ; les églises byzantines à coupole ; le roman et le gothique (<a href="#x-8">X.8</a>) ; les temples réformés ; le baroque (<a href="#xii-2">XII.2</a>) ; l’architecture liturgique moderne. Sur les images, voir <a href="#viii-3">VIII.3</a> et <a href="#vi-7">VI.7</a>.
+@ 1da13df5
+<strong>Les vêtements liturgiques.</strong> Ils dérivent du costume civil romain tardif, comme l’aube (tunique) et la chasuble (du manteau <em>paenula</em>), et devinrent distinctifs à partir du VIe siècle environ. Les suites de couleurs furent uniformisées en Occident au Moyen Âge. Les Églises réformées adoptèrent la robe universitaire.
+@ dbba3500
+En profondeur
+@ 565f9799
+Des repas dans les maisons aux grandes liturgies
+@ 98e53983
+Le plus ancien culte chrétien unissait un repas commun au repas du Seigneur, à la prière et à l’enseignement. Vers 155, Justin Martyr décrit un schéma reconnaissable pour le dimanche : lectures des apôtres et des prophètes, homélie, prières communes, baiser de paix, action de grâce de celui qui préside sur le pain et le vin mêlé d’eau, communion et collecte pour les nécessiteux.
+@ 9d1f1b19
+Après 313, les chrétiens construisirent des basiliques, et le culte devint public et cérémoniel. Des familles liturgiques régionales prirent forme : romaine, gallicane et mozarabe en Occident ; byzantine, dont les divines liturgies de Jean Chrysostome et de Basile sont encore en usage ; et les rites syriaque occidental, syriaque oriental, copte, éthiopien et arménien. L’année liturgique se développa autour de Pâques, Noël s’y ajoutant au IVe siècle.
+@ c93be31d
+Dans l’Occident médiéval, la messe était en latin, et les gens ordinaires communiaient souvent rarement, peut-être une fois l’an après 1215. Les réformateurs introduisirent le culte en langue vernaculaire, le chant de l’assemblée et la prédication fréquente : la Messe allemande de Luther (1526), la liturgie genevoise de Calvin et le Livre de la prière commune (1549). Le concile de Trente répondit par un Missel romain uniforme (1570).
+@ e7f791ff q
+Le mouvement liturgique du XXe siècle conduisit à la constitution Sacrosanctum Concilium du deuxième concile du Vatican (1963), qui autorisa la langue vernaculaire et encouragea une « participation pleine, consciente et active ». De nombreuses Églises protestantes révisèrent parallèlement leurs liturgies, tandis que le culte pentecôtiste, avec sa spontanéité et sa musique, se répandait dans le monde entier.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 6aa2935e
+La forme de la liturgie, des prières eucharistiques à l’année liturgique, reflète encore l’histoire du culte.

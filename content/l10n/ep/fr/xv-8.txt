@@ -1,0 +1,67 @@
+# xv-8 · français · traduit de l’anglais avec l’aide de l’IA
+@ ac731eb2
+Où sont les chrétiens (données de 2020)
+@ 86c9326b
+Selon le rapport de juin 2025 du Pew Research Center, fondé sur plus de 2 700 recensements et enquêtes<sup class="fn"><a id="fnr-xv-8-1" href="#fn-xv-8-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button> :
+@ 1cc2813e
+le nombre de chrétiens est passé de 2,1 milliards (2010) à 2,3 milliards (2020) ;
+@ a4e0de75
+leur part de la population mondiale est tombée d’environ 30,6 % à 28,8 %, en grande partie parce que beaucoup de personnes ont « changé » en quittant la religion ;
+@ f89e3aa0
+l’Afrique subsaharienne comptait 31 % des chrétiens du monde, et l’Europe 22 % ;
+@ 2ff11c12
+l’Afrique subsaharienne était la seule région où la part des chrétiens a augmenté (jusqu’à 62 %) ;
+@ 74c16124
+les États-Unis avaient la plus grande population chrétienne de tous les pays.
+@ ca25d7b9 q
+Source : Pew Research Center, « How the Global Religious Landscape Changed From 2010 to 2020 » (juin 2025). Seuls les deux chiffres que la source donne directement sont représentés, l’Afrique subsaharienne (31 %) et l’Europe (22 %) ; les 47 % restants figurent dans une seule barre « autres régions », car leur répartition n’a pas été vérifiée lors de la préparation.
+@ cb039d46
+D’autres projets (par ex. la World Christian Database ou le Center for the Study of Global Christianity du Gordon-Conwell) emploient des définitions différentes, comme le décompte des membres baptisés plutôt que l’auto-identification. Ils aboutissent à des totaux plus élevés et ne doivent pas être mêlés aux chiffres de Pew. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 087171c1
+Controverses contemporaines
+@ d790560d
+<strong>Abus sexuels commis par des clercs.</strong> Des révélations ont eu lieu dans de nombreux pays, dont l’Irlande (rapports Ryan et Murphy, 2009), les États-Unis (le <em>Boston Globe</em>, 2002 ; le grand jury de Pennsylvanie, 2018), l’Australie (commission royale, 2017) et la France (rapport de la CIASE, 2021), ainsi que dans de nombreuses Églises protestantes et autres, notamment le rapport de 2022 de la Convention baptiste du Sud et les enquêtes de l’Église d’Angleterre. En novembre 2024, l’archevêque Justin Welby démissionna en raison des défaillances dans l’affaire Smyth. Ces révélations ont entraîné des réformes (par ex. <em>Vos estis lux mundi</em>, 2019) et une profonde perte de confiance.<sup class="fn"><a id="fnr-xv-8-2" href="#fn-xv-8-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ f9e26e4f
+<strong>L’ordination des femmes.</strong> La plupart des Églises protestantes historiques ordonnent des femmes. De nombreuses provinces anglicanes ont des femmes évêques (l’Église d’Angleterre depuis 2014/15). Les Églises catholique et orthodoxe n’ordonnent pas de femmes prêtres ni évêques ; l’Église catholique tient ce point pour définitif (<em>Ordinatio sacerdotalis</em>, 1994). La question des femmes diacres est à l’étude dans les deux.<sup class="fn"><a id="fnr-xv-8-3" href="#fn-xv-8-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 359af203
+<strong>Sexualité et mariage.</strong> Les divisions ont remodelé les dénominations :
+<ul>
+<li>le réalignement anglican, avec GAFCON (2008) et, en 2023, le rejet de l’autorité de l’archevêque de Cantorbéry par la Global South Fellowship après les <em>Prayers of Love and Faith</em> de l’Église d’Angleterre ;</li>
+<li>les désaffiliations méthodistes unies, où des milliers de communautés américaines sont parties (2019–2023), où l’Église méthodiste globale s’est formée (2022) et où la Conférence générale de 2024 a levé les interdictions visant le clergé LGBTQ ;</li>
+<li>le débat catholique après la déclaration <em>Fiducia supplicans</em> (décembre 2023), sur les bénédictions non liturgiques de couples en situation irrégulière, que de nombreux évêques africains ont refusé d’appliquer.</li>
+</ul><sup class="fn"><a id="fnr-xv-8-4" href="#fn-xv-8-4" aria-label="Note 4">4</a></sup>
+<button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 1e4f3844
+<strong>Autres débats.</strong> La bioéthique, le début et la fin de la vie ; le nationalisme chrétien ; la création et l’évolution ; la liberté religieuse et la persécution, avec des index établis par des organisations comme Portes Ouvertes et l’Aide à l’Église en détresse, dont les méthodes varient. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 16a7ac1a
+Pour la structure des traditions chrétiennes actuelles, voir la <a href="#p3-profiles">partie III</a>.
+@ dbba3500
+En profondeur
+@ 32d7409a
+Compter les chrétiens et les questions qui les divisent
+@ 0ff5d9ff
+Les estimations situent les chrétiens du monde entre environ 2,4 et 2,6 milliards, soit à peu près un tiers de l’humanité. L’équilibre a radicalement changé : en 1900, la plupart des chrétiens vivaient en Europe et en Amérique du Nord ; aujourd’hui, la plupart vivent en Afrique, en Amérique latine et en Asie. L’Afrique subsaharienne compte désormais plus de chrétiens que toute autre région.
+@ 9142d962
+Le christianisme pentecôtiste et charismatique, né de réveils comme celui d’Azusa Street à Los Angeles (1906), compte aujourd’hui plusieurs centaines de millions de fidèles dans de nombreuses dénominations, avec une croissance particulièrement rapide en Amérique latine et en Afrique. Les catholiques restent le plus grand corps unique, avec environ 1,3 milliard.
+@ 8422a371
+Dans une grande partie de l’Europe, et de plus en plus en Amérique du Nord, la pratique et l’appartenance religieuses ont fortement reculé depuis les années 1960, tandis que les communautés immigrées ont grandi. Les questions de sexualité et de mariage, l’ordination des femmes et les réponses aux abus sexuels commis par des clercs ont divisé les Églises de l’intérieur, notamment la Communion anglicane et l’Église méthodiste unie.
+@ 041fa6b2
+Les chrétiens sont aussi persécutés dans plusieurs pays. Les organisations de veille et les gouvernements divergent sur les chiffres, mais il existe un large accord pour dire que la pression sur les minorités chrétiennes est forte dans certaines parties du Moyen-Orient, de l’Afrique et de l’Asie.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ deea6f01
+Le centre du christianisme mondial s’est déplacé vers le Sud global ; les débats sur la sexualité, les femmes et l’autorité marquent toutes les Églises.
+@ efa0357b
+À retenir
+@ 919ca1e0
+<b>Où sont les chrétiens (données de 2020).</b> Selon le rapport de juin 2025 du Pew Research Center, fondé sur plus de 2 700 recensements et enquêtes :
+@ 217e0e0a
+<b>Controverses contemporaines.</b> Pour la structure des traditions chrétiennes actuelles, voir la partie III.
+@ 3c6f840a
+D’autres projets (par ex. la World Christian Database ou le Center for the Study of Global Christianity du Gordon-Conwell) emploient des définitions différentes, comme le décompte des membres baptisés plutôt que l’auto-identification.
+@ 8a86c17b
+La saison 15 en un coup d’œil

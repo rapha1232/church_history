@@ -48,7 +48,7 @@ def pages():
     out = {}
     for line in open(os.path.join(ROOT, 'src', 'pages', 'order.txt'), encoding='utf-8'):
         p = line.strip()
-        if p.startswith('seasons/') and not os.path.basename(p).startswith('vol-'):
+        if (p.startswith('seasons/') or p.startswith('parts/p')) and not os.path.basename(p).startswith('vol-'):
             out[os.path.basename(p)[:-5]] = os.path.join(ROOT, 'src', 'pages', p)
     return out
 

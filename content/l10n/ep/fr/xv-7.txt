@@ -1,0 +1,43 @@
+# xv-7 · français · traduit de l’anglais avec l’aide de l’IA
+@ d5400776
+Le XXe siècle commença par une catastrophe. Le génocide arménien et les massacres du Seyfo contre les Assyriens et les chrétiens syriaques (1914–1924) firent des centaines de milliers de morts ; les estimations pour les seuls Arméniens vont couramment de 600 000 à 1,5 million.<sup class="fn"><a id="fnr-xv-7-1" href="#fn-xv-7-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> L’échange de populations entre la Grèce et la Turquie (1923) mit fin à la présence chrétienne dans une grande partie de l’Anatolie. Depuis, la part des chrétiens dans la population de la région a fortement baissé, du fait de l’émigration, d’une natalité plus faible, des conflits et des pressions.<sup class="fn"><a id="fnr-xv-7-2" href="#fn-xv-7-2" aria-label="Note 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 0bcfa806
+<strong>Irak.</strong> Avant 2003, on estimait souvent les chrétiens à plus d’un million. Ils furent visés par les violences confessionnelles après 2003 et chassés de Mossoul et de la plaine de Ninive par l’État islamique en 2014. Les estimations actuelles parlent couramment de quelques centaines de milliers ; les chiffres précis sont incertains. <button type="button" class="ev unc" data-ev="unc" aria-label="Preuves : Incertain">Incertain</button>
+@ 0bffd919
+<strong>Syrie.</strong> La guerre civile depuis 2011 a provoqué des déplacements massifs. La chute du gouvernement d’Assad en décembre 2024 a laissé incertain l’avenir des communautés chrétiennes de Syrie, et des églises ont été attaquées en 2025. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dc979eb8
+<strong>Liban.</strong> Le seul État de la région dont le chef d’État est chrétien. L’équilibre constitutionnel est mis à rude épreuve, et l’émigration chrétienne s’est accrue depuis l’effondrement financier de 2019 et l’explosion du port de Beyrouth en 2020. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 314d243f
+<strong>Égypte.</strong> Les coptes forment la plus grande communauté chrétienne du Moyen-Orient, peut-être environ 10 % de la population égyptienne. Les estimations diffèrent entre les sources de l’Église et celles de l’État.<sup class="fn"><a id="fnr-xv-7-3" href="#fn-xv-7-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev unc" data-ev="unc" aria-label="Preuves : Incertain">Incertain</button>
+@ a5177aad
+<strong>Israël/Palestine.</strong> Les communautés chrétiennes palestiniennes ont diminué en proportion de la population. Les lieux saints chrétiens restent régis par les arrangements du <em>statu quo</em> hérités de l’époque ottomane.
+@ 78abb004
+Les États du Golfe accueillent par ailleurs d’importantes populations chrétiennes migrantes venues d’Asie et d’Afrique, ce qui rappelle que le christianisme de la région change de composition autant que de taille. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ dbba3500
+En profondeur
+@ 0da5b64a
+Pourquoi le christianisme du Moyen-Orient a reculé
+@ 0965ec1b
+En 1900, les chrétiens formaient peut-être un dixième ou plus de la population de la région allant de l’Égypte à l’Iran. Aujourd’hui, leur part est bien plus faible. Ce déclin a eu plusieurs causes au fil d’un siècle.
+@ afcf5f28
+La violence : les massacres d’Arméniens, d’Assyriens et de Grecs dans l’Empire ottoman en 1915–1923 (le génocide arménien et le Seyfo assyrien) détruisirent des communautés dans toute l’Anatolie orientale. En Irak, le massacre d’Assyriens de Simele (1933) suivit l’indépendance. Après l’invasion de l’Irak en 2003, les chrétiens furent pris pour cibles ; la prise de Mossoul et de la plaine de Ninive par l’État islamique en 2014 vida d’antiques villes chrétiennes. La guerre civile syrienne, depuis 2011, a déplacé un grand nombre de personnes.
+@ 0f0cd1c1
+L’émigration : depuis plus d’un siècle, les chrétiens, souvent plus instruits et dotés de liens à l’étranger, émigrent vers les Amériques, l’Europe et l’Australie. Une natalité plus faible que celle de leurs voisins musulmans a aussi réduit leur part. Le Liban, où les chrétiens étaient majoritaires en 1932, date de son unique recensement, a probablement aujourd’hui une minorité chrétienne.
+@ 13ccccd9
+La survie : les coptes d’Égypte restent la communauté la plus nombreuse, probablement autour de dix millions, bien qu’ils subissent périodiquement violences et discriminations. Des communautés plus petites subsistent en Jordanie, en Israël et en Palestine, en Syrie et en Irak. Les travailleurs migrants ont créé de nouvelles et importantes populations chrétiennes dans les États du Golfe. Des Églises comme l’Église syriaque orthodoxe et l’Église assyrienne de l’Orient comptent désormais plus de membres dans la <button type="button" class="gl" data-term="diaspora">diaspora</button> que dans leurs terres d’origine.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 266e7b40
+Les chrétiens d’Irak, de Syrie et d’Égypte font face à une émigration et à des persécutions qui menacent des communautés vieilles de près de 2 000 ans.
+@ efa0357b
+À retenir
+@ 90e5ef23
+Le XXe siècle commença par une catastrophe. Le génocide arménien et les massacres du Seyfo contre les Assyriens et les chrétiens syriaques (1914–1924) firent des centaines de milliers de morts ; les estimations pour les seuls Arméniens vont couramment de 600 000 à 1,5 million.
+@ cd341809
+Les États du Golfe accueillent par ailleurs d’importantes populations chrétiennes migrantes venues d’Asie et d’Afrique, ce qui rappelle que le christianisme de la région change de composition autant que de taille.
+@ 8a86c17b
+La saison 15 en un coup d’œil

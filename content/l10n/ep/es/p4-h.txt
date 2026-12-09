@@ -1,0 +1,35 @@
+# p4-h · español · traducido del inglés con ayuda de IA
+@ 62028415
+<strong>Orígenes judíos.</strong> Jesús, sus discípulos y Pablo eran judíos. Las escrituras, el culto y la esperanza del cristianismo proceden del judaísmo del Segundo Templo (<a href="#vol-i">vol. I</a>; <a href="#ii-4">II.4</a>).
+@ c4702878
+<strong>Diferenciación.</strong> Un largo proceso de separación, no un único acontecimiento (<a href="#ii-7">II.7</a>).
+@ 544b91c9
+<strong>La tradición <em>adversus Iudaeos</em>.</strong> Desde Bernabé, Justino y Melitón, pasando por los sermones de Juan Crisóstomo <em>Contra los judíos</em> (386–87), hasta la acusación medieval de «deicidio». La doctrina agustiniana del «testimonio» protegió a los judíos y a la vez justificó su subordinación.<sup class="fn"><a id="fnr-p4-h-1" href="#fn-p4-h-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ c12cf53c
+<strong>Violencia y legislación medievales.</strong> Las matanzas de 1096; Letrán IV (<a href="#x-4">X.4</a>); las acusaciones de crimen ritual, empezando en Norwich en 1144; el Talmud quemado en París (1242); las expulsiones; los <em>conversos</em> españoles y la <button type="button" class="gl" data-term="inquisition">Inquisición</button> (<a href="#x-5">X.5</a>); los guetos (Venecia, 1516; Roma, 1555).<sup class="fn"><a id="fnr-p4-h-2" href="#fn-p4-h-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ d1ed2dad
+<strong>Reforma.</strong> Los escritos de Lutero de 1543 (<a href="#xi-2">XI.2</a>). En la República neerlandesa y en Inglaterra (readmisión en 1656) los judíos fueron tolerados.
+@ 4de9ae84
+<strong>El antisemitismo moderno y el Holocausto.</strong> El antisemitismo racial; las respuestas de las Iglesias (<a href="#xv-1">XV.1</a>).
+@ a539f699
+<strong>Reconciliación.</strong> <em>Nostra aetate</em> 4 (1965); Juan Pablo II en la sinagoga de Roma (1986) y en el Muro Occidental (2000); <em>The Gifts and the Calling of God Are Irrevocable</em> (2015); los rechazos protestantes de la teología de la sustitución; respuestas judías como <em>Dabru Emet</em> (2000).<sup class="fn"><a id="fnr-p4-h-3" href="#fn-p4-h-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ 7778b089
+Cristianismo y judaísmo: de la rivalidad al diálogo
+@ df609e75
+El cristianismo empezó como un movimiento dentro del judaísmo, y sus Escrituras incluyen la Biblia judía. Al separarse ambos (II.7), los autores cristianos desarrollaron una «enseñanza del desprecio»: la afirmación de que los judíos habían matado a Cristo, habían sido rechazados por Dios y habían sido sustituidos por la Iglesia (teología de la sustitución). La idea de Agustín de que los judíos debían conservarse como testigos de la verdad de la Escritura, en una condición subordinada, marcó la política medieval: en principio, las bulas papales (Sicut Judaeis, desde hacia 1120) protegían a los judíos de la conversión forzosa, pero se les sometía a restricciones, acusaciones y violencia recurrente (X.4).
+@ 816b0884
+La Reforma no puso fin a esto. El tardío tratado de Lutero Sobre los judíos y sus mentiras (1543) instaba a quemar las sinagogas; más tarde lo explotaron los nazis. En la Europa católica se crearon guetos, empezando por Venecia (1516) y por Roma con Paulo IV (1555).
+@ 6802bb29 q
+Después del Holocausto, muchas Iglesias concluyeron que el antijudaísmo cristiano había preparado el terreno para el antisemitismo racial moderno. La conferencia de Seelisberg (1947) propuso diez puntos para la enseñanza cristiana. Nostra aetate del Vaticano II (1965) afirmó que lo sucedido en la pasión de Cristo «no puede imputarse indistintamente a todos los judíos que vivían entonces, ni a los judíos de hoy», y que no debe presentarse a los judíos como rechazados o malditos. Juan Pablo II visitó la sinagoga de Roma en 1986 y oró ante el Muro Occidental en 2000. El Vaticano e Israel establecieron relaciones diplomáticas en 1993.
+@ 4c5f3343
+Las Iglesias protestantes hicieron declaraciones semejantes, entre ellas la Iglesia evangélica de Renania (1980). Estudiosos judíos respondieron con Dabru Emet (2000). Entre las cuestiones aún en debate están la misión entre los judíos, el significado teológico del Estado de Israel y cómo deben leer los cristianos los textos del Nuevo Testamento críticos con «los judíos».
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ e0435c26
+Después del Holocausto, las Iglesias han repensado la relación del cristianismo con el judaísmo.

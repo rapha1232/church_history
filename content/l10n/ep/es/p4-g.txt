@@ -1,0 +1,31 @@
+# p4-g · español · traducido del inglés con ayuda de IA
+@ 0149a1e3
+<strong>Orígenes.</strong> El islam surgió en la Arabia del siglo VII, una región con comunidades cristianas (Najrán; tribus árabes cristianas como los gasánidas) y comunidades judías. El Corán honra a Jesús (ʿĪsā) como profeta y <button type="button" class="gl" data-term="messiah">Mesías</button>, nacido de la virgen María. Niega su divinidad y, según la lectura habitual de 4:157, su crucifixión, y rechaza la Trinidad tal como la entendían sus oyentes. Los especialistas debaten qué grupos y textos cristianos se conocían en el entorno del Corán. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ e0a8a4e1
+<strong>Primeros encuentros.</strong> Juan Damasceno trató el islam como una «herejía» cristiana (<em>Sobre las herejías</em> 100). Se desarrolló una teología cristiana en árabe (Teodoro Abu Qurra; ʿAmmār al-Baṣrī). El <button type="button" class="gl" data-term="catholicos">catolicós</button> Timoteo I debatió con el califa al-Mahdi (c. 782); el relato del diálogo se conserva.<sup class="fn"><a id="fnr-p4-g-1" href="#fn-p4-g-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dfda0de3
+<strong>La vida bajo el dominio islámico.</strong> El estatuto de <em>dhimmī</em> (<a href="#xiii-3">XIII.3</a>). Conversiones a lo largo de siglos; los historiadores debaten su ritmo (los modelos de la «curva de conversión» de Richard Bulliet). Los cristianos participaron en el movimiento de traducción (<a href="#v-1">V.1</a>).<sup class="fn"><a id="fnr-p4-g-2" href="#fn-p4-g-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 8e0e284e
+<strong>Conflicto e intercambio.</strong> Las cruzadas y la <em>Reconquista</em>; el avance otomano y los asedios de Viena (1529, 1683); las traducciones latinas de la ciencia y la filosofía árabes (<a href="#x-3">X.3</a>); Francisco y al-Kamil (<a href="#x-4">X.4</a>).
+@ f4a65c76
+<strong>Relaciones modernas.</strong> El colonialismo y la misión; <em>Nostra aetate</em> 3 (1965), sobre el aprecio por los musulmanes; <em>A Common Word</em> (2007), carta abierta de estudiosos musulmanes a dirigentes cristianos; el Documento sobre la Fraternidad Humana (Abu Dabi, 2019), firmado por el papa Francisco y el gran imán de al-Azhar. La persecución de cristianos en algunos Estados de mayoría musulmana, y de musulmanes en algunos contextos de mayoría cristiana, sigue siendo una realidad (<a href="#xv-7">XV.7</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ 3496036a
+Cristianos y musulmanes: encuentros y argumentos
+@ 46a27c87
+El islam surgió en el siglo VII en un entorno árabe que incluía a cristianos y judíos. El Corán honra a Jesús (Isa) como profeta y Mesías nacido de la virgen María, pero niega que sea hijo de Dios y, según la mayoría de las lecturas, que fuera crucificado (4:157). Las comunidades cristianas de Siria, Irak y Egipto pasaron a dominio musulmán en la década siguiente a la muerte del Profeta; fueron la población mayoritaria en muchas regiones durante siglos.
+@ f040234f
+Las primeras respuestas cristianas trataron el islam como una herejía cristiana, como hizo Juan Damasceno en su Fuente del conocimiento, o lo afrontaron en el debate en árabe: el <button type="button" class="gl" data-term="patriarch">patriarca</button> Timoteo I de la Iglesia del Oriente debatió con el califa al-Mahdi hacia 781, y traductores cristianos como Hunayn ibn Ishaq pusieron la filosofía y la medicina griegas al alcance del árabe.
+@ 041e770f
+Europa occidental conoció el islam sobre todo por la guerra (España, las cruzadas, el avance otomano), pero también por el estudio: Pedro el Venerable de Cluny encargó la primera traducción latina del Corán (1143), y los filósofos musulmanes marcaron la teología escolástica. Francisco de Asís se encontró con el sultán al-Kamil en Egipto en 1219.
+@ c795d9af q
+Las relaciones modernas cambiaron con Nostra aetate del Vaticano II (1965), que dijo que la Iglesia «mira con aprecio» a los musulmanes, que «adoran al único Dios», y con iniciativas como la carta de estudiosos musulmanes A Common Word Between Us and You (2007) y el Documento sobre la Fraternidad Humana firmado por el papa Francisco y el gran imán de al-Azhar en Abu Dabi (2019).
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 76bca3fe
+Las relaciones entre cristianos y musulmanes influyen en la paz y la convivencia en muchos países.
