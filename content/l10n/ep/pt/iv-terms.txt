@@ -1,0 +1,25 @@
+# iv-terms · português · traduzido do inglês com ajuda de IA
+@ 191ebb75
+Grande parte da história dos volumes IV–VI gira em torno de um punhado de palavras gregas cujo sentido ainda se estava a fixar durante as próprias controvérsias. A mesma palavra podia significar coisas diferentes para autores diferentes, e a tradução para latim e siríaco acrescentou novos desvios. A tabela resume como cada palavra acabou por ser usada. As notas que se seguem explicam as ambiguidades mais importantes.
+@ 5127a214
+Notas sobre as ambiguidades
+@ 808086ab q
+<strong>Ousia e hypostasis.</strong> Em 325 eram sinónimos. O <button type="button" class="gl" data-term="anathema">anátema</button> de Niceia condena os que dizem que o Filho é "de outra <button type="button" class="gl" data-term="hypostasis">hipóstase</button> ou <button type="button" class="gl" data-term="ousia">ousia</button>". Os capadócios distinguiram-nos nas décadas de 360–370 (<a href="#iv-8">cap. 8</a>).
+@ 8d020fc5 q
+<strong>Physis em Cirilo.</strong> Cirilo de Alexandria usava muitas vezes <em>physis</em> quase como sinónimo de <em>hypostasis</em>, no sentido de uma realidade concreta e individual. A sua "única natureza encarnada de Deus Verbo" significava, portanto, "um único sujeito concreto, o Verbo, agora encarnado". Não significava que a humanidade tivesse sido absorvida. Calcedónia usou <em>physis</em> no sentido mais abstrato de "natureza como conjunto de propriedades". Por isso os diálogos modernos concluíram que a "única natureza" dos ortodoxos orientais e as "duas naturezas" <button type="button" class="gl" data-term="chalcedonian">calcedonianas</button> podem exprimir a mesma fé (<a href="#v-2">vol. V, cap. 2</a>).
+@ 244ac8c5 q
+<strong>Qnōmā.</strong> A Igreja do Oriente confessa em Cristo "duas naturezas, dois <em>qnōmē</em>, um <em>parṣōpā</em>". Isto soa a "duas hipóstases", o que Calcedónia rejeitou. Especialistas em siríaco como Sebastian Brock defenderam que <em>qnōmā</em> designa aqui a natureza individuada (um caso particular de uma natureza), não um sujeito independente. Se assim for, a fórmula não significa "duas pessoas".<sup class="fn"><a id="fnr-iv-terms-1" href="#fn-iv-terms-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 5abe6685
+<strong>Theotokos</strong> é uma afirmação sobre Cristo antes de ser uma afirmação sobre Maria. A controvérsia de 428–431 era sobre se aquele que nasceu de Maria é idêntico ao Verbo eterno.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ ea20a8a3
+Muitas divergências modernas acabam por ser sobre palavras; estes termos explicam porque é que Igrejas com a mesma fé chegaram a condenar-se umas às outras.
+@ efa0357b
+Ideias principais
+@ c4f1a360
+Grande parte da história dos volumes IV–VI gira em torno de um punhado de palavras gregas cujo sentido ainda se estava a fixar durante as próprias controvérsias.
+@ 770c9dc9
+A temporada 4 num relance
