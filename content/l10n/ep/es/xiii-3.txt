@@ -1,0 +1,55 @@
+# xiii-3 · español · traducido del inglés con ayuda de IA
+@ 57ffaee4
+Tras las conquistas árabes (años 630–710), cristianos y judíos pasaron a ser <em>dhimmī</em>, comunidades protegidas pero subordinadas. Pagaban un impuesto de capitación (<em>jizya</em>) y estaban sujetos a restricciones asociadas al «Pacto de ʿUmar», un texto cuya atribución al siglo VII se pone en duda. Su aplicación varió mucho según la época y el gobernante.<sup class="fn"><a id="fnr-xiii-3-1" href="#fn-xiii-3-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> Los cristianos siguieron siendo mayoría en muchas regiones durante siglos, y la conversión al islam fue gradual. También contribuyeron a la cultura árabe. Teodoro Abu Qurrah escribió teología cristiana en árabe, y los traductores Hunayn ibn Ishaq (Iglesia del Oriente) y Yahya ibn ʿAdi (siro-ortodoxo) trabajaron en Bagdad.<sup class="fn"><a id="fnr-xiii-3-2" href="#fn-xiii-3-2" aria-label="Nota 2">2</a></sup> Véase también <a href="#p4-g">parte IV, estudio G</a>. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 1b597b4d
+El millet otomano
+@ d0cd9581
+Después de 1453 Mehmed II instaló a Genadio Escolario como <button type="button" class="gl" data-term="patriarch">patriarca</button> (1454). El patriarca ecuménico pasó a ser el jefe civil además de religioso de los súbditos ortodoxos del sultán (el <em>Rum millet</em>). Esto aumentó su autoridad sobre los demás patriarcados ortodoxos y sobre eslavos y rumanos, pero expuso el cargo a la compra y a la deposición. Los cambios de patriarca fueron muy frecuentes en los siglos XVII y XVIII. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> El «sistema de <button type="button" class="gl" data-term="millet">millet</button>» como institución formal y uniforme se ha cuestionado como una idealización posterior.<sup class="fn"><a id="fnr-xiii-3-3" href="#fn-xiii-3-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Los neomártires, cristianos ejecutados por apostatar del islam o por negarse a convertirse, fueron venerados. La dirección de la Iglesia griega estuvo dominada por las familias fanariotas (llamadas así por el barrio del Fanar en Estambul).
+@ 2528b4e9
+El patriarca Cirilo Lukaris (m. 1638) publicó una <em>Confesión</em> de tendencia calvinista (1629) y fue estrangulado en medio de intrigas de corte. El <button type="button" class="gl" data-term="synod">sínodo</button> de Jerusalén (1672, presidido por Dositeo) respondió con una confesión que usaba términos de influencia latina como <em>metousiōsis</em>. Esto muestra la compleja relación de la ortodoxia posbizantina con los debates confesionales de Occidente.<sup class="fn"><a id="fnr-xiii-3-4" href="#fn-xiii-3-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ c6331d06
+<b>Genadio Escolario</b> — Genadio II Escolario, fresco del monasterio de San Juan Bautista, cerca de Serres (Grecia)
+@ 2c87cc5a
+Iglesias nacionales
+@ 32a74823
+Al contraerse el Imperio otomano en el siglo XIX, las Iglesias ortodoxas nacionales reclamaron la <button type="button" class="gl" data-term="autocephaly">autocefalia</button>:
+@ 5ca5c94b
+Grecia la declaró en 1833, y Constantinopla la reconoció en 1850;
+@ 5ec975cb
+Serbia (1879);
+@ b26b1f4f
+Rumanía (1885);
+@ 1b6365bb
+el Exarcado búlgaro (1870), que Constantinopla declaró cismático en 1872 por «etnofiletismo» (organizar la Iglesia según la etnia), un cisma que se cerró en 1945.
+@ beeff558
+La tensión entre la ortodoxia universal y las Iglesias nacionales, y entre Constantinopla y Moscú, continúa hoy (<a href="#xv-6">XV.6</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ dbba3500
+En profundidad
+@ 67520450
+La Iglesia bajo los sultanes otomanos
+@ 5a67cdc5
+Tras tomar Constantinopla en 1453, Mehmed II instaló como patriarca en 1454 al monje antiunionista Genadio Escolario. Con el tiempo el patriarca llegó a ser el jefe de la comunidad ortodoxa (Rum millet) en asuntos civiles además de religiosos: respondía ante el sultán por su grey, recaudaba impuestos y juzgaba el derecho de familia. El patriarca armenio de Constantinopla tenía un papel semejante para los cristianos no <button type="button" class="gl" data-term="chalcedonian">calcedonianos</button>.
+@ b5ef8061
+Los cristianos eran dhimmíes: protegidos pero subordinados, pagaban la capitación (jizya), no podían construir iglesias nuevas sin permiso y tenían prohibido llevar armas. Mediante el devshirme, niños cristianos de los Balcanes eran llevados al cuerpo de jenízaros y a la administración, sobre todo entre los siglos XV y XVII. La conversión al islam fue frecuente en algunas regiones, como Bosnia y Albania. Los cristianos que se convertían al islam y volvían al cristianismo podían ser ejecutados; la Iglesia honra a muchos de ellos como «neomártires».
+@ d7f9a4e2
+El patriarcado llegó a depender de la corte otomana y de las ricas familias griegas del barrio del Fanar, y los patriarcas eran depuestos con frecuencia. El siglo XVIII vio el movimiento de los colivadas y la publicación de la Filocalia (Venecia, 1782), una antología de textos hesicastas que después moldeó la espiritualidad rusa y la ortodoxa moderna.
+@ 6cca7577
+El nacionalismo del siglo XIX rompió el millet en Iglesias nacionales a medida que los Estados ganaban la independencia: Grecia declaró la autocefalia en 1833 (reconocida en 1850), Serbia en 1879, Rumanía en 1885. El Exarcado búlgaro, creado por un decreto otomano en 1870, fue declarado cismático por Constantinopla en 1872 por «etnofiletismo», la organización de la Iglesia por nacionalidad. El cisma no se cerró hasta 1945.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ 6b63343b
+La vida bajo el dominio islámico explica la situación actual de los cristianos de Oriente Medio.
+@ efa0357b
+Lo esencial
+@ 958fccfe
+<b>El millet otomano.</b> Después de 1453 Mehmed II instaló a Genadio Escolario como patriarca (1454).
+@ f4b38d7a
+<b>Iglesias nacionales.</b> Al contraerse el Imperio otomano en el siglo XIX, las Iglesias ortodoxas nacionales reclamaron la autocefalia.
+@ 14f78a02
+Tras las conquistas árabes (años 630–710), cristianos y judíos pasaron a ser dhimmī, comunidades protegidas pero subordinadas.
+@ b2219a9c
+La temporada 13 de un vistazo

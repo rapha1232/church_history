@@ -1,0 +1,55 @@
+# xiii-3 · français · traduit de l’anglais avec l’aide de l’IA
+@ 57ffaee4
+Après les conquêtes arabes (années 630–710), chrétiens et juifs devinrent des <em>dhimmī</em>, communautés protégées mais subordonnées. Ils payaient une capitation (<em>jizya</em>) et étaient soumis à des restrictions associées au « pacte d’ʿUmar », texte dont l’attribution au VIIe siècle est mise en doute. L’application varia beaucoup selon l’époque et le souverain.<sup class="fn"><a id="fnr-xiii-3-1" href="#fn-xiii-3-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Les chrétiens restèrent majoritaires dans bien des régions pendant des siècles, et la conversion à l’islam fut progressive. Ils contribuèrent aussi à la culture arabe. Théodore Abu Qurrah écrivit de la théologie chrétienne en arabe, et les traducteurs Hunayn ibn Ishaq (Église de l’Orient) et Yahya ibn ʿAdi (syriaque orthodoxe) travaillèrent à Bagdad.<sup class="fn"><a id="fnr-xiii-3-2" href="#fn-xiii-3-2" aria-label="Note 2">2</a></sup> Voir aussi <a href="#p4-g">partie IV, étude G</a>. <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ 1b597b4d
+Le millet ottoman
+@ d0cd9581
+Après 1453, Mehmed II installa Gennade Scholarios comme <button type="button" class="gl" data-term="patriarch">patriarche</button> (1454). Le patriarche œcuménique devint le chef civil autant que religieux des sujets orthodoxes du sultan (le <em>Rum millet</em>). Cela accrut son autorité sur les autres patriarcats orthodoxes et sur les Slaves et les Roumains, mais exposa la charge à l’achat et à la déposition. Les changements de patriarche furent très fréquents aux XVIIe et XVIIIe siècles. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button> Le « système du <button type="button" class="gl" data-term="millet">millet</button> » comme institution formelle et uniforme a été remis en question comme une idéalisation tardive.<sup class="fn"><a id="fnr-xiii-3-3" href="#fn-xiii-3-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button> Les néomartyrs, chrétiens exécutés pour apostasie de l’islam ou pour refus de se convertir, furent vénérés. La direction de l’Église grecque fut dominée par les familles phanariotes (du nom du quartier du Phanar à Istanbul).
+@ 2528b4e9
+Le patriarche Cyrille Loukaris (m. 1638) publia une <em>Confession</em> d’inspiration calviniste (1629) et fut étranglé au milieu d’intrigues de cour. Le <button type="button" class="gl" data-term="synod">synode</button> de Jérusalem (1672, sous Dosithée) répondit par une confession employant des termes d’influence latine comme <em>metousiōsis</em>. Cela montre la relation complexe de l’orthodoxie post-byzantine avec les débats confessionnels occidentaux.<sup class="fn"><a id="fnr-xiii-3-4" href="#fn-xiii-3-4" aria-label="Note 4">4</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ c6331d06
+<b>Gennade Scholarios</b> — Gennade II Scholarios, fresque du monastère Saint-Jean-Baptiste, près de Serrès (Grèce)
+@ 2c87cc5a
+Les Églises nationales
+@ 32a74823
+À mesure que l’Empire ottoman se rétractait au XIXe siècle, les Églises orthodoxes nationales revendiquèrent l’<button type="button" class="gl" data-term="autocephaly">autocéphalie</button> :
+@ 5ca5c94b
+la Grèce la proclama en 1833, et Constantinople la reconnut en 1850 ;
+@ 5ec975cb
+la Serbie (1879) ;
+@ b26b1f4f
+la Roumanie (1885) ;
+@ 1b6365bb
+l’Exarchat bulgare (1870), que Constantinople déclara schismatique en 1872 pour « phylétisme » (organiser l’Église selon l’ethnie), schisme résorbé en 1945.
+@ beeff558
+La tension entre l’orthodoxie universelle et les Églises nationales, et entre Constantinople et Moscou, se poursuit aujourd’hui (<a href="#xv-6">XV.6</a>). <button type="button" class="ev doc" data-ev="doc" aria-label="Preuves : Documenté">Documenté</button>
+@ dbba3500
+En profondeur
+@ 67520450
+L’Église sous les sultans ottomans
+@ 5a67cdc5
+Après la prise de Constantinople en 1453, Mehmed II installa comme patriarche en 1454 le moine anti-unioniste Gennade Scholarios. Avec le temps, le patriarche devint le chef de la communauté orthodoxe (Rum millet) dans les affaires civiles autant que religieuses : il répondait de son troupeau devant le sultan, levait des impôts et jugeait le droit de la famille. Le patriarche arménien de Constantinople jouait un rôle semblable pour les chrétiens non <button type="button" class="gl" data-term="chalcedonian">chalcédoniens</button>.
+@ b5ef8061
+Les chrétiens étaient des dhimmis : protégés mais subordonnés, ils payaient la capitation (jizya), ne pouvaient construire de nouvelles églises sans autorisation et n’avaient pas le droit de porter les armes. Par le devshirme, des garçons chrétiens des Balkans étaient enlevés pour le corps des janissaires et l’administration, surtout entre le XVe et le XVIIe siècle. La conversion à l’islam fut fréquente dans certaines régions, comme la Bosnie et l’Albanie. Les chrétiens convertis à l’islam qui revenaient au christianisme pouvaient être exécutés ; l’Église honore nombre d’entre eux comme « néomartyrs ».
+@ d7f9a4e2
+Le patriarcat devint dépendant de la cour ottomane et des riches familles grecques du quartier du Phanar, et les patriarches étaient souvent déposés. Le XVIIIe siècle vit le mouvement des kollyvades et la publication de la Philocalie (Venise, 1782), anthologie de textes hésychastes qui façonna ensuite la spiritualité russe et orthodoxe moderne.
+@ 6cca7577
+Le nationalisme du XIXe siècle brisa le millet en Églises nationales à mesure que les États gagnaient leur indépendance : la Grèce proclama l’autocéphalie en 1833 (reconnue en 1850), la Serbie en 1879, la Roumanie en 1885. L’Exarchat bulgare, créé par un décret ottoman en 1870, fut déclaré schismatique par Constantinople en 1872 pour « phylétisme », l’organisation de l’Église par nationalité. Le schisme ne fut résorbé qu’en 1945.
+@ 9a7479e8
+Ajouté dans l’édition 5 comme synthèse de la recherche courante ; voir les ouvrages cités dans ce chapitre et la bibliographie. Il ne porte pas d’étiquettes de preuves propres.
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 6b63343b
+La vie sous domination islamique explique la situation des chrétiens du Moyen-Orient aujourd’hui.
+@ efa0357b
+À retenir
+@ 958fccfe
+<b>Le millet ottoman.</b> Après 1453, Mehmed II installa Gennade Scholarios comme patriarche (1454).
+@ f4b38d7a
+<b>Les Églises nationales.</b> À mesure que l’Empire ottoman se rétractait au XIXe siècle, les Églises orthodoxes nationales revendiquèrent l’autocéphalie.
+@ 14f78a02
+Après les conquêtes arabes (années 630–710), chrétiens et juifs devinrent des dhimmī, communautés protégées mais subordonnées.
+@ b2219a9c
+La saison 13 en un coup d’œil
