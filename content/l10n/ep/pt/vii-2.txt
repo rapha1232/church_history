@@ -1,0 +1,45 @@
+# vii-2 · português · traduzido do inglês com ajuda de IA
+@ 975d5fc3
+No século IV os bispos estavam organizados em províncias que correspondiam às províncias civis romanas. À frente de cada uma estava o bispo da capital provincial, o <button type="button" class="gl" data-term="metropolitan">metropolita</button>. Os cânones 4–5 de Niceia confirmam este sistema. O cânone 6 reconhece que algumas sés exerciam autoridade para além de uma só província:
+@ 080b0813 q
+<strong>Alexandria</strong> sobre o Egito, a Líbia e a Pentápole, "pois o mesmo é costume também para o bispo de Roma" (Q24);
+@ 4ff4eede q
+<strong>Antioquia</strong> e "outras províncias", que mantêm os seus privilégios;
+@ e89dce51
+<strong>Jerusalém</strong> (cânone 7), honrada sem prejuízo da sua metrópole, Cesareia.<sup class="fn"><a id="fnr-vii-2-1" href="#fn-vii-2-1" aria-label="Nota 1">1</a></sup>
+@ b751f53f q
+O cânone funda estes poderes no "costume antigo", não na fundação apostólica nem na categoria civil. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 982ee436
+Os cânones de <a href="#vi-other">Sárdica</a> (c. 343) deram ao bispo de Roma um papel de recurso definido: ordenar um novo julgamento por bispos vizinhos (Q25). Estes cânones são a legislação conciliar mais antiga que confere a Roma uma jurisdição específica para além da sua própria região. Eram cânones ocidentais de um concílio que os orientais tinham boicotado. Quando Roma os citou como nicenos no caso de Apiário (418–424), os bispos africanos conferiram cópias do Oriente e não encontraram tal cânone. Escreveram ao papa Celestino (c. 424/5) pedindo-lhe que não recebesse recursos de África.<sup class="fn"><a id="fnr-vii-2-2" href="#fn-vii-2-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 225c4b46
+No mesmo período os bispos de Roma começaram a emitir <strong>decretais</strong>, cartas que respondiam a consultas ao estilo dos rescritos imperiais. O primeiro exemplo conservado é a carta de Sirício a Himério de Tarragona (385). Dâmaso (366–384) e os seus sucessores apresentaram cada vez mais Roma como a "Sé Apostólica" (<em>sedes apostolica</em>), cuja autoridade derivava de Pedro.<sup class="fn"><a id="fnr-vii-2-3" href="#fn-vii-2-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dbba3500
+Em profundidade
+@ 040d9408
+Sárdica e o direito de recurso a Roma
+@ edbef204 q
+O cânone 6 de Niceia confirmou os direitos estabelecidos de Alexandria sobre o Egito, a Líbia e a Pentápole, &#x27;pois isto é costume também para o bispo de Roma&#x27;, e os de Antioquia e outras províncias. O cânone apresenta-os como costumes regionais. Não estabelece uma hierarquia universal, e por isso ambos os lados dos debates posteriores puderam citá-lo.
+@ 1b59d756 q
+O concílio de Sárdica (a atual Sófia, 343) foi convocado para resolver o caso de Atanásio e de outros bispos nicenos depostos. Os bispos orientais retiraram-se e realizaram uma reunião rival, pelo que os cânones vieram da maioria ocidental. Os cânones 3–5 (a numeração varia) permitiam a um bispo deposto pela sua província recorrer ao bispo de Roma, &#x27;honrando a memória do apóstolo Pedro&#x27;, que podia ordenar um novo julgamento por bispos vizinhos.
+@ 866a0283
+Mais tarde estes cânones circularam no Ocidente como se fossem cânones de Niceia. No caso de Apiário, um presbítero deposto no Norte de África que recorreu a Roma (418–424), o papa Zósimo citou-os como nicenos. Os bispos africanos conferiram cópias de Constantinopla e de Alexandria, nada encontraram de semelhante e protestaram contra a ingerência romana na disciplina local.
+@ a0698ab7
+O episódio mostra duas coisas ao mesmo tempo: Roma já atuava como tribunal de recurso para o Ocidente, e outras Igrejas não consideravam esse papel fundado em Niceia. Os cânones de Sárdica foram depois incluídos também em coleções orientais, mas os canonistas orientais liam-nos como aplicáveis dentro da Igreja ocidental.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ 72c3ecbf
+Os cânones sobre metropolitas e recursos são citados nos atuais diálogos católico-ortodoxos sobre o primado.
+@ efa0357b
+Ideias principais
+@ b2921392
+No século IV os bispos estavam organizados em províncias que correspondiam às províncias civis romanas.
+@ 099fc25e q
+O cânone funda estes poderes no &quot;costume antigo&quot;, não na fundação apostólica nem na categoria civil.
+@ 420ed78a
+Os cânones de Sárdica (c. 343) deram ao bispo de Roma um papel de recurso definido: ordenar um novo julgamento por bispos vizinhos (Q25).
+@ 1486dd7f
+A temporada 7 num relance
