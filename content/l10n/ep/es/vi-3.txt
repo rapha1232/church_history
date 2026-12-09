@@ -1,0 +1,68 @@
+# vi-3 · español · traducido del inglés con ayuda de IA
+@ aaa65fd2
+A. Contexto histórico
+@ 263f3eee
+Las objeciones de Nestorio al título de Theotokos (428); la campaña de Cirilo; el sínodo romano de Celestino (430). Relato en el <a href="#iv-11">vol. IV, cap. 11</a>.
+@ 6c503800
+B. Participantes
+@ 55bffac0
+Unos 150–200 obispos en la asamblea de Cirilo, con Memnón de Éfeso y los obispos de Asia. Unos 43 en el contraconcilio de Juan de Antioquía. Los legados romanos eran los obispos Arcadio y Proyecto y el presbítero Felipe. Nestorio estaba en la ciudad, pero se negó a asistir.<sup class="fn"><a id="fnr-vi-3-1" href="#fn-vi-3-1" aria-label="Nota 1">1</a></sup>
+@ 04f2d040
+C. Contexto político
+@ cd8fcdc0
+Teodosio II convocó el concilio. Su comisario Candidiano se opuso a la apertura del 22 de junio. Las facciones de la corte, la emperatriz Pulqueria (favorable a Cirilo) y los regalos a funcionarios influyeron en el resultado.
+@ c058b5e5
+D. Cuestiones teológicas
+@ 3be813f0
+Si el Verbo eterno es el sujeto único de la vida encarnada, de modo que María es verdaderamente <em>Theotokos</em>; cómo hablar de la unión de divinidad y humanidad.
+@ 3036021b
+E. Argumentos enfrentados
+@ d027aca6
+<strong>Cirilo:</strong> el Verbo mismo nació, sufrió "en la carne" y murió; negarlo divide a Cristo y vacía la salvación. <strong>Nestorio:</strong> la naturaleza divina no puede nacer ni sufrir; la Escritura atribuye estas cosas al hombre; Cristo es un solo <em>prosopon</em> de unión de dos naturalezas completas; Theotokos corre el riesgo de evocar a una "diosa madre" pagana y el apolinarismo.
+@ 453e04da
+F. Decisiones
+@ a15e656a
+Deposición de Nestorio. Aprobación de la Segunda carta de Cirilo a Nestorio como conforme a Nicea; se discute el estatus de la Tercera carta y de los Doce anatemas. Canon 7 contra "una fe distinta". Condena de los mesalianos y de los partidarios de Pelagio.
+@ ff2d6b8c
+G. Recepción
+@ 2dedd3c3
+Reconocido como ecuménico por las Iglesias católica, ortodoxa y ortodoxas orientales. Rechazado por la Iglesia del Oriente. Su recepción dependió de la reunión de 433, y Calcedonia leyó después Éfeso como si incluyera la Fórmula de unión.<sup class="fn"><a id="fnr-vi-3-2" href="#fn-vi-3-2" aria-label="Nota 2">2</a></sup>
+@ 598872ab
+H. Consecuencias
+@ a1df5981
+Precedente para el término Theotokos y para la cristología de sujeto único. Agravio en las Iglesias antioquena y persa. La cuestión de las "dos naturalezas" quedó abierta y volvió a estallar en 448.
+@ 45c9a0c6
+I. Fuentes primarias
+@ ef1c286e q
+Q14 (primer anatema de Cirilo); Q15 (sentencia contra Nestorio); canon 7:
+<blockquote class="src" data-q="Q16"><p>…el santo <button type="button" class="gl" data-term="synod">sínodo</button> decretó que a nadie le es lícito presentar, escribir o componer una fe distinta (<span lang="grc">ἑτέραν</span>) en rivalidad con la establecida por los santos padres reunidos con el Espíritu Santo en Nicea.</p><cite>Éfeso, canon 7. Traducido por nosotros de la versión inglesa de Percival, NPNF II/14 (1900), cotejada palabra por palabra con el texto de CCEL. <a class="qreg T" href="#reg-Q16" title="Cotejada con el texto de la edición">Q16 · cotejada</a></cite></blockquote>
+@ a663a886
+J. Controversias históricas
+@ e5208bb4
+Si la asamblea de Cirilo fue un concilio válido o un sínodo partidista; si Nestorio enseñó realmente "dos hijos". Su posterior <em>Libro de Heráclides</em>, redescubierto en siríaco en 1889, lo muestra aceptando buena parte del lenguaje de Calcedonia.<sup class="fn"><a id="fnr-vi-3-3" href="#fn-vi-3-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Si los Doce anatemas se adoptaron formalmente.
+@ 99e6a826
+K. Legado
+@ 04e2055d
+Theotokos llegó a ser el título mariano definitorio de las tradiciones calcedonianas y ortodoxas orientales (<a href="#iv-terms">términos clave</a>). El concilio sigue siendo el principal punto de separación respecto de la Iglesia del Oriente, separación suavizada por la <a href="#v-5">declaración de 1994</a>.
+@ dbba3500
+En profundidad
+@ e584c4d8
+El concilio de Éfeso (431): un concilio en dos mitades
+@ 3c76fba4 q
+Nestorio, monje de Antioquía, llegó a obispo de Constantinopla en 428. Se oponía a llamar a María <button type="button" class="gl" data-term="theotokos">Theotokos</button> (&#x27;Madre de Dios&#x27;) y prefería Christotokos (&#x27;Madre de Cristo&#x27;), porque quería evitar decir que Dios nació o sufrió. Cirilo de Alejandría respondió con cartas y doce anatemas, insistiendo en que el Verbo mismo nació de María según la carne.
+@ ee3362d4
+El papa Celestino condenó a Nestorio en un sínodo romano en 430. El emperador Teodosio II convocó entonces un concilio en Éfeso para Pentecostés de 431. El 22 de junio, Cirilo lo abrió antes de que llegaran Juan de Antioquía y los obispos sirios, y unos 150 obispos depusieron a Nestorio ese mismo día. Las multitudes de la ciudad lo celebraron con antorchas.
+@ 63cee6e5
+Cuando Juan llegó pocos días después, su propia asamblea depuso a Cirilo y a Memnón de Éfeso. Los legados papales se sumaron al bando de Cirilo. El emperador confirmó al principio ambas deposiciones y mantuvo detenidos a los dirigentes, antes de dejar que Cirilo volviera a Alejandría. Nestorio se retiró a un monasterio y más tarde fue desterrado a Egipto, donde escribió una defensa, el Bazar de Heráclides, descubierto en una versión siríaca en 1895.
+@ 15ec019f q
+La paz llegó en 433 con la Fórmula de unión, una declaración redactada por los antioquenos y aceptada por Cirilo, que confesaba a María como Theotokos y hablaba de &#x27;una unión de dos naturalezas&#x27;. Las Iglesias de Persia, que más tarde formaron la Iglesia del Oriente, nunca aceptaron Éfeso.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 5b096c54
+La temporada 6 de un vistazo
+@ 0893edce
+Por qué importa hoy
+@ 25398362
+La enseñanza de Éfeso sobre María como Madre de Dios sigue siendo central en la devoción católica y ortodoxa.

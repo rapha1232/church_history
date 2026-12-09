@@ -1,0 +1,54 @@
+# vi-6 · español · traducido del inglés con ayuda de IA
+@ aaa65fd2
+A. Contexto histórico
+@ a3d6f328
+Para recuperar a los anticalcedonianos de las provincias amenazadas por Persia y luego por los árabes, el patriarca Sergio de Constantinopla y el emperador Heraclio promovieron la fórmula de "una sola actividad" (<em>energeia</em>) en Cristo (monoenergismo, década de 630). Tras las protestas encabezadas por Sofronio de Jerusalén, esta se convirtió en la fórmula de "una sola voluntad" (<em>thelēma</em>), expuesta en la <em>Ékthesis</em> (638) (monotelismo). El papa Honorio (625–638), en su correspondencia con Sergio, había hablado de "una sola voluntad" en Cristo. La oposición la encabezaron Máximo el Confesor y Roma. El sínodo de Letrán de 649, bajo el papa Martín I, condenó el monotelismo. El emperador Constante II hizo arrestar a Martín y lo desterró a Quersoneso, donde murió (655). Máximo fue mutilado y desterrado, y murió en 662.
+@ 6c503800
+B. Participantes
+@ 7f6b82aa
+Unos 150 obispos en la sesión final (menos al principio). El emperador Constantino IV presidió muchas sesiones. Los legados papales llevaron la carta del papa Agatón y la de un sínodo romano. El patriarca Jorge de Constantinopla acabó aceptando el diotelismo. Macario de Antioquía defendió el monotelismo y fue depuesto.<sup class="fn"><a id="fnr-vi-6-1" href="#fn-vi-6-1" aria-label="Nota 1">1</a></sup>
+@ 04f2d040
+C. Contexto político
+@ 9117d588
+Hacia 680 Egipto y Siria se habían perdido ante el califato árabe, de modo que las concesiones para ganarse a los anticalcedonianos ya no tenían finalidad política. Constantino IV buscó la reconciliación con Roma.
+@ c058b5e5
+D. Cuestiones teológicas
+@ e1c2f227
+Si la voluntad y la actividad pertenecen a la persona (y entonces hay una en Cristo) o a la naturaleza (y entonces hay dos en Cristo). Si dos voluntades implican conflicto dentro de Cristo.
+@ 3036021b
+E. Argumentos enfrentados
+@ aee21352 q b=rv1909:LUK.22.42
+<strong>Monotelitas:</strong> un solo sujeto debe tener una sola voluntad; dos voluntades significarían dos sujetos que quieren en conflicto (Getsemaní se leía como la voluntad humana que sigue a la divina sin resistencia). <strong>Diotelitas (Máximo, Agatón):</strong> la voluntad es propiedad de la naturaleza; si Cristo tiene una naturaleza humana completa, tiene una voluntad humana; "lo que no ha sido asumido no ha sido sanado", y eso vale para la voluntad humana. En Getsemaní ("no se haga mi voluntad, sino la tuya") la voluntad humana se somete libremente a la divina.
+@ 453e04da
+F. Decisiones
+@ 9ce94f98
+Una definición que afirma dos voluntades naturales y dos actividades naturales. Condena de Sergio, Pirro, Pablo y Pedro de Constantinopla, Ciro de Alejandría, Macario de Antioquía y el papa Honorio.
+@ ff2d6b8c
+G. Recepción
+@ 99a265fb
+Aceptado en Roma por el papa León II (682), que confirmó la condena de Honorio, y por la Iglesia griega. Su recepción entre los maronitas es una cuestión histórica discutida (<a href="#xiii-5">vol. XIII, cap. 5</a>). No lo recibieron las Iglesias ortodoxas orientales ni la Iglesia del Oriente, que no fueron parte en él.<sup class="fn"><a id="fnr-vi-6-2" href="#fn-vi-6-2" aria-label="Nota 2">2</a></sup>
+@ 598872ab
+H. Consecuencias
+@ 83ba3bb5
+El fin de los intentos imperiales de alcanzar un compromiso cristológico. La unidad doctrinal entre Roma y Constantinopla, restablecida por un tiempo. La condena de un papa por un concilio ecuménico se convirtió en un punto importante de los debates del siglo XIX sobre la infalibilidad papal.
+@ 45c9a0c6
+I. Fuentes primarias
+@ 137f2489 q
+<blockquote class="src" data-q="Q33"><p>…declaramos asimismo que hay en él dos voluntades naturales y dos operaciones naturales, indivisiblemente, inconvertiblemente, inseparablemente, inconfusamente, según la enseñanza de los santos padres. Y estas dos voluntades naturales no son contrarias la una a la otra (¡Dios no lo permita!), como afirman los impíos herejes, sino que su voluntad humana sigue, y no como resistiendo y de mala gana, sino más bien como sometida a su voluntad divina y omnipotente.</p><cite>Constantinopla III, Definición de fe (sesión 18, 16 de septiembre de 681). Traducido por nosotros de la versión inglesa de Percival, NPNF II/14 (1900), cotejada. <a class="qreg T" href="#reg-Q33" title="Cotejada con el texto de la edición">Q33 · cotejada</a></cite></blockquote><div class="afterq"><button type="button" class="txtbtn" data-doc="const3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 10.5h6"/></svg><span>Leer el texto completo (en inglés): Definición de fe de Constantinopla III</span></button></div>
+La sentencia de la sesión 13 rechaza las cartas de Sergio y de "Honorio, en otro tiempo papa de la antigua Roma" como "ajenas a los dogmas apostólicos" (Q34, cotejada).
+@ a663a886
+J. Controversias históricas
+@ f7ab0687
+La "cuestión de Honorio". ¿Fue condenado Honorio como hereje, o por negligencia al no reprimir la herejía? La confirmación de León II habla de que permitió que la fe fuera manchada, y los apologistas católicos de 1870 subrayaron este punto. ¿Pretendían sus cartas una unidad moral de voluntad más que una sola facultad? Los críticos de la infalibilidad papal en el Vaticano I (sobre todo Döllinger y Hefele) sostuvieron que la condena era incompatible con la doctrina.<sup class="fn"><a id="fnr-vi-6-3" href="#fn-vi-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 99e6a826
+K. Legado
+@ fe2d8fe4
+Completó el acuerdo cristológico clásico. Máximo el Confesor llegó a ser una figura central tanto de la teología ortodoxa como de la católica.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 5b096c54
+La temporada 6 de un vistazo
+@ 0893edce
+Por qué importa hoy
+@ d2471e6d
+La enseñanza de que Cristo tiene una voluntad humana ilumina cómo entienden los cristianos su obediencia, su oración y su agonía.

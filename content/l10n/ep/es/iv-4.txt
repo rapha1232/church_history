@@ -37,7 +37,7 @@ La disputa donatista moldeó la enseñanza de que la validez de un sacramento no
 Lo esencial
 @ b9e2a8d4
 La primera disputa eclesiástica que se pidió a Constantino que resolviera no trataba de la Trinidad, sino de la santidad y la autoridad.
-@ ef9be421
+@ e80a1d31
 Ambas partes apelaron al emperador. Constantino remitió el caso a un sínodo presidido por el obispo Milcíades de Roma (octubre de 313) y luego a un concilio mayor en Arlés (1 de agosto de 314).
 @ 288aa996
 El cisma duró más de un siglo. Durante buena parte del siglo IV, los donatistas fueron probablemente la Iglesia mayoritaria en Numidia.

@@ -1,0 +1,43 @@
+# viii-7 · español · traducido del inglés con ayuda de IA
+@ 70dafa80
+A mediados del siglo XI todos los factores tratados en este volumen estaban presentes. Ninguno era nuevo. Lo que cambió fue que se reforzaron unos a otros y que se debilitaron las condiciones que antes los habían contenido.
+@ 2bbfd657
+<strong>Culturas teológicas distintas.</strong> La tradición latina agustiniana y la griega capadocio-bizantina se desarrollaron con poco contacto. Cada una llegó a dominar sus propios términos y a desconfiar de los de la otra.
+@ c4ff231d
+<strong>Marcos políticos distintos.</strong> Había dos imperios, y el papado se había convertido en un poder territorial aliado del occidental. Eso hacía de cada disputa eclesiástica una disputa política.
+@ 19b00fc0
+<strong>Eclesiologías en competencia.</strong> La conciencia del papado de su autoridad universal crecía, y crecería bruscamente con la reforma del siglo XI. El modelo de Bizancio era pentárquico y sinodal.<sup class="fn"><a id="fnr-viii-7-1" href="#fn-viii-7-1" aria-label="Nota 1">1</a></sup>
+@ 0d015c86
+<strong>Jurisdicciones en competencia.</strong> Se extendían a lo largo de una larga frontera: Iliria, Bulgaria, el sur de Italia y Sicilia.
+@ a8f6c0f8
+<strong>Las costumbres como señas de identidad</strong> (<a href="#viii-4">cap. 4</a>), y una cuestión doctrinal, el <button type="button" class="gl" data-term="filioque">Filioque</button>, que podía presentarse como herejía.
+@ 488ba3b7
+<strong>Precedentes de ruptura.</strong> El cisma acaciano (484–519), la crisis monotelita y el conflicto de Focio ya habían acostumbrado a ambas partes a las rupturas de la comunión, y a su reparación final.<sup class="fn"><a id="fnr-viii-7-2" href="#fn-viii-7-2" aria-label="Nota 2">2</a></sup>
+@ e2bfbb1b
+Hasta el siglo XI, a las rupturas les siguió la reconciliación. Si la ruptura de 1054 fue distinta, y por qué, es el tema del <a href="#vol-ix">volumen IX</a>.
+@ dbba3500
+En profundidad
+@ 95a9eb61
+Un distanciamiento más que una ruptura única
+@ cb585d22
+La idea de que Oriente y Occidente se fueron alejando a lo largo de siglos, en vez de separarse en un solo momento, la formuló con mayor influencia el teólogo católico Yves Congar en Después de novecientos años (1959). Describió un "distanciamiento" gradual en el que cada parte perdió la costumbre de convivir con la otra, de modo que diferencias antes toleradas se volvieron intolerables.
+@ 0bf1bcda
+Según esta visión, los factores descritos en este volumen se reforzaron mutuamente: la lengua (cada vez menos personas podían leer la teología de la otra parte); la política (el imperio franco y la alianza del papado con él); la eclesiología (las crecientes pretensiones de jurisdicción de Roma frente a las estructuras conciliares y patriarcales orientales); la teología (el Filioque y estilos distintos de pensamiento trinitario); y la costumbre (los <button type="button" class="gl" data-term="azymes">ácimos</button>, el celibato, el ayuno). Ninguno de ellos por sí solo hizo inevitable el cisma.
+@ ce056006
+A los momentos de ruptura abierta, como la crisis de Focio de 863–867 o las excomuniones mutuas de 1054, les siguió en cada caso cierto restablecimiento de las relaciones. Lo que hizo permanente la separación posterior, según la mayoría de los historiadores, fue la experiencia de las cruzadas y sobre todo el saqueo de Constantinopla en 1204 (IX.3), que convirtió una disputa entre clérigos en hostilidad entre pueblos.
+@ 9a7479e8
+Añadido en la edición 5 como síntesis de la investigación habitual; véanse las obras citadas en este capítulo y la bibliografía. No lleva etiquetas de evidencia propias.
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ e776137b
+Entender cómo se acumularon pequeñas diferencias es clave para deshacerlas en el diálogo moderno.
+@ efa0357b
+Lo esencial
+@ 3bab9e86
+A mediados del siglo XI todos los factores tratados en este volumen estaban presentes.
+@ 4792bb14
+Hasta el siglo XI, a las rupturas les siguió la reconciliación.
+@ 9237e73f
+La temporada 8 de un vistazo

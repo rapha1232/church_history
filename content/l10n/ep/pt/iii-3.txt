@@ -45,7 +45,7 @@ Os apologistas iniciaram o longo diálogo do cristianismo com a filosofia e a ra
 Ideias principais
 @ 359382e5
 A partir do reinado de Adriano, cristãos instruídos dirigiram "apologias" (defesas) aos imperadores e ao público.
-@ c473daf9
+@ 0e6f239b
 Os apologistas responderam às acusações de ateísmo, imoralidade e deslealdade.
 @ 1eb7cbd1
 Justino dá também a mais antiga descrição pormenorizada do culto cristão do domingo:

@@ -1,0 +1,64 @@
+# vii-1 · español · traducido del inglés con ayuda de IA
+@ 74b2680a
+Pedro y Pablo en Roma
+@ ae6e0737
+La carta de Pablo a los Romanos (h. 57) muestra una comunidad cristiana ya establecida en la capital, que él no había fundado. Hechos termina con Pablo en arresto domiciliario en Roma. Ningún texto del Nuevo Testamento dice explícitamente que Pedro fuera a Roma. 1 Pedro 5,13 envía saludos desde "Babilonia", que suele leerse como un nombre en clave de Roma. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button> Los primeros testimonios no bíblicos incluyen:
+@ 7c48ff8f
+<strong>1 Clemente 5</strong> (h. 96): presenta a Pedro y Pablo como "columnas" recientes que sufrieron martirio, sin decir dónde.
+@ fffd0152 q
+<strong>Ignacio, <em>Romanos</em> 4,3</strong> (h. 110): dice a los romanos: "No os mando como Pedro y Pablo".
+@ 8350b09b
+<strong>Dionisio de Corinto</strong> (h. 170): Pedro y Pablo enseñaron en Italia y sufrieron martirio al mismo tiempo.
+@ b7cf8c18
+<strong>El presbítero romano Gayo</strong> (h. 200): podía mostrar los "trofeos" (<em>tropaia</em>) de los apóstoles en la colina Vaticana y en la vía Ostiense. Tanto Dionisio como Gayo están citados en Eusebio, <em>Historia eclesiástica</em> 2,25.
+@ c5acb09b
+Las excavaciones bajo San Pedro (décadas de 1940–1950) hallaron un modesto santuario de hacia 160, que coincide con el "trofeo" de Gayo. No está demostrado que los huesos hallados cerca sean de Pedro.
+@ 52022140
+<strong>Valoración.</strong> La mayoría de los historiadores, incluidos muchos estudiosos protestantes y laicos, aceptan que Pedro estuvo en Roma y murió allí bajo Nerón (h. 64–67). <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button> La afirmación de que Pedro fue el primer obispo de Roma y la gobernó durante veinticinco años es una tradición posterior. <button type="button" class="ev trad" data-ev="trad" aria-label="Evidencia: Tradición de la Iglesia">Tradición de la Iglesia</button> Es dogmáticamente significativa para la enseñanza católica (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidencia: Afirmación doctrinal">Afirmación doctrinal</button>), pero no está documentada en fuentes del siglo I.<sup class="fn"><a id="fnr-vii-1-1" href="#fn-vii-1-1" aria-label="Nota 1">1</a></sup>
+@ 5e670697
+<b>Antigua basílica de San Pedro</b> — La antigua basílica de San Pedro, Roma, hacia 1450, reconstruida a partir de fuentes antiguas; dibujo de Henry William Brewer (1891)
+@ ed827c54
+¿Cuándo tuvo Roma un solo obispo?
+@ b6f071f1 q
+1 Clemente se envía en nombre de "la Iglesia de Dios que peregrina en Roma", no de un obispo con nombre. El nombre de Clemente procede de la tradición posterior. La carta habla de "obispos y diáconos" o de "presbíteros" en plural. El <em>Pastor de Hermas</em> (s. II) se refiere también a "los presbíteros que presiden la Iglesia". Muchos historiadores (por ejemplo Peter Lampe y Allen Brent) concluyen que Roma estuvo dirigida por un grupo de presbíteros-obispos hasta mediados del siglo II. Según esta visión, un único obispo gobernante (monoepiscopado) está claramente atestiguado desde la época de Aniceto (h. 155–166). Otros defienden una figura que presidía antes dentro del colegio. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button> Las listas de sucesión de Ireneo (h. 180) y Hegesipo muestran que a finales del siglo II la Iglesia de Roma trazaba su continuidad mediante una sola línea de nombres.<sup class="fn"><a id="fnr-vii-1-2" href="#fn-vii-1-2" aria-label="Nota 2">2</a></sup>
+@ f9609256 q
+Debido, queridos hermanos, a las repentinas y sucesivas calamidades que nos han sobrevenido, sentimos que hemos tardado algo en atender a los puntos sobre los que nos consultasteis…
+@ a41fbac7
+La carta interviene en una disputa en Corinto, donde unos presbíteros habían sido depuestos. Los autores católicos han visto en ella un temprano ejercicio de responsabilidad romana sobre otras Iglesias. Otros señalan que se presenta como consejo fraterno, no como sentencia judicial, y que Corinto había al parecer "consultado" a Roma. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ ae1c113c
+Ignacio e Ireneo
+@ 928eb3f3 q
+Ignacio, llamado también Teóforo, a la Iglesia que ha alcanzado misericordia … que preside también en el lugar de la región de los romanos … y que preside en el amor…
+@ 695dfb2a q
+Ignacio se dirige a Roma con un elogio singularmente elaborado y, cosa rara, no nombra allí a ningún obispo. "Presidir en el amor" (<em>prokathēmenē tēs agapēs</em>) se ha leído como <button type="button" class="gl" data-term="primacy">primacía</button> en la caridad o como presidir el "ágape" (la comunión de las Iglesias). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 1a06752d q
+…indicando la tradición recibida de los apóstoles de la grandísima, antiquísima y universalmente conocida Iglesia fundada y organizada en Roma por los dos gloriosísimos apóstoles Pedro y Pablo … Porque es necesario que toda Iglesia concuerde con esta Iglesia, a causa de su preeminente autoridad…
+@ ba769d29 q
+Esta es la frase más discutida de la eclesiología antigua. <em>Convenire</em> puede significar "concordar con" o "acudir a". <em>Potentior principalitas</em> puede significar "origen más poderoso" (fundación apostólica) o "autoridad superior". El argumento de Ireneo es que la verdadera tradición apostólica puede hallarse en cualquier Iglesia apostólica a través de su sucesión de obispos. Roma es su ejemplo porque "sería muy tedioso, en un volumen como este, enumerar las sucesiones de todas las Iglesias". <button type="button" class="ev dis" data-ev="dis" aria-label="Evidencia: Discutido">Discutido</button>
+@ 6887188e
+<b>Catacumbas de Roma</b> — Pintura de la catacumba paleocristiana de San Calixto
+@ edfbf05e
+Víctor y Esteban
+@ 8041eb5b
+<strong>Víctor (h. 189–199)</strong> intentó excomulgar a las Iglesias de Asia, que celebraban la Pascua el 14 de nisán (los cuartodecimanos). Ireneo y otros lo reprendieron, y los obispos de Asia no obedecieron. El intento de Víctor muestra una pretensión romana de amplia autoridad. La resistencia muestra que esa pretensión no se aceptaba como vinculante.<sup class="fn"><a id="fnr-vii-1-3" href="#fn-vii-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidencia: Documentado">Documentado</button>
+@ 42c4b5cb q
+<strong>Esteban (254–257)</strong> chocó con Cipriano de Cartago y Firmiliano de Cesarea por la cuestión de rebautizar a los bautizados por herejes. La carta de Firmiliano se burla de Esteban por jactarse de su sucesión de Pedro.<sup class="fn"><a id="fnr-vii-1-4" href="#fn-vii-1-4" aria-label="Nota 4">4</a></sup> Cipriano rechazó la postura de Roma:
+<blockquote class="src" data-q="Q30"><p>Tampoco la costumbre, que se había introducido entre algunos, debe impedir que la verdad prevalezca y venza; porque la costumbre sin verdad es la antigüedad del error.</p><cite>Cipriano, <em>Ep.</em> 73,9 (numeración de ANF; <em>Ep.</em> 74 en las ediciones modernas), a Pompeyo, contra la carta de Esteban (256). Traducido por nosotros de la versión inglesa de Ernest Wallis, ANF 5 (1886), cotejada. <a class="qreg T" href="#reg-Q30" title="Cotejada con el texto de la edición">Q30 · cotejada</a></cite></blockquote>
+@ 0a197815 q
+El tratado de Cipriano <em>Sobre la unidad de la Iglesia</em>, capítulo 4, se conserva en dos versiones. Una de ellas, el "texto del primado", añade que "a Pedro se le da el primado" y menciona la "cátedra de Pedro". El editor de ANF del siglo XIX (A. C. Coxe) declaró los añadidos "sin ninguna duda espurios".<sup class="fn"><a id="fnr-vii-1-5" href="#fn-vii-1-5" aria-label="Nota 5">5</a></sup> El estudioso jesuita Maurice Bévenot sostuvo entre los años 1930 y 1960, y hoy la mayoría de los estudiosos lo acepta, que <em>ambas</em> versiones son de Cipriano. Según esta visión, escribió primero el texto del primado y lo revisó durante su disputa con Esteban. Incluso en el texto del primado, la "cátedra de Pedro" de Cipriano es un símbolo de unidad que comparte cada obispo, no una jurisdicción exclusiva de Roma. <button type="button" class="ev con" data-ev="con" aria-label="Evidencia: Consenso académico">Consenso académico</button>
+@ 8ec7f109
+Dónde ocurre este episodio
+@ 0893edce
+Por qué importa hoy
+@ e3bf7833
+El prestigio temprano de la Iglesia de Roma es el punto de partida histórico de todas las afirmaciones a favor y en contra del papado.
+@ efa0357b
+Lo esencial
+@ b2c93184
+<b>Pedro y Pablo en Roma.</b> La carta de Pablo a los Romanos (h. 57) muestra una comunidad cristiana ya establecida en la capital, que él no había fundado.
+@ c2f8a7d0 q
+<b>Cuándo tuvo Roma un solo obispo.</b> 1 Clemente se envía en nombre de &quot;la Iglesia de Dios que peregrina en Roma&quot;, no de un obispo con nombre.
+@ ab09f8f7
+<b>Ignacio e Ireneo.</b> Ignacio se dirige a Roma con un elogio singularmente elaborado y, cosa rara, no nombra allí a ningún obispo.
+@ 1486dd7f
+La temporada 7 de un vistazo

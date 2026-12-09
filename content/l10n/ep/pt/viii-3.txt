@@ -1,0 +1,59 @@
+# viii-3 · português · traduzido do inglês com ajuda de IA
+@ d0f58744
+A <button type="button" class="gl" data-term="iconoclasm">iconoclastia</button> bizantina, a hostilidade oficial às imagens religiosas, durou com um intervalo desde a década de 720 ou 730 até 843. As suas causas foram procuradas em vários lugares <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>:
+@ 6039a380
+As proibições do Antigo Testamento, talvez acentuadas pelo contacto com o islão e o judaísmo. O califa Yazid II promulgou um édito contra as imagens em 721.
+@ 4b320768
+As derrotas militares, interpretadas como castigo divino pela idolatria.
+@ 9253f363
+A desconfiança imperial perante o poder dos mosteiros e dos objetos sagrados.
+@ a5ce1fb9
+As preocupações teológicas com a representação do divino.
+@ 2386ca08
+Leslie Brubaker e John Haldon defenderam que as fontes iconófilas exageram tanto a escala da perseguição como o papel de Leão III, e que uma política iconoclasta coerente começou com Constantino V (741–775).<sup class="fn"><a id="fnr-viii-3-1" href="#fn-viii-3-1" aria-label="Nota 1">1</a></sup>
+@ c66bbd49
+A defesa teológica decisiva veio de <strong>João Damasceno</strong> (m. c. 750). Era monge em Mar Saba, perto de Jerusalém, e escrevia no califado, fora do alcance do imperador. Os seus três <em>Tratados sobre as imagens divinas</em> defendiam que a encarnação torna representável o Deus invisível, que a matéria pode mediar a graça e que a veneração difere da adoração. O concílio de <a href="#vi-7">Niceia II (787)</a> adotou estes argumentos. Após uma segunda iconoclastia (815–843), a imperatriz Teodora restaurou os ícones a 11 de março de 843. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 148d4c6e
+A resposta ocidental
+@ 2cd8e87d
+Roma opôs-se constantemente à iconoclastia. Fizeram-no Gregório II, Gregório III (<button type="button" class="gl" data-term="synod">sínodo</button> romano de 731) e Adriano I. A corte franca reagiu de outro modo. Recebeu as atas de Niceia II numa tradução latina que parecia exigir que se desse às imagens a mesma adoração (<em>adoratio</em>) que à Trindade. Teodulfo de Orleães, em nome de Carlos Magno, compôs o <em>Opus Caroli regis contra synodum</em> (os "Libri Carolini", c. 790–793). Rejeitava tanto o concílio iconoclasta de 754 como a "adoração" das imagens que atribuía a 787. As imagens eram permitidas como decoração e ensino, mas não para serem veneradas. O concílio de Frankfurt (794) adotou esta posição. O papa Adriano I defendeu Niceia II numa resposta. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ b1de11d9
+O episódio importa por três razões:
+@ f78207a6
+Mostra a Igreja franca a afirmar o seu próprio juízo teológico contra um concílio recebido em Roma e em Constantinopla.
+@ f2575921
+O <em>Opus Caroli</em> critica também a profissão grega de que o Espírito procede "pelo Filho" e defende o <button type="button" class="gl" data-term="filioque">Filioque</button>, um sinal precoce da controvérsia que viria.
+@ f1bbce6f
+Mostra até que ponto as más traduções moldavam já as perceções entre Oriente e Ocidente.<sup class="fn"><a id="fnr-viii-3-2" href="#fn-viii-3-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ dbba3500
+Em profundidade
+@ 71bfc362
+<b>Saltério Chludov</b> — Saltério Chludov (Museu Histórico do Estado, Moscovo, ms. D.129), fólio 67r, c. 850–875, 19,5 x 15 cm. Representa judeus a profanar deliberadamente imagens de Jesus Cristo.
+@ fa840863
+A iconoclastia: causas, argumentos e desfecho
+@ bb568cdb
+A iconoclastia bizantina teve dois períodos: c. 730–787, sob Leão III e sobretudo Constantino V, e 815–843. As datas tradicionais das primeiras medidas de Leão (726 ou 730) dependem de fontes posteriores e hostis, e os historiadores recentes pensam que as suas ações podem ter sido mais limitadas do que se afirmava. As explicações do movimento incluem a reação a desastres militares vistos como castigo divino, a influência da crítica islâmica e judaica às imagens e os esforços imperiais para controlar a Igreja e os mosteiros. Nenhuma é decisiva por si só.
+@ fef38d8c
+O argumento iconoclasta, formulado no concílio de Hieria (754), era cristológico: uma imagem de Cristo ou representa apenas a sua humanidade, dividindo-o como Nestório, ou pretende representar a sua divindade, que não pode ser circunscrita, e assim confunde as naturezas. A única imagem verdadeira de Cristo é a <button type="button" class="gl" data-term="eucharist">eucaristia</button>.
+@ 369411c0
+Os defensores dos ícones, sobretudo João Damasceno (que escrevia na Palestina sob domínio muçulmano) e mais tarde Teodoro Estudita e o <button type="button" class="gl" data-term="patriarch">patriarca</button> Nicéforo, responderam que a própria encarnação tornou Deus visível, pelo que recusar representar Cristo é negar que ele se fez verdadeiramente homem. Distinguiram a honra ou veneração dada às imagens da adoração devida só a Deus, e defenderam que a honra passa da imagem ao seu protótipo.
+@ da56ba72
+Niceia II (787) adotou esta posição. Após derrotas militares seguiu-se um segundo período iconoclasta, e a restauração definitiva veio em março de 843 sob a regente Teodora. A Igreja ortodoxa ainda a celebra como o Triunfo da Ortodoxia no primeiro domingo da Quaresma.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ dbcb898b
+Os ícones são centrais no culto ortodoxo, e os debates sobre a arte nas igrejas ainda ecoam a iconoclastia e a sua refutação.
+@ efa0357b
+Ideias principais
+@ e7c565b5
+<b>A resposta ocidental.</b> Roma opôs-se constantemente à iconoclastia. Fizeram-no Gregório II, Gregório III (sínodo romano de 731) e Adriano I.
+@ 3da4b258
+A iconoclastia bizantina, a hostilidade oficial às imagens religiosas, durou com um intervalo desde a década de 720 ou 730 até 843.
+@ a3b2731f
+Leslie Brubaker e John Haldon defenderam que as fontes iconófilas exageram tanto a escala da perseguição como o papel de Leão III, e que uma política iconoclasta coerente começou com Constantino V (741–775).
+@ 9237e73f
+A temporada 8 num relance

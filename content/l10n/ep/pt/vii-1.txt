@@ -1,0 +1,64 @@
+# vii-1 · português · traduzido do inglês com ajuda de IA
+@ 74b2680a
+Pedro e Paulo em Roma
+@ ae6e0737
+A carta de Paulo aos Romanos (c. 57) mostra uma comunidade cristã já estabelecida na capital, que ele não tinha fundado. Atos termina com Paulo em prisão domiciliária em Roma. Nenhum texto do Novo Testamento diz explicitamente que Pedro foi a Roma. 1 Pedro 5,13 envia saudações da "Babilónia", geralmente lida como nome de código para Roma. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Os primeiros testemunhos não bíblicos incluem:
+@ 7c48ff8f
+<strong>1 Clemente 5</strong> (c. 96): apresenta Pedro e Paulo como "colunas" recentes que sofreram o martírio, sem dizer onde.
+@ fffd0152 q
+<strong>Inácio, <em>Romanos</em> 4,3</strong> (c. 110): diz aos romanos: "Não vos dou ordens como Pedro e Paulo".
+@ 8350b09b
+<strong>Dionísio de Corinto</strong> (c. 170): Pedro e Paulo ensinaram em Itália e foram martirizados ao mesmo tempo.
+@ b7cf8c18
+<strong>O presbítero romano Gaio</strong> (c. 200): podia mostrar os "troféus" (<em>tropaia</em>) dos apóstolos na colina do Vaticano e na Via Ostiense. Tanto Dionísio como Gaio são citados em Eusébio, <em>História eclesiástica</em> 2,25.
+@ c5acb09b
+As escavações sob São Pedro (décadas de 1940–1950) encontraram um modesto santuário de cerca de 160, que corresponde ao "troféu" de Gaio. Não está provado que os ossos encontrados perto sejam de Pedro.
+@ 52022140
+<strong>Avaliação.</strong> A maioria dos historiadores, incluindo muitos estudiosos protestantes e laicos, aceita que Pedro esteve em Roma e ali morreu sob Nero (c. 64–67). <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> A afirmação de que Pedro foi o primeiro bispo de Roma e a governou durante vinte e cinco anos é uma tradição posterior. <button type="button" class="ev trad" data-ev="trad" aria-label="Evidência: Tradição da Igreja">Tradição da Igreja</button> É dogmaticamente significativa para o ensino católico (<button type="button" class="ev dogma" data-ev="dogma" aria-label="Evidência: Afirmação doutrinal">Afirmação doutrinal</button>), mas não está documentada em fontes do século I.<sup class="fn"><a id="fnr-vii-1-1" href="#fn-vii-1-1" aria-label="Nota 1">1</a></sup>
+@ 5e670697
+<b>Antiga Basílica de São Pedro</b> — A antiga Basílica de São Pedro, Roma, por volta de 1450, reconstituída a partir de fontes antigas; desenho de Henry William Brewer (1891)
+@ ed827c54
+Quando teve Roma um só bispo?
+@ b6f071f1 q
+1 Clemente é enviada em nome da "Igreja de Deus que peregrina em Roma", não de um bispo nomeado. O nome de Clemente vem da tradição posterior. A carta fala de "bispos e diáconos" ou de "presbíteros" no plural. O <em>Pastor de Hermas</em> (séc. II) refere também "os presbíteros que presidem à Igreja". Muitos historiadores (por exemplo Peter Lampe e Allen Brent) concluem que Roma foi dirigida por um grupo de presbíteros-bispos até meados do século II. Segundo esta visão, um único bispo governante (monoepiscopado) está claramente atestado a partir da época de Aniceto (c. 155–166). Outros defendem uma figura presidente mais antiga dentro do colégio. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> As listas de sucessão de Ireneu (c. 180) e Hegesipo mostram que, no final do século II, a Igreja de Roma traçava a sua continuidade através de uma só linha de nomes.<sup class="fn"><a id="fnr-vii-1-2" href="#fn-vii-1-2" aria-label="Nota 2">2</a></sup>
+@ f9609256 q
+Devido, caros irmãos, às súbitas e sucessivas calamidades que nos atingiram, sentimos que tardámos um pouco em voltar a nossa atenção para os pontos sobre os quais nos consultastes…
+@ a41fbac7
+A carta intervém numa disputa em Corinto, onde presbíteros tinham sido depostos. Autores católicos viram nela um exercício precoce de responsabilidade romana por outras Igrejas. Outros notam que se apresenta como conselho fraterno, não como sentença judicial, e que Corinto tinha aparentemente "consultado" Roma. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ ae1c113c
+Inácio e Ireneu
+@ 928eb3f3 q
+Inácio, também chamado Teóforo, à Igreja que alcançou misericórdia … que preside também no lugar da região dos romanos … e que preside no amor…
+@ 695dfb2a q
+Inácio dirige-se a Roma com um elogio singularmente elaborado e, invulgarmente, não nomeia ali nenhum bispo. "Presidir no amor" (<em>prokathēmenē tēs agapēs</em>) tem sido lido como <button type="button" class="gl" data-term="primacy">primado</button> na caridade ou como presidir ao "ágape" (a comunhão das Igrejas). <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 1a06752d q
+…indicando a tradição recebida dos apóstolos da grandíssima, antiquíssima e universalmente conhecida Igreja fundada e organizada em Roma pelos dois gloriosíssimos apóstolos Pedro e Paulo … Pois é necessário que toda a Igreja concorde com esta Igreja, por causa da sua preeminente autoridade…
+@ ba769d29 q
+Esta é a frase mais debatida da eclesiologia antiga. <em>Convenire</em> pode significar "concordar com" ou "recorrer a". <em>Potentior principalitas</em> pode significar "origem mais poderosa" (fundação apostólica) ou "autoridade superior". O argumento de Ireneu é que a verdadeira tradição apostólica pode encontrar-se em qualquer Igreja apostólica através da sua sucessão de bispos. Roma é o seu exemplo porque "seria muito fastidioso, num volume como este, enumerar as sucessões de todas as Igrejas". <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 6887188e
+<b>Catacumbas de Roma</b> — Pintura da catacumba paleocristã de São Calisto
+@ edfbf05e
+Vítor e Estêvão
+@ 8041eb5b
+<strong>Vítor (c. 189–199)</strong> tentou excomungar as Igrejas da Ásia, que celebravam a Páscoa a 14 de nisan (os quartodecimanos). Ireneu e outros repreenderam-no, e os bispos da Ásia não obedeceram. A tentativa de Vítor mostra uma pretensão romana de ampla autoridade. A resistência mostra que essa pretensão não era aceite como vinculativa.<sup class="fn"><a id="fnr-vii-1-3" href="#fn-vii-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 42c4b5cb q
+<strong>Estêvão (254–257)</strong> entrou em conflito com Cipriano de Cartago e Firmiliano de Cesareia sobre o rebatismo dos batizados por hereges. A carta de Firmiliano troça de Estêvão por se gabar da sua sucessão de Pedro.<sup class="fn"><a id="fnr-vii-1-4" href="#fn-vii-1-4" aria-label="Nota 4">4</a></sup> Cipriano rejeitou a posição de Roma:
+<blockquote class="src" data-q="Q30"><p>Nem o costume, que se tinha introduzido entre alguns, deve impedir que a verdade prevaleça e vença; pois o costume sem verdade é a antiguidade do erro.</p><cite>Cipriano, <em>Ep.</em> 73,9 (numeração da ANF; <em>Ep.</em> 74 nas edições modernas), a Pompeu, contra a carta de Estêvão (256). Traduzido por nós da versão inglesa de Ernest Wallis, ANF 5 (1886), conferida. <a class="qreg T" href="#reg-Q30" title="Conferida com o texto da edição">Q30 · conferida</a></cite></blockquote>
+@ 0a197815 q
+O tratado de Cipriano <em>Sobre a unidade da Igreja</em>, capítulo 4, sobrevive em duas versões. Uma delas, o "texto do primado", acrescenta que "o primado é dado a Pedro" e refere a "cátedra de Pedro". O editor da ANF do século XIX (A. C. Coxe) declarou os acrescentos "sem qualquer dúvida espúrios".<sup class="fn"><a id="fnr-vii-1-5" href="#fn-vii-1-5" aria-label="Nota 5">5</a></sup> O estudioso jesuíta Maurice Bévenot defendeu entre os anos 1930 e 1960, e a maioria dos estudiosos aceita hoje, que <em>ambas</em> as versões são de Cipriano. Segundo esta visão, escreveu primeiro o texto do primado e reviu-o durante a sua disputa com Estêvão. Mesmo no texto do primado, a "cátedra de Pedro" de Cipriano é um símbolo de unidade partilhado por todos os bispos, não uma jurisdição exclusiva de Roma. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ e3bf7833
+O prestígio inicial da Igreja de Roma é o ponto de partida histórico de todas as afirmações a favor e contra o papado.
+@ efa0357b
+Ideias principais
+@ b2c93184
+<b>Pedro e Paulo em Roma.</b> A carta de Paulo aos Romanos (c. 57) mostra uma comunidade cristã já estabelecida na capital, que ele não tinha fundado.
+@ c2f8a7d0 q
+<b>Quando teve Roma um só bispo.</b> 1 Clemente é enviada em nome da &quot;Igreja de Deus que peregrina em Roma&quot;, não de um bispo nomeado.
+@ ab09f8f7
+<b>Inácio e Ireneu.</b> Inácio dirige-se a Roma com um elogio singularmente elaborado e, invulgarmente, não nomeia ali nenhum bispo.
+@ 1486dd7f
+A temporada 7 num relance

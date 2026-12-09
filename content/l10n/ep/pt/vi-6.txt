@@ -1,0 +1,54 @@
+# vi-6 · português · traduzido do inglês com ajuda de IA
+@ aaa65fd2
+A. Contexto histórico
+@ a3d6f328
+Para reconquistar os anticalcedonianos das províncias ameaçadas pela Pérsia e depois pelos árabes, o patriarca Sérgio de Constantinopla e o imperador Heráclio promoveram a fórmula de "uma só atividade" (<em>energeia</em>) em Cristo (monoenergismo, década de 630). Após protestos liderados por Sofrónio de Jerusalém, esta tornou-se a fórmula de "uma só vontade" (<em>thelēma</em>), exposta na <em>Ékthesis</em> (638) (monotelismo). O papa Honório (625–638), na sua correspondência com Sérgio, tinha falado de "uma só vontade" em Cristo. A oposição foi liderada por Máximo, o Confessor, e por Roma. O sínodo de Latrão de 649, sob o papa Martinho I, condenou o monotelismo. O imperador Constante II mandou prender Martinho e exilou-o para Quersoneso, onde morreu (655). Máximo foi mutilado e exilado, e morreu em 662.
+@ 6c503800
+B. Participantes
+@ 7f6b82aa
+Cerca de 150 bispos na sessão final (menos no início). O imperador Constantino IV presidiu a muitas sessões. Os legados papais trouxeram a carta do papa Agatão e a de um sínodo romano. O patriarca Jorge de Constantinopla acabou por aceitar o diotelismo. Macário de Antioquia defendeu o monotelismo e foi deposto.<sup class="fn"><a id="fnr-vi-6-1" href="#fn-vi-6-1" aria-label="Nota 1">1</a></sup>
+@ 04f2d040
+C. Contexto político
+@ 9117d588
+Em 680 o Egito e a Síria tinham sido perdidos para o califado árabe, pelo que as concessões para conquistar os anticalcedonianos já não tinham finalidade política. Constantino IV procurou a reconciliação com Roma.
+@ c058b5e5
+D. Questões teológicas
+@ e1c2f227
+Se a vontade e a atividade pertencem à pessoa (e então há uma em Cristo) ou à natureza (e então há duas em Cristo). Se duas vontades implicam conflito dentro de Cristo.
+@ 3036021b
+E. Argumentos em confronto
+@ aee21352 q b=bpm:LUK.22.42
+<strong>Monotelitas:</strong> um só sujeito tem de ter uma só vontade; duas vontades significariam dois sujeitos volitivos em conflito (o Getsémani era lido como a vontade humana a seguir a divina sem resistência). <strong>Diotelitas (Máximo, Agatão):</strong> a vontade é propriedade da natureza; se Cristo tem uma natureza humana completa, tem uma vontade humana; "o que não foi assumido não foi curado", e isso aplica-se à vontade humana. No Getsémani ("não seja feita a minha vontade, mas a tua") a vontade humana submete-se livremente à divina.
+@ 453e04da
+F. Decisões
+@ 9ce94f98
+Uma definição que afirma duas vontades naturais e duas atividades naturais. Condenação de Sérgio, Pirro, Paulo e Pedro de Constantinopla, Ciro de Alexandria, Macário de Antioquia e do papa Honório.
+@ ff2d6b8c
+G. Receção
+@ 99a265fb
+Aceite em Roma pelo papa Leão II (682), que confirmou a condenação de Honório, e pela Igreja grega. A sua receção entre os maronitas é uma questão histórica contestada (<a href="#xiii-5">vol. XIII, cap. 5</a>). Não foi recebido pelas Igrejas ortodoxas orientais nem pela Igreja do Oriente, que não foram parte nele.<sup class="fn"><a id="fnr-vi-6-2" href="#fn-vi-6-2" aria-label="Nota 2">2</a></sup>
+@ 598872ab
+H. Consequências
+@ 83ba3bb5
+O fim das tentativas imperiais de chegar a um compromisso cristológico. A unidade doutrinal entre Roma e Constantinopla, restaurada por algum tempo. A condenação de um papa por um concílio ecuménico tornou-se um ponto importante nos debates do século XIX sobre a infalibilidade papal.
+@ 45c9a0c6
+I. Fontes primárias
+@ 137f2489 q
+<blockquote class="src" data-q="Q33"><p>…declaramos igualmente que há nele duas vontades naturais e duas operações naturais, indivisivelmente, inconvertivelmente, inseparavelmente, inconfusamente, segundo o ensinamento dos santos padres. E estas duas vontades naturais não são contrárias uma à outra (Deus nos livre!), como afirmam os ímpios hereges, mas a sua vontade humana segue, e não como resistindo e relutante, mas antes como sujeita à sua vontade divina e omnipotente.</p><cite>Constantinopla III, Definição de fé (sessão 18, 16 de setembro de 681). Traduzido por nós da versão inglesa de Percival, NPNF II/14 (1900), conferida. <a class="qreg T" href="#reg-Q33" title="Conferida com o texto da edição">Q33 · conferida</a></cite></blockquote><div class="afterq"><button type="button" class="txtbtn" data-doc="const3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 10.5h6"/></svg><span>Ler o texto completo (em inglês): Definição de fé de Constantinopla III</span></button></div>
+A sentença da sessão 13 rejeita as cartas de Sérgio e de "Honório, outrora papa da antiga Roma" como "alheias aos dogmas apostólicos" (Q34, conferida).
+@ a663a886
+J. Controvérsias históricas
+@ f7ab0687
+A "questão de Honório". Foi Honório condenado como herege, ou por negligência ao não reprimir a heresia? A confirmação de Leão II fala de ter permitido que a fé fosse manchada, e os apologistas católicos de 1870 sublinharam isso. Pretendiam as suas cartas uma unidade moral de vontade e não uma só faculdade? Os críticos da infalibilidade papal no Vaticano I (sobretudo Döllinger e Hefele) defenderam que a condenação era incompatível com a doutrina.<sup class="fn"><a id="fnr-vi-6-3" href="#fn-vi-6-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 99e6a826
+K. Legado
+@ fe2d8fe4
+Completou o acordo cristológico clássico. Máximo, o Confessor, tornou-se uma figura central tanto da teologia ortodoxa como da católica.
+@ 8ec7f109
+Onde se passa este episódio
+@ 5b096c54
+A temporada 6 num relance
+@ 0893edce
+Por que importa hoje
+@ d2471e6d
+O ensinamento de que Cristo tem uma vontade humana esclarece como os cristãos entendem a sua obediência, a sua oração e a sua agonia.

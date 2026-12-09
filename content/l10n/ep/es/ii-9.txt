@@ -69,7 +69,7 @@ Lo esencial
 <b>La escritura.</b> Los 27 libros del Nuevo Testamento se escribieron entre aproximadamente el año 50 (1 Tesalonicenses) y comienzos del siglo II. 2 Pedro suele fecharse c. 100–130 y es el que con más frecuencia se considera seudónimo.
 @ e8793a77
 <b>La formación del canon.</b> Ningún concilio por sí solo creó la Biblia. El reconocimiento de una lista fija de libros con autoridad fue un proceso de varios siglos.
-@ ef4614d5
-<b>Los cánones del Antiguo Testamento.</b> Los primeros cristianos usaban la Biblia griega, que incluía libros ausentes del canon hebreo rabínico posterior: Tobías, Judit, Sabiduría, Sirácida, Baruc, 1–2 Macabeos y adiciones a Ester y Daniel.
+@ 7b7fb7c9
+<b>Los cánones del Antiguo Testamento.</b> Los primeros cristianos usaban la Septuaginta, la Biblia griega, que incluía libros ausentes del canon hebreo rabínico posterior: Tobías, Judit, Sabiduría, Sirácida, Baruc, 1–2 Macabeos y adiciones a Ester y Daniel.
 @ 2e341f41
 La temporada 2 de un vistazo

@@ -1,0 +1,67 @@
+# vi-5 · português · traduzido do inglês com ajuda de IA
+@ aaa65fd2
+A. Contexto histórico
+@ ed1c8a3a
+Justiniano procurou reconciliar os anticalcedonianos sem abandonar Calcedónia. Os anticalcedonianos objetavam sobretudo que Calcedónia tinha reabilitado Teodoreto e Ibas e não tinha condenado Teodoro de Mopsuéstia. Em 543/544 Justiniano promulgou um édito que condenava estes "Três Capítulos": a pessoa e as obras de Teodoro, certos escritos de Teodoreto contra Cirilo e uma carta de Ibas a Mari, o Persa. Condenou também ensinamentos origenistas, em parte em resposta a disputas nos mosteiros da Palestina.
+@ 6c503800
+B. Participantes
+@ 92ad7910
+Cerca de 150–165 bispos, quase todos orientais, sob o patriarca Eutíquio de Constantinopla. O papa Vigílio estava em Constantinopla, de facto retido ali desde 547, mas recusou-se a comparecer.<sup class="fn"><a id="fnr-vi-5-1" href="#fn-vi-5-1" aria-label="Nota 1">1</a></sup>
+@ 04f2d040
+C. Contexto político
+@ f769be56
+A ordem do dia do concílio era a de Justiniano. O tratamento dado a Vigílio é o caso mais marcante da época de pressão imperial sobre um papa. Em 551 Vigílio refugiou-se na igreja de Santa Eufémia, em Calcedónia, e o concílio riscou depois o seu nome dos dípticos. Publicou um <em>Constitutum</em> (maio de 553) em que se recusava a condenar os mortos que tinham falecido em comunhão com a Igreja. Depois do concílio mudou de posição e aceitou as suas decisões (dezembro de 553 e um segundo <em>Constitutum</em>, fevereiro de 554). Morreu a caminho de Roma em 555.<sup class="fn"><a id="fnr-vi-5-2" href="#fn-vi-5-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ c058b5e5
+D. Questões teológicas
+@ ea577622
+Se se podia condenar pessoas que tinham morrido em comunhão com a Igreja. Se condenar os Três Capítulos minava Calcedónia. Como interpretar Calcedónia em sentido cirilino: o "neocalcedonismo", que usava a fórmula "um da Trindade sofreu na carne" e admitia "uma única natureza encarnada" se corretamente entendida.
+@ 3036021b
+E. Argumentos em confronto
+@ 4afac4d2
+<strong>A favor da condenação:</strong> a cristologia de Teodoro era a fonte do erro de Nestório, e eliminá-la mostraria aos anticalcedonianos que Calcedónia não era nestoriana. <strong>Contra (a maioria dos bispos ocidentais, sobretudo em África e no norte de Itália):</strong> Calcedónia tinha aceitado Ibas e Teodoreto; condená-los impugnava Calcedónia; condenar os mortos não tinha precedentes.
+@ 453e04da
+F. Decisões
+@ 8642fb16
+Catorze anátemas (os "Capitula") que definiam Calcedónia em termos cirilinos e condenavam os Três Capítulos; condenação de Orígenes, cujo nome aparece no anátema 11. Os quinze anátemas contra o origenismo habitualmente ligados a este concílio foram provavelmente adotados pelos bispos antes da abertura formal do concílio. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ ff2d6b8c
+G. Receção
+@ 765a774f
+Aceite pela Igreja grega e, após a aceitação de Vigílio, por Roma. Os bispos do norte de Itália (Aquileia, Milão) romperam a comunhão com Roma no "cisma dos Três Capítulos", que em Aquileia durou até cerca de 698–700. O concílio não reconciliou os anticalcedonianos. A Igreja do Oriente rejeitou-o como uma condenação do seu venerado Intérprete.<sup class="fn"><a id="fnr-vi-5-3" href="#fn-vi-5-3" aria-label="Nota 3">3</a></sup>
+@ 598872ab
+H. Consequências
+@ 4dfab87b
+Clarificação teológica de Calcedónia em direção cirilina, que é a habitual na teologia bizantina. Maior afastamento da Igreja do Oriente. Dano ao prestígio papal no Ocidente.
+@ 45c9a0c6
+I. Fontes primárias
+@ 0bbe2236 q
+<blockquote class="src" data-q="Q36"><p>Se alguém defende o ímpio Teodoro de Mopsuéstia, que disse que o Verbo de Deus é uma pessoa e que Cristo é outra pessoa…</p><cite>Constantinopla II, anátema 12 (início). Traduzido por nós da versão inglesa de Percival, NPNF II/14 (1900), conferida. <a class="qreg T" href="#reg-Q36" title="Conferida com o texto da edição">Q36 · conferida</a></cite></blockquote>
+@ a663a886
+J. Controvérsias históricas
+@ 823b7122
+Se os cânones antiorigenistas pertencem ao concílio. Até que ponto os resumos bizantinos posteriores remodelam as atas (as atas gregas só se conservam em parte; a versão latina pode ter sido editada para favorecer Vigílio). Se a mudança de posição de Vigílio foi livre. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 99e6a826
+K. Legado
+@ e6f6ef60
+Define a leitura bizantina de Calcedónia. Um caso de teste nos debates sobre a relação entre papa e concílio.
+@ dbba3500
+Em profundidade
+@ b8c60056
+Constantinopla II (553): Justiniano e os Três Capítulos
+@ 4866c6e1 q
+Justiniano queria reconquistar a maioria <button type="button" class="gl" data-term="miaphysite">miafisita</button> do Egito e da Síria. Pensava que condenar três figuras veneradas pela tradição antioquena mostraria que Calcedónia não era &#x27;<button type="button" class="gl" data-term="nestorian">nestoriana</button>&#x27;: Teodoro de Mopsuéstia (m. 428), os escritos de Teodoreto de Ciro contra Cirilo e uma carta de Ibas de Edessa. O seu édito de cerca de 544 que condenava estes &#x27;<button type="button" class="gl" data-term="three chapters">Três Capítulos</button>&#x27; alarmou os bispos ocidentais, pois Calcedónia tinha aceitado Teodoreto e Ibas.
+@ 6b05586d
+O papa Vigílio foi levado para Constantinopla em 547. Condenou os Três Capítulos em 548 (o Iudicatum), recuou perante o protesto ocidental, recusou-se a comparecer no concílio e publicou um Constitutum que poupava as pessoas de Teodoreto e Ibas. Sob forte pressão, em 553–554 acabou por aceitar as decisões do concílio.
+@ 19eb2c73 q
+O concílio reuniu-se em maio e junho de 553 com cerca de 150 bispos, na maioria orientais. Os seus catorze anátemas condenaram os Três Capítulos e interpretaram Calcedónia à luz de Cirilo: a única <button type="button" class="gl" data-term="hypostasis">hipóstase</button> de Cristo é o Verbo eterno, &#x27;um da Trindade&#x27;. Associam-se ao concílio anátemas contra ensinamentos origenistas, mas discute-se se o próprio concílio os adotou.
+@ f422a92e q
+Os miafisitas não foram reconquistados. No Ocidente, os bispos do norte de Itália romperam a comunhão com Roma por causa do concílio; este &#x27;cisma dos Três Capítulos&#x27; durou em Aquileia até cerca do ano 700.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 5b096c54
+A temporada 6 num relance
+@ 0893edce
+Por que importa hoje
+@ 0bc5adf9
+Constantinopla II mostra como se misturavam a pressão política e a teologia, um padrão reconhecível na história posterior da Igreja.

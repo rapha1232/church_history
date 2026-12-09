@@ -1,0 +1,56 @@
+# vi-4 · français · traduit de l’anglais avec l’aide de l’IA
+@ aaa65fd2
+A. Contexte historique
+@ 5c1f1493
+La condamnation d’Eutychès (448), le Tome de Léon (449), le « Brigandage » d’Éphèse (449), la mort de Théodose II (450). Récit au <a href="#iv-12">vol. IV, ch. 12</a>.
+@ 6c503800
+B. Participants
+@ b0ffe694
+Environ 350–370 évêques, presque tous orientaux ; la tradition dit 630. Légats romains : Paschasinus de Lilybée, Lucentius d’Ascoli et le prêtre Boniface. Environ 19 hauts fonctionnaires impériaux dirigèrent les séances. Dioscore assista à la première session comme accusé.<sup class="fn"><a id="fnr-vi-4-1" href="#fn-vi-4-1" aria-label="Note 1">1</a></sup>
+@ 04f2d040
+C. Contexte politique
+@ 33e6d5fb
+Marcien et Pulchérie voulaient revenir sur 449 et rétablir l’unité, et réclamèrent une définition écrite. Marcien assista en personne à la sixième session. Les commissaires impériaux réglèrent l’ordre du jour, la conduite des débats et la rédaction.
+@ c058b5e5
+D. Questions théologiques
+@ 0ac7e694
+Comment affirmer à la fois le sujet unique (Cyrille) et l’intégrité et la distinction de la divinité et de l’humanité (Léon, les Antiochiens). Si « en deux natures » était compatible avec Cyrille.
+@ 3036021b
+E. Arguments en présence
+@ b5ccd2dc
+<strong>Dioscore et ses partisans :</strong> l’« unique nature incarnée » de Cyrille ; « de deux natures » est acceptable, « en deux natures » est nestorien ; le canon 7 d’Éphèse interdit une nouvelle définition. <strong>Léon et les Orientaux fidèles à Flavien :</strong> le « chaque forme fait ce qui lui est propre » du Tome ; nier deux natures après l’union est eutychien. Beaucoup d’évêques, y compris d’anciens partisans de Dioscore, voulaient Cyrille sans Eutychès. Des passages du Tome furent comparés aux écrits de Cyrille avant son approbation.
+@ 453e04da
+F. Décisions
+@ fa91abd1
+La Définition de foi (Q20). Déposition de Dioscore. Réhabilitation de Théodoret et d’Ibas, après qu’ils eurent anathématisé Nestorius. Jérusalem élevée au rang de patriarcat. Vingt-sept canons plus les canons 28–30. La définition réaffirma les symboles de 325 et 381, la Deuxième lettre de Cyrille et la Lettre à Jean, et le Tome de Léon.
+@ ff2d6b8c
+G. Réception
+@ b5e59a5e
+Rejeté par la plus grande partie de l’Égypte et une bonne partie de la Syrie, et par l’Arménie (après 506/555). Accepté par Rome, qui rejeta le canon 28, et par l’Église grecque. Ne fait pas partie de la tradition de l’Église de l’Orient. Reçu comme œcuménique par les Églises catholique, orthodoxe et la plupart des Églises protestantes.<sup class="fn"><a id="fnr-vi-4-2" href="#fn-vi-4-2" aria-label="Note 2">2</a></sup>
+@ 598872ab
+H. Conséquences
+@ a81c078e
+La division entre Églises chalcédoniennes et non chalcédoniennes (<a href="#v-2">vol. V, ch. 2</a>). Deux autres conciles (553, 680–81) tentèrent de les réconcilier. Le canon 28 tendit les relations entre Rome et Constantinople (<a href="#vii-3">vol. VII, ch. 3</a>).
+@ 45c9a0c6
+I. Sources primaires
+@ bd5ca925 q
+Définition (Q20) ; l’acclamation « Pierre a parlé ainsi par Léon » (Q19) ; canon 28 :
+<blockquote class="src" data-q="Q21"><p>Car les Pères ont à juste titre accordé des privilèges au siège de l’ancienne Rome, parce qu’elle était la ville impériale. Et les cent cinquante très pieux évêques, mus par la même considération, ont donné des privilèges égaux (<span lang="grc">ἴσα πρεσβεῖα</span>) au très saint siège de la nouvelle Rome, jugeant à bon droit que la ville honorée de l’empire et du sénat, et qui jouit de privilèges égaux à ceux de l’ancienne Rome impériale, devait aussi dans les affaires ecclésiastiques être magnifiée comme elle et venir au rang suivant…</p><cite>Chalcédoine, canon 28. Traduit par nous de la version anglaise de Percival, NPNF II/14 (1900), vérifiée. <a class="qreg T" href="#reg-Q21" title="Vérifiée sur le texte de l’édition">Q21 · vérifiée</a></cite></blockquote>
+Canon 9 (sur les appels) :
+<blockquote class="src" data-q="Q22"><p>Et si un évêque ou un clerc a un différend avec le <button type="button" class="gl" data-term="metropolitan">métropolite</button> de la province, qu’il ait recours à l’<button type="button" class="gl" data-term="exarch">exarque</button> du diocèse ou au siège de la ville impériale de Constantinople, et que l’affaire y soit jugée.</p><cite>Chalcédoine, canon 9 (clause finale). Traduit par nous de la version anglaise de Percival, NPNF II/14, vérifiée. <a class="qreg T" href="#reg-Q22" title="Vérifiée sur le texte de l’édition">Q22 · vérifiée</a></cite></blockquote>
+@ a663a886
+J. Controverses historiques
+@ d2bae835
+« En » ou « de » deux natures dans le texte original. Si le canon 28 fut valablement adopté (en l’absence des légats) et ce que signifiaient les « privilèges égaux ». Si la confirmation de Léon (Lettre 114, mars 453) était requise pour la validité du concile ou fut un acte de réception. Dans quelle mesure l’issue fut imposée par l’État. Si le Tome fut « reçu » de sa propre autorité ou après examen (débat sur Q19).<sup class="fn"><a id="fnr-vi-4-3" href="#fn-vi-4-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 99e6a826
+K. Héritage
+@ 3ee31741
+La Définition de Chalcédoine reste le point de référence de la christologie dans la théologie catholique, orthodoxe et dans la plupart des théologies protestantes. Elle est aussi la principale cause unique de division entre les Églises anciennes, et l’objet des dialogues modernes les plus féconds (<a href="#v-5">vol. V, ch. 5</a>).
+@ 8ec7f109
+Où se passe cet épisode
+@ 5b096c54
+La saison 6 en un coup d’œil
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ a03afcb9
+Les « deux natures » de Chalcédoine ont défini la christologie majoritaire et occasionné la plus grande division durable de l’Église ancienne.

@@ -1,0 +1,53 @@
+# vi-7 · português · traduzido do inglês com ajuda de IA
+@ aaa65fd2
+A. Contexto histórico
+@ 650f3edc
+A iconoclastia bizantina: a política imperial contra as imagens religiosas, convencionalmente datada a partir de Leão III (desde 726/730) e seguramente praticada por Constantino V. O concílio de Hieria de Constantino V (754) condenou as imagens. Após a sua morte, a imperatriz Irene, regente do filho Constantino VI, inverteu esta política. Uma primeira tentativa de realizar um concílio em Constantinopla (786) foi dissolvida por soldados iconoclastas. Narrativa no <a href="#viii-3">vol. VIII, cap. 3</a>.
+@ 6c503800
+B. Participantes
+@ 8a5f37a2
+Cerca de 350 bispos, juntamente com muitos monges. Presidido pelo patriarca Tarásio, antigo funcionário leigo. Compareceram legados do papa Adriano I, e também dois monges que diziam representar os patriarcas orientais sob domínio islâmico, cujas credenciais eram duvidosas.
+@ 04f2d040
+C. Contexto político
+@ 179498fa
+A regência de Irene; a purga dos oficiais iconoclastas; os esforços bizantinos para melhorar as relações com Roma. A exclusão dos francos do processo alimentou depois a resposta hostil de Carlos Magno.
+@ c058b5e5
+D. Questões teológicas
+@ b3de6131
+Se as imagens de Cristo, de Maria e dos santos são idolátricas. Se uma imagem de Cristo divide as suas naturezas (ao representar só a humanidade) ou as confunde (ao pretender representar a divindade), como Hieria tinha argumentado. Se as imagens podem ser veneradas.
+@ 3036021b
+E. Argumentos em confronto
+@ b954e871
+<strong>Iconoclastas:</strong> a proibição das imagens no Decálogo (Êx 20,4); a única imagem verdadeira de Cristo é a eucaristia; as imagens não podem representar a divindade. <strong>Iconófilos</strong> (João Damasceno, o patriarca Germano, mais tarde Teodoro Estudita e Nicéforo): a encarnação tornou visível o Deus invisível, pelo que recusar representar Cristo é negar a encarnação. As imagens representam a pessoa (hipóstase), não uma natureza. A veneração dada às imagens passa ao seu protótipo (Basílio, Q10). A veneração (<em>proskýnesis</em>) é distinta da adoração (<em>latreía</em>), devida só a Deus.
+@ 453e04da
+F. Decisões
+@ 4ebf018e
+Uma definição que restaurava as imagens e a sua veneração. Vinte e dois cânones, entre eles o cânone 7, que exige relíquias na consagração das igrejas. Condenação de Hieria.
+@ ff2d6b8c
+G. Receção
+@ 2ac8e44b
+A iconoclastia foi renovada em Bizâncio (815–843). A restauração decisiva veio a 11 de março de 843, ainda celebrada como o "Triunfo da Ortodoxia" no primeiro domingo da Quaresma. Roma aceitou o concílio. Os francos, a partir de uma tradução latina defeituosa que parecia exigir que as imagens fossem adoradas como a Trindade, rejeitaram-no no <em>Opus Caroli regis</em> (Libri Carolini) e no concílio de Frankfurt (794). O Ocidente só gradualmente passou a contá-lo como o sétimo concílio ecuménico, por volta do final do século IX. A maioria das tradições protestantes rejeita as suas decisões sobre as imagens.
+@ 598872ab
+H. Consequências
+@ 09827ec4
+Fixou a teologia do ícone, central na identidade ortodoxa. Expôs a diferença de cultura religiosa entre Bizâncio e o Ocidente franco. Com o Filioque, forneceu um tema para a polémica carolíngia contra os "gregos".
+@ 45c9a0c6
+I. Fontes primárias
+@ a80b35e9 q
+<blockquote class="src" data-q="Q35"><p>Pois a honra que se presta à imagem passa àquilo que a imagem representa, e quem venera a imagem venera nela aquele que é representado.</p><cite>Niceia II, Decreto (Definição) do concílio. Traduzido por nós da versão inglesa de Percival, NPNF II/14 (1900), conferida. <a class="qreg T" href="#reg-Q35" title="Conferida com o texto da edição">Q35 · conferida</a></cite></blockquote><div class="afterq"><button type="button" class="txtbtn" data-doc="nicaea2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 10.5h6"/></svg><span>Ler o texto completo (em inglês): Definição de Niceia II sobre os ícones</span></button></div>
+@ a663a886
+J. Controvérsias históricas
+@ b2556546
+Quando começou a iconoclastia e até que ponto Leão III foi um iconoclasta ativo. Leslie Brubaker e John Haldon defendem que a maior parte dos testemunhos narrativos sobre os anos 720–730 vem de autores iconófilos posteriores e não é fiável.<sup class="fn"><a id="fnr-vi-7-1" href="#fn-vi-7-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button> A representatividade dos delegados "orientais". A natureza exata do mal-entendido franco.<sup class="fn"><a id="fnr-vi-7-2" href="#fn-vi-7-2" aria-label="Nota 2">2</a></sup>
+@ 99e6a826
+K. Legado
+@ 96b76444
+O último concílio reconhecido como ecuménico tanto pela Igreja católica como pela ortodoxa. Um momento decisivo na história da arte cristã.
+@ 8ec7f109
+Onde se passa este episódio
+@ 5b096c54
+A temporada 6 num relance
+@ 0893edce
+Por que importa hoje
+@ a850002d
+Niceia II defende os ícones e as imagens, e explica por que as igrejas ortodoxas e católicas têm o aspeto que têm.

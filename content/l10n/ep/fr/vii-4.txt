@@ -1,0 +1,51 @@
+# vii-4 · français · traduit de l’anglais avec l’aide de l’IA
+@ d27d72e3
+Léon Ier (440–461)
+@ 13ea365f q
+Léon le Grand donna la formulation ancienne la plus élaborée de la <button type="button" class="gl" data-term="primacy">primauté</button> romaine. Dans ses sermons pour l’anniversaire de sa consécration, Pierre parle et agit en son successeur. L’évêque de Rome est l’« héritier indigne » (<em>indignus heres</em>) de Pierre et exerce le soin de toutes les Églises. Dans une lettre à son vicaire à Thessalonique, il décrivit une structure graduée culminant à Rome :
+@ 7f47525b q
+…que certains, établis dans les plus grandes villes, assument une responsabilité plus étendue, par lesquels le soin de l’Église universelle converge vers l’unique siège de Pierre, et que rien nulle part ne soit séparé de sa Tête.
+@ 37719492
+Les prétentions de Léon étaient réelles et de grande portée. Elles s’exercèrent aussi surtout en Occident et en Illyricum. En Orient, son autorité était reconnue principalement quand elle soutenait l’orthodoxie orientale, comme avec le Tome, et contestée sinon, comme avec le canon 28. <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 03bfa58d
+<b>Pape Grégoire Ier</b> — Détail d’une miniature de Grégoire le Grand écrivant, inspiré par l’Esprit Saint représenté sous forme de colombe.
+@ 9e36ce14
+Gélase et les « deux pouvoirs » (494)
+@ 795d9aaa
+Pendant le schisme acacien, le pape Gélase Ier écrivit à l’empereur Anastase Ier. Sa lettre devint le texte occidental fondateur sur l’Église et l’État :
+@ b54b9a7e
+Duo quippe sunt, imperator auguste, quibus principaliter mundus hic regitur: auctoritas sacrata pontificum et regalis potestas.
+@ 929429ac q
+« Il y a deux choses, auguste empereur, par lesquelles ce monde est principalement gouverné : l’autorité sacrée des pontifes et le pouvoir royal. »
+@ 0abfee18 q
+Gélase distinguait l’<em>auctoritas</em> (autorité morale) de la <em>potestas</em> (pouvoir exécutif). Il affirmait que dans les choses sacrées l’empereur doit se soumettre aux évêques, « et surtout à l’évêque de ce siège que le Très-Haut a voulu prééminent ». La théologie politique byzantine développa au contraire l’idéal de la <em>symphōnia</em> (harmonie) entre sacerdoce et empire, exposé dans la préface de la Novelle 6 de Justinien (535).<sup class="fn"><a id="fnr-vii-4-1" href="#fn-vii-4-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev con" data-ev="con" aria-label="Preuves : Consensus savant">Consensus savant</button>
+@ 31d0680b
+La Formule d’Hormisdas (519)
+@ 0e27c6aa q
+Pour mettre fin au schisme acacien, le <button type="button" class="gl" data-term="patriarch">patriarche</button> de Constantinople Jean II (28 mars 519), suivi par la plupart des évêques orientaux, signa une formule rédigée par le pape Hormisdas.<sup class="fn"><a id="fnr-vii-4-2" href="#fn-vii-4-2" aria-label="Note 2">2</a></sup> Elle affirmait que dans le Siège apostolique « la religion catholique a toujours été gardée sans tache », en allusion à Matthieu 16,18. Les théologiens catholiques, y compris à Vatican I, la citèrent comme une reconnaissance orientale précoce de l’autorité doctrinale romaine. Les historiens orthodoxes notent qu’elle fut signée sous la pression impériale, que le patriarche Jean y ajouta une déclaration sur l’unité des sièges de l’ancienne et de la nouvelle Rome, et qu’elle n’empêcha pas la résistance orientale ultérieure. <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ caa1d1df
+<b>Pape Gélase Ier</b> — Saint Gélase Ier, pape, abbaye augustinienne du Vieux-Brno. Auteur : Josef T. Rotter (v. 1760)
+@ 5c076cd5
+Grégoire le Grand (590–604)
+@ b52753ea q
+Grégoire, ancien préfet de Rome et envoyé pontifical à Constantinople, administra une Rome dévastée par la guerre et la peste. Il envoya la mission auprès des Anglais (597). Sa <em>Règle pastorale</em> et ses <em>Dialogues</em> façonnèrent le christianisme médiéval. Il se nommait lui-même <em>servus servorum Dei</em>, « serviteur des serviteurs de Dieu ». Il protesta vivement contre le titre de « patriarche œcuménique ». Quand Euloge d’Alexandrie lui appliqua à lui-même un titre semblable, il le refusa :
+@ 9fa45e36 q
+Loin de nous les mots qui enflent la vanité et blessent la charité. … Car mon honneur est l’honneur de l’Église universelle. Mon honneur est la solide vigueur de mes frères.
+@ ed71efd9
+Les auteurs orthodoxes citent la protestation de Grégoire comme preuve que l’ancien siège romain rejetait la juridiction universelle. Les auteurs catholiques notent que Grégoire exerça aussi une autorité d’appel sur des évêques orientaux dans plusieurs cas, écrivit qu’il ne connaissait aucun évêque qui ne fût soumis au Siège apostolique si une faute était constatée, et s’opposa au titre parce qu’il semblait nier aux autres évêques leur dignité, non parce que Rome n’aurait pas eu la primauté.<sup class="fn"><a id="fnr-vii-4-3" href="#fn-vii-4-3" aria-label="Note 3">3</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Preuves : Débattu">Débattu</button>
+@ 8ec7f109
+Où se passe cet épisode
+@ 0893edce
+Pourquoi c’est important aujourd’hui
+@ 5617532b
+La théorie pontificale de Damase à Grégoire est l’arrière-plan de Vatican I et des réformes synodales actuelles de la papauté.
+@ efa0357b
+À retenir
+@ d18d73e4
+<b>Léon Ier (440–461).</b> Léon le Grand donna la formulation ancienne la plus élaborée de la primauté romaine.
+@ 980ab44d
+<b>Gélase et les « deux pouvoirs » (494).</b> Pendant le schisme acacien, le pape Gélase Ier écrivit à l’empereur Anastase Ier.
+@ 2c9bb678
+<b>La Formule d’Hormisdas (519).</b> Pour mettre fin au schisme acacien, le patriarche de Constantinople Jean II (28 mars 519), suivi par la plupart des évêques orientaux, signa une formule rédigée par le pape Hormisdas.
+@ 1486dd7f
+La saison 7 en un coup d’œil

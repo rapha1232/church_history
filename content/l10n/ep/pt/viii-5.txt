@@ -1,0 +1,65 @@
+# viii-5 · português · traduzido do inglês com ajuda de IA
+@ c7e598b4 q b=bpm:JOH.15.26
+O Credo de 381 diz que o Espírito Santo "procede do Pai" (João 15:26). A Igreja latina veio a acrescentar <em>Filioque</em>, "e [do] Filho". Esta única palavra tornou-se a questão doutrinal mais persistente entre Oriente e Ocidente. Duas perguntas estiveram sempre entrelaçadas:
+@ ca03eb7f
+A doutrina é verdadeira?
+@ 9355900a
+Tinha a Igreja ocidental o direito de a acrescentar ao credo comum?
+@ 820c3ebb
+Origens da doutrina e do acréscimo
+@ f0685cbd q
+<strong>Teologia latina.</strong> Hilário de Poitiers, Ambrósio e sobretudo Agostinho ensinaram que o Espírito procede do Pai e do Filho. Agostinho acrescentou que o Espírito procede "principalmente" (<em>principaliter</em>) do Pai, que dá ao Filho a capacidade de espirar o Espírito.<sup class="fn"><a id="fnr-viii-5-1" href="#fn-viii-5-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ ad9b86b1 q
+<strong>Teologia grega.</strong> Padres gregos como Gregório de Nissa, Cirilo de Alexandria e João Damasceno podiam falar do Espírito como vindo "pelo Filho" ou como "próprio do Filho", insistindo ao mesmo tempo em que o Pai é a única causa (<em>aitia</em>) dentro da Trindade.
+@ 47963ee6
+<strong>Máximo, o Confessor.</strong> Na sua <em>Carta a Marino</em> (c. 655), Máximo defendeu o uso romano do seu tempo. Explicou que os latinos não faziam do Filho uma causa do Espírito, mas referiam-se à saída do Espírito por meio do Filho. Sugeriu que as dificuldades vinham dos limites do vocabulário latino. Este texto é central no diálogo moderno. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 52b205bf
+<strong>Hispânia.</strong> A expressão aparece em credos associados ao III Concílio de Toledo (589), onde o rei visigodo Recaredo renunciou ao cristianismo <button type="button" class="gl" data-term="homoian">homeu</button>. A sua presença no texto original desse concílio foi posta em causa, mas a maioria dos estudiosos aceita um uso hispânico precoce. <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 5cbe8716
+<strong>Adoção franca.</strong> Os francos adotaram na sua liturgia o credo hispânico com o <button type="button" class="gl" data-term="filioque">Filioque</button> (finais do século VIII). O concílio de Friul (796/797) defendeu-o. Monges gregos acusaram de heresia monges francos de Jerusalém por o cantarem (808). O concílio de Aachen de Carlos Magno (809) pediu então ao papa Leão III que aprovasse o acréscimo.
+@ 3b60c7ad
+<strong>Recusa e adoção de Roma.</strong> Leão III aceitou a doutrina mas recusou acrescentá-la ao credo. Segundo o <em>Liber Pontificalis</em>, mandou gravar o credo sem o Filioque, em grego e em latim, em dois escudos de prata colocados em São Pedro. <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button> Roma só adotou o credo cantado com o Filioque em 1014, a pedido do imperador Henrique II, para a sua coroação por Bento VIII. A fonte é Bernão de Reichenau. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button>
+@ 924612c4
+<b>Papa Leão III</b> — Triclínio de São Leão III na basílica de Latrão
+@ 2d61b8b3
+Os argumentos
+@ 4a24abcd
+Objeções orientais (desde Fócio)
+@ d11f721b q
+<strong>Canónica.</strong> O cânone 7 de Éfeso proíbe "uma fé diferente" (Q16). Uma só Igreja não pode alterar um credo comum sem um concílio ecuménico.
+@ cfe798af
+<strong>Teológica.</strong> O Pai é a única fonte (a "monarquia" do Pai). A processão a partir de duas fontes introduz dois princípios. Fazer da processão uma propriedade partilhada pelo Pai e pelo Filho confunde as pessoas ou deixa o Espírito subordinado.
+@ b426c126 b=bpm:JOH.15.26
+<strong>Escriturística.</strong> João 15:26 diz "do Pai". Os textos sobre o Filho que "envia" o Espírito referem-se à sua missão no tempo, não à sua origem eterna.
+@ f38ac08d
+Defesa ocidental (dos carolíngios a Florença)
+@ bd5cbec2 b=bpm:GAL.4.6,JOH.16.14
+<strong>Escriturística.</strong> O Espírito é "o Espírito de seu Filho" (Gál. 4:6) e "tomará do que é meu" (João 16:14). O envio do Espírito pelo Filho reflete a sua relação eterna.
+@ 09f8a942
+<strong>Teológica.</strong> As pessoas só se distinguem por relações opostas, de modo que, se o Espírito não procedesse do Filho, o Filho e o Espírito não se distinguiriam. O Pai e o Filho espiram "como um só princípio" (Lyon II, 1274; Florença, 1439), sendo o Pai a fonte de toda a divindade.
+@ 1604920e
+<strong>Canónica.</strong> O acréscimo esclarece o credo e não muda a sua fé. O cânone 7 de Éfeso proíbe um credo contrário, não uma palavra explicativa.
+@ e3ca8e68
+Esclarecimentos modernos
+@ e8bb45da
+<strong>1995.</strong> O documento do Pontifício Conselho para a Promoção da Unidade dos Cristãos <em>As tradições grega e latina sobre a processão do Espírito Santo</em> distinguiu a <em>ekporeusis</em> grega, a origem do Espírito a partir do Pai como única fonte, da <em>processio</em> latina, um termo mais amplo. Afirmou a monarquia do Pai e o valor normativo do credo grego de 381.
+@ 870708d6
+<strong>2003.</strong> A Consulta Teológica Ortodoxa–Católica da América do Norte, em <em>O Filioque: uma questão que divide a Igreja?</em>, recomendou que a Igreja católica usasse o credo original nos textos catequéticos e litúrgicos. Propôs também que o Filioque não tem de dividir a Igreja.
+@ d9898a54
+<strong>Prática litúrgica.</strong> Em várias ocasiões os papas recitaram o credo sem o Filioque com patriarcas ortodoxos, e as Igrejas católicas orientais omitem-no habitualmente.
+@ 0a54d3fa
+<strong>Desde 2024.</strong> A questão está na ordem do dia da Comissão Mista Internacional (<a href="#vii-6">vol. VII, cap. 6</a>).<sup class="fn"><a id="fnr-viii-5-2" href="#fn-viii-5-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 0ef2c3c5
+Diagrama original: três maneiras de exprimir a origem do Espírito. Simplificado; cada tradição contém outras nuances.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ d29ab842
+O Filioque continua a ser a diferença doutrinal mais discutida entre católicos e ortodoxos, e algumas igrejas ocidentais omitem-no hoje.
+@ efa0357b
+Ideias principais
+@ 1e4485de b=bpm:JOH.15.26
+O Credo de 381 diz que o Espírito Santo &quot;procede do Pai&quot; (João 15:26).
+@ 9237e73f
+A temporada 8 num relance
