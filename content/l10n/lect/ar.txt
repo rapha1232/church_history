@@ -4200,3 +4200,453 @@ c5292f55 | السنة الأولى
 
 # Year Two
 d309f040 | السنة الثانية
+
+# Epistle
+63da79a6 | الرسالة
+
+# Gospel
+7e06a77c | الإنجيل
+
+# Departed
+7feaa282 | الراقدون
+
+# Sixth Hour
+01f95294 | الساعة السادسة
+
+# Vespers
+9bd9e458 | صلاة الغروب
+
+# 6th Hour
+6b12a437 | الساعة 6
+
+# St Theodore
+278a29cf | القديس ثيوذوروس
+
+# St Gregory
+e4a68407 | القديس غريغوريوس
+
+# St John
+29c54d5c | القديس يوحنا
+
+# Theotokos
+cf9429e7 | والدة الإله
+
+# St Mary
+47eae87f | القديسة مريم
+
+# Matins Gospel
+6b594bb3 | إنجيل السحر
+
+# Bridegroom
+bca0373a | الختن
+
+# Presanctified
+8deb9fd4 | القداس السابق تقديسه
+
+# 1st Hour
+9b7b24c4 | الساعة 1
+
+# Composite
+b9ec0f58 | مركّبة
+
+# At the Washing of the Feet
+95ece1b2 | عند غسل الأرجل
+
+# After the Washing of the Feet
+e0229a2b | بعد غسل الأرجل
+
+# 1st Passion Gospel
+79097a82 | إنجيل الآلام 1
+
+# 2nd Passion Gospel
+2b259b9c | إنجيل الآلام 2
+
+# 3rd Passion Gospel
+fbd4730b | إنجيل الآلام 3
+
+# 4th Passion Gospel
+f6abd66b | إنجيل الآلام 4
+
+# 5th Passion Gospel
+4f7a87ca | إنجيل الآلام 5
+
+# 6th Passion Gospel
+f8a262c6 | إنجيل الآلام 6
+
+# 7th Passion Gospel
+ee2b455d | إنجيل الآلام 7
+
+# 8th Passion Gospel
+405e0026 | إنجيل الآلام 8
+
+# 9th Passion Gospel
+899fd767 | إنجيل الآلام 9
+
+# 10th Passion Gospel
+1c49526e | إنجيل الآلام 10
+
+# 11th Passion Gospel
+71a6559d | إنجيل الآلام 11
+
+# 12th Passion Gospel
+5f534143 | إنجيل الآلام 12
+
+# 3rd Hour
+c231ae8e | الساعة 3
+
+# alternate
+65b9337d | بديلة
+
+# 9th Hour
+aaeeb16c | الساعة 9
+
+# Matins
+98340cb8 | السحر
+
+# Prophecy
+c5a78511 | النبوءة
+
+# Matins Epistle
+9e347e6f | رسالة السحر
+
+# 1st reading
+95a5a98f | القراءة 1
+
+# 2nd reading
+6f718721 | القراءة 2
+
+# 3rd reading
+f1153075 | القراءة 3
+
+# 4th reading
+a846a498 | القراءة 4
+
+# 5th reading
+8dfd41ad | القراءة 5
+
+# 6th reading
+c99a6c86 | القراءة 6
+
+# 7th reading
+e34cbde0 | القراءة 7
+
+# 8th reading
+98068d98 | القراءة 8
+
+# 9th reading
+d40f874d | القراءة 9
+
+# 10th reading
+f51dacb9 | القراءة 10
+
+# 11th reading
+7165451f | القراءة 11
+
+# 12th reading
+5bc0fef5 | القراءة 12
+
+# 13th reading
+00c86a02 | القراءة 13
+
+# 14th reading
+bd9cd423 | القراءة 14
+
+# 15th reading
+96e18158 | القراءة 15
+
+# Vespers Gospel
+21e30679 | إنجيل الغروب
+
+# Cross Procession
+0a157d9a | زياح الصليب
+
+# 1st Reading
+f9268347 | القراءة 1
+
+# 2nd Reading
+47e275c6 | القراءة 2
+
+# 3rd Reading
+7ee8a8b4 | القراءة 3
+
+# 4th Reading
+501c396e | القراءة 4
+
+# 5th Reading
+e720c34d | القراءة 5
+
+# 1st Matins Gospel
+cab9426c | إنجيل السحر 1
+
+# 3rd Matins Gospel
+ac785721 | إنجيل السحر 3
+
+# 4th Matins Gospel
+17fb0168 | إنجيل السحر 4
+
+# Blessing of Waters
+9c7edf1f | تبريك المياه
+
+# 7th Matins Gospel
+c3de9381 | إنجيل السحر 7
+
+# 8th Matins Gospel
+8a0ab569 | إنجيل السحر 8
+
+# 10th Matins Gospel
+e4380ed7 | إنجيل السحر 10
+
+# Departed, variant
+15ca487a | الراقدون، صيغة أخرى
+
+# Saints
+0439e9fa | القديسون
+
+# Circumcision
+053ee58c | الختانة
+
+# St Basil
+8fd5c3ab | القديس باسيليوس
+
+# St Seraphim
+a5a40d45 | القديس سيرافيم
+
+# Great Blessing of Waters
+6661050e | تبريك المياه الكبير
+
+# Theophany
+757c069a | الظهور الإلهي
+
+# Forerunner
+00d75d21 | السابق
+
+# St Theodosius
+8eb11cce | القديس ثيوذوسيوس
+
+# St Anthony
+b5897267 | القديس أنطونيوس
+
+# St Euthymius
+f2f70578 | القديس أفثيميوس
+
+# Hierarchs
+8fc3f60a | الأقمار
+
+# Meeting
+17dc9a83 | دخول الرب إلى الهيكل
+
+# St Raphael
+deb9a29f | القديس رافائيل
+
+# Martyrs
+e66c200d | الشهداء
+
+# St Innocent
+d227325e | القديس إينوكنديوس
+
+# St Tikhon
+7774fb80 | القديس تيخون
+
+# St George
+291ab8b5 | القديس جاورجيوس
+
+# St Mark
+acde3cc9 | القديس مرقس
+
+# St James
+3e6c99f6 | القديس يعقوب
+
+# St Alexis
+28774086 | القديس ألكسيس
+
+# St Simon
+e5981355 | القديس سمعان
+
+# Apostles
+c9b776d7 | الرسل
+
+# St Jude
+eed242c0 | القديس يهوذا
+
+# Athanasius
+0f220d50 | أثناسيوس
+
+# Sergius
+3bfe7b6d | سرجيوس
+
+# either Saint
+b25e7dbf | أيٌّ من القديسَين
+
+# St Vladimir
+5d8bb86e | القديس فلاديمير
+
+# Prophet Elijah
+020ffee1 | النبي إيليا
+
+# Boris and Gleb
+cd19a952 | بوريس وغليب
+
+# St Anna
+700b940e | القديسة حنّة
+
+# St Jacob
+4e695268 | القديس يعقوب
+
+# St Panteleimon
+26739c8e | القديس بندلايمون
+
+# Cross
+dbfe7362 | الصليب
+
+# At the Blessing of Waters
+dcf28247 | عند تبريك المياه
+
+# St Herman
+8a088ceb | القديس هرمان
+
+# Dormition
+81d09c21 | الرقاد
+
+# Image
+50e19fda | الصورة
+
+# St Job
+4d893e4b | القديس أيوب
+
+# New Year
+70270756 | رأس السنة
+
+# St Simeon
+356d1e5e | القديس سمعان
+
+# Church
+e72e88ea | الكنيسة
+
+# Elevation
+a514da10 | رفع الصليب
+
+# New Martyrs
+4ebfcb98 | الشهداء الجدد
+
+# St Sergius
+609a3242 | القديس سرجيوس
+
+# St Chariton
+b9fd2da2 | القديس خاريطون
+
+# Protection
+0f8cc4f3 | الحماية
+
+# St Luke
+ed9c08f8 | القديس لوقا
+
+# Earthquake
+6b850887 | الزلزال
+
+# St Demetrius
+7b96e9d0 | القديس ديمتريوس
+
+# St John Kochurov
+feecc414 | القديس يوحنا كوتشوروف
+
+# Angels
+dd242d3a | الملائكة
+
+# St John Chrysostom
+4e180a3e | القديس يوحنا الذهبي الفم
+
+# St Philip
+77f62e42 | القديس فيلبس
+
+# St Matthew
+404bbe83 | القديس متى
+
+# Entrance
+aa4bbfb3 | الدخول
+
+# St Alexander
+d38b91dc | القديس ألكسندر
+
+# St Andrew
+e907fa3c | القديس أندراوس
+
+# St Sabbas
+7159f83b | القديس سابا
+
+# St Sabas
+043533ba | القديس سابا
+
+# St Nicholas
+e08acc2d | القديس نيقولاوس
+
+# Nativity
+41519319 | الميلاد
+
+# St Stephen
+4908a436 | القديس إسطفانوس
+
+# 2nd Matins Gospel
+e4d54bcd | إنجيل السحر 2
+
+# 5th Matins Gospel
+76187ea6 | إنجيل السحر 5
+
+# 6th Matins Gospel
+bd0add2d | إنجيل السحر 6
+
+# 9th Matins Gospel
+68fdcf5c | إنجيل السحر 9
+
+# 11th Matins Gospel
+24241f2e | إنجيل السحر 11
+
+# Fathers
+100ff3b8 | الآباء
+
+# Unmercenaries
+62bcafa1 | العادمو الفضة
+
+# Forefathers
+602aa4c2 | الأجداد
+
+# 1st Hour, Prophecy
+adfca867 | الساعة 1، النبوءة
+
+# 1st Hour, Epistle
+2633c838 | الساعة 1، الرسالة
+
+# 1st Hour, Gospel
+759c17fb | الساعة 1، الإنجيل
+
+# 3rd Hour, Prophecy
+7a88090b | الساعة 3، النبوءة
+
+# 3rd Hour, Epistle
+5c93127d | الساعة 3، الرسالة
+
+# 3rd Hour, Gospel
+61cfa8cf | الساعة 3، الإنجيل
+
+# 6th Hour, Prophecy
+9e899cdc | الساعة 6، النبوءة
+
+# 6th Hour, Epistle
+10e544ab | الساعة 6، الرسالة
+
+# 6th Hour, Gospel
+b9753437 | الساعة 6، الإنجيل
+
+# 9th Hour, Prophecy
+52a33cf7 | الساعة 9، النبوءة
+
+# 9th Hour, Epistle
+47df2f9b | الساعة 9، الرسالة
+
+# 9th Hour, Gospel
+a3de5b08 | الساعة 9، الإنجيل
+
+# at Vespers
+2828b990 | في صلاة الغروب
+
+# Sunday after Nativity and Theotokos
+ef7b3233 | الأحد بعد الميلاد ووالدة الإله

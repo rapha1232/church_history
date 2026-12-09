@@ -4200,3 +4200,453 @@ c5292f55 | Año primero
 
 # Year Two
 d309f040 | Año segundo
+
+# Epistle
+63da79a6 | Epístola
+
+# Gospel
+7e06a77c | Evangelio
+
+# Departed
+7feaa282 | Difuntos
+
+# Sixth Hour
+01f95294 | Hora sexta
+
+# Vespers
+9bd9e458 | Vísperas
+
+# 6th Hour
+6b12a437 | Hora sexta
+
+# St Theodore
+278a29cf | San Teodoro
+
+# St Gregory
+e4a68407 | San Gregorio
+
+# St John
+29c54d5c | San Juan
+
+# Theotokos
+cf9429e7 | Theotokos
+
+# St Mary
+47eae87f | Santa María
+
+# Matins Gospel
+6b594bb3 | Evangelio de maitines
+
+# Bridegroom
+bca0373a | El Esposo
+
+# Presanctified
+8deb9fd4 | Presantificados
+
+# 1st Hour
+9b7b24c4 | Hora prima
+
+# Composite
+b9ec0f58 | Compuesta
+
+# At the Washing of the Feet
+95ece1b2 | En el lavatorio de los pies
+
+# After the Washing of the Feet
+e0229a2b | Después del lavatorio de los pies
+
+# 1st Passion Gospel
+79097a82 | 1.er evangelio de la Pasión
+
+# 2nd Passion Gospel
+2b259b9c | 2.º evangelio de la Pasión
+
+# 3rd Passion Gospel
+fbd4730b | 3.º evangelio de la Pasión
+
+# 4th Passion Gospel
+f6abd66b | 4.º evangelio de la Pasión
+
+# 5th Passion Gospel
+4f7a87ca | 5.º evangelio de la Pasión
+
+# 6th Passion Gospel
+f8a262c6 | 6.º evangelio de la Pasión
+
+# 7th Passion Gospel
+ee2b455d | 7.º evangelio de la Pasión
+
+# 8th Passion Gospel
+405e0026 | 8.º evangelio de la Pasión
+
+# 9th Passion Gospel
+899fd767 | 9.º evangelio de la Pasión
+
+# 10th Passion Gospel
+1c49526e | 10.º evangelio de la Pasión
+
+# 11th Passion Gospel
+71a6559d | 11.º evangelio de la Pasión
+
+# 12th Passion Gospel
+5f534143 | 12.º evangelio de la Pasión
+
+# 3rd Hour
+c231ae8e | Hora tercia
+
+# alternate
+65b9337d | alternativa
+
+# 9th Hour
+aaeeb16c | Hora nona
+
+# Matins
+98340cb8 | Maitines
+
+# Prophecy
+c5a78511 | Profecía
+
+# Matins Epistle
+9e347e6f | Epístola de maitines
+
+# 1st reading
+95a5a98f | 1.ª lectura
+
+# 2nd reading
+6f718721 | 2.ª lectura
+
+# 3rd reading
+f1153075 | 3.ª lectura
+
+# 4th reading
+a846a498 | 4.ª lectura
+
+# 5th reading
+8dfd41ad | 5.ª lectura
+
+# 6th reading
+c99a6c86 | 6.ª lectura
+
+# 7th reading
+e34cbde0 | 7.ª lectura
+
+# 8th reading
+98068d98 | 8.ª lectura
+
+# 9th reading
+d40f874d | 9.ª lectura
+
+# 10th reading
+f51dacb9 | 10.ª lectura
+
+# 11th reading
+7165451f | 11.ª lectura
+
+# 12th reading
+5bc0fef5 | 12.ª lectura
+
+# 13th reading
+00c86a02 | 13.ª lectura
+
+# 14th reading
+bd9cd423 | 14.ª lectura
+
+# 15th reading
+96e18158 | 15.ª lectura
+
+# Vespers Gospel
+21e30679 | Evangelio de vísperas
+
+# Cross Procession
+0a157d9a | Procesión de la Cruz
+
+# 1st Reading
+f9268347 | 1.ª lectura
+
+# 2nd Reading
+47e275c6 | 2.ª lectura
+
+# 3rd Reading
+7ee8a8b4 | 3.ª lectura
+
+# 4th Reading
+501c396e | 4.ª lectura
+
+# 5th Reading
+e720c34d | 5.ª lectura
+
+# 1st Matins Gospel
+cab9426c | 1.er evangelio de maitines
+
+# 3rd Matins Gospel
+ac785721 | 3.º evangelio de maitines
+
+# 4th Matins Gospel
+17fb0168 | 4.º evangelio de maitines
+
+# Blessing of Waters
+9c7edf1f | Bendición de las aguas
+
+# 7th Matins Gospel
+c3de9381 | 7.º evangelio de maitines
+
+# 8th Matins Gospel
+8a0ab569 | 8.º evangelio de maitines
+
+# 10th Matins Gospel
+e4380ed7 | 10.º evangelio de maitines
+
+# Departed, variant
+15ca487a | Difuntos, variante
+
+# Saints
+0439e9fa | Santos
+
+# Circumcision
+053ee58c | Circuncisión
+
+# St Basil
+8fd5c3ab | San Basilio
+
+# St Seraphim
+a5a40d45 | San Serafín
+
+# Great Blessing of Waters
+6661050e | Gran bendición de las aguas
+
+# Theophany
+757c069a | Teofanía
+
+# Forerunner
+00d75d21 | El Precursor
+
+# St Theodosius
+8eb11cce | San Teodosio
+
+# St Anthony
+b5897267 | San Antonio
+
+# St Euthymius
+f2f70578 | San Eutimio
+
+# Hierarchs
+8fc3f60a | Jerarcas
+
+# Meeting
+17dc9a83 | Encuentro
+
+# St Raphael
+deb9a29f | San Rafael
+
+# Martyrs
+e66c200d | Mártires
+
+# St Innocent
+d227325e | San Inocencio
+
+# St Tikhon
+7774fb80 | San Tijón
+
+# St George
+291ab8b5 | San Jorge
+
+# St Mark
+acde3cc9 | San Marcos
+
+# St James
+3e6c99f6 | San Santiago
+
+# St Alexis
+28774086 | San Alexis
+
+# St Simon
+e5981355 | San Simón
+
+# Apostles
+c9b776d7 | Apóstoles
+
+# St Jude
+eed242c0 | San Judas
+
+# Athanasius
+0f220d50 | Atanasio
+
+# Sergius
+3bfe7b6d | Sergio
+
+# either Saint
+b25e7dbf | cualquiera de los dos santos
+
+# St Vladimir
+5d8bb86e | San Vladimiro
+
+# Prophet Elijah
+020ffee1 | Profeta Elías
+
+# Boris and Gleb
+cd19a952 | Borís y Gleb
+
+# St Anna
+700b940e | Santa Ana
+
+# St Jacob
+4e695268 | San Jacobo
+
+# St Panteleimon
+26739c8e | San Pantaleón
+
+# Cross
+dbfe7362 | Cruz
+
+# At the Blessing of Waters
+dcf28247 | En la bendición de las aguas
+
+# St Herman
+8a088ceb | San Germán
+
+# Dormition
+81d09c21 | Dormición
+
+# Image
+50e19fda | Imagen
+
+# St Job
+4d893e4b | San Job
+
+# New Year
+70270756 | Año Nuevo
+
+# St Simeon
+356d1e5e | San Simeón
+
+# Church
+e72e88ea | Iglesia
+
+# Elevation
+a514da10 | Exaltación
+
+# New Martyrs
+4ebfcb98 | Nuevos mártires
+
+# St Sergius
+609a3242 | San Sergio
+
+# St Chariton
+b9fd2da2 | San Caritón
+
+# Protection
+0f8cc4f3 | Protección
+
+# St Luke
+ed9c08f8 | San Lucas
+
+# Earthquake
+6b850887 | Terremoto
+
+# St Demetrius
+7b96e9d0 | San Demetrio
+
+# St John Kochurov
+feecc414 | San Juan Kochurov
+
+# Angels
+dd242d3a | Ángeles
+
+# St John Chrysostom
+4e180a3e | San Juan Crisóstomo
+
+# St Philip
+77f62e42 | San Felipe
+
+# St Matthew
+404bbe83 | San Mateo
+
+# Entrance
+aa4bbfb3 | Entrada
+
+# St Alexander
+d38b91dc | San Alejandro
+
+# St Andrew
+e907fa3c | San Andrés
+
+# St Sabbas
+7159f83b | San Sabas
+
+# St Sabas
+043533ba | San Sabas
+
+# St Nicholas
+e08acc2d | San Nicolás
+
+# Nativity
+41519319 | Natividad
+
+# St Stephen
+4908a436 | San Esteban
+
+# 2nd Matins Gospel
+e4d54bcd | 2.º evangelio de maitines
+
+# 5th Matins Gospel
+76187ea6 | 5.º evangelio de maitines
+
+# 6th Matins Gospel
+bd0add2d | 6.º evangelio de maitines
+
+# 9th Matins Gospel
+68fdcf5c | 9.º evangelio de maitines
+
+# 11th Matins Gospel
+24241f2e | 11.º evangelio de maitines
+
+# Fathers
+100ff3b8 | Padres
+
+# Unmercenaries
+62bcafa1 | Anárgiros
+
+# Forefathers
+602aa4c2 | Antepasados
+
+# 1st Hour, Prophecy
+adfca867 | Hora prima, profecía
+
+# 1st Hour, Epistle
+2633c838 | Hora prima, epístola
+
+# 1st Hour, Gospel
+759c17fb | Hora prima, evangelio
+
+# 3rd Hour, Prophecy
+7a88090b | Hora tercia, profecía
+
+# 3rd Hour, Epistle
+5c93127d | Hora tercia, epístola
+
+# 3rd Hour, Gospel
+61cfa8cf | Hora tercia, evangelio
+
+# 6th Hour, Prophecy
+9e899cdc | Hora sexta, profecía
+
+# 6th Hour, Epistle
+10e544ab | Hora sexta, epístola
+
+# 6th Hour, Gospel
+b9753437 | Hora sexta, evangelio
+
+# 9th Hour, Prophecy
+52a33cf7 | Hora nona, profecía
+
+# 9th Hour, Epistle
+47df2f9b | Hora nona, epístola
+
+# 9th Hour, Gospel
+a3de5b08 | Hora nona, evangelio
+
+# at Vespers
+2828b990 | en vísperas
+
+# Sunday after Nativity and Theotokos
+ef7b3233 | Domingo después de la Natividad y Theotokos

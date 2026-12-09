@@ -4200,3 +4200,453 @@ c5292f55 | Année un
 
 # Year Two
 d309f040 | Année deux
+
+# Epistle
+63da79a6 | Épître
+
+# Gospel
+7e06a77c | Évangile
+
+# Departed
+7feaa282 | Défunts
+
+# Sixth Hour
+01f95294 | Sexte
+
+# Vespers
+9bd9e458 | Vêpres
+
+# 6th Hour
+6b12a437 | Sexte
+
+# St Theodore
+278a29cf | Saint Théodore
+
+# St Gregory
+e4a68407 | Saint Grégoire
+
+# St John
+29c54d5c | Saint Jean
+
+# Theotokos
+cf9429e7 | Theotokos
+
+# St Mary
+47eae87f | Sainte Marie
+
+# Matins Gospel
+6b594bb3 | Évangile des matines
+
+# Bridegroom
+bca0373a | L’Époux
+
+# Presanctified
+8deb9fd4 | Présanctifiés
+
+# 1st Hour
+9b7b24c4 | Prime
+
+# Composite
+b9ec0f58 | Composite
+
+# At the Washing of the Feet
+95ece1b2 | Au lavement des pieds
+
+# After the Washing of the Feet
+e0229a2b | Après le lavement des pieds
+
+# 1st Passion Gospel
+79097a82 | 1er évangile de la Passion
+
+# 2nd Passion Gospel
+2b259b9c | 2e évangile de la Passion
+
+# 3rd Passion Gospel
+fbd4730b | 3e évangile de la Passion
+
+# 4th Passion Gospel
+f6abd66b | 4e évangile de la Passion
+
+# 5th Passion Gospel
+4f7a87ca | 5e évangile de la Passion
+
+# 6th Passion Gospel
+f8a262c6 | 6e évangile de la Passion
+
+# 7th Passion Gospel
+ee2b455d | 7e évangile de la Passion
+
+# 8th Passion Gospel
+405e0026 | 8e évangile de la Passion
+
+# 9th Passion Gospel
+899fd767 | 9e évangile de la Passion
+
+# 10th Passion Gospel
+1c49526e | 10e évangile de la Passion
+
+# 11th Passion Gospel
+71a6559d | 11e évangile de la Passion
+
+# 12th Passion Gospel
+5f534143 | 12e évangile de la Passion
+
+# 3rd Hour
+c231ae8e | Tierce
+
+# alternate
+65b9337d | au choix
+
+# 9th Hour
+aaeeb16c | None
+
+# Matins
+98340cb8 | Matines
+
+# Prophecy
+c5a78511 | Prophétie
+
+# Matins Epistle
+9e347e6f | Épître des matines
+
+# 1st reading
+95a5a98f | 1re lecture
+
+# 2nd reading
+6f718721 | 2e lecture
+
+# 3rd reading
+f1153075 | 3e lecture
+
+# 4th reading
+a846a498 | 4e lecture
+
+# 5th reading
+8dfd41ad | 5e lecture
+
+# 6th reading
+c99a6c86 | 6e lecture
+
+# 7th reading
+e34cbde0 | 7e lecture
+
+# 8th reading
+98068d98 | 8e lecture
+
+# 9th reading
+d40f874d | 9e lecture
+
+# 10th reading
+f51dacb9 | 10e lecture
+
+# 11th reading
+7165451f | 11e lecture
+
+# 12th reading
+5bc0fef5 | 12e lecture
+
+# 13th reading
+00c86a02 | 13e lecture
+
+# 14th reading
+bd9cd423 | 14e lecture
+
+# 15th reading
+96e18158 | 15e lecture
+
+# Vespers Gospel
+21e30679 | Évangile des vêpres
+
+# Cross Procession
+0a157d9a | Procession de la Croix
+
+# 1st Reading
+f9268347 | 1re lecture
+
+# 2nd Reading
+47e275c6 | 2e lecture
+
+# 3rd Reading
+7ee8a8b4 | 3e lecture
+
+# 4th Reading
+501c396e | 4e lecture
+
+# 5th Reading
+e720c34d | 5e lecture
+
+# 1st Matins Gospel
+cab9426c | 1er évangile des matines
+
+# 3rd Matins Gospel
+ac785721 | 3e évangile des matines
+
+# 4th Matins Gospel
+17fb0168 | 4e évangile des matines
+
+# Blessing of Waters
+9c7edf1f | Bénédiction des eaux
+
+# 7th Matins Gospel
+c3de9381 | 7e évangile des matines
+
+# 8th Matins Gospel
+8a0ab569 | 8e évangile des matines
+
+# 10th Matins Gospel
+e4380ed7 | 10e évangile des matines
+
+# Departed, variant
+15ca487a | Défunts, variante
+
+# Saints
+0439e9fa | Saints
+
+# Circumcision
+053ee58c | Circoncision
+
+# St Basil
+8fd5c3ab | Saint Basile
+
+# St Seraphim
+a5a40d45 | Saint Séraphin
+
+# Great Blessing of Waters
+6661050e | Grande bénédiction des eaux
+
+# Theophany
+757c069a | Théophanie
+
+# Forerunner
+00d75d21 | Le Précurseur
+
+# St Theodosius
+8eb11cce | Saint Théodose
+
+# St Anthony
+b5897267 | Saint Antoine
+
+# St Euthymius
+f2f70578 | Saint Euthyme
+
+# Hierarchs
+8fc3f60a | Hiérarques
+
+# Meeting
+17dc9a83 | Rencontre
+
+# St Raphael
+deb9a29f | Saint Raphaël
+
+# Martyrs
+e66c200d | Martyrs
+
+# St Innocent
+d227325e | Saint Innocent
+
+# St Tikhon
+7774fb80 | Saint Tikhon
+
+# St George
+291ab8b5 | Saint Georges
+
+# St Mark
+acde3cc9 | Saint Marc
+
+# St James
+3e6c99f6 | Saint Jacques
+
+# St Alexis
+28774086 | Saint Alexis
+
+# St Simon
+e5981355 | Saint Simon
+
+# Apostles
+c9b776d7 | Apôtres
+
+# St Jude
+eed242c0 | Saint Jude
+
+# Athanasius
+0f220d50 | Athanase
+
+# Sergius
+3bfe7b6d | Serge
+
+# either Saint
+b25e7dbf | l’un ou l’autre saint
+
+# St Vladimir
+5d8bb86e | Saint Vladimir
+
+# Prophet Elijah
+020ffee1 | Prophète Élie
+
+# Boris and Gleb
+cd19a952 | Boris et Gleb
+
+# St Anna
+700b940e | Sainte Anne
+
+# St Jacob
+4e695268 | Saint Jacob
+
+# St Panteleimon
+26739c8e | Saint Pantéléimon
+
+# Cross
+dbfe7362 | Croix
+
+# At the Blessing of Waters
+dcf28247 | À la bénédiction des eaux
+
+# St Herman
+8a088ceb | Saint Germain
+
+# Dormition
+81d09c21 | Dormition
+
+# Image
+50e19fda | Image
+
+# St Job
+4d893e4b | Saint Job
+
+# New Year
+70270756 | Nouvel An
+
+# St Simeon
+356d1e5e | Saint Syméon
+
+# Church
+e72e88ea | Église
+
+# Elevation
+a514da10 | Exaltation
+
+# New Martyrs
+4ebfcb98 | Nouveaux martyrs
+
+# St Sergius
+609a3242 | Saint Serge
+
+# St Chariton
+b9fd2da2 | Saint Chariton
+
+# Protection
+0f8cc4f3 | Protection
+
+# St Luke
+ed9c08f8 | Saint Luc
+
+# Earthquake
+6b850887 | Tremblement de terre
+
+# St Demetrius
+7b96e9d0 | Saint Démétrios
+
+# St John Kochurov
+feecc414 | Saint Jean Kotchourov
+
+# Angels
+dd242d3a | Anges
+
+# St John Chrysostom
+4e180a3e | Saint Jean Chrysostome
+
+# St Philip
+77f62e42 | Saint Philippe
+
+# St Matthew
+404bbe83 | Saint Matthieu
+
+# Entrance
+aa4bbfb3 | Entrée
+
+# St Alexander
+d38b91dc | Saint Alexandre
+
+# St Andrew
+e907fa3c | Saint André
+
+# St Sabbas
+7159f83b | Saint Sabbas
+
+# St Sabas
+043533ba | Saint Sabas
+
+# St Nicholas
+e08acc2d | Saint Nicolas
+
+# Nativity
+41519319 | Nativité
+
+# St Stephen
+4908a436 | Saint Étienne
+
+# 2nd Matins Gospel
+e4d54bcd | 2e évangile des matines
+
+# 5th Matins Gospel
+76187ea6 | 5e évangile des matines
+
+# 6th Matins Gospel
+bd0add2d | 6e évangile des matines
+
+# 9th Matins Gospel
+68fdcf5c | 9e évangile des matines
+
+# 11th Matins Gospel
+24241f2e | 11e évangile des matines
+
+# Fathers
+100ff3b8 | Pères
+
+# Unmercenaries
+62bcafa1 | Anargyres
+
+# Forefathers
+602aa4c2 | Ancêtres
+
+# 1st Hour, Prophecy
+adfca867 | Prime, prophétie
+
+# 1st Hour, Epistle
+2633c838 | Prime, épître
+
+# 1st Hour, Gospel
+759c17fb | Prime, évangile
+
+# 3rd Hour, Prophecy
+7a88090b | Tierce, prophétie
+
+# 3rd Hour, Epistle
+5c93127d | Tierce, épître
+
+# 3rd Hour, Gospel
+61cfa8cf | Tierce, évangile
+
+# 6th Hour, Prophecy
+9e899cdc | Sexte, prophétie
+
+# 6th Hour, Epistle
+10e544ab | Sexte, épître
+
+# 6th Hour, Gospel
+b9753437 | Sexte, évangile
+
+# 9th Hour, Prophecy
+52a33cf7 | None, prophétie
+
+# 9th Hour, Epistle
+47df2f9b | None, épître
+
+# 9th Hour, Gospel
+a3de5b08 | None, évangile
+
+# at Vespers
+2828b990 | aux vêpres
+
+# Sunday after Nativity and Theotokos
+ef7b3233 | Dimanche après la Nativité et Theotokos
