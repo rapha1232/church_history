@@ -4650,3 +4650,870 @@ a3de5b08 | Hora nona, evangelho
 
 # Sunday after Nativity and Theotokos
 ef7b3233 | Domingo depois da Natividade e Theotokos
+
+# Presanctified Liturgy
+105a22a2 | Liturgia dos Pré-santificados
+
+# Prophet Malachi
+acef5c89 | Profeta Malaquias
+
+# Synaxis of Seventy Apostles
+071a559e | Sinaxe dos Setenta Apóstolos
+
+# Ven. George the Chozebite
+d11117ae | Venerável Jorge Cozebita
+
+# Martyr Polyeuctus of Melitene in Armenia
+2c688378 | Mártir Polieucto de Melitene na Arménia
+
+# St Gregory of Nyssa
+add886ef | São Gregório de Nissa
+
+# St Sava, Archbishop of Serbua
+9dd13d07 | São Sava, arcebispo da Sérvia
+
+# Martyrs Hermylus and Stratonicus
+1fba7af9 | Mártires Hermilo e Estratónico
+
+# St Nino of Georgia
+43f5c513 | Santa Nino da Geórgia
+
+# Ven. Paul of Thebes and John Calabytes
+b51d87dd | Veneráveis Paulo de Tebas e João Calibita
+
+# Veneration of Chains of Apostle Peter
+e440c903 | Veneração das correntes do apóstolo Pedro
+
+# Ss Athanasius the Great and Cyril of Alexandria
+1b0f252f | Santos Atanásio, o Grande, e Cirilo de Alexandria
+
+# Ven. Macarius the Great
+d59ac6da | Venerável Macário, o Grande
+
+# Ven. Maximus the Confessor
+f3d194be | Venerável Máximo, o Confessor
+
+# Apostle Timothy of the Seventy
+4cc4a43a | Apóstolo Timóteo dos Setenta
+
+# Hieromartyr Clement and Martyr Agathangel
+acc0aa48 | Hieromártir Clemente e mártir Agatângelo
+
+# Ven. Xenia of Rome
+28560c24 | Venerável Xénia de Roma
+
+# Ven. Xenophon and Mary
+d7e5a9d6 | Veneráveis Xenofonte e Maria
+
+# Ven. Ephrem the Syrian
+6fb9f732 | Venerável Efrém, o Sírio
+
+# Trans. Rel. Ignatius the Godbearer
+4e822af0 | Trasladação das relíquias de Inácio, o Teóforo
+
+# Unmercenaries Cyrus and John
+8f145501 | Anárgiros Ciro e João
+
+# Martyr Tryphon
+99484022 | Mártir Trifão
+
+# Righteous Simeon the Godbearer and Anna the Prophetess
+892c640d | Justo Simeão, o Teóforo, e Ana, a profetisa
+
+# Ven. Isidore of Pelusium
+89ec0a58 | Venerável Isidoro de Pelúsio
+
+# St Bucolus, Bishop of Smyrna
+c877738c | São Búcolo, bispo de Esmirna
+
+# St Parthenius, Bishop of Lampsacus
+1512e6e4 | São Parténio, bispo de Lâmpsaco
+
+# Greatmartyr Theodore Stratelates
+5a84ad2e | Grande mártir Teodoro Estratelata
+
+# Martyr Nicephorus of Antioch
+91c21af9 | Mártir Nicéforo de Antioquia
+
+# Hieromartyr Haralambos
+72b7fc9f | Hieromártir Haralambos
+
+# Ven. Dimitry of Priluk
+680cabac | Venerável Dimitri de Priluki
+
+# St Aleksy, Metr. of All Russia
+ac9fb61d | Santo Aleixo, metropolita de toda a Rússia
+
+# Ven. Martinian of Caesarea
+d7120a42 | Venerável Martiniano de Cesareia
+
+# St Cyril, Teacher of the Slavs
+4c23910c | São Cirilo, mestre dos eslavos
+
+# Apostle Onesimus of the Seventy
+d301a876 | Apóstolo Onésimo dos Setenta
+
+# Martyr Pamphylius and His Companions
+40465939 | Mártir Pânfilo e os seus companheiros
+
+# Greatmartyr Theodore Tyro
+5256538f | Grande mártir Teodoro Tiro
+
+# St Leo the Great, Pope of Rome
+8b9ef0be | São Leão Magno, papa de Roma
+
+# Apostles of the Seventy Archippus and Philemon
+d6d4e92f | Apóstolos dos Setenta Arquipo e Filémon
+
+# St Leo, Bishop of Catania
+66045eea | São Leão, bispo de Catânia
+
+# Ven. Timothy of Symbola
+5f978a6a | Venerável Timóteo de Símbola
+
+# Unc. Rel. Holy Martyrs at Gate of Eugenius
+1fd5f27c | Descoberta das relíquias dos santos mártires da porta de Eugénio
+
+# Hieromartyr Polycarp, Bishop of Smyrna
+7db5abfa | Hieromártir Policarpo, bispo de Esmirna
+
+# St Tarasius, Abp. of Constantinople
+40edac9a | São Tarásio, arcebispo de Constantinopla
+
+# St Porphyrius, Bishop of Gaza
+e818bf0c | São Porfírio, bispo de Gaza
+
+# Ven. Basil the Confessor
+9946fe57 | Venerável Basílio, o Confessor
+
+# Ven. John Cassian
+dbc4b067 | Venerável João Cassiano
+
+# Martyr Eudoxia of Heliopolis
+4d7440df | Mártir Eudóxia de Heliópolis
+
+# Hieromartyr Theodotus, Bishop of Cyrenia; St Arseny, Bishop of Tver
+651506e9 | Hieromártir Teódoto, bispo de Cirénia; Santo Arsénio, bispo de Tver
+
+# Martyrs Eutropius, Cleonicus and Basiliscus
+410e81d7 | Mártires Eutrópio, Cleónico e Basilisco
+
+# Ven. Gerasimus of the Jordan
+cc31e497 | Venerável Gerásimo do Jordão
+
+# Martyr Conon of Isauria
+d198d017 | Mártir Cónon da Isáuria
+
+# Forty-two Martyrs of Ammoria
+a975c9d0 | Quarenta e dois mártires de Amório
+
+# Seven Hieromartyrs of Cherson
+07d3ecb5 | Sete hieromártires de Quersoneso
+
+# St Theophylactus, Bishop of Nicomedia
+a7c20849 | São Teofilacto, bispo de Nicomédia
+
+# Martyr Quadratus and Companions
+b4408fa7 | Mártir Quadrato e companheiros
+
+# St Euthymius, Bishop of Novgorod
+22f040bf | Santo Eutímio, bispo de Novgorod
+
+# Ven. Theophanes the Confessor
+8c474ac8 | Venerável Teófanes, o Confessor
+
+# Trans. Rel. Nicephorus, Patr. Constantinopole
+86ecaae6 | Trasladação das relíquias de Nicéforo, patriarca de Constantinopla
+
+# Ven. Benedict of Nursia
+c7a16d8c | Venerável Bento de Núrsia
+
+# Martyr Agapius and Seven with Him
+edb06cf3 | Mártir Agápio e os sete com ele
+
+# Martyr Sabinas of Egypt
+ba5f4a83 | Mártir Sabino do Egito
+
+# Ven. Makary of Kalyazinsk
+1f91f007 | Venerável Macário de Kaliazin
+
+# St Cyril, Archbishop of Jerusalem
+febd68a3 | São Cirilo, arcebispo de Jerusalém
+
+# Martyrs Chrysanthius and Daria
+8badc5b5 | Mártires Crisanto e Dária
+
+# Holy Fathers Slain at St Sabbas Monastery
+8baa8c43 | Santos padres mortos no mosteiro de São Sabas
+
+# St James the Confessor of Catania
+f487e451 | São Tiago, o Confessor, de Catânia
+
+# Hieromartyr Basil of Ancyra
+0ffff7a4 | Hieromártir Basílio de Ancira
+
+# Martyr Nikon and 199 Disciples
+72b9c1ff | Mártir Nícon e 199 discípulos
+
+# Leavetaking of Annunciation; Synaxis of Archangel Gabriel
+d3010ae0 | Despedida da Anunciação; Sinaxe do arcanjo Gabriel
+
+# Martyr Matrona of Thessalonica
+ffef0800 | Mártir Matrona de Tessalónica
+
+# Ven. Hilarion the New
+701c3a40 | Venerável Hilarião, o Novo
+
+# Hieromartyr Mark, Bishop of Anthusa
+a1b54d4d | Hieromártir Marcos, bispo de Aretusa
+
+# Ven. John Climacus
+271d2ea7 | Venerável João Clímaco
+
+# Ven. Euthymius of Suzdal
+1e41156c | Venerável Eutímio de Súzdal
+
+# Ven. Titus the Wonderworker
+a8a456df | Venerável Tito, o Taumaturgo
+
+# Ven. Nicetas the Confessor
+2067fbf3 | Venerável Nicetas, o Confessor
+
+# Ven. Joseph the Hymnographer
+d67c2984 | Venerável José, o Hinógrafo
+
+# Martyrs Agathopedes, Theodulus and Their Companions
+360542ff | Mártires Agatópode, Teódulo e os seus companheiros
+
+# St Methodius, Enilightener of the Slavs
+37bdaaf3 | São Metódio, iluminador dos eslavos
+
+# Apostles of the Seventy Herodion, Agabus, Asyncritus, Rufuf, Phlegon, Hermes
+beb0e511 | Apóstolos dos Setenta Herodião, Ágabo, Assíncrito, Rufo, Flegonte e Hermes
+
+# Martyr Eupsychius of Caesarea in Cappadocia
+b86e8e15 | Mártir Eupsíquio de Cesareia da Capadócia
+
+# Martyrs Terence, Pompeius, Africanus and Companions
+8959af1a | Mártires Terêncio, Pompeu, Africano e companheiros
+
+# Hieromartyr Antipas, Bishop of Pergamum
+108a2ab8 | Hieromártir Antipas, bispo de Pérgamo
+
+# St Basil the Confessor, Bishop of Parium
+0835b8a3 | São Basílio, o Confessor, bispo de Pário
+
+# Hieromartyr Artemon, Presbyter of Laodicea
+4d03eba9 | Hieromártir Artémon, presbítero de Laodiceia
+
+# St Martin the Confessor, Pope of Rome
+be56dfef | São Martinho, o Confessor, papa de Roma
+
+# Apostles of the Seventy Aristarchus, Pudens and Trophimus
+7f501103 | Apóstolos dos Setenta Aristarco, Pudente e Trófimo
+
+# Virgin Martyrs Agape, Irene and Chionia
+4426c1a7 | Virgens mártires Ágape, Irene e Quiónia
+
+# Ven. Zosima of Solovetsk
+6fafc515 | Venerável Zósimo de Solovki
+
+# Ven. John, Disciple of Gregory Decapolites
+714859b5 | Venerável João, discípulo de Gregório Decapolita
+
+# Ven. John of Ancient Caves in Palestine
+9107942f | Venerável João das Antigas Grutas da Palestina
+
+# Ven. Theodore Trichinas
+75ba76e1 | Venerável Teodoro Triquinas
+
+# Hieromartyr Januarius and Companions
+f02e16bc | Hieromártir Januário e companheiros
+
+# St Theodore the Sykeote
+f01014dc | São Teodoro de Siceão
+
+# Martyr Sabbas Stratelates
+72842758 | Mártir Sabas Estratelata
+
+# St Stephen, Bishop of Perm
+fb7b3aee | Santo Estêvão, bispo de Perm
+
+# Hieromartyr Simeon, Kinsman of the Lord
+72f41847 | Hieromártir Simeão, parente do Senhor
+
+# Apostles Jason and Sosipater of the Seventy
+409cefb1 | Apóstolos Jasão e Sosípatro dos Setenta
+
+# Nine Martyrs at Cyzicus
+7a720140 | Nove mártires de Cízico
+
+# Prophet Jeremiah; Ven. Paphnutius of Borovsk
+a40a4f33 | Profeta Jeremias; Venerável Pafnúcio de Borovsk
+
+# St Athanasius the Great, Patr. of Alexandria
+79087d2d | Santo Atanásio, o Grande, patriarca de Alexandria
+
+# Virgin Martyr Pelagia of Tarsus
+fdffc9c1 | Virgem mártir Pelágia de Tarso
+
+# Great Martyr Irene of Thessalonica
+d6d9e782 | Grande mártir Irene de Tessalónica
+
+# Righteous Job the Longsuffering
+680a430d | Justo Job, o Paciente
+
+# Prophet Isaiah; Trans. Rel. St Nicholas the Wonderworker
+e19451c8 | Profeta Isaías; Trasladação das relíquias de São Nicolau, o Taumaturgo
+
+# St Epiphanius, Bishop of Cyprus
+301bb284 | Santo Epifânio, bispo de Chipre
+
+# Virgin Martyr Glyceria
+3d9be1b9 | Virgem mártir Glicéria
+
+# Ven. Isidore, Fool-for-Christ of Rostov
+4e10e057 | Venerável Isidoro, louco por Cristo de Rostov
+
+# Ven. Pachomius the Great; Slain Crown Prince Dimitry of Moscow
+c5f20578 | Venerável Pacómio, o Grande; Tsarevich Dimitri de Moscovo, assassinado
+
+# Ven. Theodore the Sanctified; Trans. Rel. Ephraim, Abbot of Perekop
+bee51b2b | Venerável Teodoro, o Santificado; Trasladação das relíquias de Efrém, abade de Perekop
+
+# Apostle Andronicus of the Seventy
+32bb11ef | Apóstolo Andronico dos Setenta
+
+# Martyr Theodotus of Ancyra
+058b4d24 | Mártir Teódoto de Ancira
+
+# Hieromartyr Patrick, Bishop of Prussa
+3fc9a000 | Hieromártir Patrício, bispo de Prusa
+
+# Unc. Rel. St Aleksy, Metropolitan of Kiev
+c6708c69 | Descoberta das relíquias de Santo Aleixo, metropolita de Kiev
+
+# Martyr Basiliscus, Bishop of Comana
+b0ec0a0b | Mártir Basilisco, bispo de Comana
+
+# St Michael the Confessor; Unc. Rel. St Leonty, Bishop of Rostov
+c0776eca | São Miguel, o Confessor; Descoberta das relíquias de São Leôncio, bispo de Rostov
+
+# Ven. Simeon the Stylite; Ven. Nikita the Stylite
+61a02ad9 | Venerável Simeão, o Estilita; Venerável Nicetas, o Estilita
+
+# Apostles Carpus and Alphaeus of the Seventy
+5b6f4f7e | Apóstolos Carpo e Alfeu dos Setenta
+
+# Hieromartyr Therapon; Trans. Rel. Ven. Nilus of Stolbensk
+80af2d68 | Hieromártir Terapão; Trasladação das relíquias do venerável Nilo de Stolobny
+
+# St Nicetas, Bishop of Chalcedon; St Ignaty, Bishop of Rostov
+560a48cb | São Nicetas, bispo de Calcedónia; Santo Inácio, bispo de Rostov
+
+# Virgin Martyr Theodosia of Tyre; Rep. Bl. John of Ustiug
+927aa19b | Virgem mártir Teodósia de Tiro; Trânsito do bem-aventurado João de Ústiug
+
+# Ven. Isaac, Founder of Dalmatian Monastery
+016e3412 | Venerável Isaac, fundador do mosteiro de Dalmácio
+
+# Apostle Hermes of the Seventy
+6a61121b | Apóstolo Hermes dos Setenta
+
+# Martyr Justin the Philosopher
+e989653f | Mártir Justino, o Filósofo
+
+# St Nicephorus the Confessor
+cf1d5024 | São Nicéforo, o Confessor
+
+# Martyr Lucillian and His Companions
+b6db4ff5 | Mártir Luciliano e os seus companheiros
+
+# St Metrophanes, First Patriarch of Constantinople
+617f6d40 | São Metrófanes, primeiro patriarca de Constantinopla
+
+# Hieromartyr Dorotheus, Bishop of Tyre
+4895cf71 | Hieromártir Doroteu, bispo de Tiro
+
+# Ven. Bessarion the Wonderworker of Egypt
+ff76346d | Venerável Bessarião, o Taumaturgo do Egito
+
+# Hieromartyr Theodotus, Bishop of Ancyra
+55b191af | Hieromártir Teódoto, bispo de Ancira
+
+# Trans. Rel. Theodore Stratelates
+47c5bdb6 | Trasladação das relíquias de Teodoro Estratelata
+
+# St Cyril of Alexandria; Ven. Kirill of Belozersk
+7d71c4e6 | São Cirilo de Alexandria; Venerável Cirilo de Belozersk
+
+# Hieromartyr Timothy, Bishop of Prussa
+3b439dfb | Hieromártir Timóteo, bispo de Prusa
+
+# Ven. Onuphrius the Great
+30046a93 | Venerável Onofre, o Grande
+
+# Martyr Aquilina of Byblos
+e872f5ab | Mártir Aquilina de Biblos
+
+# Prophet Elisha
+8253097e | Profeta Eliseu
+
+# Prophet Amos; St Jonah, Metr. of Moscow
+8ae34861 | Profeta Amós; São Jonas, metropolita de Moscovo
+
+# St Tycho, Bishop of Amathus
+8013e93a | São Tíquon, bispo de Amatunte
+
+# Martyrs Manuel, Sabel, Ismael of Persia
+b54a0346 | Mártires Manuel, Sabel e Ismael da Pérsia
+
+# Martyr Leontius and Companions
+071c6840 | Mártir Leôncio e companheiros
+
+# Hieromartyr Methodius, Bishop of Patar
+59fed80d | Hieromártir Metódio, bispo de Pátara
+
+# Martyr Julian of Tarsus
+88517025 | Mártir Juliano de Tarso
+
+# Hieromartyr Eusebius, Bishop of Samosata
+9149dd05 | Hieromártir Eusébio, bispo de Samósata
+
+# Martyr Agrippina of Rome
+df619987 | Mártir Agripina de Roma
+
+# Virgin Martyr Febronia; Peter and Fevronia of Murom
+c4ad6427 | Virgem mártir Febrónia; Pedro e Fevrónia de Múrom
+
+# Ven. David of Thessalonica; Tikhvin Icon
+c3ba1ee0 | Venerável David de Tessalónica; Ícone de Tikhvin
+
+# Ven. Sampson the Hospitable of Constantinople
+0c7b0678 | Venerável Sansão, o Hospitaleiro, de Constantinopla
+
+# Trans. Rel. Ven. Cyrus and John
+0bdffebe | Trasladação das relíquias dos veneráveis Ciro e João
+
+# Unmercenary Wonderworkers Cosmas and Damian
+08f72273 | Anárgiros taumaturgos Cosme e Damião
+
+# Robe of the Theotokos at Blachernae
+76a777a0 | Manto da Theotokos em Blaquerna
+
+# Martyr Hyacinth; Trans. Rel. Philip, Metr. Moscow
+cea50f54 | Mártir Jacinto; Trasladação das relíquias de Filipe, metropolita de Moscovo
+
+# St Andrew of Crete
+dcb365ea | Santo André de Creta
+
+# Ven. Sisoes the Great
+4d0a878e | Venerável Sisoés, o Grande
+
+# Ven. Thomas of Mt Maleon
+83fd1504 | Venerável Tomé do monte Maleão
+
+# Greatmartyr Procopius of Caesarea
+e1dd8ad2 | Grande mártir Procópio de Cesareia
+
+# Hieromartyr Pancratius, Bishop of Taormina
+d8460858 | Hieromártir Pancrácio, bispo de Taormina
+
+# Greatmartyr Euphemia; Blessed Princess Olga
+66df395a | Grande mártir Eufémia; Bem-aventurada princesa Olga
+
+# Martyrs Proclus and Hilary of Ancyra
+0e40f96d | Mártires Proclo e Hilário de Ancira
+
+# Synaxis of Archangel Gabriel
+32487246 | Sinaxe do arcanjo Gabriel
+
+# Apostle Aquila of the Seventy
+add0e8d2 | Apóstolo Áquila dos Setenta
+
+# Hieromartyr Athenogenes, Bishop of Heracleopolis
+902a81e4 | Hieromártir Atenógenes, bispo de Heracleópolis
+
+# Greatmartyr Marina
+0c8448bd | Grande mártir Marina
+
+# Martyr Emilian of Silistria
+4df166b2 | Mártir Emiliano de Silistra
+
+# Prophet Ezekiel
+7b62d92e | Profeta Ezequiel
+
+# Holy Myrrhbearer Mary Magdalene, Equal-to-the-Apostles
+2125e9ba | Santa Maria Madalena, mirófora e igual aos apóstolos
+
+# Martys Trophimus, Theophilus and Companions
+b0d64850 | Mártires Trófimo, Teófilo e companheiros
+
+# Dormition Righteous Anna, Mother of Theotokos
+e43dad73 | Dormição da justa Ana, mãe da Theotokos
+
+# Apostles of 70 Prochorus, Nicanor, Timon, Parmenas
+baeed37c | Apóstolos dos 70 Prócoro, Nicanor, Timão e Pármenas
+
+# Martyr Callinicus of Gangra
+176b9add | Mártir Calínico de Gangra
+
+# Apostles Silas and Silvanus of the Seventy
+a0ad142f | Apóstolos Silas e Silvano dos Setenta
+
+# Righteous Eudocimus of Cappadocia
+5534d296 | Justo Eudócimo da Capadócia
+
+# Begin Dormition Fast
+97ec83b2 | Começa o jejum da Dormição
+
+# Trans. Rel. Protomartyr Stephen; Bl. Vasily, Fool-for-Christ
+5cfb26a1 | Trasladação das relíquias do protomártir Estêvão; Bem-aventurado Basílio, louco por Cristo
+
+# Ven. Isaac, Dalmatius, Faustus; Ven. Anthony the Roman of Novgorod
+2fd35c26 | Veneráveis Isaac, Dalmácio e Fausto; Venerável Antão, o Romano, de Novgorod
+
+# Seven Sleepers of Ephesus
+ab9aa28a | Sete adormecidos de Éfeso
+
+# Martyr Eusignius of Antioch
+416f3488 | Mártir Eusígnio de Antioquia
+
+# Martyr Dometius of Persia
+74e093dc | Mártir Domécio da Pérsia
+
+# St Emilian the Confessor
+9264b6c7 | Santo Emiliano, o Confessor
+
+# Holy Martyr and Archdeacon Lawrence of Rome
+650c46b2 | Santo mártir e arquidiácono Lourenço de Roma
+
+# Holy Martyr and Archdeacon Euplus of Catania
+52863c4b | Santo mártir e arquidiácono Euplo de Catânia
+
+# Martyrs Anicletus and Photius of Nicomedia
+60b4ae75 | Mártires Aniceto e Fócio de Nicomédia
+
+# Prophet Micah
+ef450b1d | Profeta Miqueias
+
+# Martyr Myron, Presbyter of Cyzicus
+ed972cb2 | Mártir Míron, presbítero de Cízico
+
+# Martyrs Florus and Laurus of Illyria
+ccf9f53b | Mártires Floro e Lauro da Ilíria
+
+# Martyr Andrew Stratelates and Companions
+6073c582 | Mártir André Estratelata e companheiros
+
+# Prophet Samuel
+4e9ffcad | Profeta Samuel
+
+# Apostle Thaddeus of the Seventy; Avram, Archimandrite of Smolensk
+c2fde65b | Apóstolo Tadeu dos Setenta; Abraão, arquimandrita de Smolensk
+
+# Martyr Agathonicus and Companions
+d345910f | Mártir Agatónico e companheiros
+
+# Martyr Lupus, Slave of St Demetrius
+6787db32 | Mártir Lupo, escravo de São Demétrio
+
+# Hieromartyr Eutichius; Trans. Rel. Peter, Metr. Kiev
+44cf372a | Hieromártir Eutíquio; Trasladação das relíquias de Pedro, metropolita de Kiev
+
+# Relics of Apostle Bartholomew
+e5ff1e3e | Relíquias do apóstolo Bartolomeu
+
+# Martyrs Adrian and Natalia; Vladimir Icon
+4033e354 | Mártires Adriano e Natália; Ícone de Vladímir
+
+# Ven. Poemen the Great
+4c01ed8a | Venerável Pémen, o Grande
+
+# Ss Alexander, John, Paul, Pats. Constantinople; Trans. Rel. St Alexander Nevsky
+0d6fbc82 | Santos Alexandre, João e Paulo, patriarcas de Constantinopla; Trasladação das relíquias de Santo Alexandre Nevski
+
+# Sash of the Theotokos
+0ca4eec2 | Cinto da Theotokos
+
+# Ven. Anthony and Theodosius of Kiev Caves
+19eaaaff | Veneráveis Antão e Teodósio das Grutas de Kiev
+
+# Hieromartyr Anthimus, Bishop of Nicomedia
+3071457b | Hieromártir Antimo, bispo de Nicomédia
+
+# Hieromartyr Babylas, Bishop of Antioch
+b6d2a69b | Hieromártir Bábilas, bispo de Antioquia
+
+# Prophet Zachariah
+1ef6d3c9 | Profeta Zacarias
+
+# Miracle of Archangel Michael at Colossae
+5182772e | Milagre do arcanjo Miguel em Colossos
+
+# Martyr Sozon of Cilicia; St John, Archbishop of Novgorod
+c39024e0 | Mártir Sozonte da Cilícia; São João, arcebispo de Novgorod
+
+# Righteous Joachim and Anna; Ven. Joseph of Volotsk
+86d78259 | Justos Joaquim e Ana; Venerável José de Volokolamsk
+
+# Martyrs Menodora, Metrodora, Nymphodora
+73bbf47d | Mártires Menodora, Metrodora e Ninfodora
+
+# Ven. Theodora of Alexandria
+f59b1e57 | Venerável Teodora de Alexandria
+
+# Hieromartyr Autonomus, Bishop in Italy
+5c41445f | Hieromártir Autónomo, bispo em Itália
+
+# Greatmartyr Nicetas the Goth
+dfb83958 | Grande mártir Nicetas, o Godo
+
+# Greatmartyr Euphemia the All-Praised
+f5f6ffe6 | Grande mártir Eufémia, a Toda-Louvada
+
+# Martyr Sophia and Daughters Faith, Hope, and Love
+1b2c8b62 | Mártir Sofia e as suas filhas Fé, Esperança e Caridade
+
+# St Eumenes, Bishop of Gortyna
+02ace93c | Santo Eumênio, bispo de Gortina
+
+# Martyrs Trophimus, Sabbatius, Dorymedon; Ss David and Constantine of Yaroslavl
+49463fb1 | Mártires Trófimo, Sabácio e Dorimedonte; Santos David e Constantino de Iaroslavl
+
+# Greatmartyr Eustathius and Martyr Theopistes; Martyrs Michael and Theodore of Chernigov
+bb2e55d6 | Grande mártir Eustáquio e mártir Teopista; Mártires Miguel e Teodoro de Chernígov
+
+# Apostle Quadratus of the Seventy; Unc. Rel. St Dimitry, Metr. Rostov
+71db8190 | Apóstolo Quadrato dos Setenta; Descoberta das relíquias de São Dimitri, metropolita de Rostov
+
+# Hieromartyr Phocas, Bishop of Sinope
+2f0affcc | Hieromártir Focas, bispo de Sinope
+
+# Martyr Callistratus and Companions; Ven. Sabbatius of Solovetsk
+840ce8e3 | Mártir Calístrato e companheiros; Venerável Sabácio de Solovki
+
+# Ven. Cyriacos, Hermit of Palestine
+ecdb3c13 | Venerável Ciríaco, eremita da Palestina
+
+# Hieromartyr Gregory of Armenia; Ven. Gregory of Vologda
+9f48945b | Hieromártir Gregório da Arménia; Venerável Gregório de Vologda
+
+# Hieromartyr Cyprian, Martyrs Justina and Theoctistus; Bl. Andrew, Fool-for-Christ
+81e658a9 | Hieromártir Cipriano, mártires Justina e Teoctisto; Bem-aventurado André, louco por Cristo
+
+# Hieromartyr Dionysius the Areopagite
+50b218c8 | Hieromártir Dionísio, o Areopagita
+
+# Hieromartyr Hierotheus, Bishop of Athens; Unc. Rel. Gurias of Kazan and Varsanuphy of Tver
+255cf9dc | Hieromártir Hieroteu, bispo de Atenas; Descoberta das relíquias de Gúrias de Kazan e Barsanúfio de Tver
+
+# Ss Peter, Aleksy, Jonah, Philip, Germogen, Metrs. Moscow
+14050064 | Santos Pedro, Aleixo, Jonas, Filipe e Hermógenes, metropolitas de Moscovo
+
+# Martyrs Sergius and Bacchus in Syria
+bebfc325 | Mártires Sérgio e Baco na Síria
+
+# Ven. Pelagia the Penitent
+2e2f2f90 | Venerável Pelágia, a Penitente
+
+# Martyrs Eulampius and Eulampia at Nicomedia
+6a54088d | Mártires Eulâmpio e Eulâmpia em Nicomédia
+
+# Apostle Philip of the Seventy
+b8428625 | Apóstolo Filipe dos Setenta
+
+# Martyrs Probus, Tarachus and Andronicus
+cfe38b5c | Mártires Probo, Táraco e Andronico
+
+# Martyr Carpus and Companions at Pergamus
+920f748d | Mártir Carpo e companheiros em Pérgamo
+
+# Ven. Parasceva of Serbia
+40550581 | Venerável Parasceva da Sérvia
+
+# Ven. Euthymius the New of Thessalonica
+efb8473c | Venerável Eutímio, o Novo, de Tessalónica
+
+# Martyr Longinus the Centurion
+d553a905 | Mártir Longino, o Centurião
+
+# Prophet Hosea
+1a96bb2f | Profeta Oseias
+
+# Prophet Joel; Relics Ven. John of Rila
+56d25bbe | Profeta Joel; Relíquias do venerável João de Rila
+
+# Greatmartyr Artemius at Antioch
+92fb5663 | Grande mártir Artémio em Antioquia
+
+# Ven. Hilarion the Great
+e58eb833 | Venerável Hilarião, o Grande
+
+# St Abercius, Equal-to-the-Apostles
+2a55ea1f | Santo Abércio, igual aos apóstolos
+
+# Martyr Arethas and Companions
+8bae836a | Mártir Aretas e companheiros
+
+# Martyrs Marcian and Martyrius the Notaries
+65fb0b1b | Mártires Marciano e Martírio, os notários
+
+# Martyr Nestor of Thessalonica
+db5cd3ea | Mártir Nestor de Tessalónica
+
+# Martyrs Terence, Neonila and Children; St Arsenius of Serbia
+52af0ffd | Mártires Terêncio, Neonila e os seus filhos; Santo Arsénio da Sérvia
+
+# Martyr Anastasia the Roman
+1c88effe | Mártir Anastácia, a Romana
+
+# Hieromartyr Zenobius and His Sister Zenobia
+e5b742f3 | Hieromártir Zenóbio e a sua irmã Zenóbia
+
+# Unmercenaries and Wonderworkers Cosmas and Damian
+e53578ff | Anárgiros e taumaturgos Cosme e Damião
+
+# Martyr Acindynus of Persia and Others
+d4a549e3 | Mártir Acindino da Pérsia e outros
+
+# Martyrs Acepsimus, Joseph, Aithalas
+54e59c61 | Mártires Acepsimas, José e Aitala
+
+# Ven. Joannicus the Great
+d0fbaa8b | Venerável Joanício, o Grande
+
+# Martyrs Galacteon and Wife Epistemis; Repose St Jonah of Novgorod
+682b4180 | Mártires Galaction e a sua esposa Epistemis; Trânsito de São Jonas de Novgorod
+
+# St Paul the Confessor of Constantinople
+5078fdfb | São Paulo, o Confessor, de Constantinopla
+
+# Holy 33 Martyrs of Melitene
+e10e093b | Santos 33 mártires de Melitene
+
+# Martyrs Onesiphorus and Porphyrius
+06294563 | Mártires Onesíforo e Porfírio
+
+# Apostles of the 70 Erastus, Olympas, Herodion, Sosipater, Quartus, Tertius
+11321f7f | Apóstolos dos 70 Erasto, Olimpas, Herodião, Sosípatro, Quarto e Tércio
+
+# Martyrs Menas, Victor and Vincent
+69977e15 | Mártires Menas, Vítor e Vicente
+
+# St John the Merciful, Patriarch of Alexandria
+e48a8fd6 | São João, o Esmoler, patriarca de Alexandria
+
+# Begin Nativity Fast
+57c2c9e4 | Começa o jejum do Natal
+
+# St Gregory the Wonderworker; Ven. Nikon of Radonezh
+53fac35d | São Gregório, o Taumaturgo; Venerável Nikon de Radonej
+
+# Martyrs Platon and Roman
+df9dd801 | Mártires Platão e Romão
+
+# Prophet Obadiah; Ven. Barlaam and Joasaph
+3d7003c6 | Profeta Abdias; Veneráveis Barlaão e Josafá
+
+# Ven. Gregory Decapolites
+3060bf65 | Venerável Gregório Decapolita
+
+# Apostles of the 70 Philemon, Archippus, Apphia; St Michael, Prince of Tver
+6fe2eee6 | Apóstolos dos 70 Filémon, Arquipo e Ápia; São Miguel, príncipe de Tver
+
+# Greatmartyr Catherine of Alexandria
+ab31a39e | Grande mártir Catarina de Alexandria
+
+# Ven. Alypius the Stylite
+55e52167 | Venerável Alípio, o Estilita
+
+# Greatmartyr Jacob of Persia
+9f1bddd4 | Grande mártir Tiago da Pérsia
+
+# Monk Martyr and Confessor Stephen the New
+e3081493 | Monge mártir e confessor Estêvão, o Novo
+
+# Martyr Paramon and Companions
+2171b238 | Mártir Paramão e companheiros
+
+# Prophet Nahum
+ba16c2c0 | Profeta Naum
+
+# Prophet Habbakuk
+37402375 | Profeta Habacuc
+
+# Prophet Zephaniah; Ven. Savva of Zvenigorod
+3c3a00dc | Profeta Sofonias; Venerável Sava de Zvenigorod
+
+# St Ambrose, Bishop of Milan; Ven. Nilus of Stolobensk
+946b80eb | Santo Ambrósio, bispo de Milão; Venerável Nilo de Stolobny
+
+# Ven. Patapius of Thebes
+7ae618a7 | Venerável Patápio de Tebas
+
+# Martyrs Menas, Hermogenes, Eugraphus
+9339f337 | Mártires Menas, Hermógenes e Eugrafo
+
+# Ven. Daniel the Stylite
+dea792a7 | Venerável Daniel, o Estilita
+
+# St Spyridon the Wonderworker
+526ca30a | São Espiridião, o Taumaturgo
+
+# Martyrs Thyrsus, Leucis, Callinicus
+3c90fa22 | Mártires Tirso, Leúcio e Calínico
+
+# Hieromartyr Eleutherius of Illyria; St Stephen of Surozh
+fa6e15fd | Hieromártir Eleutério da Ilíria; Santo Estêvão de Surozh
+
+# Prophet Haggai
+f6069390 | Profeta Ageu
+
+# Holy Prophet Daniel and Three Holy Youths
+fdfb1af3 | Santo profeta Daniel e os três santos jovens
+
+# Martyr Sebastian and Companions at Rome
+9bbf3bed | Mártir Sebastião e companheiros em Roma
+
+# Martyr Boniface and Righteous Aglaida
+1000e210 | Mártir Bonifácio e a justa Aglaida
+
+# Forefeast of Nativity; Hieromartyr Ignatius the Godbearer
+50784a02 | Pré-festa da Natividade; Hieromártir Inácio, o Teóforo
+
+# Virgin Martyr Juliana and Companions
+9d6834e0 | Virgem mártir Juliana e companheiras
+
+# Greatmartyr Anastasia and Companions
+cc547c70 | Grande mártir Anastácia e companheiros
+
+# Holy Ten Martyrs of Crete
+757c49af | Santos dez mártires de Creta
+
+# Hieromartyr Euthymius of Sardis
+9d4c556e | Hieromártir Eutímio de Sardes
+
+# 20,000 Martyrs of Nicomedia
+a173b171 | 20.000 mártires de Nicomédia
+
+# Holy Innocents Slain by Herod
+969a779b | Santos Inocentes mortos por Herodes
+
+# Virgin Martyr Anysia at Thessalonica
+38af161f | Virgem mártir Anísia de Tessalónica
+
+# Ven. Melania the Younger of Rome
+c24386f6 | Venerável Melânia, a Jovem, de Roma
+
+# Saturday before Elevation is read on this day
+bc959eda | Hoje lê-se a leitura do sábado antes da Exaltação
+
+# Saturday after Nativity is read on this day
+af328f5c | Hoje lê-se a leitura do sábado depois da Natividade
+
+# Sunday after Nativity is read on this day
+7decc955 | Hoje lê-se a leitura do domingo depois da Natividade
+
+# Sunday before Theophany is read on this day
+2da20d26 | Hoje lê-se a leitura do domingo antes da Teofania

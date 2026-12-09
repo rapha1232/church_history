@@ -184,6 +184,9 @@ def lect_en():
         for r in l[y]: add(r.get('season'))
     add('Year One'); add('Year Two')   # the Anglican two-year cycle, js/office.js
     for r in l2['orth']['r']: add(r[3]); add(r[4])   # the Orthodox readings' labels ("Epistle", "3rd Matins Gospel", "St Anna")
+    for k in ('r', 'd'):                                # the Orthodox commemorations of the day ("Prophet Malachi")
+        for r in l2['orth'][k]:
+            if len(r) > 7: add(r[7])
     return en
 
 def lect(lang):

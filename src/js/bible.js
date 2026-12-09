@@ -1655,14 +1655,14 @@ function orthHTML(o){
   if(o.feasts.length){ h += '<h4 class="lc-t">'+esc(lx(o.feasts[0]))+'</h4>'; if(o.feasts.length > 1) h += '<p class="lc-f">'+o.feasts.slice(1).map(function(f){ return esc(lx(f)); }).join(" · ")+'</p>'; if(o.titles.length) h += '<p class="lc-sub">'+esc(lxt(o.titles[0]))+'</p>'; }
   else if(o.titles.length) h += '<h4 class="lc-t">'+esc(lxt(o.titles[0]))+'</h4>';
   h += '<ul class="lc-l">' + (o.rows.length ? o.rows.map(function(r){ return '<li><span>'+esc(lx(r[3]) + (r[4] ? " · " + lx(r[4]) : ""))+'</span>'+(r[5] ? lectRef(r[5]) : "")+'</li>'; }).join("") : '<li>'+esc(trs("No readings for this day."))+'</li>') + '</ul>';
-  if(o.saints.length) h += '<p class="lc-o">'+esc(trs("Commemorations"))+'</p><p class="lc-s">'+o.saints.slice(0, 12).map(esc).join(" · ")+'</p>';
+  if(o.saints.length) h += '<p class="lc-o">'+esc(trs("Commemorations"))+'</p><p class="lc-s">'+o.saints.slice(0, 12).map(function(x){ return esc(lx(x)); }).join(" · ")+'</p>';
   return h;
 }
 var RANK = {SOLEMNITY: "Solemnity", MEMORIAL: "Memorial", OPT_MEMORIAL: "Optional memorial", FERIA: "Weekday", FEAST: "Feast", SUNDAY: "Sunday", COMMEMORATION: "Commemoration", HOLY_WEEK: "Holy Week", TRIDUUM: "Easter Triduum"};
 function cathHTML(key){
   var c = LECT2.cath[key]; if(!c) return '<p class="vs-none">'+esc(trs("This date is outside the range of the Catholic readings data (August 2025 to December 2027). The USCCB publishes the readings for every day."))+'</p>';
   var cel = c[1].split("|");
-  var h = '<div class="lc-meta"><span>'+esc(lx(c[0]))+'</span>'+(cel[1] ? '<span>'+esc(trs(RANK[cel[1]] || cel[1]))+'</span>' : "")+'</div>'+(cel[0] ? '<h4 class="lc-t">'+esc(lx(cel[0]))+'</h4>' : "");
+  var h = '<div class="lc-meta"><span>'+esc(lx(c[0]))+'</span>'+(cel[1] ? '<span>'+esc(trs(RANK[cel[1].toUpperCase().replace(" ", "_")] || cel[1]))+'</span>' : "")+'</div>'+(cel[0] ? '<h4 class="lc-t">'+esc(lx(cel[0]))+'</h4>' : "");
   h += '<ul class="lc-l">'+[["First reading", c[2]], ["Psalm", c[3]], ["Second reading", c[4]], ["Gospel", c[5]]].filter(function(x){ return x[1]; }).map(function(x){ return '<li><span>'+esc(trs(x[0]))+'</span>'+lectRef(x[1])+'</li>'; }).join("")+'</ul>';
   return h;
 }

@@ -4650,3 +4650,870 @@ a3de5b08 | الساعة 9، الإنجيل
 
 # Sunday after Nativity and Theotokos
 ef7b3233 | الأحد بعد الميلاد ووالدة الإله
+
+# Presanctified Liturgy
+105a22a2 | القداس السابق تقديسه
+
+# Prophet Malachi
+acef5c89 | النبي ملاخي
+
+# Synaxis of Seventy Apostles
+071a559e | جامع الرسل السبعين
+
+# Ven. George the Chozebite
+d11117ae | البار جاورجيوس الخوزيبي
+
+# Martyr Polyeuctus of Melitene in Armenia
+2c688378 | الشهيد بوليفكتوس من ملاطية في أرمينيا
+
+# St Gregory of Nyssa
+add886ef | القديس غريغوريوس النيصصي
+
+# St Sava, Archbishop of Serbua
+9dd13d07 | القديس سابا، رئيس أساقفة صربيا
+
+# Martyrs Hermylus and Stratonicus
+1fba7af9 | الشهيدان هرميلس وستراتونيكس
+
+# St Nino of Georgia
+43f5c513 | القديسة نينا الجورجية
+
+# Ven. Paul of Thebes and John Calabytes
+b51d87dd | البارّان بولس الثيبي ويوحنا الكوخي
+
+# Veneration of Chains of Apostle Peter
+e440c903 | السجود لسلسلة الرسول بطرس
+
+# Ss Athanasius the Great and Cyril of Alexandria
+1b0f252f | القديسان أثناسيوس الكبير وكيرلس الإسكندري
+
+# Ven. Macarius the Great
+d59ac6da | البار مكاريوس الكبير
+
+# Ven. Maximus the Confessor
+f3d194be | البار مكسيموس المعترف
+
+# Apostle Timothy of the Seventy
+4cc4a43a | الرسول تيموثاوس من السبعين
+
+# Hieromartyr Clement and Martyr Agathangel
+acc0aa48 | الشهيد في الكهنة إكليمنضس والشهيد أغاثنجلوس
+
+# Ven. Xenia of Rome
+28560c24 | البارة كسينيا الرومانية
+
+# Ven. Xenophon and Mary
+d7e5a9d6 | البارّان كسينوفون ومريم
+
+# Ven. Ephrem the Syrian
+6fb9f732 | البار أفرام السرياني
+
+# Trans. Rel. Ignatius the Godbearer
+4e822af0 | نقل رفات إغناطيوس المتوشح بالله
+
+# Unmercenaries Cyrus and John
+8f145501 | العادما الفضة كيرس ويوحنا
+
+# Martyr Tryphon
+99484022 | الشهيد تريفن
+
+# Righteous Simeon the Godbearer and Anna the Prophetess
+892c640d | الصدّيق سمعان الشيخ القابل الإله وحنّة النبية
+
+# Ven. Isidore of Pelusium
+89ec0a58 | البار إيسيذوروس الفرمي
+
+# St Bucolus, Bishop of Smyrna
+c877738c | القديس بوكولوس، أسقف سميرنا
+
+# St Parthenius, Bishop of Lampsacus
+1512e6e4 | القديس برثانيوس، أسقف لمبساكا
+
+# Greatmartyr Theodore Stratelates
+5a84ad2e | العظيم في الشهداء ثيوذوروس قائد الجيش
+
+# Martyr Nicephorus of Antioch
+91c21af9 | الشهيد نيكيفوروس الأنطاكي
+
+# Hieromartyr Haralambos
+72b7fc9f | الشهيد في الكهنة خارالمبوس
+
+# Ven. Dimitry of Priluk
+680cabac | البار ديمتري البريلوكي
+
+# St Aleksy, Metr. of All Russia
+ac9fb61d | القديس ألكسيس، متروبوليت كل روسيا
+
+# Ven. Martinian of Caesarea
+d7120a42 | البار مرتينيانوس القيصري
+
+# St Cyril, Teacher of the Slavs
+4c23910c | القديس كيرلس، معلّم الصقالبة
+
+# Apostle Onesimus of the Seventy
+d301a876 | الرسول أونيسيموس من السبعين
+
+# Martyr Pamphylius and His Companions
+40465939 | الشهيد بمفيلوس ورفقته
+
+# Greatmartyr Theodore Tyro
+5256538f | العظيم في الشهداء ثيوذوروس التيروني
+
+# St Leo the Great, Pope of Rome
+8b9ef0be | القديس لاون الكبير، بابا رومية
+
+# Apostles of the Seventy Archippus and Philemon
+d6d4e92f | الرسولان من السبعين أرخيبس وفيليمون
+
+# St Leo, Bishop of Catania
+66045eea | القديس لاون، أسقف قطانيا
+
+# Ven. Timothy of Symbola
+5f978a6a | البار تيموثاوس السمبولي
+
+# Unc. Rel. Holy Martyrs at Gate of Eugenius
+1fd5f27c | وجود رفات الشهداء القديسين عند باب أوجانيوس
+
+# Hieromartyr Polycarp, Bishop of Smyrna
+7db5abfa | الشهيد في الكهنة بوليكاربوس، أسقف سميرنا
+
+# St Tarasius, Abp. of Constantinople
+40edac9a | القديس طاراسيوس، رئيس أساقفة القسطنطينية
+
+# St Porphyrius, Bishop of Gaza
+e818bf0c | القديس برفيريوس، أسقف غزة
+
+# Ven. Basil the Confessor
+9946fe57 | البار باسيليوس المعترف
+
+# Ven. John Cassian
+dbc4b067 | البار يوحنا كاسيانوس
+
+# Martyr Eudoxia of Heliopolis
+4d7440df | الشهيدة أفذوكيا البعلبكية
+
+# Hieromartyr Theodotus, Bishop of Cyrenia; St Arseny, Bishop of Tver
+651506e9 | الشهيد في الكهنة ثيوذوتس، أسقف كيرينيا؛ القديس أرساني، أسقف تفير
+
+# Martyrs Eutropius, Cleonicus and Basiliscus
+410e81d7 | الشهداء أفتروبيوس وكليونيكس وباسيليسكس
+
+# Ven. Gerasimus of the Jordan
+cc31e497 | البار جراسيموس الأردني
+
+# Martyr Conon of Isauria
+d198d017 | الشهيد كونن الإيصوري
+
+# Forty-two Martyrs of Ammoria
+a975c9d0 | الشهداء الاثنان والأربعون في عمورية
+
+# Seven Hieromartyrs of Cherson
+07d3ecb5 | الشهداء في الكهنة السبعة في خرسون
+
+# St Theophylactus, Bishop of Nicomedia
+a7c20849 | القديس ثيوفيلكتس، أسقف نيقوميذية
+
+# Martyr Quadratus and Companions
+b4408fa7 | الشهيد كودراتس ورفقته
+
+# St Euthymius, Bishop of Novgorod
+22f040bf | القديس أفثيميوس، أسقف نوفغورود
+
+# Ven. Theophanes the Confessor
+8c474ac8 | البار ثيوفانيس المعترف
+
+# Trans. Rel. Nicephorus, Patr. Constantinopole
+86ecaae6 | نقل رفات نيكيفوروس، بطريرك القسطنطينية
+
+# Ven. Benedict of Nursia
+c7a16d8c | البار مبارك النورسي
+
+# Martyr Agapius and Seven with Him
+edb06cf3 | الشهيد أغابيوس والسبعة الذين معه
+
+# Martyr Sabinas of Egypt
+ba5f4a83 | الشهيد سابينوس المصري
+
+# Ven. Makary of Kalyazinsk
+1f91f007 | البار مكاريوس الكاليازيني
+
+# St Cyril, Archbishop of Jerusalem
+febd68a3 | القديس كيرلس، رئيس أساقفة أورشليم
+
+# Martyrs Chrysanthius and Daria
+8badc5b5 | الشهيدان خريسنثوس وداريا
+
+# Holy Fathers Slain at St Sabbas Monastery
+8baa8c43 | الآباء القديسون المقتولون في دير القديس سابا
+
+# St James the Confessor of Catania
+f487e451 | القديس يعقوب المعترف القطاني
+
+# Hieromartyr Basil of Ancyra
+0ffff7a4 | الشهيد في الكهنة باسيليوس الأنقيري
+
+# Martyr Nikon and 199 Disciples
+72b9c1ff | الشهيد نيكن مع 199 من تلاميذه
+
+# Leavetaking of Annunciation; Synaxis of Archangel Gabriel
+d3010ae0 | وداع عيد البشارة؛ جامع رئيس الملائكة جبرائيل
+
+# Martyr Matrona of Thessalonica
+ffef0800 | الشهيدة مطرونة التسالونيكية
+
+# Ven. Hilarion the New
+701c3a40 | البار إيلاريون الجديد
+
+# Hieromartyr Mark, Bishop of Anthusa
+a1b54d4d | الشهيد في الكهنة مرقس، أسقف أريثوسا
+
+# Ven. John Climacus
+271d2ea7 | البار يوحنا السلّمي
+
+# Ven. Euthymius of Suzdal
+1e41156c | البار أفثيميوس السوزدالي
+
+# Ven. Titus the Wonderworker
+a8a456df | البار تيطس العجائبي
+
+# Ven. Nicetas the Confessor
+2067fbf3 | البار نيكيتا المعترف
+
+# Ven. Joseph the Hymnographer
+d67c2984 | البار يوسف ناظم التسابيح
+
+# Martyrs Agathopedes, Theodulus and Their Companions
+360542ff | الشهداء أغاثوبوس وثيوذولس ورفقتهما
+
+# St Methodius, Enilightener of the Slavs
+37bdaaf3 | القديس ميثوديوس، منير الصقالبة
+
+# Apostles of the Seventy Herodion, Agabus, Asyncritus, Rufuf, Phlegon, Hermes
+beb0e511 | الرسل من السبعين هيروديون وأغابوس وأسينكريتس وروفس وفليغون وهرمس
+
+# Martyr Eupsychius of Caesarea in Cappadocia
+b86e8e15 | الشهيد أفبسيخيوس القيصري في كبادوكية
+
+# Martyrs Terence, Pompeius, Africanus and Companions
+8959af1a | الشهداء ترنتيوس وبومبيوس وأفريكانوس ورفقتهم
+
+# Hieromartyr Antipas, Bishop of Pergamum
+108a2ab8 | الشهيد في الكهنة أنتيباس، أسقف برغامس
+
+# St Basil the Confessor, Bishop of Parium
+0835b8a3 | القديس باسيليوس المعترف، أسقف باريون
+
+# Hieromartyr Artemon, Presbyter of Laodicea
+4d03eba9 | الشهيد في الكهنة أرتامون، كاهن اللاذقية
+
+# St Martin the Confessor, Pope of Rome
+be56dfef | القديس مرتينوس المعترف، بابا رومية
+
+# Apostles of the Seventy Aristarchus, Pudens and Trophimus
+7f501103 | الرسل من السبعين أرسترخس وبوذس وتروفيمس
+
+# Virgin Martyrs Agape, Irene and Chionia
+4426c1a7 | الشهيدات العذارى أغابي وإيريني وخيونيا
+
+# Ven. Zosima of Solovetsk
+6fafc515 | البار زوسيما السولوفكي
+
+# Ven. John, Disciple of Gregory Decapolites
+714859b5 | البار يوحنا، تلميذ غريغوريوس الديكابوليتي
+
+# Ven. John of Ancient Caves in Palestine
+9107942f | البار يوحنا من المغاور القديمة في فلسطين
+
+# Ven. Theodore Trichinas
+75ba76e1 | البار ثيوذوروس تريخيناس
+
+# Hieromartyr Januarius and Companions
+f02e16bc | الشهيد في الكهنة ينواريوس ورفقته
+
+# St Theodore the Sykeote
+f01014dc | القديس ثيوذوروس السيقيوتي
+
+# Martyr Sabbas Stratelates
+72842758 | الشهيد سابا قائد الجيش
+
+# St Stephen, Bishop of Perm
+fb7b3aee | القديس استفانوس، أسقف بيرم
+
+# Hieromartyr Simeon, Kinsman of the Lord
+72f41847 | الشهيد في الكهنة سمعان، نسيب الرب
+
+# Apostles Jason and Sosipater of the Seventy
+409cefb1 | الرسولان ياسون وسوسيباترس من السبعين
+
+# Nine Martyrs at Cyzicus
+7a720140 | الشهداء التسعة في كيزيكوس
+
+# Prophet Jeremiah; Ven. Paphnutius of Borovsk
+a40a4f33 | النبي إرميا؛ البار بفنوتيوس البوروفسكي
+
+# St Athanasius the Great, Patr. of Alexandria
+79087d2d | القديس أثناسيوس الكبير، بطريرك الإسكندرية
+
+# Virgin Martyr Pelagia of Tarsus
+fdffc9c1 | الشهيدة العذراء بيلاجيا الطرسوسية
+
+# Great Martyr Irene of Thessalonica
+d6d9e782 | العظيمة في الشهيدات إيريني التسالونيكية
+
+# Righteous Job the Longsuffering
+680a430d | الصدّيق أيوب الكثير الصبر
+
+# Prophet Isaiah; Trans. Rel. St Nicholas the Wonderworker
+e19451c8 | النبي إشعياء؛ نقل رفات القديس نيقولاوس العجائبي
+
+# St Epiphanius, Bishop of Cyprus
+301bb284 | القديس أبيفانيوس، أسقف قبرص
+
+# Virgin Martyr Glyceria
+3d9be1b9 | الشهيدة العذراء غليكيريا
+
+# Ven. Isidore, Fool-for-Christ of Rostov
+4e10e057 | البار إيسيذوروس، المتباله من أجل المسيح في روستوف
+
+# Ven. Pachomius the Great; Slain Crown Prince Dimitry of Moscow
+c5f20578 | البار باخوميوس الكبير؛ وليّ العهد ديمتري الموسكوفي المقتول
+
+# Ven. Theodore the Sanctified; Trans. Rel. Ephraim, Abbot of Perekop
+bee51b2b | البار ثيوذوروس المتقدس؛ نقل رفات أفرام، رئيس دير بيريكوب
+
+# Apostle Andronicus of the Seventy
+32bb11ef | الرسول أندرونيكس من السبعين
+
+# Martyr Theodotus of Ancyra
+058b4d24 | الشهيد ثيوذوتس الأنقيري
+
+# Hieromartyr Patrick, Bishop of Prussa
+3fc9a000 | الشهيد في الكهنة باتريكيوس، أسقف بروسة
+
+# Unc. Rel. St Aleksy, Metropolitan of Kiev
+c6708c69 | وجود رفات القديس ألكسيس، متروبوليت كييف
+
+# Martyr Basiliscus, Bishop of Comana
+b0ec0a0b | الشهيد باسيليسكس، أسقف كومانا
+
+# St Michael the Confessor; Unc. Rel. St Leonty, Bishop of Rostov
+c0776eca | القديس ميخائيل المعترف؛ وجود رفات القديس لاونديوس، أسقف روستوف
+
+# Ven. Simeon the Stylite; Ven. Nikita the Stylite
+61a02ad9 | البار سمعان العمودي؛ البار نيكيتا العمودي
+
+# Apostles Carpus and Alphaeus of the Seventy
+5b6f4f7e | الرسولان كاربس وألفيوس من السبعين
+
+# Hieromartyr Therapon; Trans. Rel. Ven. Nilus of Stolbensk
+80af2d68 | الشهيد في الكهنة ثيرابون؛ نقل رفات البار نيلس الستولوبني
+
+# St Nicetas, Bishop of Chalcedon; St Ignaty, Bishop of Rostov
+560a48cb | القديس نيكيتا، أسقف خلقيدونية؛ القديس إغناطيوس، أسقف روستوف
+
+# Virgin Martyr Theodosia of Tyre; Rep. Bl. John of Ustiug
+927aa19b | الشهيدة العذراء ثيوذوسيا الصورية؛ رقاد المغبوط يوحنا الأوستيوغي
+
+# Ven. Isaac, Founder of Dalmatian Monastery
+016e3412 | البار إسحق، مؤسس دير دلماتوس
+
+# Apostle Hermes of the Seventy
+6a61121b | الرسول هرمس من السبعين
+
+# Martyr Justin the Philosopher
+e989653f | الشهيد يوستينوس الفيلسوف
+
+# St Nicephorus the Confessor
+cf1d5024 | القديس نيكيفوروس المعترف
+
+# Martyr Lucillian and His Companions
+b6db4ff5 | الشهيد لوكليانوس ورفقته
+
+# St Metrophanes, First Patriarch of Constantinople
+617f6d40 | القديس مِتروفانيس، أول بطريرك للقسطنطينية
+
+# Hieromartyr Dorotheus, Bishop of Tyre
+4895cf71 | الشهيد في الكهنة ذوروثاوس، أسقف صور
+
+# Ven. Bessarion the Wonderworker of Egypt
+ff76346d | البار بيصاريون العجائبي المصري
+
+# Hieromartyr Theodotus, Bishop of Ancyra
+55b191af | الشهيد في الكهنة ثيوذوتس، أسقف أنقيرة
+
+# Trans. Rel. Theodore Stratelates
+47c5bdb6 | نقل رفات ثيوذوروس قائد الجيش
+
+# St Cyril of Alexandria; Ven. Kirill of Belozersk
+7d71c4e6 | القديس كيرلس الإسكندري؛ البار كيرلس البيلوزرسكي
+
+# Hieromartyr Timothy, Bishop of Prussa
+3b439dfb | الشهيد في الكهنة تيموثاوس، أسقف بروسة
+
+# Ven. Onuphrius the Great
+30046a93 | البار أونوفريوس الكبير
+
+# Martyr Aquilina of Byblos
+e872f5ab | الشهيدة أكيلينا الجبيلية
+
+# Prophet Elisha
+8253097e | النبي أليشع
+
+# Prophet Amos; St Jonah, Metr. of Moscow
+8ae34861 | النبي عاموس؛ القديس يونان، متروبوليت موسكو
+
+# St Tycho, Bishop of Amathus
+8013e93a | القديس تيخن، أسقف أماثوس
+
+# Martyrs Manuel, Sabel, Ismael of Persia
+b54a0346 | الشهداء مانوئيل وصابيل وإسماعيل الفرس
+
+# Martyr Leontius and Companions
+071c6840 | الشهيد لاونديوس ورفقته
+
+# Hieromartyr Methodius, Bishop of Patar
+59fed80d | الشهيد في الكهنة ميثوديوس، أسقف بتارا
+
+# Martyr Julian of Tarsus
+88517025 | الشهيد يوليانوس الطرسوسي
+
+# Hieromartyr Eusebius, Bishop of Samosata
+9149dd05 | الشهيد في الكهنة أفسافيوس، أسقف سميساط
+
+# Martyr Agrippina of Rome
+df619987 | الشهيدة أغريبينا الرومانية
+
+# Virgin Martyr Febronia; Peter and Fevronia of Murom
+c4ad6427 | الشهيدة العذراء فبرونيا؛ بطرس وفبرونيا الموروميان
+
+# Ven. David of Thessalonica; Tikhvin Icon
+c3ba1ee0 | البار داود التسالونيكي؛ أيقونة تيخفين
+
+# Ven. Sampson the Hospitable of Constantinople
+0c7b0678 | البار شمشون المضيف القسطنطيني
+
+# Trans. Rel. Ven. Cyrus and John
+0bdffebe | نقل رفات البارّين كيرس ويوحنا
+
+# Unmercenary Wonderworkers Cosmas and Damian
+08f72273 | العادما الفضة العجائبيان قزما ودميانوس
+
+# Robe of the Theotokos at Blachernae
+76a777a0 | ثوب والدة الإله في فلاخيرنا
+
+# Martyr Hyacinth; Trans. Rel. Philip, Metr. Moscow
+cea50f54 | الشهيد ياكينثوس؛ نقل رفات فيليبس، متروبوليت موسكو
+
+# St Andrew of Crete
+dcb365ea | القديس أندراوس الكريتي
+
+# Ven. Sisoes the Great
+4d0a878e | البار سيسوي الكبير
+
+# Ven. Thomas of Mt Maleon
+83fd1504 | البار توما من جبل ماليون
+
+# Greatmartyr Procopius of Caesarea
+e1dd8ad2 | العظيم في الشهداء بروكوبيوس القيصري
+
+# Hieromartyr Pancratius, Bishop of Taormina
+d8460858 | الشهيد في الكهنة بنكراتيوس، أسقف تافرومينيون
+
+# Greatmartyr Euphemia; Blessed Princess Olga
+66df395a | العظيمة في الشهيدات أوفيمية؛ المغبوطة الأميرة أولغا
+
+# Martyrs Proclus and Hilary of Ancyra
+0e40f96d | الشهيدان بروكلس وإيلاريوس الأنقيريان
+
+# Synaxis of Archangel Gabriel
+32487246 | جامع رئيس الملائكة جبرائيل
+
+# Apostle Aquila of the Seventy
+add0e8d2 | الرسول أكيلا من السبعين
+
+# Hieromartyr Athenogenes, Bishop of Heracleopolis
+902a81e4 | الشهيد في الكهنة أثينوجانس، أسقف هيراكليوبوليس
+
+# Greatmartyr Marina
+0c8448bd | العظيمة في الشهيدات مارينا
+
+# Martyr Emilian of Silistria
+4df166b2 | الشهيد إميليانوس الدوروستولي
+
+# Prophet Ezekiel
+7b62d92e | النبي حزقيال
+
+# Holy Myrrhbearer Mary Magdalene, Equal-to-the-Apostles
+2125e9ba | القديسة مريم المجدلية، حاملة الطيب والمعادلة الرسل
+
+# Martys Trophimus, Theophilus and Companions
+b0d64850 | الشهداء تروفيمس وثيوفيلس ورفقتهما
+
+# Dormition Righteous Anna, Mother of Theotokos
+e43dad73 | رقاد الصدّيقة حنّة، أم والدة الإله
+
+# Apostles of 70 Prochorus, Nicanor, Timon, Parmenas
+baeed37c | الرسل من الـ 70 بروخورس ونيكانور وتيمن وبرميناس
+
+# Martyr Callinicus of Gangra
+176b9add | الشهيد كالينيكس الغنغري
+
+# Apostles Silas and Silvanus of the Seventy
+a0ad142f | الرسولان سيلا وسلوانس من السبعين
+
+# Righteous Eudocimus of Cappadocia
+5534d296 | الصدّيق أفذوكيموس الكبادوكي
+
+# Begin Dormition Fast
+97ec83b2 | بدء صوم السيدة
+
+# Trans. Rel. Protomartyr Stephen; Bl. Vasily, Fool-for-Christ
+5cfb26a1 | نقل رفات أول الشهداء استفانوس؛ المغبوط باسيليوس، المتباله من أجل المسيح
+
+# Ven. Isaac, Dalmatius, Faustus; Ven. Anthony the Roman of Novgorod
+2fd35c26 | الأبرار إسحق ودلماتوس وفافستوس؛ البار أنطونيوس الروماني النوفغورودي
+
+# Seven Sleepers of Ephesus
+ab9aa28a | الفتية السبعة الذين في أفسس
+
+# Martyr Eusignius of Antioch
+416f3488 | الشهيد أفسيغنيوس الأنطاكي
+
+# Martyr Dometius of Persia
+74e093dc | الشهيد ذوميطيوس الفارسي
+
+# St Emilian the Confessor
+9264b6c7 | القديس إميليانوس المعترف
+
+# Holy Martyr and Archdeacon Lawrence of Rome
+650c46b2 | القديس الشهيد ورئيس الشمامسة لورنتيوس الروماني
+
+# Holy Martyr and Archdeacon Euplus of Catania
+52863c4b | القديس الشهيد ورئيس الشمامسة أفبلوس القطاني
+
+# Martyrs Anicletus and Photius of Nicomedia
+60b4ae75 | الشهيدان أنيكيتس وفوتيوس النيقوميذيان
+
+# Prophet Micah
+ef450b1d | النبي ميخا
+
+# Martyr Myron, Presbyter of Cyzicus
+ed972cb2 | الشهيد ميرون، كاهن كيزيكوس
+
+# Martyrs Florus and Laurus of Illyria
+ccf9f53b | الشهيدان فلوروس ولافروس الإيليريان
+
+# Martyr Andrew Stratelates and Companions
+6073c582 | الشهيد أندراوس قائد الجيش ورفقته
+
+# Prophet Samuel
+4e9ffcad | النبي صموئيل
+
+# Apostle Thaddeus of the Seventy; Avram, Archimandrite of Smolensk
+c2fde65b | الرسول تدّاوس من السبعين؛ أبراهام، أرشمندريت سمولنسك
+
+# Martyr Agathonicus and Companions
+d345910f | الشهيد أغاثونيكس ورفقته
+
+# Martyr Lupus, Slave of St Demetrius
+6787db32 | الشهيد لوبس، عبد القديس ديمتريوس
+
+# Hieromartyr Eutichius; Trans. Rel. Peter, Metr. Kiev
+44cf372a | الشهيد في الكهنة أفتيخيس؛ نقل رفات بطرس، متروبوليت كييف
+
+# Relics of Apostle Bartholomew
+e5ff1e3e | رفات الرسول برثولماوس
+
+# Martyrs Adrian and Natalia; Vladimir Icon
+4033e354 | الشهيدان أدريانوس وناتاليا؛ أيقونة فلاديمير
+
+# Ven. Poemen the Great
+4c01ed8a | البار بيمن الكبير
+
+# Ss Alexander, John, Paul, Pats. Constantinople; Trans. Rel. St Alexander Nevsky
+0d6fbc82 | القديسون ألكسندروس ويوحنا وبولس، بطاركة القسطنطينية؛ نقل رفات القديس ألكسندر نيفسكي
+
+# Sash of the Theotokos
+0ca4eec2 | زنّار والدة الإله
+
+# Ven. Anthony and Theodosius of Kiev Caves
+19eaaaff | البارّان أنطونيوس وثيوذوسيوس من مغاور كييف
+
+# Hieromartyr Anthimus, Bishop of Nicomedia
+3071457b | الشهيد في الكهنة أنثيموس، أسقف نيقوميذية
+
+# Hieromartyr Babylas, Bishop of Antioch
+b6d2a69b | الشهيد في الكهنة بابيلا، أسقف أنطاكية
+
+# Prophet Zachariah
+1ef6d3c9 | النبي زخريا
+
+# Miracle of Archangel Michael at Colossae
+5182772e | أعجوبة رئيس الملائكة ميخائيل في كولوسي
+
+# Martyr Sozon of Cilicia; St John, Archbishop of Novgorod
+c39024e0 | الشهيد صوزن الكيليكي؛ القديس يوحنا، رئيس أساقفة نوفغورود
+
+# Righteous Joachim and Anna; Ven. Joseph of Volotsk
+86d78259 | الصدّيقان يواكيم وحنّة؛ البار يوسف الفولوكولامسكي
+
+# Martyrs Menodora, Metrodora, Nymphodora
+73bbf47d | الشهيدات ميناذورا وميتروذورا ونيمفوذورا
+
+# Ven. Theodora of Alexandria
+f59b1e57 | البارة ثيوذورا الإسكندرية
+
+# Hieromartyr Autonomus, Bishop in Italy
+5c41445f | الشهيد في الكهنة أفطونومس، أسقف في إيطاليا
+
+# Greatmartyr Nicetas the Goth
+dfb83958 | العظيم في الشهداء نيكيتا القوطي
+
+# Greatmartyr Euphemia the All-Praised
+f5f6ffe6 | العظيمة في الشهيدات أوفيمية الكلية المديح
+
+# Martyr Sophia and Daughters Faith, Hope, and Love
+1b2c8b62 | الشهيدة صوفيا وبناتها إيمان ورجاء ومحبة
+
+# St Eumenes, Bishop of Gortyna
+02ace93c | القديس أفمانيوس، أسقف غورتينا
+
+# Martyrs Trophimus, Sabbatius, Dorymedon; Ss David and Constantine of Yaroslavl
+49463fb1 | الشهداء تروفيمس وسباتيوس ودوريميذن؛ القديسان داود وقسطنطين الياروسلافيان
+
+# Greatmartyr Eustathius and Martyr Theopistes; Martyrs Michael and Theodore of Chernigov
+bb2e55d6 | العظيم في الشهداء أفستاثيوس والشهيدة ثيوبستي؛ الشهيدان ميخائيل وثيوذوروس التشرنيغوفيان
+
+# Apostle Quadratus of the Seventy; Unc. Rel. St Dimitry, Metr. Rostov
+71db8190 | الرسول كودراتس من السبعين؛ وجود رفات القديس ديمتري، متروبوليت روستوف
+
+# Hieromartyr Phocas, Bishop of Sinope
+2f0affcc | الشهيد في الكهنة فوقا، أسقف سينوب
+
+# Martyr Callistratus and Companions; Ven. Sabbatius of Solovetsk
+840ce8e3 | الشهيد كاليستراتس ورفقته؛ البار سباتيوس السولوفكي
+
+# Ven. Cyriacos, Hermit of Palestine
+ecdb3c13 | البار كرياكوس، الناسك في فلسطين
+
+# Hieromartyr Gregory of Armenia; Ven. Gregory of Vologda
+9f48945b | الشهيد في الكهنة غريغوريوس الأرمني؛ البار غريغوريوس الفولوغدي
+
+# Hieromartyr Cyprian, Martyrs Justina and Theoctistus; Bl. Andrew, Fool-for-Christ
+81e658a9 | الشهيد في الكهنة كبريانوس والشهيدان يوستينا وثيوكتيستس؛ المغبوط أندراوس، المتباله من أجل المسيح
+
+# Hieromartyr Dionysius the Areopagite
+50b218c8 | الشهيد في الكهنة ديونيسيوس الأريوباغي
+
+# Hieromartyr Hierotheus, Bishop of Athens; Unc. Rel. Gurias of Kazan and Varsanuphy of Tver
+255cf9dc | الشهيد في الكهنة إيروثاوس، أسقف أثينا؛ وجود رفات غوري القازاني وبرصنوفيوس التفيري
+
+# Ss Peter, Aleksy, Jonah, Philip, Germogen, Metrs. Moscow
+14050064 | القديسون بطرس وألكسيس ويونان وفيليبس وهرموجانس، متروبوليتو موسكو
+
+# Martyrs Sergius and Bacchus in Syria
+bebfc325 | الشهيدان سرجيوس وباخوس في سوريا
+
+# Ven. Pelagia the Penitent
+2e2f2f90 | البارة بيلاجيا التائبة
+
+# Martyrs Eulampius and Eulampia at Nicomedia
+6a54088d | الشهيدان أفلمبيوس وأفلمبيا في نيقوميذية
+
+# Apostle Philip of the Seventy
+b8428625 | الرسول فيليبس من السبعين
+
+# Martyrs Probus, Tarachus and Andronicus
+cfe38b5c | الشهداء بروبس وطراخس وأندرونيكس
+
+# Martyr Carpus and Companions at Pergamus
+920f748d | الشهيد كاربس ورفقته في برغامس
+
+# Ven. Parasceva of Serbia
+40550581 | البارة باراسكيفي الصربية
+
+# Ven. Euthymius the New of Thessalonica
+efb8473c | البار أفثيميوس الجديد التسالونيكي
+
+# Martyr Longinus the Centurion
+d553a905 | الشهيد لونجينوس قائد المئة
+
+# Prophet Hosea
+1a96bb2f | النبي هوشع
+
+# Prophet Joel; Relics Ven. John of Rila
+56d25bbe | النبي يوئيل؛ رفات البار يوحنا الريلي
+
+# Greatmartyr Artemius at Antioch
+92fb5663 | العظيم في الشهداء أرتاميوس في أنطاكية
+
+# Ven. Hilarion the Great
+e58eb833 | البار إيلاريون الكبير
+
+# St Abercius, Equal-to-the-Apostles
+2a55ea1f | القديس أفيركيوس، المعادل الرسل
+
+# Martyr Arethas and Companions
+8bae836a | الشهيد الحارث ورفقته
+
+# Martyrs Marcian and Martyrius the Notaries
+65fb0b1b | الشهيدان مركيانوس ومرتيريوس الكاتبان
+
+# Martyr Nestor of Thessalonica
+db5cd3ea | الشهيد نسطر التسالونيكي
+
+# Martyrs Terence, Neonila and Children; St Arsenius of Serbia
+52af0ffd | الشهداء ترنتيوس ونيونيلا وأولادهما؛ القديس أرسانيوس الصربي
+
+# Martyr Anastasia the Roman
+1c88effe | الشهيدة أنسطاسيا الرومانية
+
+# Hieromartyr Zenobius and His Sister Zenobia
+e5b742f3 | الشهيد في الكهنة زينوبيوس وأخته زينوبيا
+
+# Unmercenaries and Wonderworkers Cosmas and Damian
+e53578ff | العادما الفضة العجائبيان قزما ودميانوس
+
+# Martyr Acindynus of Persia and Others
+d4a549e3 | الشهيد أكينذينوس الفارسي وآخرون
+
+# Martyrs Acepsimus, Joseph, Aithalas
+54e59c61 | الشهداء أكبسيماس ويوسف وأيثالا
+
+# Ven. Joannicus the Great
+d0fbaa8b | البار يوانيكيوس الكبير
+
+# Martyrs Galacteon and Wife Epistemis; Repose St Jonah of Novgorod
+682b4180 | الشهيدان غلاكتيون وزوجته أبيستيمي؛ رقاد القديس يونان النوفغورودي
+
+# St Paul the Confessor of Constantinople
+5078fdfb | القديس بولس المعترف القسطنطيني
+
+# Holy 33 Martyrs of Melitene
+e10e093b | الشهداء القديسون 33 في ملاطية
+
+# Martyrs Onesiphorus and Porphyrius
+06294563 | الشهيدان أونيسيفورس وبرفيريوس
+
+# Apostles of the 70 Erastus, Olympas, Herodion, Sosipater, Quartus, Tertius
+11321f7f | الرسل من الـ 70 أراستس وأولمباس وهيروديون وسوسيباترس وكوارتس وترتيوس
+
+# Martyrs Menas, Victor and Vincent
+69977e15 | الشهداء ميناس وفيكتور وفيكنديوس
+
+# St John the Merciful, Patriarch of Alexandria
+e48a8fd6 | القديس يوحنا الرحيم، بطريرك الإسكندرية
+
+# Begin Nativity Fast
+57c2c9e4 | بدء صوم الميلاد
+
+# St Gregory the Wonderworker; Ven. Nikon of Radonezh
+53fac35d | القديس غريغوريوس العجائبي؛ البار نيكن الرادونيجي
+
+# Martyrs Platon and Roman
+df9dd801 | الشهيدان بلاطون ورومانوس
+
+# Prophet Obadiah; Ven. Barlaam and Joasaph
+3d7003c6 | النبي عوبديا؛ البارّان برلعام ويواصاف
+
+# Ven. Gregory Decapolites
+3060bf65 | البار غريغوريوس الديكابوليتي
+
+# Apostles of the 70 Philemon, Archippus, Apphia; St Michael, Prince of Tver
+6fe2eee6 | الرسل من الـ 70 فيليمون وأرخيبس وأبفية؛ القديس ميخائيل، أمير تفير
+
+# Greatmartyr Catherine of Alexandria
+ab31a39e | العظيمة في الشهيدات كاترينا الإسكندرية
+
+# Ven. Alypius the Stylite
+55e52167 | البار أليبيوس العمودي
+
+# Greatmartyr Jacob of Persia
+9f1bddd4 | العظيم في الشهداء يعقوب الفارسي
+
+# Monk Martyr and Confessor Stephen the New
+e3081493 | الشهيد في الأبرار والمعترف استفانوس الجديد
+
+# Martyr Paramon and Companions
+2171b238 | الشهيد بارامون ورفقته
+
+# Prophet Nahum
+ba16c2c0 | النبي ناحوم
+
+# Prophet Habbakuk
+37402375 | النبي حبقوق
+
+# Prophet Zephaniah; Ven. Savva of Zvenigorod
+3c3a00dc | النبي صفنيا؛ البار سابا الزفينيغورودي
+
+# St Ambrose, Bishop of Milan; Ven. Nilus of Stolobensk
+946b80eb | القديس أمبروسيوس، أسقف ميلانو؛ البار نيلس الستولوبني
+
+# Ven. Patapius of Thebes
+7ae618a7 | البار بطابيوس الثيبي
+
+# Martyrs Menas, Hermogenes, Eugraphus
+9339f337 | الشهداء ميناس وهرموجانس وأفغرافس
+
+# Ven. Daniel the Stylite
+dea792a7 | البار دانيال العمودي
+
+# St Spyridon the Wonderworker
+526ca30a | القديس اسبيريدون العجائبي
+
+# Martyrs Thyrsus, Leucis, Callinicus
+3c90fa22 | الشهداء ثيرسس ولفكيوس وكالينيكس
+
+# Hieromartyr Eleutherius of Illyria; St Stephen of Surozh
+fa6e15fd | الشهيد في الكهنة إلفثيريوس الإيليري؛ القديس استفانوس السوروجي
+
+# Prophet Haggai
+f6069390 | النبي حجّي
+
+# Holy Prophet Daniel and Three Holy Youths
+fdfb1af3 | النبي القديس دانيال والفتية الثلاثة القديسون
+
+# Martyr Sebastian and Companions at Rome
+9bbf3bed | الشهيد سبستيانوس ورفقته في رومية
+
+# Martyr Boniface and Righteous Aglaida
+1000e210 | الشهيد بونيفاتيوس والصدّيقة أغلائيدا
+
+# Forefeast of Nativity; Hieromartyr Ignatius the Godbearer
+50784a02 | تقدمة عيد الميلاد؛ الشهيد في الكهنة إغناطيوس المتوشح بالله
+
+# Virgin Martyr Juliana and Companions
+9d6834e0 | الشهيدة العذراء يوليانة ورفيقاتها
+
+# Greatmartyr Anastasia and Companions
+cc547c70 | العظيمة في الشهيدات أنسطاسيا ورفقتها
+
+# Holy Ten Martyrs of Crete
+757c49af | الشهداء القديسون العشرة في كريت
+
+# Hieromartyr Euthymius of Sardis
+9d4c556e | الشهيد في الكهنة أفثيميوس، أسقف سرديس
+
+# 20,000 Martyrs of Nicomedia
+a173b171 | 20,000 شهيد في نيقوميذية
+
+# Holy Innocents Slain by Herod
+969a779b | الأطفال القديسون الذين قتلهم هيرودس
+
+# Virgin Martyr Anysia at Thessalonica
+38af161f | الشهيدة العذراء أنيسيا في تسالونيكي
+
+# Ven. Melania the Younger of Rome
+c24386f6 | البارة ميلانيا الصغرى الرومانية
+
+# Saturday before Elevation is read on this day
+bc959eda | تُقرأ اليوم قراءة السبت قبل عيد رفع الصليب
+
+# Saturday after Nativity is read on this day
+af328f5c | تُقرأ اليوم قراءة السبت بعد الميلاد
+
+# Sunday after Nativity is read on this day
+7decc955 | تُقرأ اليوم قراءة الأحد بعد الميلاد
+
+# Sunday before Theophany is read on this day
+2da20d26 | تُقرأ اليوم قراءة الأحد قبل الظهور الإلهي
