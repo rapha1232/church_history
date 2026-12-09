@@ -21,10 +21,10 @@ var WORDS = {
 /* a whole episode in the reader's language: [note under the summary, the button that shows the English, its label when
    the English is shown, "Bible:"] */
 var EPW = {
-  es: ["Este episodio se ha traducido del inglés con ayuda de IA. Las citas bíblicas son de una Biblia de dominio público; las demás citas son traducción nuestra: pulse «EN» para ver el original en inglés.", "EN", "Volver a la traducción", "Biblia:"],
-  pt: ["Este episódio foi traduzido do inglês com ajuda de IA. As citações bíblicas são de uma Bíblia em domínio público; as outras citações são tradução nossa: toque em «EN» para ver o original em inglês.", "EN", "Voltar à tradução", "Bíblia:"],
-  fr: ["Cet épisode a été traduit de l’anglais avec l’aide de l’IA. Les citations bibliques viennent d’une Bible du domaine public ; les autres citations sont notre traduction : touchez « EN » pour voir l’original anglais.", "EN", "Revenir à la traduction", "Bible :"],
-  ar: ["تُرجمت هذه الحلقة من الإنجليزية بمساعدة الذكاء الاصطناعي. الاقتباسات من الكتاب المقدس مأخوذة من ترجمة في الملك العام؛ أما الاقتباسات الأخرى فهي من ترجمتنا: اضغط «EN» لترى الأصل الإنجليزي.", "EN", "العودة إلى الترجمة", "الكتاب المقدس:"]
+  es: ["Este episodio se ha traducido del inglés con ayuda de IA. Las citas bíblicas son de una Biblia de dominio público; las demás citas son traducción nuestra: pulse «EN» para ver el original en inglés.", "EN", "Volver a la traducción", "Biblia:", "Esta página se ha traducido del inglés con ayuda de IA."],
+  pt: ["Este episódio foi traduzido do inglês com ajuda de IA. As citações bíblicas são de uma Bíblia em domínio público; as outras citações são tradução nossa: toque em «EN» para ver o original em inglês.", "EN", "Voltar à tradução", "Bíblia:", "Esta página foi traduzida do inglês com ajuda de IA."],
+  fr: ["Cet épisode a été traduit de l’anglais avec l’aide de l’IA. Les citations bibliques viennent d’une Bible du domaine public ; les autres citations sont notre traduction : touchez « EN » pour voir l’original anglais.", "EN", "Revenir à la traduction", "Bible :", "Cette page a été traduite de l’anglais avec l’aide de l’IA."],
+  ar: ["تُرجمت هذه الحلقة من الإنجليزية بمساعدة الذكاء الاصطناعي. الاقتباسات من الكتاب المقدس مأخوذة من ترجمة في الملك العام؛ أما الاقتباسات الأخرى فهي من ترجمتنا: اضغط «EN» لترى الأصل الإنجليزي.", "EN", "العودة إلى الترجمة", "الكتاب المقدس:", "تُرجمت هذه الصفحة من الإنجليزية بمساعدة الذكاء الاصطناعي."]
 };
 function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
 window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); } };
@@ -99,7 +99,13 @@ function whole(a){
       b.setAttribute("lang", lang); if(lang === "ar") b.setAttribute("dir", "rtl"); else b.removeAttribute("dir");
     });
     a.dataset.l10n = lang;
-    var note = $(":scope > .l10n-sum .l10n-note", a); if(note) note.textContent = EPW[lang][0];
+    var note = $(":scope > .l10n-sum .l10n-note", a);
+    if(!note && !a.dataset.ep){   /* a reference page translated whole: say so at the top, as an episode does */
+      var box = document.createElement("aside"); box.className = "l10n-sum"; box.setAttribute("lang", lang); if(lang === "ar") box.setAttribute("dir", "rtl");
+      box.innerHTML = '<p class="l10n-note"></p>'; note = box.firstChild;
+      var hero = a.querySelector(":scope > .coldopen, :scope > header, :scope > h2"); if(hero) hero.insertAdjacentElement("afterend", box); else a.insertBefore(box, a.firstChild);
+    }
+    if(note) note.textContent = EPW[lang][a.dataset.ep ? 0 : 4];
   });
 }
 function bibNote(d, i, lang){ return d.bib[i] ? ' <small class="l10n-bib">' + esc(EPW[lang][3] + " " + d.bib[i]) + '</small>' : ""; }   /* which public-domain Bible the quotation is from */
@@ -143,7 +149,8 @@ function apply(){
   var a = $("main > article.active");
   if(a && a.id === "ref-glossary") glossaryPage();
   if(a && a.id === "ref-myths") myths();
-  if(a && a.dataset.ep){ episode(a); whole(a); }
+  if(a && a.dataset.ep) episode(a);
+  if(a) whole(a);   /* only pages with a whole translation (L.epx): episodes, Part III/IV, and the prose reference pages */
   if(a && /^vol-/.test(a.id)) season(a);
   cards(true);
 }

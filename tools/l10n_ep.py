@@ -44,11 +44,15 @@ LANG_BIBLE = {'es': 'rv1909', 'fr': 'lsg1910', 'pt': 'bpm', 'ar': 'svd'}
 KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-place', 'data-sref', 'class')
 
 
+# Reference pages whose text is written in the page itself (not built by a script), translated the same way.
+PROSE = {'intro/method.html', 'reference/ref-charter.html', 'reference/ref-controversies.html'}
+
+
 def pages():
     out = {}
     for line in open(os.path.join(ROOT, 'src', 'pages', 'order.txt'), encoding='utf-8'):
         p = line.strip()
-        if (p.startswith('seasons/') or p.startswith('parts/p')) and not os.path.basename(p).startswith('vol-'):
+        if (p.startswith('seasons/') or p.startswith('parts/p') or p in PROSE) and not os.path.basename(p).startswith('vol-'):
             out[os.path.basename(p)[:-5]] = os.path.join(ROOT, 'src', 'pages', p)
     return out
 

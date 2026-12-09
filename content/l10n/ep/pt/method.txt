@@ -1,0 +1,37 @@
+# method · português · traduzido do inglês com ajuda de IA
+@ 26eaa601
+<span><b>Codex Sinaiticus</b> — cópia manuscrita da Bíblia em grego, do século IV</span><span class="credit">Autor desconhecido · Domínio público</span>
+@ 02599c0c
+O problema das fontes para este período
+@ bfdfd623
+A história dos concílios está invulgarmente bem documentada para a Antiguidade. De Éfeso (431), Calcedónia (451), Constantinopla II (553), Constantinopla III (680–81) e Niceia II (787) conservam-se grandes partes das atas (<em>acta</em>). Registam discursos, aclamações, a leitura de documentos e listas de signatários. A edição crítica de referência é a <em>Acta Conciliorum Oecumenicorum</em> de Eduard Schwartz (desde 1914), e Richard Price e os seus colaboradores publicaram traduções inglesas anotadas na série <em>Translated Texts for Historians</em>.<sup class="fn"><a id="fnr-method-1" href="#fn-method-1" aria-label="Nota 1">1</a></sup> De Niceia (325) e Constantinopla (381) não se conservam atas. Os historiadores apoiam-se no credo, nos cânones, numa carta sinodal e nos relatos de participantes como Eusébio de Cesareia e Atanásio, e de historiadores eclesiásticos do século V: Sócrates, Sozómeno e Teodoreto.
+@ 05f31a16
+Estas fontes partilham três limitações que o leitor deve ter presentes:
+@ 4c53bc8d
+<strong>Os vencedores guardaram os registos.</strong> A maioria dos textos conservados foi copiada por comunidades que aceitaram o resultado de um concílio. Os escritos de Ário, Nestório, Eutiques e dos adversários das imagens sobrevivem sobretudo como citações hostis, embora haja exceções importantes, como o próprio <em>Livro de Heráclides</em> de Nestório, conservado em siríaco.
+@ a09d095c
+<strong>As atas são documentos editados.</strong> Foram compiladas, por vezes revistas, e transmitidas em versões gregas, latinas, siríacas e outras que nem sempre concordam.
+@ fc290c52
+<strong>A tradição posterior moldou a memória anterior.</strong> Os números redondos (318 padres em Niceia, 150 em Constantinopla, 630 em Calcedónia) e as narrativas arrumadas surgiram depois dos acontecimentos. Dizem-nos como um concílio foi recordado, o que é em si historicamente importante, mas nem sempre são registos fiáveis.
+@ 0d3907c7
+Abordagem
+@ 9cd69a51
+Cada capítulo parte das fontes primárias, apresenta o leque das interpretações académicas atuais e expõe separadamente como as tradições católica, ortodoxa oriental, ortodoxa não calcedoniana e da Igreja do Oriente entendem os acontecimentos, juntamente com as tradições protestantes quando é pertinente. Os termos que mais tarde se tornaram rótulos de partido («ariano», «nestoriano», «monofisita») são usados com cuidado: muitas vezes são nomes usados pelos adversários, e a investigação moderna mostrou que podem descrever mal as pessoas a quem se aplicam. O <a href="#ref-glossary">glossário</a> explica cada um.
+@ 159304aa
+As datas são d.C. / e.c. Quando uma data é contestada, indica-se o intervalo e assinala-se a disputa.
+@ a07c6285
+Critérios para as fontes (edição 4)
+@ d6651efc
+Cada nota e referência desta edição remete para um de cinco tipos de fonte. Cada entrada da bibliografia indica o seu tipo:
+@ ccc1770b
+<strong>Fontes primárias e textos oficiais:</strong> a Escritura; autores antigos e medievais citados por livro e capítulo; atas e cânones conciliares (<em>Decrees of the Ecumenical Councils</em> de Tanner); documentos papais e da cúria (citados, sempre que possível, pelo número de Denzinger–Hünermann, DH); confissões de fé (o Livro de Concórdia, <em>Creeds of Christendom</em> de Schaff); e declarações conjuntas e estatísticas publicadas pelas próprias Igrejas.
+@ c5083d54
+<strong>Monografias de editoras universitárias</strong> (Oxford, Cambridge, Harvard, Yale, Princeton, Chicago, Califórnia e outras).
+@ b6a4ecdd
+<strong>Artigos com revisão por pares e obras de referência</strong>, incluindo a <em>Stanford Encyclopedia of Philosophy</em>.
+@ a246262e
+<strong>Editoras académicas</strong> (Brill, de Gruyter, Eerdmans, Fortress, Blackwell e semelhantes).
+@ cc4fefef
+<strong>Livros de divulgação de especialistas reconhecidos</strong>. Algumas obras de referência de grandes estudiosos saíram em editoras gerais. São assinaladas como tal e nunca são o único apoio de uma afirmação contestada.
+@ 3bbea0c2
+As notícias da imprensa não são usadas como autoridades. Serviram apenas para encontrar textos oficiais. Para alguns acontecimentos de 2024–2026 no volume XV, a imprensa continua a ser o único registo disponível. Essas afirmações são mantidas breves e gerais. As obras secundárias são citadas como obras inteiras ou por volume, nunca com números de página inventados. O <a href="#ref-report">relatório editorial</a> enumera o que foi verificado e o que foi corrigido.
