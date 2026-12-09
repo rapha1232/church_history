@@ -1,0 +1,55 @@
+# xv-1 · português · traduzido do inglês com ajuda de IA
+@ c189e6d0
+Em 1914 as Igrejas de ambos os lados abençoaram a guerra. As propostas de paz de Bento XV (1917) foram ignoradas. A carnificina da guerra abalou o otimismo da teologia liberal. A <em>Carta aos Romanos</em> de Karl Barth (1919/1922) lançou a «teologia dialética».<sup class="fn"><a id="fnr-xv-1-1" href="#fn-xv-1-1" aria-label="Nota 1">1</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ d4b2f41e
+As Igrejas e o nazismo
+@ 405c9296
+<strong>Protestantes.</strong> Os «Cristãos Alemães», favoráveis ao nazismo, venceram as eleições eclesiásticas de 1933. Em oposição, a <strong>Igreja Confessante</strong> adotou a <strong>Declaração de Barmen</strong> (maio de 1934), redigida em grande parte por Barth. Rejeitava a ideia de que a Igreja pudesse reconhecer outras fontes de revelação além de Cristo, mas dizia pouco de forma explícita sobre os judeus. Dietrich Bonhoeffer juntou-se à resistência e foi executado a 9 de abril de 1945. A maioria dos protestantes, porém, acomodou-se ao regime.<sup class="fn"><a id="fnr-xv-1-2" href="#fn-xv-1-2" aria-label="Nota 2">2</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ 403782df
+<strong>Católicos.</strong> A Reichskonkordat (julho de 1933) procurava proteger as instituições católicas. A encíclica de Pio XI <em>Mit brennender Sorge</em> (1937) condenou as violações nazis e a idolatria racial. Clérigos e leigos resistiram de várias formas, entre elas os sermões do bispo von Galen em 1941 contra os assassínios por «eutanásia». Milhares de padres foram presos (Dachau).<sup class="fn"><a id="fnr-xv-1-3" href="#fn-xv-1-3" aria-label="Nota 3">3</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ eeca25f4
+<strong>Pio XII</strong> (1939–1958). A sua reticência pública perante o Holocausto tem sido debatida com veemência desde a peça de Rolf Hochhuth <em>O Vigário</em> (1963). Uns veem prudência diplomática e esforços discretos de salvamento; outros, falha moral. Os arquivos vaticanos do seu pontificado abriram em março de 2020, e a investigação baseada neles, por exemplo a de David Kertzer (2022), continua.<sup class="fn"><a id="fnr-xv-1-4" href="#fn-xv-1-4" aria-label="Nota 4">4</a></sup> <button type="button" class="ev dis" data-ev="dis" aria-label="Evidência: Contestado">Contestado</button>
+@ 5bd55803
+<b>Declaração de Barmen</b> — 50 anos da Declaração de Barmen
+@ a237afb4
+O Holocausto e o antissemitismo cristão
+@ 8a17e0ad
+Os historiadores concordam em geral que séculos de antijudaísmo cristão prepararam o terreno onde cresceu o antissemitismo racial nazi, embora a própria ideologia nazi fosse anticristã em aspetos importantes. <button type="button" class="ev con" data-ev="con" aria-label="Evidência: Consenso acadêmico">Consenso acadêmico</button> Depois de 1945 as Igrejas empreenderam revisões profundas:
+@ 667ed0d8
+as Teses de Seelisberg (1947);
+@ 5b81d2ba
+<em>Nostra aetate</em> 4, do Vaticano II (1965), que rejeitou a culpa coletiva dos judeus pela morte de Cristo e deplorou o antissemitismo;
+@ b4eccf1c
+o documento do Vaticano <em>Nós recordamos: uma reflexão sobre a Shoah</em> (1998);
+@ afbcf1a5
+declarações protestantes que rejeitam a ideia de que a Igreja substituiu Israel, como a do <button type="button" class="gl" data-term="synod">sínodo</button> da Renânia (1980).
+@ 3f364242
+Ver <a href="#p4-h">parte IV, estudo H</a>.<sup class="fn"><a id="fnr-xv-1-5" href="#fn-xv-1-5" aria-label="Nota 5">5</a></sup> <button type="button" class="ev doc" data-ev="doc" aria-label="Evidência: Documentado">Documentado</button>
+@ dbba3500
+Em profundidade
+@ d951fe44
+As Igrejas sob o nazismo
+@ 7a57e0ef
+A maioria dos protestantes alemães acolheu a nomeação de Hitler em 1933. O movimento dos «Cristãos Alemães» procurava uma Igreja do Reich que combinasse o cristianismo com a ideologia racial nazi e excluísse do ministério os cristãos de ascendência judaica. Em resposta formaram-se a Liga de Emergência dos Pastores (Martin Niemöller) e depois a Igreja Confessante. A sua Declaração de Barmen (maio de 1934), redigida em grande parte por Karl Barth, rejeitava a ideia de que a Igreja devesse reconhecer outra revelação além de Jesus Cristo ou submeter-se a outro senhor. Dizia pouco sobre a perseguição dos judeus.
+@ 03db5b58
+A Igreja católica assinou uma concordata com o Reich em julho de 1933, que protegia no papel as instituições católicas em troca da retirada do clero da política. À medida que as violações se multiplicavam, Pio XI publicou a encíclica Mit brennender Sorge (1937), introduzida clandestinamente na Alemanha e lida nos púlpitos. O bispo Clemens von Galen, de Münster, denunciou publicamente o programa de eutanásia em 1941.
+@ 2dc773c3
+Houve cristãos que resistiram individualmente. Dietrich Bonhoeffer, teólogo luterano envolvido na conspiração contra Hitler, foi executado em Flossenbürg em abril de 1945. Outros, entre eles os membros da Rosa Branca e muitos padres em Dachau, foram mortos. Muitos cristãos por toda a Europa esconderam judeus; outros participaram na perseguição.
+@ 0f1bcbe4
+O papel de Pio XII continua em debate: os críticos defendem que ele devia ter falado claramente contra o Holocausto; os defensores apontam esforços discretos para salvar judeus, sobretudo em Roma. Os arquivos vaticanos do seu pontificado foram abertos em 2020 e a investigação continua. Depois da guerra, a reflexão cristã sobre as raízes teológicas do antissemitismo levou à conferência de Seelisberg (1947), à Nostra aetate do Vaticano II (1965) e a muitas declarações protestantes que rejeitam a ideia de que os judeus foram rejeitados por Deus.
+@ 9a7479e8
+Acrescentado na edição 5 como síntese da investigação corrente; ver as obras citadas neste capítulo e a bibliografia. Não tem etiquetas de evidência próprias.
+@ 8ec7f109
+Onde se passa este episódio
+@ 0893edce
+Por que importa hoje
+@ b5757b93
+As respostas das Igrejas ao fascismo e ao Holocausto, da cumplicidade à resistência (Bonhoeffer, Kolbe), continuam a marcar a ética cristã e as relações entre judeus e cristãos.
+@ efa0357b
+Ideias principais
+@ 6ea440d2
+<b>O Holocausto e o antissemitismo cristão.</b> Os historiadores concordam em geral que séculos de antijudaísmo cristão prepararam o terreno onde cresceu o antissemitismo racial nazi, embora a própria ideologia nazi fosse anticristã em aspetos importantes.
+@ 83f59518
+Em 1914 as Igrejas de ambos os lados abençoaram a guerra. As propostas de paz de Bento XV (1917) foram ignoradas.
+@ 8a86c17b
+A temporada 15 num relance
