@@ -1,0 +1,40 @@
+# ref-buildings · français · traduit de l’anglais avec l’aide de l’IA
+@ 3a522eae
+Référence · Culte
+@ 8aeb1798
+Comment la forme d’une église suit ce qui s’y passe. Trois plans (la basilique primitive, l’église byzantine en croix inscrite et la cathédrale gothique), puis l’eucharistie telle que quatre traditions la célèbrent aujourd’hui, étape par étape.
+@ d709901a
+La basilique chrétienne primitive
+@ a65fe674
+Avant Constantin, les chrétiens se réunissaient dans des maisons, dont certaines étaient aménagées pour le culte, comme la maison-église de Doura-Europos (v. 240). À partir de 312, Constantin finança de grandes églises à Rome, à Jérusalem et à Constantinople. Leurs bâtisseurs choisirent la basilique, la salle romaine des tribunaux et des marchés, et non le temple : une église devait accueillir une assemblée, alors qu’un temple abritait un dieu. L’ancienne basilique Saint-Pierre (commencée v. 319) et Saint-Paul-hors-les-Murs gardèrent ce plan ; Sainte-Sabine à Rome (v. 425) le montre encore presque intact.
+@ 6bb68b55
+<ol class="fp-key"><li><b>Atrium</b> : une cour avec une fontaine pour les ablutions ; les non-baptisés pouvaient s’y tenir.</li><li><b>Narthex</b> : le porche sur toute la façade.</li><li><b>Nef</b> : le peuple s’y tenait debout, hommes et femmes souvent séparés.</li><li><b>Bas-côtés</b>, séparés de la nef par des colonnades.</li><li><b>Transept</b> : une nef transversale devant l’abside, construite à Saint-Pierre pour les foules venues au tombeau de l’apôtre.</li><li><b>Autel</b>, souvent sur la tombe d’un martyr, sous un baldaquin (ciborium).</li><li><b>Abside</b>, avec le siège de l’évêque (cathèdre) et des bancs pour les presbytres le long de la courbe.</li></ol>
+<p class="gd-pics"><button type="button" class="btn-sm" data-img="ice1f33c9e">Ancienne Saint-Pierre</button> <button type="button" class="btn-sm" data-img="ic0f62125e">Saint-Paul-hors-les-Murs</button></p>
+@ 94498c1c
+L’évêque présidait depuis l’abside, face au peuple par-delà l’autel, et à Rome les anciennes basiliques sont toujours tournées vers l’ouest : le prêtre se tient derrière l’autel et regarde vers l’est par-dessus l’assemblée. La plupart des églises plus tardives furent orientées vers l’est, vers le soleil levant, signe du Christ ressuscité (Malachie 4,2 ; Luc 1,78). Voir <a href="#iv-2">La conversion de Constantin</a> et <a href="#p4-e">L’histoire du culte chrétien</a>.
+@ b6af6936
+L’église byzantine en croix inscrite
+@ 4bd9cba1
+La Sainte-Sophie de Justinien (537) posa une immense coupole sur une basilique. À partir du IXe siècle, l’église byzantine ordinaire était plus petite et centrée : un carré couvert d’une coupole portée par quatre colonnes, d’où partent les bras d’une croix sous des voûtes en berceau. L’intérieur était une image du cosmos : le Christ Pantocrator dans la coupole comme le ciel, la Mère de Dieu dans l’abside entre ciel et terre, les saints et les fêtes sur les murs en dessous. Dans l’Église russe, à partir du XVe siècle, la basse clôture du chœur devint un mur d’icônes de plusieurs rangées, l’iconostase.
+@ e447ef59
+<ol class="fp-key"><li><b>Narthex</b>, où se tenaient autrefois les catéchumènes et les pénitents.</li><li><b>Naos</b>, le corps de l’église : le peuple se tient debout, avec peu ou pas de sièges.</li><li><b>Coupole</b> sur quatre colonnes, avec le Christ Pantocrator.</li><li><b>Iconostase</b>, avec les portes royales (saintes) au centre.</li><li><b>Sainte table</b> (autel) dans le sanctuaire (bêma), où n’entrent que le clergé et les servants.</li><li><b>Prothèse</b> (nord) : la table où l’on prépare le pain et le vin avant la liturgie.</li><li><b>Diaconicon</b> (sud) : la sacristie.</li><li><b>Absides</b> ; la centrale, avec le synthronon, le trône de l’évêque et les bancs du clergé.</li></ol>
+<p class="gd-pics"><button type="button" class="btn-sm" data-img="i4a948ea00">Sainte-Sophie</button> <button type="button" class="btn-sm" data-img="i5114db7cc">Saint-Vital, Ravenne</button></p>
+@ 6d98a421
+Sur l’iconostase, le Christ est toujours à droite des portes royales (quand on leur fait face) et la Mère de Dieu avec l’Enfant à gauche ; l’Annonciation et les quatre évangélistes figurent généralement sur les portes elles-mêmes. Voir <a href="#ref-icons">Lire une icône</a> et <a href="#viii-3">L’iconoclasme</a>.
+@ 64c6bb2c
+La cathédrale gothique
+@ deb68b19
+À partir du chœur de l’abbé Suger à Saint-Denis (consacré en 1144), les bâtisseurs du nord de la France combinèrent l’arc brisé, la voûte d’ogives et l’arc-boutant. Les murs n’avaient plus à porter la voûte et pouvaient donc s’ouvrir en verrières colorées. Le plan garda la croix latine de la basilique, mais allongea le chevet, où les chanoines chantaient l’office quotidien, et l’entoura d’un déambulatoire pour que les pèlerins passent devant les châsses sans les déranger. Voir <a href="#x-8">Cathédrales, art et l’Église byzantine sous pression</a>.
+@ 97ebeff7
+<ol class="fp-key"><li><b>Façade occidentale</b>, avec des tours et des portails sculptés du Jugement dernier.</li><li><b>Nef</b>, pour les laïcs.</li><li><b>Bas-côtés</b>.</li><li><b>Croisée</b>, souvent sous une tour ou une flèche.</li><li><b>Transepts</b>, les bras de la croix.</li><li><b>Jubé</b> (pulpitum), qui séparait le chœur du clergé de la nef.</li><li><b>Chœur</b>, avec les stalles pour l’office quotidien.</li><li><b>Maître-autel</b> et le déambulatoire derrière lui.</li><li><b>Chapelles rayonnantes</b>, souvent avec une chapelle de la Vierge à l’extrémité est.</li></ol>
+<p class="gd-pics"><button type="button" class="btn-sm" data-img="i285894b52">Cathédrale de Chartres</button></p>
+@ 748517fb
+La Réforme transforma ces espaces. Les églises luthériennes gardèrent pour la plupart leurs autels et leurs images ; les églises réformées retirèrent les images et placèrent au centre la chaire et la table de communion ; l’Église d’Angleterre garda ses cathédrales et ses chœurs, mais démonta les tribunes du crucifix. Après Trente, les églises catholiques supprimèrent beaucoup de jubés pour que le peuple voie l’autel, et le concile Vatican II conduisit aux autels isolés, face au peuple.
+@ cf1666de
+L’eucharistie comparée
+@ c2c8957d
+Toute liturgie ancienne a les deux mêmes parties, déjà visibles dans la description du culte dominical à Rome que donne Justin Martyr vers 155 (<em>Première Apologie</em> 67) : les lectures et la prédication ; puis la prière d’action de grâce sur le pain et le vin, et la communion. Le tableau suit la forme dominicale habituelle de chaque rite aujourd’hui. Les lignes sont alignées par fonction ; une case reste donc vide quand un rite n’a pas d’équivalent à ce moment.
+@ 32f257ef
+La colonne maronite suit le missel maronite en usage au Liban et dans la diaspora ; il a été révisé après Vatican II pour restaurer des éléments syriaques qui avaient été latinisés, et la pratique paroissiale varie. Les controverses sur le pain levé et azyme, le Filioque et la place de l’épiclèse sont traitées dans <a href="#viii-4">Coutumes, discipline et liturgie</a> et <a href="#ix-6">Doctrines catholique et orthodoxe comparées</a>.
+@ 9b97bbd0
+Sur les premières églises : Richard Krautheimer, <em>Early Christian and Byzantine Architecture</em>. Sur les liturgies : le Missel romain actuel, le <em>Hieratikon</em> de l’Église orthodoxe, le missel maronite (Bkerké) et <em>Common Worship</em>. Les plans sont des schémas simplifiés, pas à l’échelle.
