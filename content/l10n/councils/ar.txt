@@ -1,0 +1,268 @@
+# Our translation of the councils (data/X3.json): each line is "fingerprint | translation" under its English.
+
+# Council of Jerusalem
+bee888cb | مجمع أورشليم
+# Jerusalem
+e135a067 | أورشليم
+# the apostles and elders
+aac3a736 | الرسل والشيوخ
+# the Jerusalem church
+135b8a87 | كنيسة أورشليم
+# Gentile believers need not be circumcised or keep the whole Law (Acts 15; compare Galatians 2).
+5ec70c8c | المؤمنون من الأمم لا يلزمهم الختان ولا حفظ الناموس كله (أعمال 15؛ قارن غلاطية 2).
+# Council of Arles
+a842da30 | مجمع آرل
+# Arles
+f98d0e3f | آرل
+# some 30–40 Western bishops
+189e7114 | نحو 30–40 أسقفًا غربيًا
+# Constantine
+d9f22e02 | قسطنطين
+# Rejected the Donatist appeal; ruled that baptism by heretics in the name of the Trinity is not repeated.
+f75f4da5 | رفض استئناف الدوناتيين؛ وقرّر أن المعمودية التي يمنحها الهراطقة باسم الثالوث لا تُعاد.
+# Nicaea I
+98bae7bc | نيقية الأول
+# Nicaea
+1e493703 | نيقية
+# c. 250–318
+0f9a849a | نحو 250–318
+# Condemned Arius; creed with homoousios (“of one substance”); common date of Easter; 20 canons.
+6366d557 | أدان آريوس؛ قانون إيمان بلفظة «هومووسيوس» («من الجوهر نفسه»)؛ تاريخ موحّد للفصح؛ 20 قانونًا.
+# Council of Serdica
+2493cb5b | مجمع سرديكا
+# Serdica
+b014c5cc | سرديكا
+# c. 170, split into rival assemblies
+44c20b0d | نحو 170، انقسم إلى مجلسين متنافسين
+# Constans and Constantius II
+6cee0468 | قسطانس وقسطنطيوس الثاني
+# Western bishops upheld Athanasius; canons allowing appeals to the bishop of Rome.
+fd21969e | ساند الأساقفة الغربيون أثناسيوس؛ قوانين تجيز الاستئناف إلى أسقف روما.
+# Constantinople I
+5085cfd2 | القسطنطينية الأول
+# Constantinople
+5b578771 | القسطنطينية
+# c. 150 Eastern bishops
+09d48c03 | نحو 150 أسقفًا شرقيًا
+# Theodosius I
+8bf4b6aa | ثيودوسيوس الأول
+# Confirmed Nicaea, confessed the divinity of the Holy Spirit; the creed now called Nicene; canon 3 ranked Constantinople after Rome.
+5fd0fd27 | ثبّت نيقية وأعلن ألوهية الروح القدس؛ قانون الإيمان المعروف اليوم بالنيقاوي؛ ووضع القانون 3 القسطنطينية بعد روما.
+# Council of Carthage
+9055be2c | مجمع قرطاج
+# Carthage
+c0d5ad3f | قرطاج
+# North African bishops
+b1993dd2 | أساقفة شمال أفريقيا
+# Aurelius of Carthage
+d316e724 | أوريليوس القرطاجي
+# Listed the books of Scripture, including the deuterocanonical books (repeating Hippo, 393).
+c6d63165 | عدّد أسفار الكتاب المقدس، ومنها الأسفار القانونية الثانية (مكرّرًا مجمع هيبو، 393).
+# Ephesus
+b04486c3 | أفسس
+# c. 200 (Cyril’s assembly)
+bf825d86 | نحو 200 (مجلس كيرلس)
+# Theodosius II
+9f86f0e9 | ثيودوسيوس الثاني
+# Deposed Nestorius; upheld Mary as Theotokos, “God-bearer”.
+160304f3 | عزل نسطوريوس؛ وأكّد أن مريم «والدة الإله» (ثيوتوكوس).
+# Second Council of Ephesus (“Robber Synod”)
+447db266 | مجمع أفسس الثاني («مجمع اللصوص»)
+# c. 130
+d3634e07 | نحو 130
+# Restored Eutyches and deposed Flavian; annulled by Chalcedon.
+c4afd00d | أعاد أوطيخا وعزل فلافيانوس؛ وألغاه مجمع خلقيدونية.
+# Chalcedon
+48f9e80b | خلقيدونية
+# c. 500 (traditionally 630)
+102cce10 | نحو 500 (وتقليديًا 630)
+# Marcian
+b5bebc2f | مرقيانوس
+# Christ one person “in two natures”; Leo’s Tome received; canon 28 on Constantinople (rejected by Rome).
+45d11b4e | المسيح أقنوم واحد «في طبيعتين»؛ قبول طومس لاون؛ القانون 28 بشأن القسطنطينية (رفضته روما).
+# Constantinople II
+903393bd | القسطنطينية الثاني
+# c. 150
+e41ccdba | نحو 150
+# Justinian I
+9f4f638e | يوستينيانوس الأول
+# Condemned the “Three Chapters”; read Chalcedon in the light of Cyril.
+e3139dff | أدان «الفصول الثلاثة»؛ وقرأ خلقيدونية في ضوء كيرلس.
+# Third Council of Toledo
+ce252851 | مجمع طليطلة الثالث
+# Toledo
+1e860cf8 | طليطلة
+# Visigothic bishops
+c334883d | أساقفة قوط غربيون
+# King Reccared
+4bc38906 | الملك ريكارد
+# The Visigoths renounced Arianism; the creed was recited with the Filioque.
+45893df1 | تخلّى القوط الغربيون عن الآريوسية؛ وتُلي قانون الإيمان مع «الفيليوكوي».
+# Constantinople III
+bb4dadd8 | القسطنطينية الثالث
+# up to c. 170
+359c0810 | حتى نحو 170
+# Constantine IV
+c0b2d49f | قسطنطين الرابع
+# Christ has two wills and two operations; condemned Monothelitism, including Pope Honorius.
+8543376d | للمسيح مشيئتان وفعلان؛ أدان القول بالمشيئة الواحدة، ومن أصحابه البابا هونوريوس.
+# Council in Trullo (Quinisext)
+ca73be06 | المجمع الترولّي (الخامس-السادس)
+# c. 215 Eastern bishops
+ad4b43c6 | نحو 215 أسقفًا شرقيًا
+# Justinian II
+39486cac | يوستينيانوس الثاني
+# 102 disciplinary canons; repeated canon 28; criticised some Roman customs.
+17cfd915 | 102 قانون تأديبي؛ كرّر القانون 28؛ وانتقد بعض العادات الرومانية.
+# Nicaea II
+1215f850 | نيقية الثاني
+# c. 350
+f8f7d148 | نحو 350
+# Empress Irene
+f61cd47f | الإمبراطورة إيرينه
+# Restored the veneration of icons, distinguishing it from worship due to God alone.
+246d32ef | أعاد إكرام الأيقونات، مميّزًا إياه من العبادة التي لا تحق إلا لله وحده.
+# Council of Frankfurt
+58f2138a | مجمع فرانكفورت
+# Frankfurt
+d5d88465 | فرانكفورت
+# Frankish and Western bishops
+c8251784 | أساقفة فرنجة وغربيون
+# Charlemagne
+0f0736bc | شارلمان
+# Rejected Nicaea II as understood from a faulty Latin translation; condemned Adoptionism.
+df4d0384 | رفض نيقية الثاني كما فُهم من ترجمة لاتينية معيبة؛ وأدان التبنّوية.
+# Constantinople IV
+46ecb53c | القسطنطينية الرابع
+# few at first, about 100 by the end
+f7b03df2 | قلة في البداية، ونحو 100 في النهاية
+# Basil I
+7dc7ae6b | باسيليوس الأول
+# Condemned Photius; counted by the West as the Eighth Ecumenical Council.
+123cb4aa | أدان فوتيوس؛ ويعدّه الغرب المجمع المسكوني الثامن.
+# Council of Constantinople
+6802c17c | مجمع القسطنطينية
+# c. 380, with papal legates
+7e3698b1 | نحو 380، بحضور موفدين بابويين
+# Restored Photius and reconciled him with Rome; forbade adding to the creed. Many Orthodox regard it as the eighth council.
+68316541 | أعاد فوتيوس وصالحه مع روما؛ ومنع الإضافة إلى قانون الإيمان. ويعدّه كثير من الأرثوذكس المجمع الثامن.
+# Lateran IV
+dc9b460d | اللاتران الرابع
+# Rome
+da7705ca | روما
+# over 400 bishops
+3f6dda41 | أكثر من 400 أسقف
+# Innocent III
+95ac8319 | إينوسنت الثالث
+# Defined transubstantiation; required yearly confession and communion; regulated Jews and heretics.
+7920b312 | حدّد عقيدة الاستحالة؛ وأوجب الاعتراف والمناولة سنويًا؛ ونظّم أوضاع اليهود والهراطقة.
+# Lyon II
+f9e91013 | ليون الثاني
+# Lyon
+438a3fab | ليون
+# c. 200–300
+bb8198e0 | نحو 200–300
+# Gregory X
+e20ecf5d | غريغوريوس العاشر
+# Short-lived union with the Byzantine emperor; defined the Filioque “as from one principle”.
+69cd31f8 | وحدة قصيرة الأمد مع الإمبراطور البيزنطي؛ وحدّد «الفيليوكوي» «كما من مبدأ واحد».
+# Constance
+c83f26f1 | كونستانس
+# hundreds of prelates and envoys
+1f6c2fac | مئات من الأحبار والموفدين
+# Sigismund and John XXIII
+46d3efaa | سيجسموند ويوحنا الثالث والعشرون
+# Ended the Western Schism (Martin V, 1417); condemned Hus; declared council authority (Haec sancta).
+c0aa94a6 | أنهى الانشقاق الغربي (مارتن الخامس، 1417)؛ أدان هوس؛ وأعلن سلطة المجمع (Haec sancta).
+# Basel–Ferrara–Florence
+bb81759f | بازل–فيرارا–فلورنسا
+# Florence
+2b9af720 | فلورنسا
+# Latin and Greek delegations
+dbca9660 | وفدان لاتيني ويوناني
+# Eugenius IV
+16d5737f | أوجينيوس الرابع
+# Union with the Greeks (1439), later Armenians and Copts; rejected by most Orthodox at home.
+28724f9d | وحدة مع اليونانيين (1439)، ثم مع الأرمن والأقباط؛ رفضها معظم الأرثوذكس في بلادهم.
+# Trent
+9add8dbf | ترينتو
+# 30 to 255 at different sessions
+8d23c24e | من 30 إلى 255 بحسب الجلسات
+# Paul III, Julius III, Pius IV
+450cbb5b | بولس الثالث، يوليوس الثالث، بيوس الرابع
+# Scripture and tradition; justification; seven sacraments; Mass as sacrifice; reform of bishops and seminaries.
+dd9d344c | الكتاب المقدس والتقليد؛ التبرير؛ الأسرار السبعة؛ القداس ذبيحةً؛ إصلاح الأساقفة والإكليريكيات.
+# Synod of Dort
+d03b4220 | سينودس دوردريخت
+# Dort
+70bc6298 | دوردريخت
+# Dutch and foreign Reformed delegates
+9c0d3425 | مندوبون مصلحون هولنديون وأجانب
+# the Dutch States General
+a4bb13ea | البرلمان الهولندي (الولايات العامة)
+# The Canons of Dort against the Remonstrants: the “five points” of Calvinism.
+f1a77bd6 | قوانين دوردريخت ضد «المحتجّين» (الأرمينيين): «النقاط الخمس» للكالفينية.
+# Synod of Jassy (Iași)
+8da487d8 | مجمع ياش (ياشي)
+# Iași
+30e07032 | ياشي
+# Greek and Ruthenian bishops
+c8048e45 | أساقفة يونانيون وروثينيون
+# Vasile Lupu
+c68f9eb5 | فاسيلي لوبو
+# Approved Peter Mogila’s Orthodox Confession, answering Calvinist and Catholic influences.
+b1613047 | أقرّ «الاعتراف الأرثوذكسي» لبطرس موغيلا، ردًا على التأثيرات الكالفينية والكاثوليكية.
+# Westminster Assembly
+5277c13f | مجمع وستمنستر
+# London
+4c57f0c8 | لندن
+# 121 divines and 30 laymen
+e3391e50 | 121 لاهوتيًا و30 علمانيًا
+# the English Parliament
+6c8eba08 | البرلمان الإنجليزي
+# Westminster Confession and Catechisms, the standards of Presbyterian churches.
+014e63e5 | اعتراف وستمنستر وكتب التعليم، وهي معايير الكنائس المشيخية.
+# Synod of Jerusalem
+13501c42 | مجمع أورشليم
+# Orthodox bishops under Dositheos
+e922cb41 | أساقفة أرثوذكس برئاسة دوسيثيوس
+# Patriarch Dositheos II
+238d011b | البطريرك دوسيثيوس الثاني
+# Confession of Dositheos rejecting the Calvinist confession attributed to Cyril Lucaris.
+c89c0f8e | اعتراف دوسيثيوس الذي يرفض الاعتراف الكالفيني المنسوب إلى كيرلس لوكاريس.
+# Vatican I
+d57e2502 | الفاتيكاني الأول
+# c. 700
+73bbaf3d | نحو 700
+# Pius IX
+b2f32716 | بيوس التاسع
+# Faith and reason; papal primacy and infallibility (Pastor aeternus).
+2f49e4b1 | الإيمان والعقل؛ أولوية البابا وعصمته (Pastor aeternus).
+# Local Council of Moscow
+5f4cb18f | المجمع المحلي في موسكو
+# Moscow
+d18a788a | موسكو
+# bishops, clergy and laity
+946c9291 | أساقفة وإكليروس وعلمانيون
+# the Russian Church
+9cf67f73 | الكنيسة الروسية
+# Restored the patriarchate (Tikhon) on the eve of Soviet persecution.
+07f97bcc | أعاد البطريركية (تيخون) عشية الاضطهاد السوفياتي.
+# Vatican II
+57fa7452 | الفاتيكاني الثاني
+# c. 2,400
+5b4408a0 | نحو 2,400
+# John XXIII and Paul VI
+4c8506ab | يوحنا الثالث والعشرون وبولس السادس
+# Liturgy in the vernacular; the Church; revelation; ecumenism; religious liberty; relations with Jews and other religions.
+4d1022d1 | الليتورجيا باللغة المحكية؛ الكنيسة؛ الوحي؛ الحركة المسكونية؛ الحرية الدينية؛ العلاقات مع اليهود والأديان الأخرى.
+# Holy and Great Council (Crete)
+57e5491d | المجمع المقدس الكبير (كريت)
+# Kolymbari, Crete
+349cdbd5 | كوليمباري، كريت
+# 10 of the 14 autocephalous churches
+9b257043 | 10 من الكنائس المستقلة الـ14
+# Patriarch Bartholomew
+c4349f55 | البطريرك برثلماوس
+# Documents on mission, marriage, fasting and ecumenism; Moscow, Antioch, Bulgaria and Georgia stayed away.
+cf72eeaf | وثائق عن الرسالة والزواج والصوم والحركة المسكونية؛ وتغيّبت موسكو وأنطاكية وبلغاريا وجورجيا.

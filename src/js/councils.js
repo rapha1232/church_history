@@ -7,15 +7,33 @@ var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)")
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
 function hap(k){ if(window.__haptic) window.__haptic(k); }
 function active(){ return $("main article.active"); }
+/* the reader's language: labels from the interface dictionary, the councils from content/l10n/councils */
+function T(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
+function cx(x){ var m = window.HCCL10N && HCCL10N.councils ? HCCL10N.councils() : null; return x && m && m[x] || x; }
+function epT(id){ var l = window.HCCL10N && HCCL10N.ep ? HCCL10N.ep(id) : null; return l && l[0] ? l[0] : EP[id].g + " " + EP[id].t; }
+/* the parts of the map page drawn in the HTML: their English is kept in data-en and put back in the reader's language */
+function en0(el, attr){ var k = "en" + (attr ? "A" : ""); if(el.dataset[k] == null) el.dataset[k] = attr ? el.getAttribute(attr) : el.textContent; return el.dataset[k]; }
+function cmL10n(){
+  var a = document.getElementById("ref-councilmap"); if(!a) return;
+  $$(".cpin text", a).forEach(function(t){ t.textContent = cx(en0(t)); });
+  $$("[data-cgo]", a).forEach(function(b){ b.textContent = cx(en0(b)); });
+  $$("[data-ck], .cmtab thead th", a).forEach(function(b){ b.textContent = T(en0(b)); });
+  $$(".cmtab td[title]", a).forEach(function(td){ td.title = T(en0(td, "title")); });
+  [[".cm-chips", "aria-label"], ["#cmPlay", "aria-label"], [".smap-svg svg", "aria-label"], ["#cmYear", "aria-label"]].forEach(function(x){ var e = $(x[0], a); if(e) e.setAttribute(x[1], T(en0(e, x[1]))); });
+  var pl = $("#cmPlay span", a); if(pl) pl.textContent = T(cmTimer ? "Pause" : "Play");
+  var note = $("#cmCard .cmp-note", a); if(note) note.textContent = T("Select a council on the map or in the table.");
+  var sel = $(".cpin.sel", a); if(sel) cmCard(sel.dataset.c);
+  cmApply();
+}
 
 /* ---------- council map ---------- */
 var cmKind = "", cmTimer = null;
 function cmCard(id){
   var c = (X3.councils||{})[id], box = $("#cmCard"); if(!c || !box) return;
-  box.innerHTML = '<p class="pk">'+(c.s===c.e?c.s:c.s+"–"+c.e)+' · '+esc(c.pl)+'</p><h3>'+esc(c.n)+'</h3>'+
-    '<dl><dt>Present</dt><dd>'+esc(c.b)+'</dd><dt>Called by</dt><dd>'+esc(c.by)+'</dd><dt>Decided</dt><dd>'+esc(c.d)+'</dd></dl>'+
-    '<div class="rchips">'+(X3.trads||[]).map(function(t){ var v = c.r[t[0]]||""; return v ? '<span class="rchip r-'+v+'"><b>'+esc(t[1])+'</b>'+esc(X3.rec[v])+'</span>' : ''; }).join("")+'</div>'+
-    (EP[c.ep]?'<a class="btn-sm" href="#'+c.ep+'">Read: '+esc(EP[c.ep].g)+' '+esc(EP[c.ep].t)+' →</a>':'');
+  box.innerHTML = '<p class="pk">'+(c.s===c.e?c.s:c.s+"–"+c.e)+' · '+esc(cx(c.pl))+'</p><h3>'+esc(cx(c.n))+'</h3>'+
+    '<dl><dt>'+esc(T("Present"))+'</dt><dd>'+esc(cx(c.b))+'</dd><dt>'+esc(T("Called by"))+'</dt><dd>'+esc(cx(c.by))+'</dd><dt>'+esc(T("Decided"))+'</dt><dd>'+esc(cx(c.d))+'</dd></dl>'+
+    '<div class="rchips">'+(X3.trads||[]).map(function(t){ var v = c.r[t[0]]||""; return v ? '<span class="rchip r-'+v+'"><b>'+esc(T(t[1]))+'</b>'+esc(T(X3.rec[v]))+'</span>' : ''; }).join("")+'</div>'+
+    (EP[c.ep]?'<a class="btn-sm" href="#'+c.ep+'">'+esc(T("Read: %s →").replace("%s", epT(c.ep)))+'</a>':'');
   $$(".cpin").forEach(function(p){ p.classList.toggle("sel", p.dataset.c === id); });
   $$(".cmtab tr[data-c]").forEach(function(r){ r.classList.toggle("sel", r.dataset.c === id); });
 }
@@ -23,7 +41,7 @@ function cmApply(){
   var inp = $("#cmYear"); if(!inp) return; var y = +inp.value, last = null;
   $$(".cpin").forEach(function(p){ var on = +p.dataset.y <= y && (!cmKind || p.classList.contains("k-"+cmKind)); p.classList.toggle("off", !on); if(on && (!last || +p.dataset.y >= +last.dataset.y)) last = p; });
   $$(".cmtab tr[data-c]").forEach(function(r){ var c = X3.councils[r.dataset.c]; r.hidden = !(c.s <= y && (!cmKind || c.k === cmKind)); });
-  $("#cmOut").textContent = y < 100 ? "AD " + y : String(y);
+  $("#cmOut").textContent = y < 100 ? T("AD %s").replace("%s", y) : String(y);
   return last;
 }
 document.addEventListener("input", function(e){ if(e.target.id === "cmYear"){ stopCm(); cmApply(); } });
@@ -33,10 +51,10 @@ document.addEventListener("click", function(e){
   var k = e.target.closest("[data-ck]"); if(k){ cmKind = k.dataset.ck; $$("[data-ck]").forEach(function(x){ x.setAttribute("aria-pressed", x===k?"true":"false"); }); cmApply(); return; }
   if(e.target.closest("#cmPlay")){ if(cmTimer){ stopCm(); return; } playCm(); }
 });
-function stopCm(){ clearInterval(cmTimer); cmTimer = null; var b = $("#cmPlay"); if(b){ b.setAttribute("aria-pressed","false"); $("span",b).textContent = "Play"; } }
+function stopCm(){ clearInterval(cmTimer); cmTimer = null; var b = $("#cmPlay"); if(b){ b.setAttribute("aria-pressed","false"); $("span",b).textContent = T("Play"); } }
 function playCm(){
   var ids = Object.keys(X3.councils).filter(function(id){ return !cmKind || X3.councils[id].k === cmKind; }).sort(function(a,b){ return X3.councils[a].s - X3.councils[b].s; });
-  var i = 0, b = $("#cmPlay"); b.setAttribute("aria-pressed","true"); $("span",b).textContent = "Pause";
+  var i = 0, b = $("#cmPlay"); b.setAttribute("aria-pressed","true"); $("span",b).textContent = T("Pause");
   function step(){ if(i >= ids.length){ stopCm(); return; } var c = X3.councils[ids[i]]; $("#cmYear").value = c.s; cmApply(); cmCard(ids[i]);
     var pin = $('.cpin[data-c="'+ids[i]+'"]'); if(pin && !reduce){ pin.classList.remove("pop"); void pin.getBBox(); pin.classList.add("pop"); } i++; }
   step(); cmTimer = setInterval(step, reduce ? 600 : 1500);
@@ -99,11 +117,12 @@ function initSide(){
 /* ---------- route ---------- */
 function onRoute(){
   var a = active(); if(!a) return;
-  if(a.id === "ref-councilmap"){ cmApply(); if(!$("#cmCard h3")) cmCard("nic1"); }
+  if(a.id === "ref-councilmap"){ cmL10n(); if(!$("#cmCard h3")) cmCard("nic1"); }
   else stopCm();
   if(a.id === "ref-tree") setTimeout(watchTree, 200);
   if(a.id === "p3-matrix") initSide();
 }
 addEventListener("hashchange", function(){ setTimeout(onRoute, 50); });
+addEventListener("hcc:l10n", cmL10n); addEventListener("hcc:lang", function(){ setTimeout(cmL10n, 30); });
 setTimeout(onRoute, 200);
 })();

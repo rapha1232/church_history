@@ -1,0 +1,268 @@
+# Our translation of the councils (data/X3.json): each line is "fingerprint | translation" under its English.
+
+# Council of Jerusalem
+bee888cb | Concilio de Jerusalén
+# Jerusalem
+e135a067 | Jerusalén
+# the apostles and elders
+aac3a736 | los apóstoles y los presbíteros
+# the Jerusalem church
+135b8a87 | la Iglesia de Jerusalén
+# Gentile believers need not be circumcised or keep the whole Law (Acts 15; compare Galatians 2).
+5ec70c8c | Los creyentes gentiles no necesitan circuncidarse ni guardar toda la Ley (Hechos 15; compárese Gálatas 2).
+# Council of Arles
+a842da30 | Concilio de Arlés
+# Arles
+f98d0e3f | Arlés
+# some 30–40 Western bishops
+189e7114 | unos 30–40 obispos occidentales
+# Constantine
+d9f22e02 | Constantino
+# Rejected the Donatist appeal; ruled that baptism by heretics in the name of the Trinity is not repeated.
+f75f4da5 | Rechazó la apelación donatista; estableció que el bautismo dado por herejes en el nombre de la Trinidad no se repite.
+# Nicaea I
+98bae7bc | Nicea I
+# Nicaea
+1e493703 | Nicea
+# c. 250–318
+0f9a849a | hacia 250–318
+# Condemned Arius; creed with homoousios (“of one substance”); common date of Easter; 20 canons.
+6366d557 | Condenó a Arrio; credo con homoousios («de la misma sustancia»); fecha común de la Pascua; 20 cánones.
+# Council of Serdica
+2493cb5b | Concilio de Sérdica
+# Serdica
+b014c5cc | Sérdica
+# c. 170, split into rival assemblies
+44c20b0d | hacia 170, dividido en asambleas rivales
+# Constans and Constantius II
+6cee0468 | Constante y Constancio II
+# Western bishops upheld Athanasius; canons allowing appeals to the bishop of Rome.
+fd21969e | Los obispos occidentales sostuvieron a Atanasio; cánones que permiten apelar al obispo de Roma.
+# Constantinople I
+5085cfd2 | Constantinopla I
+# Constantinople
+5b578771 | Constantinopla
+# c. 150 Eastern bishops
+09d48c03 | hacia 150 obispos orientales
+# Theodosius I
+8bf4b6aa | Teodosio I
+# Confirmed Nicaea, confessed the divinity of the Holy Spirit; the creed now called Nicene; canon 3 ranked Constantinople after Rome.
+5fd0fd27 | Confirmó Nicea y confesó la divinidad del Espíritu Santo; el credo hoy llamado niceno; el canon 3 situó a Constantinopla después de Roma.
+# Council of Carthage
+9055be2c | Concilio de Cartago
+# Carthage
+c0d5ad3f | Cartago
+# North African bishops
+b1993dd2 | obispos norteafricanos
+# Aurelius of Carthage
+d316e724 | Aurelio de Cartago
+# Listed the books of Scripture, including the deuterocanonical books (repeating Hippo, 393).
+c6d63165 | Enumeró los libros de la Escritura, incluidos los deuterocanónicos (repitiendo Hipona, 393).
+# Ephesus
+b04486c3 | Éfeso
+# c. 200 (Cyril’s assembly)
+bf825d86 | hacia 200 (la asamblea de Cirilo)
+# Theodosius II
+9f86f0e9 | Teodosio II
+# Deposed Nestorius; upheld Mary as Theotokos, “God-bearer”.
+160304f3 | Depuso a Nestorio; sostuvo a María como Theotokos, «Madre de Dios».
+# Second Council of Ephesus (“Robber Synod”)
+447db266 | Segundo Concilio de Éfeso («Latrocinio»)
+# c. 130
+d3634e07 | hacia 130
+# Restored Eutyches and deposed Flavian; annulled by Chalcedon.
+c4afd00d | Restituyó a Eutiques y depuso a Flaviano; anulado por Calcedonia.
+# Chalcedon
+48f9e80b | Calcedonia
+# c. 500 (traditionally 630)
+102cce10 | hacia 500 (según la tradición 630)
+# Marcian
+b5bebc2f | Marciano
+# Christ one person “in two natures”; Leo’s Tome received; canon 28 on Constantinople (rejected by Rome).
+45d11b4e | Cristo, una persona «en dos naturalezas»; se recibió el Tomo de León; canon 28 sobre Constantinopla (rechazado por Roma).
+# Constantinople II
+903393bd | Constantinopla II
+# c. 150
+e41ccdba | hacia 150
+# Justinian I
+9f4f638e | Justiniano I
+# Condemned the “Three Chapters”; read Chalcedon in the light of Cyril.
+e3139dff | Condenó los «Tres Capítulos»; leyó Calcedonia a la luz de Cirilo.
+# Third Council of Toledo
+ce252851 | Tercer Concilio de Toledo
+# Toledo
+1e860cf8 | Toledo
+# Visigothic bishops
+c334883d | obispos visigodos
+# King Reccared
+4bc38906 | el rey Recaredo
+# The Visigoths renounced Arianism; the creed was recited with the Filioque.
+45893df1 | Los visigodos renunciaron al arrianismo; el credo se recitó con el Filioque.
+# Constantinople III
+bb4dadd8 | Constantinopla III
+# up to c. 170
+359c0810 | hasta unos 170
+# Constantine IV
+c0b2d49f | Constantino IV
+# Christ has two wills and two operations; condemned Monothelitism, including Pope Honorius.
+8543376d | Cristo tiene dos voluntades y dos operaciones; condenó el monotelismo, incluido el papa Honorio.
+# Council in Trullo (Quinisext)
+ca73be06 | Concilio Trulano (Quinisexto)
+# c. 215 Eastern bishops
+ad4b43c6 | hacia 215 obispos orientales
+# Justinian II
+39486cac | Justiniano II
+# 102 disciplinary canons; repeated canon 28; criticised some Roman customs.
+17cfd915 | 102 cánones disciplinarios; repitió el canon 28; criticó algunas costumbres romanas.
+# Nicaea II
+1215f850 | Nicea II
+# c. 350
+f8f7d148 | hacia 350
+# Empress Irene
+f61cd47f | la emperatriz Irene
+# Restored the veneration of icons, distinguishing it from worship due to God alone.
+246d32ef | Restableció la veneración de los iconos, distinguiéndola de la adoración debida solo a Dios.
+# Council of Frankfurt
+58f2138a | Concilio de Fráncfort
+# Frankfurt
+d5d88465 | Fráncfort
+# Frankish and Western bishops
+c8251784 | obispos francos y occidentales
+# Charlemagne
+0f0736bc | Carlomagno
+# Rejected Nicaea II as understood from a faulty Latin translation; condemned Adoptionism.
+df4d0384 | Rechazó Nicea II tal como se entendía por una traducción latina defectuosa; condenó el adopcionismo.
+# Constantinople IV
+46ecb53c | Constantinopla IV
+# few at first, about 100 by the end
+f7b03df2 | pocos al principio, unos 100 al final
+# Basil I
+7dc7ae6b | Basilio I
+# Condemned Photius; counted by the West as the Eighth Ecumenical Council.
+123cb4aa | Condenó a Focio; Occidente lo cuenta como el Octavo Concilio Ecuménico.
+# Council of Constantinople
+6802c17c | Concilio de Constantinopla
+# c. 380, with papal legates
+7e3698b1 | hacia 380, con legados papales
+# Restored Photius and reconciled him with Rome; forbade adding to the creed. Many Orthodox regard it as the eighth council.
+68316541 | Restituyó a Focio y lo reconcilió con Roma; prohibió añadir nada al credo. Muchos ortodoxos lo consideran el octavo concilio.
+# Lateran IV
+dc9b460d | Letrán IV
+# Rome
+da7705ca | Roma
+# over 400 bishops
+3f6dda41 | más de 400 obispos
+# Innocent III
+95ac8319 | Inocencio III
+# Defined transubstantiation; required yearly confession and communion; regulated Jews and heretics.
+7920b312 | Definió la transubstanciación; exigió la confesión y la comunión anuales; reguló la situación de judíos y herejes.
+# Lyon II
+f9e91013 | Lyon II
+# Lyon
+438a3fab | Lyon
+# c. 200–300
+bb8198e0 | hacia 200–300
+# Gregory X
+e20ecf5d | Gregorio X
+# Short-lived union with the Byzantine emperor; defined the Filioque “as from one principle”.
+69cd31f8 | Unión efímera con el emperador bizantino; definió el Filioque «como de un solo principio».
+# Constance
+c83f26f1 | Constanza
+# hundreds of prelates and envoys
+1f6c2fac | cientos de prelados y enviados
+# Sigismund and John XXIII
+46d3efaa | Segismundo y Juan XXIII
+# Ended the Western Schism (Martin V, 1417); condemned Hus; declared council authority (Haec sancta).
+c0aa94a6 | Puso fin al Cisma de Occidente (Martín V, 1417); condenó a Hus; declaró la autoridad del concilio (Haec sancta).
+# Basel–Ferrara–Florence
+bb81759f | Basilea–Ferrara–Florencia
+# Florence
+2b9af720 | Florencia
+# Latin and Greek delegations
+dbca9660 | delegaciones latina y griega
+# Eugenius IV
+16d5737f | Eugenio IV
+# Union with the Greeks (1439), later Armenians and Copts; rejected by most Orthodox at home.
+28724f9d | Unión con los griegos (1439), y después con armenios y coptos; rechazada por la mayoría de los ortodoxos en su tierra.
+# Trent
+9add8dbf | Trento
+# 30 to 255 at different sessions
+8d23c24e | de 30 a 255 según las sesiones
+# Paul III, Julius III, Pius IV
+450cbb5b | Pablo III, Julio III, Pío IV
+# Scripture and tradition; justification; seven sacraments; Mass as sacrifice; reform of bishops and seminaries.
+dd9d344c | Escritura y tradición; justificación; siete sacramentos; la misa como sacrificio; reforma de los obispos y seminarios.
+# Synod of Dort
+d03b4220 | Sínodo de Dort
+# Dort
+70bc6298 | Dort
+# Dutch and foreign Reformed delegates
+9c0d3425 | delegados reformados neerlandeses y extranjeros
+# the Dutch States General
+a4bb13ea | los Estados Generales neerlandeses
+# The Canons of Dort against the Remonstrants: the “five points” of Calvinism.
+f1a77bd6 | Los Cánones de Dort contra los remonstrantes: los «cinco puntos» del calvinismo.
+# Synod of Jassy (Iași)
+8da487d8 | Sínodo de Jassy (Iași)
+# Iași
+30e07032 | Iași
+# Greek and Ruthenian bishops
+c8048e45 | obispos griegos y rutenos
+# Vasile Lupu
+c68f9eb5 | Vasile Lupu
+# Approved Peter Mogila’s Orthodox Confession, answering Calvinist and Catholic influences.
+b1613047 | Aprobó la Confesión ortodoxa de Pedro Moguila, en respuesta a las influencias calvinistas y católicas.
+# Westminster Assembly
+5277c13f | Asamblea de Westminster
+# London
+4c57f0c8 | Londres
+# 121 divines and 30 laymen
+e3391e50 | 121 teólogos y 30 laicos
+# the English Parliament
+6c8eba08 | el Parlamento inglés
+# Westminster Confession and Catechisms, the standards of Presbyterian churches.
+014e63e5 | La Confesión y los Catecismos de Westminster, normas de las Iglesias presbiterianas.
+# Synod of Jerusalem
+13501c42 | Sínodo de Jerusalén
+# Orthodox bishops under Dositheos
+e922cb41 | obispos ortodoxos bajo Dositeo
+# Patriarch Dositheos II
+238d011b | el patriarca Dositeo II
+# Confession of Dositheos rejecting the Calvinist confession attributed to Cyril Lucaris.
+c89c0f8e | La Confesión de Dositeo, que rechaza la confesión calvinista atribuida a Cirilo Lúcaris.
+# Vatican I
+d57e2502 | Vaticano I
+# c. 700
+73bbaf3d | hacia 700
+# Pius IX
+b2f32716 | Pío IX
+# Faith and reason; papal primacy and infallibility (Pastor aeternus).
+2f49e4b1 | Fe y razón; primado e infalibilidad del papa (Pastor aeternus).
+# Local Council of Moscow
+5f4cb18f | Concilio Local de Moscú
+# Moscow
+d18a788a | Moscú
+# bishops, clergy and laity
+946c9291 | obispos, clero y laicos
+# the Russian Church
+9cf67f73 | la Iglesia rusa
+# Restored the patriarchate (Tikhon) on the eve of Soviet persecution.
+07f97bcc | Restauró el patriarcado (Tijón) en vísperas de la persecución soviética.
+# Vatican II
+57fa7452 | Vaticano II
+# c. 2,400
+5b4408a0 | hacia 2.400
+# John XXIII and Paul VI
+4c8506ab | Juan XXIII y Pablo VI
+# Liturgy in the vernacular; the Church; revelation; ecumenism; religious liberty; relations with Jews and other religions.
+4d1022d1 | La liturgia en lengua vernácula; la Iglesia; la revelación; el ecumenismo; la libertad religiosa; las relaciones con los judíos y otras religiones.
+# Holy and Great Council (Crete)
+57e5491d | Santo y Gran Concilio (Creta)
+# Kolymbari, Crete
+349cdbd5 | Kolymbari, Creta
+# 10 of the 14 autocephalous churches
+9b257043 | 10 de las 14 Iglesias autocéfalas
+# Patriarch Bartholomew
+c4349f55 | el patriarca Bartolomé
+# Documents on mission, marriage, fasting and ecumenism; Moscow, Antioch, Bulgaria and Georgia stayed away.
+cf72eeaf | Documentos sobre la misión, el matrimonio, el ayuno y el ecumenismo; Moscú, Antioquía, Bulgaria y Georgia no asistieron.
