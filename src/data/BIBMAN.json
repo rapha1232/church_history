@@ -5788,6 +5788,1530 @@
     ]
    ],
    "note": "الكتاب المقدس: the Arabic Bible translated in Beirut by Eli Smith, Cornelius Van Dyck, Butrus al-Bustani and Nasif al-Yaziji, published in 1865, with the 66-book canon. It is the public-domain Arabic text read across the churches of Lebanon and the Middle East. The Maronite liturgy reads the Catholic Jesuit translation (Beirut, 1876–1880; revised 1989), which is still under copyright; for the deuterocanonical books use the Douay–Rheims or the Vulgate, or add your own copy under Settings → Bible editions from a file."
+  },
+  {
+   "id": "rv1909",
+   "name": "Reina-Valera 1909",
+   "short": "RV1909",
+   "trad": "Spanish",
+   "year": "1909",
+   "lang": "es",
+   "books": [
+    [
+     "GEN",
+     "rv1909",
+     "Genesis (Génesis)",
+     50,
+     "ot"
+    ],
+    [
+     "EXO",
+     "rv1909",
+     "Exodus (Éxodo)",
+     40,
+     "ot"
+    ],
+    [
+     "LEV",
+     "rv1909",
+     "Leviticus (Levítico)",
+     27,
+     "ot"
+    ],
+    [
+     "NUM",
+     "rv1909",
+     "Numbers (Números)",
+     36,
+     "ot"
+    ],
+    [
+     "DEU",
+     "rv1909",
+     "Deuteronomy (Deuteronomio)",
+     34,
+     "ot"
+    ],
+    [
+     "JOS",
+     "rv1909",
+     "Joshua (Josué)",
+     24,
+     "ot"
+    ],
+    [
+     "JDG",
+     "rv1909",
+     "Judges (Jueces)",
+     21,
+     "ot"
+    ],
+    [
+     "RUT",
+     "rv1909",
+     "Ruth (Rut)",
+     4,
+     "ot"
+    ],
+    [
+     "1SA",
+     "rv1909",
+     "1 Samuel",
+     31,
+     "ot"
+    ],
+    [
+     "2SA",
+     "rv1909",
+     "2 Samuel",
+     24,
+     "ot"
+    ],
+    [
+     "1KI",
+     "rv1909",
+     "1 Kings (1 Reyes)",
+     22,
+     "ot"
+    ],
+    [
+     "2KI",
+     "rv1909",
+     "2 Kings (2 Reyes)",
+     25,
+     "ot"
+    ],
+    [
+     "1CH",
+     "rv1909",
+     "1 Chronicles (1 Crónicas)",
+     29,
+     "ot"
+    ],
+    [
+     "2CH",
+     "rv1909",
+     "2 Chronicles (2 Crónicas)",
+     36,
+     "ot"
+    ],
+    [
+     "EZR",
+     "rv1909",
+     "Ezra (Esdras)",
+     10,
+     "ot"
+    ],
+    [
+     "NEH",
+     "rv1909",
+     "Nehemiah (Nehemías)",
+     13,
+     "ot"
+    ],
+    [
+     "EST",
+     "rv1909",
+     "Esther (Ester)",
+     10,
+     "ot"
+    ],
+    [
+     "JOB",
+     "rv1909",
+     "Job",
+     42,
+     "ot"
+    ],
+    [
+     "PSA",
+     "rv1909",
+     "Psalms (Salmos)",
+     150,
+     "ot"
+    ],
+    [
+     "PRO",
+     "rv1909",
+     "Proverbs (Proverbios)",
+     31,
+     "ot"
+    ],
+    [
+     "ECC",
+     "rv1909",
+     "Ecclesiastes (Eclesiastés)",
+     12,
+     "ot"
+    ],
+    [
+     "SOL",
+     "rv1909",
+     "Song of Songs (Cantares)",
+     8,
+     "ot"
+    ],
+    [
+     "ISA",
+     "rv1909",
+     "Isaiah (Isaías)",
+     66,
+     "ot"
+    ],
+    [
+     "JER",
+     "rv1909",
+     "Jeremiah (Jeremías)",
+     52,
+     "ot"
+    ],
+    [
+     "LAM",
+     "rv1909",
+     "Lamentations (Lamentaciones)",
+     5,
+     "ot"
+    ],
+    [
+     "EZE",
+     "rv1909",
+     "Ezekiel (Ezequiel)",
+     48,
+     "ot"
+    ],
+    [
+     "DAN",
+     "rv1909",
+     "Daniel",
+     12,
+     "ot"
+    ],
+    [
+     "HOS",
+     "rv1909",
+     "Hosea (Oseas)",
+     14,
+     "ot"
+    ],
+    [
+     "JOE",
+     "rv1909",
+     "Joel",
+     3,
+     "ot"
+    ],
+    [
+     "AMO",
+     "rv1909",
+     "Amos (Amós)",
+     9,
+     "ot"
+    ],
+    [
+     "OBA",
+     "rv1909",
+     "Obadiah (Abdías)",
+     1,
+     "ot"
+    ],
+    [
+     "JON",
+     "rv1909",
+     "Jonah (Jonás)",
+     4,
+     "ot"
+    ],
+    [
+     "MIC",
+     "rv1909",
+     "Micah (Miqueas)",
+     7,
+     "ot"
+    ],
+    [
+     "NAH",
+     "rv1909",
+     "Nahum (Nahúm)",
+     3,
+     "ot"
+    ],
+    [
+     "HAB",
+     "rv1909",
+     "Habakkuk (Habacuc)",
+     3,
+     "ot"
+    ],
+    [
+     "ZEP",
+     "rv1909",
+     "Zephaniah (Sofonías)",
+     3,
+     "ot"
+    ],
+    [
+     "HAG",
+     "rv1909",
+     "Haggai (Hageo)",
+     2,
+     "ot"
+    ],
+    [
+     "ZEC",
+     "rv1909",
+     "Zechariah (Zacarías)",
+     14,
+     "ot"
+    ],
+    [
+     "MAL",
+     "rv1909",
+     "Malachi (Malaquías)",
+     4,
+     "ot"
+    ],
+    [
+     "MAT",
+     "rv1909",
+     "Matthew (Mateo)",
+     28,
+     "nt"
+    ],
+    [
+     "MAR",
+     "rv1909",
+     "Mark (Marcos)",
+     16,
+     "nt"
+    ],
+    [
+     "LUK",
+     "rv1909",
+     "Luke (Lucas)",
+     24,
+     "nt"
+    ],
+    [
+     "JOH",
+     "rv1909",
+     "John (Juan)",
+     21,
+     "nt"
+    ],
+    [
+     "ACT",
+     "rv1909",
+     "Acts (Hechos)",
+     28,
+     "nt"
+    ],
+    [
+     "ROM",
+     "rv1909",
+     "Romans (Romanos)",
+     16,
+     "nt"
+    ],
+    [
+     "1CO",
+     "rv1909",
+     "1 Corinthians (1 Corintios)",
+     16,
+     "nt"
+    ],
+    [
+     "2CO",
+     "rv1909",
+     "2 Corinthians (2 Corintios)",
+     13,
+     "nt"
+    ],
+    [
+     "GAL",
+     "rv1909",
+     "Galatians (Gálatas)",
+     6,
+     "nt"
+    ],
+    [
+     "EPH",
+     "rv1909",
+     "Ephesians (Efesios)",
+     6,
+     "nt"
+    ],
+    [
+     "PHI",
+     "rv1909",
+     "Philippians (Filipenses)",
+     4,
+     "nt"
+    ],
+    [
+     "COL",
+     "rv1909",
+     "Colossians (Colosenses)",
+     4,
+     "nt"
+    ],
+    [
+     "1TH",
+     "rv1909",
+     "1 Thessalonians (1 Tesalonicenses)",
+     5,
+     "nt"
+    ],
+    [
+     "2TH",
+     "rv1909",
+     "2 Thessalonians (2 Tesalonicenses)",
+     3,
+     "nt"
+    ],
+    [
+     "1TI",
+     "rv1909",
+     "1 Timothy (1 Timoteo)",
+     6,
+     "nt"
+    ],
+    [
+     "2TI",
+     "rv1909",
+     "2 Timothy (2 Timoteo)",
+     4,
+     "nt"
+    ],
+    [
+     "TIT",
+     "rv1909",
+     "Titus (Tito)",
+     3,
+     "nt"
+    ],
+    [
+     "PHM",
+     "rv1909",
+     "Philemon (Filemón)",
+     1,
+     "nt"
+    ],
+    [
+     "HEB",
+     "rv1909",
+     "Hebrews (Hebreos)",
+     13,
+     "nt"
+    ],
+    [
+     "JAM",
+     "rv1909",
+     "James (Santiago)",
+     5,
+     "nt"
+    ],
+    [
+     "1PE",
+     "rv1909",
+     "1 Peter (1 Pedro)",
+     5,
+     "nt"
+    ],
+    [
+     "2PE",
+     "rv1909",
+     "2 Peter (2 Pedro)",
+     3,
+     "nt"
+    ],
+    [
+     "1JO",
+     "rv1909",
+     "1 John (1 Juan)",
+     5,
+     "nt"
+    ],
+    [
+     "2JO",
+     "rv1909",
+     "2 John (2 Juan)",
+     1,
+     "nt"
+    ],
+    [
+     "3JO",
+     "rv1909",
+     "3 John (3 Juan)",
+     1,
+     "nt"
+    ],
+    [
+     "JUD",
+     "rv1909",
+     "Jude (Judas)",
+     1,
+     "nt"
+    ],
+    [
+     "REV",
+     "rv1909",
+     "Revelation (Apocalipsis)",
+     22,
+     "nt"
+    ]
+   ],
+   "note": "Santa Biblia: the Reina-Valera Bible in its 1909 revision, the public-domain Spanish Bible, with the 66-book canon. For the deuterocanonical books use the Douay–Rheims, the Vulgate or the Portuguese edition."
+  },
+  {
+   "id": "lsg1910",
+   "name": "Louis Segond 1910",
+   "short": "LSG",
+   "trad": "French",
+   "year": "1910",
+   "lang": "fr",
+   "books": [
+    [
+     "GEN",
+     "lsg1910",
+     "Genesis (Genèse)",
+     50,
+     "ot"
+    ],
+    [
+     "EXO",
+     "lsg1910",
+     "Exodus (Exode)",
+     40,
+     "ot"
+    ],
+    [
+     "LEV",
+     "lsg1910",
+     "Leviticus (Lévitique)",
+     27,
+     "ot"
+    ],
+    [
+     "NUM",
+     "lsg1910",
+     "Numbers (Nombres)",
+     36,
+     "ot"
+    ],
+    [
+     "DEU",
+     "lsg1910",
+     "Deuteronomy (Deutéronome)",
+     34,
+     "ot"
+    ],
+    [
+     "JOS",
+     "lsg1910",
+     "Joshua (Josué)",
+     24,
+     "ot"
+    ],
+    [
+     "JDG",
+     "lsg1910",
+     "Judges (Juges)",
+     21,
+     "ot"
+    ],
+    [
+     "RUT",
+     "lsg1910",
+     "Ruth",
+     4,
+     "ot"
+    ],
+    [
+     "1SA",
+     "lsg1910",
+     "1 Samuel",
+     31,
+     "ot"
+    ],
+    [
+     "2SA",
+     "lsg1910",
+     "2 Samuel",
+     24,
+     "ot"
+    ],
+    [
+     "1KI",
+     "lsg1910",
+     "1 Kings (1 Rois)",
+     22,
+     "ot"
+    ],
+    [
+     "2KI",
+     "lsg1910",
+     "2 Kings (2 Rois)",
+     25,
+     "ot"
+    ],
+    [
+     "1CH",
+     "lsg1910",
+     "1 Chronicles (1 Chroniques)",
+     29,
+     "ot"
+    ],
+    [
+     "2CH",
+     "lsg1910",
+     "2 Chronicles (2 Chroniques)",
+     36,
+     "ot"
+    ],
+    [
+     "EZR",
+     "lsg1910",
+     "Ezra (Esdras)",
+     10,
+     "ot"
+    ],
+    [
+     "NEH",
+     "lsg1910",
+     "Nehemiah (Néhémie)",
+     13,
+     "ot"
+    ],
+    [
+     "EST",
+     "lsg1910",
+     "Esther",
+     10,
+     "ot"
+    ],
+    [
+     "JOB",
+     "lsg1910",
+     "Job",
+     42,
+     "ot"
+    ],
+    [
+     "PSA",
+     "lsg1910",
+     "Psalms (Psaumes)",
+     150,
+     "ot"
+    ],
+    [
+     "PRO",
+     "lsg1910",
+     "Proverbs (Proverbes)",
+     31,
+     "ot"
+    ],
+    [
+     "ECC",
+     "lsg1910",
+     "Ecclesiastes (Ecclésiaste)",
+     12,
+     "ot"
+    ],
+    [
+     "SOL",
+     "lsg1910",
+     "Song of Songs (Cantique des cantiques)",
+     8,
+     "ot"
+    ],
+    [
+     "ISA",
+     "lsg1910",
+     "Isaiah (Ésaïe)",
+     66,
+     "ot"
+    ],
+    [
+     "JER",
+     "lsg1910",
+     "Jeremiah (Jérémie)",
+     52,
+     "ot"
+    ],
+    [
+     "LAM",
+     "lsg1910",
+     "Lamentations",
+     5,
+     "ot"
+    ],
+    [
+     "EZE",
+     "lsg1910",
+     "Ezekiel (Ézéchiel)",
+     48,
+     "ot"
+    ],
+    [
+     "DAN",
+     "lsg1910",
+     "Daniel",
+     12,
+     "ot"
+    ],
+    [
+     "HOS",
+     "lsg1910",
+     "Hosea (Osée)",
+     14,
+     "ot"
+    ],
+    [
+     "JOE",
+     "lsg1910",
+     "Joel (Joël)",
+     3,
+     "ot"
+    ],
+    [
+     "AMO",
+     "lsg1910",
+     "Amos",
+     9,
+     "ot"
+    ],
+    [
+     "OBA",
+     "lsg1910",
+     "Obadiah (Abdias)",
+     1,
+     "ot"
+    ],
+    [
+     "JON",
+     "lsg1910",
+     "Jonah (Jonas)",
+     4,
+     "ot"
+    ],
+    [
+     "MIC",
+     "lsg1910",
+     "Micah (Michée)",
+     7,
+     "ot"
+    ],
+    [
+     "NAH",
+     "lsg1910",
+     "Nahum",
+     3,
+     "ot"
+    ],
+    [
+     "HAB",
+     "lsg1910",
+     "Habakkuk (Habacuc)",
+     3,
+     "ot"
+    ],
+    [
+     "ZEP",
+     "lsg1910",
+     "Zephaniah (Sophonie)",
+     3,
+     "ot"
+    ],
+    [
+     "HAG",
+     "lsg1910",
+     "Haggai (Aggée)",
+     2,
+     "ot"
+    ],
+    [
+     "ZEC",
+     "lsg1910",
+     "Zechariah (Zacharie)",
+     14,
+     "ot"
+    ],
+    [
+     "MAL",
+     "lsg1910",
+     "Malachi (Malachie)",
+     4,
+     "ot"
+    ],
+    [
+     "MAT",
+     "lsg1910",
+     "Matthew (Matthieu)",
+     28,
+     "nt"
+    ],
+    [
+     "MAR",
+     "lsg1910",
+     "Mark (Marc)",
+     16,
+     "nt"
+    ],
+    [
+     "LUK",
+     "lsg1910",
+     "Luke (Luc)",
+     24,
+     "nt"
+    ],
+    [
+     "JOH",
+     "lsg1910",
+     "John (Jean)",
+     21,
+     "nt"
+    ],
+    [
+     "ACT",
+     "lsg1910",
+     "Acts (Actes)",
+     28,
+     "nt"
+    ],
+    [
+     "ROM",
+     "lsg1910",
+     "Romans (Romains)",
+     16,
+     "nt"
+    ],
+    [
+     "1CO",
+     "lsg1910",
+     "1 Corinthians (1 Corinthiens)",
+     16,
+     "nt"
+    ],
+    [
+     "2CO",
+     "lsg1910",
+     "2 Corinthians (2 Corinthiens)",
+     13,
+     "nt"
+    ],
+    [
+     "GAL",
+     "lsg1910",
+     "Galatians (Galates)",
+     6,
+     "nt"
+    ],
+    [
+     "EPH",
+     "lsg1910",
+     "Ephesians (Éphésiens)",
+     6,
+     "nt"
+    ],
+    [
+     "PHI",
+     "lsg1910",
+     "Philippians (Philippiens)",
+     4,
+     "nt"
+    ],
+    [
+     "COL",
+     "lsg1910",
+     "Colossians (Colossiens)",
+     4,
+     "nt"
+    ],
+    [
+     "1TH",
+     "lsg1910",
+     "1 Thessalonians (1 Thessaloniciens)",
+     5,
+     "nt"
+    ],
+    [
+     "2TH",
+     "lsg1910",
+     "2 Thessalonians (2 Thessaloniciens)",
+     3,
+     "nt"
+    ],
+    [
+     "1TI",
+     "lsg1910",
+     "1 Timothy (1 Timothée)",
+     6,
+     "nt"
+    ],
+    [
+     "2TI",
+     "lsg1910",
+     "2 Timothy (2 Timothée)",
+     4,
+     "nt"
+    ],
+    [
+     "TIT",
+     "lsg1910",
+     "Titus (Tite)",
+     3,
+     "nt"
+    ],
+    [
+     "PHM",
+     "lsg1910",
+     "Philemon (Philémon)",
+     1,
+     "nt"
+    ],
+    [
+     "HEB",
+     "lsg1910",
+     "Hebrews (Hébreux)",
+     13,
+     "nt"
+    ],
+    [
+     "JAM",
+     "lsg1910",
+     "James (Jacques)",
+     5,
+     "nt"
+    ],
+    [
+     "1PE",
+     "lsg1910",
+     "1 Peter (1 Pierre)",
+     5,
+     "nt"
+    ],
+    [
+     "2PE",
+     "lsg1910",
+     "2 Peter (2 Pierre)",
+     3,
+     "nt"
+    ],
+    [
+     "1JO",
+     "lsg1910",
+     "1 John (1 Jean)",
+     5,
+     "nt"
+    ],
+    [
+     "2JO",
+     "lsg1910",
+     "2 John (2 Jean)",
+     1,
+     "nt"
+    ],
+    [
+     "3JO",
+     "lsg1910",
+     "3 John (3 Jean)",
+     1,
+     "nt"
+    ],
+    [
+     "JUD",
+     "lsg1910",
+     "Jude",
+     1,
+     "nt"
+    ],
+    [
+     "REV",
+     "lsg1910",
+     "Revelation (Apocalypse)",
+     22,
+     "nt"
+    ]
+   ],
+   "note": "La Sainte Bible: the translation by Louis Segond in its 1910 revision, the public-domain French Bible, with the 66-book canon. For the deuterocanonical books use the Douay–Rheims, the Vulgate or the Portuguese edition."
+  },
+  {
+   "id": "bpm",
+   "name": "Bíblia Portuguesa Mundial",
+   "short": "BPM",
+   "trad": "Portuguese",
+   "year": "2018",
+   "lang": "pt",
+   "books": [
+    [
+     "GEN",
+     "bpm",
+     "Genesis (Gênesis)",
+     50,
+     "ot"
+    ],
+    [
+     "EXO",
+     "bpm",
+     "Exodus (Êxodo)",
+     40,
+     "ot"
+    ],
+    [
+     "LEV",
+     "bpm",
+     "Leviticus (Levítico)",
+     27,
+     "ot"
+    ],
+    [
+     "NUM",
+     "bpm",
+     "Numbers (Números)",
+     36,
+     "ot"
+    ],
+    [
+     "DEU",
+     "bpm",
+     "Deuteronomy (Deuteronômio)",
+     34,
+     "ot"
+    ],
+    [
+     "JOS",
+     "bpm",
+     "Joshua (Josué)",
+     24,
+     "ot"
+    ],
+    [
+     "JDG",
+     "bpm",
+     "Judges (Juízes)",
+     21,
+     "ot"
+    ],
+    [
+     "RUT",
+     "bpm",
+     "Ruth (Rute)",
+     4,
+     "ot"
+    ],
+    [
+     "1SA",
+     "bpm",
+     "1 Samuel",
+     31,
+     "ot"
+    ],
+    [
+     "2SA",
+     "bpm",
+     "2 Samuel",
+     24,
+     "ot"
+    ],
+    [
+     "1KI",
+     "bpm",
+     "1 Kings (1 Reis)",
+     22,
+     "ot"
+    ],
+    [
+     "2KI",
+     "bpm",
+     "2 Kings (2 Reis)",
+     25,
+     "ot"
+    ],
+    [
+     "1CH",
+     "bpm",
+     "1 Chronicles (1 Crônicas)",
+     29,
+     "ot"
+    ],
+    [
+     "2CH",
+     "bpm",
+     "2 Chronicles (2 Crônicas)",
+     36,
+     "ot"
+    ],
+    [
+     "EZR",
+     "bpm",
+     "Ezra (Esdras)",
+     10,
+     "ot"
+    ],
+    [
+     "NEH",
+     "bpm",
+     "Nehemiah (Neemias)",
+     13,
+     "ot"
+    ],
+    [
+     "EST",
+     "bpm",
+     "Esther (Ester)",
+     10,
+     "ot"
+    ],
+    [
+     "ESG",
+     "bpm",
+     "Additions to Esther (Ester (grego))",
+     10,
+     "dc"
+    ],
+    [
+     "JOB",
+     "bpm",
+     "Job (Jó)",
+     42,
+     "ot"
+    ],
+    [
+     "PSA",
+     "bpm",
+     "Psalms (Salmos)",
+     150,
+     "ot"
+    ],
+    [
+     "PRO",
+     "bpm",
+     "Proverbs (Provérbios)",
+     31,
+     "ot"
+    ],
+    [
+     "ECC",
+     "bpm",
+     "Ecclesiastes (Eclesiastes)",
+     12,
+     "ot"
+    ],
+    [
+     "SOL",
+     "bpm",
+     "Song of Songs (Cântico dos Cânticos)",
+     8,
+     "ot"
+    ],
+    [
+     "ISA",
+     "bpm",
+     "Isaiah (Isaías)",
+     66,
+     "ot"
+    ],
+    [
+     "JER",
+     "bpm",
+     "Jeremiah (Jeremias)",
+     52,
+     "ot"
+    ],
+    [
+     "LAM",
+     "bpm",
+     "Lamentations (Lamentações)",
+     5,
+     "ot"
+    ],
+    [
+     "EZE",
+     "bpm",
+     "Ezekiel (Ezequiel)",
+     48,
+     "ot"
+    ],
+    [
+     "DAN",
+     "bpm",
+     "Daniel",
+     12,
+     "ot"
+    ],
+    [
+     "DNG",
+     "bpm",
+     "Daniel (with additions) (Daniel (grego))",
+     14,
+     "ot"
+    ],
+    [
+     "HOS",
+     "bpm",
+     "Hosea (Oseias)",
+     14,
+     "ot"
+    ],
+    [
+     "JOE",
+     "bpm",
+     "Joel",
+     3,
+     "ot"
+    ],
+    [
+     "AMO",
+     "bpm",
+     "Amos (Amós)",
+     9,
+     "ot"
+    ],
+    [
+     "OBA",
+     "bpm",
+     "Obadiah (Obadias)",
+     1,
+     "ot"
+    ],
+    [
+     "JON",
+     "bpm",
+     "Jonah (Jonas)",
+     4,
+     "ot"
+    ],
+    [
+     "MIC",
+     "bpm",
+     "Micah (Miqueias)",
+     7,
+     "ot"
+    ],
+    [
+     "NAH",
+     "bpm",
+     "Nahum (Naum)",
+     3,
+     "ot"
+    ],
+    [
+     "HAB",
+     "bpm",
+     "Habakkuk (Habacuque)",
+     3,
+     "ot"
+    ],
+    [
+     "ZEP",
+     "bpm",
+     "Zephaniah (Sofonias)",
+     3,
+     "ot"
+    ],
+    [
+     "HAG",
+     "bpm",
+     "Haggai (Ageu)",
+     2,
+     "ot"
+    ],
+    [
+     "ZEC",
+     "bpm",
+     "Zechariah (Zacarias)",
+     14,
+     "ot"
+    ],
+    [
+     "MAL",
+     "bpm",
+     "Malachi (Malaquias)",
+     4,
+     "ot"
+    ],
+    [
+     "TOB",
+     "bpm",
+     "Tobit (Tobias)",
+     14,
+     "dc"
+    ],
+    [
+     "JDT",
+     "bpm",
+     "Judith (Judite)",
+     16,
+     "dc"
+    ],
+    [
+     "WIS",
+     "bpm",
+     "Wisdom (Sabedoria)",
+     19,
+     "dc"
+    ],
+    [
+     "SIR",
+     "bpm",
+     "Sirach (Eclesiástico)",
+     51,
+     "dc"
+    ],
+    [
+     "BAR",
+     "bpm",
+     "Baruch (Baruque)",
+     6,
+     "dc"
+    ],
+    [
+     "1MA",
+     "bpm",
+     "1 Maccabees (1 Macabeus)",
+     16,
+     "dc"
+    ],
+    [
+     "2MA",
+     "bpm",
+     "2 Maccabees (2 Macabeus)",
+     15,
+     "dc"
+    ],
+    [
+     "3MA",
+     "bpm",
+     "3 Maccabees (3 Macabeus)",
+     7,
+     "dc"
+    ],
+    [
+     "4MA",
+     "bpm",
+     "4 Maccabees (4 Macabeus)",
+     18,
+     "app"
+    ],
+    [
+     "1ES",
+     "bpm",
+     "1 Esdras",
+     9,
+     "dc"
+    ],
+    [
+     "4ES",
+     "bpm",
+     "2 Esdras",
+     16,
+     "dc"
+    ],
+    [
+     "PRM",
+     "bpm",
+     "Prayer of Manasseh (Oração de Manassés)",
+     1,
+     "dc"
+    ],
+    [
+     "PSX",
+     "bpm",
+     "Psalm 151 (Salmo 151)",
+     1,
+     "dc"
+    ],
+    [
+     "MAT",
+     "bpm",
+     "Matthew (Mateus)",
+     28,
+     "nt"
+    ],
+    [
+     "MAR",
+     "bpm",
+     "Mark (Marcos)",
+     16,
+     "nt"
+    ],
+    [
+     "LUK",
+     "bpm",
+     "Luke (Lucas)",
+     24,
+     "nt"
+    ],
+    [
+     "JOH",
+     "bpm",
+     "John (João)",
+     21,
+     "nt"
+    ],
+    [
+     "ACT",
+     "bpm",
+     "Acts (Atos)",
+     28,
+     "nt"
+    ],
+    [
+     "ROM",
+     "bpm",
+     "Romans (Romanos)",
+     16,
+     "nt"
+    ],
+    [
+     "1CO",
+     "bpm",
+     "1 Corinthians (1 Coríntios)",
+     16,
+     "nt"
+    ],
+    [
+     "2CO",
+     "bpm",
+     "2 Corinthians (2 Coríntios)",
+     13,
+     "nt"
+    ],
+    [
+     "GAL",
+     "bpm",
+     "Galatians (Gálatas)",
+     6,
+     "nt"
+    ],
+    [
+     "EPH",
+     "bpm",
+     "Ephesians (Efésios)",
+     6,
+     "nt"
+    ],
+    [
+     "PHI",
+     "bpm",
+     "Philippians (Filipenses)",
+     4,
+     "nt"
+    ],
+    [
+     "COL",
+     "bpm",
+     "Colossians (Colossenses)",
+     4,
+     "nt"
+    ],
+    [
+     "1TH",
+     "bpm",
+     "1 Thessalonians (1 Tessalonicenses)",
+     5,
+     "nt"
+    ],
+    [
+     "2TH",
+     "bpm",
+     "2 Thessalonians (2 Tessalonicenses)",
+     3,
+     "nt"
+    ],
+    [
+     "1TI",
+     "bpm",
+     "1 Timothy (1 Timóteo)",
+     6,
+     "nt"
+    ],
+    [
+     "2TI",
+     "bpm",
+     "2 Timothy (2 Timóteo)",
+     4,
+     "nt"
+    ],
+    [
+     "TIT",
+     "bpm",
+     "Titus (Tito)",
+     3,
+     "nt"
+    ],
+    [
+     "PHM",
+     "bpm",
+     "Philemon (Filemom)",
+     1,
+     "nt"
+    ],
+    [
+     "HEB",
+     "bpm",
+     "Hebrews (Hebreus)",
+     13,
+     "nt"
+    ],
+    [
+     "JAM",
+     "bpm",
+     "James (Tiago)",
+     5,
+     "nt"
+    ],
+    [
+     "1PE",
+     "bpm",
+     "1 Peter (1 Pedro)",
+     5,
+     "nt"
+    ],
+    [
+     "2PE",
+     "bpm",
+     "2 Peter (2 Pedro)",
+     3,
+     "nt"
+    ],
+    [
+     "1JO",
+     "bpm",
+     "1 John (1 João)",
+     5,
+     "nt"
+    ],
+    [
+     "2JO",
+     "bpm",
+     "2 John (2 João)",
+     1,
+     "nt"
+    ],
+    [
+     "3JO",
+     "bpm",
+     "3 John (3 João)",
+     1,
+     "nt"
+    ],
+    [
+     "JUD",
+     "bpm",
+     "Jude (Judas)",
+     1,
+     "nt"
+    ],
+    [
+     "REV",
+     "bpm",
+     "Revelation (Apocalipse)",
+     22,
+     "nt"
+    ]
+   ],
+   "note": "A Bíblia Sagrada: a modern Portuguese translation (Brazilian usage) dedicated to the public domain, with the deuterocanonical books. eBible.org calls it a draft still under revision."
   }
  ],
  "src": {
@@ -5799,6 +7323,9 @@
   "grk": "Greek New Testament (NA28 text) from STEPBible.org TAGNT, CC BY 4.0",
   "vul": "Vulgata Clementina (eBible.org, public domain)",
   "arb": "Smith–Van Dyck Arabic Bible, 1865 (eBible.org, public domain)",
-  "bsb": "The Holy Bible, Berean Standard Bible (BSB), public domain; BereanBible.com"
+  "bsb": "The Holy Bible, Berean Standard Bible (BSB), public domain; BereanBible.com",
+  "rv1909": "Reina-Valera 1909 (eBible.org, public domain)",
+  "lsg1910": "Louis Segond 1910 (eBible.org, public domain)",
+  "bpm": "Bíblia Portuguesa Mundial (eBible.org, public domain)"
  }
 }

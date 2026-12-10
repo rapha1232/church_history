@@ -5,7 +5,8 @@ import json, os, re, shutil, sys
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')) + '/'
 A = R + 'android/assets/'
 # word-by-word Greek and Hebrew, lexicons, concordance, the Greek Bible and the Latin Vulgate
-PACKS = {'study': ['bible/orig', 'bible/bsbr', 'bible/lex', 'bible/conc', 'bible/var'], 'greek': ['bible/lxxg'], 'latin': ['bible/vul'], 'arabic': ['bible/arb']}
+PACKS = {'study': ['bible/orig', 'bible/bsbr', 'bible/lex', 'bible/conc', 'bible/var'], 'greek': ['bible/lxxg'], 'latin': ['bible/vul'], 'arabic': ['bible/arb'],
+         'spanish': ['bible/rv1909'], 'french': ['bible/lsg1910'], 'portuguese': ['bible/bpm']}
 
 sys.path.insert(0, R + 'scripts')
 from build_site import build

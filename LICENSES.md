@@ -21,6 +21,9 @@ episodes, reference pages, study notes) is part of this repository under the sam
 | `site/bible/lxxg/` | The Septuagint Greek text as printed by Brenton | eBible.org | Public domain | |
 | `site/bible/vul/` | Vulgata Clementina | eBible.org | Public domain | |
 | `site/bible/arb/` | Arabic Van Dyck Bible | eBible.org | Public domain | |
+| `site/bible/rv1909/` | Reina-Valera 1909 (Spanish), built by `tools/bibles.py` | eBible.org (spaRV1909) | Public domain | |
+| `site/bible/lsg1910/` | Louis Segond 1910 (French), built by `tools/bibles.py` | eBible.org (fraLSG) | Public domain | |
+| `site/bible/bpm/` | Bíblia Portuguesa Mundial (Portuguese), built by `tools/bibles.py` | eBible.org (porbrbsl) | Public domain | |
 | `site/bible/grk/` | Greek New Testament (NA28 text), with word data | STEPBible.org, Tyndale House Cambridge: TAGNT | CC BY 4.0 | "STEPBible.org, Tyndale House Cambridge, CC BY 4.0" (shown in the study panel) |
 | `site/bible/wj.js` | Words of Jesus (red letters), as character ranges | eBible.org USFM `\wj` markers | Public domain | |
 | `site/bible/manifest.js` | List of editions and books, with each edition's source line | Built from the above | As above | |
