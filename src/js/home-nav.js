@@ -75,7 +75,7 @@ function panelHTML(sec){
     var last = get("hcc.bible.last", null);
     var comp = ["bible-maps", "bible-canon", "bible-dcnt", "bible-arcs"].filter(art);
     return '<div class="hn-p-lead"><p class="hn-p-k">' + esc(t("Bible")) + '</p><p class="hn-p-t">' + esc(t("The whole Bible")) + '</p>' +
-      '<p class="hn-p-d">Ten editions, the Greek and Hebrew with a lexicon, and the Fathers on every verse.</p><ul class="hn-p-acts">' +
+      '<p class="hn-p-d">Fourteen editions, the Greek and Hebrew with a lexicon, and the Fathers on every verse.</p><ul class="hn-p-acts">' +
       '<li><a href="#bible">' + (last && last.l ? '<small>' + esc(t("Continue")) + '</small>' + esc(last.l) : esc(t("Open the Bible"))) + '</a></li></ul></div>' +
       '<div class="hn-p-cols"><section><h3>' + esc(t("Companions")) + '</h3><ul>' + comp.map(function(id){
         return '<li><a href="#' + id + '"><b>' + esc(title(id)) + '</b><span>' + esc(N.lede ? N.lede(id) : "") + '</span></a></li>'; }).join("") + '</ul></section></div>';

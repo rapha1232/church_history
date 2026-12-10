@@ -32,7 +32,7 @@ var FEATURES = [
   ["ref-myths", 0, "Common misconceptions", "Widely repeated claims and what the evidence says.", "myths misconceptions false claims"],
   ["do:all", 0, "Read everything on one page", "The whole series as one long page, for reading straight through or printing.", "one page all print"],
 
-  ["bible", 1, "The Bible in eleven editions", "The Berean Standard Bible, KJV, WEB, Douay–Rheims, the Septuagint, the Vulgate, the Arabic Bible and more, with a reader built for long reading.", "scripture read edition kjv web douay vulgate arabic septuagint"],
+  ["bible", 1, "The Bible in fourteen editions", "The Berean Standard Bible, KJV, WEB, Douay–Rheims, the Septuagint, the Vulgate, the Spanish, French, Portuguese and Arabic Bibles and more, with a reader built for long reading.", "scripture read edition kjv web douay vulgate arabic septuagint"],
   ["bible:search", 1, "Search the Bible", "Every verse with your words, in the edition you are reading.", "find verse word concordance"],
   ["bible:today", 1, "Today’s readings", "The day’s lectionary for Catholic, Maronite, Orthodox and Anglican traditions, with the coming Sundays.", "lectionary daily readings mass liturgy office sunday maronite qurbono"],
   ["bible:plans", 1, "Bible reading plans", "Read the Bible in a year, the New Testament, the Psalms and more, with reminders.", "plan year schedule"],

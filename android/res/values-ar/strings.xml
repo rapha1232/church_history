@@ -134,17 +134,8 @@
     <string name="upd_channel">تحديثات التطبيق</string>
     <string name="upd_title">يتوفر تحديث: %s</string>
     <string name="upd_tap">افتح التطبيق لتثبيته</string>
-    <string name="upd_body">لديك الإصدار %s. يُحفظ تقدّمك في القراءة.</string>
-    <string name="upd_install">تحديث</string>
-    <string name="upd_later">لاحقًا</string>
-    <string name="upd_skip">تخطّي هذا الإصدار</string>
-    <string name="upd_downloading">جارٍ تنزيل التحديث…</string>
-    <string name="upd_allow">اسمح للتطبيق بتثبيت التحديثات، ثم اضغط تحديث مرة أخرى.</string>
     <string name="upd_failed">تعذّر تثبيت التحديث. حاول لاحقًا أو نزّله من صفحة الإصدارات.</string>
     <string name="upd_key">هذا التحديث موقّع بمفتاح مختلف ولا يمكنه استبدال التطبيق المثبّت.</string>
-    <string name="upd_offline">تعذّر التحقق من التحديثات. هل أنت متصل؟</string>
-    <string name="upd_latest">لديك أحدث إصدار (%s).</string>
-    <string name="upd_store">متجر التطبيقات لديك يحدّث هذا التطبيق.</string>
     <plurals name="c_years_ago">
         <item quantity="zero">منذ %s سنة</item>
         <item quantity="one">منذ سنة</item>

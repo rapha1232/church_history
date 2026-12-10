@@ -49,7 +49,7 @@ KEEP = ('href', 'id', 'data-term', 'data-ev', 'data-img', 'data-person', 'data-p
 
 
 # Reference pages whose text is written in the page itself (not built by a script), translated the same way.
-PROSE = {'intro/method.html', 'intro/home.html', 'reference/ref-debates.html', 'reference/ref-otd.html', 'reference/ref-easter.html', 'reference/ref-controversies.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html', 'reference/ref-maronite.html', 'reference/ref-report.html', 'reference/ref-succession.html', 'reference/ref-originals.html', 'reference/ref-rites.html', 'reference/ref-paths.html', 'bible/bible-arcs.html', 'reference/ref-gallery.html', 'reference/ref-images.html', 'reference/ref-bib.html', 'reference/ref-people.html'}
+PROSE = {'intro/method.html', 'reference/ref-calendar.html', 'intro/home.html', 'reference/ref-debates.html', 'reference/ref-otd.html', 'reference/ref-easter.html', 'reference/ref-controversies.html', 'reference/ref-charter.html', 'reference/ref-councils.html', 'reference/ref-buildings.html', 'reference/ref-icons.html', 'bible/bible-canon.html', 'reference/ref-traditions.html', 'reference/ref-heresies.html', 'reference/ref-maronite.html', 'reference/ref-report.html', 'reference/ref-succession.html', 'reference/ref-originals.html', 'reference/ref-rites.html', 'reference/ref-paths.html', 'bible/bible-arcs.html', 'reference/ref-gallery.html', 'reference/ref-images.html', 'reference/ref-bib.html', 'reference/ref-people.html'}
 
 
 def pages():

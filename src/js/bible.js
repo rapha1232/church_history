@@ -16,6 +16,8 @@ var SEC = {ot:"Old Testament", dc:"Deuterocanonical books", app:"Appendix", nt:"
 var SECDC = {kjva:"Apocrypha", dra:"Deuterocanonical books", webc:"Deuterocanonical books", lxx:"Anagignoskomena (“readable” books)", webo:"Anagignoskomena (“readable” books)"};
 var st = get("hcc.bible", {ed:get("hcc.bible.def", "") || "kjv", b:"JOH", c:1, cmp:"", v:0});
 if(!ED[st.ed]) st.ed = "kjv";
+/* st.auto: the edition follows the reader's language (Spanish, French, Portuguese or Arabic Bible) until they pick one */
+if(st.auto == null) st.auto = st.ed === "kjv" && !get("hcc.bible.def", "");
 var readSet = get("hcc.bible.read", {});
 
 /* ---------- loading ---------- */
@@ -69,8 +71,8 @@ var view = $("#bibView"), bar = $("#bibBar");
 function edPicker(){
   var groups = {}; M.eds.forEach(function(e){ (groups[e.trad] = groups[e.trad] || []).push(e); });
   return '<div class="bib-eds">' + Object.keys(groups).map(function(g){
-    return '<div class="bib-edg"><p class="shelf-h">'+esc(g)+'</p>' + groups[g].map(function(e){
-      return '<button type="button" class="bib-ed'+(e.id === st.ed ? " on" : "")+'" data-ed="'+e.id+'"><b>'+esc(e.short)+'</b><span>'+esc(e.name)+'</span><small>'+e.books.length+' books · '+esc(e.year)+'</small></button>';
+    return '<div class="bib-edg"><p class="shelf-h">'+esc(trs(g))+'</p>' + groups[g].map(function(e){
+      return '<button type="button" class="bib-ed'+(e.id === st.ed ? " on" : "")+'" data-ed="'+e.id+'"><b>'+esc(e.short)+'</b><span>'+esc(e.name)+'</span><small>'+e.books.length+' '+esc(trs("books"))+' · '+esc(e.year)+'</small></button>';
     }).join("") + '</div>';
   }).join("") + '</div>';
 }
@@ -278,7 +280,7 @@ function parseRef(s){
 /* ---------- open (also used by the verse of the day and widgets) ---------- */
 function go(ed, b, c, v){
   if(ed && ED[ed]) st.ed = ed;
-  else if(!ed && defEd() && ED[defEd()].idx[b] != null) st.ed = defEd();
+  else if(!ed && prefEd() && ED[prefEd()].idx[b] != null) st.ed = prefEd();
   var b2 = equiv(st.ed, b);
   if(!b2){
     var alt = M.eds.filter(function(e){ return e.idx[b] != null; })[0]; if(!alt) return false;
@@ -351,7 +353,7 @@ document.addEventListener("keydown", function(e){ if(e.key === "Escape" && !pkr.
 art.addEventListener("change", function(e){ if(e.target.id === "bibCmp" || e.target.id === "bibCmp3"){ st[e.target.id === "bibCmp" ? "cmp" : "cmp3"] = e.target.value; save(); mode = "read"; render({keep:true}); } });
 function pickClick(e){
   var t;
-  if((t = e.target.closest("[data-ed]"))){ st.ed = t.dataset.ed; if(st.cmp === st.ed) st.cmp = ""; if(st.cmp3 === st.ed) st.cmp3 = ""; var b2 = equiv(st.ed, st.b); if(b2) st.b = b2; mode = b2 ? "read" : "books"; haptic("tick"); render(); return true; }
+  if((t = e.target.closest("[data-ed]"))){ st.ed = t.dataset.ed; st.auto = false; if(st.cmp === st.ed) st.cmp = ""; if(st.cmp3 === st.ed) st.cmp3 = ""; var b2 = equiv(st.ed, st.b); if(b2) st.b = b2; mode = b2 ? "read" : "books"; haptic("tick"); render(); return true; }
   if((t = e.target.closest("[data-b]"))){ st.b = t.dataset.b; st.c = 1; var bk = ED[st.ed].books[ED[st.ed].idx[st.b]]; mode = bk[3] > 1 ? "chapters" : "read"; haptic("tick"); render(); return true; }
   if((t = e.target.closest("[data-c]"))){ st.c = +t.dataset.c; mode = "read"; pickSt = null; haptic("tick"); render(); return true; }
   return false;
@@ -612,8 +614,13 @@ function xrefsFor(c, cb){
 function xlabel(x){ return shortName(edFor(x.b), x.b) + " " + x.c + ":" + x.v + (x.v2 ? "–" + x.v2 : "") + (x.c2 ? "–" + x.c2 + ":" + x.ve : ""); }
 /* Edition 22: the default edition for quotes and references (Settings > Default Bible) */
 function defEd(){ var d = get("hcc.bible.def", ""); return d && ED[d] ? d : ""; }
-function qEd(b){ var d = defEd(); if(d && ED[d].idx[b] != null) return d; return ED[st.ed].idx[b] != null ? st.ed : edFor(b); }
-function edFor(b){ if(ED[st.ed].idx[b] != null) return st.ed; var d = defEd(); if(d && ED[d].idx[b] != null) return d; return ED.web.idx[b] != null ? "web" : M.eds.filter(function(e){ return e.idx[b] != null; })[0].id; }
+var LANGED = {es: "rv1909", fr: "lsg1910", pt: "bpm", ar: "arb"};   /* the public-domain Bible of each interface language */
+function langEd(){ var e = LANGED[lxLang()]; return e && ED[e] ? e : ""; }
+function prefEd(){ return defEd() || langEd(); }   /* the edition chosen in Settings, else the Bible of the reader's language */
+/* while the edition follows the language, open the Bible of the current language (or the KJV in English) */
+function followLang(){ if(!st.auto || defEd()) return false; var e = langEd() || "kjv", b2 = e !== st.ed && equiv(e, st.b); if(!b2) return false; st.ed = e; st.b = b2; clampChapter(st.c); save(); return true; }
+function qEd(b){ var d = prefEd(); if(d && ED[d].idx[b] != null) return d; return ED[st.ed].idx[b] != null ? st.ed : edFor(b); }
+function edFor(b){ if(ED[st.ed].idx[b] != null) return st.ed; var d = prefEd(); if(d && ED[d].idx[b] != null) return d; return ED.web.idx[b] != null ? "web" : M.eds.filter(function(e){ return e.idx[b] != null; })[0].id; }
 function xchap(ed, b, c){ var src = ED[ed].books[ED[ed].idx[b]][1]; return b === "PSA" && GREEKPS[src] ? hebToGreek(c) : c; }
 function linksView(c, cb){
   xrefsFor(c, function(list){
@@ -1758,7 +1765,9 @@ window.HCCReadings = {
   open: function(d, tr){ st.ld = d ? ymd(d) : ""; if(tr && LT_FILE[tr]) st.lt = tr; save(); if(window.HCCBibleX) HCCBibleX.tool("today"); }
 };
 /* the language changes: the readings open now are drawn again in it */
-addEventListener("hcc:lang", function(){ if(mode === "today") try{ XMODE.today(); }catch(e){} });
+addEventListener("hcc:lang", function(){ if(followLang()){ rendered = false; if(onBible() && mode !== "today") try{ render(); }catch(e){} } if(mode === "today") try{ XMODE.today(); }catch(e){} });
+/* a reader already using another language opens their language's Bible (after settings.js, which knows the language, has run) */
+if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", function(){ try{ if(followLang()){ if(rendered && onBible() && mode !== "today") render(); else rendered = false; } }catch(e){} }); else try{ followLang(); }catch(e){}
 window.HCCOrthodoxDay = function(y, m, d, cb){ script("bible/lect2.js", function(){ return !!LECT2; }, function(){ cb(orthodoxDay(new Date(y, m - 1, d))); }); };
 
 /* ---------- long-press a verse ---------- */
