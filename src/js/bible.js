@@ -64,7 +64,8 @@ function verses(list, b, hl){
 var ELANG = {lxxg: "grc", vul: "la", arb: "ar"};   /* screen readers and hyphenation need the language of the text */
 function ltag(ed){ var e = ED[ed]; if(!e) return ""; if(e.rtl) return ' dir="rtl" lang="'+(e.lang||"ar")+'"'; var l = e.lang || ELANG[ed]; return l && l !== "en" ? ' lang="'+l+'"' : ""; }
 function bname(ed, b){ var i = ED[ed].idx[b]; return i == null ? b : ED[ed].books[i][2]; }
-function shortName(ed, b){ return bname(ed, b).replace(/\s*\(.*\)$/, ""); }
+/* "John (Jean)": the edition's own name when it is in the reader's language, else the English one */
+function shortName(ed, b){ var n = bname(ed, b), m = n.match(/^(.*?)\s*\((.*)\)$/); if(m && ED[ed].lang && ED[ed].lang === lxLang()) return m[2]; return m ? m[1] : n; }
 
 /* ---------- views ---------- */
 var view = $("#bibView"), bar = $("#bibBar");
@@ -105,7 +106,7 @@ function setBar(){
     '<span class="bib-sp"></span>'+
     '<div class="bib-seg" role="group" aria-label="Reading mode"><button type="button" data-study="0" aria-pressed="'+(!st.study && !st.il)+'">Read</button><button type="button" data-study="1" aria-pressed="'+(!!st.study && !st.il)+'">Study</button><button type="button" class="seg-w" data-study="2" aria-pressed="'+(!!st.il)+'" title="Word by word: the Greek or Hebrew under each verse">Words</button></div>'+
     '<button type="button" class="bib-more" data-more="1" aria-expanded="'+(!!st.tools)+'" aria-label="Tools"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/></svg></button>';
-  var cs = $("#bibCmp"); if(cs){ cs.innerHTML = '<option value="">Compare with…</option>'+M.eds.filter(function(x){ return x.id !== st.ed; }).map(function(x){ return '<option value="'+x.id+'"'+(st.cmp === x.id ? " selected" : "")+'>'+esc(x.short)+' · '+esc(x.trad)+'</option>'; }).join(""); }
+  var cs = $("#bibCmp"); if(cs){ cs.innerHTML = '<option value="">'+esc(trs("Compare with…"))+'</option>'+M.eds.filter(function(x){ return x.id !== st.ed; }).map(function(x){ return '<option value="'+x.id+'"'+(st.cmp === x.id ? " selected" : "")+'>'+esc(x.short)+' · '+esc(x.trad)+'</option>'; }).join(""); }
   /* a third edition beside the two (roadmap P2-02); the column is shown on screens 760 px and wider */
   if(st.cmp3 && (st.cmp3 === st.ed || st.cmp3 === st.cmp || !ED[st.cmp3])) st.cmp3 = "";
   var c3 = $("#bibCmp3"); if(c3){ c3.closest("label").hidden = !st.cmp; c3.innerHTML = '<option value="">Add a third…</option>'+M.eds.filter(function(x){ return x.id !== st.ed && x.id !== st.cmp; }).map(function(x){ return '<option value="'+x.id+'"'+(st.cmp3 === x.id ? " selected" : "")+'>'+esc(x.short)+' · '+esc(x.trad)+'</option>'; }).join(""); }
@@ -233,7 +234,7 @@ function ext(){
   var links = [];
   if(slug) links.push('<a class="bib-ext" href="https://bible.usccb.org/bible/'+slug+'/'+c+'" target="_blank" rel="noopener">NABRE <small>at USCCB</small></a>');
   links.push('<a class="bib-ext" href="https://www.biblegateway.com/passage/?search='+encodeURIComponent(gwName+" "+c)+'&amp;version=RSVCE" target="_blank" rel="noopener">RSV-CE <small>at BibleGateway</small></a>');
-  return '<div class="bib-exts"><p>Read '+esc(base)+' '+c+' in a copyrighted Catholic translation'+(c !== st.c ? ' (Hebrew numbering, Psalm '+c+')' : '')+':</p>'+links.join("")+'</div>';
+  return '<div class="bib-exts"><p>'+esc(trs("Read %s in a copyrighted Catholic translation").replace("%s", base+' '+c)+(c !== st.c ? ' ('+trs("Hebrew numbering, Psalm %s").replace("%s", c)+')' : '')+':')+'</p>'+links.join("")+'</div>';
 }
 function markRead(){
   var k = st.ed+"."+st.b+"."+st.c; if(readSet[k]) return; readSet[k] = 1; put("hcc.bible.read", readSet);
@@ -679,9 +680,9 @@ function conn(){
     var top = Object.keys(agg).map(function(k){ return agg[k]; }).sort(function(a,b){ return b.n - a.n; }).slice(0, 10);
     if(!top.length) return;
     var max = top[0].n;
-    box.innerHTML = '<p class="shelf-h">This chapter in conversation</p><p class="cmp-note">The chapters most often linked to '+esc(shortName(st.ed, st.b))+' '+st.c+'. Open one to see the verse-to-verse links.</p><div class="bc-list">' + top.map(function(a, i){
+    box.innerHTML = '<p class="shelf-h">'+esc(trs("This chapter in conversation"))+'</p><p class="cmp-note">'+esc(trs("The chapters most often linked to %s. Open one to see the verse-to-verse links.").replace("%s", shortName(st.ed, st.b)+' '+st.c))+'</p><div class="bc-list">' + top.map(function(a, i){
       var ed = edFor(a.b);
-      return '<details class="bc"><summary><span class="bc-n">'+esc(shortName(ed, a.b))+' '+a.c+'</span><i class="vs-bar" style="--w:'+Math.max(10, Math.round(a.n/max*100))+'%"></i><small>'+a.pairs.length+' link'+(a.pairs.length>1?"s":"")+'</small></summary><ul>' +
+      return '<details class="bc"><summary><span class="bc-n">'+esc(shortName(ed, a.b))+' '+a.c+'</span><i class="vs-bar" style="--w:'+Math.max(10, Math.round(a.n/max*100))+'%"></i><small>'+a.pairs.length+' '+esc(trs(a.pairs.length>1?"links":"link"))+'</small></summary><ul>' +
         a.pairs.sort(function(p,q){ return p[0]-q[0]; }).map(function(p){ var x = p[1]; return '<li><button type="button" class="bc-v" data-hv="'+p[0]+'">v. '+p[0]+'</button> → <button type="button" class="bc-go" data-go="'+ed+'~'+x.b+'~'+xchap(ed, x.b, x.c)+'~'+x.v+'">'+esc(xlabel(x))+'</button></li>'; }).join("") + '</ul></details>';
     }).join("") + '</div>';
   });
