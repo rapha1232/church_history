@@ -183,6 +183,13 @@ def lect_en():
     for y in ('y1', 'y2'):
         for r in l[y]: add(r.get('season'))
     add('Year One'); add('Year Two')   # the Anglican two-year cycle, js/office.js
+    for r in l2['orth']['r']: add(r[3]); add(r[4])   # the Orthodox readings' labels ("Epistle", "3rd Matins Gospel", "St Anna")
+    for k in ('r', 'd'):                                # the Orthodox commemorations of the day ("Prophet Malachi")
+        for r in l2['orth'][k]:
+            if len(r) > 7: add(r[7])
+    for a in m['a']:                                    # the Maronite "also remembered" saints, without the rank letters
+        for p in a.split(' · '):                         # (", M", ", C") and the "(USA)"/"(Canada)" tags, which the page keeps
+            add(re.sub(r' \((?:USA|Canada)\)', '', re.sub(r'(?:, (?:M|C|D|V|Ap|Ev|An))+$', '', p)))
     return en
 
 def lect(lang):
