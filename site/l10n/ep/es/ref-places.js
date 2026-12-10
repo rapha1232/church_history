@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-places","n":2,"b":["Referencia · Lugares","Noventa ciudades, monasterios y sedes, de Jerusalén a Janbalic. Para cada lugar: lo que ocurrió allí, los episodios que lo cuentan, los concilios celebrados allí, las personas que vivieron allí y sus imágenes."],"q":[],"bib":{},"t":"Lugares"});

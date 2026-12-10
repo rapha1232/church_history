@@ -211,6 +211,25 @@ def saints(lang):
     en.append(S['note'])
     return fptable(f, en, 'names or notes')
 
+def places_en():
+    """The strings of the places page (data/PLACES.json) in order: the regions, the names, then each place's notes,
+    chronology, spread and "On this day" lines."""
+    P = json.load(open(os.path.join(ROOT, 'src', 'data', 'PLACES.json'), encoding='utf-8'))
+    en = []
+    def add(x):
+        if x and x not in en: en.append(x)
+    for r in P['regions']: add(r)
+    for p in P['places'].values(): add(p['n'])
+    for p in P['places'].values():
+        for k, i in (('t', 0), ('tl', 1), ('sp', 1), ('od', 3)):
+            for r in p.get(k) or []: add(r[i])
+    return en
+
+def places(lang):
+    """Our translation of the places page, content/l10n/places/<lang>.txt (as saints): {English: translation}."""
+    f = os.path.join(SRC, 'places', lang + '.txt')
+    return fptable(f, places_en(), 'place strings') if os.path.exists(f) else {}
+
 def prayers(lang):
     """Our translation of the prayers that have their own text: {id: [title, source, note, text]} (see above)."""
     f = os.path.join(SRC, 'prayers', lang + '.txt')
@@ -299,6 +318,7 @@ def build(lang):
             'prx': prayers(lang),
             'qx': quotes(lang),
             'sx': saints(lang),
+            'plx': places(lang),
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 

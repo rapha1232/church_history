@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-places","n":2,"b":["Référence · Lieux","Quatre-vingt-dix villes, monastères et sièges, de Jérusalem à Khanbaliq. Pour chaque lieu : ce qui s'y est passé, les épisodes qui le racontent, les conciles qui s'y sont tenus, les personnes qui y ont vécu, et ses images."],"q":[],"bib":{},"t":"Lieux"});
