@@ -224,6 +224,7 @@ function meta(en){   /* "c. 100–313 · 11 episodes" */
 function homePage(on){
   var h = $("#home"); if(!h || !ORIG) return;
   var se = on && L && L.se;
+  var br = $(".bb-brand > span", h); if(br) put(br, on ? tr(en0(br)) : null, on);   /* the tagline; the app's name stays */
   $$(".bb-s", h).forEach(function(sl){
     var a = $('a[href^="#vol-"]', sl), t = se && a && se[a.getAttribute("href").slice(1)];
     $$(".co-kick span", sl).forEach(function(x){ put(x, on ? kick(en0(x)) : null, on); });

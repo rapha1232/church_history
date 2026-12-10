@@ -856,6 +856,7 @@ HCCSettings.add({
 "Compare with": ["Comparar con", "Comparar com", "Comparer avec", "قارن مع"],
 "Third edition": ["Tercera edición", "Terceira edição", "Troisième édition", "طبعة ثالثة"],
 "Listen": ["Escuchar", "Ouvir", "Écouter", "استمع"],
+"· a story in fifteen seasons": ["· una historia en quince temporadas", "· uma história em quinze temporadas", "· une histoire en quinze saisons", "· قصة في خمسة عشر موسمًا"],
 "Listen to this chapter": ["Escuchar este capítulo", "Ouvir este capítulo", "Écouter ce chapitre", "استمع إلى هذا الأصحاح"],
 });
 })();
