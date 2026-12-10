@@ -5517,3 +5517,2271 @@ af328f5c | Hoje lê-se a leitura do sábado depois da Natividade
 
 # Sunday before Theophany is read on this day
 2da20d26 | Hoje lê-se a leitura do domingo antes da Teofania
+
+# Sts. Basil and Gregory, Doctors of the Church
+a45230ef | Santos Basílio e Gregório, doutores da Igreja
+
+# Pope St. Silvester I (+335)
+f696398f | Papa São Silvestre I (+335)
+
+# Malachi the Prophet
+3cf280b4 | Malaquias, profeta
+
+# Pope St. Caius (+296)
+d487be46 | Papa São Caio (+296)
+
+# St. Elizabeth Ann Seton
+1fa423d3 | Santa Isabel Ana Seton
+
+# St. Paul, the First Hermit
+e7a83130 | São Paulo, o primeiro eremita
+
+# St. John Neumann
+c28b9bf0 | São João Neumann
+
+# Vigil of the Glorious Epiphany
+db324b5f | Vigília da gloriosa Epifania
+
+# St. Carterius the Priest
+b449f485 | São Carterio, sacerdote
+
+# St. Eustratius
+e541ef70 | Santo Eustrácio
+
+# St. Gregory, Bishop of Nyssa
+09aa616a | São Gregório, bispo de Nissa
+
+# St. Theodosius of Antioch
+e312b4b1 | São Teodósio de Antioquia
+
+# The Council of Trent (1545)
+d97466d0 | O Concílio de Trento (1545)
+
+# St. Tatiana
+4dcb33de | Santa Taciana
+
+# St. Jacob of Nisibis
+914cc72a | São Jacob de Nísibis
+
+# St. Hilary, Bishop of Poitier
+3fae3877 | Santo Hilário, bispo de Poitiers
+
+# Our Lady of the Sowing
+30af7abf | Nossa Senhora das Sementeiras
+
+# St. John Calybites
+20f9222b | São João Calibita
+
+# Memorial of the Chains of St. Peter
+423a94c4 | Memória das correntes de São Pedro
+
+# St. Anthony the Great
+7e1202b0 | Santo Antão, o Grande
+
+# Establishment of the Chair of St. Peter in Rome
+b2647874 | Instituição da Cátedra de São Pedro em Roma
+
+# St. Athanasius of Alexandria, Doctor of the Church
+2865f625 | Santo Atanásio de Alexandria, doutor da Igreja
+
+# St. Macarius of Egypt
+571643ab | São Macário do Egito
+
+# St. Euthymius the Great
+456df196 | Santo Eutímio, o Grande
+
+# St. Sebastian
+1185d85a | São Sebastião
+
+# St. Timothy, Disciple of St. Paul
+5530ced4 | São Timóteo, discípulo de São Paulo
+
+# Pope St. Sergius I (+701)
+7dbffcb4 | Papa São Sérgio I (+701)
+
+# St. Marianne Cope
+f8247811 | Santa Mariana Cope
+
+# St. Francis de Sales, Doctor of the Church
+aa99547f | São Francisco de Sales, doutor da Igreja
+
+# Conversion of St. Paul
+f67cf1e8 | Conversão de São Paulo
+
+# St. Agnes
+d2288990 | Santa Inês
+
+# St. Paula
+49eb86c7 | Santa Paula
+
+# St. Ephrem, Doctor of the Church
+6b8b38ba | Santo Efrém, doutor da Igreja
+
+# St. Hippolytus of Antioch
+87e835d7 | Santo Hipólito de Antioquia
+
+# St. Maximus the Confessor
+397571c7 | São Máximo, o Confessor
+
+# St. John Bosco
+75d0bfb1 | São João Bosco
+
+# St. Pionius and His Companions
+fde90fd4 | São Piónio e os seus companheiros
+
+# St. Simeon the Elder and St. Anna the Prophetess
+cf340b1f | São Simeão, o Ancião, e Santa Ana, a profetisa
+
+# St. Isidore of Pelusium
+c0f3a4d9 | Santo Isidoro de Pelúsio
+
+# St. Agatha
+24a68152 | Santa Águeda
+
+# St. Proclus, Bishop of Smyrna
+2f7036d9 | São Proclo, bispo de Esmirna
+
+# Pope St. Anterus I (+236)
+8a0161ac | Papa Santo Antero (+236)
+
+# Zechariah the Prophet
+0645f66d | Zacarias, profeta
+
+# St. Apollonia
+222cb2d7 | Santa Apolónia
+
+# St. Charalampus
+e75bb06a | São Haralambos
+
+# St. Meletius of Antioch
+1c253a6a | São Melécio de Antioquia
+
+# St. Catherine de Ricci
+37416f8b | Santa Catarina de Ricci
+
+# St. Beatrice of Ornacieux
+7db2d2cf | Santa Beatriz de Ornacieux
+
+# Sts. Cyril and Methodius
+a6211c61 | Santos Cirilo e Metódio
+
+# St. Valentine the Priest
+7fd3a306 | São Valentim, sacerdote
+
+# Sts. Faustinus and Jovita
+120f2cf7 | Santos Faustino e Jovita
+
+# St. Theodore the Recruit
+04a5d408 | São Teodoro, o Recruta
+
+# St. Agapitus, Bishop of Synnada
+ea41c663 | Santo Agapito, bispo de Sínada
+
+# Pope St. Leo the Great, Doctor of the Church (+461)
+453b6cdc | Papa São Leão Magno, doutor da Igreja (+461)
+
+# The 500 Martyrs of Tyre
+9cb020a4 | Os 500 mártires de Tiro
+
+# St. James, the Hermit of Cyrrhus
+73474423 | São Jacob, o eremita de Ciro
+
+# St. Eustathius, Patriarch of Antioch
+57a312d0 | Santo Eustácio, patriarca de Antioquia
+
+# Establishment of the Chair of St. Peter in Antioch
+91676d90 | Instituição da Cátedra de São Pedro em Antioquia
+
+# St. Polycarp of Smyrna
+74f3fd68 | São Policarpo de Esmirna
+
+# St. Margaret the Penitent
+5602a1df | Santa Margarida, a Penitente
+
+# Pope St. Felix II (+492)
+2d6a28f0 | Papa São Félix II (+492)
+
+# St. Alexander, Patriarch of Alexandria
+8b6bd449 | Santo Alexandre, patriarca de Alexandria
+
+# St. Thalaleus, Disciple of St. Maron
+6d16def0 | São Talaleu, discípulo de São Marão
+
+# Sts. Koura and Marana, Disciples of St. Maron
+ba3d31e0 | Santas Cira e Marana, discípulas de São Marão
+
+# St. Domnina, Disciple of St. Maron
+64e80917 | Santa Domnina, discípula de São Marão
+
+# St. Eudokia (Afdokia) of Baalbek
+dcafc95a | Santa Eudóxia (Afdokia) de Baalbek
+
+# St. Thomas Aquinas, Doctor of the Church
+3b5fd618 | São Tomás de Aquino, doutor da Igreja
+
+# St. Katharine Drexel
+6e124929 | Santa Catarina Drexel
+
+# St. Paul and His Sister, St. Juliana
+33cccc32 | São Paulo e a sua irmã, Santa Juliana
+
+# St. Albert the Great
+5af90668 | Santo Alberto Magno
+
+# St. Conan of Isauria
+35f23093 | São Cónon da Isáuria
+
+# The 7 Young Men of Ephesus
+3fed157e | Os 7 jovens de Éfeso
+
+# St. Frances of Rome
+f5eeb130 | Santa Francisca Romana
+
+# St. Auxentius
+dfed0209 | Santo Auxêncio
+
+# St. Sophronius, Bishop of Jerusalem
+2efaf32b | São Sofrónio, bispo de Jerusalém
+
+# Pope St. Gregory the Great, Doctor of the Church (+604)
+e93d3c70 | Papa São Gregório Magno, doutor da Igreja (+604)
+
+# St. Theophanes the Chronicler
+5deb9534 | São Teófanes, o Cronista
+
+# St. Euphrasia
+ef2ceed8 | Santa Eufrásia
+
+# St. Benedict, Founder of Monastic Life in the West
+c0a38af7 | São Bento, fundador da vida monástica no Ocidente
+
+# The First Council of Constantinople (381)
+9d6d979c | O primeiro Concílio de Constantinopla (381)
+
+# St. Papas
+a0f949b1 | São Papas
+
+# St. Patrick
+b72e1574 | São Patrício
+
+# St. Cyril of Jerusalem, Doctor of the Church
+3a7f2b30 | São Cirilo de Jerusalém, doutor da Igreja
+
+# St. Photina the Samaritan Woman
+61fbcf23 | Santa Fotina, a samaritana
+
+# St. Synesius, Bishop of Ptolemais
+3bd4c629 | São Sinésio, bispo de Ptolemaida
+
+# St. Sergius Paulus
+68a9e251 | São Sérgio Paulo
+
+# St. Rafka
+3106c747 | Santa Rafqa
+
+# St. Artemon, Bishop of Seleucia
+56da8745 | Santo Artémon, bispo de Selêucia
+
+# St. Gabriel the Archangel
+bace3c5f | São Gabriel arcanjo
+
+# Hosanna Week
+fc862b91 | Semana de Hosana
+
+# St. Matrona of Thessalonica
+d114985b | Santa Matrona de Tessalónica
+
+# St. Philetus and His Wife St. Lydia, and Their Children
+587a2af9 | São Fileto e a sua esposa Santa Lídia, e os seus filhos
+
+# St. Cyril of Baalbek
+bb3d2d01 | São Cirilo de Baalbek
+
+# St. John Climacus
+d257fa01 | São João Clímaco
+
+# Pope St. Lucius I (+254)
+bb01c805 | Papa São Lúcio I (+254)
+
+# St. Mary of Egypt
+d280c845 | Santa Maria Egipcíaca
+
+# St. Aphian and His Brother St. Aedesius
+ad10612b | Santo Afiano e o seu irmão Santo Edésio
+
+# Passion Week
+e5052519 | Semana da Paixão
+
+# Isaiah and Ezekiel the Prophets
+82daadf0 | Isaías e Ezequiel, profetas
+
+# Pope St. Anicetus (+166)
+1560f116 | Papa Santo Aniceto (+166)
+
+# St. Robert
+20407075 | São Roberto
+
+# St. Marcellinus
+103740a9 | São Marcelino
+
+# St. John Baptist de la Salle
+6d1f66c1 | São João Batista de La Salle
+
+# Adoration of the Cross
+d05c84b0 | Adoração da Cruz
+
+# The Second Council of Nicaea (787)
+90efc3c0 | O segundo Concílio de Niceia (787)
+
+# St. Barlaam
+00628339 | São Barlaão
+
+# Prayer of Forgiveness
+ca3053b8 | Oração do perdão
+
+# St. Hermas
+3e822f70 | São Hermas
+
+# Midnight
+558287dd | Meia-noite
+
+# Morning
+a0cf4247 | Manhã
+
+# White Week
+b7cbee34 | Semana branca
+
+# The Miracle of the Icon of Christ in Beirut
+325a6138 | O milagre do ícone de Cristo em Beirute
+
+# St. Agabus
+51134b78 | Santo Ágabo
+
+# St. Antipas
+1059d7de | Santo Antipas
+
+# Sts. Mennas, Hermogenes and Eugraphus
+ff29ddb4 | Santos Menas, Hermógenes e Eugrafo
+
+# St. Zosimas
+e5c1161b | São Zósimo
+
+# St. Hermenegild the King
+e6e25405 | Santo Hermenegildo, rei
+
+# Pope St. Soter (+175)
+c986f62a | Papa São Sotero (+175)
+
+# St. Bernadette Soubirous
+aec0eb81 | Santa Bernadette Soubirous
+
+# Pope St. Agapitus (+536)
+00ecdb77 | Papa Santo Agapito (+536)
+
+# St. Thaïs the Penitent
+9920194c | Santa Taís, a Penitente
+
+# St. Timon the Deacon
+70166a21 | São Timão, diácono
+
+# St. Nathanael the Hermit
+d8519ea9 | São Natanael, o Eremita
+
+# St. Anselm, Doctor of the Church
+cc3f1ca7 | Santo Anselmo, doutor da Igreja
+
+# St. Theodore of Sykeon
+70d1f258 | São Teodoro de Siceão
+
+# St. George
+fbf0c551 | São Jorge
+
+# St. Saba the Commander
+6bd20fa8 | São Sabas, o Comandante
+
+# St. Mark the Evangelist
+a5311922 | São Marcos evangelista
+
+# Pope St. Anacletus I (+88)
+41b05b61 | Papa Santo Anacleto I (+88)
+
+# St. Simon, Brother of the Lord
+abb8b2c0 | São Simão, irmão do Senhor
+
+# St. Jason, One of the 72 Disciples
+61fcad41 | São Jasão, um dos 72 discípulos
+
+# St. Catherine of Siena, Doctor of the Church
+f284f48e | Santa Catarina de Sena, doutora da Igreja
+
+# St. James, son of Zebedee
+419597ad | São Tiago, filho de Zebedeu
+
+# Jeremiah the Prophet
+3133d8c6 | Jeremias, profeta
+
+# St. Athanasius the Bishop, Doctor of the Church
+2e3c691a | Santo Atanásio, o Bispo, doutor da Igreja
+
+# St. Timothy and His Wife St. Maura
+1700e351 | São Timóteo e a sua esposa Santa Maura
+
+# St. Monica, Mother of St. Augustine
+43021de7 | Santa Mónica, mãe de Santo Agostinho
+
+# St. Irene
+21374944 | Santa Irene
+
+# St. Dominic Savio
+d4fe2109 | São Domingos Sávio
+
+# St. Antonino, Bishop of Florence
+503fd49c | Santo Antonino, bispo de Florença
+
+# St. John the Evangelist
+1f206e77 | São João evangelista
+
+# Bl. Sister Miriam Teresa Demjanovich
+1ec02f1a | Beata irmã Miriam Teresa Demjanovich
+
+# Isaiah the Prophet
+5c0b2590 | Isaías, profeta
+
+# The Second Council of Constantinople (553)
+e4487b6e | O segundo Concílio de Constantinopla (553)
+
+# St. Simon the Zealot
+f638b030 | São Simão, o Zelota
+
+# St. Damien of Molokai
+9813c4f7 | São Damião de Molokai
+
+# St. Pontius
+5df4e636 | São Pôncio
+
+# St. Epiphanius, Bishop of Cyprus
+04e011eb | Santo Epifânio, bispo de Chipre
+
+# St. Addai, One of the 72 Disciples
+469c27ca | Santo Addai, um dos 72 discípulos
+
+# Sts. Boniface and Aglaë, and Their 20 Companions
+c5fdecdc | Santos Bonifácio e Aglaé, e os seus 20 companheiros
+
+# Our Lady of the Harvest
+f48e93aa | Nossa Senhora das Colheitas
+
+# St. Gennadius, Patriarch of Constantinople
+da0fa9d4 | São Genádio, patriarca de Constantinopla
+
+# St. Serapion
+6e2a733c | São Serapião
+
+# St. Theodotos and the 7 Martyrs
+16196314 | São Teódoto e os 7 mártires
+
+# St. Philoterus
+64bdbb92 | São Filotero
+
+# St. Cyriaca and Her Companions
+45553e5e | Santa Círiaca e as suas companheiras
+
+# St. Thalaleus of Lebanon
+b3194ba1 | São Talaleu do Líbano
+
+# St. Constantine the King and His Mother St. Helen
+c3b3ecf8 | São Constantino, o rei, e a sua mãe Santa Helena
+
+# St. Rita of Cascia
+68029df6 | Santa Rita de Cássia
+
+# St. Tobit the Righteous
+f5e6780a | São Tobite, o Justo
+
+# St. Simeon the Stylite, Disciple of St. Maron
+7958822e | São Simeão, o Estilita, discípulo de São Marão
+
+# St. Eleutherius and His Mother
+b004d2c5 | Santo Eleutério e a sua mãe
+
+# St. Basilla
+f19e5bdc | Santa Basila
+
+# St. Carpus, Disciple of St. Paul
+c2b36b75 | São Carpo, discípulo de São Paulo
+
+# Sts. Theodora and Didymus
+024fa6e0 | Santos Teodora e Dídimo
+
+# St. Heliconis
+02d41faf | Santa Heliconis
+
+# St. Theodosia of Tyre
+61100fe5 | Santa Teodósia de Tiro
+
+# Pope St. Felix I (+274)
+6b2476a5 | Papa São Félix I (+274)
+
+# St. Petronilla
+f2f563d7 | Santa Petronila
+
+# St. Hermias
+d1e8de04 | Santo Hérmias
+
+# St. Justin Martyr
+e903fa19 | São Justino mártir
+
+# The Four Evangelists
+4dc8ffca | Os quatro evangelistas
+
+# St. Awtel
+a4612874 | Santo Awtel
+
+# St. Erasmus (Elmo)
+6fc62358 | Santo Erasmo (Elmo)
+
+# St. Conan and His Son
+10c004bb | São Cónon e o seu filho
+
+# St. Dorotheus, Bishop of Tyre
+e8719122 | São Doroteu, bispo de Tiro
+
+# St. Marcellin Champagnat
+e970b600 | São Marcelino Champagnat
+
+# St. Susanna the Judean
+99e18503 | Santa Susana, a Judia
+
+# Discovery of the Nails of Christ
+6c31871f | Descoberta dos cravos de Cristo
+
+# St. Cyrilla
+4278a753 | Santa Cirila
+
+# St. Pelagia of Antioch
+3ee5dcf5 | Santa Pelágia de Antioquia
+
+# St. Barnabas, One of the 72 Disciples
+ece0a065 | São Barnabé, um dos 72 discípulos
+
+# St. Bartholomew, One of the 12 Disciples
+c4c9c468 | São Bartolomeu, um dos 12 discípulos
+
+# St. Onuphrius
+ff5abac8 | Santo Onofre
+
+# St. Aquilina of Jbeil
+5cdc10bf | Santa Aquilina de Biblos
+
+# St. Anthony of Padua, Doctor of the Church
+feb1f352 | Santo António de Pádua, doutor da Igreja
+
+# Elisha the Prophet
+db712b74 | Eliseu, profeta
+
+# St. Basil the Great
+4b61a97b | São Basílio Magno
+
+# Hosea the Prophet
+b667bcbd | Oseias, profeta
+
+# Amos the Prophet
+d5dcb27c | Amós, profeta
+
+# St. Leontius of Tripoli
+3d079c77 | São Leôncio de Trípoli
+
+# St. Jude Thaddeus (Laba)
+54ebc50e | São Judas Tadeu (Laba)
+
+# Pope St. Silverius (+537)
+5909662a | Papa São Silvério (+537)
+
+# St. Louis Gonzaga
+543825db | São Luís Gonzaga
+
+# St. Eusebius (Hawshab)
+e8d86c01 | Santo Eusébio (Hawshab)
+
+# St. Agrippina
+a10bd461 | Santa Agripina
+
+# The Council of Ephesus (431)
+117e6761 | O Concílio de Éfeso (431)
+
+# Sts. Zechariah and Elizabeth, Parents of St. John the Baptist
+0bf5c126 | Santos Zacarias e Isabel, pais de São João Batista
+
+# St. Josemaría Escrivá
+c001fb02 | São Josemaría Escrivá
+
+# Bl. Yaacub Haddad the Capuchin
+82f4d405 | Beato Yaacub Haddad, capuchinho
+
+# St. Samson the Hospitable
+0261ea8b | São Sansão, o Hospitaleiro
+
+# St. Irenaeus
+486ccfca | Santo Ireneu
+
+# The Twelve Apostles
+81205656 | Os doze apóstolos
+
+# Pope St. Gregory X (+1276)
+c361c28d | Papa São Gregório X (+1276)
+
+# St. Junipero Serra
+548bf1cb | São Junípero Serra
+
+# The Visitation of Our Lady to Her Cousin, Elizabeth
+9f70ce04 | A Visitação de Nossa Senhora à sua prima Isabel
+
+# St. Jerome
+2a3cfa9b | São Jerónimo
+
+# St. Andrew the Hymnographer, Bishop of Crete
+4a2eabf4 | Santo André, o Hinógrafo, bispo de Creta
+
+# St. Macarius of the Cross
+8c30de2a | São Macário da Cruz
+
+# St. Maria Goretti
+2d4085eb | Santa Maria Goretti
+
+# St. Thomas the Hermit
+758d4490 | São Tomé, o Eremita
+
+# St. Procopius
+9c50c3fb | São Procópio
+
+# St. Pancras
+b019e414 | São Pancrácio
+
+# The Three Blessed Massabki Maronite Martyrs
+718d9be7 | Os três beatos mártires maronitas Massabki
+
+# St. Benedict, Abbot
+f8819fc8 | São Bento, abade
+
+# Sts. Rufina and Secunda
+445be24e | Santas Rufina e Segunda
+
+# St. Susanna of Rome
+01e848fd | Santa Susana de Roma
+
+# Joel the Prophet
+f327cd4f | Joel, profeta
+
+# St. Bonaventure
+10d2003d | São Boaventura
+
+# St. Kateri Tekakwitha
+04954ccb | Santa Kateri Tekakwitha
+
+# Sts. Cyriacus and Julitta, His Mother
+ac1da9ce | Santos Ciríaco e Julita, sua mãe
+
+# The Scapular of Our Lady of Mt. Carmel
+28e439ba | O escapulário de Nossa Senhora do Monte Carmelo
+
+# St. Marina, Nun of Qannoubine
+2d6eb388 | Santa Marina, monja de Qannoubine
+
+# St. Symphorosa and Her Seven Sons
+2dc61bd7 | Santa Sinforosa e os seus sete filhos
+
+# St. Margaret of Antioch
+759af0c1 | Santa Margarida de Antioquia
+
+# Elias the Prophet
+b9521de7 | Elias, profeta
+
+# St. Simeon Salus and His Friend St. John
+74a9ef03 | São Simeão, o Louco, e o seu amigo São João
+
+# St. Mary Magdalene
+5b7a38a4 | Santa Maria Madalena
+
+# St. Nohra
+12dcd790 | São Nohra
+
+# St. Christina of Tyre
+cb7776e2 | Santa Cristina de Tiro
+
+# St. Anne, Mother of Our Lady, the Virgin Mary
+39b65089 | Santa Ana, mãe de Nossa Senhora, a Virgem Maria
+
+# St. Bridget of Sweden
+d5547318 | Santa Brígida da Suécia
+
+# St. Pantaleon (Asya)
+3315d306 | São Pantaleão (Asya)
+
+# The Third Council of Constantinople (681)
+445a6085 | O terceiro Concílio de Constantinopla (681)
+
+# St. Anthusa
+b953f53d | Santa Antusa
+
+# Bl. Stanley Rother
+9ac3e68f | Beato Stanley Rother
+
+# Ezekiel the Prophet
+93bb6708 | Ezequiel, profeta
+
+# St. Martha, the Sister of Lazarus
+c81233cb | Santa Marta, irmã de Lázaro
+
+# Sts. Abdon and Sennen
+0366c841 | Santos Abdão e Senén
+
+# Bl. Solanus Casey
+a8dd0878 | Beato Solanus Casey
+
+# The 350 Martyrs, Disciples of St. Maron
+ee76c398 | Os 350 mártires, discípulos de São Marão
+
+# St. Ignatius of Loyola
+56bff5bb | Santo Inácio de Loyola
+
+# St. Shmouni and Her Sons
+1f3277be | Santa Shmouni e os seus filhos
+
+# Translation of the Relics of St. Stephen, the First Martyr
+7ccf0439 | Trasladação das relíquias de Santo Estêvão, o primeiro mártir
+
+# David the Prophet
+21fbc327 | David, profeta
+
+# St. John Vianney, the Curé d’Ars
+af3a8c0e | São João Maria Vianney, o cura d’Ars
+
+# Moses the Prophet
+4dd62c4e | Moisés, profeta
+
+# St. Doumit
+24f7e899 | São Doumit
+
+# St. Dominic
+f8125ce2 | São Domingos
+
+# Pope St. Sixtus II (+258)
+4fad6ada | Papa São Sisto II (+258)
+
+# St. Matthias
+c34f3a29 | São Matias
+
+# St. Lawrence
+50166f92 | São Lourenço
+
+# St. Clare
+aa6c19aa | Santa Clara
+
+# St. Shaina
+2bae1ac6 | Santa Shaina
+
+# St. Hippolytus of Rome
+9a80dfcc | Santo Hipólito de Roma
+
+# Micah the Prophet
+4196852c | Miqueias, profeta
+
+# St. Roch
+2f12381e | São Roque
+
+# St. Myron of Cyzicus
+94c454fa | São Míron de Cízico
+
+# The Letter of King Abgar to Christ
+bbab4392 | A carta do rei Abgar a Cristo
+
+# St. Luke of Baalbek
+908567db | São Lucas de Baalbek
+
+# St. Bernard, Doctor of the Church
+29227891 | São Bernardo, doutor da Igreja
+
+# Samuel the Prophet
+94275baa | Samuel, profeta
+
+# St. Symphorian
+762e57d4 | São Sinforiano
+
+# St. Isaac of Nineveh
+feff14ba | Santo Isaac de Nínive
+
+# St. Eutyches of Sebastia
+8597e47d | Santo Eutíquio de Sebaste
+
+# St. Titus, One of the 72 Disciples
+57b52703 | São Tito, um dos 72 discípulos
+
+# Pope St. Zephyrinus (+217)
+900801a5 | Papa São Zeferino (+217)
+
+# St. Biyameen (Poemen) the Hermit
+d892160a | São Biyameen (Pémen), o Eremita
+
+# St. Moses the Ethiopian
+1fb256b1 | São Moisés, o Etíope
+
+# St. Augustine, Doctor of the Church
+0eb9d95e | Santo Agostinho, doutor da Igreja
+
+# Beheading of St. John the Baptist
+dc2a6387 | Martírio de São João Batista
+
+# Bl. Brother Estephan Ne’mee
+dae1bb25 | Beato irmão Estephan Nehmé
+
+# St. Zakhia (Nicholas)
+d28b4ab3 | São Zakhia (Nicolau)
+
+# St. Aegidius (Giles)
+54d886eb | Santo Egídio
+
+# St. Abda
+6e1f98d0 | São Abda
+
+# St. Simeon the Stylite
+3d24bf91 | São Simeão, o Estilita
+
+# St. Mammas the Great
+d253fc72 | São Mamede, o Grande
+
+# St. Theodore the Great
+126ceb9c | São Teodoro, o Grande
+
+# St. Babylas, Patriarch of Antioch
+b5c80587 | São Bábilas, patriarca de Antioquia
+
+# St. Sharbel of Raha and His Sister
+ef788501 | São Charbel de Raha e a sua irmã
+
+# St. Teresa of Calcutta
+2d3236df | Santa Teresa de Calcutá
+
+# St. Michael the Archangel
+2e72753b | São Miguel arcanjo
+
+# St. Sozon
+e23036b7 | São Sozonte
+
+# Sts. Joachim and Anne, Parents of the Virgin Mary
+239fa366 | Santos Joaquim e Ana, pais da Virgem Maria
+
+# Bl. Frederick Ozanam
+9036f39d | Beato Frederico Ozanam
+
+# The Council of Chalcedon (451)
+320a034f | O Concílio de Calcedónia (451)
+
+# St. Pulcheria the Queen
+123d714c | Santa Pulquéria, a rainha
+
+# St. Theodora of Alexandria
+eaab2c72 | Santa Teodora de Alexandria
+
+# St. Cornelius the Centurion
+5aee44cb | São Cornélio, o centurião
+
+# St. Christopher
+6493399a | São Cristóvão
+
+# St. Sassine
+06fadb72 | São Sassine
+
+# St. Cyprian, Bishop of Carthage
+e0d6e331 | São Cipriano, bispo de Cartago
+
+# St. Sophia and Her 3 Daughters
+9813f62f | Santa Sofia e as suas 3 filhas
+
+# The Flight of the Lord Jesus to Egypt
+b71912af | A fuga do Senhor Jesus para o Egito
+
+# St. Januarius
+ec311bce | São Januário
+
+# St. Eustatius and His Wife and Children
+c8a377c0 | Santo Eustáquio, a sua esposa e os seus filhos
+
+# St. Quadratus, Bishop of Athens
+d8d558d8 | São Quadrato, bispo de Atenas
+
+# St. Phocas and His Companions
+668dd408 | São Focas e os seus companheiros
+
+# Jonah the Prophet
+eed68279 | Jonas, profeta
+
+# St. Thecla, the First Woman Martyr
+a237e3e3 | Santa Tecla, a primeira mártir mulher
+
+# St. Paphnutius the Confessor
+2ac24ea4 | São Pafnúcio, o Confessor
+
+# St. Vincent de Paul
+cd7b46a3 | São Vicente de Paulo
+
+# St. Chariton
+d430629f | São Caritão
+
+# St. Romanos (Cyriacus), known as Rouhanna the Cantor
+d7041aa8 | São Romano (Ciríaco), chamado Rouhanna, o Cantor
+
+# St. Gregory the Illuminator
+914da0ab | São Gregório, o Iluminador
+
+# St. Thérèse of the Child Jesus, Doctor of the Church
+34706156 | Santa Teresa do Menino Jesus, doutora da Igreja
+
+# Sts. Cyprian and Justina
+09a6f98e | Santos Cipriano e Justina
+
+# St. Dionysius the Areopagite
+08e18942 | São Dionísio, o Areopagita
+
+# St. Mother Théodore Guérin
+1fd4a5b8 | Santa Madre Théodore Guérin
+
+# St. Francis of Assisi
+a4f273a0 | São Francisco de Assis
+
+# St. Paul the Simple
+40222cdf | São Paulo, o Simples
+
+# Bl. Francis Xavier Seelos
+878dd943 | Beato Francisco Xavier Seelos
+
+# St. Thomas the Apostle
+b682114f | São Tomé apóstolo
+
+# Sts. Sarkis (Sergius) and Bacchus
+39bddb31 | Santos Sarkis (Sérgio) e Baco
+
+# St. James, Brother of the Lord
+bbde0bfd | São Tiago, irmão do Senhor
+
+# St. Eulampius and His Sister Eulampia, and Their Companions
+07adba28 | Santo Eulâmpio e a sua irmã Eulâmpia, e os seus companheiros
+
+# St. Philip the Deacon
+e0c9e990 | São Filipe, o Diácono
+
+# Pope St. John XXIII (+1963)
+a879a200 | Papa São João XXIII (+1963)
+
+# The First Council of Nicaea (325)
+48c222db | O primeiro Concílio de Niceia (325)
+
+# St. Edno
+a42ef39b | Santo Edno
+
+# Sts. Carpus and Papylus, and Their Companions
+962446f0 | Santos Carpo e Pápilo, e os seus companheiros
+
+# St. Isaiah the Monk
+6a1acfd4 | Santo Isaías, o Monge
+
+# St. Teresa of Avila, Doctor of the Church
+12bcaee8 | Santa Teresa de Ávila, doutora da Igreja
+
+# St. Longinus the Centurion
+1267a156 | São Longino, o centurião
+
+# Sts. Cosmas and Damian
+6137cbb2 | Santos Cosme e Damião
+
+# St. Luke the Evangelist
+4e1ded00 | São Lucas evangelista
+
+# St. Aaron of Antioch
+caa1bfcb | Santo Aarão de Antioquia
+
+# Sts. John de Brébeuf, Isaac Jogues, and Companions
+96d8ba57 | Santos João de Brébeuf, Isaac Jogues e companheiros
+
+# St. Shallita (Artemius)
+6c89b649 | São Shallita (Artémio)
+
+# St. Hilarion of Tabatha
+c4fdfc45 | Santo Hilarião de Tabatha
+
+# Pope St. John Paul II (+2005)
+14bca9d5 | Papa São João Paulo II (+2005)
+
+# St. Ignatius, Patriarch of Constantinople
+994f9a12 | Santo Inácio, patriarca de Constantinopla
+
+# St. Arethas (Hares) and His Companions
+a3ba008b | Santo Aretas (Hares) e os seus companheiros
+
+# St. Chrysanthus and His Wife Daria
+aee6ce50 | São Crisanto e a sua esposa Dária
+
+# St. Demetrius
+09fd5229 | São Demétrio
+
+# Sts. Capitolina and Eroteis of Cappadocia
+c13576f3 | Santas Capitolina e Eroteis da Capadócia
+
+# St. Terence and His Companions
+0d8ca0cf | São Terêncio e os seus companheiros
+
+# St. Anastasia of Rome
+7b1a19ab | Santa Anastácia de Roma
+
+# St. Macarius, Bishop of Jerusalem
+c9f79fde | São Macário, bispo de Jerusalém
+
+# St. Epimachus
+b96c210c | Santo Epímaco
+
+# Sts. Akepsimas, Joseph and Aithalas
+5b290f39 | Santos Acepsimas, José e Aitala
+
+# Sts. Vitalis and Agricola
+ef074908 | Santos Vital e Agrícola
+
+# St. Asya the Righteous
+fd1f8643 | Santo Asya, o Justo
+
+# St. Paul, Patriarch of Constantinople
+8621a828 | São Paulo, patriarca de Constantinopla
+
+# St. Hieron and His Companions
+564e590d | Santo Hiéron e os seus companheiros
+
+# St. Matrona of Pamphylia
+4e0c60a0 | Santa Matrona da Panfília
+
+# St. Maura
+e56a012b | Santa Maura
+
+# St. Mennas and His Companions
+e3b0aaa2 | São Menas e os seus companheiros
+
+# St. Martin
+a5829118 | São Martinho
+
+# St. Theodore
+143255b1 | São Teodoro
+
+# St. John Chrysostom, Doctor of the Church
+69ae0bc5 | São João Crisóstomo, doutor da Igreja
+
+# St. Frances Cabrini
+7f0abc89 | Santa Francisca Cabrini
+
+# St. Philip
+a8dbc0a7 | São Filipe
+
+# Sts. Gurias, Samonas, and Habib the Deacon
+82869152 | Santos Gúrias, Samonas e Habib, o Diácono
+
+# St. Matthew the Evangelist
+21df6b1f | São Mateus evangelista
+
+# St. Gregory the Wonderworker
+6539e3d0 | São Gregório, o Taumaturgo
+
+# St. Romanos (Raymond)
+667120b4 | São Romano (Raimundo)
+
+# St. Rose Philippine Duchesne
+9f497afa | Santa Rosa Filipina Duchesne
+
+# Pope St. Pontian (+235)
+8b8d52a8 | Papa São Ponciano (+235)
+
+# St. Gregory of the Decapolis
+57661d54 | São Gregório da Decápole
+
+# Presentation of the Virgin Mary in the Temple
+1993a9bf | Apresentação da Virgem Maria no Templo
+
+# Sts. Joachim and Anne, Parents of Our Lady, the Virgin Mary
+35488ef4 | Santos Joaquim e Ana, pais de Nossa Senhora, a Virgem Maria
+
+# St. Sassine, Bishop of Cyzicus
+fdad5471 | São Sassine, bispo de Cízico
+
+# St. Catherine of Alexandria
+979f48d4 | Santa Catarina de Alexandria
+
+# Pope St. Clement I (+97)
+8d789b07 | Papa São Clemente I (+97)
+
+# St. Peter, Patriarch of Alexandria
+b9eb5ddd | São Pedro, patriarca de Alexandria
+
+# St. James Intercissus
+827fb019 | São Tiago Intercíso
+
+# St. Stephen the Younger
+d32c7998 | Santo Estêvão, o Jovem
+
+# Sts. Saturninus and Sisinius
+8f6d4135 | Santos Saturnino e Sisínio
+
+# St. Andrew
+1df1f8f8 | Santo André
+
+# St. Bishoy (Pishoy)
+a0102df1 | São Bishoy (Pishoy)
+
+# Nahum the Prophet
+2471380a | Naum, profeta
+
+# Habakkuk the Prophet
+5016c789 | Habacuc, profeta
+
+# St. Francis Xavier
+b01922ea | São Francisco Xavier
+
+# St. Barbara
+197aea55 | Santa Bárbara
+
+# St. Saba the Hermit
+0d01036b | São Sabas, o Eremita
+
+# St. Nicholas (Zakhia)
+b96bfcac | São Nicolau (Zakhia)
+
+# St. Ambrose, Doctor of the Church
+7a1c7d04 | Santo Ambrósio, doutor da Igreja
+
+# Conclusion of the Second Vatican Council (1965)
+7cbb285d | Encerramento do Concílio Vaticano II (1965)
+
+# St. Francis of Paola
+6f7985a3 | São Francisco de Paula
+
+# Pope St. Miltiades (+314)
+99d8ab69 | Papa São Milcíades (+314)
+
+# St. Daniel the Stylite
+e9db99c0 | São Daniel, o Estilita
+
+# St. Spiridion the Wonderworker
+f43c0fe1 | São Espiridião, o Taumaturgo
+
+# St. Lucy
+4df9c78c | Santa Luzia
+
+# St. Nemtallah El-Hardini
+4dbe3350 | São Nimatullah Al-Hardini
+
+# Haggai the Prophet
+e1708fe6 | Ageu, profeta
+
+# The 3 Young Men: Ananias, Azarias, and Misael
+d91aad29 | Os 3 jovens: Ananias, Azarias e Misael
+
+# Daniel the Prophet
+14bafcc2 | Daniel, profeta
+
+# St. Athenodorus
+70638eee | Santo Atenodoro
+
+# St. Ignatius of Antioch
+18281bb1 | Santo Inácio de Antioquia
+
+# St. Julian
+8ff4526b | São Juliano
+
+# St. Anastasia of the Balkans
+e5d7d71d | Santa Anastácia dos Balcãs
+
+# St. Eugenia
+1e9cce64 | Santa Eugénia
+
+# Vigil of the Glorious Birth
+45b8f8da | Vigília do glorioso Nascimento
+
+# St. Marina (Margaret) in Pisidia
+610ab606 | Santa Marina (Margarida) na Pisídia
+
+# The Massacre of the Children of Bethlehem
+3496bd97 | O massacre das crianças de Belém
+
+# St. Anysia
+2853c3be | Santa Anísia
+
+# St. Zoticus
+0e2efe55 | São Zótico
+
+# Praises of St. John the Baptist
+61f4a416 | Louvores de São João Batista
+
+# St. Hilary, Bishop of Poitiers
+6c946039 | Santo Hilário, bispo de Poitiers
+
+# St. Theodore the Soldier
+2e48f6b1 | São Teodoro, o Soldado
+
+# St. Albert the Great, Doctor of the Church
+52d9c59b | Santo Alberto Magno, doutor da Igreja
+
+# St. Antoninus, Bishop of Florence
+a040f002 | Santo Antonino, bispo de Florença
+
+# St. Constantine the Emperor and His Mother St. Helen
+e5725d4a | São Constantino, o imperador, e a sua mãe Santa Helena
+
+# St. Basil the Great, Doctor of the Church
+40c92ef3 | São Basílio Magno, doutor da Igreja
+
+# St. Irenaeus, Doctor of the Church
+353db34e | Santo Ireneu, doutor da Igreja
+
+# St. Bonaventure, Doctor of the Church
+d932f41f | São Boaventura, doutor da Igreja
+
+# Bl. Michael McGivney
+3bc8e4bf | Beato Michael McGivney
+
+# St. Sharbel of Edessa and His Sister
+f96e476b | São Charbel de Edessa e a sua irmã
+
+# St. Theodore the Studite
+339ad949 | São Teodoro Estudita
+
+# St. Spyridon the Wonderworker
+0e59e699 | São Espiridião, o Taumaturgo
+
+# St. Eustratius the Wonderworker
+94aed1b7 | Santo Eustrácio, o Taumaturgo
+
+# St. Tatiana of Rome
+fb24f8d0 | Santa Taciana de Roma
+
+# St. Hilary, Bishop of Poitiers, Doctor of the Church
+f30b7eb6 | Santo Hilário, bispo de Poitiers, doutor da Igreja
+
+# St. Cyril of Alexandria, Doctor of the Church
+f0f06c86 | São Cirilo de Alexandria, doutor da Igreja
+
+# The 21 Coptic Martyrs of Libya
+e6d6567d | Os 21 mártires coptas da Líbia
+
+# Pope St. Felix III (+492)
+02132d63 | Papa São Félix III (+492)
+
+# St. Gregory of Narek, Doctor of the Church
+8a679341 | São Gregório de Narek, doutor da Igreja
+
+# St. Conon of Isauria
+af7474fa | São Cónon da Isáuria
+
+# The Forty Martyrs
+ba2a7f8b | Os quarenta mártires
+
+# St. James, Bishop of Catania
+783b06c3 | São Tiago, bispo de Catânia
+
+# St. Robert of Molesme, founder of the Cistercian order
+6a73a701 | São Roberto de Molesme, fundador da ordem cisterciense
+
+# St. Marcellinus of Carthage
+83744791 | São Marcelino de Cartago
+
+# Bright Week
+fe9ee33a | Semana luminosa
+
+# Bl. Stephen Doueihi, Maronite Patriarch
+7a9c0fd2 | Beato Estêvão Douaihy, patriarca maronita
+
+# St. Pontius of Cimiez
+e82266b9 | São Pôncio de Cimiez
+
+# St. Theodotos and the 7 Virgin-Martyrs
+e9ab0821 | São Teódoto e as 7 virgens mártires
+
+# St. Basilla of Rome
+7d520776 | Santa Basila de Roma
+
+# 2025
+004be89d | 2025
+
+# St. Conon and His Son Conon
+06fc179a | São Cónon e o seu filho Cónon
+
+# St. Irenaeus of Lyon, Doctor of the Church
+0c4a55c9 | Santo Ireneu de Lyon, doutor da Igreja
+
+# St. Jerome, Doctor of the Church
+9918987c | São Jerónimo, doutor da Igreja
+
+# The Three Massabki Brothers
+c2589bb5 | Os três irmãos Massabki
+
+# St. Shmouni and Her Seven Sons
+c955d7f7 | Santa Shmouni e os seus sete filhos
+
+# St. Clare of Assisi
+a2925451 | Santa Clara de Assis
+
+# St. George the Great Martyr (Dedication of the Church in Lydda)
+5c3a9ab2 | São Jorge, o grande mártir (dedicação da igreja de Lida)
+
+# St. Martin de Porres
+d5be5a5a | São Martinho de Porres
+
+# Sts. Vitalis and Agricola of Bologna
+c1ada695 | Santos Vital e Agrícola de Bolonha
+
+# St. Asya the Wonderworker
+643526b6 | Santo Asya, o Taumaturgo
+
+# St. Hieron of Melitene and his 33 Companions
+7ac99f01 | Santo Hiéron de Melitene e os seus 33 companheiros
+
+# Pope St. Leo the Great (+461)
+51903839 | Papa São Leão Magno (+461)
+
+# St. Mennas of Egypt
+77a8405e | São Menas do Egito
+
+# St. John the Mericful, Patriarch of Alexandria
+dd3857ba | São João, o Esmoler, patriarca de Alexandria
+
+# St. John Chrysostom, Patriarch of Constantinople
+9db37645 | São João Crisóstomo, patriarca de Constantinopla
+
+# St. Philip the Apostle
+e4eb55e7 | São Filipe apóstolo
+
+# Sts. Gurias, Samonas, and Habib the Deacon, of Edessa
+1c761540 | Santos Gúrias, Samonas e Habib, o Diácono, de Edessa
+
+# St. Matthew the Apostle and Evangelist
+3ba5c324 | São Mateus, apóstolo e evangelista
+
+# St. Gregory the Wonderworker, Bishop of Neocaesarea
+a7cf7ccf | São Gregório, o Taumaturgo, bispo de Neocesareia
+
+# St. Romanos (Raymond) the Deacon and St. Barulas
+a6aefffb | São Romano (Raimundo), o Diácono, e São Barulas
+
+# Obadiah the Prophet
+7220d3c8 | Abdias, profeta
+
+# St. Marie-Alphonsine Danil Ghattas
+aefe7ea7 | Santa Maria Afonsina Danil Ghattas
+
+# The Presentation of Mary, Mother of God, in the Temple
+38c72fbf | A Apresentação de Maria, Mãe de Deus, no Templo
+
+# Sts. Joachim and Anne, Parents of Mary, Mother of God
+8d81d0f1 | Santos Joaquim e Ana, pais de Maria, Mãe de Deus
+
+# St. Cecilia of Rome
+2930f40e | Santa Cecília de Roma
+
+# St. Amphilochius, Bishop of Iconium
+9890b218 | Santo Anfilóquio, bispo de Icónio
+
+# St. Alypius the Stylite
+5d0157d9 | Santo Alípio, o Estilita
+
+# St. James Intercisus of Persia
+991cb57c | São Tiago Intercíso da Pérsia
+
+# St. Stephen the New
+315613a2 | Santo Estêvão, o Novo
+
+# St. Catherine Labouré
+4e8e9f21 | Santa Catarina Labouré
+
+# St. Jacob, Bishop of Batnan-Serugh
+3db7b70e | São Jacob, bispo de Batnan de Sarug
+
+# St. Andrew the Apostle
+2bdaae13 | Santo André apóstolo
+
+# St. Charles de Foucauld
+8b89b058 | São Carlos de Foucauld
+
+# Zephaniah the Prophet
+b5e24327 | Sofonias, profeta
+
+# Sts. Barbara and Juliana of Baalbek
+c9b8dd0e | Santas Bárbara e Juliana de Baalbek
+
+# St. John of Damascus
+588d76d7 | São João Damasceno
+
+# St. Saba the Hermit of Cappadocia
+aa2dc0a6 | São Sabas, o Eremita da Capadócia
+
+# St. Nicholas (Zakhia), Bishop of Myra in Lycia
+ec0e35aa | São Nicolau (Zakhia), bispo de Mira na Lícia
+
+# St. Ambrose, Bishop of Milan
+8e8065b8 | Santo Ambrósio, bispo de Milão
+
+# Righteous Hannah, Mother of Samuel the Prophet
+6598da7a | A justa Ana, mãe do profeta Samuel
+
+# St. Spyridon the Wonderworker, Bishop of Cyprus
+54fdb794 | São Espiridião, o Taumaturgo, bispo de Chipre
+
+# St. Lucy of Syracuse
+1f7d84ab | Santa Luzia de Siracusa
+
+# St. Nemtallah Kassab El-Hardini
+6e01b3a6 | São Nimatullah Kassab Al-Hardini
+
+# St. John of the Cross
+9bc64b7e | São João da Cruz
+
+# St. Eleutherius, Bishop of Illyria, and his Mother, St. Evanthia
+0bb9c70f | Santo Eleutério, bispo da Ilíria, e a sua mãe, Santa Evância
+
+# The Three Righteous Youths: Ananias, Azarias, and Misael
+61b4be38 | Os três jovens justos: Ananias, Azarias e Misael
+
+# Sts. Boniface, Aglaïa, and their 20 Companions
+bc29c189 | Santos Bonifácio, Aglaé e os seus 20 companheiros
+
+# St. Ignatius, Patriarch of Antioch (+107)
+0a7500f9 | Santo Inácio, patriarca de Antioquia (+107)
+
+# St. Peter Canisius
+f52dc600 | São Pedro Canísio
+
+# St. Juliana of Nicomedia
+6db60cdb | Santa Juliana de Nicomédia
+
+# St. Anastasia the Wonderworker
+69608237 | Santa Anastácia, a Taumaturga
+
+# The Ten Holy Martyrs of Crete
+1859c2b0 | Os dez santos mártires de Creta
+
+# Vigil of the Glorious Birth of Our Lord
+21aaf6a2 | Vigília do glorioso Nascimento de Nosso Senhor
+
+# The Praises of Mary, Mother of God
+c2140a09 | Os louvores de Maria, Mãe de Deus
+
+# St. Irenaeus of Lyons, Doctor of the Church
+4065e0d5 | Santo Ireneu de Lyon, doutor da Igreja
+
+# St. Dominic, Founder of the Order of Preachers
+fea4cc22 | São Domingos, fundador da Ordem dos Pregadores
+
+# Bl. Frédéric Ozanam
+cbd15089 | Beato Frederico Ozanam
+
+# St. Martin, Bishop of Tours
+53dfd6a0 | São Martinho, bispo de Tours
+
+# St. James Intercisus
+d73098dd | São Tiago Intercíso
+
+# St. John of Damascus, Doctor of the Church
+c60fda6a | São João Damasceno, doutor da Igreja
+
+# St. Julian of Tarsus
+368f1565 | São Juliano de Tarso
+
+# The 20,000 Martyrs of Nicomedia
+2fb2a71c | Os 20.000 mártires de Nicomédia
+
+# St. Anysia of Thessalonica
+4b3d8d08 | Santa Anísia de Tessalónica
+
+# St. Basil the Great, D, and St. Gregory of Nazianzus the Elder
+43e016b7 | São Basílio Magno, doutor, e São Gregório Nazianzeno, o Velho
+
+# Pope St. Anterus (+236)
+39d81a09 | Papa Santo Antero (+236)
+
+# St. Syncletica of Alexandria
+92a0d400 | Santa Sinclética de Alexandria
+
+# St. Carterius the Priest of Caesarea in Cappadocia
+43f3fb1b | São Carterio, sacerdote de Cesareia da Capadócia
+
+# St. Theodosius the Great
+0ac12686 | São Teodósio, o Grande
+
+# The Repose of St. Joseph the Carpenter
+f5245939 | O trânsito de São José, o carpinteiro
+
+# St. Jacob, Bishop of Nisibis
+7f4d0585 | São Jacob, bispo de Nísibis
+
+# The Monastic Martyrs of Sinai and Raithu
+e923b065 | Os monges mártires do Sinai e de Raitu
+
+# Our Lady of the Planting
+eb4434c1 | Nossa Senhora das Sementeiras
+
+# Memorial of the Chains of St. Peter the Apostle
+2d56a048 | Memória das correntes de São Pedro apóstolo
+
+# St. Anthony the Great, Father of Monasticism
+b7985502 | Santo Antão, o Grande, pai do monaquismo
+
+# St. Julian Sabas, the Elder, of Edessa
+271f9179 | São Juliano Sabas, o Ancião, de Edessa
+
+# St. Athanasius, Patriarch of Alexandria
+ea3d561a | Santo Atanásio, patriarca de Alexandria
+
+# St. Cyril, Patriarch of Alexandria
+ba3ba4f2 | São Cirilo, patriarca de Alexandria
+
+# St. Sebastian of Rome
+30167654 | São Sebastião de Roma
+
+# St. Agnes of Rome
+f2364b28 | Santa Inês de Roma
+
+# St. Timothy, Disciple of St. Paul the Apostle
+8107fe91 | São Timóteo, discípulo de São Paulo apóstolo
+
+# St. Clement, Bishop of Ancrya
+d3a7ac8d | São Clemente, bispo de Ancira
+
+# St. Francis de Sales, Bishop of Geneva
+dc8196ed | São Francisco de Sales, bispo de Genebra
+
+# The Conversion of St. Paul the Apostle
+7b8a4492 | A conversão de São Paulo apóstolo
+
+# St. Gregory of Nazianzus the Theologian
+e2518a93 | São Gregório Nazianzeno, o Teólogo
+
+# St. Paula the Widow of Rome
+209e0eda | Santa Paula, viúva de Roma
+
+# St. Ananias the Priest, Peter and their 7 Companions in Phonecia
+562dfddf | Santo Ananias, o sacerdote, Pedro e os seus 7 companheiros na Fenícia
+
+# St. Ephrem the Syrian
+2f16cb3b | Santo Efrém, o Sírio
+
+# St. Thomas Aquinas
+55353905 | São Tomás de Aquino
+
+# St. Barsamaya, Bishop of Edessa
+7092d9ef | São Barsamya, bispo de Edessa
+
+# St. Tryphon of Lampsacus and his Companions
+33c7a008 | São Trifão de Lâmpsaco e os seus companheiros
+
+# St. Simeon the Elder and Anna the Prophetess
+ee9e2cfc | São Simeão, o Ancião, e Ana, a profetisa
+
+# St. Agatha of Sicily
+b8730954 | Santa Águeda da Sicília
+
+# St. Dorothy of Caesarea
+e0c9faa0 | Santa Doroteia de Cesareia
+
+# St. Parthenios, Bishop of Lampsacus
+1f9770fe | São Parténio, bispo de Lâmpsaco
+
+# St. Theodore the Great, Stratelates (The Commander)
+c5a12425 | São Teodoro, o Grande, Estratelata (o Comandante)
+
+# St. Josephine Bakhita
+80671f5d | Santa Josefina Bakhita
+
+# St. Scholastica, Sister of St. Benedict
+c723f254 | Santa Escolástica, irmã de São Bento
+
+# St. Blaise, Bishop of Sebaste
+2b7ccbdf | São Brás, bispo de Sebaste
+
+# St. Meletius, Patriarch of Antioch
+4623ce2f | São Melécio, patriarca de Antioquia
+
+# St. Martinian the Ascetic
+5a9ecc19 | São Martiniano, o Asceta
+
+# Sts. Cyril and Methodius, Apostles to the Slavs
+119fada1 | Santos Cirilo e Metódio, apóstolos dos eslavos
+
+# St. Eusebius of Cyrrhus, the Hermit
+d365ab5d | Santo Eusébio de Ciro, o eremita
+
+# St. Pamphilus and his Companions
+34d8358f | São Pânfilo e os seus companheiros
+
+# St. Theodore Tyro (The Soldier) of Amasea
+4afb0da4 | São Teodoro Tiro (o Soldado) de Amaseia
+
+# Sts. Tyranno, Silvanus, Zenobuis and their Companions, Martyrs of Tyre
+8a07e64f | Santos Tirano, Silvano, Zenóbio e os seus companheiros, mártires de Tiro
+
+# St. James, the Hermit of Cyrrhus, Disciple of St. Maron
+90862bc6 | São Jacob, o eremita de Ciro, discípulo de São Marão
+
+# Sts. Francisco and Jacinta Marto
+dce48df5 | Santos Francisco e Jacinta Marto
+
+# St. Peter Damian
+49d5348f | São Pedro Damião
+
+# The Establishment of the Chair of St. Peter the Apostle
+2875ba25 | A instituição da Cátedra de São Pedro apóstolo
+
+# Bl. Bechara Abou Mrad
+d25944b2 | Beato Bechara Abou Mrad
+
+# St. Polycarp, Bishop of Smyrna
+59716968 | São Policarpo, bispo de Esmirna
+
+# The Discovery of the Head of St. John the Baptist
+81b398ab | A descoberta da cabeça de São João Batista
+
+# St. Tarasuis, Patriarch of Constantinople
+1d5e0e6a | São Tarásio, patriarca de Constantinopla
+
+# St. Porphyrius, Bishop of Gaza
+35f4c922 | São Porfírio, bispo de Gaza
+
+# St. Thalaleus, the Hermit of Cyrrhus
+173bd171 | São Talaleu, o eremita de Ciro
+
+# St. Gregory of Narek
+56bcb361 | São Gregório de Narek
+
+# St. Basiliscus of Armenia and his two Companions
+d77636b1 | São Basilisco da Arménia e os seus dois companheiros
+
+# St. Gerasimus of the Jordan
+6195fb3d | São Gerásimo do Jordão
+
+# St. Theodore and his 42 Companions in Phrygia
+b016f082 | São Teodoro e os seus 42 companheiros na Frígia
+
+# The Seven Sleepers of Ephesus
+f54dc786 | Os sete adormecidos de Éfeso
+
+# St. Theophylactus, Bishop of Nicomedia
+55d055d7 | São Teofilacto, bispo de Nicomédia
+
+# Pope St. Gregory the Great (+604)
+e881d8d7 | Papa São Gregório Magno (+604)
+
+# St. Christina of Persia
+6477dc07 | Santa Cristina da Pérsia
+
+# St. Nicephorus, Patriarch of Constantinople
+9b399153 | São Nicéforo, patriarca de Constantinopla
+
+# St. Louise de Marillac
+bc4d9b3a | Santa Luísa de Marillac
+
+# St. Papas of Lyconia
+7fbdb8c4 | São Papas da Licaónia
+
+# St. Alexis (Risha), the Man of God
+9217ea0a | Santo Aleixo (Risha), o homem de Deus
+
+# St. Patrick of Ireland
+f23198b0 | São Patrício da Irlanda
+
+# St. Cyril, Bishop of Jerusalem
+d856b516 | São Cirilo, bispo de Jerusalém
+
+# The Temptation of Jesus in the Wilderness
+a238bee3 | As tentações de Jesus no deserto
+
+# St. James the Confessor, Bishop of Catania
+7b745ac7 | São Tiago, o Confessor, bispo de Catânia
+
+# St. Lea of Rome
+63adca75 | Santa Lea de Roma
+
+# The Annunciation to Mary, Mother of God
+e657ac39 | A Anunciação a Maria, Mãe de Deus
+
+# St. Hilarion the New, Abbot of Pelekete, and his Companions
+153245e6 | Santo Hilarião, o Novo, abade de Pelecete, e os seus companheiros
+
+# St. Cyril, Deacon of Baalbek
+d7ea4918 | São Cirilo, diácono de Baalbek
+
+# Righteous Joseph, Son of the Old Testament Patrarch Jacob
+dab45dcc | O justo José, filho do patriarca Jacob do Antigo Testamento
+
+# St. Amphianus, and his Brother, St. Aedesius
+8712d47e | Santo Anfiano e o seu irmão, Santo Edésio
+
+# Pope St. Sixtus I (+125)
+f1890d73 | Papa São Sisto I (+125)
+
+# St. Isidore, Bishop of Seville
+178ac9c8 | Santo Isidoro, bispo de Sevilha
+
+# St. Hypomone
+308ee69f | Santa Hipomone
+
+# St. Eutychius, Patriarch of Constantinople
+3a1d2c4e | Santo Eutíquio, patriarca de Constantinopla
+
+# Sts. Epaphroditus and Herodion, two of the 72 Disciples
+917e5a71 | Santos Epafrodito e Herodião, dois dos 72 discípulos
+
+# St. Eupsychius at Caesarea in Cappadocia
+a5629547 | Santo Eupsíquio em Cesareia da Capadócia
+
+# St. Terrence of Carthage and his Companions
+6266b989 | São Terêncio de Cartago e os seus companheiros
+
+# St. Antipas, Bishop of Pergamon
+0ce79a48 | Santo Antipas, bispo de Pérgamo
+
+# St. Gemma Galgani
+a672d37a | Santa Gema Galgani
+
+# St. Joseph Moscati
+bfc66ee8 | São José Moscati
+
+# St. Hermengild the King
+1fb52052 | Santo Hermenegildo, rei
+
+# Pope St. Martin I
+9a6dc163 | Papa São Martinho I
+
+# St. Sabas the Goth
+2ccea1fb | São Sabas, o Godo
+
+# Pope St. Agapitus I (+536)
+cc45daf1 | Papa Santo Agapito I (+536)
+
+# St. Cosmas, Bishop of Chalcedon and his Companion, St. Auxentius
+c3f63c55 | São Cosme, bispo de Calcedónia, e o seu companheiro, Santo Auxêncio
+
+# Pope St. Leo IX (+1054)
+948ba553 | Papa São Leão IX (+1054)
+
+# St. Anselm, Bishop of Canterbury
+ba6b8879 | Santo Anselmo, bispo de Cantuária
+
+# St. George the Great Martyr
+84417c38 | São Jorge, o grande mártir
+
+# St. Saba Stratelates (The Commander)
+fca52ea8 | São Sabas Estratelata (o Comandante)
+
+# St. Basil, Bishop of Amasea
+7e8fee84 | São Basílio, bispo de Amaseia
+
+# Pope St. Anacletus (Cletus) (+88)
+a277931e | Papa Santo Anacleto (Cleto) (+88)
+
+# St. Simeon, Bishop of Jerusalem, one of the 72 Disciples
+3e88c14a | São Simeão, bispo de Jerusalém, um dos 72 discípulos
+
+# Sts. Jason and Sosipater, two of the 72 Disciples
+ce806b84 | Santos Jasão e Sosípatro, dois dos 72 discípulos
+
+# St. Gianna Molla
+a4d2c126 | Santa Gianna Molla
+
+# St. Catherine of Siena
+29642ede | Santa Catarina de Sena
+
+# St. James the Apostle, the Greater, Son of Zebedee
+ebf05031 | São Tiago apóstolo, o Maior, filho de Zebedeu
+
+# St. Joseph the Worker
+198163a5 | São José Operário
+
+# Bl. Estephan Douaihy, Maronite Patriarch
+4d992a08 | Beato Estêvão Douaihy, patriarca maronita
+
+# St. Pelagia of Tarsus
+67d5d7d0 | Santa Pelágia de Tarso
+
+# St. Irene of Persia
+7b45107c | Santa Irene da Pérsia
+
+# Righteous Job
+54eb1ab5 | O justo Job
+
+# St. Acacius of Cappadocia, the Centurion
+c26719b9 | Santo Acácio da Capadócia, o centurião
+
+# St. John the Apostle and Evangelist (Pilgrimage to his Tomb in Ephesus)
+12382f3f | São João, apóstolo e evangelista (peregrinação ao seu túmulo em Éfeso)
+
+# St. Arsenius the Great, Teacher of Kings
+c860fda4 | Santo Arsénio, o Grande, mestre de reis
+
+# St. Simon the Apostle of Cana
+4884e544 | São Simão, o apóstolo de Caná
+
+# St. John of Avila
+27822743 | São João de Ávila
+
+# St. Mocius, Priest of Amphipolis in Macedonia
+6e644242 | São Mócio, sacerdote de Anfípolis na Macedónia
+
+# St. Epiphanius, Bishop of Salamis in Cyprus
+d2e1dd0e | Santo Epifânio, bispo de Salamina em Chipre
+
+# St. Addai, one of the 72 Disciples
+6474db7d | Santo Addai, um dos 72 discípulos
+
+# St. Isidore of Chios
+8d6535c6 | Santo Isidoro de Quios
+
+# St. Simon Stock
+b52004cc | São Simão Stock
+
+# Sts. Andronicus and Junia
+0f5105c3 | Santos Andronico e Júnia
+
+# St. Theodotos of Ancrya and the 7 Virgin-Martyrs
+668edf3c | São Teódoto de Ancira e as 7 virgens mártires
+
+# Sts. Philoterus, Kyriaca of Nicomedia and their Companions
+f2254801 | Santos Filotero, Ciríaca de Nicomédia e os seus companheiros
+
+# St. Constantine the Emperor and his Mother St. Helen
+27d7c31a | São Constantino, o imperador, e a sua mãe Santa Helena
+
+# Sts. Emilius (Emile) and Castus of Africa
+339e6226 | Santos Emílio e Casto de África
+
+# St. Jeanne-Antide Thouret
+ee5a271f | Santa Joana Antida Thouret
+
+# St. Simeon the Stylite, the Younger
+7a7b4605 | São Simeão, o Estilita, o Jovem
+
+# St. Bede the Venerable
+e0c5bd21 | São Beda, o Venerável
+
+# St. Philip Neri
+06191ec9 | São Filipe Néri
+
+# St. Augustine, Bishop of Canterbury
+9ce08b35 | Santo Agostinho, bispo de Cantuária
+
+# St. Heliconis (Helikonida) of Thessalonica
+5f8b172a | Santa Heliconis (Helikonida) de Tessalónica
+
+# St. Joan of Arc
+47dccd0c | Santa Joana d’Arc
+
+# St. Petronilla of Rome, Spiritual Daughter of St. Peter the Apostle
+426a3afd | Santa Petronila de Roma, filha espiritual de São Pedro apóstolo
+
+# St. Metrophanes, Patriarch of Constantinople
+15dc1e4b | São Metrófanes, patriarca de Constantinopla
+
+# Bl. Elias Howayek, Maronite Patriarch
+e078d8f9 | Beato Elias Hoayek, patriarca maronita
+
+# Righteous Susanna the Judean
+1632caed | A justa Susana, a Judia
+
+# St. Melania the Elder
+e7a091a0 | Santa Melânia, a Velha
+
+# Sts. Fortunatus, Akhaikos and Stephanas, three of the 72 Disciples
+3e622a10 | Santos Fortunato, Acaico e Estéfanas, três dos 72 discípulos
+
+# St. Timothy, Bishop of Prusa
+1a95fd01 | São Timóteo, bispo de Prusa
+
+# Bls. Thomas Saleh and Leonard Melki
+77ee3965 | Beatos Tomás Saleh e Leonardo Melki
+
+# St. Bartholomew the Apostle
+b1d5b862 | São Bartolomeu apóstolo
+
+# St. Ignatius Maloyan
+fc7361cf | Santo Inácio Maloyan
+
+# St. Onuphrius the Great
+b36813b2 | Santo Onofre, o Grande
+
+# St. Aquilina of Jbeil (Byblos)
+4746b86d | Santa Aquilina de Jbeil (Biblos)
+
+# St. Anthony of Padua
+0cca3b1c | Santo António de Pádua
+
+# St. Tikhon the Wonderworker, Bishop of Amathus in Cyprus
+0990a255 | São Tíquon, o Taumaturgo, bispo de Amatunte em Chipre
+
+# Sts. Manuel, Sabel and Ismael of Persia
+301db0b4 | Santos Manuel, Sabel e Ismael da Pérsia
+
+# St. Leontius of Tripoli and his two Companions
+e7fc820b | São Leôncio de Trípoli e os seus dois companheiros
+
+# St. Jude Thaddeus (Laba) the Apostle
+6c1778a6 | São Judas Tadeu (Laba) apóstolo
+
+# St. Judas (Barsabbas), one of the 72 Disciples
+9d852eb6 | São Judas (Barsabás), um dos 72 discípulos
+
+# St. Julian of Tarsus in Cilicia
+9ff47d16 | São Juliano de Tarso na Cilícia
+
+# St. Eusebius (Hawshab), Bishop of Samosata
+c01a324e | Santo Eusébio (Hawshab), bispo de Samósata
+
+# Sts. John Fisher, Bishop of Rochester, and Thomas More
+927c6b87 | Santos João Fisher, bispo de Rochester, e Tomás Moro
+
+# St. Agrippina of Rome
+78b2cd51 | Santa Agripina de Roma
+
+# St. Febronia of Nisibis
+3f02790c | Santa Febrónia de Nísibis
+
+# St. David the Dendrite of Thessalonica
+7387b3cb | São David, o Dendrita, de Tessalónica
+
+# St. Samson the Hospitable of Constaninople
+cddc0f4b | São Sansão, o Hospitaleiro, de Constantinopla
+
+# St. Irenaeus, Bishop of Lyons
+b94de0dd | Santo Ireneu, bispo de Lyon
+
+# Sts. Cosmas and Damian of Rome
+cc279a3b | Santos Cosme e Damião de Roma
+
+# St. Juvenal, Patrarch of Jerusalem
+220fd270 | São Juvenal, patriarca de Jerusalém
+
+# St. Hyacinth of Caesarea in Cappadocia
+b8791129 | São Jacinto de Cesareia da Capadócia
+
+# St. Cyrilla of Cyrene in Libya
+5e51415f | Santa Cirila de Cirene na Líbia
+
+# Sts. Aquila and Priscilla
+3dc57ec3 | Santos Áquila e Priscila
+
+# St. Pancratius, Bishop of Taormina in Sicily
+8e8685d4 | São Pancrácio, bispo de Taormina na Sicília
+
+# The Three Massabki Brothers, Francis, Abdel-Mooti and Raphael
+b0486b90 | Os três irmãos Massabki, Francisco, Abdel-Mooti e Rafael
+
+# St. Benedict of Nursia
+4db6fa0b | São Bento de Núrsia
+
+# Sts. Louis and Zélie Martin, Parents of St. Thérèse of the Child Jesus
+bf0684f4 | Santos Luís e Zélia Martin, pais de Santa Teresa do Menino Jesus
+
+# St. Serapion of Alexandria
+2e57ff7f | São Serapião de Alexandria
+
+# St. Justus of Rome
+4034face | São Justo de Roma
+
+# St. Kyriakos and his Mother, St. Julitta
+1b1c80fe | São Ciríaco e a sua mãe, Santa Julita
+
+# St. Marina of Qannoubine
+c4803e79 | Santa Marina de Qannoubine
+
+# St. Symphorosa and her Seven Sons
+37cfd7a0 | Santa Sinforosa e os seus sete filhos
+
+# St. Macrina the Younger, Sister of St. Basil the Great and St. Gregory of Nyssa
+ef0e4514 | Santa Macrina, a Jovem, irmã de São Basílio Magno e de São Gregório de Nissa
+
+# Elias (Elijah) the Prophet
+74ed619e | Elias, profeta
+
+# St. Simeon Salus (The Fool) of Homs and St. John
+5ea6d9b5 | São Simeão Salos (o Louco) de Homs e São João
+
+# St. Nohra of Smar Jbeil
+7281f2d2 | São Nohra de Smar Jbeil
+
+# St. Anne, Mother of Mary, Mother of God
+cb515ac9 | Santa Ana, mãe de Maria, Mãe de Deus
+
+# St. Hermolaus of Nicomedia and his Companions
+12be9d11 | Santo Hermolau de Nicomédia e os seus companheiros
+
+# St. Panteleimon (Pantaleon or Asya)
+b048a03d | São Pantaleão (Pantaleimon ou Asya)
+
+# Sts. Prochorus, Nicanor, Timon, Parmenas and Nicholas, of the Seven Deacons in Jerusalem
+8f058066 | Santos Prócoro, Nicanor, Timão, Pármenas e Nicolau, dos sete diáconos de Jerusalém
+
+# St. Julitta (Ya'ta) of Caesarea
+f56babbd | Santa Julita (Ya'ta) de Cesareia
+
+# St. Martha, the Sister of St. Lazarus
+e2a87965 | Santa Marta, irmã de São Lázaro
+
+# Sts. Silas, Silvanus, Crescens, Epenetus and Andronicus, five of the 72 Disciples
+e23f9267 | Santos Silas, Silvano, Crescente, Epéneto e Andronico, cinco dos 72 discípulos
+
+# St. Peter Chrysologus
+4a3f554e | São Pedro Crisólogo
+
+# The 350 Martyrs
+193940ba | Os 350 mártires
+
+# Righteous Shmouni and her Seven Sons
+679254f6 | A justa Shmouni e os seus sete filhos
+
+# St. Alphonsus Maria de Liguori
+616aab32 | Santo Afonso Maria de Ligório
+
+# St. Frumentius of Tyre, Apostle and Bishop of Ethiopia
+603f7eaf | São Frumêncio de Tiro, apóstolo e bispo da Etiópia
+
+# David the King and Prophet
+7bba9e72 | David, rei e profeta
+
+# Sts. Dalmatus, Isacc and Faustus
+e000d3df | Santos Dalmácio, Isaac e Fausto
+
+# St. Doumit (Dometius or Domitius)
+865dc516 | São Doumit (Domécio ou Domício)
+
+# St. Dominic de Guzman
+9291943c | São Domingos de Gusmão
+
+# St. Mary MacKillop
+fac56a3d | Santa Maria MacKillop
+
+# St. Matthias the Apostle
+ee34ca22 | São Matias apóstolo
+
+# St. Lawrence the Deacon
+28028234 | São Lourenço, diácono
+
+# St. Abraham (Shaina) the Brigand
+9749ec2b | Santo Abraão (Shaina), o salteador
+
+# St. Maximilian Kolbe
+3f2bb2f1 | São Maximiliano Kolbe
+
+# St. Diomedes the Physician, of Tarsus
+38d56c72 | São Diomedes, o médico, de Tarso
+
+# Sts. Florus and Laurus of Illyria
+b055a7de | Santos Floro e Lauro da Ilíria
+
+# St. Andrew Stratelates (The Commander) and his Companions
+2793572b | Santo André Estratelata (o Comandante) e os seus companheiros
+
+# St. Bernard of Clairvaux
+e176953a | São Bernardo de Claraval
+
+# St. Lukianos of Baalbek
+5a9b06e1 | São Luciano de Baalbek
+
+# Righteous Abraham, Isaac and Jacob, Old Testament Patriarchs
+cd6e2db4 | Os justos Abraão, Isaac e Jacob, patriarcas do Antigo Testamento
+
+# St. Rose of Lima
+603b01ba | Santa Rosa de Lima
+
+# St. Titus, Bishop of Crete, one of the 72 Disciples
+5c56a8c5 | São Tito, bispo de Creta, um dos 72 discípulos
+
+# St. Louis IX, King of France
+e4ca5f4b | São Luís IX, rei de França
+
+# St. Adrian, his Wife, St. Natalia, and their Companions at Nicomedia
+6e75c811 | Santo Adriano, a sua esposa Santa Natália e os seus companheiros em Nicomédia
+
+# St. Mary of Jesus Crucified Baouardy
+454322fd | Santa Maria de Jesus Crucificado Baouardy
+
+# St. Monica, Mother of St. Augstine
+a4cab091 | Santa Mónica, mãe de Santo Agostinho
+
+# St. Pimen (Poemen) the Hermit
+b6bc1048 | São Pémen, o Eremita
+
+# St. Augustine, Bishop of Hippo
+aa171291 | Santo Agostinho, bispo de Hipona
+
+# The Beheading of St. John the Baptist
+caa13245 | O martírio de São João Batista
+
+# Bl. Flavinaus Mikhael Melki
+65891302 | Beato Flaviano Miguel Melki
+
+# Bl. Estephan Nehme
+8f2fb867 | Beato Estephan Nehmé
+
+# St. Abda, Bishop of Kashkar, and his Companions
+ac4e49ff | São Abda, bispo de Kashkar, e os seus companheiros
+
+# St. Simeon the Stylite, the Elder, Head of the Stylites
+ea06136c | São Simeão, o Estilita, o Velho, cabeça dos estilitas
+
+# St. Mammas the Great Martyr of Caesarea in Cappadocia
+2b751a47 | São Mamede, grande mártir de Cesareia da Capadócia
+
+# St. Theoctistus of Palestine
+e5a67015 | São Teoctisto da Palestina
+
+# St. Sharbel of Edessa and his Sister, St. Bebaia
+1fb52492 | São Charbel de Edessa e a sua irmã, Santa Bebaia
+
+# The Miracle of St. Michael the Archangel at Colossae
+8a566607 | O milagre de São Miguel arcanjo em Colossos
+
+# St. Sozon in Cilicia
+9e4c5fa5 | São Sozonte na Cilícia
+
+# St. Autonomus, Bishop of Italy
+4750c3ab | Santo Autónomo, bispo de Itália
+
+# St. Sassine (Sisinius), Bishop of Cyzicus
+d997e7ad | São Sassine (Sisínio), bispo de Cízico
+
+# The Council of Constantinople III (681)
+96d424ac | O terceiro Concílio de Constantinopla (681)
+
+# St. Euphemia of Chalcedon
+dadc81f2 | Santa Eufémia de Calcedónia
+
+# St. Sophia and her 3 Daughters, Faith, Hope and Charity
+6cfd3f52 | Santa Sofia e as suas 3 filhas, Fé, Esperança e Caridade
+
+# St. Hildegard von Bingen
+a8667e37 | Santa Hildegarda de Bingen
+
+# St. Robert Bellarmine
+215b4239 | São Roberto Belarmino
+
+# St. Ariadne of Phrygia
+9c299b38 | Santa Ariadne da Frígia
+
+# St. Januarius, Bishop of Benevento
+52efea9a | São Januário, bispo de Benevento
+
+# St. Eustathius and his Wife, St. Theopiste, and their Children
+784a64ec | Santo Eustáquio, a sua esposa Santa Teopista e os seus filhos
+
+# St. Phocas (Fawqa), Bishop of Sinope
+840d9ee4 | São Focas (Fawqa), bispo de Sinope
+
+# The Conception of St. John the Baptist in the womb of St. Elizabeth
+996a325a | A conceção de São João Batista no seio de Santa Isabel
+
+# St. Pio of Pietrelcina (Padre Pio)
+d45a4b29 | São Pio de Pietrelcina (Padre Pio)
+
+# St. Timothy and his Wife, St. Maura
+3f91114e | São Timóteo e a sua esposa, Santa Maura
+
+# St. Paphnutius, Bishop of Saida and his Daughter, St. Euphrosyne
+7510d6f5 | São Pafnúcio, bispo de Saida, e a sua filha, Santa Eufrosina
+
+# St. John the Apostle and Evangelist
+d73079bd | São João, apóstolo e evangelista
+
+# Baruch the Prophet
+3190a409 | Baruc, profeta
+
+# St. Kyriakos, known as Rouhanna, the Cantor
+98155cb5 | São Ciríaco, chamado Rouhanna, o Cantor
+
+# St. Gregory the Illuminator of Armenia
+6c4a3ea0 | São Gregório, o Iluminador da Arménia
+
+# St. Thérèse of the Child Jesus
+cc2fa567 | Santa Teresa do Menino Jesus
+
+# The Guardian Angels
+7d39d65b | Os anjos da guarda
+
+# St. Theodora Guérin
+46dd6d0c | Santa Teodora Guérin
+
+# St. Faustina Kowalska
+915f5412 | Santa Faustina Kowalska
+
+# Sts. Sergius (Sarkis) and Bacchus
+49cc0751 | Santos Sérgio (Sarkis) e Baco
+
+# St. James the Apostle, the Lesser, Son of Alphaeus
+8e073f75 | São Tiago apóstolo, o Menor, filho de Alfeu
+
+# St. John Henry Newman
+b162e654 | São John Henry Newman
+
+# St. Eulampius, his Sister, St. Eulampia, and their Companions
+ac19b01a | Santo Eulâmpio, a sua irmã Santa Eulâmpia e os seus companheiros
+
+# The Second Council of Nicaea (787) and the Miracle of the Icon of Christ in Beirut
+d4100284 | O segundo Concílio de Niceia (787) e o milagre do ícone de Cristo em Beirute
+
+# St. Tarachos (Edno) and his two Companions
+c004c357 | São Táraco (Edno) e os seus dois companheiros
+
+# St. Carlo Acutis
+ac4ad81a | São Carlo Acutis
+
+# Sts. Carpus, Papylus, and their Companions
+39a71c0a | Santos Carpo, Pápilo e os seus companheiros
+
+# Pope St. Callixtus I (+222)
+a5367a7c | Papa São Calisto I (+222)
+
+# St. Teresa of Avila
+75014b68 | Santa Teresa de Ávila
+
+# St. Isaiah of Aleppo
+ebe26634 | Santo Isaías de Alepo
+
+# St. Margaret Mary Alacoque
+e706b655 | Santa Margarida Maria Alacoque
+
+# Sts. Cosmas and Damian of Arabia
+d97042b0 | Santos Cosme e Damião da Arábia
+
+# St. Heron (Herodion), Patriarch of Antioch
+c5320b11 | São Héron (Herodião), patriarca de Antioquia
+
+# St. Artemius (Shallita)
+8c2228c1 | Santo Artémio (Shallita)
+
+# St. Hilarion of Tabatha, Disciple of St. Anthony the Great
+8e1591a1 | Santo Hilarião de Tabatha, discípulo de Santo Antão, o Grande
+
+# St. Ignatius, Patriarch of Constantinople (+877)
+ff1e94d4 | Santo Inácio, patriarca de Constantinopla (+877)
+
+# St. Arethas (Hares) and his Companions
+cfbd5158 | Santo Aretas (Hares) e os seus companheiros
+
+# St. Chrysanthus, his Wife, St. Daria, and their Companions
+075f112e | São Crisanto, a sua esposa Santa Dária e os seus companheiros
+
+# St. Demetrius of Thessaloniki and his Companions
+2956d292 | São Demétrio de Tessalónica e os seus companheiros
+
+# Pope St. Evaristus (+108)
+ee44ad96 | Papa Santo Evaristo (+108)
+
+# St. Terence, his Wife, St. Neonila, and their Children
+edcc744b | São Terêncio, a sua esposa Santa Neonila e os seus filhos
+
+# St. Serapion, Patriarch of Antioch (+212)
+2f4985fb | São Serapião, patriarca de Antioquia (+212)
+
+# St. Zenobius and his Sister, St. Zenobia
+1be890ca | São Zenóbio e a sua irmã, Santa Zenóbia
+
+# Sts. Cosmas and Damian of Asia Minor
+6ed73c44 | Santos Cosme e Damião da Ásia Menor

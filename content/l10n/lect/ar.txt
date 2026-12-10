@@ -5517,3 +5517,2271 @@ af328f5c | تُقرأ اليوم قراءة السبت بعد الميلاد
 
 # Sunday before Theophany is read on this day
 2da20d26 | تُقرأ اليوم قراءة الأحد قبل الظهور الإلهي
+
+# Sts. Basil and Gregory, Doctors of the Church
+a45230ef | القديسان باسيليوس وغريغوريوس، معلّما الكنيسة
+
+# Pope St. Silvester I (+335)
+f696398f | البابا القديس سلفستروس الأول (+335)
+
+# Malachi the Prophet
+3cf280b4 | ملاخي النبي
+
+# Pope St. Caius (+296)
+d487be46 | البابا القديس كايوس (+296)
+
+# St. Elizabeth Ann Seton
+1fa423d3 | القديسة إليزابيث آن سيتون
+
+# St. Paul, the First Hermit
+e7a83130 | القديس بولس، أول النساك
+
+# St. John Neumann
+c28b9bf0 | القديس يوحنا نيومان
+
+# Vigil of the Glorious Epiphany
+db324b5f | برامون الدنح المجيد
+
+# St. Carterius the Priest
+b449f485 | القديس كرتاريوس الكاهن
+
+# St. Eustratius
+e541ef70 | القديس أفستراتيوس
+
+# St. Gregory, Bishop of Nyssa
+09aa616a | القديس غريغوريوس، أسقف نيصص
+
+# St. Theodosius of Antioch
+e312b4b1 | القديس ثيودوسيوس الأنطاكي
+
+# The Council of Trent (1545)
+d97466d0 | المجمع التريدنتيني (1545)
+
+# St. Tatiana
+4dcb33de | القديسة تاتيانا
+
+# St. Jacob of Nisibis
+914cc72a | القديس يعقوب النصيبيني
+
+# St. Hilary, Bishop of Poitier
+3fae3877 | القديس هيلاريوس، أسقف بواتييه
+
+# Our Lady of the Sowing
+30af7abf | سيدة الزروع
+
+# St. John Calybites
+20f9222b | القديس يوحنا الكوخي
+
+# Memorial of the Chains of St. Peter
+423a94c4 | تذكار سلاسل القديس بطرس
+
+# St. Anthony the Great
+7e1202b0 | القديس أنطونيوس الكبير
+
+# Establishment of the Chair of St. Peter in Rome
+b2647874 | تأسيس كرسي القديس بطرس في روما
+
+# St. Athanasius of Alexandria, Doctor of the Church
+2865f625 | القديس أثناسيوس الإسكندري، معلّم الكنيسة
+
+# St. Macarius of Egypt
+571643ab | القديس مكاريوس المصري
+
+# St. Euthymius the Great
+456df196 | القديس أفتيموس الكبير
+
+# St. Sebastian
+1185d85a | القديس سابستيانوس
+
+# St. Timothy, Disciple of St. Paul
+5530ced4 | القديس تيموثاوس، تلميذ القديس بولس
+
+# Pope St. Sergius I (+701)
+7dbffcb4 | البابا القديس سرجيوس الأول (+701)
+
+# St. Marianne Cope
+f8247811 | القديسة ماريان كوب
+
+# St. Francis de Sales, Doctor of the Church
+aa99547f | القديس فرنسيس السالسي، معلّم الكنيسة
+
+# Conversion of St. Paul
+f67cf1e8 | ارتداد القديس بولس
+
+# St. Agnes
+d2288990 | القديسة أنياس
+
+# St. Paula
+49eb86c7 | القديسة باولا
+
+# St. Ephrem, Doctor of the Church
+6b8b38ba | القديس أفرام، معلّم الكنيسة
+
+# St. Hippolytus of Antioch
+87e835d7 | القديس هيبوليتس الأنطاكي
+
+# St. Maximus the Confessor
+397571c7 | القديس مكسيموس المعترف
+
+# St. John Bosco
+75d0bfb1 | القديس يوحنا بوسكو
+
+# St. Pionius and His Companions
+fde90fd4 | القديس بيونيوس ورفاقه
+
+# St. Simeon the Elder and St. Anna the Prophetess
+cf340b1f | القديس سمعان الشيخ والقديسة حنّة النبية
+
+# St. Isidore of Pelusium
+c0f3a4d9 | القديس إيسيذوروس الفرمي
+
+# St. Agatha
+24a68152 | القديسة أغاثا
+
+# St. Proclus, Bishop of Smyrna
+2f7036d9 | القديس بروكلس، أسقف سميرنا
+
+# Pope St. Anterus I (+236)
+8a0161ac | البابا القديس أنتيروس (+236)
+
+# Zechariah the Prophet
+0645f66d | زكريا النبي
+
+# St. Apollonia
+222cb2d7 | القديسة أبولونيا
+
+# St. Charalampus
+e75bb06a | القديس خارالمبوس
+
+# St. Meletius of Antioch
+1c253a6a | القديس ملاتيوس الأنطاكي
+
+# St. Catherine de Ricci
+37416f8b | القديسة كاترينا دي ريتشي
+
+# St. Beatrice of Ornacieux
+7db2d2cf | القديسة بياتريس الأورناسيوية
+
+# Sts. Cyril and Methodius
+a6211c61 | القديسان كيرلس وميثوديوس
+
+# St. Valentine the Priest
+7fd3a306 | القديس فالنتينوس الكاهن
+
+# Sts. Faustinus and Jovita
+120f2cf7 | القديسان فوستينوس وجوفيتا
+
+# St. Theodore the Recruit
+04a5d408 | القديس ثيودوروس المجنَّد
+
+# St. Agapitus, Bishop of Synnada
+ea41c663 | القديس أغابيتوس، أسقف سينادا
+
+# Pope St. Leo the Great, Doctor of the Church (+461)
+453b6cdc | البابا القديس لاون الكبير، معلّم الكنيسة (+461)
+
+# The 500 Martyrs of Tyre
+9cb020a4 | شهداء صور الـ 500
+
+# St. James, the Hermit of Cyrrhus
+73474423 | القديس يعقوب، الناسك القورشي
+
+# St. Eustathius, Patriarch of Antioch
+57a312d0 | القديس أفستاثيوس، بطريرك أنطاكية
+
+# Establishment of the Chair of St. Peter in Antioch
+91676d90 | تأسيس كرسي القديس بطرس في أنطاكية
+
+# St. Polycarp of Smyrna
+74f3fd68 | القديس بوليكاربوس السميرني
+
+# St. Margaret the Penitent
+5602a1df | القديسة مرغريتا التائبة
+
+# Pope St. Felix II (+492)
+2d6a28f0 | البابا القديس فيلكس الثاني (+492)
+
+# St. Alexander, Patriarch of Alexandria
+8b6bd449 | القديس ألكسندروس، بطريرك الإسكندرية
+
+# St. Thalaleus, Disciple of St. Maron
+6d16def0 | القديس ثلالاوس، تلميذ القديس مارون
+
+# Sts. Koura and Marana, Disciples of St. Maron
+ba3d31e0 | القديستان كيرا ومارانا، تلميذتا القديس مارون
+
+# St. Domnina, Disciple of St. Maron
+64e80917 | القديسة دومنينا، تلميذة القديس مارون
+
+# St. Eudokia (Afdokia) of Baalbek
+dcafc95a | القديسة أفدوكيا البعلبكية
+
+# St. Thomas Aquinas, Doctor of the Church
+3b5fd618 | القديس توما الأكويني، معلّم الكنيسة
+
+# St. Katharine Drexel
+6e124929 | القديسة كاترين دريكسل
+
+# St. Paul and His Sister, St. Juliana
+33cccc32 | القديس بولس وأخته القديسة يوليانا
+
+# St. Albert the Great
+5af90668 | القديس ألبرتوس الكبير
+
+# St. Conan of Isauria
+35f23093 | القديس كونن الإيصوري
+
+# The 7 Young Men of Ephesus
+3fed157e | فتية أفسس السبعة (7)
+
+# St. Frances of Rome
+f5eeb130 | القديسة فرنشيسكا الرومانية
+
+# St. Auxentius
+dfed0209 | القديس أفكسنديوس
+
+# St. Sophronius, Bishop of Jerusalem
+2efaf32b | القديس صفرونيوس، أسقف أورشليم
+
+# Pope St. Gregory the Great, Doctor of the Church (+604)
+e93d3c70 | البابا القديس غريغوريوس الكبير، معلّم الكنيسة (+604)
+
+# St. Theophanes the Chronicler
+5deb9534 | القديس ثيوفانيس المؤرّخ
+
+# St. Euphrasia
+ef2ceed8 | القديسة أفراسيا
+
+# St. Benedict, Founder of Monastic Life in the West
+c0a38af7 | القديس مبارك، مؤسس الحياة الرهبانية في الغرب
+
+# The First Council of Constantinople (381)
+9d6d979c | مجمع القسطنطينية الأول (381)
+
+# St. Papas
+a0f949b1 | القديس باباس
+
+# St. Patrick
+b72e1574 | القديس باتريك
+
+# St. Cyril of Jerusalem, Doctor of the Church
+3a7f2b30 | القديس كيرلس الأورشليمي، معلّم الكنيسة
+
+# St. Photina the Samaritan Woman
+61fbcf23 | القديسة فوتينا السامرية
+
+# St. Synesius, Bishop of Ptolemais
+3bd4c629 | القديس سينيسيوس، أسقف بطلمايس
+
+# St. Sergius Paulus
+68a9e251 | القديس سرجيوس بولس
+
+# St. Rafka
+3106c747 | القديسة رفقا
+
+# St. Artemon, Bishop of Seleucia
+56da8745 | القديس أرتامون، أسقف سلوقية
+
+# St. Gabriel the Archangel
+bace3c5f | القديس جبرائيل رئيس الملائكة
+
+# Hosanna Week
+fc862b91 | أسبوع الشعانين
+
+# St. Matrona of Thessalonica
+d114985b | القديسة مطرونة التسالونيكية
+
+# St. Philetus and His Wife St. Lydia, and Their Children
+587a2af9 | القديس فيليتس وزوجته القديسة ليديا وأولادهما
+
+# St. Cyril of Baalbek
+bb3d2d01 | القديس كيرلس البعلبكي
+
+# St. John Climacus
+d257fa01 | القديس يوحنا السلّمي
+
+# Pope St. Lucius I (+254)
+bb01c805 | البابا القديس لوقيوس الأول (+254)
+
+# St. Mary of Egypt
+d280c845 | القديسة مريم المصرية
+
+# St. Aphian and His Brother St. Aedesius
+ad10612b | القديس أفيانوس وأخوه القديس إديسيوس
+
+# Passion Week
+e5052519 | أسبوع الآلام
+
+# Isaiah and Ezekiel the Prophets
+82daadf0 | إشعيا وحزقيال النبيّان
+
+# Pope St. Anicetus (+166)
+1560f116 | البابا القديس أنيقيطس (+166)
+
+# St. Robert
+20407075 | القديس روبرتوس
+
+# St. Marcellinus
+103740a9 | القديس مرسلينوس
+
+# St. John Baptist de la Salle
+6d1f66c1 | القديس يوحنا المعمدان دي لا سال
+
+# Adoration of the Cross
+d05c84b0 | السجود للصليب
+
+# The Second Council of Nicaea (787)
+90efc3c0 | مجمع نيقية الثاني (787)
+
+# St. Barlaam
+00628339 | القديس برلعام
+
+# Prayer of Forgiveness
+ca3053b8 | رتبة الغفران
+
+# St. Hermas
+3e822f70 | القديس هرماس
+
+# Midnight
+558287dd | نصف الليل
+
+# Morning
+a0cf4247 | الصباح
+
+# White Week
+b7cbee34 | الأسبوع الأبيض
+
+# The Miracle of the Icon of Christ in Beirut
+325a6138 | أعجوبة أيقونة المسيح في بيروت
+
+# St. Agabus
+51134b78 | القديس أغابوس
+
+# St. Antipas
+1059d7de | القديس أنتيباس
+
+# Sts. Mennas, Hermogenes and Eugraphus
+ff29ddb4 | القديسون ميناس وهرموجانس وأفغرافس
+
+# St. Zosimas
+e5c1161b | القديس زوسيما
+
+# St. Hermenegild the King
+e6e25405 | القديس هرمنجلد الملك
+
+# Pope St. Soter (+175)
+c986f62a | البابا القديس سوتر (+175)
+
+# St. Bernadette Soubirous
+aec0eb81 | القديسة برناديت سوبيرو
+
+# Pope St. Agapitus (+536)
+00ecdb77 | البابا القديس أغابيتوس (+536)
+
+# St. Thaïs the Penitent
+9920194c | القديسة تاييس التائبة
+
+# St. Timon the Deacon
+70166a21 | القديس تيمون الشماس
+
+# St. Nathanael the Hermit
+d8519ea9 | القديس نثنائيل الناسك
+
+# St. Anselm, Doctor of the Church
+cc3f1ca7 | القديس أنسلموس، معلّم الكنيسة
+
+# St. Theodore of Sykeon
+70d1f258 | القديس ثيودوروس السيقيوتي
+
+# St. George
+fbf0c551 | القديس جاورجيوس
+
+# St. Saba the Commander
+6bd20fa8 | القديس سابا القائد
+
+# St. Mark the Evangelist
+a5311922 | القديس مرقس الإنجيلي
+
+# Pope St. Anacletus I (+88)
+41b05b61 | البابا القديس أناكليتوس الأول (+88)
+
+# St. Simon, Brother of the Lord
+abb8b2c0 | القديس سمعان، أخو الرب
+
+# St. Jason, One of the 72 Disciples
+61fcad41 | القديس ياسون، أحد التلاميذ الـ 72
+
+# St. Catherine of Siena, Doctor of the Church
+f284f48e | القديسة كاترينا السيانية، معلّمة الكنيسة
+
+# St. James, son of Zebedee
+419597ad | القديس يعقوب بن زبدى
+
+# Jeremiah the Prophet
+3133d8c6 | إرميا النبي
+
+# St. Athanasius the Bishop, Doctor of the Church
+2e3c691a | القديس أثناسيوس الأسقف، معلّم الكنيسة
+
+# St. Timothy and His Wife St. Maura
+1700e351 | القديس تيموثاوس وزوجته القديسة مورا
+
+# St. Monica, Mother of St. Augustine
+43021de7 | القديسة مونيكا، أم القديس أغسطينوس
+
+# St. Irene
+21374944 | القديسة إيريني
+
+# St. Dominic Savio
+d4fe2109 | القديس دومينيك سافيو
+
+# St. Antonino, Bishop of Florence
+503fd49c | القديس أنطونينوس، أسقف فلورنسا
+
+# St. John the Evangelist
+1f206e77 | القديس يوحنا الإنجيلي
+
+# Bl. Sister Miriam Teresa Demjanovich
+1ec02f1a | الطوباوية الأخت ميريام تريزا ديميانوفيتش
+
+# Isaiah the Prophet
+5c0b2590 | إشعيا النبي
+
+# The Second Council of Constantinople (553)
+e4487b6e | مجمع القسطنطينية الثاني (553)
+
+# St. Simon the Zealot
+f638b030 | القديس سمعان الغيور
+
+# St. Damien of Molokai
+9813c4f7 | القديس داميانوس المولوكاي
+
+# St. Pontius
+5df4e636 | القديس بونتيوس
+
+# St. Epiphanius, Bishop of Cyprus
+04e011eb | القديس أبيفانيوس، أسقف قبرص
+
+# St. Addai, One of the 72 Disciples
+469c27ca | القديس أدّاي، أحد التلاميذ الـ 72
+
+# Sts. Boniface and Aglaë, and Their 20 Companions
+c5fdecdc | القديسان بونيفاتيوس وأغلايا ورفاقهما الـ 20
+
+# Our Lady of the Harvest
+f48e93aa | سيدة الحصاد
+
+# St. Gennadius, Patriarch of Constantinople
+da0fa9d4 | القديس جناديوس، بطريرك القسطنطينية
+
+# St. Serapion
+6e2a733c | القديس سرابيون
+
+# St. Theodotos and the 7 Martyrs
+16196314 | القديس ثيودوتس والشهيدات الـ 7
+
+# St. Philoterus
+64bdbb92 | القديس فيلوثيروس
+
+# St. Cyriaca and Her Companions
+45553e5e | القديسة كرياكي ورفيقاتها
+
+# St. Thalaleus of Lebanon
+b3194ba1 | القديس ثلالاوس اللبناني
+
+# St. Constantine the King and His Mother St. Helen
+c3b3ecf8 | القديس قسطنطين الملك وأمه القديسة هيلانة
+
+# St. Rita of Cascia
+68029df6 | القديسة ريتا الكاشية
+
+# St. Tobit the Righteous
+f5e6780a | القديس طوبيا البار
+
+# St. Simeon the Stylite, Disciple of St. Maron
+7958822e | القديس سمعان العمودي، تلميذ القديس مارون
+
+# St. Eleutherius and His Mother
+b004d2c5 | القديس ألفثاريوس وأمه
+
+# St. Basilla
+f19e5bdc | القديسة باسيلا
+
+# St. Carpus, Disciple of St. Paul
+c2b36b75 | القديس كاربوس، تلميذ القديس بولس
+
+# Sts. Theodora and Didymus
+024fa6e0 | القديسان ثيودورا وديديموس
+
+# St. Heliconis
+02d41faf | القديسة هيليكونيس
+
+# St. Theodosia of Tyre
+61100fe5 | القديسة ثيودوسيا الصورية
+
+# Pope St. Felix I (+274)
+6b2476a5 | البابا القديس فيلكس الأول (+274)
+
+# St. Petronilla
+f2f563d7 | القديسة بترونيلا
+
+# St. Hermias
+d1e8de04 | القديس هرمياس
+
+# St. Justin Martyr
+e903fa19 | القديس يوستينوس الشهيد
+
+# The Four Evangelists
+4dc8ffca | الإنجيليون الأربعة
+
+# St. Awtel
+a4612874 | القديس أوطل
+
+# St. Erasmus (Elmo)
+6fc62358 | القديس إيراسموس (إلمو)
+
+# St. Conan and His Son
+10c004bb | القديس كونن وابنه
+
+# St. Dorotheus, Bishop of Tyre
+e8719122 | القديس ذوروثاوس، أسقف صور
+
+# St. Marcellin Champagnat
+e970b600 | القديس مرسلان شمبانيا
+
+# St. Susanna the Judean
+99e18503 | القديسة سوسنّة اليهودية
+
+# Discovery of the Nails of Christ
+6c31871f | اكتشاف مسامير المسيح
+
+# St. Cyrilla
+4278a753 | القديسة كيرلّا
+
+# St. Pelagia of Antioch
+3ee5dcf5 | القديسة بيلاجيا الأنطاكية
+
+# St. Barnabas, One of the 72 Disciples
+ece0a065 | القديس برنابا، أحد التلاميذ الـ 72
+
+# St. Bartholomew, One of the 12 Disciples
+c4c9c468 | القديس برتلماوس، أحد التلاميذ الـ 12
+
+# St. Onuphrius
+ff5abac8 | القديس أونوفريوس
+
+# St. Aquilina of Jbeil
+5cdc10bf | القديسة أكيلينا الجبيلية
+
+# St. Anthony of Padua, Doctor of the Church
+feb1f352 | القديس أنطونيوس البادوي، معلّم الكنيسة
+
+# Elisha the Prophet
+db712b74 | أليشع النبي
+
+# St. Basil the Great
+4b61a97b | القديس باسيليوس الكبير
+
+# Hosea the Prophet
+b667bcbd | هوشع النبي
+
+# Amos the Prophet
+d5dcb27c | عاموس النبي
+
+# St. Leontius of Tripoli
+3d079c77 | القديس لاونديوس الطرابلسي
+
+# St. Jude Thaddeus (Laba)
+54ebc50e | القديس يهوذا تدّاوس (لبّا)
+
+# Pope St. Silverius (+537)
+5909662a | البابا القديس سيلفيريوس (+537)
+
+# St. Louis Gonzaga
+543825db | القديس لويس غونزاغا
+
+# St. Eusebius (Hawshab)
+e8d86c01 | القديس أفسابيوس (حوشب)
+
+# St. Agrippina
+a10bd461 | القديسة أغريبينا
+
+# The Council of Ephesus (431)
+117e6761 | مجمع أفسس (431)
+
+# Sts. Zechariah and Elizabeth, Parents of St. John the Baptist
+0bf5c126 | القديسان زكريا وأليصابات، والدا القديس يوحنا المعمدان
+
+# St. Josemaría Escrivá
+c001fb02 | القديس خوسيماريا إسكريفا
+
+# Bl. Yaacub Haddad the Capuchin
+82f4d405 | الطوباوي أبونا يعقوب الحداد الكبوشي
+
+# St. Samson the Hospitable
+0261ea8b | القديس شمشون المضيف
+
+# St. Irenaeus
+486ccfca | القديس إيريناوس
+
+# The Twelve Apostles
+81205656 | الرسل الاثنا عشر
+
+# Pope St. Gregory X (+1276)
+c361c28d | البابا القديس غريغوريوس العاشر (+1276)
+
+# St. Junipero Serra
+548bf1cb | القديس جونيبيرو سيرا
+
+# The Visitation of Our Lady to Her Cousin, Elizabeth
+9f70ce04 | زيارة سيدتنا لنسيبتها أليصابات
+
+# St. Jerome
+2a3cfa9b | القديس إيرونيموس
+
+# St. Andrew the Hymnographer, Bishop of Crete
+4a2eabf4 | القديس أندراوس ناظم التسابيح، أسقف كريت
+
+# St. Macarius of the Cross
+8c30de2a | القديس مكاريوس الصليبي
+
+# St. Maria Goretti
+2d4085eb | القديسة ماريا غوريتي
+
+# St. Thomas the Hermit
+758d4490 | القديس توما الناسك
+
+# St. Procopius
+9c50c3fb | القديس بروكوبيوس
+
+# St. Pancras
+b019e414 | القديس بنكراتيوس
+
+# The Three Blessed Massabki Maronite Martyrs
+718d9be7 | الطوباويون الشهداء الموارنة الثلاثة الإخوة المسابكيون
+
+# St. Benedict, Abbot
+f8819fc8 | القديس مبارك، رئيس الدير
+
+# Sts. Rufina and Secunda
+445be24e | القديستان روفينا وسكوندا
+
+# St. Susanna of Rome
+01e848fd | القديسة سوسنّة الرومانية
+
+# Joel the Prophet
+f327cd4f | يوئيل النبي
+
+# St. Bonaventure
+10d2003d | القديس بونافنتورا
+
+# St. Kateri Tekakwitha
+04954ccb | القديسة كاتيري تيكاكويثا
+
+# Sts. Cyriacus and Julitta, His Mother
+ac1da9ce | القديسان قرياقس ويوليطا أمه
+
+# The Scapular of Our Lady of Mt. Carmel
+28e439ba | ثوب سيدة جبل الكرمل
+
+# St. Marina, Nun of Qannoubine
+2d6eb388 | القديسة مارينا، راهبة قنوبين
+
+# St. Symphorosa and Her Seven Sons
+2dc61bd7 | القديسة سمفوروسا وأبناؤها السبعة
+
+# St. Margaret of Antioch
+759af0c1 | القديسة مرغريتا الأنطاكية
+
+# Elias the Prophet
+b9521de7 | إيليا النبي
+
+# St. Simeon Salus and His Friend St. John
+74a9ef03 | القديس سمعان المتباله وصديقه القديس يوحنا
+
+# St. Mary Magdalene
+5b7a38a4 | القديسة مريم المجدلية
+
+# St. Nohra
+12dcd790 | القديس نهرا
+
+# St. Christina of Tyre
+cb7776e2 | القديسة خريستينا الصورية
+
+# St. Anne, Mother of Our Lady, the Virgin Mary
+39b65089 | القديسة حنّة، أم سيدتنا مريم العذراء
+
+# St. Bridget of Sweden
+d5547318 | القديسة بريجيتا السويدية
+
+# St. Pantaleon (Asya)
+3315d306 | القديس بندلايمون (آسيا)
+
+# The Third Council of Constantinople (681)
+445a6085 | مجمع القسطنطينية الثالث (681)
+
+# St. Anthusa
+b953f53d | القديسة أنثوسا
+
+# Bl. Stanley Rother
+9ac3e68f | الطوباوي ستانلي روثر
+
+# Ezekiel the Prophet
+93bb6708 | حزقيال النبي
+
+# St. Martha, the Sister of Lazarus
+c81233cb | القديسة مرتا، أخت لعازر
+
+# Sts. Abdon and Sennen
+0366c841 | القديسان عبدون وسنين
+
+# Bl. Solanus Casey
+a8dd0878 | الطوباوي سولانوس كيسي
+
+# The 350 Martyrs, Disciples of St. Maron
+ee76c398 | الشهداء الـ 350، تلاميذ القديس مارون
+
+# St. Ignatius of Loyola
+56bff5bb | القديس إغناطيوس دي لويولا
+
+# St. Shmouni and Her Sons
+1f3277be | القديسة شموني وأبناؤها
+
+# Translation of the Relics of St. Stephen, the First Martyr
+7ccf0439 | نقل رفات القديس اسطفانوس، أول الشهداء
+
+# David the Prophet
+21fbc327 | داود النبي
+
+# St. John Vianney, the Curé d’Ars
+af3a8c0e | القديس جان ماري فياني، خوري آرس
+
+# Moses the Prophet
+4dd62c4e | موسى النبي
+
+# St. Doumit
+24f7e899 | القديس ضومط
+
+# St. Dominic
+f8125ce2 | القديس عبد الأحد
+
+# Pope St. Sixtus II (+258)
+4fad6ada | البابا القديس سكستوس الثاني (+258)
+
+# St. Matthias
+c34f3a29 | القديس متيا
+
+# St. Lawrence
+50166f92 | القديس لورنسيوس
+
+# St. Clare
+aa6c19aa | القديسة كلارا
+
+# St. Shaina
+2bae1ac6 | القديسة شيني
+
+# St. Hippolytus of Rome
+9a80dfcc | القديس هيبوليتس الروماني
+
+# Micah the Prophet
+4196852c | ميخا النبي
+
+# St. Roch
+2f12381e | القديس روكز
+
+# St. Myron of Cyzicus
+94c454fa | القديس ميرون الكيزيكي
+
+# The Letter of King Abgar to Christ
+bbab4392 | رسالة الملك أبجر إلى المسيح
+
+# St. Luke of Baalbek
+908567db | القديس لوقا البعلبكي
+
+# St. Bernard, Doctor of the Church
+29227891 | القديس برنردوس، معلّم الكنيسة
+
+# Samuel the Prophet
+94275baa | صموئيل النبي
+
+# St. Symphorian
+762e57d4 | القديس سمفوريانوس
+
+# St. Isaac of Nineveh
+feff14ba | القديس إسحق النينوي
+
+# St. Eutyches of Sebastia
+8597e47d | القديس أفتيشيس السبسطي
+
+# St. Titus, One of the 72 Disciples
+57b52703 | القديس تيطس، أحد التلاميذ الـ 72
+
+# Pope St. Zephyrinus (+217)
+900801a5 | البابا القديس زفيرينوس (+217)
+
+# St. Biyameen (Poemen) the Hermit
+d892160a | القديس بيامين (بيمن) الناسك
+
+# St. Moses the Ethiopian
+1fb256b1 | القديس موسى الحبشي
+
+# St. Augustine, Doctor of the Church
+0eb9d95e | القديس أغسطينوس، معلّم الكنيسة
+
+# Beheading of St. John the Baptist
+dc2a6387 | قطع رأس القديس يوحنا المعمدان
+
+# Bl. Brother Estephan Ne’mee
+dae1bb25 | الطوباوي الأخ إسطفان نعمه
+
+# St. Zakhia (Nicholas)
+d28b4ab3 | القديس زخيا (نيقولاوس)
+
+# St. Aegidius (Giles)
+54d886eb | القديس إجيديوس (جيل)
+
+# St. Abda
+6e1f98d0 | القديس عبدا
+
+# St. Simeon the Stylite
+3d24bf91 | القديس سمعان العمودي
+
+# St. Mammas the Great
+d253fc72 | القديس ماما الكبير
+
+# St. Theodore the Great
+126ceb9c | القديس ثيودوروس الكبير
+
+# St. Babylas, Patriarch of Antioch
+b5c80587 | القديس بابيلا، بطريرك أنطاكية
+
+# St. Sharbel of Raha and His Sister
+ef788501 | القديس شربل الرهاوي وأخته
+
+# St. Teresa of Calcutta
+2d3236df | القديسة تريزا دي كالكوتا
+
+# St. Michael the Archangel
+2e72753b | القديس ميخائيل رئيس الملائكة
+
+# St. Sozon
+e23036b7 | القديس صوزن
+
+# Sts. Joachim and Anne, Parents of the Virgin Mary
+239fa366 | القديسان يواكيم وحنّة، والدا مريم العذراء
+
+# Bl. Frederick Ozanam
+9036f39d | الطوباوي فريدريك أوزانام
+
+# The Council of Chalcedon (451)
+320a034f | مجمع خلقيدونية (451)
+
+# St. Pulcheria the Queen
+123d714c | القديسة بولخاريا الملكة
+
+# St. Theodora of Alexandria
+eaab2c72 | القديسة ثيودورا الإسكندرية
+
+# St. Cornelius the Centurion
+5aee44cb | القديس كورنيليوس قائد المئة
+
+# St. Christopher
+6493399a | القديس خريستوفوروس
+
+# St. Sassine
+06fadb72 | القديس ساسين
+
+# St. Cyprian, Bishop of Carthage
+e0d6e331 | القديس كبريانوس، أسقف قرطاجة
+
+# St. Sophia and Her 3 Daughters
+9813f62f | القديسة صوفيا وبناتها الـ 3
+
+# The Flight of the Lord Jesus to Egypt
+b71912af | هروب الرب يسوع إلى مصر
+
+# St. Januarius
+ec311bce | القديس ينواريوس
+
+# St. Eustatius and His Wife and Children
+c8a377c0 | القديس أوستاتيوس وزوجته وأولاده
+
+# St. Quadratus, Bishop of Athens
+d8d558d8 | القديس كودراتس، أسقف أثينا
+
+# St. Phocas and His Companions
+668dd408 | القديس فوقا ورفاقه
+
+# Jonah the Prophet
+eed68279 | يونان النبي
+
+# St. Thecla, the First Woman Martyr
+a237e3e3 | القديسة تقلا، أولى الشهيدات
+
+# St. Paphnutius the Confessor
+2ac24ea4 | القديس بفنوتيوس المعترف
+
+# St. Vincent de Paul
+cd7b46a3 | القديس منصور دي بول
+
+# St. Chariton
+d430629f | القديس خاريطون
+
+# St. Romanos (Cyriacus), known as Rouhanna the Cantor
+d7041aa8 | القديس رومانوس (قرياقس)، المعروف بروحانا المرنّم
+
+# St. Gregory the Illuminator
+914da0ab | القديس غريغوريوس المنوِّر
+
+# St. Thérèse of the Child Jesus, Doctor of the Church
+34706156 | القديسة تريزيا الطفل يسوع، معلّمة الكنيسة
+
+# Sts. Cyprian and Justina
+09a6f98e | القديسان كبريانوس ويوستينا
+
+# St. Dionysius the Areopagite
+08e18942 | القديس ديونيسيوس الأريوباغي
+
+# St. Mother Théodore Guérin
+1fd4a5b8 | القديسة الأم تيودور غيران
+
+# St. Francis of Assisi
+a4f273a0 | القديس فرنسيس الأسيزي
+
+# St. Paul the Simple
+40222cdf | القديس بولس البسيط
+
+# Bl. Francis Xavier Seelos
+878dd943 | الطوباوي فرنسيس كسفاريوس سيلوس
+
+# St. Thomas the Apostle
+b682114f | القديس توما الرسول
+
+# Sts. Sarkis (Sergius) and Bacchus
+39bddb31 | القديسان سركيس وباخوس
+
+# St. James, Brother of the Lord
+bbde0bfd | القديس يعقوب، أخو الرب
+
+# St. Eulampius and His Sister Eulampia, and Their Companions
+07adba28 | القديس أفلمبيوس وأخته أفلمبيا ورفاقهما
+
+# St. Philip the Deacon
+e0c9e990 | القديس فيلبس الشماس
+
+# Pope St. John XXIII (+1963)
+a879a200 | البابا القديس يوحنا الثالث والعشرون (+1963)
+
+# The First Council of Nicaea (325)
+48c222db | مجمع نيقية الأول (325)
+
+# St. Edno
+a42ef39b | القديس إدنو
+
+# Sts. Carpus and Papylus, and Their Companions
+962446f0 | القديسان كاربوس وبابيلوس ورفاقهما
+
+# St. Isaiah the Monk
+6a1acfd4 | القديس أشعيا الراهب
+
+# St. Teresa of Avila, Doctor of the Church
+12bcaee8 | القديسة تريزا الأفيلية، معلّمة الكنيسة
+
+# St. Longinus the Centurion
+1267a156 | القديس لونجينوس قائد المئة
+
+# Sts. Cosmas and Damian
+6137cbb2 | القديسان قزما ودميانوس
+
+# St. Luke the Evangelist
+4e1ded00 | القديس لوقا الإنجيلي
+
+# St. Aaron of Antioch
+caa1bfcb | القديس هارون الأنطاكي
+
+# Sts. John de Brébeuf, Isaac Jogues, and Companions
+96d8ba57 | القديسون يوحنا دي بريبوف وإسحق جوغ ورفاقهما
+
+# St. Shallita (Artemius)
+6c89b649 | القديس شليطا (أرتاميوس)
+
+# St. Hilarion of Tabatha
+c4fdfc45 | القديس هيلاريون الطباتي
+
+# Pope St. John Paul II (+2005)
+14bca9d5 | البابا القديس يوحنا بولس الثاني (+2005)
+
+# St. Ignatius, Patriarch of Constantinople
+994f9a12 | القديس إغناطيوس، بطريرك القسطنطينية
+
+# St. Arethas (Hares) and His Companions
+a3ba008b | القديس الحارث ورفاقه
+
+# St. Chrysanthus and His Wife Daria
+aee6ce50 | القديس خريسنثوس وزوجته داريا
+
+# St. Demetrius
+09fd5229 | القديس ديمتريوس
+
+# Sts. Capitolina and Eroteis of Cappadocia
+c13576f3 | القديستان كابيتولينا وإيروتيس الكبادوكيتان
+
+# St. Terence and His Companions
+0d8ca0cf | القديس ترنتيوس ورفاقه
+
+# St. Anastasia of Rome
+7b1a19ab | القديسة أنسطاسيا الرومانية
+
+# St. Macarius, Bishop of Jerusalem
+c9f79fde | القديس مكاريوس، أسقف أورشليم
+
+# St. Epimachus
+b96c210c | القديس أبيماخوس
+
+# Sts. Akepsimas, Joseph and Aithalas
+5b290f39 | القديسون أكبسيماس ويوسف وأيثالا
+
+# Sts. Vitalis and Agricola
+ef074908 | القديسان فيتاليس وأغريكولا
+
+# St. Asya the Righteous
+fd1f8643 | القديس آسيا البار
+
+# St. Paul, Patriarch of Constantinople
+8621a828 | القديس بولس، بطريرك القسطنطينية
+
+# St. Hieron and His Companions
+564e590d | القديس هيرون ورفاقه
+
+# St. Matrona of Pamphylia
+4e0c60a0 | القديسة مطرونة البمفيلية
+
+# St. Maura
+e56a012b | القديسة مورا
+
+# St. Mennas and His Companions
+e3b0aaa2 | القديس ميناس ورفاقه
+
+# St. Martin
+a5829118 | القديس مرتينوس
+
+# St. Theodore
+143255b1 | القديس ثيودوروس
+
+# St. John Chrysostom, Doctor of the Church
+69ae0bc5 | القديس يوحنا الذهبي الفم، معلّم الكنيسة
+
+# St. Frances Cabrini
+7f0abc89 | القديسة فرنشيسكا كابريني
+
+# St. Philip
+a8dbc0a7 | القديس فيلبس
+
+# Sts. Gurias, Samonas, and Habib the Deacon
+82869152 | القديسون غوريا وشمونا وحبيب الشماس
+
+# St. Matthew the Evangelist
+21df6b1f | القديس متى الإنجيلي
+
+# St. Gregory the Wonderworker
+6539e3d0 | القديس غريغوريوس العجائبي
+
+# St. Romanos (Raymond)
+667120b4 | القديس رومانوس (ريمون)
+
+# St. Rose Philippine Duchesne
+9f497afa | القديسة روز فيليبين دوشين
+
+# Pope St. Pontian (+235)
+8b8d52a8 | البابا القديس بونتيانوس (+235)
+
+# St. Gregory of the Decapolis
+57661d54 | القديس غريغوريوس الديكابوليتي
+
+# Presentation of the Virgin Mary in the Temple
+1993a9bf | تقدمة مريم العذراء إلى الهيكل
+
+# Sts. Joachim and Anne, Parents of Our Lady, the Virgin Mary
+35488ef4 | القديسان يواكيم وحنّة، والدا سيدتنا مريم العذراء
+
+# St. Sassine, Bishop of Cyzicus
+fdad5471 | القديس ساسين، أسقف كيزيكوس
+
+# St. Catherine of Alexandria
+979f48d4 | القديسة كاترينا الإسكندرية
+
+# Pope St. Clement I (+97)
+8d789b07 | البابا القديس إكليمنضس الأول (+97)
+
+# St. Peter, Patriarch of Alexandria
+b9eb5ddd | القديس بطرس، بطريرك الإسكندرية
+
+# St. James Intercissus
+827fb019 | القديس يعقوب المقطَّع
+
+# St. Stephen the Younger
+d32c7998 | القديس اسطفانوس الجديد
+
+# Sts. Saturninus and Sisinius
+8f6d4135 | القديسان ساتورنينوس وسيسينيوس
+
+# St. Andrew
+1df1f8f8 | القديس أندراوس
+
+# St. Bishoy (Pishoy)
+a0102df1 | القديس بيشوي
+
+# Nahum the Prophet
+2471380a | ناحوم النبي
+
+# Habakkuk the Prophet
+5016c789 | حبقوق النبي
+
+# St. Francis Xavier
+b01922ea | القديس فرنسيس كسفاريوس
+
+# St. Barbara
+197aea55 | القديسة بربارة
+
+# St. Saba the Hermit
+0d01036b | القديس سابا الناسك
+
+# St. Nicholas (Zakhia)
+b96bfcac | القديس نيقولاوس (زخيا)
+
+# St. Ambrose, Doctor of the Church
+7a1c7d04 | القديس أمبروسيوس، معلّم الكنيسة
+
+# Conclusion of the Second Vatican Council (1965)
+7cbb285d | اختتام المجمع الفاتيكاني الثاني (1965)
+
+# St. Francis of Paola
+6f7985a3 | القديس فرنسيس دي باولا
+
+# Pope St. Miltiades (+314)
+99d8ab69 | البابا القديس ملتيادس (+314)
+
+# St. Daniel the Stylite
+e9db99c0 | القديس دانيال العمودي
+
+# St. Spiridion the Wonderworker
+f43c0fe1 | القديس اسبيريدون العجائبي
+
+# St. Lucy
+4df9c78c | القديسة لوسيا
+
+# St. Nemtallah El-Hardini
+4dbe3350 | القديس نعمة الله الحرديني
+
+# Haggai the Prophet
+e1708fe6 | حجّي النبي
+
+# The 3 Young Men: Ananias, Azarias, and Misael
+d91aad29 | الفتية الـ 3: حننيا وعزريا وميشائيل
+
+# Daniel the Prophet
+14bafcc2 | دانيال النبي
+
+# St. Athenodorus
+70638eee | القديس أثينوذوروس
+
+# St. Ignatius of Antioch
+18281bb1 | القديس إغناطيوس الأنطاكي
+
+# St. Julian
+8ff4526b | القديس يوليانوس
+
+# St. Anastasia of the Balkans
+e5d7d71d | القديسة أنسطاسيا البلقانية
+
+# St. Eugenia
+1e9cce64 | القديسة أوجيني
+
+# Vigil of the Glorious Birth
+45b8f8da | برامون الميلاد المجيد
+
+# St. Marina (Margaret) in Pisidia
+610ab606 | القديسة مارينا (مرغريتا) في بيسيدية
+
+# The Massacre of the Children of Bethlehem
+3496bd97 | مذبحة أطفال بيت لحم
+
+# St. Anysia
+2853c3be | القديسة أنيسيا
+
+# St. Zoticus
+0e2efe55 | القديس زوتيكوس
+
+# Praises of St. John the Baptist
+61f4a416 | مدائح القديس يوحنا المعمدان
+
+# St. Hilary, Bishop of Poitiers
+6c946039 | القديس هيلاريوس، أسقف بواتييه
+
+# St. Theodore the Soldier
+2e48f6b1 | القديس ثيودوروس الجندي
+
+# St. Albert the Great, Doctor of the Church
+52d9c59b | القديس ألبرتوس الكبير، معلّم الكنيسة
+
+# St. Antoninus, Bishop of Florence
+a040f002 | القديس أنطونينوس، أسقف فلورنسا
+
+# St. Constantine the Emperor and His Mother St. Helen
+e5725d4a | القديس قسطنطين الملك وأمه القديسة هيلانة
+
+# St. Basil the Great, Doctor of the Church
+40c92ef3 | القديس باسيليوس الكبير، معلّم الكنيسة
+
+# St. Irenaeus, Doctor of the Church
+353db34e | القديس إيريناوس، معلّم الكنيسة
+
+# St. Bonaventure, Doctor of the Church
+d932f41f | القديس بونافنتورا، معلّم الكنيسة
+
+# Bl. Michael McGivney
+3bc8e4bf | الطوباوي مايكل ماكغيفني
+
+# St. Sharbel of Edessa and His Sister
+f96e476b | القديس شربل الرهاوي وأخته
+
+# St. Theodore the Studite
+339ad949 | القديس ثيودوروس الستوديتي
+
+# St. Spyridon the Wonderworker
+0e59e699 | القديس اسبيريدون العجائبي
+
+# St. Eustratius the Wonderworker
+94aed1b7 | القديس أفستراتيوس العجائبي
+
+# St. Tatiana of Rome
+fb24f8d0 | القديسة تاتيانا الرومانية
+
+# St. Hilary, Bishop of Poitiers, Doctor of the Church
+f30b7eb6 | القديس هيلاريوس، أسقف بواتييه، معلّم الكنيسة
+
+# St. Cyril of Alexandria, Doctor of the Church
+f0f06c86 | القديس كيرلس الإسكندري، معلّم الكنيسة
+
+# The 21 Coptic Martyrs of Libya
+e6d6567d | الشهداء الأقباط الـ 21 في ليبيا
+
+# Pope St. Felix III (+492)
+02132d63 | البابا القديس فيلكس الثالث (+492)
+
+# St. Gregory of Narek, Doctor of the Church
+8a679341 | القديس غريغوريوس الناريكي، معلّم الكنيسة
+
+# St. Conon of Isauria
+af7474fa | القديس كونن الإيصوري
+
+# The Forty Martyrs
+ba2a7f8b | الشهداء الأربعون
+
+# St. James, Bishop of Catania
+783b06c3 | القديس يعقوب، أسقف قطانيا
+
+# St. Robert of Molesme, founder of the Cistercian order
+6a73a701 | القديس روبرتوس المولسمي، مؤسس الرهبانية السسترسيانية
+
+# St. Marcellinus of Carthage
+83744791 | القديس مرسلينوس القرطاجي
+
+# Bright Week
+fe9ee33a | الأسبوع الجديد
+
+# Bl. Stephen Doueihi, Maronite Patriarch
+7a9c0fd2 | الطوباوي البطريرك إسطفان الدويهي، البطريرك الماروني
+
+# St. Pontius of Cimiez
+e82266b9 | القديس بونتيوس السيمييزي
+
+# St. Theodotos and the 7 Virgin-Martyrs
+e9ab0821 | القديس ثيودوتس والعذارى الشهيدات الـ 7
+
+# St. Basilla of Rome
+7d520776 | القديسة باسيلا الرومانية
+
+# 2025
+004be89d | 2025
+
+# St. Conon and His Son Conon
+06fc179a | القديس كونن وابنه كونن
+
+# St. Irenaeus of Lyon, Doctor of the Church
+0c4a55c9 | القديس إيريناوس الليوني، معلّم الكنيسة
+
+# St. Jerome, Doctor of the Church
+9918987c | القديس إيرونيموس، معلّم الكنيسة
+
+# The Three Massabki Brothers
+c2589bb5 | الإخوة المسابكيون الثلاثة
+
+# St. Shmouni and Her Seven Sons
+c955d7f7 | القديسة شموني وأبناؤها السبعة
+
+# St. Clare of Assisi
+a2925451 | القديسة كلارا الأسيزية
+
+# St. George the Great Martyr (Dedication of the Church in Lydda)
+5c3a9ab2 | القديس جاورجيوس العظيم في الشهداء (تدشين كنيسته في اللد)
+
+# St. Martin de Porres
+d5be5a5a | القديس مرتينوس دي بوريس
+
+# Sts. Vitalis and Agricola of Bologna
+c1ada695 | القديسان فيتاليس وأغريكولا البولونيان
+
+# St. Asya the Wonderworker
+643526b6 | القديس آسيا العجائبي
+
+# St. Hieron of Melitene and his 33 Companions
+7ac99f01 | القديس هيرون الملطي ورفاقه الـ 33
+
+# Pope St. Leo the Great (+461)
+51903839 | البابا القديس لاون الكبير (+461)
+
+# St. Mennas of Egypt
+77a8405e | القديس ميناس المصري
+
+# St. John the Mericful, Patriarch of Alexandria
+dd3857ba | القديس يوحنا الرحيم، بطريرك الإسكندرية
+
+# St. John Chrysostom, Patriarch of Constantinople
+9db37645 | القديس يوحنا الذهبي الفم، بطريرك القسطنطينية
+
+# St. Philip the Apostle
+e4eb55e7 | القديس فيلبس الرسول
+
+# Sts. Gurias, Samonas, and Habib the Deacon, of Edessa
+1c761540 | القديسون غوريا وشمونا وحبيب الشماس، الرهاويون
+
+# St. Matthew the Apostle and Evangelist
+3ba5c324 | القديس متى الرسول والإنجيلي
+
+# St. Gregory the Wonderworker, Bishop of Neocaesarea
+a7cf7ccf | القديس غريغوريوس العجائبي، أسقف قيصرية الجديدة
+
+# St. Romanos (Raymond) the Deacon and St. Barulas
+a6aefffb | القديس رومانوس (ريمون) الشماس والقديس بارولا
+
+# Obadiah the Prophet
+7220d3c8 | عوبديا النبي
+
+# St. Marie-Alphonsine Danil Ghattas
+aefe7ea7 | القديسة ماري ألفونسين دانيل غطاس
+
+# The Presentation of Mary, Mother of God, in the Temple
+38c72fbf | تقدمة مريم والدة الإله إلى الهيكل
+
+# Sts. Joachim and Anne, Parents of Mary, Mother of God
+8d81d0f1 | القديسان يواكيم وحنّة، والدا مريم والدة الإله
+
+# St. Cecilia of Rome
+2930f40e | القديسة كيكيليا الرومانية
+
+# St. Amphilochius, Bishop of Iconium
+9890b218 | القديس أمفيلوخيوس، أسقف إيقونية
+
+# St. Alypius the Stylite
+5d0157d9 | القديس أليبيوس العمودي
+
+# St. James Intercisus of Persia
+991cb57c | القديس يعقوب المقطَّع الفارسي
+
+# St. Stephen the New
+315613a2 | القديس اسطفانوس الجديد
+
+# St. Catherine Labouré
+4e8e9f21 | القديسة كاترين لابوريه
+
+# St. Jacob, Bishop of Batnan-Serugh
+3db7b70e | القديس يعقوب، أسقف بطنان سروج
+
+# St. Andrew the Apostle
+2bdaae13 | القديس أندراوس الرسول
+
+# St. Charles de Foucauld
+8b89b058 | القديس شارل دو فوكو
+
+# Zephaniah the Prophet
+b5e24327 | صفنيا النبي
+
+# Sts. Barbara and Juliana of Baalbek
+c9b8dd0e | القديستان بربارة ويوليانة البعلبكيتان
+
+# St. John of Damascus
+588d76d7 | القديس يوحنا الدمشقي
+
+# St. Saba the Hermit of Cappadocia
+aa2dc0a6 | القديس سابا الناسك الكبادوكي
+
+# St. Nicholas (Zakhia), Bishop of Myra in Lycia
+ec0e35aa | القديس نيقولاوس (زخيا)، أسقف ميرا في ليكية
+
+# St. Ambrose, Bishop of Milan
+8e8065b8 | القديس أمبروسيوس، أسقف ميلانو
+
+# Righteous Hannah, Mother of Samuel the Prophet
+6598da7a | الصدّيقة حنّة، أم صموئيل النبي
+
+# St. Spyridon the Wonderworker, Bishop of Cyprus
+54fdb794 | القديس اسبيريدون العجائبي، أسقف قبرص
+
+# St. Lucy of Syracuse
+1f7d84ab | القديسة لوسيا السيراقوسية
+
+# St. Nemtallah Kassab El-Hardini
+6e01b3a6 | القديس نعمة الله كسّاب الحرديني
+
+# St. John of the Cross
+9bc64b7e | القديس يوحنا الصليب
+
+# St. Eleutherius, Bishop of Illyria, and his Mother, St. Evanthia
+0bb9c70f | القديس ألفثاريوس، أسقف إيليريا، وأمه القديسة أفنثيا
+
+# The Three Righteous Youths: Ananias, Azarias, and Misael
+61b4be38 | الفتية الصدّيقون الثلاثة: حننيا وعزريا وميشائيل
+
+# Sts. Boniface, Aglaïa, and their 20 Companions
+bc29c189 | القديسون بونيفاتيوس وأغلايا ورفاقهما الـ 20
+
+# St. Ignatius, Patriarch of Antioch (+107)
+0a7500f9 | القديس إغناطيوس، بطريرك أنطاكية (+107)
+
+# St. Peter Canisius
+f52dc600 | القديس بطرس كانيزيوس
+
+# St. Juliana of Nicomedia
+6db60cdb | القديسة يوليانة النيقوميدية
+
+# St. Anastasia the Wonderworker
+69608237 | القديسة أنسطاسيا العجائبية
+
+# The Ten Holy Martyrs of Crete
+1859c2b0 | الشهداء القديسون العشرة في كريت
+
+# Vigil of the Glorious Birth of Our Lord
+21aaf6a2 | برامون الميلاد المجيد لربنا
+
+# The Praises of Mary, Mother of God
+c2140a09 | مدائح مريم والدة الإله
+
+# St. Irenaeus of Lyons, Doctor of the Church
+4065e0d5 | القديس إيريناوس الليوني، معلّم الكنيسة
+
+# St. Dominic, Founder of the Order of Preachers
+fea4cc22 | القديس عبد الأحد، مؤسس رهبنة الإخوة الواعظين
+
+# Bl. Frédéric Ozanam
+cbd15089 | الطوباوي فريدريك أوزانام
+
+# St. Martin, Bishop of Tours
+53dfd6a0 | القديس مرتينوس، أسقف تور
+
+# St. James Intercisus
+d73098dd | القديس يعقوب المقطَّع
+
+# St. John of Damascus, Doctor of the Church
+c60fda6a | القديس يوحنا الدمشقي، معلّم الكنيسة
+
+# St. Julian of Tarsus
+368f1565 | القديس يوليانوس الطرسوسي
+
+# The 20,000 Martyrs of Nicomedia
+2fb2a71c | الشهداء الـ 20,000 في نيقوميدية
+
+# St. Anysia of Thessalonica
+4b3d8d08 | القديسة أنيسيا التسالونيكية
+
+# St. Basil the Great, D, and St. Gregory of Nazianzus the Elder
+43e016b7 | القديس باسيليوس الكبير، معلّم، والقديس غريغوريوس النزينزي الأب
+
+# Pope St. Anterus (+236)
+39d81a09 | البابا القديس أنتيروس (+236)
+
+# St. Syncletica of Alexandria
+92a0d400 | القديسة سنكليتيكي الإسكندرية
+
+# St. Carterius the Priest of Caesarea in Cappadocia
+43f3fb1b | القديس كرتاريوس، كاهن قيصرية كبادوكية
+
+# St. Theodosius the Great
+0ac12686 | القديس ثيودوسيوس الكبير
+
+# The Repose of St. Joseph the Carpenter
+f5245939 | انتقال القديس يوسف النجار
+
+# St. Jacob, Bishop of Nisibis
+7f4d0585 | القديس يعقوب، أسقف نصيبين
+
+# The Monastic Martyrs of Sinai and Raithu
+e923b065 | الرهبان الشهداء في سيناء ورايثو
+
+# Our Lady of the Planting
+eb4434c1 | سيدة الزروع
+
+# Memorial of the Chains of St. Peter the Apostle
+2d56a048 | تذكار سلاسل القديس بطرس الرسول
+
+# St. Anthony the Great, Father of Monasticism
+b7985502 | القديس أنطونيوس الكبير، أبو الرهبان
+
+# St. Julian Sabas, the Elder, of Edessa
+271f9179 | القديس يوليانوس سابا الشيخ الرهاوي
+
+# St. Athanasius, Patriarch of Alexandria
+ea3d561a | القديس أثناسيوس، بطريرك الإسكندرية
+
+# St. Cyril, Patriarch of Alexandria
+ba3ba4f2 | القديس كيرلس، بطريرك الإسكندرية
+
+# St. Sebastian of Rome
+30167654 | القديس سابستيانوس الروماني
+
+# St. Agnes of Rome
+f2364b28 | القديسة أنياس الرومانية
+
+# St. Timothy, Disciple of St. Paul the Apostle
+8107fe91 | القديس تيموثاوس، تلميذ القديس بولس الرسول
+
+# St. Clement, Bishop of Ancrya
+d3a7ac8d | القديس إكليمنضس، أسقف أنقيرة
+
+# St. Francis de Sales, Bishop of Geneva
+dc8196ed | القديس فرنسيس السالسي، أسقف جنيف
+
+# The Conversion of St. Paul the Apostle
+7b8a4492 | ارتداد القديس بولس الرسول
+
+# St. Gregory of Nazianzus the Theologian
+e2518a93 | القديس غريغوريوس النزينزي اللاهوتي
+
+# St. Paula the Widow of Rome
+209e0eda | القديسة باولا الأرملة الرومانية
+
+# St. Ananias the Priest, Peter and their 7 Companions in Phonecia
+562dfddf | القديس حنانيا الكاهن وبطرس ورفاقهما الـ 7 في فينيقية
+
+# St. Ephrem the Syrian
+2f16cb3b | القديس أفرام السرياني
+
+# St. Thomas Aquinas
+55353905 | القديس توما الأكويني
+
+# St. Barsamaya, Bishop of Edessa
+7092d9ef | القديس برسميا، أسقف الرها
+
+# St. Tryphon of Lampsacus and his Companions
+33c7a008 | القديس تريفن اللمبساكي ورفاقه
+
+# St. Simeon the Elder and Anna the Prophetess
+ee9e2cfc | القديس سمعان الشيخ وحنّة النبية
+
+# St. Agatha of Sicily
+b8730954 | القديسة أغاثا الصقلية
+
+# St. Dorothy of Caesarea
+e0c9faa0 | القديسة دوروثيا القيصرية
+
+# St. Parthenios, Bishop of Lampsacus
+1f9770fe | القديس برثانيوس، أسقف لمبساكا
+
+# St. Theodore the Great, Stratelates (The Commander)
+c5a12425 | القديس ثيودوروس الكبير، قائد الجيش
+
+# St. Josephine Bakhita
+80671f5d | القديسة جوزفين بخيتة
+
+# St. Scholastica, Sister of St. Benedict
+c723f254 | القديسة سكولاستيكا، أخت القديس مبارك
+
+# St. Blaise, Bishop of Sebaste
+2b7ccbdf | القديس بلاسيوس، أسقف سبسطية
+
+# St. Meletius, Patriarch of Antioch
+4623ce2f | القديس ملاتيوس، بطريرك أنطاكية
+
+# St. Martinian the Ascetic
+5a9ecc19 | القديس مرتينيانوس الناسك
+
+# Sts. Cyril and Methodius, Apostles to the Slavs
+119fada1 | القديسان كيرلس وميثوديوس، رسولا الصقالبة
+
+# St. Eusebius of Cyrrhus, the Hermit
+d365ab5d | القديس أفسابيوس القورشي الناسك
+
+# St. Pamphilus and his Companions
+34d8358f | القديس بمفيلوس ورفاقه
+
+# St. Theodore Tyro (The Soldier) of Amasea
+4afb0da4 | القديس ثيودوروس التيروني (الجندي) الأماسي
+
+# Sts. Tyranno, Silvanus, Zenobuis and their Companions, Martyrs of Tyre
+8a07e64f | القديسون تيرانيون وسلوانس وزينوبيوس ورفاقهم، شهداء صور
+
+# St. James, the Hermit of Cyrrhus, Disciple of St. Maron
+90862bc6 | القديس يعقوب، الناسك القورشي، تلميذ القديس مارون
+
+# Sts. Francisco and Jacinta Marto
+dce48df5 | القديسان فرنسيسكو وياسينتا مارتو
+
+# St. Peter Damian
+49d5348f | القديس بطرس داميانوس
+
+# The Establishment of the Chair of St. Peter the Apostle
+2875ba25 | تأسيس كرسي القديس بطرس الرسول
+
+# Bl. Bechara Abou Mrad
+d25944b2 | الطوباوي بشارة أبو مراد
+
+# St. Polycarp, Bishop of Smyrna
+59716968 | القديس بوليكاربوس، أسقف سميرنا
+
+# The Discovery of the Head of St. John the Baptist
+81b398ab | وجود رأس القديس يوحنا المعمدان
+
+# St. Tarasuis, Patriarch of Constantinople
+1d5e0e6a | القديس طاراسيوس، بطريرك القسطنطينية
+
+# St. Porphyrius, Bishop of Gaza
+35f4c922 | القديس برفيريوس، أسقف غزة
+
+# St. Thalaleus, the Hermit of Cyrrhus
+173bd171 | القديس ثلالاوس، الناسك القورشي
+
+# St. Gregory of Narek
+56bcb361 | القديس غريغوريوس الناريكي
+
+# St. Basiliscus of Armenia and his two Companions
+d77636b1 | القديس باسيليسكس الأرمني ورفيقاه
+
+# St. Gerasimus of the Jordan
+6195fb3d | القديس جراسيموس الأردني
+
+# St. Theodore and his 42 Companions in Phrygia
+b016f082 | القديس ثيودوروس ورفاقه الـ 42 في فريجيا
+
+# The Seven Sleepers of Ephesus
+f54dc786 | الفتية السبعة الراقدون في أفسس
+
+# St. Theophylactus, Bishop of Nicomedia
+55d055d7 | القديس ثيوفيلكتس، أسقف نيقوميدية
+
+# Pope St. Gregory the Great (+604)
+e881d8d7 | البابا القديس غريغوريوس الكبير (+604)
+
+# St. Christina of Persia
+6477dc07 | القديسة خريستينا الفارسية
+
+# St. Nicephorus, Patriarch of Constantinople
+9b399153 | القديس نيكيفوروس، بطريرك القسطنطينية
+
+# St. Louise de Marillac
+bc4d9b3a | القديسة لويز دو مارياك
+
+# St. Papas of Lyconia
+7fbdb8c4 | القديس باباس الليكاوني
+
+# St. Alexis (Risha), the Man of God
+9217ea0a | القديس ألكسيس (ريشا)، رجل الله
+
+# St. Patrick of Ireland
+f23198b0 | القديس باتريك الإيرلندي
+
+# St. Cyril, Bishop of Jerusalem
+d856b516 | القديس كيرلس، أسقف أورشليم
+
+# The Temptation of Jesus in the Wilderness
+a238bee3 | تجربة يسوع في البرية
+
+# St. James the Confessor, Bishop of Catania
+7b745ac7 | القديس يعقوب المعترف، أسقف قطانيا
+
+# St. Lea of Rome
+63adca75 | القديسة ليا الرومانية
+
+# The Annunciation to Mary, Mother of God
+e657ac39 | بشارة مريم والدة الإله
+
+# St. Hilarion the New, Abbot of Pelekete, and his Companions
+153245e6 | القديس إيلاريون الجديد، رئيس دير بيليكيتي، ورفاقه
+
+# St. Cyril, Deacon of Baalbek
+d7ea4918 | القديس كيرلس، شماس بعلبك
+
+# Righteous Joseph, Son of the Old Testament Patrarch Jacob
+dab45dcc | يوسف الصدّيق، ابن يعقوب أبي الآباء في العهد القديم
+
+# St. Amphianus, and his Brother, St. Aedesius
+8712d47e | القديس أمفيانوس وأخوه القديس إديسيوس
+
+# Pope St. Sixtus I (+125)
+f1890d73 | البابا القديس سكستوس الأول (+125)
+
+# St. Isidore, Bishop of Seville
+178ac9c8 | القديس إيسيذوروس، أسقف إشبيلية
+
+# St. Hypomone
+308ee69f | القديسة هيبوموني
+
+# St. Eutychius, Patriarch of Constantinople
+3a1d2c4e | القديس أفتيشيوس، بطريرك القسطنطينية
+
+# Sts. Epaphroditus and Herodion, two of the 72 Disciples
+917e5a71 | القديسان أبفرودتس وهيروديون، اثنان من التلاميذ الـ 72
+
+# St. Eupsychius at Caesarea in Cappadocia
+a5629547 | القديس أفبسيخيوس في قيصرية كبادوكية
+
+# St. Terrence of Carthage and his Companions
+6266b989 | القديس ترنتيوس القرطاجي ورفاقه
+
+# St. Antipas, Bishop of Pergamon
+0ce79a48 | القديس أنتيباس، أسقف برغامس
+
+# St. Gemma Galgani
+a672d37a | القديسة جيما غالغاني
+
+# St. Joseph Moscati
+bfc66ee8 | القديس يوسف موسكاتي
+
+# St. Hermengild the King
+1fb52052 | القديس هرمنجلد الملك
+
+# Pope St. Martin I
+9a6dc163 | البابا القديس مرتينوس الأول
+
+# St. Sabas the Goth
+2ccea1fb | القديس سابا القوطي
+
+# Pope St. Agapitus I (+536)
+cc45daf1 | البابا القديس أغابيتوس الأول (+536)
+
+# St. Cosmas, Bishop of Chalcedon and his Companion, St. Auxentius
+c3f63c55 | القديس قزما، أسقف خلقيدونية، ورفيقه القديس أفكسنديوس
+
+# Pope St. Leo IX (+1054)
+948ba553 | البابا القديس لاون التاسع (+1054)
+
+# St. Anselm, Bishop of Canterbury
+ba6b8879 | القديس أنسلموس، أسقف كانتربري
+
+# St. George the Great Martyr
+84417c38 | القديس جاورجيوس العظيم في الشهداء
+
+# St. Saba Stratelates (The Commander)
+fca52ea8 | القديس سابا قائد الجيش
+
+# St. Basil, Bishop of Amasea
+7e8fee84 | القديس باسيليوس، أسقف أماسيا
+
+# Pope St. Anacletus (Cletus) (+88)
+a277931e | البابا القديس أناكليتوس (كليتوس) (+88)
+
+# St. Simeon, Bishop of Jerusalem, one of the 72 Disciples
+3e88c14a | القديس سمعان، أسقف أورشليم، أحد التلاميذ الـ 72
+
+# Sts. Jason and Sosipater, two of the 72 Disciples
+ce806b84 | القديسان ياسون وسوسيباترس، اثنان من التلاميذ الـ 72
+
+# St. Gianna Molla
+a4d2c126 | القديسة جيانا مولا
+
+# St. Catherine of Siena
+29642ede | القديسة كاترينا السيانية
+
+# St. James the Apostle, the Greater, Son of Zebedee
+ebf05031 | القديس يعقوب الرسول الكبير، ابن زبدى
+
+# St. Joseph the Worker
+198163a5 | القديس يوسف العامل
+
+# Bl. Estephan Douaihy, Maronite Patriarch
+4d992a08 | الطوباوي البطريرك إسطفان الدويهي، البطريرك الماروني
+
+# St. Pelagia of Tarsus
+67d5d7d0 | القديسة بيلاجيا الطرسوسية
+
+# St. Irene of Persia
+7b45107c | القديسة إيريني الفارسية
+
+# Righteous Job
+54eb1ab5 | أيوب الصدّيق
+
+# St. Acacius of Cappadocia, the Centurion
+c26719b9 | القديس أكاكيوس الكبادوكي، قائد المئة
+
+# St. John the Apostle and Evangelist (Pilgrimage to his Tomb in Ephesus)
+12382f3f | القديس يوحنا الرسول والإنجيلي (الحج إلى قبره في أفسس)
+
+# St. Arsenius the Great, Teacher of Kings
+c860fda4 | القديس أرسانيوس الكبير، معلّم الملوك
+
+# St. Simon the Apostle of Cana
+4884e544 | القديس سمعان الرسول القانوي
+
+# St. John of Avila
+27822743 | القديس يوحنا الأفيلي
+
+# St. Mocius, Priest of Amphipolis in Macedonia
+6e644242 | القديس موكيوس، كاهن أمفيبوليس في مكدونية
+
+# St. Epiphanius, Bishop of Salamis in Cyprus
+d2e1dd0e | القديس أبيفانيوس، أسقف سلامينا في قبرص
+
+# St. Addai, one of the 72 Disciples
+6474db7d | القديس أدّاي، أحد التلاميذ الـ 72
+
+# St. Isidore of Chios
+8d6535c6 | القديس إيسيذوروس الخيوسي
+
+# St. Simon Stock
+b52004cc | القديس سمعان ستوك
+
+# Sts. Andronicus and Junia
+0f5105c3 | القديسان أندرونيكس ويونيا
+
+# St. Theodotos of Ancrya and the 7 Virgin-Martyrs
+668edf3c | القديس ثيودوتس الأنقيري والعذارى الشهيدات الـ 7
+
+# Sts. Philoterus, Kyriaca of Nicomedia and their Companions
+f2254801 | القديسون فيلوثيروس وكرياكي النيقوميدية ورفاقهما
+
+# St. Constantine the Emperor and his Mother St. Helen
+27d7c31a | القديس قسطنطين الملك وأمه القديسة هيلانة
+
+# Sts. Emilius (Emile) and Castus of Africa
+339e6226 | القديسان إميليوس وكاستوس الأفريقيان
+
+# St. Jeanne-Antide Thouret
+ee5a271f | القديسة جان أنتيد توريه
+
+# St. Simeon the Stylite, the Younger
+7a7b4605 | القديس سمعان العمودي الصغير
+
+# St. Bede the Venerable
+e0c5bd21 | القديس بيدا المكرّم
+
+# St. Philip Neri
+06191ec9 | القديس فيليبو نيري
+
+# St. Augustine, Bishop of Canterbury
+9ce08b35 | القديس أغسطينوس، أسقف كانتربري
+
+# St. Heliconis (Helikonida) of Thessalonica
+5f8b172a | القديسة هيليكونيس التسالونيكية
+
+# St. Joan of Arc
+47dccd0c | القديسة جان دارك
+
+# St. Petronilla of Rome, Spiritual Daughter of St. Peter the Apostle
+426a3afd | القديسة بترونيلا الرومانية، الابنة الروحية للقديس بطرس الرسول
+
+# St. Metrophanes, Patriarch of Constantinople
+15dc1e4b | القديس مِتروفانيس، بطريرك القسطنطينية
+
+# Bl. Elias Howayek, Maronite Patriarch
+e078d8f9 | الطوباوي البطريرك إلياس الحويك، البطريرك الماروني
+
+# Righteous Susanna the Judean
+1632caed | الصدّيقة سوسنّة اليهودية
+
+# St. Melania the Elder
+e7a091a0 | القديسة ميلانيا الكبرى
+
+# Sts. Fortunatus, Akhaikos and Stephanas, three of the 72 Disciples
+3e622a10 | القديسون فرتوناتوس وأخائيكوس واستفاناس، ثلاثة من التلاميذ الـ 72
+
+# St. Timothy, Bishop of Prusa
+1a95fd01 | القديس تيموثاوس، أسقف بروسة
+
+# Bls. Thomas Saleh and Leonard Melki
+77ee3965 | الطوباويان توما صالح وليونار ملكي
+
+# St. Bartholomew the Apostle
+b1d5b862 | القديس برتلماوس الرسول
+
+# St. Ignatius Maloyan
+fc7361cf | القديس إغناطيوس مالويان
+
+# St. Onuphrius the Great
+b36813b2 | القديس أونوفريوس الكبير
+
+# St. Aquilina of Jbeil (Byblos)
+4746b86d | القديسة أكيلينا الجبيلية (بيبلوس)
+
+# St. Anthony of Padua
+0cca3b1c | القديس أنطونيوس البادوي
+
+# St. Tikhon the Wonderworker, Bishop of Amathus in Cyprus
+0990a255 | القديس تيخن العجائبي، أسقف أماثوس في قبرص
+
+# Sts. Manuel, Sabel and Ismael of Persia
+301db0b4 | القديسون مانوئيل وصابيل وإسماعيل الفرس
+
+# St. Leontius of Tripoli and his two Companions
+e7fc820b | القديس لاونديوس الطرابلسي ورفيقاه
+
+# St. Jude Thaddeus (Laba) the Apostle
+6c1778a6 | القديس يهوذا تدّاوس (لبّا) الرسول
+
+# St. Judas (Barsabbas), one of the 72 Disciples
+9d852eb6 | القديس يهوذا (برسابا)، أحد التلاميذ الـ 72
+
+# St. Julian of Tarsus in Cilicia
+9ff47d16 | القديس يوليانوس الطرسوسي في كيليكية
+
+# St. Eusebius (Hawshab), Bishop of Samosata
+c01a324e | القديس أفسابيوس (حوشب)، أسقف سميساط
+
+# Sts. John Fisher, Bishop of Rochester, and Thomas More
+927c6b87 | القديسان يوحنا فيشر، أسقف روتشستر، وتوما مور
+
+# St. Agrippina of Rome
+78b2cd51 | القديسة أغريبينا الرومانية
+
+# St. Febronia of Nisibis
+3f02790c | القديسة فبرونيا النصيبينية
+
+# St. David the Dendrite of Thessalonica
+7387b3cb | القديس داود الساكن في الشجرة التسالونيكي
+
+# St. Samson the Hospitable of Constaninople
+cddc0f4b | القديس شمشون المضيف القسطنطيني
+
+# St. Irenaeus, Bishop of Lyons
+b94de0dd | القديس إيريناوس، أسقف ليون
+
+# Sts. Cosmas and Damian of Rome
+cc279a3b | القديسان قزما ودميانوس الرومانيان
+
+# St. Juvenal, Patrarch of Jerusalem
+220fd270 | القديس يوفيناليوس، بطريرك أورشليم
+
+# St. Hyacinth of Caesarea in Cappadocia
+b8791129 | القديس ياكينثوس القيصري الكبادوكي
+
+# St. Cyrilla of Cyrene in Libya
+5e51415f | القديسة كيرلّا القيروانية في ليبيا
+
+# Sts. Aquila and Priscilla
+3dc57ec3 | القديسان أكيلا وبريسكلا
+
+# St. Pancratius, Bishop of Taormina in Sicily
+8e8685d4 | القديس بنكراتيوس، أسقف تافرومينيون في صقلية
+
+# The Three Massabki Brothers, Francis, Abdel-Mooti and Raphael
+b0486b90 | الإخوة المسابكيون الثلاثة، فرنسيس وعبد المعطي وروفائيل
+
+# St. Benedict of Nursia
+4db6fa0b | القديس مبارك النورسي
+
+# Sts. Louis and Zélie Martin, Parents of St. Thérèse of the Child Jesus
+bf0684f4 | القديسان لويس وزيلي مارتن، والدا القديسة تريزيا الطفل يسوع
+
+# St. Serapion of Alexandria
+2e57ff7f | القديس سرابيون الإسكندري
+
+# St. Justus of Rome
+4034face | القديس يوستوس الروماني
+
+# St. Kyriakos and his Mother, St. Julitta
+1b1c80fe | القديس قرياقس وأمه القديسة يوليطا
+
+# St. Marina of Qannoubine
+c4803e79 | القديسة مارينا القنوبينية
+
+# St. Symphorosa and her Seven Sons
+37cfd7a0 | القديسة سمفوروسا وأبناؤها السبعة
+
+# St. Macrina the Younger, Sister of St. Basil the Great and St. Gregory of Nyssa
+ef0e4514 | القديسة مكرينا الصغرى، أخت القديس باسيليوس الكبير والقديس غريغوريوس النيصصي
+
+# Elias (Elijah) the Prophet
+74ed619e | إيليا النبي
+
+# St. Simeon Salus (The Fool) of Homs and St. John
+5ea6d9b5 | القديس سمعان المتباله الحمصي والقديس يوحنا
+
+# St. Nohra of Smar Jbeil
+7281f2d2 | القديس نهرا من سمار جبيل
+
+# St. Anne, Mother of Mary, Mother of God
+cb515ac9 | القديسة حنّة، أم مريم والدة الإله
+
+# St. Hermolaus of Nicomedia and his Companions
+12be9d11 | القديس هرمولاوس النيقوميدي ورفاقه
+
+# St. Panteleimon (Pantaleon or Asya)
+b048a03d | القديس بندلايمون (آسيا)
+
+# Sts. Prochorus, Nicanor, Timon, Parmenas and Nicholas, of the Seven Deacons in Jerusalem
+8f058066 | القديسون بروخورس ونيكانور وتيمن وبرميناس ونيقولاوس، من الشمامسة السبعة في أورشليم
+
+# St. Julitta (Ya'ta) of Caesarea
+f56babbd | القديسة يوليطا (يعطا) القيصرية
+
+# St. Martha, the Sister of St. Lazarus
+e2a87965 | القديسة مرتا، أخت القديس لعازر
+
+# Sts. Silas, Silvanus, Crescens, Epenetus and Andronicus, five of the 72 Disciples
+e23f9267 | القديسون سيلا وسلوانس وكريسكيس وأبينتوس وأندرونيكس، خمسة من التلاميذ الـ 72
+
+# St. Peter Chrysologus
+4a3f554e | القديس بطرس خريزولوغوس
+
+# The 350 Martyrs
+193940ba | الشهداء الـ 350
+
+# Righteous Shmouni and her Seven Sons
+679254f6 | الصدّيقة شموني وأبناؤها السبعة
+
+# St. Alphonsus Maria de Liguori
+616aab32 | القديس ألفونس ماريا دي ليغوري
+
+# St. Frumentius of Tyre, Apostle and Bishop of Ethiopia
+603f7eaf | القديس فرومنتيوس الصوري، رسول الحبشة وأسقفها
+
+# David the King and Prophet
+7bba9e72 | داود الملك والنبي
+
+# Sts. Dalmatus, Isacc and Faustus
+e000d3df | القديسون دلماتوس وإسحق وفافستوس
+
+# St. Doumit (Dometius or Domitius)
+865dc516 | القديس ضومط (ذوميطيوس)
+
+# St. Dominic de Guzman
+9291943c | القديس عبد الأحد دي غوزمان
+
+# St. Mary MacKillop
+fac56a3d | القديسة ماري ماكيلوب
+
+# St. Matthias the Apostle
+ee34ca22 | القديس متيا الرسول
+
+# St. Lawrence the Deacon
+28028234 | القديس لورنسيوس الشماس
+
+# St. Abraham (Shaina) the Brigand
+9749ec2b | القديس أبراهام (شيني) اللص
+
+# St. Maximilian Kolbe
+3f2bb2f1 | القديس مكسيميليان كولبي
+
+# St. Diomedes the Physician, of Tarsus
+38d56c72 | القديس ذيوميذيس الطبيب الطرسوسي
+
+# Sts. Florus and Laurus of Illyria
+b055a7de | القديسان فلوروس ولافروس الإيليريان
+
+# St. Andrew Stratelates (The Commander) and his Companions
+2793572b | القديس أندراوس قائد الجيش ورفاقه
+
+# St. Bernard of Clairvaux
+e176953a | القديس برنردوس الكليرفوي
+
+# St. Lukianos of Baalbek
+5a9b06e1 | القديس لوقيانوس البعلبكي
+
+# Righteous Abraham, Isaac and Jacob, Old Testament Patriarchs
+cd6e2db4 | الصدّيقون إبراهيم وإسحق ويعقوب، آباء العهد القديم
+
+# St. Rose of Lima
+603b01ba | القديسة روزا الليمية
+
+# St. Titus, Bishop of Crete, one of the 72 Disciples
+5c56a8c5 | القديس تيطس، أسقف كريت، أحد التلاميذ الـ 72
+
+# St. Louis IX, King of France
+e4ca5f4b | القديس لويس التاسع، ملك فرنسا
+
+# St. Adrian, his Wife, St. Natalia, and their Companions at Nicomedia
+6e75c811 | القديس أدريانوس وزوجته القديسة ناتاليا ورفاقهما في نيقوميدية
+
+# St. Mary of Jesus Crucified Baouardy
+454322fd | القديسة مريم يسوع المصلوب بواردي
+
+# St. Monica, Mother of St. Augstine
+a4cab091 | القديسة مونيكا، أم القديس أغسطينوس
+
+# St. Pimen (Poemen) the Hermit
+b6bc1048 | القديس بيمن الناسك
+
+# St. Augustine, Bishop of Hippo
+aa171291 | القديس أغسطينوس، أسقف هيبونا
+
+# The Beheading of St. John the Baptist
+caa13245 | قطع رأس القديس يوحنا المعمدان
+
+# Bl. Flavinaus Mikhael Melki
+65891302 | الطوباوي فلافيانوس ميخائيل ملكي
+
+# Bl. Estephan Nehme
+8f2fb867 | الطوباوي إسطفان نعمه
+
+# St. Abda, Bishop of Kashkar, and his Companions
+ac4e49ff | القديس عبدا، أسقف كشكر، ورفاقه
+
+# St. Simeon the Stylite, the Elder, Head of the Stylites
+ea06136c | القديس سمعان العمودي الكبير، رأس العموديين
+
+# St. Mammas the Great Martyr of Caesarea in Cappadocia
+2b751a47 | القديس ماما العظيم في الشهداء القيصري الكبادوكي
+
+# St. Theoctistus of Palestine
+e5a67015 | القديس ثيوكتيستوس الفلسطيني
+
+# St. Sharbel of Edessa and his Sister, St. Bebaia
+1fb52492 | القديس شربل الرهاوي وأخته القديسة بيبايا
+
+# The Miracle of St. Michael the Archangel at Colossae
+8a566607 | أعجوبة القديس ميخائيل رئيس الملائكة في كولوسي
+
+# St. Sozon in Cilicia
+9e4c5fa5 | القديس صوزن في كيليكية
+
+# St. Autonomus, Bishop of Italy
+4750c3ab | القديس أفطونومس، أسقف إيطاليا
+
+# St. Sassine (Sisinius), Bishop of Cyzicus
+d997e7ad | القديس ساسين (سيسينيوس)، أسقف كيزيكوس
+
+# The Council of Constantinople III (681)
+96d424ac | مجمع القسطنطينية الثالث (681)
+
+# St. Euphemia of Chalcedon
+dadc81f2 | القديسة أوفيمية الخلقيدونية
+
+# St. Sophia and her 3 Daughters, Faith, Hope and Charity
+6cfd3f52 | القديسة صوفيا وبناتها الـ 3: إيمان ورجاء ومحبة
+
+# St. Hildegard von Bingen
+a8667e37 | القديسة هيلدغارد البنجنية
+
+# St. Robert Bellarmine
+215b4239 | القديس روبرتوس بلرمينوس
+
+# St. Ariadne of Phrygia
+9c299b38 | القديسة أريادني الفريجية
+
+# St. Januarius, Bishop of Benevento
+52efea9a | القديس ينواريوس، أسقف بنفنتو
+
+# St. Eustathius and his Wife, St. Theopiste, and their Children
+784a64ec | القديس أوستاتيوس وزوجته القديسة ثيوبستي وأولادهما
+
+# St. Phocas (Fawqa), Bishop of Sinope
+840d9ee4 | القديس فوقا، أسقف سينوب
+
+# The Conception of St. John the Baptist in the womb of St. Elizabeth
+996a325a | الحبل بالقديس يوحنا المعمدان في حشا القديسة أليصابات
+
+# St. Pio of Pietrelcina (Padre Pio)
+d45a4b29 | القديس بيو من بيترلشينا (بادري بيو)
+
+# St. Timothy and his Wife, St. Maura
+3f91114e | القديس تيموثاوس وزوجته القديسة مورا
+
+# St. Paphnutius, Bishop of Saida and his Daughter, St. Euphrosyne
+7510d6f5 | القديس بفنوتيوس، أسقف صيدا، وابنته القديسة أفروسينا
+
+# St. John the Apostle and Evangelist
+d73079bd | القديس يوحنا الرسول والإنجيلي
+
+# Baruch the Prophet
+3190a409 | باروك النبي
+
+# St. Kyriakos, known as Rouhanna, the Cantor
+98155cb5 | القديس قرياقس، المعروف بروحانا المرنّم
+
+# St. Gregory the Illuminator of Armenia
+6c4a3ea0 | القديس غريغوريوس منوّر أرمينيا
+
+# St. Thérèse of the Child Jesus
+cc2fa567 | القديسة تريزيا الطفل يسوع
+
+# The Guardian Angels
+7d39d65b | الملائكة الحرّاس
+
+# St. Theodora Guérin
+46dd6d0c | القديسة ثيودورا غيران
+
+# St. Faustina Kowalska
+915f5412 | القديسة فوستينا كوالسكا
+
+# Sts. Sergius (Sarkis) and Bacchus
+49cc0751 | القديسان سرجيوس (سركيس) وباخوس
+
+# St. James the Apostle, the Lesser, Son of Alphaeus
+8e073f75 | القديس يعقوب الرسول الصغير، ابن حلفى
+
+# St. John Henry Newman
+b162e654 | القديس جون هنري نيومن
+
+# St. Eulampius, his Sister, St. Eulampia, and their Companions
+ac19b01a | القديس أفلمبيوس وأخته القديسة أفلمبيا ورفاقهما
+
+# The Second Council of Nicaea (787) and the Miracle of the Icon of Christ in Beirut
+d4100284 | مجمع نيقية الثاني (787) وأعجوبة أيقونة المسيح في بيروت
+
+# St. Tarachos (Edno) and his two Companions
+c004c357 | القديس طراخس (إدنو) ورفيقاه
+
+# St. Carlo Acutis
+ac4ad81a | القديس كارلو أكوتيس
+
+# Sts. Carpus, Papylus, and their Companions
+39a71c0a | القديسون كاربوس وبابيلوس ورفاقهما
+
+# Pope St. Callixtus I (+222)
+a5367a7c | البابا القديس كالكستوس الأول (+222)
+
+# St. Teresa of Avila
+75014b68 | القديسة تريزا الأفيلية
+
+# St. Isaiah of Aleppo
+ebe26634 | القديس أشعيا الحلبي
+
+# St. Margaret Mary Alacoque
+e706b655 | القديسة مرغريتا مريم ألاكوك
+
+# Sts. Cosmas and Damian of Arabia
+d97042b0 | القديسان قزما ودميانوس العربيان
+
+# St. Heron (Herodion), Patriarch of Antioch
+c5320b11 | القديس هيرون (هيروديون)، بطريرك أنطاكية
+
+# St. Artemius (Shallita)
+8c2228c1 | القديس أرتاميوس (شليطا)
+
+# St. Hilarion of Tabatha, Disciple of St. Anthony the Great
+8e1591a1 | القديس هيلاريون الطباتي، تلميذ القديس أنطونيوس الكبير
+
+# St. Ignatius, Patriarch of Constantinople (+877)
+ff1e94d4 | القديس إغناطيوس، بطريرك القسطنطينية (+877)
+
+# St. Arethas (Hares) and his Companions
+cfbd5158 | القديس الحارث ورفاقه
+
+# St. Chrysanthus, his Wife, St. Daria, and their Companions
+075f112e | القديس خريسنثوس وزوجته القديسة داريا ورفاقهما
+
+# St. Demetrius of Thessaloniki and his Companions
+2956d292 | القديس ديمتريوس التسالونيكي ورفاقه
+
+# Pope St. Evaristus (+108)
+ee44ad96 | البابا القديس أفاريستوس (+108)
+
+# St. Terence, his Wife, St. Neonila, and their Children
+edcc744b | القديس ترنتيوس وزوجته القديسة نيونيلا وأولادهما
+
+# St. Serapion, Patriarch of Antioch (+212)
+2f4985fb | القديس سرابيون، بطريرك أنطاكية (+212)
+
+# St. Zenobius and his Sister, St. Zenobia
+1be890ca | القديس زينوبيوس وأخته القديسة زينوبيا
+
+# Sts. Cosmas and Damian of Asia Minor
+6ed73c44 | القديسان قزما ودميانوس من آسيا الصغرى

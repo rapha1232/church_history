@@ -187,6 +187,9 @@ def lect_en():
     for k in ('r', 'd'):                                # the Orthodox commemorations of the day ("Prophet Malachi")
         for r in l2['orth'][k]:
             if len(r) > 7: add(r[7])
+    for a in m['a']:                                    # the Maronite "also remembered" saints, without the rank letters
+        for p in a.split(' · '):                         # (", M", ", C") and the "(USA)"/"(Canada)" tags, which the page keeps
+            add(re.sub(r' \((?:USA|Canada)\)', '', re.sub(r'(?:, (?:M|C|D|V|Ap|Ev|An))+$', '', p)))
     return en
 
 def lect(lang):

@@ -1674,12 +1674,23 @@ function maroDay(d){
   return {t: e ? e[0] : "", r: e ? e[1] : [], season: MARO.seasons[row[i + 1]] || "", alt: MARO.a[row[i + 2]] || "", exact: !!row[i + 3]};
 }
 function maroLabels(n){ return n >= 3 ? ["Old Testament"].concat(Array(n - 2).fill("Epistle")).concat(["Gospel"]) : n === 2 ? ["Epistle", "Gospel"] : ["Reading"]; }
+/* the "also remembered" list: each saint's name translated (content/l10n/lect), the rank letters as words, the (USA)/(Canada) tag kept */
+var MARO_RANK = {M: "martyr", C: "confessor", D: "doctor", V: "virgin", Ap: "apostle", Ev: "evangelist", An: "angel"};
+function maroAlt(s){
+  if(!lxLang()) return s;
+  return s.split(" · ").map(function(p){
+    var codes = (p.match(/(?:, (?:M|C|D|V|Ap|Ev|An))+$/) || [""])[0], rest = p.slice(0, p.length - codes.length),
+        reg = (rest.match(/ \((?:USA|Canada)\)/) || [""])[0], base = rest.replace(reg, ""), t = lx(base);
+    if(t === base) return p;
+    return t + reg + codes.split(", ").filter(Boolean).map(function(c){ return (lxLang() === "ar" ? "، " : ", ") + trs(MARO_RANK[c]); }).join("");
+  }).join(" · ");
+}
 function maroHTML(o){
   if(!o) return '<p class="vs-none">'+esc(trs("This date is outside the years of the Maronite calendar data (2023 to 2040)."))+'</p>';
   var L = maroLabels(o.r.length);
   var h = '<div class="lc-meta"><span>'+esc(lx(o.season))+'</span>'+(new Date(st.ld ? st.ld + "T00:00:00" : Date.now()).getDay() === 0 ? '<span>'+esc(trs("Sunday"))+'</span>' : "")+'</div>'+(o.t ? '<h4 class="lc-t">'+esc(lx(o.t))+'</h4>' : "");
   h += '<ul class="lc-l">'+(o.r.length ? o.r.map(function(r, i){ var alt = /^or /.test(r); return '<li><span>'+esc(trs(alt ? "or" : L[i]))+'</span>'+lectRef(r.replace(/^or /, ""))+'</li>'; }).join("") : '<li>'+esc(trs("The calendars this is drawn from have no readings for this day; see your parish calendar."))+'</li>')+'</ul>';
-  if(o.alt) h += '<p class="lc-o">'+esc(trs("Also remembered"))+'</p><p class="lc-s">'+esc(o.alt)+'</p>';
+  if(o.alt) h += '<p class="lc-o">'+esc(trs("Also remembered"))+'</p><p class="lc-s">'+esc(maroAlt(o.alt))+'</p>';
   if(!o.exact) h += '<p class="cmp-note">'+esc(trs("Worked out from the rules of the Maronite year: the eparchy has not printed a calendar for this date yet, and local transfers of feasts may differ."))+'</p>';
   return h;
 }

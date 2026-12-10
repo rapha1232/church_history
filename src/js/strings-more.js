@@ -781,5 +781,12 @@ HCCSettings.add({
 "Easter Triduum": ["Triduo pascual", "Tríduo pascal", "Triduum pascal", "الثلاثية الفصحية"],
 "Anglican (BCP)": ["Anglicana (BCP)", "Anglicana (BCP)", "Anglicane (BCP)", "الأنغليكاني (كتاب الصلاة المشتركة)"],
 "Sunday": ["Domingo", "Domingo", "Dimanche", "الأحد"],
+"martyr": ["mártir", "mártir", "martyr", "شهيد"],
+"confessor": ["confesor", "confessor", "confesseur", "معترف"],
+"doctor": ["doctor de la Iglesia", "doutor da Igreja", "docteur de l’Église", "معلّم الكنيسة"],
+"virgin": ["virgen", "virgem", "vierge", "بتول"],
+"apostle": ["apóstol", "apóstolo", "apôtre", "رسول"],
+"evangelist": ["evangelista", "evangelista", "évangéliste", "إنجيلي"],
+"angel": ["ángel", "anjo", "ange", "ملاك"],
 });
 })();
