@@ -180,7 +180,7 @@ function renderSeries(){
   var started = Object.keys(W).filter(function(id){ return EP[id] && W[id].p > 0.02 && W[id].p < 0.95; }).sort(function(x, y){ return (W[y].t || 0) - (W[x].t || 0); })[0];
   var html = '<p class="eyebrow">The Series</p><h2>Fifteen seasons</h2><p class="lede">The story of the Church from ancient Israel to today, in short episodes. Each season opens with an overview; each episode takes a few minutes.</p>' +
     '<div class="ed21-acts">' + (started ? '<a class="btn-sm pri" href="#'+started+'">Continue: '+esc(EP[started].t)+'</a>' : '<a class="btn-sm pri" href="#i-1">Start from the beginning</a>') +
-    '<button type="button" class="btn-sm" data-ed21="toc">All chapters</button><a class="btn-sm" href="#method">Method and sources</a>' + ($("#allBtn") ? '<button type="button" class="btn-sm" data-ed21="all">Read everything on one page</button>' : "") + '</div>';
+    '<button type="button" class="btn-sm" data-ed21="toc">All chapters</button><a class="btn-sm" href="#method">'+esc(t("Method and sources"))+'</a>' + ($("#allBtn") ? '<button type="button" class="btn-sm" data-ed21="all">Read everything on one page</button>' : "") + '</div>';
   html += '<ol class="ed21-seasons">' + SE.filter(function(s){ return /^vol-[ivx]+$/.test(s.id); }).map(function(s, i){
     var inf = seasonInfo(s), done = (s.e || []).filter(function(id){ return W[id] && W[id].p >= 0.95; }).length;
     return '<li><a href="#'+s.id+'"><span class="ed21-sim">' + (inf.img ? '<img src="'+esc(inf.img)+'" alt="" loading="lazy" decoding="async">' : "") + '<b>'+esc(roman(i + 1))+'</b></span>' +

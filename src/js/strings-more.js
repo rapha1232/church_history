@@ -788,5 +788,13 @@ HCCSettings.add({
 "apostle": ["apóstol", "apóstolo", "apôtre", "رسول"],
 "evangelist": ["evangelista", "evangelista", "évangéliste", "إنجيلي"],
 "angel": ["ángel", "anjo", "ange", "ملاك"],
+"Skip to content": ["Saltar al contenido", "Saltar para o conteúdo", "Aller au contenu", "انتقل إلى المحتوى"],
+"The tabs have changed: Today, Bible, Pray, Library and You.": ["Las pestañas han cambiado: Hoy, Biblia, Orar, Biblioteca y Tú.", "Os separadores mudaram: Hoje, Bíblia, Orar, Biblioteca e Você.", "Les onglets ont changé : Aujourd’hui, Bible, Prier, Bibliothèque et Vous.", "تغيّرت الألسنة: اليوم، الكتاب المقدس، صلاة، المكتبة، أنت."],
+"What moved": ["Qué se movió", "O que mudou de lugar", "Ce qui a bougé", "ما الذي انتقل"],
+"Every page is still here, at the same address.": ["Todas las páginas siguen aquí, en la misma dirección.", "Todas as páginas continuam aqui, no mesmo endereço.", "Toutes les pages sont toujours là, à la même adresse.", "كل صفحة ما زالت هنا، في العنوان نفسه."],
+"Home is now Today: your day first, then the story.": ["Inicio ahora es Hoy: primero tu día, después la historia.", "O Início é agora Hoje: primeiro o seu dia, depois a história.", "L’accueil devient Aujourd’hui : votre journée d’abord, puis l’histoire.", "الرئيسية صارت «اليوم»: يومك أولًا، ثم القصة."],
+"The Series is the first shelf of Library.": ["La Serie es el primer estante de Biblioteca.", "A Série é a primeira prateleira da Biblioteca.", "La Série est le premier rayon de la Bibliothèque.", "السلسلة هي أول رفّ في المكتبة."],
+"Prayers have their own tab, Pray, with the calendar.": ["Las oraciones tienen su propia pestaña, Orar, con el calendario.", "As orações têm o seu próprio separador, Orar, com o calendário.", "Les prières ont leur propre onglet, Prier, avec le calendrier.", "للصلوات لسانها الخاص، «صلاة»، مع التقويم."],
+"Studies, the notebook, plans, bookmarks and Settings are under You.": ["Los estudios, el cuaderno, los planes, los marcadores y los Ajustes están en Tú.", "Os estudos, o caderno, os planos, os marcadores e as Definições estão em Você.", "Les études, le carnet, les plans, les signets et les Réglages sont sous Vous.", "الدراسات والدفتر والخطط والإشارات والإعدادات موجودة تحت «أنت»."],
 });
 })();
