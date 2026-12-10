@@ -1,7 +1,6 @@
 package org.hcc.history
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
@@ -12,16 +11,19 @@ import android.content.pm.PackageInstaller
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
-import android.widget.ProgressBar
 import android.widget.Toast
 import org.json.JSONObject
 import java.io.File
+import java.lang.ref.WeakReference
 import java.net.HttpURLConnection
 import java.net.URL
 
 /**
  * Free updates without an app store: the app looks at the latest GitHub release, and if it is newer offers to
  * download its APK and hand it to Android's installer. Skipped when an app store installed the app (it updates it).
+ *
+ * The offer, the download and its progress, and any error are shown by the page itself (js/updater.js), through
+ * window.HCCUpdate(state); only the last step, the install confirmation, is Android's own screen.
  */
 object Updater {
     private const val P = "updater"
@@ -29,7 +31,13 @@ object Updater {
         "com.looker.droidify", "com.aurora.store", "com.huawei.appmarket", "com.amazon.venezia", "dev.imranr.obtainium",
         "dev.imranr.obtainium.fdroid", "com.machiav3lli.fdroid", "in.sunilpaulmathew.izzyondroid")
 
-    data class Release(val tag: String, val name: String, val code: Int, val apk: String, val notes: String)
+    data class Release(val tag: String, val name: String, val code: Int, val apk: String, val notes: String, val size: Long)
+
+    @Volatile private var pending: Release? = null      // the version offered
+    @Volatile private var offered: String = ""          // its state for a page that loads after the offer
+    @Volatile private var busy = false                  // a download is running
+    @Volatile private var cancelled = false
+    private var act: WeakReference<MainActivity>? = null
 
     /** "v19", "19.1", "v19.1.0" -> 1900, 1901: the same rule as the release workflow. */
     fun codeOf(tag: String): Int {
@@ -55,41 +63,52 @@ object Updater {
         if (con.responseCode != 200) null else {
             val o = JSONObject(con.inputStream.bufferedReader().readText())
             val assets = o.optJSONArray("assets")
-            var apk = ""
+            var apk = ""; var size = 0L
             for (i in 0 until (assets?.length() ?: 0)) {
                 val a = assets!!.getJSONObject(i)
-                if (a.optString("name").endsWith(".apk")) { apk = a.optString("browser_download_url"); break }
+                if (a.optString("name").endsWith(".apk")) { apk = a.optString("browser_download_url"); size = a.optLong("size"); break }
             }
             val tag = o.optString("tag_name")
-            Release(tag, o.optString("name", tag), codeOf(tag), apk, o.optString("body"))
+            Release(tag, o.optString("name", tag), codeOf(tag), apk, o.optString("body"), size)
         }
     } catch (_: Exception) { null }
 
     private fun newer(r: Release?) = r != null && r.apk.isNotEmpty() && r.code > BuildConfig.VERSION_CODE
 
+    /** Send a state to the page: {"state": ..., ...}. */
+    private fun post(state: String, extra: JSONObject.() -> Unit = {}) {
+        val o = JSONObject().put("state", state).put("current", BuildConfig.VERSION_NAME).apply(extra)
+        if (state == "available") offered = o.toString()
+        act?.get()?.let { if (!it.isFinishing && !it.isDestroyed) it.js("HCCUpdate", o.toString()) }
+    }
+    private fun bind(a: Activity) { if (a is MainActivity) act = WeakReference(a) }
+
+    /** The offer made before the page had loaded (the page asks for it once it is ready), or "". */
+    fun poll(a: Activity): String { bind(a); return if (busy) "" else offered }
+
     /** On app start, at most twice a day. */
     fun checkOnStart(a: Activity) {
+        bind(a)
         if (!enabled(a) || !selfManaged(a)) return
         val p = a.getSharedPreferences(P, 0)
         if (System.currentTimeMillis() - p.getLong("last", 0) < 12 * 3600_000L) return
         p.edit().putLong("last", System.currentTimeMillis()).apply()
         Thread {
             val r = latest()
-            if (newer(r) && p.getString("skip", "") != r!!.tag) a.runOnUiThread { offer(a, r, true) }
+            if (newer(r) && p.getString("skip", "") != r!!.tag) offer(r, true)
         }.start()
     }
 
     /** From Settings: always answers. */
     fun checkNow(a: Activity) {
+        bind(a)
         Thread {
             val r = latest()
-            a.runOnUiThread {
-                when {
-                    r == null -> Toast.makeText(a, a.getString(R.string.upd_offline), Toast.LENGTH_LONG).show()
-                    !newer(r) -> Toast.makeText(a, a.getString(R.string.upd_latest, BuildConfig.VERSION_NAME), Toast.LENGTH_LONG).show()
-                    !selfManaged(a) -> Toast.makeText(a, a.getString(R.string.upd_store), Toast.LENGTH_LONG).show()
-                    else -> offer(a, r!!, false)
-                }
+            when {
+                r == null -> post("offline")
+                !newer(r) -> post("latest")
+                !selfManaged(a) -> post("store")
+                else -> offer(r!!, false)
             }
         }.start()
     }
@@ -105,7 +124,7 @@ object Updater {
             try {
                 val r = latest()
                 if (newer(r) && p.getString("told", "") != r!!.tag) {
-                    p.edit().putString("told", r.tag).apply()
+                    p.edit().putString("told", r.tag).putLong("last", 0).apply()   // the app offers it when opened from the notification
                     val nm = c.getSystemService(NotificationManager::class.java)
                     if (Build.VERSION.SDK_INT >= 26 && nm.getNotificationChannel("update") == null)
                         nm.createNotificationChannel(NotificationChannel("update", c.getString(R.string.upd_channel), NotificationManager.IMPORTANCE_LOW))
@@ -120,51 +139,70 @@ object Updater {
         }.start()
     }
 
-    private fun offer(a: Activity, r: Release, auto: Boolean) {
-        if (a.isFinishing || a.isDestroyed) return
-        val notes = r.notes.lines().filter { it.isNotBlank() }.take(8).joinToString("\n").take(600)
-        val d = AlertDialog.Builder(a)
-            .setTitle(a.getString(R.string.upd_title, r.name))
-            .setMessage(a.getString(R.string.upd_body, BuildConfig.VERSION_NAME) + if (notes.isNotEmpty()) "\n\n$notes" else "")
-            .setPositiveButton(R.string.upd_install) { _, _ -> download(a, r) }
-            .setNegativeButton(R.string.upd_later, null)
-        if (auto) d.setNeutralButton(R.string.upd_skip) { _, _ -> a.getSharedPreferences(P, 0).edit().putString("skip", r.tag).apply() }
-        d.show()
+    private fun offer(r: Release, auto: Boolean) {
+        pending = r
+        val notes = r.notes.lines().map { it.trim() }.filter { it.isNotEmpty() }.take(8).joinToString("\n").take(600)
+        post("available") { put("tag", r.tag).put("name", r.name).put("notes", notes).put("size", r.size).put("auto", auto) }
     }
 
-    private fun download(a: Activity, r: Release) {
-        if (Build.VERSION.SDK_INT >= 26 && !a.packageManager.canRequestPackageInstalls()) {
-            Toast.makeText(a, a.getString(R.string.upd_allow), Toast.LENGTH_LONG).show()
-            try { a.startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + a.packageName))) } catch (_: Exception) { }
-            return
-        }
-        val bar = ProgressBar(a, null, android.R.attr.progressBarStyleHorizontal).apply { isIndeterminate = true; setPadding(48, 24, 48, 24) }
-        val dlg = AlertDialog.Builder(a).setTitle(R.string.upd_downloading).setView(bar).setCancelable(false).show()
+    fun skip(a: Activity, tag: String) { a.getSharedPreferences(P, 0).edit().putString("skip", tag).apply(); offered = "" }
+    fun later() { offered = "" }
+    fun cancel() { cancelled = true }
+
+    /** Allow installs from this app: Android's settings screen for it (the page waits and asks again on return). */
+    fun allow(a: Activity) {
+        try { a.startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + a.packageName))) } catch (_: Exception) { }
+    }
+
+    /** Download the offered version, sending its progress to the page, then hand it to Android's installer. */
+    fun start(a: Activity) {
+        bind(a)
+        val r = pending ?: return post("failed")
+        if (busy) return
+        if (Build.VERSION.SDK_INT >= 26 && !a.packageManager.canRequestPackageInstalls()) return post("allow")
+        val f = File(a.cacheDir, "update-" + r.tag + ".apk")
+        if (f.length() > 0 && (r.size <= 0 || f.length() == r.size)) return install(a, f)   // already downloaded
+        busy = true; cancelled = false; offered = ""
         Thread {
-            val f = File(a.cacheDir, "update.apk")
+            val part = File(a.cacheDir, "update.part")
+            var why = "failed"
             val ok = try {
                 val con = URL(r.apk).openConnection() as HttpURLConnection
                 con.instanceFollowRedirects = true; con.connectTimeout = 15000; con.readTimeout = 60000
-                val len = con.contentLengthLong
+                val len = con.contentLengthLong.takeIf { it > 0 } ?: r.size
+                post("progress") { put("got", 0).put("len", len) }
                 con.inputStream.use { inp ->
-                    f.outputStream().use { out ->
-                        val buf = ByteArray(65536); var n: Int; var got = 0L
+                    part.outputStream().use { out ->
+                        val buf = ByteArray(65536); var n: Int; var got = 0L; var last = 0L
                         while (inp.read(buf).also { n = it } > 0) {
+                            if (cancelled) { why = "cancelled"; throw InterruptedException() }
                             out.write(buf, 0, n); got += n
-                            if (len > 0) a.runOnUiThread { bar.isIndeterminate = false; bar.max = 1000; bar.progress = (got * 1000 / len).toInt() }
+                            val now = System.currentTimeMillis()
+                            if (now - last > 150) { last = now; val g = got; post("progress") { put("got", g).put("len", len) } }
                         }
                     }
                 }
-                f.length() > 0
+                (len <= 0 || part.length() == len) && part.length() > 0
             } catch (_: Exception) { false }
-            a.runOnUiThread {
-                dlg.dismiss()
-                if (ok) install(a, f) else Toast.makeText(a, a.getString(R.string.upd_failed), Toast.LENGTH_LONG).show()
-            }
+            busy = false
+            if (ok) {
+                a.cacheDir.listFiles { x -> x.name.startsWith("update") && x.name.endsWith(".apk") }?.forEach { it.delete() }
+                part.renameTo(f)
+                install(a, f)
+            } else { part.delete(); post(why) }
         }.start()
     }
 
+    /** The downloaded file again (after the reader closed Android's confirmation). */
+    fun installAgain(a: Activity) {
+        bind(a)
+        val r = pending ?: return post("failed")
+        val f = File(a.cacheDir, "update-" + r.tag + ".apk")
+        if (f.length() > 0) install(a, f) else start(a)
+    }
+
     private fun install(c: Context, apk: File) {
+        post("installing")
         try {
             val pi = c.packageManager.packageInstaller
             val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL)
@@ -176,13 +214,17 @@ object Updater {
                 val cb = PendingIntent.getBroadcast(c, 77, Intent(c, UpdateReceiver::class.java), flags)
                 s.commit(cb.intentSender)
             }
-        } catch (_: Exception) {
-            Toast.makeText(c, c.getString(R.string.upd_failed), Toast.LENGTH_LONG).show()
-        }
+        } catch (_: Exception) { post("failed") }
+    }
+
+    /** Android's answer, passed on to the page (or a toast when the app is not open). */
+    fun answer(c: Context, state: String, toast: Int) {
+        if (act?.get()?.let { !it.isFinishing && !it.isDestroyed } == true) post(state)
+        else if (toast != 0) Toast.makeText(c, c.getString(toast), Toast.LENGTH_LONG).show()
     }
 }
 
-/** Android's answer to the install: show its confirmation screen, or explain a failure. */
+/** Android's answer to the install: show its confirmation screen, or tell the page how it ended. */
 class UpdateReceiver : BroadcastReceiver() {
     override fun onReceive(c: Context, i: Intent) {
         when (i.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)) {
@@ -192,10 +234,9 @@ class UpdateReceiver : BroadcastReceiver() {
                 confirm?.let { c.startActivity(it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
             }
             PackageInstaller.STATUS_SUCCESS -> { }
-            PackageInstaller.STATUS_FAILURE_CONFLICT, PackageInstaller.STATUS_FAILURE_INCOMPATIBLE ->
-                Toast.makeText(c, c.getString(R.string.upd_key), Toast.LENGTH_LONG).show()
-            PackageInstaller.STATUS_FAILURE_ABORTED -> { }
-            else -> Toast.makeText(c, c.getString(R.string.upd_failed), Toast.LENGTH_LONG).show()
+            PackageInstaller.STATUS_FAILURE_CONFLICT, PackageInstaller.STATUS_FAILURE_INCOMPATIBLE -> Updater.answer(c, "key", R.string.upd_key)
+            PackageInstaller.STATUS_FAILURE_ABORTED -> Updater.answer(c, "aborted", 0)
+            else -> Updater.answer(c, "failed", R.string.upd_failed)
         }
     }
 }

@@ -1,0 +1,14 @@
+/* the app's own update sheet (js/updater.js), built on the dialog of navigation-studies.css */
+.upd .ed21-panel{width:min(480px,100%)}
+.upd .ed21-body h3{margin:2px 0 10px;font:600 1.3rem/1.25 var(--font-display)}
+.upd .ed21-body p{margin:0 0 10px;font:15px/1.55 var(--font-ui);color:var(--ink)}
+.upd .upd-k,.upd .upd-k2{margin:0 0 4px;font:600 12px/1.4 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.upd .upd-k2{margin-top:14px}
+.upd .upd-n{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.upd-notes{margin:0 0 6px;padding-inline-start:20px;font:14px/1.5 var(--font-ui);color:var(--muted);max-height:30vh;overflow:auto}
+.upd-notes li{margin:2px 0}
+.upd-bar{position:relative;height:8px;margin:14px 0 8px;border-radius:4px;background:var(--wash);overflow:hidden}
+.upd-bar i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:4px;background:var(--accent);transition:width .15s linear}
+.upd-ind i{animation:updInd 1.2s ease-in-out infinite}
+@keyframes updInd{0%{inset-inline-start:-30%}100%{inset-inline-start:100%}}
+@media (prefers-reduced-motion:reduce){.upd-bar i{transition:none}.upd-ind i{animation:none;width:100%!important;opacity:.5}}

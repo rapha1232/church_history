@@ -138,5 +138,13 @@ class Bridge(private val act: MainActivity) {
     @JavascriptInterface fun autoUpdate(): Boolean = Updater.enabled(act)
     @JavascriptInterface fun setAutoUpdate(on: Boolean) = Updater.setEnabled(act, on)
     @JavascriptInterface fun canSelfUpdate(): Boolean = Updater.selfManaged(act)
+    /* the page's own update screen (js/updater.js); only the install confirmation is Android's */
+    @JavascriptInterface fun updatePoll(): String = Updater.poll(act)
+    @JavascriptInterface fun updateStart() = Updater.start(act)
+    @JavascriptInterface fun updateInstall() = Updater.installAgain(act)
+    @JavascriptInterface fun updateCancel() = Updater.cancel()
+    @JavascriptInterface fun updateLater() = Updater.later()
+    @JavascriptInterface fun updateSkip(tag: String?) { if (tag != null) Updater.skip(act, tag) }
+    @JavascriptInterface fun updateAllow() = act.runOnUiThread { Updater.allow(act) }
     @JavascriptInterface fun sdk(): Int = Build.VERSION.SDK_INT
 }
