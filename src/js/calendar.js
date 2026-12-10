@@ -15,6 +15,7 @@ if(!S) return;
 /* the reader's language: names and notes from content/l10n/saints (through HCCL10N.saints), dates by Intl */
 function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function sx(x){ var m = window.HCCL10N && HCCL10N.saints ? HCCL10N.saints() : null; return x && m && m[x] || x; }
+function noteOf(r){ var n = r.note ? sx(r.note) : ""; return r.nat ? (n ? n + " " : "") + "(" + r.nat + ")" : n; }
 function loc(){ var l = window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; return {es: "es", pt: "pt-PT", fr: "fr", ar: "ar-LB-u-nu-latn"}[l] || ""; }
 function mon(i, long){ var l = loc(); if(!l) return long ? MON[i] : MON[i].slice(0, 3); try{ return new Date(2001, i, 1).toLocaleDateString(l, {month: long ? "long" : "short"}); }catch(e){ return MON[i]; } }
 function trn(k){ return [tr(TR[k][0]), tr(TR[k][1])]; }
@@ -53,7 +54,7 @@ function alexOn(y){
       var d = addDays(st0, (r[0] - 1) * 30 + r[1] - 1 - (r[6] === "J" && late ? 1 : 0));
       if(d.getFullYear() !== y) return;
       var nat = (r[3].indexOf("C") >= 0 ? CMON[r[0]-1] + " " + r[1] : "") + (r[3] === "CT" ? " / " : "") + (r[3].indexOf("T") >= 0 ? EMON[r[0]-1] + " " + r[1] : "");
-      out.push({d: d, n: r[2], t: r[3], note: (r[4] ? r[4] + " " : "") + "(" + nat + ")", link: r[5] || ""});
+      out.push({d: d, n: r[2], t: r[3], note: r[4] || "", nat: nat, link: r[5] || ""});   /* the note is translated, the Coptic/Ethiopian date added after it */
     });
   });
   return out;
@@ -78,7 +79,7 @@ function tags(t){ return t.split("").map(function(c){ return '<span class="cal-t
 function row(dateLabel, r){
   var h = href(r.link), old = r.t.indexOf("B") >= 0 && r.d && r.fixed ? addDays(r.d, julianShift(r.d.getFullYear())) : null;
   return '<li class="cal-row'+(r.today ? " today" : "")+'"><b class="cal-d">'+esc(dateLabel)+'</b><div><p class="cal-n">'+(h ? '<a href="'+h+'">'+esc(sx(r.n))+'</a>' : esc(sx(r.n)))+'</p>' +
-    (r.note ? '<p class="cal-note">'+esc(sx(r.note))+'</p>' : "") + '<p class="cal-tags">'+tags(r.t)+(old ? '<span class="cal-old">'+esc(tr("Old Calendar:"))+' '+esc(fmt(old))+'</span>' : "")+'</p></div></li>';
+    (r.note || r.nat ? '<p class="cal-note">'+esc(noteOf(r))+'</p>' : "") + '<p class="cal-tags">'+tags(r.t)+(old ? '<span class="cal-old">'+esc(tr("Old Calendar:"))+' '+esc(fmt(old))+'</span>' : "")+'</p></div></li>';
 }
 function pass(t){ return !st.t || t.indexOf(st.t) >= 0; }
 function fixedOn(d){ return S.fixed.filter(function(r){ return r[0] === d.getMonth()+1 && r[1] === d.getDate(); }).map(function(r){ return {d: new Date(d.getFullYear(), r[0]-1, r[1]), n: r[2], t: r[3], note: r[4], link: r[5], fixed: 1}; }); }
@@ -164,7 +165,7 @@ function homeItem(r, first){
   var ep = p ? p.link : r.link, et = epTitle(ep), im = p && IMGS[p.img];
   return '<li class="ch-it">' + (im ? '<button type="button" class="ch-ph" data-person="'+esc(r.link)+'" aria-label="'+esc(pp(r.link, p).name)+'"><img src="'+esc(im.src)+'" alt="" loading="lazy" decoding="async"></button>' : "") +
     '<div><p class="ch-n">'+(h ? '<a href="'+h+'">'+esc(sx(r.n))+'</a>' : esc(sx(r.n)))+' '+tags(r.t)+'</p>' +
-    ((p && p.sum) || r.note ? '<p class="ch-note">'+esc(p && p.sum ? pp(r.link, p).sum : sx(r.note))+'</p>' : "") +
+    ((p && p.sum) || r.note || r.nat ? '<p class="ch-note">'+esc(p && p.sum ? pp(r.link, p).sum : noteOf(r))+'</p>' : "") +
     '<p class="ch-go">' + (et ? '<a href="#'+esc(ep)+'">'+esc(tr("Read"))+': '+esc(et)+'</a>' : "") +
       (ref ? '<button type="button" class="ch-ref" data-chref="'+ref.b+'~'+ref.c+'~'+ref.v+'">'+esc(HCCBible.label(ref.b, ref.c, ref.v, ref.v2))+'</button>' : "") + '</p>' +
     (first && ref ? '<blockquote class="ch-q" data-chq="1" hidden></blockquote>' : "") + '</div></li>';

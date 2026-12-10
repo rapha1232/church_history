@@ -1,0 +1,9 @@
+# ref-calendar · español · traducido del inglés con ayuda de IA
+@ title 373b11c3
+Santos y fiestas
+@ c7970780
+Referencia · Calendario
+@ a2c69d09
+El año de la Iglesia tal como lo guardan siete tradiciones: católica romana, bizantina (ortodoxa y católica bizantina), maronita, anglicana, copta, etíope y armenia. Primero vienen las conmemoraciones de hoy, luego las fiestas móviles de este año y todo el año mes a mes.
+@ 2ffac823
+Las fechas fijas siguen el Calendario Romano General (1969, con adiciones posteriores), el Menaion bizantino, los propios maronitas, el calendario <em>Common Worship</em> de la Iglesia de Inglaterra, el Sinaxario copto y etíope en el calendario alejandrino (convertido en fechas civiles para cada año) y el <em>Tonatsuyts</em> armenio. Cada calendario tiene muchos más santos de los que se muestran aquí. Los calendarios locales, las fiestas nacionales y las órdenes religiosas añaden o trasladan fiestas. La Pascua se calcula según la regla gregoriana y la Pascua ortodoxa según la regla juliana; las Iglesias copta y etíope celebran la Pascua ortodoxa, y la Iglesia armenia la Pascua occidental.
