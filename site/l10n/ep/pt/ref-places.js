@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-places","n":2,"b":["Referência · Lugares","Noventa cidades, mosteiros e sés, de Jerusalém a Cambalique. Para cada lugar: o que lá aconteceu, os episódios que o contam, os concílios lá realizados, as pessoas que lá viveram e as suas imagens."],"q":[],"bib":{},"t":"Lugares"});

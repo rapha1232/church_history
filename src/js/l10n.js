@@ -59,6 +59,7 @@ window.HCCL10N = {
   prayers: function(){ return L && L.prx || {}; },   /* our translations of the prayers: {id: [title, source, note, text]} */
   quotes: function(){ return L && L.qx || []; },   /* our translations of the quotes of the day, in their order: [text, author, work, chapter] or 0 */
   saints: function(){ return L && L.sx || null; },   /* our translations of the calendar's names and notes: {English: translation} */
+  places: function(){ return L && L.plx || null; },   /* our translations of the places page: {English: translation} */
   words: function(){ return L ? EPW[L.lang] : null; },   /* [note, "EN", "Back to the translation", "Bible:", page note] */
   lang: function(){ return L ? L.lang : "en"; }
 };
@@ -224,6 +225,7 @@ function meta(en){   /* "c. 100–313 · 11 episodes" */
 function homePage(on){
   var h = $("#home"); if(!h || !ORIG) return;
   var se = on && L && L.se;
+  var br = $(".bb-brand > span", h); if(br) put(br, on ? tr(en0(br)) : null, on);   /* the tagline; the app's name stays */
   $$(".bb-s", h).forEach(function(sl){
     var a = $('a[href^="#vol-"]', sl), t = se && a && se[a.getAttribute("href").slice(1)];
     $$(".co-kick span", sl).forEach(function(x){ put(x, on ? kick(en0(x)) : null, on); });

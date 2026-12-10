@@ -1,0 +1,664 @@
+# Our translation of the places page (data/PLACES.json): each line is "fingerprint | translation" under its English.
+
+# Europe
+576347ec | Europe
+# Constantinople, Asia Minor and the Caucasus
+3799de21 | Constantinople, Asie Mineure et Caucase
+# The Holy Land, Syria and Mesopotamia
+565c3547 | Terre sainte, Syrie et Mésopotamie
+# Africa
+1d35114b | Afrique
+# Asia
+a173e725 | Asie
+# The Americas
+26ee2701 | Amériques
+# Aachen
+6dfe05d2 | Aix-la-Chapelle
+# Aksum
+9fba18a1 | Aksoum
+# Alexandria
+1ccb283e | Alexandrie
+# Antioch
+3d4146e2 | Antioche
+# Arles
+f98d0e3f | Arles
+# Assisi
+8674fd9b | Assise
+# Augsburg
+31035e91 | Augsbourg
+# Avignon
+12a5d218 | Avignon
+# Babylon
+08b98c57 | Babylone
+# Baghdad
+3d5e7423 | Bagdad
+# Bari
+9f5f2cc6 | Bari
+# Caesarea (Cappadocia)
+c3c1da76 | Césarée (Cappadoce)
+# Caesarea Maritima
+d6eb2a5b | Césarée maritime
+# Capernaum
+e1bc57ec | Capharnaüm
+# Carthage
+c0d5ad3f | Carthage
+# Chalcedon
+48f9e80b | Chalcédoine
+# Chang'an (Xi'an)
+658cd4e3 | Chang'an (Xi'an)
+# Chüy valley
+08eb13ed | Vallée de la Tchouï
+# Civitate
+d806c477 | Civitate
+# Clermont
+d40ccf7f | Clermont
+# Cluny
+03ee18cd | Cluny
+# Constance
+c83f26f1 | Constance
+# Constantinople
+5b578771 | Constantinople
+# Corinth
+d59c0e6a | Corinthe
+# Damascus
+c06efbdd | Damas
+# Delphi
+3ff625da | Delphes
+# Dunhuang
+b3f1e5cf | Dunhuang
+# Dura-Europos
+147aa360 | Doura Europos
+# Dvin
+eabac2a5 | Dvin
+# Edessa
+249743ae | Édesse
+# Elephantine
+2297a65c | Éléphantine
+# Ephesus
+b04486c3 | Éphèse
+# Florence
+2b9af720 | Florence
+# Frankfurt
+d5d88465 | Francfort
+# Geneva
+eacb2015 | Genève
+# Goa
+cd395786 | Goa
+# Gundeshapur
+0d0bf825 | Gundishapur
+# Herat
+64f8b5ff | Hérat
+# Hierapolis
+c422f84e | Hiérapolis
+# Iona
+a450e529 | Iona
+# Jerusalem
+e135a067 | Jérusalem
+# Khanbaliq (Beijing)
+536a732c | Khanbaliq (Pékin)
+# Kodungallur (Kerala)
+d1234b42 | Kodungallur (Kerala)
+# Kongo
+16d15b76 | Kongo
+# Kyiv
+da2e0541 | Kiev
+# London
+4c57f0c8 | Londres
+# Lyon
+438a3fab | Lyon
+# Maragha
+2b22e32b | Maragha
+# Merv
+07c36985 | Merv
+# Milan
+5380bceb | Milan
+# Mopsuestia
+297c57fa | Mopsueste
+# Moscow
+d18a788a | Moscou
+# Mount Athos
+dd665007 | Mont Athos
+# Mount Sinai
+69acc8cb | Mont Sinaï
+# Mtskheta
+8b364f94 | Mtskheta
+# Mylapore (Chennai)
+d9a728dc | Mylapore (Chennai)
+# Nag Hammadi
+485a27f2 | Nag Hammadi
+# Najran
+bbd47362 | Najran
+# Nazareth
+d9f1c75b | Nazareth
+# Nicaea
+1e493703 | Nicée
+# Nisibis
+f341214f | Nisibe
+# Ohrid
+da371603 | Ohrid
+# Oxyrhynchus
+46024922 | Oxyrhynque
+# Paris
+22390ad1 | Paris
+# Philippi
+5c7f96a7 | Philippes
+# Pliska
+8a8f779b | Pliska
+# Prague
+f1ef1757 | Prague
+# Puteoli
+21741293 | Pouzzoles
+# Qadisha and Bkerke
+b638a7f2 | Qadisha et Bkerké
+# Quanzhou
+ac61afda | Quanzhou
+# Qumran
+c9e2bb94 | Qumrân
+# Ravenna
+3fe8793c | Ravenne
+# Rev-Ardashir (Fars)
+29f94558 | Rev-Ardashir (Fars)
+# Rome
+da7705ca | Rome
+# Samarkand
+780943c0 | Samarcande
+# Scetis (Wadi al-Natrun)
+61428a33 | Scété (Ouadi Natroun)
+# Seleucia-Ctesiphon
+bb89bf83 | Séleucie-Ctésiphon
+# Serdica
+b014c5cc | Serdica
+# Sinope
+21a4541c | Sinope
+# Smyrna
+ebc091d2 | Smyrne
+# Socotra
+db8fc6ee | Socotra
+# Tabennese
+56547138 | Tabennèse
+# Tarsus
+af26afd0 | Tarse
+# Thessalonica
+4951254a | Thessalonique
+# Toledo
+1e860cf8 | Tolède
+# Trent
+9add8dbf | Trente
+# Trier
+a7e4c9fa | Trèves
+# Turfan (Bulayïq)
+215c5719 | Tourfan (Bulayïq)
+# Vagharshapat (Etchmiadzin)
+9e847b1a | Vagharshapat (Etchmiadzin)
+# Venice
+ecc96904 | Venise
+# Wittenberg
+43bc4450 | Wittenberg
+# Worms
+e2e04926 | Worms
+# Zurich
+be1ac363 | Zurich
+# Charlemagne's court. Council of 809 defended the Filioque; Leo III refused to add it to the creed.
+5e26e9ae | Cour de Charlemagne. Le concile de 809 défendit le Filioque ; Léon III refusa de l'ajouter au credo.
+# Council of Aachen; Leo III refuses to add the Filioque.
+8c6459c7 | Concile d'Aix-la-Chapelle ; Léon III refuse d'ajouter le Filioque.
+# Capital of the Aksumite kingdom. King Ezana's coins and inscriptions show adoption of Christianity in the mid-4th century; Frumentius was consecrated bishop by Athanasius.
+b01d9f9f | Capitale du royaume d'Aksoum. Les monnaies et inscriptions du roi Ezana montrent l'adoption du christianisme au milieu du 4e siècle ; Frumence fut sacré évêque par Athanase.
+# King Ezana converts; Frumentius is consecrated bishop by Athanasius.
+ba6f2fca | Le roi Ezana se convertit ; Frumence est sacré évêque par Athanase.
+# Second see of the empire until 381. Home of Arius, Athanasius, Cyril and Dioscorus. After 451 the line of the Coptic popes and a separate Chalcedonian (Melkite) patriarchate both claim its succession.
+f846a041 | Deuxième siège de l'empire jusqu'en 381. Patrie d'Arius, d'Athanase, de Cyrille et de Dioscore. Après 451, la lignée des papes coptes et un patriarcat chalcédonien (melkite) distinct revendiquent tous deux sa succession.
+# Pentateuch translated into Greek (Septuagint) in Alexandria.
+e03c7677 | Le Pentateuque est traduit en grec (Septante) à Alexandrie.
+# Arius condemned by Alexander of Alexandria.
+256095fb | Arius est condamné par Alexandre d'Alexandrie.
+# Council of Alexandria; Tome to the Antiochenes.
+3bea62b8 | Concile d'Alexandrie ; Tome aux Antiochiens.
+# A church by about 100; tradition names Mark as its founder.
+48131c3b | Une Église vers l'an 100 ; la tradition désigne Marc comme son fondateur.
+# Death of Athanasius of Alexandria.
+5df07422 | Mort d’Athanase d’Alexandrie.
+# Death of Cyril of Alexandria.
+48b454b1 | Mort de Cyrille d’Alexandrie.
+# Where the disciples were first called "Christians" (Acts 11:26); base of Paul's mission; see of Ignatius. Recognised by Nicaea canon 6. Today five Churches claim its patriarchal title.
+5c3b97b6 | Là où les disciples furent pour la première fois appelés « chrétiens » (Actes 11,26) ; base de la mission de Paul ; siège d'Ignace. Reconnue par le canon 6 de Nicée. Aujourd'hui cinq Églises revendiquent son titre patriarcal.
+# Synod of Antioch deposes Paul of Samosata.
+6e387c17 | Le synode d'Antioche dépose Paul de Samosate.
+# Dedication Council of Antioch.
+5a312504 | Concile de la Dédicace d'Antioche.
+# Latin patriarchs in Antioch and Jerusalem.
+0d81da3c | Patriarches latins à Antioche et à Jérusalem.
+# Melkite division at Antioch.
+bab85079 | Division melkite à Antioche.
+# Where the disciples were first called Christians (Acts 11:26).
+c12ba42b | Là où les disciples furent pour la première fois appelés chrétiens (Actes 11,26).
+# Council of 314, summoned by Constantine over the Donatist dispute.
+afe1132f | Concile de 314, convoqué par Constantin à cause de la querelle donatiste.
+# Council of Arles on the Donatist dispute.
+8f02ef94 | Concile d'Arles sur la querelle donatiste.
+# Home of Francis and Clare.
+ae4919d2 | Patrie de François et de Claire.
+# Death of Francis of Assisi.
+9882f859 | Mort de François d’Assise.
+# Confession of 1530; Peace of 1555; Joint Declaration on Justification (1999).
+8bb31eba | Confession de 1530 ; Paix de 1555 ; Déclaration commune sur la justification (1999).
+# Augsburg Confession.
+20995d73 | Confession d'Augsbourg.
+# Peace of Augsburg.
+22e0e133 | Paix d'Augsbourg.
+# The Augsburg Confession is presented to Charles V.
+115611cd | La Confession d’Augsbourg est présentée à Charles Quint.
+# The Peace of Augsburg: cuius regio, eius religio.
+f3c1e524 | La paix d’Augsbourg : cuius regio, eius religio.
+# Papal residence 1309–1377; Avignon line during the Western Schism.
+49c369de | Résidence pontificale 1309–1377 ; lignée d'Avignon pendant le Grand Schisme d'Occident.
+# Papacy at Avignon.
+bcebd0b7 | La papauté à Avignon.
+# Capital of Nebuchadnezzar II; place of the Judean exile (597/587–539 BC).
+312b5a0c | Capitale de Nabuchodonosor II ; lieu de l'exil de Juda (597/587–539 av. J.-C.).
+# Babylon destroys Jerusalem and the First Temple.
+5efb9632 | Babylone détruit Jérusalem et le Premier Temple.
+# Cyrus conquers Babylon; return of exiles.
+f5fbb0a1 | Cyrus prend Babylone ; retour des exilés.
+# Seat of the Catholicos-Patriarch of the East from the time of Timothy I (780–823). (Marker offset slightly for legibility.)
+e8f3c976 | Siège du catholicos-patriarche de l'Orient depuis l'époque de Timothée Ier (780–823). (Repère légèrement déplacé pour la lisibilité.)
+# Patriarchal seat from Timothy I (780–823), who wrote of metropolitans for Central Asia and China. (Marker offset slightly for legibility.)
+af8ec6b1 | Siège patriarcal depuis Timothée Ier (780–823), qui écrivit au sujet de métropolites pour l'Asie centrale et la Chine. (Repère légèrement déplacé pour la lisibilité.)
+# Council of 1098 at which Anselm of Canterbury defended the Filioque before Greek clergy of southern Italy.
+8fb7b97f | Concile de 1098 où Anselme de Cantorbéry défendit le Filioque devant le clergé grec de l'Italie du Sud.
+# See of Basil the Great (370–378/9); centre of Cappadocian theology and of Basil's model of monastic life.
+de9df8d7 | Siège de Basile le Grand (370–378/9) ; centre de la théologie cappadocienne et du modèle de vie monastique de Basile.
+# Death of Basil of Caesarea (traditional date).
+256a163e | Mort de Basile de Césarée (date traditionnelle).
+# Herod's port city and the Roman governors' seat; findspot of the Pilate inscription (1961). Later home of Origen and Eusebius.
+fa85e126 | Ville portuaire d'Hérode et siège des gouverneurs romains ; lieu de découverte de l'inscription de Pilate (1961). Plus tard patrie d'Origène et d'Eusèbe.
+# Lakeside town that the Gospels make the centre of Jesus' Galilean ministry.
+d96a4977 | Village au bord du lac dont les Évangiles font le centre du ministère de Jésus en Galilée.
+# Centre of the North African Church and of the Donatist schism (from 311/312); Cyprian's see in the 250s.
+ddfaf498 | Centre de l'Église nord-africaine et du schisme donatiste (à partir de 311/312) ; siège de Cyprien dans les années 250.
+# Conference of Carthage; Donatists outlawed.
+ba2bf47f | Conférence de Carthage ; les donatistes sont proscrits.
+# The Scillitan martyrs (180), the first dated Latin Christian text.
+a651c70a | Les martyrs scillitains (180), le premier texte chrétien latin daté.
+# Martyrdom of Perpetua and Felicity at Carthage (traditional date).
+f0ce2efa | Martyre de Perpétue et Félicité à Carthage (date traditionnelle).
+# Across the Bosporus from Constantinople. Council of 451, whose definition of 'one person in two natures' produced the longest-lasting division of the early Church. (Marker offset slightly for legibility.)
+56da0765 | De l'autre côté du Bosphore face à Constantinople. Concile de 451, dont la définition d'« une personne en deux natures » produisit la division la plus durable de l'Église ancienne. (Repère légèrement déplacé pour la lisibilité.)
+# Council of Chalcedon.
+c0df0acc | Concile de Chalcédoine.
+# Second Synod of Dvin: Armenian rejection of Chalcedon.
+9eec6031 | Deuxième synode de Dvin : rejet arménien de Chalcédoine.
+# The Council of Chalcedon opens.
+0bd8752a | Ouverture du concile de Chalcédoine.
+# Tang capital. The monk Aluoben (Alopen) arrived in 635; the bilingual Chinese-Syriac stele was erected in 781 and rediscovered c. 1623–25.
+ec0d566e | Capitale des Tang. Le moine Aluoben (Alopen) arriva en 635 ; la stèle bilingue chinois-syriaque fut dressée en 781 et redécouverte vers 1623–25.
+# Alopen reaches Chang'an.
+65089ecb | Alopen arrive à Chang'an.
+# Xi'an stele erected.
+f588aac1 | La stèle de Xi'an est dressée.
+# Hundreds of Syriac-Turkic Christian gravestones, mostly 13th–14th century, from near Tokmok and Bishkek (Kyrgyzstan).
+82c6ca8f | Des centaines de pierres tombales chrétiennes syro-turques, surtout des 13e–14e siècles, des environs de Tokmok et de Bichkek (Kirghizistan).
+# Battle of June 1053: the Normans defeated and captured Pope Leo IX, the immediate background to the legation of 1054.
+243ed696 | Bataille de juin 1053 : les Normands vainquirent et capturèrent le pape Léon IX, antécédent immédiat de la légation de 1054.
+# Battle of Civitate; Leo of Ohrid's letter.
+cf9a62d0 | Bataille de Civitate ; lettre de Léon d'Ohrid.
+# Where Urban II preached the First Crusade (November 1095).
+acd6f408 | Là où Urbain II prêcha la première croisade (novembre 1095).
+# Urban II preaches the crusade at Clermont.
+cce3e7bb | Urbain II prêche la croisade à Clermont.
+# Benedictine abbey founded 909/910; centre of monastic reform.
+0d22b890 | Abbaye bénédictine fondée en 909/910 ; centre de la réforme monastique.
+# Foundation of Cluny.
+3e78c159 | Fondation de Cluny.
+# Council of 1414–1418; end of the Western Schism; Hus burned.
+83ee29ce | Concile de 1414–1418 ; fin du Grand Schisme d'Occident ; Hus brûlé.
+# Jan Hus is burned at the Council of Constance.
+42a2ddeb | Jan Hus est brûlé au concile de Constance.
+# Martin V is elected at Constance, ending the Western Schism.
+2934b5d0 | Martin V est élu à Constance, ce qui met fin au Grand Schisme d’Occident.
+# Refounded by Constantine in 324–330 as the new imperial capital. Ranked second by canon 3 of 381 and canon 28 of 451. Councils of 381, 553, 680–81, 691–92, 869–70 and 879–80.
+3e9adda6 | Refondée par Constantin en 324–330 comme nouvelle capitale impériale. Placée au deuxième rang par le canon 3 de 381 et le canon 28 de 451. Conciles de 381, 553, 680–81, 691–92, 869–70 et 879–80.
+# Dedication of Constantinople.
+736c4a3a | Dédicace de Constantinople.
+# Ariminum, Seleucia, Constantinople: Homoian creed imposed.
+02e204dd | Rimini, Séleucie, Constantinople : le credo homéen est imposé.
+# Council of Constantinople.
+35a33e9b | Concile de Constantinople.
+# Nestorius bishop of Constantinople.
+5ea6ba27 | Nestorius, évêque de Constantinople.
+# Eutyches condemned at Constantinople.
+1c35ef63 | Eutychès est condamné à Constantinople.
+# Acacian schism between Rome and Constantinople.
+61b699c3 | Schisme acacien entre Rome et Constantinople.
+# Second Council of Constantinople.
+9689704b | Deuxième concile de Constantinople.
+# Third Council of Constantinople.
+476bbcdc | Troisième concile de Constantinople.
+# Council of Constantinople (Catholic “Eighth Ecumenical”).
+5639fb4b | Concile de Constantinople (le « Huitième œcuménique » catholique).
+# Council of Constantinople restores Photius.
+e2ddc953 | Le concile de Constantinople rétablit Photius.
+# Massacre of the Latins in Constantinople.
+3050aa4f | Massacre des Latins à Constantinople.
+# Sack of Constantinople (April); Latin Empire.
+dce21be1 | Sac de Constantinople (avril) ; Empire latin.
+# Byzantine recovery of Constantinople.
+d1bd3cff | Reprise byzantine de Constantinople.
+# Fall of Constantinople (29 May).
+75782f76 | Chute de Constantinople (29 mai).
+# Synod of Constantinople repudiates Florence.
+680ca4bf | Un synode de Constantinople répudie Florence.
+# Constantine dedicates his new capital.
+fadd2c03 | Constantin dédie sa nouvelle capitale.
+# The Orthodox Church of Ukraine receives its tomos of autocephaly from Constantinople.
+589131a8 | L’Église orthodoxe d’Ukraine reçoit de Constantinople son tomos d’autocéphalie.
+# The ‘Triumph of Orthodoxy’: icons restored in Constantinople, ending Iconoclasm.
+4097e0be | Le « Triomphe de l’Orthodoxie » : les icônes sont rétablies à Constantinople, ce qui met fin à l’iconoclasme.
+# Crusaders sack Constantinople.
+99c4d984 | Les croisés mettent Constantinople à sac.
+# The Second Council of Constantinople opens.
+0b81ce2a | Ouverture du IIe concile de Constantinople.
+# Constantine dedicates Constantinople, the ‘New Rome’.
+5f135c33 | Constantin dédie Constantinople, la « Nouvelle Rome ».
+# Constantinople falls to the Ottoman sultan Mehmed II.
+6a6bbfe8 | Constantinople tombe aux mains du sultan ottoman Mehmed II.
+# The First Council of Constantinople closes.
+f5ab71ce | Clôture du Ier concile de Constantinople.
+# The Third Council of Constantinople opens.
+7ea59e77 | Ouverture du IIIe concile de Constantinople.
+# Rome and Constantinople lift the excommunications of 1054.
+c36c09ef | Rome et Constantinople lèvent les excommunications de 1054.
+# Paul's church (c. 50–52); 1–2 Corinthians; 1 Clement addressed to it (c. 96).
+e94a450e | Église de Paul (vers 50–52) ; 1–2 Corinthiens ; 1 Clément lui est adressée (vers 96).
+# Paul stays eighteen months (Acts 18).
+9bf48058 | Paul y reste dix-huit mois (Actes 18).
+# Umayyad capital (661–750). John of Damascus served its administration before becoming a monk at Mar Saba.
+6baaeb88 | Capitale omeyyade (661–750). Jean Damascène servit dans son administration avant de devenir moine à Mar Saba.
+# Disciples already there when Paul is converted (Acts 9).
+3543b11a | Des disciples y sont déjà quand Paul se convertit (Actes 9).
+# Findspot of the Claudius letter naming Gallio, the key to dating Paul's career.
+7cdaa146 | Lieu de découverte de la lettre de Claude nommant Gallion, la clé pour dater la carrière de Paul.
+# Cave library containing Chinese Jingjiao texts; the authenticity of some items attributed to the Li Shengduo collection is disputed.
+b84155ad | Bibliothèque rupestre avec des textes chinois Jingjiao ; l'authenticité de certaines pièces attribuées à la collection Li Shengduo est discutée.
+# Euphrates fortress with the earliest securely identified Christian building (c. 232/3), next to a painted synagogue.
+2d19a68f | Forteresse de l'Euphrate avec le plus ancien édifice chrétien identifié avec certitude (vers 232/3), près d'une synagogue peinte.
+# Dura-Europos house-church.
+68dcdc4c | Maison-église de Doura Europos.
+# The oldest known house-church, with wall paintings.
+bf77d1e1 | La plus ancienne maison-église connue, avec des peintures murales.
+# Armenian synods of 506 and c. 555 that defined the Armenian Church's stance towards Chalcedon.
+f0ce4134 | Synodes arméniens de 506 et de vers 555 qui définirent la position de l'Église arménienne face à Chalcédoine.
+# Modern Şanlıurfa. Cradle of Syriac Christianity; its 'School of the Persians' was closed by Zeno in 489.
+3065e3d7 | L'actuelle Şanlıurfa. Berceau du christianisme syriaque ; Zénon ferma son « École des Perses » en 489.
+# Closure of the School of Edessa; move to Nisibis.
+176c9e3b | Fermeture de l'École d'Édesse ; transfert à Nisibe.
+# A church building is mentioned in the flood of 201; the first Syriac-speaking Christian centre.
+5798b097 | Un édifice d'église est mentionné lors de l'inondation de 201 ; le premier centre chrétien de langue syriaque.
+# Jewish garrison with its own temple (5th c. BC); Aramaic papyri.
+2d8fb068 | Garnison juive avec son propre temple (5e siècle av. J.-C.) ; papyrus araméens.
+# Council of 431 (Theotokos, deposition of Nestorius) and the contested gathering of 449 that Leo called a 'latrocinium'.
+c18f582d | Concile de 431 (Theotokos, déposition de Nestorius) et la réunion contestée de 449 que Léon appela un « brigandage ».
+# Council of Ephesus.
+389bb943 | Concile d'Éphèse.
+# Leo's Tome (13 June); Second Council of Ephesus (August).
+b94b1817 | Tome de Léon (13 juin) ; deuxième concile d'Éphèse (août).
+# Paul’s base for two to three years (Acts 19).
+e37d5da1 | Base de Paul pendant deux ou trois ans (Actes 19).
+# At Ephesus, Cyril’s council deposes Nestorius.
+d75b45b5 | À Éphèse, le concile de Cyrille dépose Nestorius.
+# The ‘Robber Synod’ (Second Council of Ephesus) opens.
+72e155eb | Ouverture du « brigandage d’Éphèse » (IIe concile d’Éphèse).
+# Council of Ferrara-Florence (1438–39): decree of union Laetentur caeli, 6 July 1439. Rejected in the East, formally so by a synod of 1484.
+cba5297e | Concile de Ferrare-Florence (1438–39) : décret d'union Laetentur caeli, 6 juillet 1439. Rejeté en Orient, formellement par un synode de 1484.
+# Union of Florence (6 July).
+3d10bd57 | Union de Florence (6 juillet).
+# The Council of Florence proclaims union of the Greek and Latin churches (Laetentur caeli).
+0722fa3d | Le concile de Florence proclame l’union des Églises grecque et latine (Laetentur caeli).
+# Frankish council of 794 that rejected the decisions of Nicaea II on images, working from a faulty Latin translation.
+cf0f495e | Concile franc de 794 qui rejeta les décisions de Nicée II sur les images, à partir d'une traduction latine fautive.
+# Council of Frankfurt rejects Nicaea II (as mistranslated).
+9cefe00b | Le concile de Francfort rejette Nicée II (mal traduit).
+# Calvin's city; Academy (1559).
+9ec599c9 | La ville de Calvin ; Académie (1559).
+# Death of John Calvin in Geneva.
+ec4c7477 | Mort de Jean Calvin à Genève.
+# Portuguese centre; archbishopric (1558); Inquisition (1560); Francis Xavier's tomb.
+3a22bd6f | Centre portugais ; archevêché (1558) ; Inquisition (1560) ; tombeau de François Xavier.
+# Portuguese Goa, a diocese from 1534.
+c7c05a24 | Goa la portugaise, diocèse depuis 1534.
+# Metropolitan see of Beth Lapat; synod of 484 under Barsauma.
+015f720e | Siège métropolitain de Beth Lapat ; synode de 484 sous Barsauma.
+# Metropolitan see in Khorasan.
+ee83154a | Siège métropolitain au Khorassan.
+# See of Papias (early 2nd century).
+fd493142 | Siège de Papias (début du 2e siècle).
+# Columba founds his monastery.
+491b1350 | Colomba fonde son monastère.
+# Death of Columba on Iona.
+24633977 | Mort de Columba à Iona.
+# Site of the Temple, of Jesus' crucifixion and of the first Christian community; destroyed in 70 and refounded as Aelia Capitolina after 135. Given a precedence of honour by Nicaea canon 7 and raised to a patriarchate at Chalcedon (451).
+736464e6 | Lieu du Temple, de la crucifixion de Jésus et de la première communauté chrétienne ; détruite en 70 et refondée comme Aelia Capitolina après 135. Reçut une préséance d'honneur par le canon 7 de Nicée et fut élevée au rang de patriarcat à Chalcédoine (451).
+# Pompey takes Jerusalem.
+5e5d6113 | Pompée prend Jérusalem.
+# Jerusalem meeting on Gentile converts.
+7d7a35c0 | Assemblée de Jérusalem sur les convertis païens.
+# The first community, after Pentecost (Acts 2).
+cc4ddebc | La première communauté, après la Pentecôte (Actes 2).
+# Pope Paul VI and Patriarch Athenagoras I meet in Jerusalem, the first such meeting in centuries.
+6f2a51ba | Le pape Paul VI et le patriarche Athénagoras Ier se rencontrent à Jérusalem, première rencontre de ce genre depuis des siècles.
+# The First Crusade takes Jerusalem.
+89e09223 | La première croisade prend Jérusalem.
+# Mongol Yuan capital. Birthplace of Rabban Sauma and of Markos, who became Catholicos Yahballaha III (1281–1317).
+69917bac | Capitale mongole des Yuan. Lieu de naissance de Rabban Sauma et de Markos, devenu le catholicos Yahballaha III (1281–1317).
+# Malabar coast. Saint Thomas Christians trace their origin to the apostle Thomas (tradition). Persian crosses and copper-plate grants (9th c.) document an established community.
+4c645c70 | Côte de Malabar. Les chrétiens de saint Thomas font remonter leur origine à l'apôtre Thomas (tradition). Des croix persanes et des concessions sur plaques de cuivre (9e siècle) attestent une communauté déjà établie.
+# King Nzinga a Nkuwu is baptised; his son Afonso I makes Kongo a Catholic kingdom.
+73204eb9 | Le roi Nzinga a Nkuwu est baptisé ; son fils Afonso Ier fait du Kongo un royaume catholique.
+# Baptism of Rus' (c. 988); Union of Brest's Ruthenian Church; Orthodox Church of Ukraine (2019).
+4556a6bf | Baptême de la Rus' (vers 988) ; Église ruthène de l'Union de Brest ; Église orthodoxe d'Ukraine (2019).
+# Vladimir of Kiev is baptised (c. 988).
+7d5af353 | Vladimir de Kiev est baptisé (vers 988).
+# Aldersgate (1738); English Reformation; Lambeth (Canterbury's London seat).
+4e958168 | Aldersgate (1738) ; Réforme anglaise ; Lambeth (siège londonien de Cantorbéry).
+# Lugdunum: church of the martyrs of 177 and of Irenaeus; later the Second Council of Lyon (1274), where Byzantine envoys accepted union, repudiated in the East after 1282.
+a7e047c3 | Lugdunum : Église des martyrs de 177 et d'Irénée ; plus tard le deuxième concile de Lyon (1274), où les envoyés byzantins acceptèrent l'union, répudiée en Orient après 1282.
+# Martyrs of Lyons and Vienne.
+0d998901 | Martyrs de Lyon et de Vienne.
+# Second Council of Lyon: union proclaimed.
+6dcff1f4 | Deuxième concile de Lyon : l'union est proclamée.
+# Council of Blachernae repudiates Lyon.
+32e211e9 | Le concile des Blachernes répudie Lyon.
+# The martyrs of Lyon and Vienne; Irenaeus becomes bishop.
+457d06aa | Les martyrs de Lyon et de Vienne ; Irénée devient évêque.
+# Residence of Yahballaha III under the Ilkhanate.
+ab056bc7 | Résidence de Yahballaha III sous l'Ilkhanat.
+# Metropolitan see by the 6th century; gateway to Central Asia.
+db971274 | Siège métropolitain depuis le 6e siècle ; porte de l'Asie centrale.
+# Where Constantine and Licinius met in early 313 and agreed the policy known as the 'Edict of Milan'.
+2ad82a01 | Là où Constantin et Licinius se rencontrèrent au début de 313 et s'accordèrent sur la politique connue comme l'« édit de Milan ».
+# Constantine and Licinius at Milan; Licinian letter of toleration (June).
+6acf6eba | Constantin et Licinius à Milan ; lettre de tolérance de Licinius (juin).
+# See of Theodore (d. 428), the 'Interpreter' of the Church of the East, condemned posthumously in 553.
+2ee67a0a | Siège de Théodore (m. 428), l'« Interprète » de l'Église de l'Orient, condamné à titre posthume en 553.
+# Metropolitan see from 1325; patriarchate 1589; “Third Rome”.
+075b68fa | Siège métropolitain depuis 1325 ; patriarcat en 1589 ; « Troisième Rome ».
+# De facto autocephaly of Moscow.
+74a81520 | Autocéphalie de fait de Moscou.
+# Moscow Patriarchate created.
+43110cea | Création du patriarcat de Moscou.
+# Moscow councils; Old Believer schism.
+063c527e | Conciles de Moscou ; schisme des vieux-croyants.
+# Pope Francis and Patriarch Kirill of Moscow meet in Havana.
+84474df4 | Le pape François et le patriarche Cyrille de Moscou se rencontrent à La Havane.
+# Monastic republic; Great Lavra (963); hesychasm.
+51ebb242 | République monastique ; Grande Laure (963) ; hésychasme.
+# Monastery of St Catherine, built under Justinian (c. 548–565); one of the oldest continuously inhabited Christian monasteries.
+af0f0be7 | Monastère Sainte-Catherine, construit sous Justinien (vers 548–565) ; l'un des plus anciens monastères chrétiens habités sans interruption.
+# Ancient Georgian capital; royal conversion under King Mirian III in the 330s, associated with St Nino.
+79d2f3bb | Ancienne capitale de la Géorgie ; conversion royale sous le roi Mirian III dans les années 330, associée à sainte Nino.
+# Traditional site of the tomb of the apostle Thomas.
+64a7984f | Lieu traditionnel du tombeau de l'apôtre Thomas.
+# Where thirteen Coptic codices, including the Gospel of Thomas, were found in 1945.
+83096622 | Là où furent trouvés en 1945 treize codex coptes, dont l'Évangile de Thomas.
+# A Christian city in Arabia; its martyrs of 523 are remembered across the East.
+9abba2ee | Une ville chrétienne d'Arabie ; ses martyrs de 523 sont commémorés dans tout l'Orient.
+# Village in Galilee where Jesus grew up. Archaeology shows a small, observant Jewish settlement.
+e9fe0ed8 | Village de Galilée où Jésus grandit. L'archéologie montre un petit établissement juif pratiquant.
+# Modern İznik. First ecumenical council (325) and seventh (787). Pope Leo XIV and Patriarch Bartholomew marked the 1700th anniversary here on 28 November 2025.
+3d01959b | L'actuelle İznik. Premier concile œcuménique (325) et septième (787). Le pape Léon XIV et le patriarche Bartholomée y ont marqué le 1700e anniversaire le 28 novembre 2025.
+# Council of Nicaea.
+f829bca2 | Concile de Nicée.
+# Second Council of Nicaea.
+42a658ad | Deuxième concile de Nicée.
+# Nicaea 1700: Leo XIV and Bartholomew at İznik (28 November).
+61b512a6 | Nicée 1700 : Léon XIV et Bartholomée à İznik (28 novembre).
+# The Council of Nicaea opens (traditional date).
+418a06aa | Ouverture du concile de Nicée (date traditionnelle).
+# The Creed of Nicaea is adopted (traditional date).
+316da615 | Adoption du Credo de Nicée (date traditionnelle).
+# The Second Council of Nicaea opens.
+3f846a59 | Ouverture du IIe concile de Nicée.
+# Modern Nusaybin. Persian frontier city whose School became the intellectual centre of the Church of the East after 489.
+d9d93dce | L'actuelle Nusaybin. Ville frontière perse dont l'École devint le centre intellectuel de l'Église de l'Orient après 489.
+# School of Nisibis (from 489): theological centre of the Church of the East.
+7e6848f9 | École de Nisibe (dès 489) : centre théologique de l'Église de l'Orient.
+# Its bishop Jacob attends Nicaea.
+41dbe9a1 | Son évêque Jacques assiste à Nicée.
+# See of Archbishop Leo, whose letter of 1053 attacking Latin use of unleavened bread helped trigger the crisis of 1054.
+2186ee20 | Siège de l'archevêque Léon, dont la lettre de 1053 contre l'usage latin du pain azyme contribua à déclencher la crise de 1054.
+# Rubbish mounds yielded thousands of papyri, including early New Testament and apocryphal fragments.
+0de4c808 | Ses monceaux de déchets ont livré des milliers de papyrus, dont d'anciens fragments du Nouveau Testament et des apocryphes.
+# University (theology); Saint-Denis Gothic choir (1144); condemnations of 1277.
+bdf6ee7a | Université (théologie) ; chœur gothique de Saint-Denis (1144) ; condamnations de 1277.
+# Rabban Sauma in Rome and Paris.
+795f8fa5 | Rabban Sauma à Rome et à Paris.
+# The St Bartholomew’s Day massacre begins in Paris.
+2f813628 | Début du massacre de la Saint-Barthélemy à Paris.
+# First church founded by Paul in Europe (Acts 16); Philippians; Polycarp's letter.
+07acf438 | Première Église fondée par Paul en Europe (Actes 16) ; Philippiens ; lettre de Polycarpe.
+# Lydia baptised: the first church in Europe that Acts describes (Acts 16).
+ea0113be | Baptême de Lydie : la première Église d'Europe que décrivent les Actes (Actes 16).
+# Capital of Khan Boris of Bulgaria, baptised c. 864–866; the contest between Rome and Constantinople for his Church shaped the Photian crisis.
+da975458 | Capitale du khan Boris de Bulgarie, baptisé vers 864–866 ; la lutte entre Rome et Constantinople pour son Église façonna la crise photienne.
+# Jan Hus; the Hussite movement; Defenestration of 1618.
+d09fbbbe | Jan Hus ; le mouvement hussite ; Défenestration de 1618.
+# Paul finds believers there on his way to Rome (Acts 28:14).
+c9db94b1 | Paul y trouve des croyants en route vers Rome (Actes 28,14).
+# Maronite patriarchate (Bkerke) and the Holy Valley of Qadisha (approximate location for both).
+a9fc51b5 | Patriarcat maronite (Bkerké) et la Vallée sainte de la Qadisha (emplacement approximatif des deux).
+# Port with Christian tombstones of the Yuan period, in Syriac, Turkic and Chinese.
+d654cd25 | Port avec des pierres tombales chrétiennes de l'époque Yuan, en syriaque, en turc et en chinois.
+# Site near the caves where the Dead Sea Scrolls were found (1947–56).
+894efa56 | Site proche des grottes où furent trouvés les manuscrits de la mer Morte (1947–56).
+# Western imperial capital from 402; seat of the Byzantine exarchate of Italy until 751.
+30898f16 | Capitale impériale d'Occident à partir de 402 ; siège de l'exarchat byzantin d'Italie jusqu'en 751.
+# Ravenna document on primacy and conciliarity.
+b951e911 | Document de Ravenne sur la primauté et la conciliarité.
+# Metropolitan see of Fars, linked with the Church in India.
+8cd8a644 | Siège métropolitain du Fars, lié à l'Église de l'Inde.
+# Apostolic see associated by early tradition with Peter and Paul. First in honour in every first-millennium ranking; seat of the Lateran synods (649) and later Western councils.
+42532838 | Siège apostolique associé par une tradition ancienne à Pierre et Paul. Premier en honneur dans tous les classements du premier millénaire ; siège des synodes du Latran (649) et de conciles occidentaux ultérieurs.
+# Vatican I (1869–70); Vatican II (1962–65).
+458f67cd | Vatican I (1869–70) ; Vatican II (1962–65).
+# Fire of Rome; Nero's persecution.
+9413a7dc | Incendie de Rome ; persécution de Néron.
+# Marcion breaks with the Roman church.
+f0860b1a | Marcion rompt avec l'Église de Rome.
+# Easter controversy; Victor of Rome and the Asian churches.
+fd22f0c5 | Querelle pascale ; Victor de Rome et les Églises d'Asie.
+# Filioque sung at Rome (coronation of Henry II).
+d1f48727 | Le Filioque est chanté à Rome (couronnement d'Henri II).
+# Sulaqa's union with Rome; origins of the Chaldean Church.
+fa11ebe9 | Union de Soulaqa avec Rome ; origines de l'Église chaldéenne.
+# Vatican I: Pastor aeternus; fall of Rome.
+ea568c38 | Vatican I : Pastor aeternus ; chute de Rome.
+# Second Vatican Council.
+a8e0a899 | Concile Vatican II.
+# Claudius expels Jews from Rome over “Chrestus” (Suetonius); Paul writes to the Roman church c. 57.
+b298b50c | Claude expulse les Juifs de Rome à cause de « Chrestus » (Suétone) ; Paul écrit à l'Église de Rome vers 57.
+# Pope John XXIII announces his plan for an ecumenical council (Vatican II).
+82a3a69f | Le pape Jean XXIII annonce son projet de concile œcuménique (Vatican II).
+# Death in Rome of Constantine-Cyril, apostle of the Slavs.
+85d01141 | Mort à Rome de Constantin-Cyrille, apôtre des Slaves.
+# The Great Fire of Rome begins; Nero blames the Christians.
+746a5a45 | Début du grand incendie de Rome ; Néron en accuse les chrétiens.
+# Vatican I defines papal infallibility (Pastor aeternus).
+843278a7 | Vatican I définit l’infaillibilité pontificale (Pastor aeternus).
+# The Visigoths sack Rome; Augustine begins to think about The City of God.
+f6ac200b | Les Wisigoths mettent Rome à sac ; Augustin commence à réfléchir à La Cité de Dieu.
+# Gregory the Great is consecrated bishop of Rome.
+1da1afab | Grégoire le Grand est consacré évêque de Rome.
+# The Second Vatican Council opens.
+f5a57c80 | Ouverture du concile Vatican II.
+# Vatican II promulgates Lumen gentium and the Decree on Ecumenism.
+6c3b57a7 | Vatican II promulgue Lumen gentium et le décret sur l’œcuménisme.
+# The Second Vatican Council closes.
+95d10245 | Clôture du concile Vatican II.
+# Sogdian centre with a Christian community attested from late antiquity; a metropolitan see by the medieval period (date of elevation debated).
+c9efeef2 | Centre sogdien avec une communauté chrétienne attestée depuis l'Antiquité tardive ; siège métropolitain à l'époque médiévale (la date de son élévation est discutée).
+# One of the great centres of early Egyptian desert monasticism; Coptic monasteries are still active there.
+2e4447bd | L'un des grands centres du monachisme du désert de l'Égypte ancienne ; des monastères coptes y sont toujours actifs.
+# Sasanian capital; seat of the Catholicos of the East and site of the synods of 410, 424 (at nearby Markabta) and 486.
+5480d568 | Capitale sassanide ; siège du catholicos de l'Orient et lieu des synodes de 410, 424 (à Markabta toute proche) et 486.
+# Seat of the Catholicos; synods of 410, 424, 486.
+32e8fbd4 | Siège du catholicos ; synodes de 410, 424, 486.
+# Synod of Isaac at Seleucia-Ctesiphon organises the Church of the East.
+3c878d39 | Le synode d'Isaac à Séleucie-Ctésiphon organise l'Église de l'Orient.
+# Modern Sofia. Council of c. 343 that split into rival Western and Eastern assemblies; its canons 3–5 on appeals to the bishop of Rome became central to later debates.
+0dec7a0b | L'actuelle Sofia. Concile de vers 343 qui se scinda en assemblées rivales d'Occident et d'Orient ; ses canons 3–5 sur les appels à l'évêque de Rome devinrent centraux dans des débats ultérieurs.
+# Council of Serdica splits East and West.
+f6f34dd3 | Le concile de Serdica divise l'Orient et l'Occident.
+# Home of Marcion.
+b57f7cfe | Patrie de Marcion.
+# See of Polycarp, martyred c. 155–167; recipient of a letter of Ignatius.
+9fcdcf64 | Siège de Polycarpe, martyrisé vers 155–167 ; destinataire d'une lettre d'Ignace.
+# Ignatius writes to its church; Polycarp is its bishop.
+a0e8da74 | Ignace écrit à son Église ; Polycarpe en est l'évêque.
+# Martyrdom of Polycarp of Smyrna (traditional date; the year may be 156).
+d0d330f8 | Martyre de Polycarpe de Smyrne (date traditionnelle ; l’année est peut-être 156).
+# Island bishopric of the Church of the East, mentioned by Cosmas Indicopleustes (6th c.).
+728c4c8a | Évêché insulaire de l'Église de l'Orient, mentionné par Cosmas Indicopleustès (6e siècle).
+# Approximate area of Pachomius' first communal (coenobitic) monasteries in Upper Egypt, from the 320s.
+e1854a97 | Zone approximative des premiers monastères communautaires (cénobitiques) de Pacôme en Haute-Égypte, à partir des années 320.
+# Paul's home city in Cilicia.
+5d83f824 | Ville natale de Paul en Cilicie.
+# Where Theodosius I issued the law Cunctos populos (380). Seat of a papal vicariate over Eastern Illyricum.
+75d0b5dc | Là où Théodose Ier promulgua la loi Cunctos populos (380). Siège d'un vicariat pontifical sur l'Illyricum oriental.
+# Paul’s earliest surviving letter, 1 Thessalonians, c. 50.
+8d9ec6a0 | La plus ancienne lettre conservée de Paul, 1 Thessaloniciens, vers 50.
+# Third Council of Toledo (589), where Visigothic king Reccared renounced Homoian ('Arian') Christianity; the earliest commonly cited conciliar use of the Filioque.
+95503e6d | Troisième concile de Tolède (589), où le roi wisigoth Récarède renonça au christianisme homéen (« arien ») ; l'usage conciliaire du Filioque le plus ancien qu'on cite d'ordinaire.
+# Third Council of Toledo; Filioque in Spain.
+22863cee | Troisième concile de Tolède ; le Filioque en Espagne.
+# Council of Trent (1545–1563).
+8359d9a6 | Concile de Trente (1545–1563).
+# Council of Trent.
+1cb908e0 | Concile de Trente.
+# The Council of Trent closes.
+75195860 | Clôture du concile de Trente.
+# The Council of Trent opens.
+b65d7e9c | Ouverture du concile de Trente.
+# Imperial residence; place of Athanasius' first exile (335–337).
+4863b77d | Résidence impériale ; lieu du premier exil d'Athanase (335–337).
+# Monastic site that yielded Syriac, Sogdian and Old Uyghur Christian manuscripts (9th–14th centuries).
+04ff6125 | Site monastique qui a livré des manuscrits chrétiens en syriaque, en sogdien et en vieil ouïghour (9e–14e siècles).
+# Traditional seat of the Armenian Catholicos; Armenia's adoption of Christianity is traditionally dated c. 301, with scholarly estimates ranging to c. 314.
+0f4fe09f | Siège traditionnel du catholicos arménien ; l'adoption du christianisme en Arménie est traditionnellement datée de vers 301, et les estimations des chercheurs vont jusqu'à vers 314.
+# Maritime power whose contract with the crusaders and debts diverted the Fourth Crusade to Zara and Constantinople (1202–04).
+200d7249 | Puissance maritime dont le contrat avec les croisés et les dettes détournèrent la quatrième croisade vers Zara et Constantinople (1202–04).
+# Luther's university town; the Ninety-Five Theses (1517).
+7a0c666d | La ville universitaire de Luther ; les quatre-vingt-quinze thèses (1517).
+# Diet of 1521; Concordat of 1122.
+8f54f7cc | Diète de 1521 ; Concordat de 1122.
+# Concordat of Worms.
+c7b39155 | Concordat de Worms.
+# Luther excommunicated; Diet of Worms.
+25a58029 | Luther excommunié ; Diète de Worms.
+# Luther refuses to recant before the Diet of Worms.
+99072565 | Luther refuse de se rétracter devant la diète de Worms.
+# Zwingli's reformation; first Anabaptist baptisms (1525).
+147a509e | La réforme de Zwingli ; premiers baptêmes anabaptistes (1525).
+# First Anabaptist baptisms (Zurich).
+34c50e94 | Premiers baptêmes anabaptistes (Zurich).
+# First adult (believer’s) baptisms in Zurich: the birth of the Anabaptist movement.
+b7d456b2 | Premiers baptêmes d’adultes (de croyants) à Zurich : naissance du mouvement anabaptiste.

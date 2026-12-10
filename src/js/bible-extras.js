@@ -16,6 +16,7 @@ var PAR = window.__PARALLELS__ || [];
 function loader(){ return '<div class="bib-load" aria-busy="true"><span></span><span></span><span></span></div>'; }
 function top(){ window.scrollTo({top: X.art.getBoundingClientRect().top + scrollY - 70}); }
 function edOf(b){ return ED[st.ed].idx[b] != null ? st.ed : X.edFor(b); }
+function tt(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function sname(b){ return X.shortName(edOf(b), b); }
 function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
 function download(name, mime, text){
@@ -235,8 +236,8 @@ function chapterExtras(){
     return '<li><a href="#'+id+'"><b>'+esc(a.dataset.title || id)+'</b><span>'+esc((a.dataset.ep ? "Episode " + a.dataset.ep + " · " : "") + (vs.length > 1 ? "verses " : "verse ") + vs.join(", "))+'</span></a></li>'; }).filter(Boolean);
   if(!par.length && !hist.length) return;
   var el = document.createElement("section"); el.className = "bx-more";
-  el.innerHTML = (par.length ? '<p class="shelf-h">Parallel accounts</p><p class="cmp-note">The same events or words elsewhere in the Bible. Open one to read them side by side.</p><div class="bx-pars">' + par.slice(0, 12).join("") + '</div>' : "") +
-    (hist.length ? '<p class="shelf-h">In the history</p><p class="cmp-note">Episodes and reference pages that cite '+esc(sname(st.b))+' '+ch+'.</p><ul class="ed21-rows bx-hist">' + hist.slice(0, 8).join("") + '</ul>' + (hist.length > 8 ? '<details class="bx-mored"><summary>'+(hist.length - 8)+' more</summary><ul class="ed21-rows bx-hist">' + hist.slice(8).join("") + '</ul></details>' : "") : "");
+  el.innerHTML = (par.length ? '<p class="shelf-h">'+esc(tt("Parallel accounts"))+'</p><p class="cmp-note">'+esc(tt("The same events or words elsewhere in the Bible. Open one to read them side by side."))+'</p><div class="bx-pars">' + par.slice(0, 12).join("") + '</div>' : "") +
+    (hist.length ? '<p class="shelf-h">'+esc(tt("In the history"))+'</p><p class="cmp-note">'+esc(tt("Episodes and reference pages that cite %s.").replace("%s", sname(st.b)+' '+ch))+'</p><ul class="ed21-rows bx-hist">' + hist.slice(0, 8).join("") + '</ul>' + (hist.length > 8 ? '<details class="bx-mored"><summary>'+(hist.length - 8)+' '+esc(tt("more"))+'</summary><ul class="ed21-rows bx-hist">' + hist.slice(8).join("") + '</ul></details>' : "") : "");
   var conn = $("#bibConn", view); if(conn) conn.parentNode.insertBefore(el, conn.nextSibling); else view.appendChild(el);
 }
 if(typeof MutationObserver === "function") new MutationObserver(function(){ setTimeout(chapterExtras, 0); }).observe(view, {childList: true});

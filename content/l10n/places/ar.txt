@@ -1,0 +1,664 @@
+# Our translation of the places page (data/PLACES.json): each line is "fingerprint | translation" under its English.
+
+# Europe
+576347ec | أوروبا
+# Constantinople, Asia Minor and the Caucasus
+3799de21 | القسطنطينية وآسيا الصغرى والقوقاز
+# The Holy Land, Syria and Mesopotamia
+565c3547 | الأرض المقدسة وسوريا وبلاد ما بين النهرين
+# Africa
+1d35114b | أفريقيا
+# Asia
+a173e725 | آسيا
+# The Americas
+26ee2701 | الأمريكتان
+# Aachen
+6dfe05d2 | آخن
+# Aksum
+9fba18a1 | أكسوم
+# Alexandria
+1ccb283e | الإسكندرية
+# Antioch
+3d4146e2 | أنطاكية
+# Arles
+f98d0e3f | آرل
+# Assisi
+8674fd9b | أسيزي
+# Augsburg
+31035e91 | أوغسبورغ
+# Avignon
+12a5d218 | أفينيون
+# Babylon
+08b98c57 | بابل
+# Baghdad
+3d5e7423 | بغداد
+# Bari
+9f5f2cc6 | باري
+# Caesarea (Cappadocia)
+c3c1da76 | قيصرية (كبادوكيا)
+# Caesarea Maritima
+d6eb2a5b | قيصرية البحرية
+# Capernaum
+e1bc57ec | كفرناحوم
+# Carthage
+c0d5ad3f | قرطاج
+# Chalcedon
+48f9e80b | خلقيدونية
+# Chang'an (Xi'an)
+658cd4e3 | تشانغآن (شيآن)
+# Chüy valley
+08eb13ed | وادي تشوي
+# Civitate
+d806c477 | تشيفيتاتي
+# Clermont
+d40ccf7f | كليرمون
+# Cluny
+03ee18cd | كلوني
+# Constance
+c83f26f1 | كونستانس
+# Constantinople
+5b578771 | القسطنطينية
+# Corinth
+d59c0e6a | كورنثوس
+# Damascus
+c06efbdd | دمشق
+# Delphi
+3ff625da | دلفي
+# Dunhuang
+b3f1e5cf | دونهوانغ
+# Dura-Europos
+147aa360 | دورا أوروبوس
+# Dvin
+eabac2a5 | دفين
+# Edessa
+249743ae | الرها
+# Elephantine
+2297a65c | إلفنتين
+# Ephesus
+b04486c3 | أفسس
+# Florence
+2b9af720 | فلورنسا
+# Frankfurt
+d5d88465 | فرانكفورت
+# Geneva
+eacb2015 | جنيف
+# Goa
+cd395786 | غوا
+# Gundeshapur
+0d0bf825 | جنديسابور
+# Herat
+64f8b5ff | هراة
+# Hierapolis
+c422f84e | هيرابوليس
+# Iona
+a450e529 | أيونا
+# Jerusalem
+e135a067 | أورشليم
+# Khanbaliq (Beijing)
+536a732c | خان بالق (بكين)
+# Kodungallur (Kerala)
+d1234b42 | كودونغالور (كيرالا)
+# Kongo
+16d15b76 | الكونغو
+# Kyiv
+da2e0541 | كييف
+# London
+4c57f0c8 | لندن
+# Lyon
+438a3fab | ليون
+# Maragha
+2b22e32b | مراغة
+# Merv
+07c36985 | مرو
+# Milan
+5380bceb | ميلانو
+# Mopsuestia
+297c57fa | المصيصة
+# Moscow
+d18a788a | موسكو
+# Mount Athos
+dd665007 | جبل آثوس
+# Mount Sinai
+69acc8cb | جبل سيناء
+# Mtskheta
+8b364f94 | متسخيتا
+# Mylapore (Chennai)
+d9a728dc | ميلابور (تشيناي)
+# Nag Hammadi
+485a27f2 | نجع حمادي
+# Najran
+bbd47362 | نجران
+# Nazareth
+d9f1c75b | الناصرة
+# Nicaea
+1e493703 | نيقية
+# Nisibis
+f341214f | نصيبين
+# Ohrid
+da371603 | أوهريد
+# Oxyrhynchus
+46024922 | البهنسا (أوكسيرينخوس)
+# Paris
+22390ad1 | باريس
+# Philippi
+5c7f96a7 | فيلبي
+# Pliska
+8a8f779b | بليسكا
+# Prague
+f1ef1757 | براغ
+# Puteoli
+21741293 | بوطيولي
+# Qadisha and Bkerke
+b638a7f2 | قاديشا وبكركي
+# Quanzhou
+ac61afda | تشيوانتشو
+# Qumran
+c9e2bb94 | قمران
+# Ravenna
+3fe8793c | رافينا
+# Rev-Ardashir (Fars)
+29f94558 | ريو أردشير (فارس)
+# Rome
+da7705ca | روما
+# Samarkand
+780943c0 | سمرقند
+# Scetis (Wadi al-Natrun)
+61428a33 | الإسقيط (وادي النطرون)
+# Seleucia-Ctesiphon
+bb89bf83 | سلوقية-قطسيفون
+# Serdica
+b014c5cc | سرديكا
+# Sinope
+21a4541c | سينوب
+# Smyrna
+ebc091d2 | سميرنا
+# Socotra
+db8fc6ee | سقطرى
+# Tabennese
+56547138 | طبانيسي
+# Tarsus
+af26afd0 | طرسوس
+# Thessalonica
+4951254a | تسالونيكي
+# Toledo
+1e860cf8 | طليطلة
+# Trent
+9add8dbf | ترينتو
+# Trier
+a7e4c9fa | ترير
+# Turfan (Bulayïq)
+215c5719 | تورفان (بولاييق)
+# Vagharshapat (Etchmiadzin)
+9e847b1a | فاغارشابات (إتشميادزين)
+# Venice
+ecc96904 | البندقية
+# Wittenberg
+43bc4450 | فيتنبرغ
+# Worms
+e2e04926 | فورمس
+# Zurich
+be1ac363 | زيورخ
+# Charlemagne's court. Council of 809 defended the Filioque; Leo III refused to add it to the creed.
+5e26e9ae | بلاط شارلمان. دافع مجمع 809 عن «الفيليوكوي»، ورفض لاون الثالث إضافته إلى قانون الإيمان.
+# Council of Aachen; Leo III refuses to add the Filioque.
+8c6459c7 | مجمع آخن؛ لاون الثالث يرفض إضافة «الفيليوكوي».
+# Capital of the Aksumite kingdom. King Ezana's coins and inscriptions show adoption of Christianity in the mid-4th century; Frumentius was consecrated bishop by Athanasius.
+b01d9f9f | عاصمة مملكة أكسوم. تُظهر نقود الملك عيزانا ونقوشه اعتناق المسيحية في منتصف القرن 4؛ وقد رسم أثناسيوس فرومنتيوس أسقفًا.
+# King Ezana converts; Frumentius is consecrated bishop by Athanasius.
+ba6f2fca | الملك عيزانا يعتنق المسيحية؛ أثناسيوس يرسم فرومنتيوس أسقفًا.
+# Second see of the empire until 381. Home of Arius, Athanasius, Cyril and Dioscorus. After 451 the line of the Coptic popes and a separate Chalcedonian (Melkite) patriarchate both claim its succession.
+f846a041 | الكرسي الثاني في الإمبراطورية حتى 381. موطن آريوس وأثناسيوس وكيرلس وديوسقوروس. بعد 451 تدّعي خلافته سلسلة البابوات الأقباط وبطريركية خلقيدونية (ملكية) منفصلة كلتاهما.
+# Pentateuch translated into Greek (Septuagint) in Alexandria.
+e03c7677 | ترجمة أسفار موسى الخمسة إلى اليونانية (السبعينية) في الإسكندرية.
+# Arius condemned by Alexander of Alexandria.
+256095fb | ألكسندروس الإسكندري يدين آريوس.
+# Council of Alexandria; Tome to the Antiochenes.
+3bea62b8 | مجمع الإسكندرية؛ الرسالة إلى الأنطاكيين.
+# A church by about 100; tradition names Mark as its founder.
+48131c3b | كنيسة نحو سنة 100؛ والتقليد يسمّي مرقس مؤسسًا لها.
+# Death of Athanasius of Alexandria.
+5df07422 | وفاة أثناسيوس الإسكندري.
+# Death of Cyril of Alexandria.
+48b454b1 | وفاة كيرلس الإسكندري.
+# Where the disciples were first called "Christians" (Acts 11:26); base of Paul's mission; see of Ignatius. Recognised by Nicaea canon 6. Today five Churches claim its patriarchal title.
+5c3b97b6 | حيث دُعي التلاميذ «مسيحيين» أولًا (أعمال 11:26)؛ قاعدة رسالة بولس؛ كرسي إغناطيوس. اعترف بها القانون 6 لمجمع نيقية. واليوم تدّعي خمس كنائس لقبها البطريركي.
+# Synod of Antioch deposes Paul of Samosata.
+6e387c17 | مجمع أنطاكية يعزل بولس السميساطي.
+# Dedication Council of Antioch.
+5a312504 | مجمع التدشين في أنطاكية.
+# Latin patriarchs in Antioch and Jerusalem.
+0d81da3c | بطاركة لاتين في أنطاكية وأورشليم.
+# Melkite division at Antioch.
+bab85079 | الانقسام الملكي في أنطاكية.
+# Where the disciples were first called Christians (Acts 11:26).
+c12ba42b | حيث دُعي التلاميذ مسيحيين أولًا (أعمال 11:26).
+# Council of 314, summoned by Constantine over the Donatist dispute.
+afe1132f | مجمع 314، دعا إليه قسطنطين بسبب النزاع الدوناتي.
+# Council of Arles on the Donatist dispute.
+8f02ef94 | مجمع آرل حول النزاع الدوناتي.
+# Home of Francis and Clare.
+ae4919d2 | موطن فرنسيس وكلارا.
+# Death of Francis of Assisi.
+9882f859 | وفاة فرنسيس الأسيزي.
+# Confession of 1530; Peace of 1555; Joint Declaration on Justification (1999).
+8bb31eba | اعتراف 1530؛ صلح 1555؛ الإعلان المشترك حول التبرير (1999).
+# Augsburg Confession.
+20995d73 | اعتراف أوغسبورغ.
+# Peace of Augsburg.
+22e0e133 | صلح أوغسبورغ.
+# The Augsburg Confession is presented to Charles V.
+115611cd | تقديم اعتراف أوغسبورغ إلى الإمبراطور شارل الخامس.
+# The Peace of Augsburg: cuius regio, eius religio.
+f3c1e524 | صلح أوغسبورغ: cuius regio, eius religio (دين الرعية من دين حاكمها).
+# Papal residence 1309–1377; Avignon line during the Western Schism.
+49c369de | مقر البابوية 1309–1377؛ سلسلة أفينيون خلال الانشقاق الغربي.
+# Papacy at Avignon.
+bcebd0b7 | البابوية في أفينيون.
+# Capital of Nebuchadnezzar II; place of the Judean exile (597/587–539 BC).
+312b5a0c | عاصمة نبوخذنصر الثاني؛ مكان سبي يهوذا (597/587–539 ق.م.).
+# Babylon destroys Jerusalem and the First Temple.
+5efb9632 | بابل تدمّر أورشليم والهيكل الأول.
+# Cyrus conquers Babylon; return of exiles.
+f5fbb0a1 | كورش يستولي على بابل؛ عودة المسبيين.
+# Seat of the Catholicos-Patriarch of the East from the time of Timothy I (780–823). (Marker offset slightly for legibility.)
+e8f3c976 | مقر جاثليق بطريرك المشرق منذ عهد طيموثاوس الأول (780–823). (حُرّكت العلامة قليلًا لتسهل قراءتها.)
+# Patriarchal seat from Timothy I (780–823), who wrote of metropolitans for Central Asia and China. (Marker offset slightly for legibility.)
+af8ec6b1 | مقر بطريركي منذ طيموثاوس الأول (780–823)، الذي كتب عن مطارنة لآسيا الوسطى والصين. (حُرّكت العلامة قليلًا لتسهل قراءتها.)
+# Council of 1098 at which Anselm of Canterbury defended the Filioque before Greek clergy of southern Italy.
+8fb7b97f | مجمع 1098 الذي دافع فيه أنسلم الكانتربري عن «الفيليوكوي» أمام الإكليروس اليوناني في جنوب إيطاليا.
+# See of Basil the Great (370–378/9); centre of Cappadocian theology and of Basil's model of monastic life.
+de9df8d7 | كرسي باسيليوس الكبير (370–378/9)؛ مركز اللاهوت الكبادوكي ونموذج باسيليوس للحياة الرهبانية.
+# Death of Basil of Caesarea (traditional date).
+256a163e | وفاة باسيليوس القيصري (تاريخ تقليدي).
+# Herod's port city and the Roman governors' seat; findspot of the Pilate inscription (1961). Later home of Origen and Eusebius.
+fa85e126 | مدينة هيرودس الساحلية ومقر الولاة الرومان؛ موقع اكتشاف نقش بيلاطس (1961). ثم موطن أوريجانوس وأوسابيوس.
+# Lakeside town that the Gospels make the centre of Jesus' Galilean ministry.
+d96a4977 | قرية على البحيرة جعلتها الأناجيل مركز خدمة يسوع في الجليل.
+# Centre of the North African Church and of the Donatist schism (from 311/312); Cyprian's see in the 250s.
+ddfaf498 | مركز الكنيسة في شمال أفريقيا والانشقاق الدوناتي (منذ 311/312)؛ كرسي كبريانوس في خمسينيات القرن الثالث (250).
+# Conference of Carthage; Donatists outlawed.
+ba2bf47f | مؤتمر قرطاج؛ حظر الدوناتيين.
+# The Scillitan martyrs (180), the first dated Latin Christian text.
+a651c70a | شهداء سكيلي (180)، أول نص مسيحي لاتيني مؤرَّخ.
+# Martyrdom of Perpetua and Felicity at Carthage (traditional date).
+f0ce2efa | استشهاد بربتوا وفيليسيتي في قرطاج (تاريخ تقليدي).
+# Across the Bosporus from Constantinople. Council of 451, whose definition of 'one person in two natures' produced the longest-lasting division of the early Church. (Marker offset slightly for legibility.)
+56da0765 | على الضفة المقابلة للقسطنطينية عبر البوسفور. مجمع 451 الذي أنتج تحديده «أقنوم واحد في طبيعتين» أطول انقسام في الكنيسة القديمة. (حُرّكت العلامة قليلًا لتسهل قراءتها.)
+# Council of Chalcedon.
+c0df0acc | مجمع خلقيدونية.
+# Second Synod of Dvin: Armenian rejection of Chalcedon.
+9eec6031 | مجمع دفين الثاني: الرفض الأرمني لخلقيدونية.
+# The Council of Chalcedon opens.
+0bd8752a | افتتاح مجمع خلقيدونية.
+# Tang capital. The monk Aluoben (Alopen) arrived in 635; the bilingual Chinese-Syriac stele was erected in 781 and rediscovered c. 1623–25.
+ec0d566e | عاصمة أسرة تانغ. وصل الراهب ألوبن (ألوبين) سنة 635؛ ونُصبت المسلّة الثنائية اللغة الصينية-السريانية سنة 781 وأُعيد اكتشافها نحو 1623–25.
+# Alopen reaches Chang'an.
+65089ecb | ألوبن يصل إلى تشانغآن.
+# Xi'an stele erected.
+f588aac1 | نصب مسلّة شيآن.
+# Hundreds of Syriac-Turkic Christian gravestones, mostly 13th–14th century, from near Tokmok and Bishkek (Kyrgyzstan).
+82c6ca8f | مئات من شواهد القبور المسيحية السريانية-التركية، معظمها من القرنين 13–14، قرب توكموك وبيشكيك (قيرغيزستان).
+# Battle of June 1053: the Normans defeated and captured Pope Leo IX, the immediate background to the legation of 1054.
+243ed696 | معركة حزيران/يونيو 1053: هزم النورمان البابا لاون التاسع وأسروه، وهي المقدّمة المباشرة لبعثة 1054.
+# Battle of Civitate; Leo of Ohrid's letter.
+cf9a62d0 | معركة تشيفيتاتي؛ رسالة لاون الأوهريدي.
+# Where Urban II preached the First Crusade (November 1095).
+acd6f408 | حيث بشّر أوربانوس الثاني بالحملة الصليبية الأولى (تشرين الثاني/نوفمبر 1095).
+# Urban II preaches the crusade at Clermont.
+cce3e7bb | أوربانوس الثاني يدعو إلى الحملة الصليبية في كليرمون.
+# Benedictine abbey founded 909/910; centre of monastic reform.
+0d22b890 | دير بندكتي أُسّس سنة 909/910؛ مركز الإصلاح الرهباني.
+# Foundation of Cluny.
+3e78c159 | تأسيس كلوني.
+# Council of 1414–1418; end of the Western Schism; Hus burned.
+83ee29ce | مجمع 1414–1418؛ نهاية الانشقاق الغربي؛ إحراق هوس.
+# Jan Hus is burned at the Council of Constance.
+42a2ddeb | إحراق يان هوس في مجمع كونستانس.
+# Martin V is elected at Constance, ending the Western Schism.
+2934b5d0 | انتخاب مرتينوس الخامس في كونستانس، فينتهي الانشقاق الغربي.
+# Refounded by Constantine in 324–330 as the new imperial capital. Ranked second by canon 3 of 381 and canon 28 of 451. Councils of 381, 553, 680–81, 691–92, 869–70 and 879–80.
+3e9adda6 | أعاد قسطنطين تأسيسها في 324–330 عاصمةً إمبراطورية جديدة. وضعها القانون 3 لسنة 381 والقانون 28 لسنة 451 في المرتبة الثانية. مجامع 381 و553 و680–81 و691–92 و869–70 و879–80.
+# Dedication of Constantinople.
+736c4a3a | تدشين القسطنطينية.
+# Ariminum, Seleucia, Constantinople: Homoian creed imposed.
+02e204dd | ريميني وسلوقية والقسطنطينية: فرض قانون الإيمان «الهومي».
+# Council of Constantinople.
+35a33e9b | مجمع القسطنطينية.
+# Nestorius bishop of Constantinople.
+5ea6ba27 | نسطوريوس أسقف القسطنطينية.
+# Eutyches condemned at Constantinople.
+1c35ef63 | إدانة أوطيخا في القسطنطينية.
+# Acacian schism between Rome and Constantinople.
+61b699c3 | الانشقاق الأكاكي بين روما والقسطنطينية.
+# Second Council of Constantinople.
+9689704b | مجمع القسطنطينية الثاني.
+# Third Council of Constantinople.
+476bbcdc | مجمع القسطنطينية الثالث.
+# Council of Constantinople (Catholic “Eighth Ecumenical”).
+5639fb4b | مجمع القسطنطينية («المسكوني الثامن» عند الكاثوليك).
+# Council of Constantinople restores Photius.
+e2ddc953 | مجمع القسطنطينية يعيد فوتيوس.
+# Massacre of the Latins in Constantinople.
+3050aa4f | مذبحة اللاتين في القسطنطينية.
+# Sack of Constantinople (April); Latin Empire.
+dce21be1 | نهب القسطنطينية (نيسان/أبريل)؛ الإمبراطورية اللاتينية.
+# Byzantine recovery of Constantinople.
+d1bd3cff | استعادة البيزنطيين للقسطنطينية.
+# Fall of Constantinople (29 May).
+75782f76 | سقوط القسطنطينية (29 أيار/مايو).
+# Synod of Constantinople repudiates Florence.
+680ca4bf | مجمع في القسطنطينية يرفض فلورنسا.
+# Constantine dedicates his new capital.
+fadd2c03 | قسطنطين يدشّن عاصمته الجديدة.
+# The Orthodox Church of Ukraine receives its tomos of autocephaly from Constantinople.
+589131a8 | الكنيسة الأرثوذكسية في أوكرانيا تتسلّم من القسطنطينية صكّ استقلالها الذاتي (التوموس).
+# The ‘Triumph of Orthodoxy’: icons restored in Constantinople, ending Iconoclasm.
+4097e0be | «انتصار الأرثوذكسية»: إعادة الأيقونات في القسطنطينية، وانتهاء حرب الأيقونات.
+# Crusaders sack Constantinople.
+99c4d984 | الصليبيون ينهبون القسطنطينية.
+# The Second Council of Constantinople opens.
+0b81ce2a | افتتاح مجمع القسطنطينية الثاني.
+# Constantine dedicates Constantinople, the ‘New Rome’.
+5f135c33 | قسطنطين يدشّن القسطنطينية، «روما الجديدة».
+# Constantinople falls to the Ottoman sultan Mehmed II.
+6a6bbfe8 | سقوط القسطنطينية بيد السلطان العثماني محمد الثاني.
+# The First Council of Constantinople closes.
+f5ab71ce | اختتام مجمع القسطنطينية الأول.
+# The Third Council of Constantinople opens.
+7ea59e77 | افتتاح مجمع القسطنطينية الثالث.
+# Rome and Constantinople lift the excommunications of 1054.
+c36c09ef | روما والقسطنطينية ترفعان الحرمين المتبادلين لعام 1054.
+# Paul's church (c. 50–52); 1–2 Corinthians; 1 Clement addressed to it (c. 96).
+e94a450e | كنيسة بولس (نحو 50–52)؛ 1–2 كورنثوس؛ رسالة 1 إكليمندس موجّهة إليها (نحو 96).
+# Paul stays eighteen months (Acts 18).
+9bf48058 | بولس يمكث ثمانية عشر شهرًا (أعمال 18).
+# Umayyad capital (661–750). John of Damascus served its administration before becoming a monk at Mar Saba.
+6baaeb88 | العاصمة الأموية (661–750). خدم يوحنا الدمشقي في إدارتها قبل أن يصير راهبًا في دير مار سابا.
+# Disciples already there when Paul is converted (Acts 9).
+3543b11a | كان فيها تلاميذ حين اهتدى بولس (أعمال 9).
+# Findspot of the Claudius letter naming Gallio, the key to dating Paul's career.
+7cdaa146 | موقع اكتشاف رسالة كلوديوس التي تسمّي غاليون، وهي مفتاح تأريخ مسيرة بولس.
+# Cave library containing Chinese Jingjiao texts; the authenticity of some items attributed to the Li Shengduo collection is disputed.
+b84155ad | مكتبة في كهف تضم نصوصًا صينية من «جينغجياو»؛ وأصالة بعض القطع المنسوبة إلى مجموعة لي شنغدو موضع نقاش.
+# Euphrates fortress with the earliest securely identified Christian building (c. 232/3), next to a painted synagogue.
+2d19a68f | حصن على الفرات فيه أقدم مبنى مسيحي محدَّد بيقين (نحو 232/3)، بجوار كنيس مزيَّن بالرسوم.
+# Dura-Europos house-church.
+68dcdc4c | البيت-الكنيسة في دورا أوروبوس.
+# The oldest known house-church, with wall paintings.
+bf77d1e1 | أقدم بيت-كنيسة معروف، وفيه رسوم جدارية.
+# Armenian synods of 506 and c. 555 that defined the Armenian Church's stance towards Chalcedon.
+f0ce4134 | مجمعان أرمنيان في 506 ونحو 555 حدّدا موقف الكنيسة الأرمنية من خلقيدونية.
+# Modern Şanlıurfa. Cradle of Syriac Christianity; its 'School of the Persians' was closed by Zeno in 489.
+3065e3d7 | شانلي أورفا اليوم. مهد المسيحية السريانية؛ أغلق زينون «مدرسة الفرس» فيها سنة 489.
+# Closure of the School of Edessa; move to Nisibis.
+176c9e3b | إغلاق مدرسة الرها؛ الانتقال إلى نصيبين.
+# A church building is mentioned in the flood of 201; the first Syriac-speaking Christian centre.
+5798b097 | يُذكر مبنى كنيسة في فيضان 201؛ أول مركز مسيحي ناطق بالسريانية.
+# Jewish garrison with its own temple (5th c. BC); Aramaic papyri.
+2d8fb068 | حامية يهودية لها هيكلها الخاص (القرن 5 ق.م.)؛ برديات آرامية.
+# Council of 431 (Theotokos, deposition of Nestorius) and the contested gathering of 449 that Leo called a 'latrocinium'.
+c18f582d | مجمع 431 (والدة الإله، عزل نسطوريوس) والاجتماع المتنازع عليه سنة 449 الذي سمّاه لاون «مجمع اللصوص».
+# Council of Ephesus.
+389bb943 | مجمع أفسس.
+# Leo's Tome (13 June); Second Council of Ephesus (August).
+b94b1817 | طومس لاون (13 حزيران/يونيو)؛ مجمع أفسس الثاني (آب/أغسطس).
+# Paul’s base for two to three years (Acts 19).
+e37d5da1 | قاعدة بولس سنتين أو ثلاثًا (أعمال 19).
+# At Ephesus, Cyril’s council deposes Nestorius.
+d75b45b5 | في أفسس، مجمع كيرلس يعزل نسطوريوس.
+# The ‘Robber Synod’ (Second Council of Ephesus) opens.
+72e155eb | افتتاح «مجمع اللصوص» (مجمع أفسس الثاني).
+# Council of Ferrara-Florence (1438–39): decree of union Laetentur caeli, 6 July 1439. Rejected in the East, formally so by a synod of 1484.
+cba5297e | مجمع فيرارا-فلورنسا (1438–39): مرسوم الوحدة «لتبتهج السماوات» (Laetentur caeli)، 6 تموز/يوليو 1439. رُفض في الشرق، ورسميًا في مجمع سنة 1484.
+# Union of Florence (6 July).
+3d10bd57 | وحدة فلورنسا (6 تموز/يوليو).
+# The Council of Florence proclaims union of the Greek and Latin churches (Laetentur caeli).
+0722fa3d | مجمع فلورنسا يعلن الوحدة بين الكنيستين اليونانية واللاتينية (Laetentur caeli).
+# Frankish council of 794 that rejected the decisions of Nicaea II on images, working from a faulty Latin translation.
+cf0f495e | مجمع فرنجي سنة 794 رفض قرارات نيقية الثاني بشأن الأيقونات، بناءً على ترجمة لاتينية معيبة.
+# Council of Frankfurt rejects Nicaea II (as mistranslated).
+9cefe00b | مجمع فرانكفورت يرفض نيقية الثاني (المترجَم خطأً).
+# Calvin's city; Academy (1559).
+9ec599c9 | مدينة كالفن؛ الأكاديمية (1559).
+# Death of John Calvin in Geneva.
+ec4c7477 | وفاة جان كالفن في جنيف.
+# Portuguese centre; archbishopric (1558); Inquisition (1560); Francis Xavier's tomb.
+3a22bd6f | مركز برتغالي؛ رئاسة أساقفة (1558)؛ محاكم التفتيش (1560)؛ ضريح فرنسيس كسفاريوس.
+# Portuguese Goa, a diocese from 1534.
+c7c05a24 | غوا البرتغالية، أبرشية منذ 1534.
+# Metropolitan see of Beth Lapat; synod of 484 under Barsauma.
+015f720e | كرسي مطرانية بيت لاباط؛ مجمع 484 في عهد برصوما.
+# Metropolitan see in Khorasan.
+ee83154a | كرسي مطرانية في خراسان.
+# See of Papias (early 2nd century).
+fd493142 | كرسي بابياس (أوائل القرن 2).
+# Columba founds his monastery.
+491b1350 | كولومبا يؤسس ديره.
+# Death of Columba on Iona.
+24633977 | وفاة كولومبا في جزيرة أيونا.
+# Site of the Temple, of Jesus' crucifixion and of the first Christian community; destroyed in 70 and refounded as Aelia Capitolina after 135. Given a precedence of honour by Nicaea canon 7 and raised to a patriarchate at Chalcedon (451).
+736464e6 | موضع الهيكل وصلب يسوع وأول جماعة مسيحية؛ دُمّرت سنة 70 وأُعيد تأسيسها باسم إيليا كابيتولينا بعد 135. نالت أسبقية شرف بالقانون 7 لمجمع نيقية ورُفعت إلى بطريركية في خلقيدونية (451).
+# Pompey takes Jerusalem.
+5e5d6113 | بومبيوس يستولي على أورشليم.
+# Jerusalem meeting on Gentile converts.
+7d7a35c0 | اجتماع أورشليم بشأن المهتدين من الأمم.
+# The first community, after Pentecost (Acts 2).
+cc4ddebc | الجماعة الأولى بعد العنصرة (أعمال 2).
+# Pope Paul VI and Patriarch Athenagoras I meet in Jerusalem, the first such meeting in centuries.
+6f2a51ba | البابا بولس السادس والبطريرك أثيناغوراس الأول يلتقيان في القدس، وهو أول لقاء من نوعه منذ قرون.
+# The First Crusade takes Jerusalem.
+89e09223 | الحملة الصليبية الأولى تستولي على القدس.
+# Mongol Yuan capital. Birthplace of Rabban Sauma and of Markos, who became Catholicos Yahballaha III (1281–1317).
+69917bac | العاصمة المغولية لأسرة يوان. مسقط رأس الربان صوما ومرقس الذي صار الجاثليق يهبالاها الثالث (1281–1317).
+# Malabar coast. Saint Thomas Christians trace their origin to the apostle Thomas (tradition). Persian crosses and copper-plate grants (9th c.) document an established community.
+4c645c70 | ساحل مالابار. يردّ مسيحيو مار توما أصلهم إلى الرسول توما (تقليد). وتوثّق صلبان فارسية ومنح على صفائح نحاسية (القرن 9) جماعة راسخة.
+# King Nzinga a Nkuwu is baptised; his son Afonso I makes Kongo a Catholic kingdom.
+73204eb9 | عماد الملك نزينغا أ نكوو؛ وابنه أفونسو الأول يجعل الكونغو مملكة كاثوليكية.
+# Baptism of Rus' (c. 988); Union of Brest's Ruthenian Church; Orthodox Church of Ukraine (2019).
+4556a6bf | معمودية روس (نحو 988)؛ الكنيسة الروثينية من اتحاد بريست؛ الكنيسة الأرثوذكسية في أوكرانيا (2019).
+# Vladimir of Kiev is baptised (c. 988).
+7d5af353 | عماد فلاديمير الكييفي (نحو 988).
+# Aldersgate (1738); English Reformation; Lambeth (Canterbury's London seat).
+4e958168 | ألدرزغيت (1738)؛ الإصلاح الإنجليزي؛ لامبث (مقر كانتربري في لندن).
+# Lugdunum: church of the martyrs of 177 and of Irenaeus; later the Second Council of Lyon (1274), where Byzantine envoys accepted union, repudiated in the East after 1282.
+a7e047c3 | لوغدونوم: كنيسة شهداء 177 وإيريناوس؛ ثم مجمع ليون الثاني (1274) حيث قبل الموفدون البيزنطيون الوحدة، ثم رُفضت في الشرق بعد 1282.
+# Martyrs of Lyons and Vienne.
+0d998901 | شهداء ليون وفيين.
+# Second Council of Lyon: union proclaimed.
+6dcff1f4 | مجمع ليون الثاني: إعلان الوحدة.
+# Council of Blachernae repudiates Lyon.
+32e211e9 | مجمع بلاخرنا يرفض ليون.
+# The martyrs of Lyon and Vienne; Irenaeus becomes bishop.
+457d06aa | شهداء ليون وفيين؛ إيريناوس يصبح أسقفًا.
+# Residence of Yahballaha III under the Ilkhanate.
+ab056bc7 | مقر يهبالاها الثالث في عهد الإيلخانات.
+# Metropolitan see by the 6th century; gateway to Central Asia.
+db971274 | كرسي مطرانية منذ القرن 6؛ بوابة آسيا الوسطى.
+# Where Constantine and Licinius met in early 313 and agreed the policy known as the 'Edict of Milan'.
+2ad82a01 | حيث التقى قسطنطين وليكينيوس في أوائل 313 واتفقا على السياسة المعروفة بـ«مرسوم ميلانو».
+# Constantine and Licinius at Milan; Licinian letter of toleration (June).
+6acf6eba | قسطنطين وليكينيوس في ميلانو؛ رسالة التسامح من ليكينيوس (حزيران/يونيو).
+# See of Theodore (d. 428), the 'Interpreter' of the Church of the East, condemned posthumously in 553.
+2ee67a0a | كرسي ثيودوروس (ت. 428)، «المفسّر» في كنيسة المشرق، الذي أُدين بعد موته سنة 553.
+# Metropolitan see from 1325; patriarchate 1589; “Third Rome”.
+075b68fa | كرسي مطرانية منذ 1325؛ بطريركية سنة 1589؛ «روما الثالثة».
+# De facto autocephaly of Moscow.
+74a81520 | الاستقلال الفعلي لموسكو.
+# Moscow Patriarchate created.
+43110cea | إنشاء بطريركية موسكو.
+# Moscow councils; Old Believer schism.
+063c527e | مجامع موسكو؛ انشقاق المؤمنين القدامى.
+# Pope Francis and Patriarch Kirill of Moscow meet in Havana.
+84474df4 | البابا فرنسيس وبطريرك موسكو كيريل يلتقيان في هافانا.
+# Monastic republic; Great Lavra (963); hesychasm.
+51ebb242 | جمهورية رهبانية؛ اللافرا الكبرى (963)؛ الهدوئية.
+# Monastery of St Catherine, built under Justinian (c. 548–565); one of the oldest continuously inhabited Christian monasteries.
+af0f0be7 | دير القديسة كاترين، بُني في عهد يوستينيانوس (نحو 548–565)؛ من أقدم الأديرة المسيحية المأهولة بلا انقطاع.
+# Ancient Georgian capital; royal conversion under King Mirian III in the 330s, associated with St Nino.
+79d2f3bb | عاصمة جورجيا القديمة؛ اهتداء ملكي في عهد الملك ميريان الثالث في ثلاثينيات القرن الرابع (330)، مرتبط بالقديسة نينو.
+# Traditional site of the tomb of the apostle Thomas.
+64a7984f | الموضع التقليدي لضريح الرسول توما.
+# Where thirteen Coptic codices, including the Gospel of Thomas, were found in 1945.
+83096622 | حيث وُجدت سنة 1945 ثلاثة عشر مجلّدًا قبطيًا، منها إنجيل توما.
+# A Christian city in Arabia; its martyrs of 523 are remembered across the East.
+9abba2ee | مدينة مسيحية في جزيرة العرب؛ يُذكر شهداؤها سنة 523 في كل الشرق.
+# Village in Galilee where Jesus grew up. Archaeology shows a small, observant Jewish settlement.
+e9fe0ed8 | قرية في الجليل نشأ فيها يسوع. يُظهر علم الآثار مستوطنة يهودية صغيرة ملتزمة.
+# Modern İznik. First ecumenical council (325) and seventh (787). Pope Leo XIV and Patriarch Bartholomew marked the 1700th anniversary here on 28 November 2025.
+3d01959b | إزنيق اليوم. المجمع المسكوني الأول (325) والسابع (787). أحيا البابا لاون الرابع عشر والبطريرك برثلماوس هنا الذكرى 1700 في 28 تشرين الثاني/نوفمبر 2025.
+# Council of Nicaea.
+f829bca2 | مجمع نيقية.
+# Second Council of Nicaea.
+42a658ad | مجمع نيقية الثاني.
+# Nicaea 1700: Leo XIV and Bartholomew at İznik (28 November).
+61b512a6 | نيقية 1700: لاون الرابع عشر وبرثلماوس في إزنيق (28 تشرين الثاني/نوفمبر).
+# The Council of Nicaea opens (traditional date).
+418a06aa | افتتاح مجمع نيقية (تاريخ تقليدي).
+# The Creed of Nicaea is adopted (traditional date).
+316da615 | اعتماد قانون إيمان نيقية (تاريخ تقليدي).
+# The Second Council of Nicaea opens.
+3f846a59 | افتتاح مجمع نيقية الثاني.
+# Modern Nusaybin. Persian frontier city whose School became the intellectual centre of the Church of the East after 489.
+d9d93dce | نصيبين اليوم. مدينة حدودية فارسية صارت مدرستها المركز الفكري لكنيسة المشرق بعد 489.
+# School of Nisibis (from 489): theological centre of the Church of the East.
+7e6848f9 | مدرسة نصيبين (منذ 489): المركز اللاهوتي لكنيسة المشرق.
+# Its bishop Jacob attends Nicaea.
+41dbe9a1 | أسقفها يعقوب يحضر مجمع نيقية.
+# See of Archbishop Leo, whose letter of 1053 attacking Latin use of unleavened bread helped trigger the crisis of 1054.
+2186ee20 | كرسي رئيس الأساقفة لاون، الذي ساعدت رسالته سنة 1053 ضد استعمال اللاتين للفطير في إشعال أزمة 1054.
+# Rubbish mounds yielded thousands of papyri, including early New Testament and apocryphal fragments.
+0de4c808 | أعطت أكوام نفاياتها آلاف البرديات، منها قطع قديمة من العهد الجديد ومن الأسفار المنحولة.
+# University (theology); Saint-Denis Gothic choir (1144); condemnations of 1277.
+bdf6ee7a | الجامعة (اللاهوت)؛ الجوقة القوطية في سان دوني (1144)؛ إدانات 1277.
+# Rabban Sauma in Rome and Paris.
+795f8fa5 | الربان صوما في روما وباريس.
+# The St Bartholomew’s Day massacre begins in Paris.
+2f813628 | بدء مذبحة يوم القديس برتلماوس في باريس.
+# First church founded by Paul in Europe (Acts 16); Philippians; Polycarp's letter.
+07acf438 | أول كنيسة أسسها بولس في أوروبا (أعمال 16)؛ فيلبي؛ رسالة بوليكاربوس.
+# Lydia baptised: the first church in Europe that Acts describes (Acts 16).
+ea0113be | معمودية ليدية: أول كنيسة في أوروبا يصفها سفر الأعمال (أعمال 16).
+# Capital of Khan Boris of Bulgaria, baptised c. 864–866; the contest between Rome and Constantinople for his Church shaped the Photian crisis.
+da975458 | عاصمة الخان بوريس البلغاري الذي اعتمد نحو 864–866؛ وقد شكّل التنافس بين روما والقسطنطينية على كنيسته أزمة فوتيوس.
+# Jan Hus; the Hussite movement; Defenestration of 1618.
+d09fbbbe | يان هوس؛ الحركة الهوسية؛ رمي النوافذ سنة 1618.
+# Paul finds believers there on his way to Rome (Acts 28:14).
+c9db94b1 | بولس يجد فيها مؤمنين في طريقه إلى روما (أعمال 28:14).
+# Maronite patriarchate (Bkerke) and the Holy Valley of Qadisha (approximate location for both).
+a9fc51b5 | البطريركية المارونية (بكركي) ووادي قاديشا المقدس (الموقعان تقريبيان).
+# Port with Christian tombstones of the Yuan period, in Syriac, Turkic and Chinese.
+d654cd25 | ميناء فيه شواهد قبور مسيحية من عهد يوان، بالسريانية والتركية والصينية.
+# Site near the caves where the Dead Sea Scrolls were found (1947–56).
+894efa56 | موقع قرب الكهوف التي وُجدت فيها مخطوطات البحر الميت (1947–56).
+# Western imperial capital from 402; seat of the Byzantine exarchate of Italy until 751.
+30898f16 | العاصمة الإمبراطورية الغربية منذ 402؛ مقر الإكسرخسية البيزنطية في إيطاليا حتى 751.
+# Ravenna document on primacy and conciliarity.
+b951e911 | وثيقة رافينا حول الأولوية والمجمعية.
+# Metropolitan see of Fars, linked with the Church in India.
+8cd8a644 | كرسي مطرانية فارس، المرتبط بكنيسة الهند.
+# Apostolic see associated by early tradition with Peter and Paul. First in honour in every first-millennium ranking; seat of the Lateran synods (649) and later Western councils.
+42532838 | كرسي رسولي ربطه التقليد القديم ببطرس وبولس. الأول في الشرف في كل تصنيفات الألفية الأولى؛ مقر مجامع اللاتران (649) ومجامع غربية لاحقة.
+# Vatican I (1869–70); Vatican II (1962–65).
+458f67cd | المجمع الفاتيكاني الأول (1869–70)؛ المجمع الفاتيكاني الثاني (1962–65).
+# Fire of Rome; Nero's persecution.
+9413a7dc | حريق روما؛ اضطهاد نيرون.
+# Marcion breaks with the Roman church.
+f0860b1a | مرقيون ينفصل عن كنيسة روما.
+# Easter controversy; Victor of Rome and the Asian churches.
+fd22f0c5 | الخلاف الفصحي؛ فكتور الروماني وكنائس آسيا.
+# Filioque sung at Rome (coronation of Henry II).
+d1f48727 | ترتيل «الفيليوكوي» في روما (تتويج هنري الثاني).
+# Sulaqa's union with Rome; origins of the Chaldean Church.
+fa11ebe9 | اتحاد سولاقا بروما؛ نشأة الكنيسة الكلدانية.
+# Vatican I: Pastor aeternus; fall of Rome.
+ea568c38 | المجمع الفاتيكاني الأول: «الراعي الأزلي»؛ سقوط روما.
+# Second Vatican Council.
+a8e0a899 | المجمع الفاتيكاني الثاني.
+# Claudius expels Jews from Rome over “Chrestus” (Suetonius); Paul writes to the Roman church c. 57.
+b298b50c | كلوديوس يطرد اليهود من روما بسبب «خريستوس» (سويتونيوس)؛ بولس يكتب إلى كنيسة روما نحو 57.
+# Pope John XXIII announces his plan for an ecumenical council (Vatican II).
+82a3a69f | البابا يوحنا الثالث والعشرون يعلن عزمه على عقد مجمع مسكوني (الفاتيكاني الثاني).
+# Death in Rome of Constantine-Cyril, apostle of the Slavs.
+85d01141 | وفاة قسطنطين-كيرلس، رسول السلاف، في روما.
+# The Great Fire of Rome begins; Nero blames the Christians.
+746a5a45 | اندلاع حريق روما الكبير؛ ونيرون يتّهم المسيحيين.
+# Vatican I defines papal infallibility (Pastor aeternus).
+843278a7 | المجمع الفاتيكاني الأول يحدّد عصمة البابا (Pastor aeternus).
+# The Visigoths sack Rome; Augustine begins to think about The City of God.
+f6ac200b | القوط الغربيون ينهبون روما؛ وأوغسطينوس يبدأ التفكير في «مدينة الله».
+# Gregory the Great is consecrated bishop of Rome.
+1da1afab | سيامة غريغوريوس الكبير أسقفًا على روما.
+# The Second Vatican Council opens.
+f5a57c80 | افتتاح المجمع الفاتيكاني الثاني.
+# Vatican II promulgates Lumen gentium and the Decree on Ecumenism.
+6c3b57a7 | المجمع الفاتيكاني الثاني يصدر الدستور Lumen gentium والقرار في الحركة المسكونية.
+# The Second Vatican Council closes.
+95d10245 | اختتام المجمع الفاتيكاني الثاني.
+# Sogdian centre with a Christian community attested from late antiquity; a metropolitan see by the medieval period (date of elevation debated).
+c9efeef2 | مركز صغدي فيه جماعة مسيحية مشهود لها منذ العصور القديمة المتأخرة؛ كرسي مطرانية في العصور الوسطى (تاريخ رفعه موضع نقاش).
+# One of the great centres of early Egyptian desert monasticism; Coptic monasteries are still active there.
+2e4447bd | من أكبر مراكز رهبنة الصحراء في مصر القديمة؛ وما زالت أديرة قبطية عامرة فيه.
+# Sasanian capital; seat of the Catholicos of the East and site of the synods of 410, 424 (at nearby Markabta) and 486.
+5480d568 | العاصمة الساسانية؛ مقر جاثليق المشرق وموضع مجامع 410 و424 (في مركبتا القريبة) و486.
+# Seat of the Catholicos; synods of 410, 424, 486.
+32e8fbd4 | مقر الجاثليق؛ مجامع 410 و424 و486.
+# Synod of Isaac at Seleucia-Ctesiphon organises the Church of the East.
+3c878d39 | مجمع إسحق في سلوقية-قطسيفون ينظّم كنيسة المشرق.
+# Modern Sofia. Council of c. 343 that split into rival Western and Eastern assemblies; its canons 3–5 on appeals to the bishop of Rome became central to later debates.
+0dec7a0b | صوفيا اليوم. مجمع نحو 343 انقسم إلى مجلسين متنافسين غربي وشرقي؛ وصارت قوانينه 3–5 بشأن الاستئناف إلى أسقف روما محورية في نقاشات لاحقة.
+# Council of Serdica splits East and West.
+f6f34dd3 | مجمع سرديكا يقسم الشرق والغرب.
+# Home of Marcion.
+b57f7cfe | موطن مرقيون.
+# See of Polycarp, martyred c. 155–167; recipient of a letter of Ignatius.
+9fcdcf64 | كرسي بوليكاربوس الذي استشهد نحو 155–167؛ وُجّهت إليها رسالة من إغناطيوس.
+# Ignatius writes to its church; Polycarp is its bishop.
+a0e8da74 | إغناطيوس يكتب إلى كنيستها؛ بوليكاربوس أسقفها.
+# Martyrdom of Polycarp of Smyrna (traditional date; the year may be 156).
+d0d330f8 | استشهاد بوليكاربوس أسقف سميرنا (تاريخ تقليدي؛ وقد تكون السنة 156).
+# Island bishopric of the Church of the East, mentioned by Cosmas Indicopleustes (6th c.).
+728c4c8a | أسقفية جزيرة تابعة لكنيسة المشرق، ذكرها قزما الهندي الملاح (القرن 6).
+# Approximate area of Pachomius' first communal (coenobitic) monasteries in Upper Egypt, from the 320s.
+e1854a97 | المنطقة التقريبية لأول أديرة الشركة التي أسسها باخوميوس في صعيد مصر، منذ عشرينيات القرن الرابع (320).
+# Paul's home city in Cilicia.
+5d83f824 | مسقط رأس بولس في كيليكية.
+# Where Theodosius I issued the law Cunctos populos (380). Seat of a papal vicariate over Eastern Illyricum.
+75d0b5dc | حيث أصدر ثيودوسيوس الأول قانون «جميع الشعوب» (Cunctos populos) سنة 380. مقر نيابة بابوية على إليريكوم الشرقية.
+# Paul’s earliest surviving letter, 1 Thessalonians, c. 50.
+8d9ec6a0 | أقدم رسالة باقية لبولس، 1 تسالونيكي، نحو 50.
+# Third Council of Toledo (589), where Visigothic king Reccared renounced Homoian ('Arian') Christianity; the earliest commonly cited conciliar use of the Filioque.
+95503e6d | مجمع طليطلة الثالث (589) حيث تخلّى الملك القوطي الغربي ريكارد عن المسيحية «الهومية» («الآريوسية»)؛ وهو أقدم استعمال مجمعي لـ«الفيليوكوي» يُستشهد به عادة.
+# Third Council of Toledo; Filioque in Spain.
+22863cee | مجمع طليطلة الثالث؛ «الفيليوكوي» في إسبانيا.
+# Council of Trent (1545–1563).
+8359d9a6 | المجمع التريدنتيني (1545–1563).
+# Council of Trent.
+1cb908e0 | المجمع التريدنتيني.
+# The Council of Trent closes.
+75195860 | اختتام المجمع التريدنتيني.
+# The Council of Trent opens.
+b65d7e9c | افتتاح المجمع التريدنتيني.
+# Imperial residence; place of Athanasius' first exile (335–337).
+4863b77d | مقر إمبراطوري؛ موضع نفي أثناسيوس الأول (335–337).
+# Monastic site that yielded Syriac, Sogdian and Old Uyghur Christian manuscripts (9th–14th centuries).
+04ff6125 | موقع رهباني أعطى مخطوطات مسيحية بالسريانية والصغدية والأويغورية القديمة (القرون 9–14).
+# Traditional seat of the Armenian Catholicos; Armenia's adoption of Christianity is traditionally dated c. 301, with scholarly estimates ranging to c. 314.
+0f4fe09f | الكرسي التقليدي للجاثليق الأرمني؛ يُؤرَّخ اعتناق أرمينيا للمسيحية تقليديًا نحو 301، وتصل تقديرات الباحثين إلى نحو 314.
+# Maritime power whose contract with the crusaders and debts diverted the Fourth Crusade to Zara and Constantinople (1202–04).
+200d7249 | قوة بحرية حوّل عقدها مع الصليبيين وديونهم الحملة الصليبية الرابعة إلى زارا والقسطنطينية (1202–04).
+# Luther's university town; the Ninety-Five Theses (1517).
+7a0c666d | مدينة لوثر الجامعية؛ الأطروحات الخمس والتسعون (1517).
+# Diet of 1521; Concordat of 1122.
+8f54f7cc | مجلس 1521؛ اتفاقية 1122.
+# Concordat of Worms.
+c7b39155 | اتفاقية فورمس.
+# Luther excommunicated; Diet of Worms.
+25a58029 | حرم لوثر؛ مجلس فورمس.
+# Luther refuses to recant before the Diet of Worms.
+99072565 | لوثر يرفض التراجع أمام مجلس فورمس.
+# Zwingli's reformation; first Anabaptist baptisms (1525).
+147a509e | إصلاح زوينغلي؛ أولى المعموديات القائلة بتجديد العماد (1525).
+# First Anabaptist baptisms (Zurich).
+34c50e94 | أولى المعموديات القائلة بتجديد العماد (زيورخ).
+# First adult (believer’s) baptisms in Zurich: the birth of the Anabaptist movement.
+b7d456b2 | أولى معموديات البالغين (المؤمنين) في زيورخ: ولادة حركة تجديد العماد.

@@ -1,0 +1,151 @@
+# bible · français · traduit de l’anglais avec l’aide de l’IA
+@ title e87a6cc9
+La Bible
+@ 0094c4ba
+Bibliothèque · Écriture
+@ 956d90a2
+La Bible entière en quatorze éditions du domaine public : huit en anglais, une pour chaque façon dont les Églises fixent les limites de l’Ancien Testament (les 66 livres des Bibles protestantes, dans la moderne Berean Standard Bible et la World English Bible et dans la version King James, les 73 de l’Église catholique et le canon plus large de la Septante des orthodoxes), avec la Septante et le Nouveau Testament en grec, la Vulgate latine, la Bible arabe de 1865 (Smith–Van Dyck), et la Reina-Valera 1909, la Louis Segond 1910 et la Bíblia Portuguesa Mundial pour les lecteurs de l’espagnol, du français et du portugais. Choisissez une édition, un livre et un chapitre, ou tapez une référence. Comparez deux éditions verset par verset, ou trois sur un écran plus large. Touchez n’importe quel verset pour le voir dans toutes les éditions, dans l’hébreu ou le grec original avec un lexique pour chaque mot, et les passages auxquels il renvoie dans toute la Bible.
+@ 60b8b950
+Passages que les Églises lisent différemment
+@ 523b2d53
+Touchez un passage pour l’ouvrir avec les lectures catholique, orthodoxe et protestante côte à côte (onglet Commentaire).
+@ 84a627e1
+<button type="button" class="sref" data-sref="MAT~16~18">Matthieu 16,18–19</button> <span>Pierre et le rocher</span>
+@ 128edf6c
+<button type="button" class="sref" data-sref="JOH~6~53">Jean 6,53–56</button> <span>Manger la chair du Fils de l’homme</span>
+@ 9db58dfc
+<button type="button" class="sref" data-sref="ROM~3~28">Romains 3,28</button> <span>Justifiés par la foi sans les œuvres de la loi</span>
+@ 05958b1c
+<button type="button" class="sref" data-sref="JAM~2~24">Jacques 2,24</button> <span>Justifiés par les œuvres et non par la foi seule</span>
+@ 485f08cd
+<button type="button" class="sref" data-sref="1TI~3~15">1 Timothée 3,15</button> <span>L’Église, colonne et appui de la vérité</span>
+@ 367ed2d2
+<button type="button" class="sref" data-sref="MAT~26~26">Matthieu 26,26–28</button> <span>« Ceci est mon corps »</span>
+@ b7ddb541
+<button type="button" class="sref" data-sref="JOH~20~22">Jean 20,22–23</button> <span>Remettre et retenir les péchés</span>
+@ aac90428
+<button type="button" class="sref" data-sref="LUK~1~28">Luc 1,28</button> <span>« Je vous salue, pleine de grâce »</span>
+@ 15f8bfce
+<button type="button" class="sref" data-sref="MAT~1~25">Matthieu 1,25</button> <span>« Jusqu’à ce qu’elle eût enfanté un fils »</span>
+@ aaf4daad
+<button type="button" class="sref" data-sref="2MA~12~42">2 Maccabées 12,42–46</button> <span>La prière pour les morts</span>
+@ 8aa4357d
+<button type="button" class="sref" data-sref="1CO~3~13">1 Corinthiens 3,13–15</button> <span>Sauvé, mais comme au travers du feu</span>
+@ 799bbd7d
+<button type="button" class="sref" data-sref="JOH~15~26">Jean 15,26</button> <span>L’Esprit qui procède du Père</span>
+@ da8a7087
+<button type="button" class="sref" data-sref="2TH~2~15">2 Thessaloniciens 2,15</button> <span>Retenez les traditions</span>
+@ 26d2526b
+<button type="button" class="sref" data-sref="2TI~3~16">2 Timothée 3,16–17</button> <span>Toute Écriture est inspirée de Dieu</span>
+@ 60cf3db3
+<button type="button" class="sref" data-sref="JAM~5~14">Jacques 5,14–15</button> <span>L’onction des malades</span>
+@ 5a1cc3ac
+<button type="button" class="sref" data-sref="ROM~9~15">Romains 9,15–16</button> <span>Je fais miséricorde à qui je fais miséricorde</span>
+@ 14b32415
+<button type="button" class="sref" data-sref="MAT~19~9">Matthieu 19,9</button> <span>Le divorce « sauf pour infidélité »</span>
+@ 53ec0929
+<button type="button" class="sref" data-sref="1TI~2~5">1 Timothée 2,5</button> <span>Un seul médiateur entre Dieu et les hommes</span>
+@ f609da17
+<button type="button" class="sref" data-sref="EXO~20~4">Exode 20,4–5</button> <span>Tu ne te feras point d’image taillée</span>
+@ d53b2278
+<button type="button" class="sref" data-sref="ISA~7~14">Ésaïe 7,14</button> <span>La vierge concevra</span>
+@ 4cf0c9ac
+<button type="button" class="sref" data-sref="GEN~3~15">Genèse 3,15</button> <span>La descendance de la femme écrasera le serpent</span>
+@ b2bb126d
+Pourquoi les Bibles des Églises diffèrent
+@ f45c0a46
+Tous les chrétiens ont en commun les 27 livres du Nouveau Testament. La différence porte sur l’Ancien Testament. Les premiers chrétiens le lisaient surtout en grec, dans la Septante, qui comprenait des livres et des passages absents du canon hébreu ultérieur : Tobie, Judith, la Sagesse, le Siracide, Baruch, 1–2 Maccabées et des ajouts à Esther et à Daniel. Jérôme, en traduisant la Vulgate vers l’an 400, préféra l’hébreu et appela les livres supplémentaires « apocryphes », mais en traduisit plusieurs ; les conciles d’Hippone (393) et de Carthage (397) les rangèrent parmi les livres canoniques.
+@ 6af1697f
+À la Réforme, Luther plaça ces livres dans une section à part, « utiles et bons à lire » mais non égaux à l’Écriture, et les Bibles protestantes ultérieures les supprimèrent tout à fait. Le concile de Trente (1546) les affirma pleinement canoniques : les catholiques les appellent deutérocanoniques. Les Églises orthodoxes, suivant la Septante, lisent un ensemble un peu plus large (dont 1 Esdras, 3 Maccabées, la Prière de Manassé et le Psaume 151), confirmé au synode de Jérusalem (1672), tout en leur donnant une place seconde comme anagignoskomena, livres « à lire ».
+@ 64abb3cf
+Édition
+@ 94cd71c0
+Tradition
+@ 4a7fdd8c
+Livres
+@ 4c014686
+<b>KJV</b> King James Version
+@ 16b00561
+Protestante
+@ 59129aac
+66
+@ 26ef7540
+<b>BSB</b> Berean Standard Bible
+@ 16b00561
+Protestante
+@ 59129aac
+66
+@ ec713af5
+<b>WEB</b> World English Bible
+@ 16b00561
+Protestante
+@ 59129aac
+66
+@ a6e5ef5b
+<b>KJV+A</b> King James Version with Apocrypha
+@ 1af1c97f
+Anglicane et protestante historique
+@ b888b298
+80
+@ fc57d99c
+<b>DRA</b> Douay–Rheims Bible (Challoner)
+@ afc6df8b
+Catholique
+@ 35e995c1
+73
+@ 2d6062bc
+<b>WEB-C</b> World English Bible, Catholic canon
+@ afc6df8b
+Catholique
+@ 35e995c1
+73
+@ c616d78f
+<b>LXX</b> Septuagint (Brenton) with KJV New Testament
+@ dcf84e6a
+Orthodoxe
+@ b888b298
+80
+@ 38fb3b97
+<b>WEB-O</b> World English Bible, Orthodox canon
+@ dcf84e6a
+Orthodoxe
+@ eb4ac303
+78
+@ 14c62def
+<b>LXX-GR</b> Septuagint and New Testament in Greek
+@ 943af87c
+Grec original
+@ b74f5ee9
+79
+@ 72fd79a6
+<b>VUL</b> Vulgata Clementina (Latin Vulgate)
+@ 36f4a5b6
+Latin (catholique)
+@ 35e995c1
+73
+@ e72a6f51
+<b>عربي</b> Arabic Bible (Smith–Van Dyck)
+@ af4f4762
+Arabe
+@ 59129aac
+66
+@ c13b2092
+<b>RV1909</b> Reina-Valera 1909
+@ 8df7f1b3
+Espagnol
+@ 59129aac
+66
+@ e5fbc04d
+<b>LSG</b> Louis Segond 1910
+@ 44389f6a
+Français
+@ 59129aac
+66
+@ eb8f8991
+<b>BPM</b> Bíblia Portuguesa Mundial
+@ 23882c57
+Portugais
+@ 1d513c0b
+81
+@ b8383b0a
+Textes : la version King James et la World English Bible d’eBible.org ; la Douay–Rheims (révision de Challoner, impression de 1899) ; la traduction de la Septante de Sir Lancelot Brenton (1851) et son texte grec ; la Vulgate clémentine (1592) ; la Bible arabe de Smith–Van Dyck (1865), la Reina-Valera 1909, la Louis Segond 1910 et la Bíblia Portuguesa Mundial d’eBible.org. Toutes sont dans le domaine public. Le Nouveau Testament grec est le texte NA28 étiqueté par STEPBible (CC BY 4.0). Les commentaires des Pères viennent de traductions du domaine public par la HistoricalChristianFaith Commentaries Database ; le lectionnaire quotidien est celui du Book of Common Prayer (1979). La Revised Standard Version Catholic Edition (RSV-CE) et la New American Bible Revised Edition (NABRE), les traductions les plus utilisées aujourd’hui par les catholiques anglophones, sont protégées par le droit d’auteur et ne peuvent être incluses ; chaque chapitre renvoie vers elles sur BibleGateway et sur le site de l’USCCB. Données sur les mots des langues originales et lexiques : STEPBible.org (Tyndale House, Cambridge), CC BY 4.0. Références croisées : OpenBible.info, CC BY. La numérotation des Psaumes dans la Douay–Rheims et la Septante suit le grec ; le lecteur la convertit quand vous comparez avec une édition numérotée selon l’hébreu.

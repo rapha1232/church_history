@@ -1,0 +1,151 @@
+# bible · español · traducido del inglés con ayuda de IA
+@ title e87a6cc9
+La Biblia
+@ 0094c4ba
+Biblioteca · Escritura
+@ 956d90a2
+La Biblia completa en catorce ediciones de dominio público: ocho en inglés, una para cada manera en que las Iglesias fijan los límites del Antiguo Testamento (los 66 libros de las Biblias protestantes, en la moderna Berean Standard Bible y la World English Bible y en la versión King James, los 73 de la Iglesia católica y el canon más amplio de la Septuaginta de los ortodoxos), con la Septuaginta y el Nuevo Testamento en griego, la Vulgata latina, la Biblia árabe de 1865 (Smith–Van Dyck), y la Reina-Valera 1909, la Louis Segond 1910 y la Bíblia Portuguesa Mundial para los lectores de español, francés y portugués. Elija una edición, un libro y un capítulo, o escriba una referencia. Compare dos ediciones versículo a versículo, o tres en una pantalla más ancha. Toque cualquier versículo para verlo en todas las ediciones, en el hebreo o el griego original con un léxico para cada palabra, y los pasajes con los que se conecta en toda la Biblia.
+@ 60b8b950
+Pasajes que las Iglesias leen de forma distinta
+@ 523b2d53
+Toque un pasaje para abrirlo con las lecturas católica, ortodoxa y protestante una junto a otra (pestaña Comentario).
+@ 84a627e1
+<button type="button" class="sref" data-sref="MAT~16~18">Mateo 16:18–19</button> <span>Pedro y la roca</span>
+@ 128edf6c
+<button type="button" class="sref" data-sref="JOH~6~53">Juan 6:53–56</button> <span>Comer la carne del Hijo del Hombre</span>
+@ 9db58dfc
+<button type="button" class="sref" data-sref="ROM~3~28">Romanos 3:28</button> <span>Justificados por la fe sin las obras de la ley</span>
+@ 05958b1c
+<button type="button" class="sref" data-sref="JAM~2~24">Santiago 2:24</button> <span>Justificados por las obras y no solo por la fe</span>
+@ 485f08cd
+<button type="button" class="sref" data-sref="1TI~3~15">1 Timoteo 3:15</button> <span>La Iglesia, columna y baluarte de la verdad</span>
+@ 367ed2d2
+<button type="button" class="sref" data-sref="MAT~26~26">Mateo 26:26–28</button> <span>«Esto es mi cuerpo»</span>
+@ b7ddb541
+<button type="button" class="sref" data-sref="JOH~20~22">Juan 20:22–23</button> <span>Perdonar y retener los pecados</span>
+@ aac90428
+<button type="button" class="sref" data-sref="LUK~1~28">Lucas 1:28</button> <span>«Dios te salve, llena de gracia»</span>
+@ 15f8bfce
+<button type="button" class="sref" data-sref="MAT~1~25">Mateo 1:25</button> <span>«Hasta que dio a luz un hijo»</span>
+@ aaf4daad
+<button type="button" class="sref" data-sref="2MA~12~42">2 Macabeos 12:42–46</button> <span>La oración por los difuntos</span>
+@ 8aa4357d
+<button type="button" class="sref" data-sref="1CO~3~13">1 Corintios 3:13–15</button> <span>Salvado, pero como a través del fuego</span>
+@ 799bbd7d
+<button type="button" class="sref" data-sref="JOH~15~26">Juan 15:26</button> <span>El Espíritu que procede del Padre</span>
+@ da8a7087
+<button type="button" class="sref" data-sref="2TH~2~15">2 Tesalonicenses 2:15</button> <span>Retened las tradiciones</span>
+@ 26d2526b
+<button type="button" class="sref" data-sref="2TI~3~16">2 Timoteo 3:16–17</button> <span>Toda la Escritura es inspirada por Dios</span>
+@ 60cf3db3
+<button type="button" class="sref" data-sref="JAM~5~14">Santiago 5:14–15</button> <span>La unción de los enfermos</span>
+@ 5a1cc3ac
+<button type="button" class="sref" data-sref="ROM~9~15">Romanos 9:15–16</button> <span>Tendré misericordia de quien tenga misericordia</span>
+@ 14b32415
+<button type="button" class="sref" data-sref="MAT~19~9">Mateo 19:9</button> <span>El divorcio «salvo por fornicación»</span>
+@ 53ec0929
+<button type="button" class="sref" data-sref="1TI~2~5">1 Timoteo 2:5</button> <span>Un solo mediador entre Dios y los hombres</span>
+@ f609da17
+<button type="button" class="sref" data-sref="EXO~20~4">Éxodo 20:4–5</button> <span>No te harás imagen</span>
+@ d53b2278
+<button type="button" class="sref" data-sref="ISA~7~14">Isaías 7:14</button> <span>La virgen concebirá</span>
+@ 4cf0c9ac
+<button type="button" class="sref" data-sref="GEN~3~15">Génesis 3:15</button> <span>La descendencia de la mujer aplastará a la serpiente</span>
+@ b2bb126d
+Por qué difieren las Biblias de las Iglesias
+@ f45c0a46
+Todos los cristianos comparten los 27 libros del Nuevo Testamento. La diferencia está en el Antiguo Testamento. Los primeros cristianos lo leían sobre todo en griego, en la Septuaginta, que incluía libros y pasajes que no están en el canon hebreo posterior: Tobías, Judit, Sabiduría, Sirácida, Baruc, 1–2 Macabeos y añadidos a Ester y Daniel. Jerónimo, al traducir la Vulgata hacia el año 400, prefirió el hebreo y llamó a los libros adicionales «apócrifos», pero tradujo varios de ellos; los concilios de Hipona (393) y Cartago (397) los enumeraron como canónicos.
+@ 6af1697f
+En la Reforma, Lutero colocó estos libros en una sección aparte, «útiles y buenos de leer» pero no iguales a la Escritura, y las Biblias protestantes posteriores los suprimieron por completo. El Concilio de Trento (1546) los afirmó como plenamente canónicos: los católicos los llaman deuterocanónicos. Las Iglesias ortodoxas, siguiendo la Septuaginta, leen un conjunto algo más amplio (que incluye 1 Esdras, 3 Macabeos, la Oración de Manasés y el Salmo 151), confirmado en el Sínodo de Jerusalén (1672), aunque les dan un lugar secundario como anagignoskomena, libros «para ser leídos».
+@ 64abb3cf
+Edición
+@ 94cd71c0
+Tradición
+@ 4a7fdd8c
+Libros
+@ 4c014686
+<b>KJV</b> King James Version
+@ 16b00561
+Protestante
+@ 59129aac
+66
+@ 26ef7540
+<b>BSB</b> Berean Standard Bible
+@ 16b00561
+Protestante
+@ 59129aac
+66
+@ ec713af5
+<b>WEB</b> World English Bible
+@ 16b00561
+Protestante
+@ 59129aac
+66
+@ a6e5ef5b
+<b>KJV+A</b> King James Version with Apocrypha
+@ 1af1c97f
+Anglicana y protestante histórica
+@ b888b298
+80
+@ fc57d99c
+<b>DRA</b> Douay–Rheims Bible (Challoner)
+@ afc6df8b
+Católica
+@ 35e995c1
+73
+@ 2d6062bc
+<b>WEB-C</b> World English Bible, Catholic canon
+@ afc6df8b
+Católica
+@ 35e995c1
+73
+@ c616d78f
+<b>LXX</b> Septuagint (Brenton) with KJV New Testament
+@ dcf84e6a
+Ortodoxa
+@ b888b298
+80
+@ 38fb3b97
+<b>WEB-O</b> World English Bible, Orthodox canon
+@ dcf84e6a
+Ortodoxa
+@ eb4ac303
+78
+@ 14c62def
+<b>LXX-GR</b> Septuagint and New Testament in Greek
+@ 943af87c
+Griego original
+@ b74f5ee9
+79
+@ 72fd79a6
+<b>VUL</b> Vulgata Clementina (Latin Vulgate)
+@ 36f4a5b6
+Latín (católica)
+@ 35e995c1
+73
+@ e72a6f51
+<b>عربي</b> Arabic Bible (Smith–Van Dyck)
+@ af4f4762
+Árabe
+@ 59129aac
+66
+@ c13b2092
+<b>RV1909</b> Reina-Valera 1909
+@ 8df7f1b3
+Español
+@ 59129aac
+66
+@ e5fbc04d
+<b>LSG</b> Louis Segond 1910
+@ 44389f6a
+Francés
+@ 59129aac
+66
+@ eb8f8991
+<b>BPM</b> Bíblia Portuguesa Mundial
+@ 23882c57
+Portugués
+@ 1d513c0b
+81
+@ b8383b0a
+Textos: la versión King James y la World English Bible de eBible.org; la Douay–Rheims (revisión de Challoner, impresión de 1899); la traducción de la Septuaginta de Sir Lancelot Brenton (1851) y su texto griego; la Vulgata Clementina (1592); la Biblia árabe de Smith–Van Dyck (1865), la Reina-Valera 1909, la Louis Segond 1910 y la Bíblia Portuguesa Mundial de eBible.org. Todas son de dominio público. El Nuevo Testamento griego es el texto NA28 etiquetado por STEPBible (CC BY 4.0). Los comentarios de los Padres proceden de traducciones de dominio público a través de la HistoricalChristianFaith Commentaries Database; el leccionario diario es el del Book of Common Prayer (1979). La Revised Standard Version Catholic Edition (RSV-CE) y la New American Bible Revised Edition (NABRE), las traducciones más usadas hoy por los católicos de habla inglesa, tienen derechos de autor y no pueden incluirse; cada capítulo enlaza con ellas en BibleGateway y en el sitio de la USCCB. Datos de las palabras en las lenguas originales y léxicos: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0. Referencias cruzadas: OpenBible.info, CC BY. La numeración de los Salmos en la Douay–Rheims y la Septuaginta sigue la griega; el lector la convierte cuando compara con una edición numerada según el hebreo.
