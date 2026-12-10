@@ -1,0 +1,1151 @@
+# Our translation of the saints and feasts calendar (src/data/SAINTS.json), made with AI help.
+# Each line is "fingerprint of the English | translation", under the English as a comment. See tools/l10n.py.
+
+# Mary, Mother of God
+631a6722 | القديسة مريم والدة الإله
+
+# The solemnity of the Theotokos on the octave day of Christmas, restored in 1969.
+d3dc3f78 | عيد والدة الإله في اليوم الثامن من الميلاد، أُعيد في عام 1969.
+
+# Circumcision of Christ; Basil the Great
+60de435e | ختانة المسيح؛ باسيليوس الكبير
+
+# The eighth day after the Nativity, and the memory of Basil of Caesarea (d. 379).
+d9ecea07 | اليوم الثامن بعد الميلاد، وذكرى باسيليوس القيصري (ت. 379).
+
+# The Naming and Circumcision of Jesus
+97ec938b | تسمية يسوع وختانته
+
+# Circumcision of the Lord
+ef44a992 | ختانة الرب
+
+# The Maronite year keeps the naming and circumcision of Jesus on the eighth day after his birth; it is a holy day of obligation.
+05d39022 | تحتفل السنة المارونية بتسمية يسوع وختانته في اليوم الثامن بعد ميلاده؛ وهو عيد بطالة.
+
+# Basil the Great and Gregory of Nazianzus
+5dfdd2da | باسيليوس الكبير وغريغوريوس النزينزي
+
+# The two Cappadocian bishops kept together; their teaching shaped the settlement of 381.
+2a4a4670 | الأسقفان الكبادوكيان يُذكران معًا؛ وقد صاغ تعليمهما تسوية عام 381.
+
+# Seraphim of Sarov
+decbb0d7 | سيرافيم ساروفسكي
+
+# Russian monk and elder (d. 1833).
+eff55937 | راهب وشيخ روحي روسي (ت. 1833).
+
+# Epiphany of the Lord
+bd5c2092 | عيد الظهور الإلهي
+
+# The manifestation of Christ to the nations; kept on the Sunday between 2 and 8 January where it is not a holy day of obligation.
+c2f51fb9 | ظهور المسيح للأمم؛ يُحتفل به يوم الأحد بين 2 و8 كانون الثاني حيث لا يكون عيد بطالة.
+
+# Theophany: the Baptism of Christ
+998e2b90 | الظهور الإلهي: معمودية المسيح
+
+# The revelation of the Trinity at the Jordan; the Great Blessing of the Waters.
+d10edf32 | ظهور الثالوث في الأردن؛ وتبريك المياه الكبير.
+
+# Denho: the Epiphany
+0882e08c | الدنح: عيد الظهور
+
+# The Maronite season of Denho (“rising”), the Baptism of the Lord.
+1719eb6a | زمن الدنح الماروني («الظهور»)، معمودية الرب.
+
+# Nativity and Theophany of Christ (Surb Tsnund)
+00b7951e | ميلاد المسيح وظهوره (سورب تسنوند)
+
+# The Armenian Church keeps the older single feast of the birth and baptism of Christ on 6 January, with the blessing of water.
+4397adf8 | تحفظ الكنيسة الأرمنية العيد القديم الواحد لميلاد المسيح ومعموديته في 6 كانون الثاني، مع تبريك الماء.
+
+# Hilary of Poitiers
+81687049 | هيلاريوس البواتييهي
+
+# Bishop (d. 367), defender of Nicaea in the West.
+4da47073 | أسقف (ت. 367)، مدافع عن نيقية في الغرب.
+
+# Antony the Great
+9f8d915a | أنطونيوس الكبير
+
+# Egyptian hermit (d. 356), father of monks.
+4c4c329f | ناسك مصري (ت. 356)، أبو الرهبان.
+
+# Athanasius and Cyril of Alexandria
+4ffbbd1d | أثناسيوس وكيرلس الإسكندري
+
+# The two great bishops of Alexandria kept together.
+50f74e04 | أسقفا الإسكندرية العظيمان يُذكران معًا.
+
+# Agnes
+bc4f6e0e | أغنيس
+
+# Roman virgin martyr (d. c. 304).
+9286518a | عذراء شهيدة رومانية (ت. نحو 304).
+
+# Maximus the Confessor
+0e50c63b | مكسيموس المعترف
+
+# Monk and theologian (d. 662), defender of Christ’s two wills.
+1692c07e | راهب ولاهوتي (ت. 662)، مدافع عن مشيئتي المسيح.
+
+# Francis de Sales
+482880ff | فرنسيس دي سال
+
+# Bishop of Geneva (d. 1622), writer on the devout life.
+5a8f4e40 | أسقف جنيف (ت. 1622)، كاتب في الحياة التقوية.
+
+# Conversion of Paul
+d6968668 | اهتداء بولس
+
+# Gregory the Theologian
+e2a53ddf | غريغوريوس اللاهوتي
+
+# Gregory of Nazianzus (d. 390), president for a time of the council of 381.
+8e238194 | غريغوريوس النزينزي (ت. 390)، ترأس مجمع 381 مدة من الزمن.
+
+# Timothy and Titus
+672df42b | تيموثاوس وتيطس
+
+# Companions of Paul, bishops of Ephesus and Crete by tradition.
+6899e87f | رفيقا بولس، وبحسب التقليد أسقفا أفسس وكريت.
+
+# Translation of the relics of John Chrysostom
+6876713f | نقل رفات يوحنا الذهبي الفم
+
+# His body was brought back to Constantinople in 438.
+4e6d7217 | أُعيد جثمانه إلى القسطنطينية عام 438.
+
+# Thomas Aquinas
+a11aabf0 | توما الأكويني
+
+# Dominican theologian (d. 1274).
+6f04c17e | لاهوتي دومينيكي (ت. 1274).
+
+# Ephrem the Syrian
+49534527 | أفرام السرياني
+
+# Deacon and hymn-writer of Nisibis and Edessa (d. 373).
+aa7bb400 | شماس وكاتب تراتيل من نصيبين والرها (ت. 373).
+
+# The Three Holy Hierarchs
+24bba72d | الأقمار الثلاثة
+
+# Basil the Great, Gregory the Theologian and John Chrysostom, kept together since the eleventh century.
+257ccc3c | باسيليوس الكبير وغريغوريوس اللاهوتي ويوحنا الذهبي الفم، يُذكرون معًا منذ القرن الحادي عشر.
+
+# John Bosco
+8cdebb74 | يوحنا بوسكو
+
+# Priest of Turin (d. 1888), founder of the Salesians.
+47d64198 | كاهن من تورينو (ت. 1888)، مؤسس الرهبنة السالسية.
+
+# Presentation of the Lord
+72551a28 | تقدمة الرب إلى الهيكل
+
+# Christ brought to the Temple forty days after his birth (Luke 2:22–40); Candlemas. In the East, the Meeting of the Lord.
+6a9304b9 | حمل المسيح إلى الهيكل بعد أربعين يومًا من ميلاده (لوقا 2:22–40)؛ عيد الشموع. وفي الشرق: دخول الرب إلى الهيكل.
+
+# Blaise; Ansgar
+642809cb | بلاسيوس؛ أنسغار
+
+# Blaise, bishop and martyr of Sebaste (4th century); Ansgar, missionary bishop of Hamburg (d. 865).
+f0267aa8 | بلاسيوس، أسقف سبسطية وشهيدها (القرن الرابع)؛ أنسغار، الأسقف المرسل في هامبورغ (ت. 865).
+
+# Agatha
+a6f9fea9 | أغاثا
+
+# Virgin martyr of Sicily (d. c. 251).
+49a9f86b | عذراء شهيدة من صقلية (ت. نحو 251).
+
+# Paul Miki and companions
+a21428a0 | بولس ميكي ورفاقه
+
+# The twenty-six martyrs of Nagasaki (1597).
+2d951e49 | شهداء ناغازاكي الستة والعشرون (1597).
+
+# Maron
+ed18975b | مارون
+
+# Syrian hermit (d. c. 410) near Cyrrhus, whose disciples gave the Maronite Church its name. The principal feast of the Maronites and a public holiday in Lebanon.
+a90da52e | ناسك سرياني (ت. نحو 410) قرب قورش، أعطى تلاميذه اسمه للكنيسة المارونية. العيد الرئيسي للموارنة وعطلة رسمية في لبنان.
+
+# Scholastica
+b652e077 | سكولاستيكا
+
+# Nun, sister of Benedict (d. c. 543).
+b5c0ae47 | راهبة، أخت بندكتس (ت. نحو 543).
+
+# Our Lady of Lourdes
+f6d7ccb1 | سيدة لورد
+
+# The apparitions to Bernadette Soubirous in 1858.
+5ff2a242 | الظهورات لبرناديت سوبيرو عام 1858.
+
+# Cyril and Methodius
+8a5ca41b | كيرلس وميثوديوس
+
+# Brothers from Thessalonica, apostles of the Slavs (Cyril d. 869, Methodius d. 885).
+a741870c | أخوان من تسالونيكي، رسولا السلاف (كيرلس ت. 869، ميثوديوس ت. 885).
+
+# The Presentation of the Lord (Tiarnendaraj)
+bab90452 | تقدمة الرب إلى الهيكل (تيارنينداراج)
+
+# Fires are lit the evening before.
+123b8eda | تُوقد النيران في الليلة السابقة.
+
+# Chair of Peter
+c56161e4 | كرسي بطرس
+
+# A feast of Peter’s teaching office, kept in Rome since the fourth century.
+3f02b239 | عيد سلطة بطرس التعليمية، يُحتفل به في روما منذ القرن الرابع.
+
+# Polycarp
+274f01a1 | بوليكاربوس
+
+# Bishop of Smyrna, martyred c. 155–167 at the age of eighty-six.
+55fd88b4 | أسقف سميرنا، استُشهد نحو 155–167 وهو في السادسة والثمانين من عمره.
+
+# John Maron
+5f4c07ad | يوحنا مارون
+
+# Venerated by the Maronites as their first patriarch (late seventh century). The historical record for him is thin.
+f4a9e68c | يكرّمه الموارنة بطريركًا أول لهم (أواخر القرن السابع). والمعلومات التاريخية عنه قليلة.
+
+# Perpetua and Felicity
+547a60eb | بربتوا وفيليسيتي
+
+# Martyrs of Carthage (203); Perpetua’s prison diary survives.
+fa3eeb6e | شهيدتا قرطاجة (203)؛ وقد حُفظت يوميات بربتوا في السجن.
+
+# The Forty Martyrs of Sebaste
+8f706bad | شهداء سبسطية الأربعون
+
+# Soldiers left to freeze on a lake in Armenia (c. 320).
+4a06e6a6 | جنود تُركوا ليتجمدوا على بحيرة في أرمينيا (نحو 320).
+
+# Patrick
+57ad7964 | باتريك
+
+# Bishop and apostle of Ireland (5th century).
+0bc8421a | أسقف إيرلندا ورسولها (القرن الخامس).
+
+# Cyril of Jerusalem
+4c1104a2 | كيرلس الأورشليمي
+
+# Bishop (d. 386); his baptismal lectures survive.
+2ff15b26 | أسقف (ت. 386)؛ وقد حُفظت عظاته في التعليم المعمودي.
+
+# Joseph, husband of Mary
+73057813 | يوسف خطيب مريم
+
+# Thomas Cranmer
+9844f6de | توماس كرانمر
+
+# Archbishop of Canterbury, author of the Book of Common Prayer, burned at Oxford in 1556.
+37b13a2c | رئيس أساقفة كانتربري، واضع كتاب الصلاة المشتركة، أُحرق في أكسفورد عام 1556.
+
+# Rafqa (Rebecca) al-Rayes
+f288acba | رفقا الريّس
+
+# Lebanese Maronite nun (d. 1914), canonised in 2001.
+6b2d154d | راهبة مارونية لبنانية (ت. 1914)، أُعلنت قديسة عام 2001.
+
+# Annunciation
+25272b2a | البشارة
+
+# Gabriel’s message to Mary (Luke 1:26–38), nine months before Christmas.
+c08d728b | بشارة جبرائيل لمريم (لوقا 1:26–38)، قبل الميلاد بتسعة أشهر.
+
+# The Annunciation
+545b838d | البشارة
+
+# Three months before the Nativity on 6 January.
+1f437545 | قبل الميلاد في 6 كانون الثاني بثلاثة أشهر.
+
+# Anselm
+48d2a04c | أنسلم
+
+# Archbishop of Canterbury (d. 1109): “faith seeking understanding”.
+df238db8 | رئيس أساقفة كانتربري (ت. 1109): «الإيمان الساعي إلى الفهم».
+
+# George
+9e8c5571 | جرجس
+
+# Soldier martyr (d. c. 303), patron of England, Georgia and of many churches in Lebanon.
+d34dce40 | جندي شهيد (ت. نحو 303)، شفيع إنكلترا وجورجيا وكنائس كثيرة في لبنان.
+
+# The Holy Martyrs of the Armenian Genocide
+92f6ae12 | شهداء الإبادة الأرمنية القديسون
+
+# The victims of 1915–1923, canonized in 2015, a century after the deportations began on 24 April 1915.
+631077e4 | ضحايا 1915–1923، أُعلنوا قديسين عام 2015، بعد قرن من بدء الترحيل في 24 نيسان 1915.
+
+# Mark the Evangelist
+8c247785 | مرقس الإنجيلي
+
+# By tradition founder of the Church of Alexandria.
+5cd4fb24 | مؤسس كنيسة الإسكندرية بحسب التقليد.
+
+# Catherine of Siena
+da3ccd79 | كاترينا السيانية
+
+# Dominican tertiary (d. 1380) who urged the pope’s return from Avignon.
+435f565d | من الرهبنة الدومينيكية الثالثة (ت. 1380)، حثّت البابا على العودة من أفينيون.
+
+# Philip and James, Apostles
+2de90c41 | فيلبس ويعقوب الرسولان
+
+# Athanasius
+0f220d50 | أثناسيوس
+
+# Bishop of Alexandria (d. 373), five times exiled for Nicaea.
+eec04c02 | أسقف الإسكندرية (ت. 373)، نُفي خمس مرات من أجل نيقية.
+
+# John the Theologian
+2bd33c33 | يوحنا اللاهوتي
+
+# The apostle and evangelist; a second feast falls on 26 September.
+bbfd6258 | الرسول والإنجيلي؛ ويقع عيد ثانٍ له في 26 أيلول.
+
+# Julian of Norwich
+f3c06b77 | جوليان النورويتشية
+
+# Anchoress (d. after 1416), author of the Revelations of Divine Love.
+4d5a6cc0 | متوحدة (ت. بعد 1416)، كاتبة «إيحاءات الحب الإلهي».
+
+# Equal to the Apostles, enlighteners of the Slavs.
+c722fbf4 | معادلا الرسل، منيرا السلاف.
+
+# Matthias
+ae401dfb | متيّاس
+
+# Chosen by lot to replace Judas (Acts 1:26).
+5bcbdd42 | اختير بالقرعة ليحلّ محل يهوذا (أعمال 1:26).
+
+# Constantine and Helena
+d24158a4 | قسطنطين وهيلانة
+
+# Equal to the Apostles in the Orthodox calendar.
+05f2fe4a | معادلا الرسل في التقويم الأرثوذكسي.
+
+# John and Charles Wesley
+9aa72acf | جون وتشارلز ويسلي
+
+# Priests and founders of Methodism.
+a7b88750 | كاهنان ومؤسسا الحركة الميثودية.
+
+# Bede the Venerable
+eec0ff57 | بيدا المكرَّم
+
+# Monk of Jarrow (d. 735), historian of the English Church.
+9ba62585 | راهب من جارو (ت. 735)، مؤرخ الكنيسة الإنكليزية.
+
+# Philip Neri
+94146706 | فيلبس نيري
+
+# Priest of Rome (d. 1595), founder of the Oratory.
+b8b0f6b6 | كاهن من روما (ت. 1595)، مؤسس جمعية الأوراتوار.
+
+# Augustine of Canterbury
+db1449c2 | أوغسطينوس الكانتربري
+
+# Sent by Gregory the Great, first archbishop of Canterbury (d. 604). In the Roman calendar on 27 May.
+70186fa9 | أرسله غريغوريوس الكبير، وكان أول رئيس أساقفة لكانتربري (ت. 604). في التقويم الروماني في 27 أيار.
+
+# Visitation
+8b64bd90 | الزيارة
+
+# Mary visits Elizabeth (Luke 1:39–56).
+30c88f42 | مريم تزور أليصابات (لوقا 1:39–56).
+
+# Justin Martyr
+1da34c3b | يوستينوس الشهيد
+
+# Philosopher and apologist, beheaded in Rome c. 165.
+992308f4 | فيلسوف ومدافع عن الإيمان، قُطع رأسه في روما نحو 165.
+
+# Charles Lwanga and companions
+e4d87413 | كارلوس لوانغا ورفاقه
+
+# The martyrs of Uganda (1885–1887).
+9529b2f1 | شهداء أوغندا (1885–1887).
+
+# Boniface
+1692a74b | بونيفاسيوس
+
+# Apostle of Germany, martyred in 754.
+abd040fc | رسول ألمانيا، استُشهد عام 754.
+
+# Deacon, poet and Doctor of the Church (d. 373).
+24f346a2 | شماس وشاعر ومعلم للكنيسة (ت. 373).
+
+# Barnabas
+3daa1296 | برنابا
+
+# Companion of Paul (Acts 13–15).
+00f217dc | رفيق بولس (أعمال 13–15).
+
+# Anthony of Padua
+d12175a8 | أنطونيوس البادوي
+
+# Franciscan preacher (d. 1231).
+90a517cc | واعظ فرنسيسكاني (ت. 1231).
+
+# John Fisher and Thomas More
+620683d6 | يوحنا فيشر وتوما مور
+
+# Executed in 1535 for refusing the royal supremacy.
+d236b9d4 | أُعدما عام 1535 لرفضهما السيادة الملكية على الكنيسة.
+
+# Alban
+7eaf48d6 | ألبان
+
+# First martyr of Britain (3rd or early 4th century).
+59c533d6 | أول شهيد في بريطانيا (القرن الثالث أو أوائل الرابع).
+
+# Birth of John the Baptist
+7af23f04 | مولد يوحنا المعمدان
+
+# Six months before Christmas (Luke 1:36).
+2951f6f7 | قبل الميلاد بستة أشهر (لوقا 1:36).
+
+# Cyril of Alexandria
+eba47303 | كيرلس الإسكندري
+
+# Bishop (d. 444), champion of the title Theotokos at Ephesus.
+7bd35f29 | أسقف (ت. 444)، ناصر لقب «والدة الإله» في أفسس.
+
+# Irenaeus
+d9f420fd | إيريناوس
+
+# Bishop of Lyon (d. c. 202), against the Gnostics.
+890ea3fa | أسقف ليون (ت. نحو 202)، كتب ضد الغنوصيين.
+
+# Peter and Paul
+e66f3c27 | بطرس وبولس
+
+# The apostles martyred in Rome under Nero.
+697c1c15 | الرسولان اللذان استُشهدا في روما في عهد نيرون.
+
+# Synaxis of the Twelve Apostles
+e0e981fd | تذكار جامع للرسل الاثني عشر
+
+# First Martyrs of the Church of Rome
+c07f5980 | الشهداء الأوائل لكنيسة روما
+
+# The Christians killed under Nero in 64 (Tacitus, Annals 15.44).
+1676e03b | المسيحيون الذين قُتلوا في عهد نيرون عام 64 (تاسيتس، الحوليات 15.44).
+
+# Thomas the Apostle
+8a6c82bf | توما الرسول
+
+# By tradition the apostle of India; the Orthodox keep him on 6 October.
+0ec05dc8 | رسول الهند بحسب التقليد؛ ويعيّد له الأرثوذكس في 6 تشرين الأول.
+
+# Benedict
+a50e23e3 | بندكتس
+
+# Abbot of Monte Cassino (d. c. 547), author of the Rule.
+f05263ed | رئيس دير مونتي كاسينو (ت. نحو 547)، واضع القانون الرهباني.
+
+# Euphemia
+3b8bf90f | أوفيمية
+
+# Martyr of Chalcedon, in whose church the council of 451 met.
+99cf0e2a | شهيدة خلقيدونية، وفي كنيستها انعقد مجمع 451.
+
+# Vladimir of Kiev
+c9d6cdfa | فلاديمير الكييفي
+
+# Prince who was baptised c. 988 and brought Christianity to Rus’.
+9d983e3f | أمير اعتمد نحو 988 وأدخل المسيحية إلى بلاد الروس.
+
+# Bonaventure
+c24a2683 | بونافنتورا
+
+# Franciscan theologian and cardinal (d. 1274).
+fea9f2ce | لاهوتي فرنسيسكاني وكاردينال (ت. 1274).
+
+# Elijah the Prophet
+2bb63e90 | النبي إيليا
+
+# Mar Elias, one of the most widely kept feasts in Lebanon.
+126b938e | مار الياس، من أوسع الأعياد انتشارًا في لبنان.
+
+# Mary Magdalene
+e11a7307 | مريم المجدلية
+
+# Witness of the resurrection; raised to a feast in the Roman calendar in 2016.
+4cc2830e | شاهدة القيامة؛ رُفع تذكارها إلى عيد في التقويم الروماني عام 2016.
+
+# Sharbel (Charbel) Makhlouf
+a28c01cf | شربل مخلوف
+
+# Maronite monk and hermit of Annaya (d. 1898), canonised in 1977. The Maronites keep him on the third Sunday of July.
+23523cf6 | راهب وناسك ماروني من عنايا (ت. 1898)، أُعلن قديسًا عام 1977. ويعيّد له الموارنة في الأحد الثالث من تموز.
+
+# James the Apostle
+258c6bd4 | يعقوب الرسول
+
+# Son of Zebedee, beheaded by Herod Agrippa I (Acts 12:2).
+2371478c | ابن زبدي، قطع هيرودس أغريبا الأول رأسه (أعمال 12:2).
+
+# Dormition of Anne
+b15272c1 | رقاد حنّة
+
+# Joachim and Anne
+1508924e | يواكيم وحنّة
+
+# The parents of Mary, according to the Protevangelium of James.
+588387d1 | والدا مريم، بحسب إنجيل يعقوب التمهيدي.
+
+# Ignatius of Loyola
+1516888a | إغناطيوس دي لويولا
+
+# Founder of the Society of Jesus (d. 1556).
+1a786c36 | مؤسس الرهبنة اليسوعية (ت. 1556).
+
+# Transfiguration
+99a054ea | التجلي
+
+# Christ transfigured on the mountain (Matt. 17:1–9).
+7a53a62d | المسيح متجليًا على الجبل (متى 17:1–9).
+
+# Dominic
+f9c6f90a | عبد الأحد (دومينيك)
+
+# Founder of the Order of Preachers (d. 1221).
+c178c0e3 | مؤسس رهبنة الإخوة الوعاظ (ت. 1221).
+
+# Lawrence
+5ac2697f | لورنزو
+
+# Deacon of Rome, martyred in 258.
+77e18003 | شماس روما، استُشهد عام 258.
+
+# Clare
+af06ab68 | كلارا
+
+# Founder of the Poor Clares (d. 1253).
+d258534d | مؤسسة رهبنة الكلاريس الفقيرات (ت. 1253).
+
+# Assumption of Mary
+3a9644bc | انتقال مريم
+
+# Defined as dogma by Pius XII in 1950.
+09a3d3db | أعلنه بيوس الثاني عشر عقيدة عام 1950.
+
+# Dormition of the Theotokos
+b9f8795c | رقاد والدة الإله
+
+# The falling asleep of the Mother of God, preceded by a fortnight’s fast.
+27d962f9 | رقاد أم الله، ويسبقه صوم خمسة عشر يومًا.
+
+# The Blessed Virgin Mary
+b037f89a | الطوباوية مريم العذراء
+
+# Bernard of Clairvaux
+481d6dc5 | برنردس الكليرفوي
+
+# Cistercian abbot (d. 1153).
+4841a804 | رئيس دير سسترسي (ت. 1153).
+
+# Bartholomew
+663ad1b4 | برتلماوس
+
+# Monica
+c67a6b41 | مونيكا
+
+# Mother of Augustine (d. 387).
+e0ceed67 | والدة أوغسطينوس (ت. 387).
+
+# Augustine of Hippo
+584bb769 | أوغسطينوس أسقف هيبو
+
+# Bishop and Doctor of the Church (d. 430).
+b52a49d1 | أسقف ومعلم للكنيسة (ت. 430).
+
+# Beheading of John the Baptist
+791421a3 | قطع رأس يوحنا المعمدان
+
+# Aidan
+e3da43a6 | أيدان
+
+# Monk of Iona, bishop of Lindisfarne (d. 651).
+b9a0fa78 | راهب من إيونا، أسقف ليندسفارن (ت. 651).
+
+# Church New Year (Indiction)
+692544a4 | رأس السنة الكنسية (الأنديكتي)
+
+# The beginning of the Byzantine liturgical year.
+a8a1f093 | بداية السنة الطقسية البيزنطية.
+
+# Gregory the Great
+34f1b283 | غريغوريوس الكبير
+
+# Pope (590–604), who sent Augustine to Kent.
+63b8e662 | بابا (590–604)، أرسل أوغسطينوس إلى كنت.
+
+# Nativity of Mary
+29e645b6 | ميلاد مريم
+
+# John Chrysostom
+517307e3 | يوحنا الذهبي الفم
+
+# Archbishop of Constantinople (d. 407); the Orthodox keep him on 13 November.
+dd926d08 | رئيس أساقفة القسطنطينية (ت. 407)؛ ويعيّد له الأرثوذكس في 13 تشرين الثاني.
+
+# Exaltation of the Holy Cross
+77ce372f | عيد ارتفاع الصليب المقدس
+
+# The dedication of Constantine’s church at the Holy Sepulchre (335). In the Maronite year it opens the Season of the Cross.
+c1ddfb8b | تكريس كنيسة قسطنطين في القبر المقدس (335). وفي السنة المارونية يفتتح زمن الصليب.
+
+# Cornelius and Cyprian
+99bf77b7 | كورنيليوس وكبريانوس
+
+# Pope and bishop of Carthage, both martyred in the 250s; the Church of England keeps Cyprian on 15 September.
+7b21fa2a | بابا وأسقف قرطاجة، استُشهدا كلاهما في خمسينيات القرن الثالث؛ وتعيّد كنيسة إنكلترا لكبريانوس في 15 أيلول.
+
+# Matthew
+cf7d73bb | متى
+
+# Apostle and evangelist; the Orthodox keep him on 16 November.
+66cddbf9 | رسول وإنجيلي؛ ويعيّد له الأرثوذكس في 16 تشرين الثاني.
+
+# Repose of John the Theologian
+b860c44a | انتقال يوحنا اللاهوتي
+
+# Vincent de Paul
+c8e0235b | منصور دي بول
+
+# Priest (d. 1660), founder of the Congregation of the Mission.
+ae634cc1 | كاهن (ت. 1660)، مؤسس جمعية الرسالة.
+
+# Michael and All Angels
+cdfce30f | ميخائيل وجميع الملائكة
+
+# The Orthodox Synaxis of the Archangel Michael falls on 8 November.
+3a8f29f1 | يقع التذكار الجامع الأرثوذكسي لرئيس الملائكة ميخائيل في 8 تشرين الثاني.
+
+# Jerome
+72bd29b0 | إيرونيموس
+
+# Translator of the Vulgate (d. 420).
+d7955a94 | مترجم الفولغاتا (ت. 420).
+
+# Thérèse of Lisieux
+68aae291 | تريزيا الطفل يسوع (ليزيو)
+
+# Carmelite nun (d. 1897), Doctor of the Church.
+5c4dcbf1 | راهبة كرملية (ت. 1897)، معلمة للكنيسة.
+
+# Protection of the Theotokos
+a57bf60a | حماية والدة الإله
+
+# Commemorating a vision of Mary in the Blachernae church of Constantinople.
+4638569c | تذكار رؤيا لمريم في كنيسة بلاشيرن في القسطنطينية.
+
+# Francis of Assisi
+e703c4d9 | فرنسيس الأسيزي
+
+# Founder of the Friars Minor (d. 1226).
+0143e352 | مؤسس رهبنة الإخوة الأصاغر (ت. 1226).
+
+# William Tyndale
+2fddda01 | وليم تندل
+
+# Translator of the Bible into English, executed in 1536.
+fcb5babf | مترجم الكتاب المقدس إلى الإنكليزية، أُعدم عام 1536.
+
+# Teresa of Ávila
+eddee109 | تريزيا الأفيلية
+
+# Carmelite reformer and mystic (d. 1582).
+501d19aa | مصلحة كرملية ومتصوفة (ت. 1582).
+
+# Hugh Latimer and Nicholas Ridley
+ac959bee | هيو لاتيمر ونيكولاس ريدلي
+
+# Bishops burned at Oxford in 1555.
+f59211e9 | أسقفان أُحرقا في أكسفورد عام 1555.
+
+# Ignatius of Antioch
+df384d16 | إغناطيوس الأنطاكي
+
+# Bishop, martyred in Rome c. 110; the Orthodox keep him on 20 December.
+fb4653e0 | أسقف، استُشهد في روما نحو 110؛ ويعيّد له الأرثوذكس في 20 كانون الأول.
+
+# Luke the Evangelist
+a988365f | لوقا الإنجيلي
+
+# James, brother of the Lord
+ccbfae5d | يعقوب أخو الرب
+
+# First bishop of Jerusalem, killed in 62.
+a1ebbd79 | أول أسقف لأورشليم، قُتل عام 62.
+
+# Simon and Jude
+cf41c4a7 | سمعان ويهوذا
+
+# All Saints
+0ce14236 | جميع القديسين
+
+# The Orthodox keep All Saints on the Sunday after Pentecost.
+8a1274cf | يعيّد الأرثوذكس لجميع القديسين في الأحد الذي يلي العنصرة.
+
+# All Souls
+fa858ec9 | تذكار الموتى المؤمنين
+
+# Commemoration of all the faithful departed.
+d1fbf7dd | تذكار جميع المؤمنين الراقدين.
+
+# Richard Hooker
+be1db67a | ريتشارد هوكر
+
+# Theologian of the Elizabethan Church (d. 1600).
+cd1dc5bc | لاهوتي الكنيسة الإليزابيثية (ت. 1600).
+
+# Charles Borromeo
+15116c40 | كارلوس بوروميو
+
+# Archbishop of Milan (d. 1584), reformer after Trent.
+62627e23 | رئيس أساقفة ميلانو (ت. 1584)، مصلح بعد مجمع ترنت.
+
+# Synaxis of the Archangel Michael
+ffcf658a | التذكار الجامع لرئيس الملائكة ميخائيل
+
+# Leo the Great
+03a4e4c3 | لاون الكبير
+
+# Pope (440–461), whose Tome was received at Chalcedon.
+49463cf3 | بابا (440–461)، قُبلت رسالته العقائدية (الطومس) في خلقيدونية.
+
+# Martin of Tours
+24e43af1 | مرتينوس التوري
+
+# Soldier, monk and bishop (d. 397).
+3572be1e | جندي وراهب وأسقف (ت. 397).
+
+# Archbishop of Constantinople, preacher; the most used Byzantine eucharistic liturgy bears his name.
+0bd21cb6 | رئيس أساقفة القسطنطينية، واعظ؛ تحمل اسمه الليتورجيا الإفخارستية البيزنطية الأكثر استعمالًا.
+
+# Gregory Palamas; Philip the Apostle
+60125066 | غريغوريوس بالاماس؛ فيلبس الرسول
+
+# Palamas (d. 1359), archbishop of Thessalonica and teacher of hesychasm. He is also kept on the second Sunday of Lent.
+c1bdf639 | بالاماس (ت. 1359)، رئيس أساقفة تسالونيكي ومعلم الهدوئية. ويُذكر أيضًا في الأحد الثاني من الصوم الكبير.
+
+# Matthew the Apostle
+5a481929 | متى الرسول
+
+# Presentation of Mary
+7e3e350e | تقدمة مريم إلى الهيكل
+
+# In the East, the Entry of the Theotokos into the Temple, one of the twelve great feasts.
+cb3b3758 | في الشرق: دخول والدة الإله إلى الهيكل، أحد الأعياد الاثني عشر الكبرى.
+
+# Cecilia
+2abce4b5 | كيكيليا
+
+# Roman virgin martyr, patron of music.
+c0347dae | عذراء شهيدة رومانية، شفيعة الموسيقى.
+
+# Clement of Rome
+9a580dce | إقليمس الروماني
+
+# Bishop of Rome (fl. c. 96), author of 1 Clement.
+88b9b0be | أسقف روما (ازدهر نحو 96)، كاتب رسالة إقليمس الأولى (1 إقليمس).
+
+# Catherine of Alexandria
+24fe4bec | كاترينا الإسكندرية
+
+# Virgin martyr; the monastery at Sinai bears her name.
+ce07427f | عذراء شهيدة؛ يحمل دير سيناء اسمها.
+
+# Andrew the Apostle
+53609338 | أندراوس الرسول
+
+# Brother of Peter; patron of the Ecumenical Patriarchate and of Scotland.
+1311135c | أخو بطرس؛ شفيع البطريركية المسكونية واسكتلندا.
+
+# Francis Xavier
+c6d1922e | فرنسيس كسافاريوس
+
+# Jesuit missionary in India and Japan (d. 1552).
+bf28425e | مرسل يسوعي في الهند واليابان (ت. 1552).
+
+# John of Damascus
+4d224214 | يوحنا الدمشقي
+
+# Monk (d. c. 750), defender of icons.
+51c9b68d | راهب (ت. نحو 750)، مدافع عن الأيقونات.
+
+# Nicholas of Myra
+b4bce546 | نيقولاوس أسقف ميرا
+
+# Bishop in Lycia (4th century).
+68381fd4 | أسقف في ليكيا (القرن الرابع).
+
+# Ambrose
+1c5df3b8 | أمبروسيوس
+
+# Bishop of Milan (d. 397), who baptised Augustine.
+4a9f80d8 | أسقف ميلانو (ت. 397)، عمّد أوغسطينوس.
+
+# Immaculate Conception
+5b5bf1bb | الحبل بلا دنس
+
+# Defined as dogma by Pius IX in 1854.
+17603c60 | أعلنه بيوس التاسع عقيدة عام 1854.
+
+# Conception by Anne of the Theotokos
+742b8207 | حبل حنّة بوالدة الإله
+
+# Our Lady of Guadalupe
+f5e4e05c | سيدة غوادالوبي
+
+# Spyridon
+09ba275e | اسبيريدون
+
+# Bishop of Trimythous in Cyprus, by tradition at Nicaea.
+e235f3c3 | أسقف تريميثوس في قبرص، حضر مجمع نيقية بحسب التقليد.
+
+# Lucy
+c5c8f32b | لوسيا
+
+# Virgin martyr of Syracuse (d. 304).
+baeb67e6 | عذراء شهيدة من سرقوسة (ت. 304).
+
+# John of the Cross
+32026d47 | يوحنا الصليب
+
+# Carmelite reformer and poet (d. 1591).
+1c208817 | مصلح كرملي وشاعر (ت. 1591).
+
+# Nimatullah Kassab al-Hardini
+55699815 | نعمة الله كسّاب الحرديني
+
+# Lebanese Maronite monk and teacher of Sharbel (d. 1858), canonised in 2004.
+6d0d6a60 | راهب ماروني لبناني ومعلم شربل (ت. 1858)، أُعلن قديسًا عام 2004.
+
+# Nativity of the Lord
+c3aede0e | ميلاد الرب
+
+# Kept on 25 December in Rome by 336.
+ee183b8e | كان يُحتفل به في 25 كانون الأول في روما منذ عام 336.
+
+# Stephen, first martyr
+aad167c1 | إسطفانوس أول الشهداء
+
+# Stoned in Jerusalem (Acts 7). The Orthodox keep him on 27 December.
+8ce72a29 | رُجم في أورشليم (أعمال 7). ويعيّد له الأرثوذكس في 27 كانون الأول.
+
+# Praises of the Mother of God
+d1eaa8bf | تهنئة والدة الإله
+
+# The day after Christmas, the Maronite Church gives thanks for the Virgin who bore Christ.
+7b84e060 | في اليوم التالي للميلاد، تشكر الكنيسة المارونية الله على العذراء التي ولدت المسيح.
+
+# John, Apostle and Evangelist
+b1be2840 | يوحنا الرسول والإنجيلي
+
+# Holy Innocents
+11eb700d | الأطفال الأبرياء
+
+# The children killed by Herod (Matt. 2:16). The Orthodox keep them on 29 December.
+792d3384 | الأطفال الذين قتلهم هيرودس (متى 2:16). ويعيّد لهم الأرثوذكس في 29 كانون الأول.
+
+# Thomas Becket
+a2013b44 | توماس بيكيت
+
+# Archbishop of Canterbury, murdered in his cathedral in 1170.
+87bf36f4 | رئيس أساقفة كانتربري، قُتل في كاتدرائيته عام 1170.
+
+# Ash Wednesday
+33fb22ac | أربعاء الرماد
+
+# The beginning of Lent in the West.
+a5b5e314 | بداية الصوم في الغرب.
+
+# Ash Monday (beginning of Great Lent)
+341b5290 | اثنين الرماد (بداية الصوم الكبير)
+
+# The Maronite Lent begins with ashes on the Monday, two days before the Latin Ash Wednesday.
+4e3d9423 | يبدأ الصوم الماروني بالرماد يوم الاثنين، قبل أربعاء الرماد اللاتيني بيومين.
+
+# Palm Sunday
+0fbaa1f5 | أحد الشعانين
+
+# Holy Thursday
+5718a7cc | خميس الأسرار
+
+# The Lord’s Supper.
+35cbfc04 | عشاء الرب.
+
+# Good Friday
+f0e5acae | الجمعة العظيمة
+
+# Easter Sunday
+5dc937f0 | أحد القيامة
+
+# The Sunday after the first full moon on or after 21 March, by the Gregorian reckoning.
+d0be1c06 | الأحد الذي يلي أول بدر في 21 آذار أو بعده، بحسب الحساب الغريغوري.
+
+# Ascension
+2de8f87c | الصعود
+
+# Moved to the following Sunday in some countries.
+a142fef6 | يُنقل إلى الأحد التالي في بعض البلدان.
+
+# Pentecost
+7577921f | العنصرة
+
+# Trinity Sunday
+de50239c | أحد الثالوث الأقدس
+
+# Corpus Christi
+d02d0501 | عيد جسد المسيح
+
+# Often moved to the following Sunday.
+2a6d11de | يُنقل غالبًا إلى الأحد التالي.
+
+# Clean Monday (beginning of Great Lent)
+a5652a4b | الاثنين النظيف (بداية الصوم الكبير)
+
+# Sunday of Orthodoxy
+64da6dce | أحد الأرثوذكسية
+
+# The restoration of the icons in 843.
+3fb2f4d7 | إعادة الأيقونات عام 843.
+
+# Great and Holy Friday
+e706fc05 | الجمعة العظيمة المقدسة
+
+# Pascha
+13696521 | الفصح
+
+# Reckoned on the Julian calendar, so it often falls one or more weeks after the Western Easter.
+ddc19677 | يُحسب بحسب التقويم اليولياني، ولذلك يقع غالبًا بعد الفصح الغربي بأسبوع أو أكثر.
+
+# Our Lady of Lebanon
+31044661 | سيدة لبنان
+
+# First Sunday of May, at the shrine of Harissa above Jounieh.
+2d5360c6 | الأحد الأول من أيار، في مزار حريصا فوق جونية.
+
+# Sharbel Makhlouf
+ce0f8ca0 | شربل مخلوف
+
+# Third Sunday of July.
+d3c2bc12 | الأحد الثالث من تموز.
+
+# First Sunday of Advent
+4aa19f0e | الأحد الأول من زمن المجيء
+
+# The fourth Sunday before Christmas: the start of the Western Church year.
+68635c46 | الأحد الرابع قبل الميلاد: بداية السنة الكنسية الغربية.
+
+# Christ the King
+dad801df | المسيح الملك
+
+# The last Sunday of the Church year.
+e93a0ac7 | الأحد الأخير من السنة الكنسية.
+
+# Fast of Nineveh (Jonah’s Fast) begins
+15bad23c | بداية صوم نينوى (صوم يونان)
+
+# Three days of fasting, two weeks before Great Lent, for the repentance of Nineveh.
+6a135816 | ثلاثة أيام صوم، قبل الصوم الكبير بأسبوعين، تذكارًا لتوبة نينوى.
+
+# Tsome Nenewe: Fast of Nineveh begins
+86cc3b65 | تسوم نينوي: بداية صوم نينوى
+
+# Great Lent begins
+c0a05296 | بداية الصوم الكبير
+
+# Fifty-five days: a week of preparation, the forty days and Holy Week.
+31de7f25 | خمسة وخمسون يومًا: أسبوع استعداد، والأربعون يومًا، وأسبوع الآلام.
+
+# Palm Sunday (Hosanna)
+d29536c9 | أحد الشعانين (أوصنّا)
+
+# Good Friday (Seklet)
+853d12d8 | الجمعة العظيمة (سقلت)
+
+# Easter (Pascha, Fasika)
+2c8b2778 | الفصح (باسخا، فاسيكا)
+
+# The Coptic and Ethiopian churches reckon Easter by the Alexandrian rule, on the Julian calendar, as the Byzantine churches do.
+aca16421 | تحسب الكنيستان القبطية والإثيوبية الفصح بحسب القاعدة الإسكندرية، في التقويم اليولياني، كما تفعل الكنائس البيزنطية.
+
+# Vartanants: Vardan and his companions
+ace477f2 | فارتانانتس: فارطان ورفاقه
+
+# The Thursday before Great Lent: the battle of Avarayr (451), where the Armenians defended their faith against Persian Zoroastrianism.
+3a16da36 | الخميس الذي يسبق الصوم الكبير: معركة أفارايير (451)، حيث دافع الأرمن عن إيمانهم في وجه الزرادشتية الفارسية.
+
+# The Monday after Poon Barekendan.
+359c0ff9 | الاثنين الذي يلي بون باريكيندان.
+
+# Palm Sunday (Tsaghkazard)
+cb6cc83a | أحد الشعانين (تساغكازارت)
+
+# Easter (Zatik)
+e1ffcd57 | الفصح (زاتيك)
+
+# The Armenian Church reckons Easter by the Gregorian rule (in Jerusalem, by the Julian).
+ed817bcd | تحسب الكنيسة الأرمنية الفصح بحسب القاعدة الغريغورية (وفي أورشليم بحسب اليوليانية).
+
+# Feast of Holy Etchmiadzin
+59522169 | عيد إتشميادزين المقدسة
+
+# The Descent of the Only-Begotten: Gregory the Illuminator’s vision of Christ showing where to build the cathedral of Etchmiadzin.
+9ccef241 | نزول الابن الوحيد: رؤيا غريغوريوس المنوّر التي أراه فيها المسيح أين يبني كاتدرائية إتشميادزين.
+
+# Vardavar: the Transfiguration
+45ffc567 | فارطافار: التجلي
+
+# Fourteen weeks after Easter; people splash each other with water.
+5df51529 | بعد الفصح بأربعة عشر أسبوعًا؛ يرشّ الناس بعضهم بعضًا بالماء.
+
+# The Assumption of the Holy Mother of God
+3e0fcda0 | انتقال والدة الإله القديسة
+
+# The Sunday nearest 15 August; grapes are blessed.
+f3cceded | الأحد الأقرب إلى 15 آب؛ ويُبارك العنب.
+
+# Khachverats: the Exaltation of the Holy Cross
+eafc6aa2 | خاتشفيراتس: ارتفاع الصليب المقدس
+
+# The Sunday nearest 14 September.
+f37100e5 | الأحد الأقرب إلى 14 أيلول.
+
+# Nayrouz: Coptic New Year and the Feast of the Martyrs
+c69f7353 | النيروز: رأس السنة القبطية وعيد الشهداء
+
+# The first day of Thout. The Coptic year is counted from 284, the accession of Diocletian: the Era of the Martyrs.
+7b1486c2 | أول يوم من توت. تُحسب السنة القبطية ابتداءً من 284، سنة تولّي ديوكلتيانوس: عصر الشهداء.
+
+# Enkutatash: Ethiopian New Year
+a9c8af7d | إنكوتاتاش: رأس السنة الإثيوبية
+
+# The first day of Meskerem, and the feast of John the Baptist.
+5c43977d | أول يوم من مسكرم، وعيد يوحنا المعمدان.
+
+# Feast of the Cross
+072e1f56 | عيد الصليب
+
+# The finding of the Cross by Helena and the dedication of the church of the Resurrection in Jerusalem.
+98dc0ed0 | اكتشاف هيلانة للصليب وتكريس كنيسة القيامة في أورشليم.
+
+# Meskel: the Finding of the True Cross
+49fc20fe | مسكل: اكتشاف الصليب الحقيقي
+
+# Bonfires (demera) are lit the evening before, after the story of Helena searching for the Cross.
+d5b4b4bf | تُوقد النيران (ديميرا) في الليلة السابقة، على مثال قصة هيلانة وهي تبحث عن الصليب.
+
+# Nativity of Christ: Genna (Ethiopian), Christmas (Coptic)
+e1cb08a0 | ميلاد المسيح: غنّا (إثيوبي)، عيد الميلاد (قبطي)
+
+# Kept on 25 December of the Julian calendar, 7 January in the civil calendar: on Koiak/Tahsas 29, or the 28th in a year that began on 12 September.
+c7f25fdc | يُحتفل به في 25 كانون الأول من التقويم اليولياني، أي 7 كانون الثاني في التقويم المدني: في 29 كيهك/تاهساس، أو في 28 في سنة بدأت في 12 أيلول.
+
+# Circumcision of Christ
+befccc14 | ختانة المسيح
+
+# Theophany (Ghitas): the Baptism of Christ
+7c1fbde2 | الغطاس: معمودية المسيح
+
+# The blessing of the waters.
+f4cf1685 | تبريك المياه.
+
+# Timkat: the Baptism of Christ
+ea578370 | تيمكات: معمودية المسيح
+
+# The tabots (altar tablets) are carried in procession to water, which is blessed; the most public feast of the Ethiopian year.
+76fda8e4 | تُحمل التابوتات (ألواح المذبح) في زياح إلى الماء الذي يُبارك؛ وهو أكثر أعياد السنة الإثيوبية علانية.
+
+# Feast of Saint Michael the Archangel
+f569e104 | عيد رئيس الملائكة ميخائيل
+
+# The Wedding at Cana
+f0a913e5 | عرس قانا
+
+# The father of monks, d. 356.
+ace34f39 | أبو الرهبان، ت. 356.
+
+# The Presentation of the Lord in the Temple
+4b730d36 | دخول الرب إلى الهيكل
+
+# Kidane Mehret: the Covenant of Mercy
+4cf40ff9 | كيداني مهرت: عهد الرحمة
+
+# Mary’s covenant of mercy with Christ, a feast proper to the Ethiopian Church.
+fb911506 | عهد الرحمة بين مريم والمسيح، عيد خاص بالكنيسة الإثيوبية.
+
+# The Feast of the Cross (second)
+d54f4fb2 | عيد الصليب (الثاني)
+
+# Commemorating the appearance of the Cross under Constantine.
+48c131bd | تذكار ظهور الصليب في عهد قسطنطين.
+
+# Founder of the church of Alexandria, by tradition martyred there; the Coptic patriarch is his successor.
+2907f9f9 | مؤسس كنيسة الإسكندرية، وبحسب التقليد استُشهد فيها؛ والبطريرك القبطي خليفته.
+
+# Athanasius the Apostolic
+49cb2dcd | أثناسيوس الرسولي
+
+# Bishop of Alexandria, d. 373.
+101ec00e | أسقف الإسكندرية، ت. 373.
+
+# The Entry of the Lord into Egypt
+45e3c46f | دخول الرب أرض مصر
+
+# The Holy Family’s flight into Egypt (Matthew 2), remembered at the places where they are said to have stayed.
+d8f682be | هروب العائلة المقدسة إلى مصر (متى 2)، ويُذكر في الأماكن التي يُقال إنهم أقاموا فيها.
+
+# Cyril the Pillar of Faith
+3ed45dfe | كيرلس عمود الدين
+
+# Cyril of Alexandria, d. 444.
+32962953 | كيرلس الإسكندري، ت. 444.
+
+# Peter and Paul, the Apostles
+2ccc1e93 | الرسولان بطرس وبولس
+
+# The end of the Apostles’ Fast.
+6d858444 | نهاية صوم الرسل.
+
+# Frumentius (Abba Salama, Kesatie Birhan)
+53c10982 | فرومنتيوس (أبا سلامة، كساتي برهان)
+
+# “Revealer of light”: the first bishop of Aksum, consecrated by Athanasius.
+55957662 | «كاشف النور»: أول أسقف لأكسوم، رسمه أثناسيوس.
+
+# The Transfiguration
+fd91a23c | التجلي
+
+# Debre Tabor: the Transfiguration
+09ad08b1 | دبري تابور: التجلي
+
+# The Assumption of the Virgin Mary
+208ce252 | انتقال العذراء مريم
+
+# The end of the Fast of the Virgin (Mesori 1–15).
+d073e239 | نهاية صوم العذراء (1–15 مسرى).
+
+# Filseta: the Assumption of Mary
+ff4ef33b | فلسيتا: انتقال مريم
+
+# The end of the fast of Filseta (Nehase 1–15).
+77ea0843 | نهاية صوم فلسيتا (1–15 نهاسي).
+
+# Tekle Haymanot
+2b078326 | تكلا هيمانوت
+
+# The great monastic founder of 13th-century Ethiopia, of Debre Libanos.
+558cabb5 | المؤسس الرهباني الكبير في إثيوبيا القرن الثالث عشر، من دبري ليبانوس.
+
+# R = Roman (General Roman Calendar, 1969 revision); B = Byzantine (Eastern Orthodox and Byzantine Catholic, fixed feasts by the Church calendar); A = Anglican (Church of England, Common Worship); M = Maronite (Syro-Antiochene, propers of the Maronite Church). Many Orthodox churches (Russia, Serbia, Georgia, Jerusalem, Mount Athos) keep the older Julian reckoning, so their feasts fall 13 days later on the civil calendar between 1901 and 2099. C = Coptic and T = Ethiopian (the Alexandrian calendar of thirteen months, whose year begins on 11 September, or 12 September before a Gregorian leap year; Easter by the Julian reckoning). H = Armenian Apostolic (Gregorian calendar; Nativity and Theophany together on 6 January; many feasts fall on a Sunday or another weekday and move from year to year).
+4e6953f7 | R = روماني (التقويم الروماني العام، مراجعة 1969)؛ B = بيزنطي (الأرثوذكس الشرقيون والكاثوليك البيزنطيون، الأعياد الثابتة بحسب تقويم الكنيسة)؛ A = أنغليكاني (كنيسة إنكلترا، Common Worship)؛ M = ماروني (سرياني أنطاكي، الطقوس الخاصة بالكنيسة المارونية). كثير من الكنائس الأرثوذكسية (روسيا، صربيا، جورجيا، أورشليم، جبل آثوس) تحافظ على الحساب اليولياني القديم، فتقع أعيادها بعد 13 يومًا في التقويم المدني بين 1901 و2099. C = قبطي وT = إثيوبي (التقويم الإسكندري ذو الثلاثة عشر شهرًا، تبدأ سنته في 11 أيلول، أو في 12 أيلول قبل سنة كبيسة غريغورية؛ والفصح بحسب الحساب اليولياني). H = أرمني رسولي (التقويم الغريغوري؛ الميلاد والظهور معًا في 6 كانون الثاني؛ تقع أعياد كثيرة يوم أحد أو في يوم آخر من الأسبوع وتتغير من سنة إلى أخرى).
