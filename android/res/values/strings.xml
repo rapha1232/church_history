@@ -93,6 +93,8 @@
     <string name="cfg_27">Lock screen: on phones and tablets that support lock-screen widgets (Android 16 QPR2 and later, Pixel Tablet hub), open the lock screen’s widget area and add any Church History widget. Turn on “Private on the lock screen” for the reading widgets if others can see your phone.</string>
     <string name="cfg_tr">Translation</string>
     <string name="cfg_tr_hint">Stored in the app, so it works offline. Where an edition lacks a verse, the World English Bible is shown.</string>
+    <string name="cfg_tr_def">Translation for all widgets</string>
+    <string name="cfg_tr_def_hint">Every verse widget uses it; a widget can still be given its own. Editions you added from a file in Settings appear here once the app has been opened.</string>
     <string name="cfg_scroll">Scroll long text</string>
     <string name="cfg_scroll_hint">Swipe inside the widget to read all of it, instead of cutting it off</string>
     <string name="cfg_head">Title bar</string>
@@ -134,8 +136,17 @@
     <string name="upd_channel">App updates</string>
     <string name="upd_title">Update available: %s</string>
     <string name="upd_tap">Open the app to install it</string>
+    <string name="upd_body">You have version %s. Your reading progress is kept.</string>
+    <string name="upd_install">Update</string>
+    <string name="upd_later">Later</string>
+    <string name="upd_skip">Skip this version</string>
+    <string name="upd_downloading">Downloading the update…</string>
+    <string name="upd_allow">Allow Church History to install updates, then tap Update again.</string>
     <string name="upd_failed">The update could not be installed. Try again later or download it from the releases page.</string>
     <string name="upd_key">This update was signed with a different key and cannot replace the installed app.</string>
+    <string name="upd_offline">Could not check for updates. Are you online?</string>
+    <string name="upd_latest">You have the latest version (%s).</string>
+    <string name="upd_store">Your app store keeps this app up to date.</string>
     <plurals name="c_years_ago">
         <item quantity="one">%s year ago</item>
         <item quantity="other">%s years ago</item>

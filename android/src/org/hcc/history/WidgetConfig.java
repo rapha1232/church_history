@@ -108,6 +108,17 @@ public class WidgetConfig extends Activity {
         return h;
     }
 
+    /** A chip for every edition the widgets can show, the built-in ones and those added from a file. */
+    View edRow(String cur, java.util.function.Consumer<String> pick) {
+        List<String[]> all = Widgets.editions(this);
+        View[] eds = new View[all.size()];
+        for (int i = 0; i < eds.length; i++) {
+            final String e = all.get(i)[0];
+            eds[i] = chip(all.get(i)[1], e.equals(cur), v -> pick.accept(e));
+        }
+        return row(eds);
+    }
+
     Switch toggle(String label, String hint, boolean on, android.widget.CompoundButton.OnCheckedChangeListener l) {
         Switch s = new Switch(this);
         s.setText(hint == null ? label : label + "\n" + hint);
@@ -190,13 +201,8 @@ public class WidgetConfig extends Activity {
 
         if (Widgets.hasEdition(kind)) {
             col.addView(heading(getString(R.string.cfg_tr)));
-            View[] eds = new View[Widgets.EDS.length];
-            for (int i = 0; i < eds.length; i++) {
-                final String e = Widgets.EDS[i];
-                eds[i] = chip(Widgets.ED_SHORT[i], e.equals(opt.ed), v -> { opt.ed = e; render(); });
-            }
-            col.addView(row(eds));
-            TextView eh = text(Widgets.ED_NAME[Widgets.edIndex(opt.ed)] + ". " + getString(R.string.cfg_tr_hint), 13, SUB, false);
+            col.addView(edRow(opt.ed, e -> { opt.ed = e; render(); }));
+            TextView eh = text(Widgets.edName(opt.ed) + ". " + getString(R.string.cfg_tr_hint), 13, SUB, false);
             eh.setPadding(0, dp(8), 0, 0);
             eh.setLineSpacing(0, 1.3f);
             col.addView(eh);
@@ -287,6 +293,14 @@ public class WidgetConfig extends Activity {
             col.addView(card(getString(Widgets.NAMES[p[0]]), getString(lock ? R.string.cfg_lock : R.string.cfg_home) + " · " + getString(Widgets.THEMES[o.theme]) + " · " + getString(R.string.cfg_size_text, getString(Widgets.SIZES[o.size])), getString(R.string.cfg_edit),
                     v -> startActivity(new Intent(this, WidgetConfig.class).putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, p[1]))));
         }
+
+        col.addView(heading(getString(R.string.cfg_tr_def)));
+        String def = Widgets.defEd(this);
+        col.addView(edRow(def, e -> { Widgets.setDefEd(this, e); render(); }));
+        TextView dh = text(Widgets.edName(def) + ". " + getString(R.string.cfg_tr_def_hint), 13, SUB, false);
+        dh.setPadding(0, dp(8), 0, 0);
+        dh.setLineSpacing(0, 1.3f);
+        col.addView(dh);
 
         col.addView(heading(getString(R.string.cfg_25)));
         boolean pin = Widgets.canPin(this);

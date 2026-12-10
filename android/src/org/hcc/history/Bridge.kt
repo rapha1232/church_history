@@ -86,6 +86,20 @@ class Bridge(private val act: MainActivity) {
     @JavascriptInterface fun canPinWidgets() = Widgets.canPin(act)
     @JavascriptInterface fun pinWidget(key: String?) = Widgets.pin(act, Widgets.kindByKey(key))
     @JavascriptInterface fun widgetCount() = Widgets.placed(act).size
+    /* editions added from a file: the page reads the verses of the day from them and sends the texts (js/settings.js) */
+    @JavascriptInterface fun widgetVerseRefs(): String {
+        val vs = Widgets.verses(act); val out = org.json.JSONArray()
+        for (i in 0 until vs.length()) vs.optJSONObject(i)?.let { out.put(org.json.JSONArray().put(it.optString("b")).put(it.optInt("c")).put(it.optString("r"))) }
+        return out.toString()
+    }
+    @JavascriptInterface fun setWidgetEditions(json: String?) { if (json != null && json.length < 8_000_000) Widgets.setUserEds(act, json) }
+    /** {"def": id, "eds": [[id, short, name], …]} */
+    @JavascriptInterface fun widgetEditions(): String {
+        val a = org.json.JSONArray()
+        for (e in Widgets.editions(act)) a.put(org.json.JSONArray().put(e[0]).put(e[1]).put(e[2]))
+        return JSONObject().put("def", Widgets.defEd(act)).put("eds", a).toString()
+    }
+    @JavascriptInterface fun setWidgetDefault(id: String?) = Widgets.setDefEd(act, id ?: "web")
 
     /* ---------- Listen with the screen off (ReadAloud) ---------- */
     /** {"items":[[label,text]...],"from":n,"rate":1,"voice":"","lang":"en","labels":["Pause","Play","Stop","Listening"]} */
