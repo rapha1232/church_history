@@ -230,6 +230,21 @@ def places(lang):
     f = os.path.join(SRC, 'places', lang + '.txt')
     return fptable(f, places_en(), 'place strings') if os.path.exists(f) else {}
 
+def councils_en():
+    """The councils' strings (data/X3.json) in order: for each council its name, place, who was present, who called it
+    and what it decided."""
+    X = json.load(open(os.path.join(ROOT, 'src', 'data', 'X3.json'), encoding='utf-8'))
+    en = []
+    for c in X['councils'].values():
+        for k in ('n', 'pl', 'b', 'by', 'd'):
+            if c.get(k) and c[k] not in en: en.append(c[k])
+    return en
+
+def councils(lang):
+    """Our translation of the councils, content/l10n/councils/<lang>.txt (as saints): {English: translation}."""
+    f = os.path.join(SRC, 'councils', lang + '.txt')
+    return fptable(f, councils_en(), 'council strings') if os.path.exists(f) else {}
+
 def prayers(lang):
     """Our translation of the prayers that have their own text: {id: [title, source, note, text]} (see above)."""
     f = os.path.join(SRC, 'prayers', lang + '.txt')
@@ -319,6 +334,7 @@ def build(lang):
             'qx': quotes(lang),
             'sx': saints(lang),
             'plx': places(lang),
+            'cox': councils(lang),
             'epx': sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'ep', lang)) if f.endswith('.txt')) if os.path.isdir(os.path.join(SRC, 'ep', lang)) else []}
     return '__L10N(' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ');\n'
 
