@@ -93,6 +93,8 @@
     <string name="cfg_27">Écran de verrouillage : sur les téléphones et tablettes compatibles (Android 16 QPR2 ou ultérieur, mode hub de la Pixel Tablet), ouvrez la zone des widgets de l’écran de verrouillage et ajoutez un widget Histoire de l’Église. Activez « Privé sur l’écran de verrouillage » pour les widgets de lecture si d’autres peuvent voir votre téléphone.</string>
     <string name="cfg_tr">Traduction</string>
     <string name="cfg_tr_hint">Stockée dans l’app, elle fonctionne hors ligne. Si une édition n’a pas un verset, la World English Bible s’affiche.</string>
+    <string name="cfg_tr_def">Traduction de tous les widgets</string>
+    <string name="cfg_tr_def_hint">Tous les widgets de versets l’utilisent ; chaque widget peut avoir la sienne. Les éditions ajoutées depuis un fichier dans Réglages apparaissent ici une fois l’app ouverte.</string>
     <string name="cfg_scroll">Faire défiler le texte long</string>
     <string name="cfg_scroll_hint">Balayez dans le widget pour tout lire, au lieu de le couper</string>
     <string name="cfg_head">Barre de titre</string>
@@ -134,8 +136,17 @@
     <string name="upd_channel">Mises à jour de l’app</string>
     <string name="upd_title">Mise à jour disponible : %s</string>
     <string name="upd_tap">Ouvrez l’app pour l’installer</string>
+    <string name="upd_body">Vous avez la version %s. Votre progression est conservée.</string>
+    <string name="upd_install">Mettre à jour</string>
+    <string name="upd_later">Plus tard</string>
+    <string name="upd_skip">Ignorer cette version</string>
+    <string name="upd_downloading">Téléchargement de la mise à jour…</string>
+    <string name="upd_allow">Autorisez l’app à installer des mises à jour, puis touchez à nouveau Mettre à jour.</string>
     <string name="upd_failed">La mise à jour n’a pas pu être installée. Réessayez plus tard ou téléchargez-la depuis la page des versions.</string>
     <string name="upd_key">Cette mise à jour est signée avec une autre clé et ne peut pas remplacer l’app installée.</string>
+    <string name="upd_offline">Impossible de vérifier les mises à jour. Êtes-vous connecté ?</string>
+    <string name="upd_latest">Vous avez la dernière version (%s).</string>
+    <string name="upd_store">Votre magasin d’applications tient cette app à jour.</string>
     <plurals name="c_years_ago">
         <item quantity="one">il y a %s an</item>
         <item quantity="other">il y a %s ans</item>

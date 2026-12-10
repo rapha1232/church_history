@@ -83,7 +83,8 @@ var T = {
 "Offer new versions when the app opens":["Ofrecer versiones nuevas al abrir la app","Oferecer novas versões ao abrir o app","Proposer les nouvelles versions à l’ouverture","عرض الإصدارات الجديدة عند فتح التطبيق"],
 "Updates come from your app store.":["Las actualizaciones llegan de tu tienda de apps.","As atualizações vêm da sua loja de apps.","Les mises à jour viennent de votre magasin d’applications.","تأتي التحديثات من متجر التطبيقات."],
 "Home screen and lock screen widgets: themes, text size, Greek or Hebrew.":["Widgets de pantalla de inicio y de bloqueo: temas, tamaño de texto, griego o hebreo.","Widgets da tela inicial e de bloqueio: temas, tamanho do texto, grego ou hebraico.","Widgets d’accueil et de verrouillage : thèmes, taille du texte, grec ou hébreu.","أدوات الشاشة الرئيسية وشاشة القفل: السمات وحجم النص واليونانية أو العبرية."],
-"Customize widgets":["Personalizar widgets","Personalizar widgets","Personnaliser les widgets","تخصيص الأدوات"], "More settings":["Más ajustes","Mais configurações","Plus de réglages","مزيد من الإعدادات"],
+"Customize widgets":["Personalizar widgets","Personalizar widgets","Personnaliser les widgets","تخصيص الأدوات"], "Bible for the widgets":["Biblia de los widgets","Bíblia dos widgets","Bible des widgets","الكتاب المقدس في الأدوات"],
+"The verse widgets show the verse of the day in this edition, including one you added from a file. A widget can still be given its own in Customize widgets.":["Los widgets de versículos muestran el versículo del día en esta edición, también en una que añadiste desde un archivo. Cada widget puede tener la suya en Personalizar widgets.","Os widgets de versículos mostram o versículo do dia nesta edição, também numa que você adicionou de um arquivo. Cada widget pode ter a sua em Personalizar widgets.","Les widgets de versets affichent le verset du jour dans cette édition, y compris une ajoutée depuis un fichier. Chaque widget peut avoir la sienne dans Personnaliser les widgets.","تعرض أدوات الآيات آية اليوم في هذه الطبعة، ومنها طبعة أضفتها من ملف. ويمكن أن تكون لكل أداة طبعتها في تخصيص الأدوات."], "More settings":["Más ajustes","Mais configurações","Plus de réglages","مزيد من الإعدادات"],
 "Home":["Inicio","Início","Accueil","الرئيسية"], "Library":["Biblioteca","Biblioteca","Bibliothèque","المكتبة"],
 "Read":["Leer","Ler","Lire","قراءة"], "Study":["Estudiar","Estudar","Étudier","دراسة"],
 "Reference · This app":["Referencia · Esta app","Referência · Este app","Référence · Cette app","مرجع · هذا التطبيق"],
@@ -295,6 +296,36 @@ function editionMeta(id, name, short, trad, books){
   return {id: id, name: name, short: short, trad: trad || "Added from a file", year: "", note: "Added on this device from a file you chose. Its text is kept only here.", books: list};
 }
 
+/* The widgets cannot read the editions added from a file (their text is in this page's IndexedDB), so the page sends them
+   the verses of the day in each one (Widgets.java, setUserEds) whenever the list of added editions has changed. */
+function widgetEds(){
+  if(!has("setWidgetEditions") || !has("widgetVerseRefs") || !window.HCCUserEd) return;
+  var ue = HCCUserEd.list(), now; try{ now = JSON.parse(APP.widgetEditions()).eds.map(function(e){ return e[0]; }).filter(function(id){ return /^u/.test(id); }); }catch(e){ return; }
+  if(ue.map(function(e){ return e.id; }).sort().join() === now.sort().join()) return;
+  var refs; try{ refs = JSON.parse(APP.widgetVerseRefs()); }catch(e){ return; }
+  var ALT = {DAN: "DNG", EST: "ESG"};   // a Catholic edition keeps Daniel and Esther with their additions under these codes
+  function book(ed, b){
+    var codes = [b].concat(ALT[b] ? [ALT[b]] : []).filter(function(c){ return ed.books.some(function(x){ return x[0] === c; }); });
+    return new Promise(function(ok){ if(!codes.length) return ok(null); HCCUserEd.load(ed.id, codes[0], function(d){ ok(d ? {code: codes[0], ch: d} : null); }); });
+  }
+  Promise.all(ue.map(function(ed){
+    var out = {id: ed.id, short: ed.short, name: ed.name, x: {}, xb: {}}, bks = {};
+    refs.forEach(function(r){ bks[r[0]] = 1; });
+    return Promise.all(Object.keys(bks).map(function(b){ return book(ed, b).then(function(d){ bks[b] = d; }); })).then(function(){
+      refs.forEach(function(r, i){
+        var d = bks[r[0]], m = /:(\d+)(?:-(\d+))?$/.exec(r[2]); if(!d || !m) return;
+        var ch = d.ch.filter(function(c){ return c[0] === r[1]; })[0]; if(!ch) return;
+        var a = +m[1], z = +(m[2] || m[1]), parts = [];
+        for(var v = a; v <= z; v++){ var f = ch[1].filter(function(x){ return x[0] === v; })[0]; if(!f) return; parts.push(f[1]); }
+        out.x[i] = parts.join(" ").replace(/\s+/g, " ").trim();
+        if(d.code !== r[0]) out.xb[i] = d.code;
+      });
+      return out;
+    });
+  })).then(function(list){ try{ APP.setWidgetEditions(JSON.stringify(list)); }catch(e){} });
+}
+setTimeout(widgetEds, 5000);
+
 /* ====================== the Settings page ====================== */
 var PACKS = {study: ["Greek and Hebrew word study", "Word by word, lexicons and concordance"], greek: ["Greek Bible", "Septuagint and New Testament in Greek"], latin: ["Latin Vulgate", "Clementine edition, 1592"], arabic: ["Arabic Bible", "Smith–Van Dyck, 1865"],
   spanish: ["Spanish Bible", "Reina-Valera, 1909"], french: ["French Bible", "Louis Segond, 1910"], portuguese: ["Portuguese Bible", "Bíblia Portuguesa Mundial"]};
@@ -342,7 +373,12 @@ function render(){
     '<label>' + esc(t("Tradition")) + '<input id="edTrad" placeholder="Catholic"></label><label class="btn-sm">' + esc(t("Choose a file")) + '<input type="file" accept="application/json,.json" hidden id="edFile"></label><p class="set-p" id="edMsg" aria-live="polite"></p></div>');
   h += section("About", '<div class="set-row"><span><b>' + esc(t("Editorial charter and privacy")) + '</b><small>' + esc(t("How texts are chosen, checked and corrected. The app collects nothing.")) + '</small></span><span class="set-b"><a class="btn-sm" href="#ref-charter">' + esc(t("Read")) + '</a></span></div>');
   if(has("packsStatus")) h += section("Offline study packs", '<p class="set-p">' + esc(t("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline.")) + '</p>' + packRows());
-  if(has("openWidgets")) h += section("Widgets", '<div class="set-row"><span><small>' + esc(t("Home screen and lock screen widgets: themes, text size, Greek or Hebrew.")) + '</small></span><span class="set-b"><button type="button" class="btn-sm pri" data-do="widgets">' + esc(t("Customize widgets")) + '</button></span></div>');
+  if(has("openWidgets")){
+    var we = null; try{ we = has("widgetEditions") ? JSON.parse(APP.widgetEditions()) : null; }catch(e){ we = null; }
+    h += section("Widgets", '<div class="set-row"><span><small>' + esc(t("Home screen and lock screen widgets: themes, text size, Greek or Hebrew.")) + '</small></span><span class="set-b"><button type="button" class="btn-sm pri" data-do="widgets">' + esc(t("Customize widgets")) + '</button></span></div>' +
+      (we && we.eds ? '<div class="set-row"><span><b>' + esc(t("Bible for the widgets")) + '</b><small>' + esc(t("The verse widgets show the verse of the day in this edition, including one you added from a file. A widget can still be given its own in Customize widgets.")) + '</small></span><span class="set-b"><select id="setWidEd" style="width:100%;max-width:100%;min-width:0" aria-label="' + esc(t("Bible for the widgets")) + '">' +
+        we.eds.map(function(e){ return '<option value="' + esc(e[0]) + '"' + (e[0] === we.def ? " selected" : "") + '>' + esc(e[1] + " · " + e[2]) + '</option>'; }).join("") + '</select></span></div>' : ''));
+  }
   if(has("checkUpdate")){
     var self = true; try{ self = APP.canSelfUpdate(); }catch(e){}
     var v = ""; try{ v = APP.appVersion(); }catch(e){}
@@ -361,6 +397,7 @@ document.addEventListener("change", function(e){
   else if(el.id === "setFcount"){ put("hcc.bible.fcount", el.checked ? "1" : "0"); if(window.HCCFathersCount) HCCFathersCount.refresh(); }
   else if(el.id === "setTrad"){ if(el.value && window.HCCTradition && HCCTradition.set(el.value)){ var bl = document.getElementById("setTradB"), x = HCCTradition.list().filter(function(y){ return y.id === el.value; })[0]; if(bl && x) bl.textContent = t(x.blurb); if(window.HCCToast) HCCToast(t("Tradition saved")); } }
   else if(el.id === "setDefEd"){ put("hcc.bible.def", el.value); try{ var b0 = get("hcc.bible", null); if(!b0 && el.value){ put("hcc.bible", {ed: el.value, b: "JOH", c: 1, cmp: "", v: 0}); } }catch(err){} if(window.HCCToast) HCCToast(t("Default Bible saved")); }
+  else if(el.id === "setWidEd"){ try{ APP.setWidgetDefault(el.value); }catch(err){} if(window.HCCToast) HCCToast(t("Default Bible saved")); }
   else if(el.id === "setAuto"){ try{ APP.setAutoUpdate(el.checked); }catch(err){} }
   else if(el.id === "setBk" && el.files && el.files[0]){ loadBackup(el.files[0]); el.value = ""; }
   else if(el.id === "edFile" && el.files && el.files[0]){ importEdition(el.files[0]); el.value = ""; }

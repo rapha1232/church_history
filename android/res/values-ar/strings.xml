@@ -93,6 +93,8 @@
     <string name="cfg_27">شاشة القفل: على الهواتف والأجهزة اللوحية التي تدعم أدوات شاشة القفل (أندرويد 16 QPR2 أو أحدث، ووضع المحور في Pixel Tablet)، افتح منطقة الأدوات في شاشة القفل وأضف أي أداة من تاريخ الكنيسة. فعّل «خاص على شاشة القفل» لأدوات القراءة إذا كان غيرك يرى هاتفك.</string>
     <string name="cfg_tr">الترجمة</string>
     <string name="cfg_tr_hint">مخزّنة في التطبيق فتعمل دون اتصال. إذا خلت طبعة من آية، تظهر ترجمة World English Bible.</string>
+    <string name="cfg_tr_def">ترجمة كل الأدوات</string>
+    <string name="cfg_tr_def_hint">تستخدمها كل أدوات الآيات، ويمكن أن تكون لكل أداة ترجمتها. تظهر هنا الطبعات التي أضفتها من ملف في الإعدادات بعد فتح التطبيق.</string>
     <string name="cfg_scroll">تمرير النص الطويل</string>
     <string name="cfg_scroll_hint">اسحب داخل الأداة لقراءة النص كله بدلًا من قطعه</string>
     <string name="cfg_head">شريط العنوان</string>
@@ -134,8 +136,17 @@
     <string name="upd_channel">تحديثات التطبيق</string>
     <string name="upd_title">يتوفر تحديث: %s</string>
     <string name="upd_tap">افتح التطبيق لتثبيته</string>
+    <string name="upd_body">لديك الإصدار %s. يُحفظ تقدّمك في القراءة.</string>
+    <string name="upd_install">تحديث</string>
+    <string name="upd_later">لاحقًا</string>
+    <string name="upd_skip">تخطّي هذا الإصدار</string>
+    <string name="upd_downloading">جارٍ تنزيل التحديث…</string>
+    <string name="upd_allow">اسمح للتطبيق بتثبيت التحديثات، ثم اضغط تحديث مرة أخرى.</string>
     <string name="upd_failed">تعذّر تثبيت التحديث. حاول لاحقًا أو نزّله من صفحة الإصدارات.</string>
     <string name="upd_key">هذا التحديث موقّع بمفتاح مختلف ولا يمكنه استبدال التطبيق المثبّت.</string>
+    <string name="upd_offline">تعذّر التحقق من التحديثات. هل أنت متصل؟</string>
+    <string name="upd_latest">لديك أحدث إصدار (%s).</string>
+    <string name="upd_store">متجر التطبيقات لديك يحدّث هذا التطبيق.</string>
     <plurals name="c_years_ago">
         <item quantity="zero">منذ %s سنة</item>
         <item quantity="one">منذ سنة</item>

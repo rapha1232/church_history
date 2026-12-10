@@ -93,6 +93,8 @@
     <string name="cfg_27">Tela de bloqueio: em telefones e tablets compatíveis (Android 16 QPR2 ou posterior, modo hub do Pixel Tablet), abra a área de widgets da tela de bloqueio e adicione qualquer widget da História da Igreja. Ative “Privado na tela de bloqueio” nos widgets de leitura se outras pessoas puderem ver seu telefone.</string>
     <string name="cfg_tr">Tradução</string>
     <string name="cfg_tr_hint">Guardada no app, então funciona offline. Se uma edição não tiver um versículo, aparece a World English Bible.</string>
+    <string name="cfg_tr_def">Tradução de todos os widgets</string>
+    <string name="cfg_tr_def_hint">Todos os widgets de versículos a usam; cada widget pode ter a sua. As edições que você adicionou de um arquivo em Configurações aparecem aqui depois de abrir o app.</string>
     <string name="cfg_scroll">Rolar texto longo</string>
     <string name="cfg_scroll_hint">Deslize dentro do widget para ler tudo, em vez de cortar</string>
     <string name="cfg_head">Barra de título</string>
@@ -134,8 +136,17 @@
     <string name="upd_channel">Atualizações do app</string>
     <string name="upd_title">Atualização disponível: %s</string>
     <string name="upd_tap">Abra o app para instalá-la</string>
+    <string name="upd_body">Você tem a versão %s. Seu progresso de leitura é mantido.</string>
+    <string name="upd_install">Atualizar</string>
+    <string name="upd_later">Mais tarde</string>
+    <string name="upd_skip">Ignorar esta versão</string>
+    <string name="upd_downloading">Baixando a atualização…</string>
+    <string name="upd_allow">Permita que o app instale atualizações e toque em Atualizar de novo.</string>
     <string name="upd_failed">Não foi possível instalar a atualização. Tente mais tarde ou baixe-a na página de versões.</string>
     <string name="upd_key">Esta atualização foi assinada com outra chave e não pode substituir o app instalado.</string>
+    <string name="upd_offline">Não foi possível verificar atualizações. Está online?</string>
+    <string name="upd_latest">Você tem a versão mais recente (%s).</string>
+    <string name="upd_store">Sua loja de apps mantém este app atualizado.</string>
     <plurals name="c_years_ago">
         <item quantity="one">há %s ano</item>
         <item quantity="other">há %s anos</item>

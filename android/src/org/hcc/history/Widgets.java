@@ -72,8 +72,12 @@ class Widgets {
         } catch (Exception e) { return ""; }
     }
 
-    static JSONArray verses(Context c) {
-        try { if (verses == null) verses = new JSONArray(asset(c, "verses.json")); } catch (Exception e) { verses = new JSONArray(); }
+    static synchronized JSONArray verses(Context c) {
+        long t = userEdsTime(c);
+        if (verses != null && t == versesUser) return verses;
+        try { verses = new JSONArray(asset(c, "verses.json")); } catch (Exception e) { verses = new JSONArray(); }
+        versesUser = t;
+        addUserEds(c, verses);
         return verses;
     }
 
@@ -170,6 +174,99 @@ class Widgets {
         return 0;
     }
 
+    /* Editions the reader added from a file (Settings, "Bible editions from a file"). Their text is kept by the page, so the
+       page sends the verses of the day in each of them (js/settings.js, HCCApp.setWidgetEditions), and they are merged into
+       the "x" of each verse here: [{"id","short","name","x":{index: text},"xb":{index: book}}]. */
+    static final String UED = "widget_editions.json";
+    static long versesUser = -1;
+    static List<String[]> userEds = new ArrayList<>();   // [id, short, name]
+
+    static long userEdsTime(Context c) {
+        java.io.File f = new java.io.File(c.getFilesDir(), UED);
+        return f.exists() ? f.lastModified() + f.length() : 0;
+    }
+
+    static void addUserEds(Context c, JSONArray vs) {
+        List<String[]> list = new ArrayList<>();
+        try {
+            java.io.File f = new java.io.File(c.getFilesDir(), UED);
+            JSONArray a = f.exists() ? new JSONArray(readText(f)) : new JSONArray();
+            for (int i = 0; i < a.length(); i++) {
+                JSONObject e = a.getJSONObject(i);
+                String id = e.optString("id");
+                if (!id.matches("u[a-z0-9]{1,20}")) continue;
+                list.add(new String[]{id, e.optString("short", id), e.optString("name", id)});
+                JSONObject x = e.optJSONObject("x"), xb = e.optJSONObject("xb");
+                for (int k = 0; x != null && k < vs.length(); k++) {
+                    String t = x.optString(String.valueOf(k), "");
+                    if (t.length() == 0) continue;
+                    JSONObject v = vs.getJSONObject(k);
+                    if (v.optJSONObject("x") == null) v.put("x", new JSONObject());
+                    v.getJSONObject("x").put(id, t);
+                    String b = xb == null ? "" : xb.optString(String.valueOf(k), "");
+                    if (b.length() > 0) { if (v.optJSONObject("xb") == null) v.put("xb", new JSONObject()); v.getJSONObject("xb").put(id, b); }
+                }
+            }
+        } catch (Exception e) { }
+        userEds = list;
+    }
+
+    static String readText(java.io.File f) throws java.io.IOException {
+        InputStream in = new java.io.FileInputStream(f);
+        java.io.ByteArrayOutputStream b = new java.io.ByteArrayOutputStream();
+        byte[] buf = new byte[16384]; int n;
+        while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
+        in.close();
+        return b.toString("UTF-8");
+    }
+
+    /** Every edition a verse widget can show, built in and added from a file, as [id, short name, full name]. */
+    static List<String[]> editions(Context c) {
+        verses(c);
+        List<String[]> out = new ArrayList<>();
+        for (int i = 0; i < EDS.length; i++) out.add(new String[]{EDS[i], ED_SHORT[i], ED_NAME[i]});
+        out.addAll(userEds);
+        return out;
+    }
+
+    static String[] edInfo(String ed) {
+        for (String[] u : userEds) if (u[0].equals(ed)) return u;
+        int i = edIndex(ed);
+        return new String[]{EDS[i], ED_SHORT[i], ED_NAME[i]};
+    }
+
+    static String edShort(String ed) { return edInfo(ed)[1]; }
+    static String edName(String ed) { return edInfo(ed)[2]; }
+
+    /** The edition, if the widgets can show it; otherwise the WEB. */
+    static String edOk(Context c, String ed) {
+        for (String[] e : editions(c)) if (e[0].equals(ed)) return ed;
+        return "web";
+    }
+
+    /** The edition every widget shows unless it was given its own. */
+    static String defEd(Context c) { return edOk(c, c.getSharedPreferences(WP, Context.MODE_PRIVATE).getString("ed_def", "web")); }
+
+    /** Makes ed the widgets' edition: the default, and the edition of every placed widget. */
+    static void setDefEd(Context c, String ed) {
+        SharedPreferences.Editor e = c.getSharedPreferences(WP, Context.MODE_PRIVATE).edit().putString("ed_def", edOk(c, ed));
+        for (int[] p : placed(c)) e.remove("e" + p[1]);
+        e.apply();
+        all(c);
+    }
+
+    /** Called by the page with the verses of the day in the editions added from a file. */
+    static synchronized void setUserEds(Context c, String json) {
+        try {
+            new JSONArray(json);
+            java.io.File f = new java.io.File(c.getFilesDir(), UED);
+            if (json.equals("[]")) f.delete();
+            else { java.io.FileOutputStream out = new java.io.FileOutputStream(f); out.write(json.getBytes("UTF-8")); out.close(); }
+        } catch (Exception e) { return; }
+        verses = null;
+        all(c);
+    }
+
     /** The edition the verse is shown in: the chosen one, or the WEB when that edition lacks the verse. */
     static String vEd(JSONObject v, String ed) {
         JSONObject x = v == null ? null : v.optJSONObject("x");
@@ -199,14 +296,15 @@ class Widgets {
         return m.group(1) + " " + n[0] + ":" + n[1] + (m.group(3) == null ? "" : "-" + (Integer.parseInt(m.group(3)) + shift));
     }
 
-    static String vBy(JSONObject v, String ed) { return vRef(v, ed) + " · " + ED_SHORT[edIndex(vEd(v, ed))]; }
+    static String vBy(JSONObject v, String ed) { return vRef(v, ed) + " · " + edShort(vEd(v, ed)); }
 
     static String verseHash(JSONObject o) { return verseHash(o, "web"); }
 
     static String verseHash(JSONObject o, String ed) {
         if (o == null) return "bible";
         String e = vEd(o, ed); int[] n = vNum(o, ed);
-        return "bible~" + e + "~" + o.optString("b") + "~" + n[0] + "~" + n[1];
+        JSONObject xb = o.optJSONObject("xb");   // a book an added edition keeps under another code (Daniel with its additions)
+        return "bible~" + e + "~" + (xb == null ? o.optString("b") : xb.optString(e, o.optString("b"))) + "~" + n[0] + "~" + n[1];
     }
 
     /* ---------------- per-widget options ---------------- */
@@ -242,7 +340,7 @@ class Widgets {
         o.hide = p.getInt("h" + id, 0);
         o.secs = p.getInt("ts" + id, S_DEFAULT);
         o.scroll = p.getBoolean("sc" + id, true);
-        o.ed = EDS[edIndex(p.getString("e" + id, "web"))];
+        o.ed = edOk(c, p.getString("e" + id, defEd(c)));
         return o;
     }
 
@@ -250,6 +348,8 @@ class Widgets {
         c.getSharedPreferences(WP, Context.MODE_PRIVATE).edit().putInt("t" + id, o.theme).putInt("s" + id, o.size)
             .putBoolean("o" + id, o.orig).putBoolean("b" + id, o.buttons).putBoolean("p" + id, o.priv)
             .putInt("h" + id, o.hide).putInt("ts" + id, o.secs).putBoolean("sc" + id, o.scroll).putString("e" + id, o.ed).apply();
+        /* a widget on the default edition follows it when the default changes */
+        if (o.ed.equals(defEd(c))) c.getSharedPreferences(WP, Context.MODE_PRIVATE).edit().remove("e" + id).apply();
     }
 
     static void forget(Context c, int[] ids) {
@@ -302,7 +402,7 @@ class Widgets {
             if (v == null) { k.text = s(c, R.string.c_load_verse); k.hash = "bible"; return k; }
             k.text = vText(v, o.ed); k.by = vBy(v, o.ed); k.hash = verseHash(v, o.ed); k.fathers = verseHash(v) + "~comm";
             if (o.orig) { k.orig = v.optString("o"); k.meta = s(c, "hbo".equals(v.optString("ol")) ? R.string.c_hebrew : R.string.c_greek); }
-            k.share = k.text + "\n— " + vRef(v, o.ed) + " (" + ED_NAME[edIndex(vEd(v, o.ed))] + ")";
+            k.share = k.text + "\n— " + vRef(v, o.ed) + " (" + edName(vEd(v, o.ed)) + ")";
         } else if (kind == OTD) {
             JSONArray r = otdAt(c, off); k.nextable = true; k.hash = "ref-otd";
             if (r == null) { k.label = up(c, R.string.c_otd); k.text = s(c, R.string.c_browse_year); return k; }

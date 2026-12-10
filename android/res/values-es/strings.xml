@@ -93,6 +93,8 @@
     <string name="cfg_27">Pantalla de bloqueo: en teléfonos y tabletas compatibles (Android 16 QPR2 o posterior, modo hub de Pixel Tablet), abre la zona de widgets de la pantalla de bloqueo y añade cualquier widget de Historia de la Iglesia. Activa “Privado en la pantalla de bloqueo” en los widgets de lectura si otros pueden ver tu teléfono.</string>
     <string name="cfg_tr">Traducción</string>
     <string name="cfg_tr_hint">Guardada en la app, así funciona sin conexión. Si una edición no tiene un versículo, se muestra la World English Bible.</string>
+    <string name="cfg_tr_def">Traducción de todos los widgets</string>
+    <string name="cfg_tr_def_hint">La usan todos los widgets de versículos; cada widget puede tener la suya. Las ediciones que añadiste desde un archivo en Ajustes aparecen aquí después de abrir la app.</string>
     <string name="cfg_scroll">Desplazar el texto largo</string>
     <string name="cfg_scroll_hint">Desliza dentro del widget para leerlo entero, en lugar de cortarlo</string>
     <string name="cfg_head">Barra de título</string>
@@ -134,8 +136,17 @@
     <string name="upd_channel">Actualizaciones de la app</string>
     <string name="upd_title">Actualización disponible: %s</string>
     <string name="upd_tap">Abre la app para instalarla</string>
+    <string name="upd_body">Tienes la versión %s. Tu progreso de lectura se conserva.</string>
+    <string name="upd_install">Actualizar</string>
+    <string name="upd_later">Más tarde</string>
+    <string name="upd_skip">Omitir esta versión</string>
+    <string name="upd_downloading">Descargando la actualización…</string>
+    <string name="upd_allow">Permite que la app instale actualizaciones y vuelve a tocar Actualizar.</string>
     <string name="upd_failed">No se pudo instalar la actualización. Inténtalo más tarde o descárgala de la página de versiones.</string>
     <string name="upd_key">Esta actualización está firmada con otra clave y no puede reemplazar la app instalada.</string>
+    <string name="upd_offline">No se pudo buscar actualizaciones. ¿Tienes conexión?</string>
+    <string name="upd_latest">Tienes la última versión (%s).</string>
+    <string name="upd_store">Tu tienda de apps mantiene esta app actualizada.</string>
     <plurals name="c_years_ago">
         <item quantity="one">hace %s año</item>
         <item quantity="other">hace %s años</item>
