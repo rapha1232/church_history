@@ -9,13 +9,13 @@ PACKS = {'study': ['bible/orig', 'bible/bsbr', 'bible/lex', 'bible/conc', 'bible
          'spanish': ['bible/rv1909'], 'french': ['bible/lsg1910'], 'portuguese': ['bible/bpm']}
 
 sys.path.insert(0, R + 'scripts')
-from build_site import build
+from build_site import build, with_csp
 s = build()  # the page, built from src/
 s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 assert 'fonts.googleapis' not in s
-open(A + 'index.html', 'w', encoding='utf-8').write(s)
+open(A + 'index.html', 'w', encoding='utf-8').write(with_csp(s))
 skip = {d for ds in PACKS.values() for d in ds}
 for d in ('img', 'bible', 'l10n'):
     shutil.rmtree(A + d, ignore_errors=True)

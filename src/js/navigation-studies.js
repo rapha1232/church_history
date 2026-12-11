@@ -1,6 +1,7 @@
 
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, get = U.get, put = U.put, esc = U.esc, t = U.t, toast = U.toast, hashId = U.hashId, art = U.art, activeId = U.activeId, uid = U.uid, APP = U.app(), download = U.saveFile, slug = function(s){ return U.slug(s, "study"); };
 /* Edition 21: navigation and Studies.
    1. Navigation: five real sections (Home, Series, Bible, Studies, Library) as a top menu on wide screens and the
       bottom bar on phones; Settings has its own gear button (no longer hidden behind the Aa reading panel); the
@@ -10,18 +11,8 @@
       Church Fathers, documents, episodes, notes and links. Saved on the device (and in the backup file),
       exportable as Markdown and shareable as a file. See DESIGN.md §4 and §5. */
 
-var $ = function(s,r){ return (r||document).querySelector(s); };
-var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
 var body = document.body, D = window.__DATA__ || {}, EP = window.__EP__ || {}, SE = window.__SEASONS__ || [], IMG = window.__IMG__ || {};
-var APP = window.HCCApp && HCCApp.isApp ? HCCApp : null;
-function art(id){ var a = document.getElementById(id); return a && a.tagName === "ARTICLE" ? a : null; }
 function titleOf(id){ var a = art(id); return a ? a.dataset.title : id; }
-function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h; }
 
 var ICON = {
   reply: '<path d="M9 7L4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 6 6v1"/>',
@@ -43,7 +34,6 @@ function svg(k, cls){ return '<svg class="'+(cls||"")+'" viewBox="0 0 24 24" fil
 var ORDER = D.order || [];
 var SERIES = {series: 1};
 (function(){ var a = ORDER.indexOf("method"), b = ORDER.indexOf("ref-timeline"); if(a < 0) a = 0; if(b < 0) b = ORDER.length; ORDER.slice(a, b).forEach(function(id){ SERIES[id] = 1; }); })();
-function activeId(){ var a = $("main > article.active"); return a ? a.id : "home"; }
 /* the five tabs: Today · Bible · Pray · Library · You (docs/product-audit/11-information-architecture.md §2) */
 var PRAY = {prayers: 1, "ref-calendar": 1, "ref-office": 1, "ref-rule": 1, "ref-counter": 1, "ref-examen": 1};
 var YOU = {you: 1, studies: 1, "ref-notebook": 1, "ref-memory": 1, "ref-journal": 1, "ref-workspaces": 1, "ref-plans": 1, "ref-settings": 1};
@@ -260,7 +250,8 @@ function folderId(name){
   if(!x){ x = {id: uid(), name: name}; f.push(x); saveFolders(f); }
   return x.id;
 }
-function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+/* a name for a new folder or study, in the app's own sheet; cb gets the trimmed name, or "" if cancelled */
+function askName(title, value, cb){ HCCAsk({title: title, input: {label: "Name", value: value, max: 80}, ok: "Save"}, function(v){ cb(v || ""); }); }
 function find(id){ return studies().filter(function(s){ return s.id === id; })[0] || null; }
 function update(id, fn){ var list = studies(), s = list.filter(function(x){ return x.id === id; })[0]; if(!s) return null; fn(s); s.updated = Date.now(); saveStudies(list); return s; }
 function newStudy(title){
@@ -480,11 +471,11 @@ if(STV) STV.addEventListener("click", function(e){
   var b = e.target.closest("[data-st]"); if(!b || b.tagName === "INPUT") return;
   var a = b.dataset.st;
   if(a === "ready"){ openReady(); return; }
-  if(a === "newfold"){ if(folderId(prompt(t("Name of the new folder"), ""))) renderStudies(); return; }
+  if(a === "newfold"){ askName("New folder", "", function(nm){ if(folderId(nm)) renderStudies(); }); return; }
   var fd = b.closest("[data-fold]");
   if(fd && (a === "renfold" || a === "delfold")){
     var fs = folders(), fo = fs.filter(function(x){ return x.id === fd.dataset.fold; })[0]; if(!fo) return;
-    if(a === "renfold"){ var nn = prompt(t("Folder name"), fo.name); if(nn && nn.trim()){ fo.name = nn.trim().slice(0, 80); saveFolders(fs); renderStudies(); } return; }
+    if(a === "renfold"){ askName("Rename folder", fo.name, function(nn){ if(nn){ fo.name = nn.slice(0, 80); saveFolders(fs); renderStudies(); } }); return; }
     var drop = function(){ saveFolders(fs.filter(function(x){ return x !== fo; })); renderStudies(); toast("Folder deleted"); };
     if(!window.HCCAsk) return drop();
     HCCAsk({title: "Delete the folder “" + fo.name + "”?", text: "Its studies are kept, outside any folder.", ok: "Delete folder"}, function(y){ if(y) drop(); });
@@ -531,8 +522,9 @@ if(STV) STV.addEventListener("toggle", function(e){
 if(STV) STV.addEventListener("change", function(e){
   if(e.target.id === "stFold" && CUR){
     var v = e.target.value;
-    if(v === "__new"){ v = folderId(prompt(t("Name of the new folder"), "")); if(!v){ e.target.value = CUR.folder || ""; return; } }
-    CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR);
+    var put1 = function(v){ CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR); };
+    if(v === "__new"){ var sel = e.target; askName("New folder", "", function(nm){ var id = folderId(nm); if(id) put1(id); else sel.value = CUR.folder || ""; }); return; }
+    put1(v);
     return;
   }
   var f = e.target.closest('input[type=file][data-st="import"]'); if(!f || !f.files || !f.files.length) return;
@@ -545,51 +537,63 @@ if(STV) STV.addEventListener("change", function(e){
       if(r2.ok) ok.push({s: r2.value, folder: x.folder}); else { bad++; err = r2.error; }
     });
     if(!ok.length){ toast(err || "No study was found in that file."); return; }
-    if(ok.length === 1 && !bad){
-      var s = ok[0].s, fo = ok[0].folder, n = s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0);
-      if(!window.HCCAsk) return addStudy(s, "Study imported", fo);
-      HCCAsk({title: "Import this study?", text: "“" + s.title + "”", list: s.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }), ok: "Import " + n + (n === 1 ? " item" : " items")}, function(yes){ if(yes) addStudy(s, "Study imported", fo); });
-      return;
-    }
-    var all = function(){ ok.slice().reverse().forEach(function(x){ addStudy(x.s, "", x.folder, true); }); renderStudies(); toast(ok.length + " studies imported"); };
-    if(!window.HCCAsk) return all();
-    HCCAsk({title: "Import " + ok.length + " studies?", text: bad ? bad + (bad === 1 ? " file is not a shared study and will be skipped." : " files are not shared studies and will be skipped.") : (ok[0].folder ? "They go in the folder “" + ok[0].folder + "”." : ""), list: ok.map(function(x){ return x.s.title; }), ok: "Import " + ok.length + " studies"}, function(yes){ if(yes) all(); });
+    importStudies(ok, bad);
   });
 });
+/* what makes two copies of a study the same, whatever their ids: title, positions and evidence */
+function print1(s){
+  return JSON.stringify([s.title, s.overview || "", s.sides.map(function(sd){ return [sd.label, sd.items.map(function(it){
+    var o = {}; Object.keys(it).sort().forEach(function(k){ if(k !== "id" && k !== "answers" && k !== "text" && k !== "ed") o[k] = it[k]; }); if(it.type !== "verse" && it.text) o.text = it.text; return o;
+  })]; })]);
+}
+/* bring in checked studies [{s, folder}]: the same study twice is skipped; one with the title of a study you have
+   can replace it (keeping its place and folder) or come in as a second copy */
+function importStudies(ok, bad){
+  var have = studies(), same = {}, byTitle = {};
+  have.forEach(function(x){ same[print1(x)] = 1; byTitle[x.title] = x; });
+  var fresh = ok.filter(function(x){ return !same[print1(x.s)]; }), skip = ok.length - fresh.length;
+  var clash = fresh.filter(function(x){ return byTitle[x.s.title]; });
+  var notes = [];
+  if(skip) notes.push(t(skip === 1 ? "1 study is already here and will be skipped." : "{n} studies are already here and will be skipped.", {n: skip}));
+  if(bad) notes.push(t(bad === 1 ? "1 file is not a shared study and will be skipped." : "{n} files are not shared studies and will be skipped.", {n: bad}));
+  if(clash.length) notes.push(t(clash.length === 1 ? "1 has the title of a study you already have." : "{n} have the titles of studies you already have.", {n: clash.length}));
+  else if(fresh.length && fresh[0].folder) notes.push(t("They go in the folder “{f}”.", {f: fresh[0].folder}));
+  if(!fresh.length){ toast(notes[0] || "Nothing new to import."); return; }
+  function run(replace){
+    fresh.slice().reverse().forEach(function(x){ var old = replace && byTitle[x.s.title]; addStudy(x.s, "", x.folder, true, old ? old.id : ""); });
+    if(fresh.length === 1){ var top = replace && byTitle[fresh[0].s.title]; location.hash = "studies~" + (top ? top.id : studies()[0].id); toast("Study imported"); }
+    else { renderStudies(); toast(t("{n} studies imported", {n: fresh.length})); }
+  }
+  var one = fresh.length === 1 ? fresh[0].s : null, n = one ? one.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0) : 0;
+  HCCAsk({
+    title: one ? "Import this study?" : t("Import {n} studies?", {n: fresh.length}),
+    text: (one ? "“" + one.title + "”. " : "") + notes.join(" "),
+    list: one ? one.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }) : fresh.map(function(x){ return x.s.title; }),
+    ok: clash.length ? "Replace mine" : one ? t(n === 1 ? "Import 1 item" : "Import {n} items", {n: n}) : t("Import {n} studies", {n: fresh.length}),
+    alt: clash.length ? "Keep both" : ""
+  }, function(v){ if(v) run(v === true && clash.length > 0); });
+}
 /* one picked file: a .study.json, or a .zip of them (put in a folder named after the zip) */
 function readStudyFile(file){
   return file.arrayBuffer().then(function(ab){
     var u = new Uint8Array(ab);
-    if(u[0] !== 0x50 || u[1] !== 0x4b) return [{text: new TextDecoder().decode(u)}];
+    if(!U.isZip(u)) return [{text: new TextDecoder().decode(u)}];
     var fo = String(file.name || "").replace(/\.zip$/i, "") || "Imported studies";
-    return unzip(u).then(function(l){ return l.map(function(x){ return {text: x, folder: fo}; }); });
+    return U.unzip(u, function(name){ return /\.json$/i.test(name) && !/(^|\/)(__MACOSX|\.)/.test(name); }).then(function(l){ return l.map(function(x){ return {text: x.text, folder: fo}; }); });
   }).catch(function(){ return [{text: ""}]; });
-}
-/* the .json files in a zip, stored or deflated, inflated by the browser's own DecompressionStream */
-function unzip(u){
-  var d = new DataView(u.buffer, u.byteOffset, u.byteLength), e = u.length - 22, out = [];
-  while(e >= 0 && d.getUint32(e, true) !== 0x06054b50) e--;
-  if(e < 0) return Promise.resolve([]);
-  var n = Math.min(d.getUint16(e + 10, true), 200), p = d.getUint32(e + 16, true);
-  for(var i = 0; i < n && d.getUint32(p, true) === 0x02014b50; i++){
-    var m = d.getUint16(p + 10, true), cs = d.getUint32(p + 20, true), us = d.getUint32(p + 24, true), nl = d.getUint16(p + 28, true), lo = d.getUint32(p + 42, true);
-    var name = new TextDecoder().decode(u.subarray(p + 46, p + 46 + nl));
-    p += 46 + nl + d.getUint16(p + 30, true) + d.getUint16(p + 32, true);
-    if(!/\.json$/i.test(name) || /(^|\/)(__MACOSX|\.)/.test(name) || us > 5e6) continue;
-    var st = lo + 30 + d.getUint16(lo + 26, true) + d.getUint16(lo + 28, true), raw = u.subarray(st, st + cs);
-    out.push(m === 0 ? Promise.resolve(new TextDecoder().decode(raw)) : m === 8 && typeof DecompressionStream === "function" ? new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text() : Promise.resolve(""));
-  }
-  return Promise.all(out.map(function(x){ return x.catch(function(){ return ""; }); }));
 }
 
 /* add a study from a file or the ready-made set: new ids, links between items kept */
-function addStudy(s, msg, folder, stay){
+function addStudy(s, msg, folder, stay, over){
   s = JSON.parse(JSON.stringify(s));
   s.id = uid(); s.created = s.updated = Date.now(); var remap = {};
   s.sides.forEach(function(sd){ sd.items = sd.items || []; sd.items.forEach(function(it){ var nid = uid() + Object.keys(remap).length.toString(36); if(it.id) remap[it.id] = nid; it.id = nid; }); });
   s.sides.forEach(function(sd){ sd.items.forEach(function(it){ if(it.answers) it.answers = remap[it.answers] || ""; if(!it.answers) delete it.answers; }); });
   delete s.folder; if(folder) s.folder = folderId(folder);
-  var list = studies(); list.unshift(s); saveStudies(list); if(stay) return; location.hash = "studies~" + s.id; toast(msg);
+  var list = studies(), at = over ? list.map(function(x){ return x.id; }).indexOf(over) : -1;
+  if(at >= 0){ s.id = over; s.created = list[at].created; if(!folder && list[at].folder) s.folder = list[at].folder; list[at] = s; }
+  else list.unshift(s);
+  saveStudies(list); if(stay) return; location.hash = "studies~" + s.id; toast(msg);
 }
 /* ready-made studies (site/bible/studies.js, built and checked by tools/studies.py) */
 var READY = null, readyWait = [];
@@ -619,12 +623,6 @@ function confirmDelete(s){
 }
 
 /* export */
-function slug(s){ return String(s || "study").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50) || "study"; }
-function download(name, mime, text){
-  if(APP && APP.saveFile){ try{ APP.saveFile(name, mime, text); toast("Saved " + name); return; }catch(e){} }
-  var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: mime})); a.download = name;
-  document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-}
 /* the same study as Word blocks (js/docx.js): a handout with each position, its evidence and the replies */
 function toDoc(s){
   var out = [], L = links(s);
@@ -779,7 +777,7 @@ function openAdd(o){
   P.addEventListener("change", function(e){
     var g = e.target.dataset.g;
     if(g === "study"){
-      if(e.target.value === "__new"){ var nm = prompt(t("Name of the new study"), ""); if(!nm){ e.target.value = s.id; return; } var ns = newStudy(nm); list = studies(); s = ns; e.target.insertAdjacentHTML("afterbegin", '<option value="'+esc(ns.id)+'">'+esc(ns.title)+'</option>'); e.target.value = ns.id; }
+      if(e.target.value === "__new"){ var sel = e.target; sel.value = s.id; askName("New study", "", function(nm){ if(!nm) return; var ns = newStudy(nm); list = studies(); s = ns; sel.insertAdjacentHTML("afterbegin", '<option value="'+esc(ns.id)+'">'+esc(ns.title)+'</option>'); sel.value = ns.id; sel.dispatchEvent(new Event("change", {bubbles: true})); }); return; }
       else s = find(e.target.value) || s;
       var sideSel = $("#ed21f-side", P); if(sideSel) sideSel.innerHTML = s.sides.map(function(x, i){ return '<option value="'+i+'">'+esc(x.label)+'</option>'; }).join("");
       it.answers = ""; var ans = $("#ed21f-answers", P); if(ans) ans.innerHTML = answerOpts(s);

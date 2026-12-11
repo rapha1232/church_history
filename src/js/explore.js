@@ -1,11 +1,9 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc;
 /* Edition 25 reference pages: sub-routes (#ref-succession~rome), the heresy filters, and the
    "Meanwhile in the world" strip on each episode (data/WORLD.json: [year, text, region]). */
 var W = window.__WORLD__ || [];
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
 function fy(y){ return y < 0 ? (-y) + " BC" : String(y); }
 
 /* ---------- sub-routes: #page~key scrolls to #<data-sub>-key, and opens it if it is a <details> ---------- */

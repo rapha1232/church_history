@@ -1,10 +1,9 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, esc = U.esc;
 /* Side by side (#ref-sidebyside~<kind>~<a>~<b>, kind p = people, c = councils, t = traditions).
    People from the people directory (data/X.json), councils and their reception by tradition from data/X3.json. */
 var A = document.getElementById("ref-sidebyside"); if(!A) return;
-var $ = function(s, r){ return (r || document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var X = window.__X__ || {}, X3 = window.__X3__ || {}, P = X.people || {}, CO = X3.councils || {}, TR = X3.trads || [], REC = X3.rec || {}, EP = window.__EP__ || {}, IMG = window.__IMG__ || {};
 var M = $("#sxMount", A);
 var KINDS = [["p", "People"], ["c", "Councils"], ["t", "Traditions"]];

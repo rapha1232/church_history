@@ -1,20 +1,13 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, hap = U.haptic, tt = U.t, load = U.get, save = U.put, active = U.active;
 var X = window.__X__||{}, X2 = window.__X2__||{}, EP = window.__EP__||{}, IMG = window.__IMG__||{};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 var APP = window.HCCApp || null;
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function load(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function save(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function active(){ return $("main article.active"); }
-function hap(k){ if(window.__haptic) window.__haptic(k); }
 function fy(y){ return y == null ? "" : (y < 0 ? (-y)+" BC" : String(y)); }
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 /* the reader's language: an event's text (content/l10n/<lang>.txt, ## days), a sentence of the interface, a day and month */
 function day(en){ return window.HCCL10nPeople ? HCCL10nPeople.day(en) : en; }
-function tt(en){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; }
 function ilang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
 var DLOC = {es: "es", pt: "pt", fr: "fr", ar: "ar-LB-u-nu-latn"};   /* "pt": pt-PT writes a short month as a number */
 function dm(m, d){ var l = DLOC[ilang()]; return l ? new Date(2001, m-1, d).toLocaleDateString(l, {day: "numeric", month: "short"}) : d+" "+MON[m-1].slice(0,3); }

@@ -9,13 +9,12 @@
    Runs in the page (window.HCCOffice) and in node (tests/unit/office.test.js). */
 (function(root){
 "use strict";
+var U = HCCUtil, esc = U.esc, tr = U.t, day0 = U.day0, dayDiff = U.dayDiff, ymd = U.ymd;
 var DOW = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], MONS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 var ORD = ["First","Second","Third","Fourth","Fifth","Sixth","Seventh","Eighth"];
 function easter(y){ var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1; return new Date(y, mo-1, da); }
-function day0(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
 function addD(d, n){ var x = day0(d); x.setDate(x.getDate() + n); return x; }
-function dayDiff(a, b){ return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 864e5); }
 function advent1(y){ var x = new Date(y, 11, 25), back = x.getDay() === 0 ? 7 : x.getDay(); return addD(x, -back - 21); }
 
 /* where a date falls in the Prayer Book year */
@@ -301,9 +300,6 @@ root.HCCOffice = API;
 /* ---------------- the page ---------------- */
 var doc = root.document, art = doc.getElementById("ref-office"); if(!art) return;
 var mount = art.querySelector("#offMount"); if(!mount) return;
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function tr(s){ return root.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function ymd(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
 var OFF = null, LECT = null, cur = null, kind = null;
 /* the office for the time of day, unless the reader chose one */
 function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }

@@ -1,15 +1,8 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, get = U.get, put = U.put, haptic = U.haptic, toast = U.toast, has = U.can, APP = U.app();
 /* Edition 19: the Settings page (language, backup, Bible editions from a file, offline study packs, updates, widgets)
    and the interface in English, Spanish, Portuguese, French and Arabic. Episodes and Bible texts stay in English. */
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
-function has(f){ return !!(APP && APP[f]); }
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function haptic(){ try{ if(APP) APP.haptic("tick"); }catch(e){} }
 
 /* ====================== language ====================== */
 var LANGS = [["en","English"],["es","Español"],["pt","Português"],["fr","Français"],["ar","العربية"]];
@@ -205,7 +198,6 @@ function saveFile(){
   var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([json], {type: "application/json"})); a.download = name;
   document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 }
-function toast(m){ if(window.HCCToast) HCCToast(m); else alert(m); }
 function readFile(f, cb){ var r = new FileReader(); r.onload = function(){ cb(String(r.result || "")); }; r.onerror = function(){ cb(""); }; r.readAsText(f); }
 function loadBackup(f){
   readFile(f, function(txt){

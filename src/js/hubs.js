@@ -7,8 +7,7 @@
    words in a council's decision or an episode's summary). */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, $ = U.$, esc = U.esc, pageHtml = U.pageHtml;
 var art = document.getElementById("ref-hubs"), mount = art && $("#hbMount", art); if(!mount) return;
 var D = window.__DATA__ || {}, GL = D.glossary || {}, TR = D.mxtrad || [], EP = window.__EP__ || {}, ORDER = D.order || [], CO = ((window.__X3__ || {}).councils) || {};
 /* g: glossary terms; tp: Bible topics; dc: doctrine timeline; st: ready-made study; rx: words in a council's decision or an episode */
@@ -38,7 +37,6 @@ var MAP = {
   liturgy: {g: ["azymes", "diptychs"], tp: ["Praise", "Prayer"], rx: "liturg|vernacular|missal|divine office|book of common prayer"},
   eschatology: {g: ["apocalyptic", "messiah", "adventism"], tp: ["The end times", "The second coming", "Judgment", "Hell"], rx: "millenn|second coming|eschatolog|end of the world|apocalyp|last judgment|rapture"}
 };
-function pageHtml(id){ var a = document.getElementById(id); if(!a) return ""; var s = a.querySelector(':scope > script[type="text/x-page"]'); return s ? s.textContent : a.innerHTML; }
 /* the matrix rows: {key: {name, go, note, cells: {C: "...", ...}}}, read from the episode's own table */
 var MX = null;
 function matrix(){

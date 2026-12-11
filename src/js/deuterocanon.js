@@ -4,9 +4,7 @@
    tools/dc_allusions.py), and a marker on those verses in the Bible linking to the other passage. */
 (function(){
 "use strict";
-var $ = function(s, r){ return (r || document).querySelector(s); };
-var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc;
 var A = document.getElementById("bible-dcnt");
 var B = function(){ return window.HCCBible || {}; };
 var D = null, waiters = [];

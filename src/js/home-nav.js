@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, get = U.get, t = U.t, art = U.art, activeId = U.activeId;
 /* Home and navigation (DESIGN.md §4 "Navigation model", §5 "Home").
    Wide screens
      - the top menu has one rubric underline that slides to the item under the pointer and back to the current one;
@@ -14,18 +15,11 @@
      - the Library gets a sticky index of its groups that follows the scroll;
      - the home page's panels fade in once as they scroll into view (not with reduced motion). */
 
-var $ = function(s, r){ return (r || document).querySelector(s); };
-var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function get(k, d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
 var body = document.body, EP = window.__EP__ || {}, SE = window.__SEASONS__ || [];
 var reduce = matchMedia("(prefers-reduced-motion: reduce)");
 var wide = matchMedia("(min-width: 961px)");
 var fine = matchMedia("(hover: hover) and (pointer: fine)");
 var NAV = function(){ return window.HCCNav || {}; };
-function art(id){ var a = document.getElementById(id); return a && a.tagName === "ARTICLE" ? a : null; }
-function activeId(){ var a = $("main > article.active"); return a ? a.id : "home"; }
 function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h || "home"; }
 function roman(n){ return NAV().roman ? NAV().roman(n) : String(n); }
 function chev(d){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (d || "M15 5l-7 7 7 7") + '"/></svg>'; }

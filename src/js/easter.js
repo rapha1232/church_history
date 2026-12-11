@@ -1,16 +1,13 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, esc = U.esc, tt = U.t, lang = U.lang;
 /* The date of Easter (#ref-easter, #ref-easter~<year>): how the Gregorian and Julian reckonings find Easter in any year,
    step by step, and a table of the coming years. The reckoning is the same as js/calendar.js (window.HCCCalendar). */
 var A = document.getElementById("ref-easter"); if(!A) return;
-var $ = function(s, r){ return (r || document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 var WD = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 /* in the reader's language: the wording from js/strings-more.js, the dates from the browser (Latin digits, the
    Levantine month names in Arabic) */
-function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
-function tt(en, o){ var x = window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; return x.replace(/\{(\w+)\}/g, function(m, k){ return o && o[k] != null ? o[k] : m; }); }
 var LOC = {es: "es", pt: "pt-PT", fr: "fr", ar: "ar-LB-u-nu-latn"};
 function fmt(d, wd){
   var l = LOC[lang()];

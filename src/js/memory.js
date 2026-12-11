@@ -11,6 +11,7 @@
    The schedule runs in node too (tests/unit/memory.test.js). */
 (function(root){
 "use strict";
+var U = HCCUtil, esc = U.esc, get = U.get, put = U.put;
 
 /* ---------- the schedule: a card is {n: successful reviews in a row, i: interval in days, e: ease, d: day due} ---------- */
 function day(t){ var d = t ? new Date(t) : new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
@@ -38,9 +39,6 @@ root.HCCMemory = API;
 /* ======================================================================= the page */
 var doc = root.document, art = doc.getElementById("ref-memory"), mount = art && doc.getElementById("memMount"); if(!mount) return;
 var $ = function(s,r){ return (r||doc).querySelector(s); }, $$ = function(s,r){ return Array.prototype.slice.call((r||doc).querySelectorAll(s)); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 function toast(m){ if(root.HCCToast) root.HCCToast(m); }
 var PRAY = ["our-father", "apostles-creed", "jesus-prayer", "glory-be", "hail-mary", "trisagion", "kyrie"];
 var M = {items: []}, R = {c: {}};

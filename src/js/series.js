@@ -1,14 +1,11 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, active = U.active;
 var EP = window.__EP__||{}, SE = window.__SEASONS__||[], IMG = window.__IMG__||{};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-function esc(s){ return String(s||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
 var KEY = "hcc.watch", W = {};
 try{ W = JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ W = {}; }
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(W)); }catch(e){} }
-function active(){ return $("main article.active"); }
 function seasonOf(id){ for(var i=0;i<SE.length;i++) if(SE[i].e.indexOf(id)>=0) return SE[i]; return null; }
 function absTop(el){ return el.getBoundingClientRect().top + scrollY; }
 

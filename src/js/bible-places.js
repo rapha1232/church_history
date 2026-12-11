@@ -1,13 +1,12 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, t = U.t;
 /* The Bible: "Map of this chapter". Every place named in the chapter being read (or the whole book), on one map,
    numbered in the order the text first names them. Tap a pin or a row to see where the place is named, open its
    profile (people and places directory) or jump to the verse. Data: site/bible/names.js (STEPBible TIPNR, CC BY 4.0;
    locations from OpenBible.info, often approximate). */
 var X = window.HCCBibleX; if(!X) return;
-var $ = function(s,r){ return (r||document).querySelector(s); };
 var esc = X.esc, st = X.st, view = X.view;
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
 var sel = "";
 
 X.XMODE.places = function(){

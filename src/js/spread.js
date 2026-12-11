@@ -1,11 +1,9 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, tr = U.t;
 /* How Christianity spread (#ref-spread). Data: data/SPREAD.json, [year, place, lat, lon, note, link, traditional?].
    The land outline is the shared #landR path, in the same projection as the Bible maps (geoXY). */
 var D = window.__SPREAD__ || [], X = (window.__X__ || {}).people || {};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
 var mount = $("#spMount"); if(!mount || !D.length) return;
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 function geoXY(lat, lon){ var k = Math.cos(40 * Math.PI / 180), s = 1000 / (74 * k); return [(lon + 12) * k * s, (60.5 - lat) * s]; }
@@ -57,7 +55,6 @@ function tick(t){
   draw(); if(year >= MAX) return stop();
   raf = requestAnimationFrame(tick);
 }
-function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function play(){ if(year >= MAX) year = MIN; playing = true; last = 0; $("#spPlay").textContent = "❚❚ " + tr("Pause"); $("#spPlay").setAttribute("aria-label", tr("Pause")); raf = requestAnimationFrame(tick); }
 function stop(){ playing = false; cancelAnimationFrame(raf); var b = $("#spPlay"); if(b){ b.textContent = "▶ " + tr("Play"); b.setAttribute("aria-label", tr("Play")); } }
 

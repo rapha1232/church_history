@@ -5,19 +5,13 @@
    it goes into backups with the other prayer data. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
+var U = HCCUtil, $ = U.$, get = U.get, put = U.put, esc = U.esc, t = U.t, toast = U.toast, norm = U.norm, dayNo = U.dayNo;
 var KEY = "hcc.prayers.rule", MAX = 30;
 function load(){ var r = get(KEY, null); if(!r || !Array.isArray(r.items)) r = {items: []}; r.items = r.items.filter(valid).slice(0, MAX); return r; }
 function valid(it){ return it && (it.k === "p" ? !!it.id : it.k === "office" || it.k === "psalm" || (it.k === "silence" && it.m > 0)); }
 var R = load();
 function save(){ put(KEY, R); }
 function P(){ return window.HCCPrayers || null; }
-function dayNo(){ var d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
 function psalmToday(){ return (dayNo() % 150) + 1; }
 function label(it){
   if(it.k === "p"){ var p = P() && P().get(it.id); return p ? p.t : t("A prayer that is no longer here"); }
@@ -55,7 +49,6 @@ function render(){
     '<label for="rlQ" class="rl-ql">' + esc(t("Find a prayer")) + '</label><input type="search" id="rlQ" autocomplete="off" placeholder="' + esc(t("e.g. evening, peace, Saint Patrick")) + '"><ul class="rl-found" id="rlFound"></ul></section>';
   mount.innerHTML = h; found("");
 }
-function norm(s){ return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
 function found(q){
   var ul = mount && $("#rlFound", mount), Pr = P(); if(!ul || !Pr) return;
   q = norm(q).trim();

@@ -251,3 +251,4 @@ body.ed21-modal{overflow:hidden}
 /* Postures (Codex, P1-07; DESIGN.md §9). body[data-posture] is set with the section by js/navigation-studies.js.
    Pray: the words of prayer a step larger, with more air; the other postures keep the base styles. */
 body[data-posture="pray"] .pr-text,body[data-posture="pray"] #offMount p,body[data-posture="pray"] .pr-stext{font-size:calc(1.12rem * var(--rs,1));line-height:calc(var(--rl,1.75) + .05)}
+.hcc-ask-in{display:block;width:100%;box-sizing:border-box;margin:0 0 14px;padding:0 12px}

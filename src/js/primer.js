@@ -13,8 +13,7 @@
    tools/syriac.py from ETCBC/syrnt, MIT; Peshitta text public domain; SEDRA lexical data by Kiraz and Bennett). */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, $ = U.$, esc = U.esc;
 var art = document.getElementById("ref-primer"), mount = art && $("#prMount", art); if(!mount) return;
 /* [capital, small, name, transliteration, sound] */
 var GREEK = [

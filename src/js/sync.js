@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, esc = U.esc, t = U.t, toast = U.toast, has = U.can, APP = U.app();
 /* Back up and sync: keep the reader's notes, bookmarks, progress and settings in step between devices, with no account
    and no server of ours. Four ways, all in Settings → Back up and sync (#setSync):
 
@@ -15,13 +16,7 @@
    Merging is key by key: js/head/sync-clock.js records when each key last changed (hcc.sync.t), and the newer copy
    wins, deletions included. */
 
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
 var C = window.HCCSyncClock; if(!C) return;
-var APP = window.HCCApp && HCCApp.isApp ? HCCApp : null;
-function has(f){ return !!(APP && APP[f]); }
 var WEB = "https://rapha1232.github.io/church_history/";
 
 /* ====================================================================== snapshot and merge */
@@ -34,17 +29,8 @@ function snapshot(){
 /* merge another copy into this device; returns the number of keys taken from it.
    The first time a device merges, what it holds was mostly made by the app itself (the sample study, default
    settings) and only looks newer, so the other copy wins; lists and collections (notes, bookmarks, chapters read)
-   are combined instead, so nothing the reader made on either side is lost. After that, the newer change wins. */
+   are combined instead (HCCUtil.combineJSON), so nothing the reader made on either side is lost. After that, the newer change wins. */
 function first(){ try{ return !localStorage.getItem("hcc.sync.done"); }catch(e){ return false; } }
-function combine(a, b){
-  var x, y; try{ x = JSON.parse(a); y = JSON.parse(b); }catch(e){ return b; }
-  if(Array.isArray(x) && Array.isArray(y)){ var seen = {}, out = []; y.concat(x).forEach(function(v){ var k = JSON.stringify(v); if(!seen[k]){ seen[k] = 1; out.push(v); } }); return JSON.stringify(out); }
-  if(x && y && typeof x === "object" && typeof y === "object" && !Array.isArray(x) && !Array.isArray(y)){
-    if(Array.isArray(x.list) && Array.isArray(y.list)){ var ids = {}, l = y.list.slice(); l.forEach(function(v){ if(v && v.id) ids[v.id] = 1; }); x.list.forEach(function(v){ if(!v || !v.id || !ids[v.id]) l.push(v); }); var o = {}; Object.keys(x).forEach(function(k){ o[k] = x[k]; }); Object.keys(y).forEach(function(k){ o[k] = y[k]; }); o.list = l; return JSON.stringify(o); }
-    var z = {}; Object.keys(x).forEach(function(k){ z[k] = x[k]; }); Object.keys(y).forEach(function(k){ z[k] = y[k]; }); return JSON.stringify(z);
-  }
-  return b;
-}
 function check(r){ return window.HCCSchema ? HCCSchema.backup(r, C.mine) : {ok: false, error: t("This file is not a Church History backup.")}; }
 function merge(r){
   var ck = check(r); if(!ck.ok) throw new Error(ck.error); r = ck.value;
@@ -53,7 +39,7 @@ function merge(r){
   Object.keys(keys).forEach(function(k){
     var a = L.t[k] || 0, b = rt[k] || 0, inL = k in L.data, inR = k in r.data;
     if(fst && inR && typeof r.data[k] === "string"){
-      var v = inL && k !== "hcc.studies.seeded" ? combine(L.data[k], r.data[k]) : r.data[k];
+      var v = inL && k !== "hcc.studies.seeded" ? U.combineJSON(L.data[k], r.data[k]) : r.data[k];
       if(v !== L.data[k]){ C.setRaw(k, v, Date.now()); n++; }
       return;
     }
