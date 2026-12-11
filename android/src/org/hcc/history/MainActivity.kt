@@ -159,6 +159,7 @@ class MainActivity : Activity() {
             fileCallback?.onReceiveValue(null)
             fileCallback = cb
             val i = Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
+                .putExtra(Intent.EXTRA_ALLOW_MULTIPLE, p.mode == FileChooserParams.MODE_OPEN_MULTIPLE)
             return try { startActivityForResult(i, REQ_OPEN); true } catch (_: Exception) { fileCallback = null; false }
         }
 
@@ -186,7 +187,9 @@ class MainActivity : Activity() {
     override fun onActivityResult(req: Int, res: Int, data: Intent?) {
         super.onActivityResult(req, res, data)
         if (req == REQ_OPEN) {
-            fileCallback?.onReceiveValue(if (res == RESULT_OK && data?.data != null) arrayOf(data.data!!) else null)
+            val clip = data?.clipData
+            val uris = if (res != RESULT_OK) null else if (clip != null) Array(clip.itemCount) { clip.getItemAt(it).uri } else data?.data?.let { arrayOf(it) }
+            fileCallback?.onReceiveValue(uris)
             fileCallback = null
             return
         }
