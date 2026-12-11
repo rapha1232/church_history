@@ -9,7 +9,7 @@
    Runs in the page (window.HCCOffice) and in node (tests/unit/office.test.js). */
 (function(root){
 "use strict";
-var U = HCCUtil, esc = U.esc, tr = U.t, day0 = U.day0, dayDiff = U.dayDiff, ymd = U.ymd;
+var U = typeof HCCUtil !== "undefined" ? HCCUtil : require("./util.js"), esc = U.esc, tr = U.t, day0 = U.day0, dayDiff = U.dayDiff, ymd = U.ymd;
 var DOW = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], MONS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 var ORD = ["First","Second","Third","Fourth","Fifth","Sixth","Seventh","Eighth"];

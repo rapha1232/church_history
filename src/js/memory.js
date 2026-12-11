@@ -11,7 +11,7 @@
    The schedule runs in node too (tests/unit/memory.test.js). */
 (function(root){
 "use strict";
-var U = HCCUtil, esc = U.esc, get = U.get, put = U.put;
+var U = typeof HCCUtil !== "undefined" ? HCCUtil : require("./util.js"), esc = U.esc, get = U.get, put = U.put;
 
 /* ---------- the schedule: a card is {n: successful reviews in a row, i: interval in days, e: ease, d: day due} ---------- */
 function day(t){ var d = t ? new Date(t) : new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }

@@ -270,3 +270,15 @@ body[data-posture="pray"] .pr-text,body[data-posture="pray"] #offMount p,body[da
 .st-bal{margin:0 0 16px;font:14px/1.5 var(--font-ui);color:var(--muted)}
 .st-bal b{color:var(--ink);font-weight:600}
 .st-bal-n{display:block;margin-top:4px}
+/* the argument map */
+.am-wrap{overflow:auto;margin:0 0 24px;padding:8px;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--paper)}
+.am-svg{display:block;max-width:none}
+.am-n{cursor:pointer}
+.am-n rect{fill:var(--panel);stroke:var(--lapis);stroke-width:1.5}
+.am-n.s1 rect{stroke:var(--porphyry)}
+.am-n text{font:13px var(--font-body);fill:var(--ink)}
+.am-n text.k{font:600 10px var(--font-ui);letter-spacing:.08em;fill:var(--muted)}
+.am-n:hover rect,.am-n:focus rect{stroke-width:3}
+.am-n:focus{outline:none}
+.am-n:focus-visible rect{stroke:var(--accent);stroke-width:3}
+.am-e{fill:none;stroke:var(--rule-strong);stroke-width:1.3}
