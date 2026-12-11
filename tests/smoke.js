@@ -1084,7 +1084,7 @@ async function finish(browser) {
     await p.waitForTimeout(1200);
     const fixture = path.join(__dirname, 'fixtures', 'study.json');
     const input = await p.$('input[type=file][data-st="import"]');
-    if (!input) { fail('studies-import', 'the Import a study file button is missing'); await p.close(); return finish(browser); }
+    if (!input) { fail('studies-import', 'the Import study files button is missing'); await p.close(); return finish(browser); }
     await input.setInputFiles(fixture);
     await p.waitForTimeout(400);
     if (!(await p.$('.hcc-ask [data-ask="1"]'))) fail('studies-import', 'no confirmation sheet before import');
@@ -1109,6 +1109,27 @@ async function finish(browser) {
     const lab = await p.$$eval('.st-it.t-verse .st-head', x => x.map(e => e.textContent));
     if (!lab.length || !/DRA/.test(lab[0])) fail('studies-import', 'Default Bible (DRA) not applied: ' + lab.join(' | '));
     if (!failures.some(f => f.startsWith('studies-import'))) console.log('  ok   studies-import');
+    await p.close();
+  }
+
+  // Studies: a zip of two studies imports both into a folder named after the zip; a study moves out of it
+  {
+    const p = await page(browser, 'studies-zip', PHONE);
+    await p.goto(URL + '#studies');
+    await p.waitForTimeout(1200);
+    await (await p.$('input[type=file][data-st="import"]')).setInputFiles(path.join(__dirname, 'fixtures', 'studies.zip'));
+    await p.waitForTimeout(800);
+    if (!(await p.$('.hcc-ask [data-ask="1"]'))) fail('studies-zip', 'no confirmation sheet before import');
+    else await p.click('.hcc-ask [data-ask="1"]');
+    await p.waitForTimeout(800);
+    const f = await p.$$eval('.st-fold', x => x.map(d => d.querySelector('summary').textContent + ':' + d.querySelectorAll('.st-list li').length));
+    if (f.join() !== 'studies 2:2') fail('studies-zip', 'expected folder "studies" with 2 studies, found ' + f.join());
+    await p.click('.st-fold .st-list a'); await p.waitForTimeout(800);
+    await p.selectOption('#stFold', ''); await p.waitForTimeout(300);
+    await p.evaluate(() => { location.hash = 'studies'; }); await p.waitForTimeout(800);
+    const g = await p.$$eval('.st-fold summary', x => x.map(e => e.textContent));
+    if (g.join() !== 'studies 1') fail('studies-zip', 'moving a study out of its folder failed: ' + g.join());
+    if (!failures.some(x => x.startsWith('studies-zip'))) console.log('  ok   studies-zip');
     await p.close();
   }
 

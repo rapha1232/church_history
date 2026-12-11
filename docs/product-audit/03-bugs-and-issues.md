@@ -44,7 +44,7 @@ Every item here was reproduced in Chromium against `site/index.html` built from 
      ```json
      {"app":"church-history","kind":"study","v":1,"study":{"title":"Evil","sides":[{"label":"For","items":[{"id":"a","type":"x\" onmouseover=\"window.__pwn=1\" style=\"position:fixed;inset:0;z-index:99999","title":"t"}]},{"label":"Against","items":[]}]}}
      ```
-  2. Open `#studies` → **Import a study file** → choose it.
+  2. Open `#studies` → **Import study files** → choose it.
   3. Move the mouse anywhere. `window.__pwn === 1`. (Verified in Chromium with Playwright.)
 - **Fix:**
   1. Render with `esc()` and whitelist: `var ty = TYPES[it.type] ? it.type : "note";`.

@@ -250,7 +250,16 @@ function renderYou(){
 /* ====================================================================== Studies: data */
 var SK = "hcc.studies";
 function studies(){ var s = get(SK, null); return s && Array.isArray(s.list) ? s.list : []; }
-function saveStudies(list){ put(SK, {v: 1, list: list}); }
+function saveStudies(list){ put(SK, {v: 1, list: list, folders: folders()}); }
+/* folders: {id, name, shut}; a study's .folder names one. A study whose folder is gone is simply outside any folder. */
+function folders(){ var s = get(SK, null); return s && Array.isArray(s.folders) ? s.folders : []; }
+function saveFolders(f){ put(SK, {v: 1, list: studies(), folders: f}); }
+function folderId(name){
+  name = String(name || "").trim().slice(0, 80); if(!name) return "";
+  var f = folders(), x = f.filter(function(y){ return y.name === name; })[0];
+  if(!x){ x = {id: uid(), name: name}; f.push(x); saveFolders(f); }
+  return x.id;
+}
 function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 function find(id){ return studies().filter(function(s){ return s.id === id; })[0] || null; }
 function update(id, fn){ var list = studies(), s = list.filter(function(x){ return x.id === id; })[0]; if(!s) return null; fn(s); s.updated = Date.now(); saveStudies(list); return s; }
@@ -369,15 +378,24 @@ function renderStudies(){
   CUR = null;
   var list = studies();
   var html = '<p class="eyebrow">Your research</p><h2>Studies</h2><p class="lede">Gather the evidence on a question, for and against: Scripture, the Church Fathers, councils and documents, episodes and your own notes.</p>' +
-    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-st="new">'+svg("plus")+'New study</button><button type="button" class="btn-sm" data-st="ready">Ready-made studies</button><label class="btn-sm">Import a study file<input type="file" accept="application/json,.json" hidden data-st="import"></label></div>';
-  if(!list.length){
-    html += '<div class="st-empty"><h3>Start with a question</h3><p>For example: “Was the papacy part of the early Church?” Add the verses, Fathers and documents you find on each side as you read. Every verse menu, Fathers excerpt, document and episode has <b>Add to study</b>.</p><button type="button" class="btn-sm pri" data-st="new">New study</button></div>';
-  } else {
-    html += '<ul class="st-list">' + list.map(function(s){
+    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-st="new">'+svg("plus")+'New study</button><button type="button" class="btn-sm" data-st="ready">Ready-made studies</button><button type="button" class="btn-sm" data-st="newfold">New folder</button><label class="btn-sm">Import study files<input type="file" multiple accept="application/json,.json,application/zip,.zip" hidden data-st="import"></label></div>';
+  var fs = folders(), inF = {};
+  fs.forEach(function(f){ inF[f.id] = 1; });
+  function rowsOf(l){ return '<ul class="st-list">' + l.map(function(s){
       var a = s.sides[0] || {items: []}, b = s.sides[1] || {items: []};
       return '<li><a href="#studies~'+esc(s.id)+'"><strong>'+esc(s.title)+'</strong>' + (s.overview ? '<span>'+esc(s.overview.length > 160 ? s.overview.slice(0, 157).replace(/\s\S*$/, "") + "…" : s.overview)+'</span>' : "") +
         '<em>'+esc(a.label)+' '+a.items.length+' · '+esc(b.label)+' '+b.items.length+' · '+esc(new Date(s.updated || s.created).toLocaleDateString())+'</em></a></li>';
-    }).join("") + '</ul>';
+    }).join("") + '</ul>'; }
+  if(!list.length && !fs.length){
+    html += '<div class="st-empty"><h3>Start with a question</h3><p>For example: “Was the papacy part of the early Church?” Add the verses, Fathers and documents you find on each side as you read. Every verse menu, Fathers excerpt, document and episode has <b>Add to study</b>.</p><button type="button" class="btn-sm pri" data-st="new">New study</button></div>';
+  } else {
+    var loose = list.filter(function(s){ return !inF[s.folder]; });
+    html += fs.map(function(f){
+      var l = list.filter(function(s){ return s.folder === f.id; });
+      return '<details class="st-fold" data-fold="'+esc(f.id)+'"'+(f.shut ? "" : " open")+'><summary>'+esc(f.name)+' <small>'+l.length+'</small></summary>' +
+        '<div class="ed21-acts"><button type="button" class="btn-sm" data-st="renfold">Rename folder</button><button type="button" class="btn-sm" data-st="delfold">Delete folder</button></div>' +
+        (l.length ? rowsOf(l) : '<p class="ed21-empty">No studies here yet. Open a study and choose this folder.</p>') + '</details>';
+    }).join("") + (fs.length && loose.length ? '<h3 class="st-fh">Not in a folder</h3>' : "") + (loose.length ? rowsOf(loose) : "");
   }
   STV.innerHTML = html;
 }
@@ -403,6 +421,7 @@ function renderStudy(s){
     '<details class="st-class"'+(s.lead || (s.qs && s.qs.length) ? " open" : "")+'><summary>For a class</summary><p class="st-class-n">Notes and questions for the people you teach. They go with the study when you share it as a file, and into “Present”.</p>' +
       '<label class="st-lab" for="stLead">Notes for the class</label><textarea id="stLead" class="st-ov" rows="3" data-stf="lead" placeholder="How to use this study, what to read first">'+esc(s.lead || "")+'</textarea>' +
       '<label class="st-lab" for="stQs">Questions for discussion, one per line</label><textarea id="stQs" class="st-ov" rows="3" data-stf="qs">'+esc((s.qs || []).join("\n"))+'</textarea></details>' +
+    '<label class="st-lab" for="stFold">Folder</label><select id="stFold" class="st-fsel"><option value="">'+esc(t("Not in a folder"))+'</option>' + folders().map(function(f){ return '<option value="'+esc(f.id)+'"'+(f.id === s.folder ? " selected" : "")+'>'+esc(f.name)+'</option>'; }).join("") + '<option value="__new">'+esc(t("New folder"))+'…</option></select>' +
     '<div class="ed21-acts st-tools"><button type="button" class="btn-sm pri" data-st="present">Present</button><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
     '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
     (VIEW === "threads" ? threadsHTML(s, L) : '<div class="st-seg" role="tablist" aria-label="Positions">' + s.sides.map(function(sd, i){ return '<button type="button" role="tab" data-side="'+i+'" aria-selected="'+(i === showSide)+'">'+esc(sd.label)+' <small>'+sd.items.length+'</small></button>'; }).join("") + '</div>' +
@@ -461,6 +480,16 @@ if(STV) STV.addEventListener("click", function(e){
   var b = e.target.closest("[data-st]"); if(!b || b.tagName === "INPUT") return;
   var a = b.dataset.st;
   if(a === "ready"){ openReady(); return; }
+  if(a === "newfold"){ if(folderId(prompt(t("Name of the new folder"), ""))) renderStudies(); return; }
+  var fd = b.closest("[data-fold]");
+  if(fd && (a === "renfold" || a === "delfold")){
+    var fs = folders(), fo = fs.filter(function(x){ return x.id === fd.dataset.fold; })[0]; if(!fo) return;
+    if(a === "renfold"){ var nn = prompt(t("Folder name"), fo.name); if(nn && nn.trim()){ fo.name = nn.trim().slice(0, 80); saveFolders(fs); renderStudies(); } return; }
+    var drop = function(){ saveFolders(fs.filter(function(x){ return x !== fo; })); renderStudies(); toast("Folder deleted"); };
+    if(!window.HCCAsk) return drop();
+    HCCAsk({title: "Delete the folder “" + fo.name + "”?", text: "Its studies are kept, outside any folder.", ok: "Delete folder"}, function(y){ if(y) drop(); });
+    return;
+  }
   if(a === "new"){ var s = newStudy(""); location.hash = "studies~" + s.id; setTimeout(function(){ var ti = $("#stTitle"); if(ti){ ti.focus(); ti.select(); } }, 200); return; }
   if(!CUR) return;
   if(a === "add"){ openAdd({side: +b.dataset.i, study: CUR.id}); return; }
@@ -494,26 +523,73 @@ if(STV) STV.addEventListener("click", function(e){
   });
   renderStudy(CUR);
 });
+if(STV) STV.addEventListener("toggle", function(e){
+  var d = e.target, fs, fo; if(!d.dataset || !d.dataset.fold) return;
+  fs = folders(); fo = fs.filter(function(x){ return x.id === d.dataset.fold; })[0];
+  if(fo && !fo.shut !== d.open){ fo.shut = !d.open; saveFolders(fs); }
+}, true);
 if(STV) STV.addEventListener("change", function(e){
-  var f = e.target.closest('input[type=file][data-st="import"]'); if(!f || !f.files || !f.files[0]) return;
-  var r = new FileReader(); r.onload = function(){
-    var o; try{ o = JSON.parse(String(r.result || "")); }catch(err){ o = null; }
-    var r2 = window.HCCSchema ? HCCSchema.studyFile(o) : {ok: false, error: "This study could not be checked."};
-    if(!r2.ok){ toast(r2.error); return; }
-    var s = r2.value, n = s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0);
-    if(!window.HCCAsk) return addStudy(s, "Study imported");
-    HCCAsk({title: "Import this study?", text: "“" + s.title + "”", list: s.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }), ok: "Import " + n + (n === 1 ? " item" : " items")}, function(yes){ if(yes) addStudy(s, "Study imported"); });
-  };
-  r.readAsText(f.files[0]); f.value = "";
+  if(e.target.id === "stFold" && CUR){
+    var v = e.target.value;
+    if(v === "__new"){ v = folderId(prompt(t("Name of the new folder"), "")); if(!v){ e.target.value = CUR.folder || ""; return; } }
+    CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR);
+    return;
+  }
+  var f = e.target.closest('input[type=file][data-st="import"]'); if(!f || !f.files || !f.files.length) return;
+  var files = [].slice.call(f.files); f.value = "";
+  Promise.all(files.map(readStudyFile)).then(function(groups){
+    var ok = [], bad = 0, err = "";
+    [].concat.apply([], groups).forEach(function(x){
+      var o; try{ o = JSON.parse(x.text); }catch(e2){ o = null; }
+      var r2 = window.HCCSchema ? HCCSchema.studyFile(o) : {ok: false, error: "This study could not be checked."};
+      if(r2.ok) ok.push({s: r2.value, folder: x.folder}); else { bad++; err = r2.error; }
+    });
+    if(!ok.length){ toast(err || "No study was found in that file."); return; }
+    if(ok.length === 1 && !bad){
+      var s = ok[0].s, fo = ok[0].folder, n = s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0);
+      if(!window.HCCAsk) return addStudy(s, "Study imported", fo);
+      HCCAsk({title: "Import this study?", text: "“" + s.title + "”", list: s.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }), ok: "Import " + n + (n === 1 ? " item" : " items")}, function(yes){ if(yes) addStudy(s, "Study imported", fo); });
+      return;
+    }
+    var all = function(){ ok.slice().reverse().forEach(function(x){ addStudy(x.s, "", x.folder, true); }); renderStudies(); toast(ok.length + " studies imported"); };
+    if(!window.HCCAsk) return all();
+    HCCAsk({title: "Import " + ok.length + " studies?", text: bad ? bad + (bad === 1 ? " file is not a shared study and will be skipped." : " files are not shared studies and will be skipped.") : (ok[0].folder ? "They go in the folder “" + ok[0].folder + "”." : ""), list: ok.map(function(x){ return x.s.title; }), ok: "Import " + ok.length + " studies"}, function(yes){ if(yes) all(); });
+  });
 });
+/* one picked file: a .study.json, or a .zip of them (put in a folder named after the zip) */
+function readStudyFile(file){
+  return file.arrayBuffer().then(function(ab){
+    var u = new Uint8Array(ab);
+    if(u[0] !== 0x50 || u[1] !== 0x4b) return [{text: new TextDecoder().decode(u)}];
+    var fo = String(file.name || "").replace(/\.zip$/i, "") || "Imported studies";
+    return unzip(u).then(function(l){ return l.map(function(x){ return {text: x, folder: fo}; }); });
+  }).catch(function(){ return [{text: ""}]; });
+}
+/* the .json files in a zip, stored or deflated, inflated by the browser's own DecompressionStream */
+function unzip(u){
+  var d = new DataView(u.buffer, u.byteOffset, u.byteLength), e = u.length - 22, out = [];
+  while(e >= 0 && d.getUint32(e, true) !== 0x06054b50) e--;
+  if(e < 0) return Promise.resolve([]);
+  var n = Math.min(d.getUint16(e + 10, true), 200), p = d.getUint32(e + 16, true);
+  for(var i = 0; i < n && d.getUint32(p, true) === 0x02014b50; i++){
+    var m = d.getUint16(p + 10, true), cs = d.getUint32(p + 20, true), us = d.getUint32(p + 24, true), nl = d.getUint16(p + 28, true), lo = d.getUint32(p + 42, true);
+    var name = new TextDecoder().decode(u.subarray(p + 46, p + 46 + nl));
+    p += 46 + nl + d.getUint16(p + 30, true) + d.getUint16(p + 32, true);
+    if(!/\.json$/i.test(name) || /(^|\/)(__MACOSX|\.)/.test(name) || us > 5e6) continue;
+    var st = lo + 30 + d.getUint16(lo + 26, true) + d.getUint16(lo + 28, true), raw = u.subarray(st, st + cs);
+    out.push(m === 0 ? Promise.resolve(new TextDecoder().decode(raw)) : m === 8 && typeof DecompressionStream === "function" ? new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text() : Promise.resolve(""));
+  }
+  return Promise.all(out.map(function(x){ return x.catch(function(){ return ""; }); }));
+}
 
 /* add a study from a file or the ready-made set: new ids, links between items kept */
-function addStudy(s, msg){
+function addStudy(s, msg, folder, stay){
   s = JSON.parse(JSON.stringify(s));
   s.id = uid(); s.created = s.updated = Date.now(); var remap = {};
   s.sides.forEach(function(sd){ sd.items = sd.items || []; sd.items.forEach(function(it){ var nid = uid() + Object.keys(remap).length.toString(36); if(it.id) remap[it.id] = nid; it.id = nid; }); });
   s.sides.forEach(function(sd){ sd.items.forEach(function(it){ if(it.answers) it.answers = remap[it.answers] || ""; if(!it.answers) delete it.answers; }); });
-  var list = studies(); list.unshift(s); saveStudies(list); location.hash = "studies~" + s.id; toast(msg);
+  delete s.folder; if(folder) s.folder = folderId(folder);
+  var list = studies(); list.unshift(s); saveStudies(list); if(stay) return; location.hash = "studies~" + s.id; toast(msg);
 }
 /* ready-made studies (site/bible/studies.js, built and checked by tools/studies.py) */
 var READY = null, readyWait = [];
