@@ -78,3 +78,17 @@ test("class notes and discussion questions travel with a shared study, cleaned",
   const plain = S.studyFile(fixture);
   assert.ok(!("lead" in plain.value) && !("qs" in plain.value));
 });
+
+test("the newer kinds of evidence keep their own fields and lose anything else", () => {
+  const r = S.studyFile({kind: "study", study: {sides: [{items: [
+    {type: "council", council: 'nic1"><x', title: "Canon 6", quote: "q", evil: 1},
+    {type: "teach", topic: "authority", trad: "catholic", tradName: "Catholic", title: "Scripture and tradition", text: "t", quote: "q", src: "s"},
+    {type: "prayer", pid: "our-father", title: "The Lord’s Prayer"},
+    {type: "text", ft: "1clem~5", work: "1 Clem. 5", quote: "q"}]}]}});
+  assert.ok(r.ok);
+  const [c, t, p, x] = r.value.sides[0].items;
+  assert.strictEqual(c.council, "nic1x"); assert.strictEqual(c.evil, undefined);
+  assert.strictEqual(t.trad, "catholic"); assert.strictEqual(t.text, "t");
+  assert.strictEqual(p.pid, "our-father");
+  assert.strictEqual(x.ft, "1clem~5");
+});

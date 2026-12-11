@@ -1,14 +1,9 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, hap = U.haptic, T = U.t, active = U.active;
 var X3 = window.__X3__||{}, EP = window.__EP__||{};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function hap(k){ if(window.__haptic) window.__haptic(k); }
-function active(){ return $("main article.active"); }
 /* the reader's language: labels from the interface dictionary, the councils from content/l10n/councils */
-function T(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function cx(x){ var m = window.HCCL10N && HCCL10N.councils ? HCCL10N.councils() : null; return x && m && m[x] || x; }
 function epT(id){ var l = window.HCCL10N && HCCL10N.ep ? HCCL10N.ep(id) : null; return l && l[0] ? l[0] : EP[id].g + " " + EP[id].t; }
 /* the parts of the map page drawn in the HTML: their English is kept in data-en and put back in the reader's language */

@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, tr = U.t, lang = U.lang;
 /* Content in the reader's language (built by tools/l10n.py into site/l10n/<lang>.js, loaded only when needed):
    - the glossary page and the glossary pop-ups in the episodes show the term and definition in that language;
    - the myths page shows each claim, verdict and explanation in that language;
@@ -7,9 +8,6 @@
    - every season and part page opens with its title and introduction in that language.
    - an episode translated whole (tools/l10n_ep.py, site/l10n/ep/<lang>/<id>.js) shows every paragraph in that language;
      the others stay in English, and the summary says so. Switching back to English restores everything. */
-var $ = function(s,r){ return (r||document).querySelector(s); };
-var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var HAS = {es: 1, pt: 1, fr: 1, ar: 1};
 var L = null, want = "", loaded = {};
 var WORDS = {
@@ -26,7 +24,6 @@ var EPW = {
   fr: ["Cet épisode a été traduit de l’anglais avec l’aide de l’IA. Les citations bibliques viennent d’une Bible du domaine public ; les autres citations sont notre traduction : touchez « EN » pour voir l’original anglais.", "EN", "Revenir à la traduction", "Bible :", "Cette page a été traduite de l’anglais avec l’aide de l’IA."],
   ar: ["تُرجمت هذه الحلقة من الإنجليزية بمساعدة الذكاء الاصطناعي. الاقتباسات من الكتاب المقدس مأخوذة من ترجمة في الملك العام؛ أما الاقتباسات الأخرى فهي من ترجمتنا: اضغط «EN» لترى الأصل الإنجليزي.", "EN", "العودة إلى الترجمة", "الكتاب المقدس:", "تُرجمت هذه الصفحة من الإنجليزية بمساعدة الذكاء الاصطناعي."]
 };
-function lang(){ return window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; }
 /* hcc:l10n tells pages drawn by script (places) that the reader's language data is ready, or gone, so they can redraw */
 function told(){ try{ dispatchEvent(new Event("hcc:l10n")); }catch(e){} }
 window.__L10N = function(d){ loaded[d.lang] = d; if(d.lang === want){ L = d; apply(); told(); } };
@@ -209,7 +206,6 @@ function cards(on){
 /* ---------- the home page's parts drawn from the seasons (its prose is translated whole, content/l10n/ep/<lang>/home.txt):
    the billboard, its index, the season posters and the volume rail take each season's translated title and introduction;
    dates and labels come from the interface's dictionary (js/strings-more.js) ---------- */
-function tr(en, o){ var x = window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; return x.replace(/\{(\w+)\}/g, function(m, k){ return o && o[k] != null ? o[k] : m; }); }
 function put(el, text, on, html){
   if(!el || !ORIG) return;
   if(!ORIG.has(el)) ORIG.set(el, el.innerHTML);

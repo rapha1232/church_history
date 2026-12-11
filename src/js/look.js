@@ -1,12 +1,6 @@
 (function(){
 "use strict";
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
-function hap(k){ try{ if(APP) APP.haptic(k||"tick"); }catch(e){} }
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+var U = HCCUtil, $ = U.$, $$ = U.$$, hap = U.haptic, esc = U.esc, get = U.get, put = U.put, APP = U.app();
 function fy(y){ return y < 0 ? (-y) + " BC" : y < 1000 ? "AD " + y : String(y); }
 var EP = window.__EP__ || {}, X = window.__X__ || {}, X2 = window.__X2__ || {}, X3 = window.__X3__ || {}, SE = window.__SEASONS__ || [];
 

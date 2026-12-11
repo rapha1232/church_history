@@ -1,15 +1,11 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, norm = U.norm, tr = U.t;
 var X = window.__X__||{}, X3 = window.__X3__||{}, EP = window.__EP__||{}, D = window.__DATA__||{};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var q = $("#q"), res = $("#results"); if(!q || !res) return;
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function norm(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,""); }
 window.__SX__ = true;
 var GROUPS = [["ep","Episodes"],["season","Seasons"],["people","People"],["council","Councils"],["doc","Documents"],["quote","Quotes"],["gloss","Glossary"],["ref","Reference"]];
 var IDX = null, VOCAB = null, FILT = "", nmLoading = false;
-function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 
 /* ---------- index (built on first use) ---------- */
 /* text of an element with a space where block elements meet, so "361" + "3 min" does not become "3613 min" (audit BUG-06) */

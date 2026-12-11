@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, tt = U.t, toast = U.toast, APP = U.app(), download = U.saveFile;
 /* More Bible study tools, built on the reader's internals (window.HCCBibleX, from bible.js):
    - a Greek and Hebrew lexicon you can search by meaning, transliteration, the word itself or Strong's number
    - the Church Fathers on a whole passage, in date order
@@ -8,23 +9,13 @@
    - highlights and notes with tags, a filter, Markdown export and a printable page
    - Bible references turned into links in content that appears after a page is first opened */
 var X = window.HCCBibleX; if(!X) return;
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var esc = X.esc, st = X.st, view = X.view, XMODE = X.XMODE, ED = X.ED, NOTES = X.NOTES;
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
 var PAR = window.__PARALLELS__ || [];
 function loader(){ return '<div class="bib-load" aria-busy="true"><span></span><span></span><span></span></div>'; }
 function top(){ window.scrollTo({top: X.art.getBoundingClientRect().top + scrollY - 70}); }
 function edOf(b){ return ED[st.ed].idx[b] != null ? st.ed : X.edFor(b); }
-function tt(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function sname(b){ return X.shortName(edOf(b), b); }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
-function download(name, mime, text){
-  if(APP && APP.saveFile){ try{ APP.saveFile(name, mime, text); toast("Saved " + name); return; }catch(e){} }
-  var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: mime})); a.download = name;
-  document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-}
-function today(){ var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+function today(){ return U.ymd(new Date()); }
 /* "John 3", "Psalm 23:1-6", "Rom 8:28" -> {b, c, v, v2}; v = 0 for a whole chapter */
 function passage(q){ var r = HCCBible.parse(q); if(r) return r; r = X.parseRef(String(q || "").replace(/[–—]/g, "-")); return r ? {b: r.b, c: r.c, v: r.v || 0, v2: r.v || 0} : null; }
 function plabel(r){ return sname(r.b) + " " + r.c + (r.v ? ":" + r.v + (r.v2 && r.v2 !== r.v ? "–" + r.v2 : "") : ""); }

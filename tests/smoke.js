@@ -1133,6 +1133,78 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Studies: the same zip twice adds nothing; find, select, share a folder as a ZIP; a new folder is named in the app's sheet
+  {
+    const p = await page(browser, 'studies-list', PHONE);
+    await p.goto(URL + '#studies');
+    await p.waitForTimeout(1200);
+    const zip = path.join(__dirname, 'fixtures', 'studies.zip');
+    const imp = async () => { await (await p.$('input[type=file][data-st="import"]')).setInputFiles(zip); await p.waitForTimeout(800); };
+    await imp(); await p.click('.hcc-ask [data-ask="1"]'); await p.waitForTimeout(800);
+    const n1 = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.studies')).list.length);
+    await imp();
+    if (await p.$('.hcc-ask')) fail('studies-list', 'asked to import studies that are already here');
+    const n2 = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.studies')).list.length);
+    if (n2 !== n1) fail('studies-list', 're-importing the same zip added studies: ' + n1 + ' then ' + n2);
+    await p.fill('#stFind', 'second'); await p.waitForTimeout(200);
+    const shown = await p.$$eval('.st-list strong', x => x.map(e => e.textContent));
+    if (shown.join() !== 'Second fixture') fail('studies-list', 'find "second" shows ' + shown.join(' | '));
+    await p.fill('#stFind', 'zzzz-nothing'); await p.waitForTimeout(200);
+    if (!(await p.$('[data-st="clearfind"]'))) fail('studies-list', 'no "Show all" when nothing matches');
+    await p.click('[data-st="clearfind"]'); await p.waitForTimeout(200);
+    await p.click('[data-st="select"]'); await p.waitForTimeout(200);
+    await p.click('[data-st="selall"]'); await p.waitForTimeout(200);
+    if (await p.$$eval('[data-pick]:checked', x => x.length) !== n2) fail('studies-list', 'Select all did not select every study');
+    const [dl] = await Promise.all([p.waitForEvent('download', {timeout: 5000}).catch(() => null), p.click('[data-st="selzip"]')]);
+    if (!dl || !/\.zip$/.test(dl.suggestedFilename())) fail('studies-list', 'Share as a ZIP gave no zip');
+    await p.click('[data-st="select"]'); await p.waitForTimeout(200);
+    await p.click('[data-st="newfold"]'); await p.waitForTimeout(200);
+    if (!(await p.$('.hcc-ask #hccAskI'))) fail('studies-list', 'New folder does not ask in the app sheet');
+    else { await p.fill('#hccAskI', 'Kept'); await p.keyboard.press('Enter'); await p.waitForTimeout(300); }
+    const folds = await p.$$eval('.st-fold summary', x => x.map(e => e.textContent));
+    if (!folds.some(x => x.startsWith('Kept'))) fail('studies-list', 'new folder missing: ' + folds.join());
+    await p.click('.st-fold .st-list a'); await p.waitForTimeout(600);
+    if (!(await p.$('.st-bal'))) fail('studies-list', 'no balance line in a study');
+    if (!failures.some(x => x.startsWith('studies-list'))) console.log('  ok   studies-list');
+    await p.close();
+  }
+
+  // Studies: the newer kinds of evidence (council, church teaching, prayer, early text) can be added and exported
+  {
+    const p = await page(browser, 'studies-kinds', DESK);
+    await p.goto(URL + '#studies');
+    await p.waitForTimeout(1200);
+    await p.click('[data-st="new"]'); await p.waitForTimeout(800);
+    const add = async (kind, pick) => {
+      await p.click('[data-st="add"][data-i="0"]'); await p.waitForTimeout(400);
+      await p.click('[data-ty="' + kind + '"]'); await p.waitForTimeout(400);
+      await pick(); await p.waitForTimeout(300);
+      await p.click('[data-dok]'); await p.waitForTimeout(500);
+      const err = await p.$('.ed21-err.top'); if (err) { fail('studies-kinds', kind + ': ' + await err.textContent()); await p.click('[data-dx]'); }
+    };
+    const second = async sel => { await p.selectOption(sel, {index: 1}); await p.dispatchEvent(sel, 'change'); };
+    await add('council', () => second('#ed21f-council'));
+    await add('teach', () => second('#ed21f-tt'));
+    await add('prayer', () => second('#ed21f-pid'));
+    await add('text', async () => { await p.waitForSelector('#ed21f-tw option[value]:not([value=""])', {timeout: 8000}).catch(() => {}); await second('#ed21f-tw'); await p.waitForTimeout(200); await second('#ed21f-tn'); });
+    const kinds = await p.$$eval('.st-it', x => x.map(e => e.className.match(/\bt-(\w+)/)[1]));
+    if (kinds.join() !== 'council,teach,prayer,text') fail('studies-kinds', 'items are ' + kinds.join());
+    const empty = await p.$$eval('.st-it .st-head', x => x.filter(e => !e.textContent.trim()).length);
+    if (empty) fail('studies-kinds', empty + ' item(s) without a heading');
+    const [dl] = await Promise.all([p.waitForEvent('download', {timeout: 5000}).catch(() => null), p.click('[data-st="md"]')]);
+    if (!dl) fail('studies-kinds', 'no Markdown export');
+    // the argument map: one box per item, a curve per answer; a box opens the item
+    await p.click('[data-st="answer"]'); await p.waitForTimeout(400);
+    await p.fill('[data-f="text"]', 'A reply'); await p.click('[data-dok]'); await p.waitForTimeout(500);
+    await p.click('[data-view="map"]'); await p.waitForTimeout(300);
+    const boxes = await p.$$eval('.am-n', x => x.length), curves = await p.$$eval('.am-e', x => x.length);
+    if (boxes !== 5 || curves !== 1) fail('studies-kinds', 'map has ' + boxes + ' boxes and ' + curves + ' curves (expected 5 and 1)');
+    await p.focus('.am-n'); await p.keyboard.press('Enter'); await p.waitForTimeout(500);
+    if (!(await p.$('[data-view="cols"][aria-checked="true"]'))) fail('studies-kinds', 'a map box does not open the item');
+    if (!failures.some(x => x.startsWith('studies-kinds'))) console.log('  ok   studies-kinds');
+    await p.close();
+  }
+
   // Studies: a hostile study file runs no script and makes no javascript: link (BUG-01, BUG-02)
   {
     const p = await page(browser, 'studies-xss', PHONE);
@@ -1245,14 +1317,14 @@ async function finish(browser) {
     await p.close();
   }
 
-  // Ready-made studies: five offered; adding one creates a study with its verses loaded
+  // Ready-made studies: ten offered; adding one creates a study with its verses loaded
   {
     const p = await page(browser, 'ready-studies', PHONE);
     await p.goto(URL + '#studies');
     await p.waitForTimeout(1200);
     await p.click('[data-st=ready]'); await p.waitForTimeout(1200);
     const n = await p.$$eval('[data-ready]', x => x.length);
-    if (n !== 5) fail('ready-studies', 'expected 5 ready-made studies, found ' + n);
+    if (n !== 10) fail('ready-studies', 'expected 10 ready-made studies, found ' + n);
     else {
       await p.click('[data-ready="0"]'); await p.waitForTimeout(2500);
       const r = await p.evaluate(() => [document.querySelectorAll('.st-it').length, [...document.querySelectorAll('.st-it.t-verse .st-q')].filter(e => !/Loading/.test(e.textContent)).length]);

@@ -6,7 +6,7 @@
    and "Full screen" on the interactive timeline and the Bible map (HCCPresent.full(el)). */
 (function(){
 "use strict";
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, esc = U.esc;
 var ov = null, S = [], i = 0, back = null;
 function paras(t){ return String(t || "").split(/\n\s*\n/).map(function(p){ return p.trim() ? '<p>' + esc(p.trim()).replace(/\n/g, "<br>") + '</p>' : ""; }).join(""); }
 function draw(){

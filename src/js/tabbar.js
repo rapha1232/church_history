@@ -1,11 +1,6 @@
 (function(){
 "use strict";
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
-function hap(){ try{ if(APP) APP.haptic("tick"); }catch(e){} }
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
+var U = HCCUtil, $ = U.$, $$ = U.$$, hap = U.haptic, esc = U.esc, get = U.get, APP = U.app();
 var phone = matchMedia("(max-width: 760px)");
 
 /* ---------- tab bar ---------- */

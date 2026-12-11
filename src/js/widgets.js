@@ -1,12 +1,10 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, haptic = U.haptic;
 /* Edition 18: widgets on the home screen and the lock screen. Adds "Customize" and "Add" to the
    Notifications and widgets panels of the quote and verse cards (Android app only). */
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var APP = window.HCCApp && window.HCCApp.isApp && window.HCCApp.openWidgets ? window.HCCApp : null;
 if(!APP) return;
-function haptic(){ try{ APP.haptic("tick"); }catch(e){} }
 function can(){ try{ return !!APP.canPinWidgets(); }catch(e){ return false; } }
 function mount(){
   [[".qotd", "quote", "Quote"], [".votd", "verse", "Verse"]].forEach(function(c){

@@ -5,8 +5,7 @@
    quote of the day, the Early Christian texts reader and Studies items. */
 (function(){
 "use strict";
-var $ = function(s, r){ return (r || document).querySelector(s); };
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
+var U = HCCUtil, $ = U.$, APP = U.app();
 var MAX = 640;
 
 function wrap(x, text, max){ var w = String(text).split(" "), lines = [], cur = ""; w.forEach(function(t){ var s = cur ? cur + " " + t : t; if(x.measureText(s).width > max && cur){ lines.push(cur); cur = t; } else cur = s; }); if(cur) lines.push(cur); return lines; }

@@ -7,8 +7,7 @@
    words in a council's decision or an episode's summary). */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, $ = U.$, esc = U.esc, pageHtml = U.pageHtml;
 var art = document.getElementById("ref-hubs"), mount = art && $("#hbMount", art); if(!mount) return;
 var D = window.__DATA__ || {}, GL = D.glossary || {}, TR = D.mxtrad || [], EP = window.__EP__ || {}, ORDER = D.order || [], CO = ((window.__X3__ || {}).councils) || {};
 /* g: glossary terms; tp: Bible topics; dc: doctrine timeline; st: ready-made study; rx: words in a council's decision or an episode */
@@ -22,23 +21,22 @@ var MAP = {
   canon: {g: ["canon", "deuterocanonical", "apocrypha", "septuagint"], tp: ["The Bible"], st: "canon", rx: "canon of|the canon\\b|transmission and canon|apocrypha|deuterocanon|septuagint|books of (the )?(bible|scripture|old testament)|list of books"},
   justification: {g: ["sola fide", "arminianism", "indulgence"], tp: ["Justification", "Faith", "Righteousness", "Salvation"], dc: "justification", st: "justification", rx: "justif|by faith|sola fide|works|indulgence"},
   grace: {g: ["arminianism", "theosis", "energies"], tp: ["Grace", "Free will", "Predestination", "Election"], rx: "free will|predestin|pelagi|jansen|arminian|by grace|grace alone|doctrine of grace|nature and grace"},
-  baptism: {g: ["catechumen", "ordinance", "anabaptists"], tp: ["Baptism", "Being born again"], rx: "baptis|rebaptis|catechumen"},
+  baptism: {st: "baptism", g: ["catechumen", "ordinance", "anabaptists"], tp: ["Baptism", "Being born again"], rx: "baptis|rebaptis|catechumen"},
   eucharist: {g: ["eucharist", "transubstantiation", "azymes", "communion"], tp: ["Eucharist", "Communion", "The Lord’s Supper"], dc: "eucharist", st: "eucharist", rx: "eucharist|transubstantia|real presence|lord's supper|mass\\b|communion in both|azymes"},
-  confession: {g: ["lapsi", "indulgence"], tp: ["Confession", "Repentance", "Forgiveness"], rx: "penance|confession|lapsi|absolution|indulgence|penitential"},
+  confession: {st: "confession", g: ["lapsi", "indulgence"], tp: ["Confession", "Repentance", "Forgiveness"], rx: "penance|confession|lapsi|absolution|indulgence|penitential"},
   confirmation: {g: [], tp: ["The Holy Spirit", "Gifts of the Spirit"], rx: "confirmation|chrismation|chrism"},
   orders: {g: ["episcopos", "apostolic succession"], tp: ["Elders", "Church leadership"], rx: "ordination|ordain|priesthood|deacon|women priests|holy orders"},
   marriage: {g: [], tp: ["Marriage", "Family"], rx: "marriage|wedding"},
   divorce: {g: [], tp: ["Divorce", "Marriage"], rx: "divorce|remarri"},
   celibacy: {g: ["mendicants"], tp: [], rx: "celiba|married clergy|married priests|chastity|monastic vow"},
-  saints: {g: ["diptychs"], tp: ["Saints", "Martyrs"], rx: "saints|canoniz|relics|veneration of|martyr cult|intercession"},
-  mary: {g: ["theotokos"], tp: ["The Virgin Mary"], rx: "theotokos|virgin mary|marian|immaculate|assumption of|mother of god|ever-virgin"},
-  dead: {g: [], tp: ["Death", "Eternal life"], rx: "prayers? for the dead|purgator|requiem|the departed"},
-  purgatory: {g: ["indulgence"], tp: ["Judgment", "Death"], rx: "purgator|indulgence|intermediate state"},
+  saints: {st: "saints", g: ["diptychs"], tp: ["Saints", "Martyrs"], rx: "saints|canoniz|relics|veneration of|martyr cult|intercession"},
+  mary: {st: "mary", g: ["theotokos"], tp: ["The Virgin Mary"], rx: "theotokos|virgin mary|marian|immaculate|assumption of|mother of god|ever-virgin"},
+  dead: {st: "purgatory", g: [], tp: ["Death", "Eternal life"], rx: "prayers? for the dead|purgator|requiem|the departed"},
+  purgatory: {st: "purgatory", g: ["indulgence"], tp: ["Judgment", "Death"], rx: "purgator|indulgence|intermediate state"},
   images: {g: ["iconoclasm"], tp: ["Idolatry"], rx: "icon|iconoclas|images|veneration of images"},
   liturgy: {g: ["azymes", "diptychs"], tp: ["Praise", "Prayer"], rx: "liturg|vernacular|missal|divine office|book of common prayer"},
   eschatology: {g: ["apocalyptic", "messiah", "adventism"], tp: ["The end times", "The second coming", "Judgment", "Hell"], rx: "millenn|second coming|eschatolog|end of the world|apocalyp|last judgment|rapture"}
 };
-function pageHtml(id){ var a = document.getElementById(id); if(!a) return ""; var s = a.querySelector(':scope > script[type="text/x-page"]'); return s ? s.textContent : a.innerHTML; }
 /* the matrix rows: {key: {name, go, note, cells: {C: "...", ...}}}, read from the episode's own table */
 var MX = null;
 function matrix(){

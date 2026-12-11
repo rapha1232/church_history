@@ -1,10 +1,9 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, esc = U.esc, tr = U.t;
 /* The Church Fathers (#ref-writers, #ref-writers~<writer>): data/FATHERS.json, built by tools/fathers_index.py from the
    Fathers' commentary on the Bible (bible/fath/), the people directory and the early Christian texts library. */
 var A = document.getElementById("ref-writers"), F = window.__FATHERS__; if(!A || !F) return;
-var $ = function(s, r){ return (r || document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var M = $("#wrMount", A), W = F.writers, BY = {}, P = (window.__X__ || {}).people || {}, IMG = window.__IMG__ || {}, EP = window.__EP__ || {};
 W.forEach(function(w){ BY[w.id] = w; });
 var ERAS = [[0, 199, "The first two centuries"], [200, 299, "The third century"], [300, 399, "The fourth century"], [400, 499, "The fifth century"], [500, 9998, "Later writers, and the medieval catena"], [9999, 99999, "Undated"]];
@@ -13,7 +12,6 @@ function bk(b){ if(DC[b]) return DC[b]; var X = window.HCCBibleX; try{ var n = X
 function dates(w){ return w.d[0] ? (w.d[1] === "w" ? "wrote " : "") + w.d[0] : ""; }
 function num(n){ return n.toLocaleString("en"); }
 /* the page's own wording in the reader's language (js/strings-more.js); names, titles and counts are filled in after */
-function tr(en, o){ var x = window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; return x.replace(/\{(\w+)\}/g, function(m, k){ return o && o[k] != null ? o[k] : m; }); }
 
 function list(){
   var h = '<p class="wr-how">'+esc(tr("Counts are the excerpts gathered for the Bible reader’s “Fathers on a passage”, from public-domain translations. Writers known mostly through Thomas Aquinas’ {ca} (a chain of quotations on the Gospels) are included with it.")).replace("{ca}", "<i>Catena Aurea</i>")+'</p>';

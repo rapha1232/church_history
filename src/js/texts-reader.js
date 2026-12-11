@@ -4,10 +4,7 @@
    the translators' notes, "Add to study" and "Copy citation". Route: #ref-fathers~<work>~<chapter>[~<section>]. */
 (function(){
 "use strict";
-var $ = function(s, r){ return (r || document).querySelector(s); };
-var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function toast(m){ if(window.HCCToast) HCCToast(m); }
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, toast = U.toast;
 var A = document.getElementById("ref-fathers"); if(!A) return;
 var AU = function(){ return window.HCCAuth || null; };
 

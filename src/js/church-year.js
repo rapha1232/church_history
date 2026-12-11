@@ -12,12 +12,12 @@
    rules are not included yet, rather than being given rules that are not theirs. */
 (function(root){
 "use strict";
+var U = typeof HCCUtil !== "undefined" ? HCCUtil : require("./util.js"), esc = U.esc, tr = U.t, day0 = U.day0;
 function westernEaster(y){ var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
   h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1;
   return new Date(y, mo - 1, da); }
 function orthodoxEaster(y){ var a = y % 4, b = y % 7, c = y % 19, d = (19 * c + 15) % 30, e = (2 * a + 4 * b - d + 34) % 7, mo = Math.floor((d + e + 114) / 31), da = ((d + e + 114) % 31) + 1;
   var j = new Date(y, mo - 1, da); j.setDate(j.getDate() + (Math.floor(y / 100) - Math.floor(y / 400) - 2)); return j; }   /* Julian date to Gregorian */
-function day0(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
 function add(d, n){ var x = day0(d); x.setDate(x.getDate() + n); return x; }
 function diff(a, b){ return Math.round((day0(a) - day0(b)) / 864e5); }
 function md(d){ return (d.getMonth() + 1) * 100 + d.getDate(); }
@@ -139,9 +139,7 @@ root.HCCChurchYear = API;
 
 /* ---------- on Today ---------- */
 var doc = root.document; if(!doc) return;
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 function trad(){ try{ return JSON.parse(localStorage.getItem("hcc.trad") || '""') || ""; }catch(e){ return ""; } }
-function tr(s){ return root.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
 var NAMES = {western: "", maronite: "Maronite", byzantine: "Orthodox", coptic: "Coptic"};
 function card(){
   var t = trad(), o = on(new Date(), t), who = NAMES[o.family] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "");

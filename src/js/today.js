@@ -6,8 +6,7 @@
    phones, grid order on wide screens). This script shows the one-time t("What moved") note (P1-08). */
 (function(){
 "use strict";
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+var U = HCCUtil, get = U.get, put = U.put;
 
 /* one-time note for readers who knew the old tabs */
 function whatMoved(){

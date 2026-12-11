@@ -1,17 +1,15 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, esc = U.esc, T = U.t;
 /* Places (#ref-places, #ref-places~<place>): a gazetteer built by tools/places.py (data/PLACES.json). The list can be
    searched and filtered by region; each place gathers its atlas notes, the episodes that name it, councils, people,
    the spread of Christianity, the chronology, "On this day" and pictures. */
 var A = document.getElementById("ref-places"), PL = window.__PLACES__; if(!A || !PL) return;
-var $ = function(s, r){ return (r || document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 function norm(s){ return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
 var P = PL.places, EP = window.__EP__ || {}, X = window.__X__ || {}, PEOPLE = X.people || {}, CO = (window.__X3__ || {}).councils || {}, IMG = window.__IMG__ || {},
     MAPS = ((window.__DATA__ || {}).maps) || {};
 var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 /* the reader's language: our translations of the page's strings (content/l10n/places) and of its labels (strings-more.js) */
-function T(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function Tf(x, v){ return T(x).replace("%s", v); }
 function px(x){ var m = window.HCCL10N && HCCL10N.places ? HCCL10N.places() : null; return x && m && m[x] || x; }
 function nm(k){ return px(P[k].n); }
