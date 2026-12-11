@@ -1133,6 +1133,42 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Studies: the same zip twice adds nothing; find, select, share a folder as a ZIP; a new folder is named in the app's sheet
+  {
+    const p = await page(browser, 'studies-list', PHONE);
+    await p.goto(URL + '#studies');
+    await p.waitForTimeout(1200);
+    const zip = path.join(__dirname, 'fixtures', 'studies.zip');
+    const imp = async () => { await (await p.$('input[type=file][data-st="import"]')).setInputFiles(zip); await p.waitForTimeout(800); };
+    await imp(); await p.click('.hcc-ask [data-ask="1"]'); await p.waitForTimeout(800);
+    const n1 = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.studies')).list.length);
+    await imp();
+    if (await p.$('.hcc-ask')) fail('studies-list', 'asked to import studies that are already here');
+    const n2 = await p.evaluate(() => JSON.parse(localStorage.getItem('hcc.studies')).list.length);
+    if (n2 !== n1) fail('studies-list', 're-importing the same zip added studies: ' + n1 + ' then ' + n2);
+    await p.fill('#stFind', 'second'); await p.waitForTimeout(200);
+    const shown = await p.$$eval('.st-list strong', x => x.map(e => e.textContent));
+    if (shown.join() !== 'Second fixture') fail('studies-list', 'find "second" shows ' + shown.join(' | '));
+    await p.fill('#stFind', 'zzzz-nothing'); await p.waitForTimeout(200);
+    if (!(await p.$('[data-st="clearfind"]'))) fail('studies-list', 'no "Show all" when nothing matches');
+    await p.click('[data-st="clearfind"]'); await p.waitForTimeout(200);
+    await p.click('[data-st="select"]'); await p.waitForTimeout(200);
+    await p.click('[data-st="selall"]'); await p.waitForTimeout(200);
+    if (await p.$$eval('[data-pick]:checked', x => x.length) !== n2) fail('studies-list', 'Select all did not select every study');
+    const [dl] = await Promise.all([p.waitForEvent('download', {timeout: 5000}).catch(() => null), p.click('[data-st="selzip"]')]);
+    if (!dl || !/\.zip$/.test(dl.suggestedFilename())) fail('studies-list', 'Share as a ZIP gave no zip');
+    await p.click('[data-st="select"]'); await p.waitForTimeout(200);
+    await p.click('[data-st="newfold"]'); await p.waitForTimeout(200);
+    if (!(await p.$('.hcc-ask #hccAskI'))) fail('studies-list', 'New folder does not ask in the app sheet');
+    else { await p.fill('#hccAskI', 'Kept'); await p.keyboard.press('Enter'); await p.waitForTimeout(300); }
+    const folds = await p.$$eval('.st-fold summary', x => x.map(e => e.textContent));
+    if (!folds.some(x => x.startsWith('Kept'))) fail('studies-list', 'new folder missing: ' + folds.join());
+    await p.click('.st-fold .st-list a'); await p.waitForTimeout(600);
+    if (!(await p.$('.st-bal'))) fail('studies-list', 'no balance line in a study');
+    if (!failures.some(x => x.startsWith('studies-list'))) console.log('  ok   studies-list');
+    await p.close();
+  }
+
   // Studies: a hostile study file runs no script and makes no javascript: link (BUG-01, BUG-02)
   {
     const p = await page(browser, 'studies-xss', PHONE);

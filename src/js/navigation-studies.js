@@ -362,34 +362,67 @@ function shortSide(i){ var s = CUR && CUR.sides[i]; return s ? s.label : (i ? "A
 
 /* ====================================================================== Studies: views */
 var STV = art("studies"), showSide = 0;
+/* the list: search, sort, folders, and a select mode for moving, sharing or deleting several studies at once */
+var FIND = "", SORT = "updated", SEL = null;
 function renderStudies(){
   if(!STV) return;
   var parts = hashId().split("~"), id = parts[1];
   if(id){ var s = find(id); if(s){ renderStudy(s); return; } }
   CUR = null;
-  var list = studies();
-  var html = '<p class="eyebrow">Your research</p><h2>Studies</h2><p class="lede">Gather the evidence on a question, for and against: Scripture, the Church Fathers, councils and documents, episodes and your own notes.</p>' +
-    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-st="new">'+svg("plus")+'New study</button><button type="button" class="btn-sm" data-st="ready">Ready-made studies</button><button type="button" class="btn-sm" data-st="newfold">New folder</button><label class="btn-sm">Import study files<input type="file" multiple accept="application/json,.json,application/zip,.zip" hidden data-st="import"></label></div>';
-  var fs = folders(), inF = {};
+  var none = !studies().length && !folders().length;
+  STV.innerHTML = '<p class="eyebrow">Your research</p><h2>Studies</h2><p class="lede">Gather the evidence on a question, for and against: Scripture, the Church Fathers, councils and documents, episodes and your own notes.</p>' +
+    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-st="new">'+svg("plus")+'New study</button><button type="button" class="btn-sm" data-st="ready">Ready-made studies</button><button type="button" class="btn-sm" data-st="newfold">New folder</button><label class="btn-sm">Import study files<input type="file" multiple accept="application/json,.json,application/zip,.zip" hidden data-st="import"></label>' +
+    (none ? "" : '<button type="button" class="btn-sm" data-st="select" aria-pressed="'+!!SEL+'">'+esc(t(SEL ? "Done" : "Select"))+'</button>') + '</div>' +
+    (none ? "" : '<div class="st-tools-row"><label class="vh" for="stFind">'+esc(t("Find a study"))+'</label><input id="stFind" type="search" placeholder="'+esc(t("Find a study"))+'" value="'+esc(FIND)+'" autocomplete="off">' +
+      '<label class="vh" for="stSort">'+esc(t("Sort"))+'</label><select id="stSort">' + [["updated", "Recently changed"], ["title", "Title"], ["size", "Most evidence"]].map(function(o){ return '<option value="'+o[0]+'"'+(SORT === o[0] ? " selected" : "")+'>'+esc(t(o[1]))+'</option>'; }).join("") + '</select></div>') +
+    '<div class="st-listbox"></div>';
+  renderList();
+}
+function size(s){ return s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0); }
+function renderList(){
+  var box = STV && $(".st-listbox", STV); if(!box) return;
+  var all = studies(), fs = folders(), inF = {}, q = U.norm(FIND.trim());
   fs.forEach(function(f){ inF[f.id] = 1; });
-  function rowsOf(l){ return '<ul class="st-list">' + l.map(function(s){
-      var a = s.sides[0] || {items: []}, b = s.sides[1] || {items: []};
-      return '<li><a href="#studies~'+esc(s.id)+'"><strong>'+esc(s.title)+'</strong>' + (s.overview ? '<span>'+esc(s.overview.length > 160 ? s.overview.slice(0, 157).replace(/\s\S*$/, "") + "…" : s.overview)+'</span>' : "") +
-        '<em>'+esc(a.label)+' '+a.items.length+' · '+esc(b.label)+' '+b.items.length+' · '+esc(new Date(s.updated || s.created).toLocaleDateString())+'</em></a></li>';
-    }).join("") + '</ul>'; }
-  if(!list.length && !fs.length){
+  var list = all.filter(function(s){ return !q || U.norm(s.title + " " + (s.overview || "")).indexOf(q) >= 0; });
+  list.sort(SORT === "title" ? function(x, y){ return x.title.localeCompare(y.title); } : SORT === "size" ? function(x, y){ return size(y) - size(x); } : function(x, y){ return (y.updated || y.created) - (x.updated || x.created); });
+  function row(s){
+    var a = s.sides[0] || {items: []}, b = s.sides[1] || {items: []};
+    var inner = '<strong>'+esc(s.title)+'</strong>' + (s.overview ? '<span>'+esc(s.overview.length > 160 ? s.overview.slice(0, 157).replace(/\s\S*$/, "") + "…" : s.overview)+'</span>' : "") +
+      '<em>'+esc(a.label)+' '+a.items.length+' · '+esc(b.label)+' '+b.items.length+' · '+esc(new Date(s.updated || s.created).toLocaleDateString())+'</em>';
+    return SEL ? '<li><label class="st-pick"><input type="checkbox" data-pick="'+esc(s.id)+'"'+(SEL[s.id] ? " checked" : "")+'><span class="st-pickb">'+inner+'</span></label></li>'
+               : '<li><a href="#studies~'+esc(s.id)+'">'+inner+'</a></li>';
+  }
+  function rowsOf(l){ return '<ul class="st-list">' + l.map(row).join("") + '</ul>'; }
+  var html = "", n = SEL ? Object.keys(SEL).length : 0;
+  if(SEL) html += '<div class="st-selbar" role="region" aria-label="'+esc(t("Selected studies"))+'"><b>'+esc(t(n === 1 ? "1 selected" : "{n} selected", {n: n}))+'</b>' +
+    '<label class="vh" for="stMoveTo">'+esc(t("Move to folder"))+'</label><select id="stMoveTo"'+(n ? "" : " disabled")+'><option value="">'+esc(t("Move to folder"))+'…</option><option value="__out">'+esc(t("Not in a folder"))+'</option>' + fs.map(function(f){ return '<option value="'+esc(f.id)+'">'+esc(f.name)+'</option>'; }).join("") + '<option value="__new">'+esc(t("New folder"))+'…</option></select>' +
+    '<button type="button" class="btn-sm" data-st="selzip"'+(n ? "" : " disabled")+'>'+esc(t("Share as a ZIP"))+'</button><button type="button" class="btn-sm st-del" data-st="seldel"'+(n ? "" : " disabled")+'>'+esc(t("Delete"))+'</button>' +
+    '<button type="button" class="btn-sm" data-st="selall">'+esc(t(n === list.length && n ? "Select none" : "Select all"))+'</button></div>';
+  if(!all.length && !fs.length){
     html += '<div class="st-empty"><h3>Start with a question</h3><p>For example: “Was the papacy part of the early Church?” Add the verses, Fathers and documents you find on each side as you read. Every verse menu, Fathers excerpt, document and episode has <b>Add to study</b>.</p><button type="button" class="btn-sm pri" data-st="new">New study</button></div>';
+  } else if(!list.length && q){
+    html += '<p class="ed21-empty">'+esc(t("No study matches “{q}”.", {q: FIND.trim()}))+' <button type="button" class="btn-sm" data-st="clearfind">'+esc(t("Show all studies"))+'</button></p>';
   } else {
     var loose = list.filter(function(s){ return !inF[s.folder]; });
     html += fs.map(function(f){
       var l = list.filter(function(s){ return s.folder === f.id; });
-      return '<details class="st-fold" data-fold="'+esc(f.id)+'"'+(f.shut ? "" : " open")+'><summary>'+esc(f.name)+' <small>'+l.length+'</small></summary>' +
-        '<div class="ed21-acts"><button type="button" class="btn-sm" data-st="renfold">Rename folder</button><button type="button" class="btn-sm" data-st="delfold">Delete folder</button></div>' +
+      if(q && !l.length) return "";
+      return '<details class="st-fold" data-fold="'+esc(f.id)+'"'+(f.shut && !q ? "" : " open")+'><summary>'+esc(f.name)+' <small>'+l.length+'</small></summary>' +
+        '<div class="ed21-acts"><button type="button" class="btn-sm" data-st="zipfold"'+(l.length ? "" : " disabled")+'>'+esc(t("Share folder"))+'</button><button type="button" class="btn-sm" data-st="renfold">Rename folder</button><button type="button" class="btn-sm" data-st="delfold">Delete folder</button></div>' +
         (l.length ? rowsOf(l) : '<p class="ed21-empty">No studies here yet. Open a study and choose this folder.</p>') + '</details>';
     }).join("") + (fs.length && loose.length ? '<h3 class="st-fh">Not in a folder</h3>' : "") + (loose.length ? rowsOf(loose) : "");
   }
-  STV.innerHTML = html;
+  box.innerHTML = html;
 }
+/* a study as the file "Share as a file" writes, and several as one ZIP (which "Import study files" reads back) */
+function studyFile(s){ var c = JSON.parse(JSON.stringify(s)); delete c.folder; return JSON.stringify({app: "church-history", kind: "study", v: 1, study: c}, null, 1); }
+function fileName(s){ return String(s || "").replace(/[\\\/:*?"<>|\u0000-\u001f]+/g, "-").trim().slice(0, 80) || "Studies"; }
+function shareZip(name, list){
+  var used = {};
+  var files = list.map(function(s){ var b = slug(s.title), k = b, i = 2; while(used[k]) k = b + "-" + i++; used[k] = 1; return [k + ".study.json", studyFile(s)]; });
+  download(fileName(name) + ".zip", "application/zip", U.zip(files));
+}
+function selected(){ return studies().filter(function(s){ return SEL && SEL[s.id]; }); }
 function threadsHTML(s, L){
   var seen = {};
   function node(id, depth){
@@ -403,6 +436,16 @@ function threadsHTML(s, L){
   Object.keys(L.at).forEach(function(id){ if(!seen[id]) html += node(id, 0); }); /* items caught in a loop of answers */
   return '<p class="st-tnote">Each claim with the answers given to it, and the answers to those answers.</p><ol class="st-thread st-root">' + (html || '<li class="ed21-empty">Nothing here yet.</li>') + '</ol>';
 }
+/* how much evidence each position has, and how much of it is answered: a count, never a verdict (CHARTER.md) */
+function balance(s, L){
+  var c = s.sides.map(function(sd){ return sd.items.length; }), ans = 0, open = 0;
+  s.sides.forEach(function(sd){ sd.items.forEach(function(it){ if(it.answers && L.at[it.answers]) ans++; if(!L.by[it.id]) open++; }); });
+  if(!c.some(Boolean)) return "";
+  var hi = Math.max.apply(null, c), lo = Math.min.apply(null, c);
+  return '<p class="st-bal">' + s.sides.map(function(sd, i){ return esc(sd.label) + ' <b>' + c[i] + '</b>'; }).join(" · ") +
+    ' · ' + esc(t(ans === 1 ? "1 answers another item" : "{n} answer another item", {n: ans})) + ' · ' + esc(t("{n} unanswered", {n: open})) +
+    (s.sides.length > 1 && hi >= 4 && lo * 2 < hi ? '<span class="st-bal-n">' + esc(t("One position has much less evidence so far. Each side’s own sources may be missing.")) + '</span>' : "") + '</p>';
+}
 function renderStudy(s){
   CUR = s;
   var L = links(s);
@@ -415,6 +458,7 @@ function renderStudy(s){
     '<label class="st-lab" for="stFold">Folder</label><select id="stFold" class="st-fsel"><option value="">'+esc(t("Not in a folder"))+'</option>' + folders().map(function(f){ return '<option value="'+esc(f.id)+'"'+(f.id === s.folder ? " selected" : "")+'>'+esc(f.name)+'</option>'; }).join("") + '<option value="__new">'+esc(t("New folder"))+'…</option></select>' +
     '<div class="ed21-acts st-tools"><button type="button" class="btn-sm pri" data-st="present">Present</button><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
     '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
+    balance(s, L) +
     (VIEW === "threads" ? threadsHTML(s, L) : '<div class="st-seg" role="tablist" aria-label="Positions">' + s.sides.map(function(sd, i){ return '<button type="button" role="tab" data-side="'+i+'" aria-selected="'+(i === showSide)+'">'+esc(sd.label)+' <small>'+sd.items.length+'</small></button>'; }).join("") + '</div>' +
     '<div class="st-cols" data-show="'+showSide+'">' + s.sides.map(function(sd, i){
       return '<section class="st-col" data-i="'+i+'"><header><label class="vh" for="stSide'+i+'">Position name</label><input id="stSide'+i+'" class="st-side" value="'+esc(sd.label)+'" data-stf="side" data-i="'+i+'"><span>'+sd.items.length+'</span></header>' +
@@ -443,6 +487,7 @@ function grow(ta){ if(!ta) return; ta.style.height = "auto"; ta.style.height = M
 /* field edits */
 var ft = {};   /* one timer per field, so moving to the next field does not drop an edit */
 if(STV) STV.addEventListener("input", function(e){
+  if(e.target.id === "stFind"){ FIND = e.target.value; renderList(); return; }
   var f = e.target.closest("[data-stf]"); if(!f || !CUR) return;
   if(f.tagName === "TEXTAREA") grow(f);
   var id = CUR.id, k = f.dataset.stf, val = f.value, i = +f.dataset.i; clearTimeout(ft[k + i]);
@@ -471,10 +516,23 @@ if(STV) STV.addEventListener("click", function(e){
   var b = e.target.closest("[data-st]"); if(!b || b.tagName === "INPUT") return;
   var a = b.dataset.st;
   if(a === "ready"){ openReady(); return; }
+  if(a === "select"){ SEL = SEL ? null : {}; renderStudies(); return; }
+  if(a === "clearfind"){ FIND = ""; renderStudies(); return; }
+  if(a === "selall"){ var vis = $$("[data-pick]", STV).map(function(x){ return x.dataset.pick; }), allOn = vis.length && vis.every(function(x){ return SEL[x]; }); SEL = {}; if(!allOn) vis.forEach(function(x){ SEL[x] = 1; }); renderList(); return; }
+  if(a === "selzip"){ var sl = selected(); if(sl.length) shareZip(sl.length === 1 ? sl[0].title : "Studies", sl); return; }
+  if(a === "seldel"){
+    var sd2 = selected(); if(!sd2.length) return;
+    HCCAsk({title: t(sd2.length === 1 ? "Delete 1 study?" : "Delete {n} studies?", {n: sd2.length}), text: "They are removed from this device. You can undo for a few seconds.", list: sd2.map(function(x){ return x.title; }), ok: t(sd2.length === 1 ? "Delete 1 study" : "Delete {n} studies", {n: sd2.length})}, function(y){
+      if(!y) return; var before = studies(); saveStudies(before.filter(function(x){ return !SEL[x.id]; })); SEL = {}; renderStudies();
+      toast(t(sd2.length === 1 ? "1 study deleted" : "{n} studies deleted", {n: sd2.length}), {action: "Undo", run: function(){ saveStudies(before); renderStudies(); }});
+    });
+    return;
+  }
   if(a === "newfold"){ askName("New folder", "", function(nm){ if(folderId(nm)) renderStudies(); }); return; }
   var fd = b.closest("[data-fold]");
-  if(fd && (a === "renfold" || a === "delfold")){
+  if(fd && (a === "renfold" || a === "delfold" || a === "zipfold")){
     var fs = folders(), fo = fs.filter(function(x){ return x.id === fd.dataset.fold; })[0]; if(!fo) return;
+    if(a === "zipfold"){ var inFo = studies().filter(function(x){ return x.folder === fo.id; }); if(inFo.length) shareZip(fo.name, inFo); return; }
     if(a === "renfold"){ askName("Rename folder", fo.name, function(nn){ if(nn){ fo.name = nn.slice(0, 80); saveFolders(fs); renderStudies(); } }); return; }
     var drop = function(){ saveFolders(fs.filter(function(x){ return x !== fo; })); renderStudies(); toast("Folder deleted"); };
     if(!window.HCCAsk) return drop();
@@ -487,7 +545,7 @@ if(STV) STV.addEventListener("click", function(e){
   if(a === "present"){ present(CUR); return; }
   if(a === "md"){ download(slug(CUR.title) + ".md", "text/markdown", toMD(CUR)); return; }
   if(a === "docx"){ if(window.HCCDocx && HCCDocx.save(slug(CUR.title) + ".docx", CUR.title, toDoc(CUR))) toast("Saved " + slug(CUR.title) + ".docx"); return; }
-  if(a === "share"){ download(slug(CUR.title) + ".study.json", "application/json", JSON.stringify({app: "church-history", kind: "study", v: 1, study: CUR}, null, 1)); return; }
+  if(a === "share"){ download(slug(CUR.title) + ".study.json", "application/json", studyFile(CUR)); return; }
   if(a === "delstudy"){ confirmDelete(CUR); return; }
   var li = b.closest(".st-it"); if(!li) return;
   var si = +li.dataset.si, ii = +li.dataset.ii, id = CUR.id;
@@ -520,6 +578,14 @@ if(STV) STV.addEventListener("toggle", function(e){
   if(fo && !fo.shut !== d.open){ fo.shut = !d.open; saveFolders(fs); }
 }, true);
 if(STV) STV.addEventListener("change", function(e){
+  var pk = e.target.closest("[data-pick]"); if(pk && SEL){ if(pk.checked) SEL[pk.dataset.pick] = 1; else delete SEL[pk.dataset.pick]; var keep = document.activeElement === pk; renderList(); if(keep){ var again = STV.querySelector('[data-pick="'+(window.CSS && CSS.escape ? CSS.escape(pk.dataset.pick) : pk.dataset.pick)+'"]'); if(again) again.focus(); } return; }
+  if(e.target.id === "stSort"){ SORT = e.target.value; renderList(); return; }
+  if(e.target.id === "stMoveTo"){
+    var mv = e.target.value, ids = SEL || {}; if(!mv) return;
+    var move = function(fid){ var l = studies(); l.forEach(function(x){ if(ids[x.id]){ if(fid) x.folder = fid; else delete x.folder; } }); saveStudies(l); renderList(); toast("Moved"); };
+    if(mv === "__new"){ askName("New folder", "", function(nm){ var fid = folderId(nm); if(fid) move(fid); else renderList(); }); return; }
+    move(mv === "__out" ? "" : mv); return;
+  }
   if(e.target.id === "stFold" && CUR){
     var v = e.target.value;
     var put1 = function(v){ CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR); };
