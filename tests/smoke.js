@@ -135,8 +135,11 @@ async function finish(browser) {
       const r = await p.evaluate(() => [document.querySelector('main > article.active').id, (document.querySelector('.tabbar.ed21-tabs [aria-current="true"]') || {dataset: {}}).dataset.sec]);
       if (r[0] !== id || r[1] !== tab) fail('tabs', '#' + h + ' shows ' + r[0] + ' with tab ' + r[1] + ' (want ' + id + ', ' + tab + ')');
     }
-    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(300);
-    if (await p.evaluate(() => location.hash) !== '#prayers') fail('tabs', 'Pray tab does not open #prayers');
+    // each tab keeps its place (js/flow.js): Pray goes back to the last Pray page (the calendar), a second tap to its first page
+    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(600);
+    if (await p.evaluate(() => location.hash) !== '#ref-calendar') fail('tabs', 'Pray tab does not return to #ref-calendar');
+    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(600);
+    if (await p.evaluate(() => location.hash) !== '#prayers') fail('tabs', 'a second tap on Pray does not open #prayers');
     await p.click('.tabbar.ed21-tabs [data-sec="you"]'); await p.waitForTimeout(300);
     const you = await p.$$eval('#you a[href]', x => x.map(a => a.getAttribute('href')));
     if (!['#ref-notebook', '#studies', '#ref-settings'].every(h => you.includes(h))) fail('tabs', 'You lacks ' + you.join(' '));

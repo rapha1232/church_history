@@ -194,7 +194,7 @@ function parentOf(id){
   if(sec === "settings") return "library";
   return "home";
 }
-var ROOTS = {home: 1, series: 1, bible: 1, studies: 1, library: 1};
+var ROOTS = {home: 1, today: 1, series: 1, bible: 1, studies: 1, library: 1, prayers: 1, you: 1}; /* the first page of each tab has no back arrow */
 function syncBack(){
   if(!top) return;
   var full = hashId(), id = full.split("~")[0], deep = !ROOTS[id] || (id === "studies" && full !== "studies");

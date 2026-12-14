@@ -442,6 +442,17 @@ and never on its own: the badge beside it names the colour in words.
 `--rule-strong` border and 12 px semibold UI text. A colour mark inside a badge is an `<i>` swatch, and the text
 always says what the colour means.
 
+## 10. Flow (December 2026)
+
+How moving around the app feels, after the patterns of daily-prayer apps such as Hallow and Ascension (their patterns, not their look). `src/js/flow.js`, `src/css/flow.css`.
+
+- **Each tab keeps its place.** Leaving a tab and coming back returns to the page and scroll position you left (for the session). Tapping the tab you are on goes to its first page; on its first page it scrolls to the top.
+- **Tab roots have no back arrow or page actions.** Today, Bible, Pray, Library and You are first pages.
+- **Page transitions.** Moving to another page uses View Transitions: forward slides in from the reading side, back the other way, a tab switch cross-fades; the top bar and tab bar stay still. Steps within one page (the next Bible chapter) do not animate. None with reduced motion or without browser support.
+- **Sheets close by pulling down** on phones (verse panel, pickers, dialogs), from the header or when their content is scrolled to the top. The verse panel shows a grab handle.
+- **Today leaves the day in sight.** On phones the season hero is shorter, so the greeting and Continue show on the first screen.
+- **Close buttons never leave the screen.** A sheet's header wraps its actions on phones; the close button is pinned to the corner.
+
 ## Sources
 
 - Creative Bloq, "Everything looks the same. Now what?": https://www.creativebloq.com/ai/everything-looks-the-same-now-what
