@@ -374,6 +374,7 @@ function render(){
       (we && we.eds ? '<div class="set-row"><span><b>' + esc(t("Bible for the widgets")) + '</b><small>' + esc(t("The verse widgets show the verse of the day in this edition, including one you added from a file. A widget can still be given its own in Customize widgets.")) + '</small></span><span class="set-b"><select id="setWidEd" style="width:100%;max-width:100%;min-width:0" aria-label="' + esc(t("Bible for the widgets")) + '">' +
         we.eds.map(function(e){ return '<option value="' + esc(e[0]) + '"' + (e[0] === we.def ? " selected" : "") + '>' + esc(e[1] + " · " + e[2]) + '</option>'; }).join("") + '</select></span></div>' : ''));
   }
+  if(has("openNative")) h += section("Native app preview", '<div class="set-row"><span><small>' + esc(t("The app is being rebuilt as a native Android app, one screen at a time. Try the screens that are ready; everything else opens here as before.")) + '</small></span><span class="set-b"><button type="button" class="btn-sm pri" data-do="native">' + esc(t("Open Today")) + '</button></span></div>');
   if(has("checkUpdate")){
     var self = true; try{ self = APP.canSelfUpdate(); }catch(e){}
     var v = ""; try{ v = APP.appVersion(); }catch(e){}
@@ -402,6 +403,7 @@ document.addEventListener("click", function(e){
   var d = b.dataset.do;
   if(d === "bk-save") saveFile();
   else if(d === "widgets") APP.openWidgets();
+  else if(d === "native") APP.openNative();
   else if(d === "upd") APP.checkUpdate();
   else if(d === "pack-get"){ packProg[b.dataset.k] = {pack: b.dataset.k, done: 0, total: 1}; render(); APP.packDownload(b.dataset.k); }
   else if(d === "pack-rm"){ APP.packRemove(b.dataset.k); render(); }

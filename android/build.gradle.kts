@@ -2,6 +2,7 @@
 plugins {
     id("com.android.application") version "8.13.0"
     id("org.jetbrains.kotlin.android") version "2.2.20"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.2.20"
 }
 
 fun prop(name: String): String? = (project.findProperty(name) as String?) ?: System.getenv(name)
@@ -50,7 +51,7 @@ android {
         }
     }
 
-    buildFeatures { buildConfig = true }
+    buildFeatures { buildConfig = true; compose = true }
     androidResources { noCompress += listOf("webp", "woff2", "json") }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -70,6 +71,10 @@ kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarg
 
 dependencies {
     implementation("androidx.webkit:webkit:1.18.0")
+    // the native screens (Jetpack Compose), replacing the web page one screen at a time
+    implementation(platform("androidx.compose:compose-bom:2025.12.00"))
+    implementation("androidx.compose.material3:material3")
+    implementation("androidx.activity:activity-compose:1.11.0")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
 }
