@@ -1,33 +1,10 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, tt = U.t, esc = U.esc, active = U.active, load = U.get, save = U.put, haptic = U.haptic, download = function(n, m, x){ U.saveFile(n, m, x, true); };
 var X = window.__X__||{}, EP = window.__EP__||{}, IMG = window.__IMG__||{};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 var APP = window.HCCApp || null;
-function tt(en){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(en) : en; }
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function active(){ return $("main article.active"); }
-function haptic(k){ try{ if(APP && APP.haptic) APP.haptic(k||"tick"); else if(navigator.vibrate && k==="strong") navigator.vibrate(12); }catch(e){} }
 window.__haptic = haptic;
-function load(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function save(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function download(name, mime, text){
-  if(APP && APP.saveFile){ try{ APP.saveFile(name, mime, text); return; }catch(e){} }
-  if(window.claude && window.claude.use){
-    window.claude.use("downloads").then(function(dl){
-      if(dl) return dl.save({filename:name, data:text}).catch(function(err){ if(err && err.code !== "declined") alert("This file could not be saved here."); });
-      blobSave(name, mime, text);
-    }, function(){ blobSave(name, mime, text); });
-    return;
-  }
-  blobSave(name, mime, text);
-}
-function blobSave(name, mime, text){
-  var b = new Blob([text], {type:mime}), a = document.createElement("a");
-  a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click();
-  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
-}
 var bar = 58;
 
 /* ---------- haptics on primary actions ---------- */

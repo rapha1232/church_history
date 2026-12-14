@@ -4,10 +4,9 @@
    States: available, allow, progress, installing, aborted, cancelled, failed, key, latest, offline, store. */
 (function(){
 "use strict";
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
+var U = HCCUtil, t = U.t, APP = U.app();
 function has(f){ try{ return !!(APP && typeof APP[f] === "function"); }catch(e){ return false; } }
 if(!has("updateStart")) return;
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
 function mb(n){ return (n / 1048576).toLocaleString(lang(), {maximumFractionDigits: 1, minimumFractionDigits: 1}); }
 function lang(){ var l = window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; return l === "ar" ? "ar-SY-u-nu-latn" : l; }

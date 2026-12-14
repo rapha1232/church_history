@@ -1,13 +1,7 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, get = U.get, put = U.put, haptic = U.haptic, ymd = U.ymd, dayDiff = U.dayDiff, APP = U.app();
 var M = window.__BIBMAN__, VOTD = window.__VOTD__ || [];
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function haptic(k){ try{ if(APP) APP.haptic(k||"tick"); }catch(e){} }
 var art = $("#bible"); if(!M || !art) return;
 var ED = {}; M.eds.forEach(function(e){ ED[e.id] = e; e.idx = {}; e.books.forEach(function(b, i){ e.idx[b[0]] = i; }); });
 var POETRY = {PSA:1, PRO:1, JOB:1, SOL:1, LAM:1, ECC:1, PSX:1, PRM:1};
@@ -699,8 +693,6 @@ var LANGEN = {lxxg:1, grk:1, vul:1};
 function isEnglish(src){ return !LANGEN[src]; }
 function srcOf(ed, b){ var e = ED[ed]; return e && e.idx[b] != null ? e.books[e.idx[b]][1] : null; }
 function normT(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[ς]/g, "σ").replace(/[’'`]/g, "").replace(/æ/g, "ae").replace(/œ/g, "oe"); }
-function ymd(d){ return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
-function dayDiff(a, b){ return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 864e5); }
 function goEng(b, c, v){ var ed = ED[st.ed].idx[b] != null ? st.ed : edFor(b); go(ed, b, xchap(ed, b, c), v || 0); }
 
 /* ---------- tools strip ---------- */

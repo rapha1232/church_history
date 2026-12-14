@@ -45,36 +45,10 @@ var FILES = function(title, blocks){ return [
   ["word/document.xml", document(title, blocks)]
 ]; };
 
-/* ---------- a stored ZIP ---------- */
-var CRC = (function(){ var t = new Uint32Array(256); for(var n = 0; n < 256; n++){ var c = n; for(var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
-function crc32(b){ var c = 0xFFFFFFFF; for(var i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
-function zip(files){
-  var enc = new TextEncoder(), parts = [], central = [], off = 0;
-  function u16(v){ return [v & 255, (v >>> 8) & 255]; } function u32(v){ return [v & 255, (v >>> 8) & 255, (v >>> 16) & 255, (v >>> 24) & 255]; }
-  files.forEach(function(f){
-    var name = enc.encode(f[0]), data = enc.encode(f[1]), crc = crc32(data);
-    var head = [].concat(u32(0x04034b50), u16(20), u16(0x0800), u16(0), u16(0), u16(0x21), u32(crc), u32(data.length), u32(data.length), u16(name.length), u16(0));
-    parts.push(new Uint8Array(head), name, data);
-    central.push([].concat(u32(0x02014b50), u16(20), u16(20), u16(0x0800), u16(0), u16(0), u16(0x21), u32(crc), u32(data.length), u32(data.length), u16(name.length), u16(0), u16(0), u16(0), u16(0), u32(0), u32(off)), name);
-    off += head.length + name.length + data.length;
-  });
-  var cstart = off, csize = 0;
-  central.forEach(function(c, i){ if(i % 2 === 0){ parts.push(new Uint8Array(c)); csize += c.length; } else { parts.push(c); csize += c.length; } });
-  parts.push(new Uint8Array([].concat(u32(0x06054b50), u16(0), u16(0), u16(files.length), u16(files.length), u32(csize), u32(cstart), u16(0))));
-  var total = parts.reduce(function(n, p){ return n + p.length; }, 0), out = new Uint8Array(total), at = 0;
-  parts.forEach(function(p){ out.set(p, at); at += p.length; });
-  return out;
-}
-function b64(bytes){ var s = ""; for(var i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(s); }
 var MIME = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
 window.HCCDocx = {
-  build: function(title, blocks){ return zip(FILES(title, blocks)); },
+  build: function(title, blocks){ return HCCUtil.zip(FILES(title, blocks)); },
   /* save it: in the Android app through the bridge, elsewhere as a download */
-  save: function(name, title, blocks){
-    var bytes = zip(FILES(title, blocks)), APP = window.HCCApp && HCCApp.isApp ? HCCApp : null;
-    if(APP && APP.saveFileB64){ try{ APP.saveFileB64(name, MIME, b64(bytes)); return true; }catch(e){} }
-    var a = window.document.createElement("a"); a.href = URL.createObjectURL(new Blob([bytes], {type: MIME})); a.download = name;
-    window.document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000); return true;
-  }
+  save: function(name, title, blocks){ return HCCUtil.saveFile(name, MIME, HCCUtil.zip(FILES(title, blocks)), true); }
 };
 })();

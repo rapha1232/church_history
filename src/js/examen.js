@@ -6,9 +6,7 @@
    chosen is kept, as hcc.examen. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
+var U = HCCUtil, $ = U.$, esc = U.esc, t = U.t;
 var KEY = "hcc.examen";
 var IGN = [   /* Mullan (1914), "Method for making the General Examen", word for word */
   ["First Point", "The first Point is to give thanks to God our Lord for the benefits received."],

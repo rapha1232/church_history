@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, get = U.get, put = U.put, hap = U.haptic, toast = U.toast, norm = U.norm, dayNo = U.dayNo, APP = U.app();
 /* The Prayers page (#prayers): public-domain prayers from many traditions, sorted by theme (morning, night,
    meals, the sick, anxiety, asking, praise…). A prayer for the hour, search, filters by theme and tradition,
    saved prayers, a quiet full-screen view, share cards, a personal prayer list (requests and answers), and
@@ -7,15 +8,6 @@
    Prayers from the Bible are stored as references and shown in the reader's default edition.
    Saved under hcc.prayers.* so they are in the backup file. */
 var P = window.__PRAYERS__; if(!P) return;
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function hap(){ try{ if(APP) APP.haptic("tick"); }catch(e){} }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
-function norm(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[’']/g,""); }
 var TH = {}, TR = {}, BY = {};
 P.themes.forEach(function(t){ TH[t[0]] = t; });
 P.trads.forEach(function(t){ TR[t[0]] = t; });
@@ -54,7 +46,6 @@ if(!art || !mount) return;
 /* ---------- the hour ---------- */
 function hourTheme(d){ var h = (d || new Date()).getHours(); return h < 5 ? "night" : h < 11 ? "morning" : h < 14 ? "midday" : h < 18 ? "evening" : h < 21 ? "evening" : "night"; }
 var HOURNAME = {morning: "this morning", midday: "midday", evening: "this evening", night: "tonight"};
-function dayNo(){ var d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
 function forHour(){ var th = hourTheme(), L = P.list.filter(function(p){ return p.th.indexOf(th) >= 0 && p.x && p.x.length < 900; }); return L.length ? L[dayNo() % L.length] : P.list[0]; }
 
 /* ---------- text ---------- */

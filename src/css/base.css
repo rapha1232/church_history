@@ -266,3 +266,7 @@ dl.glossary dd{margin:.1em 0 0 0}
 
 table.matrix td:first-child{min-width:170px}
 table.matrix td{min-width:120px}
+
+/* the skip link: off screen until it has keyboard focus */
+a.iconbtn.skip-link{position:absolute;left:-9999px}
+a.iconbtn.skip-link:focus{left:8px;top:8px;z-index:99}

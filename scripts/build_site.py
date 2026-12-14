@@ -23,13 +23,18 @@ Lazy pages: to make the app start faster, every episode and season page (LAZY_PA
 its contents kept as text in <script type="text/x-page">; js/pages-lazy.js turns a page into HTML the first time it
 is needed (when it is opened, searched or printed). HCC_EAGER=1 builds every page as plain HTML, for comparison.
 
+Content-Security-Policy: with_csp(page) puts a <meta> policy after <meta charset> that lets only the page's own
+inline scripts run (each by its SHA-256 hash) and scripts from the app's own files, so script smuggled in through a
+shared file cannot run, and nothing is sent to another site. Inline event handlers (onclick="…") are therefore not
+allowed in src/. A script that changes the page afterwards (build_pwa.py, prepare_assets.py) calls with_csp again.
+
 A directive's file list may span several lines. Other comments in the template are notes for editors and are
 left out of the built page (comments inside partials, pages, CSS and JS are kept).
 
 Every file in src/css, src/js, src/data, src/partials and src/pages must be used exactly once, so nothing is
 forgotten or included twice. The build is deterministic: the same sources always give the same page.
 """
-import json, os, re, sys
+import base64, hashlib, json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SRC = os.path.join(ROOT, 'src')
@@ -132,10 +137,29 @@ def build(src=SRC):
     return page
 
 
+FONTS = 'https://fonts.googleapis.com https://fonts.gstatic.com'
+CSP = ("default-src 'self' file:; script-src 'self' file: %(hashes)s; style-src 'self' file: 'unsafe-inline' " + FONTS +
+       "; font-src 'self' file: data: " + FONTS + "; img-src 'self' file: data: blob:; media-src 'self' file: blob:"
+       "; connect-src 'self' file: data: blob:; frame-src 'self' file: blob: about:; worker-src 'self'"
+       "; object-src 'none'; base-uri 'none'; form-action 'none'")
+
+
+def with_csp(page):
+    """The page with a Content-Security-Policy <meta> for its inline scripts as they are now."""
+    page = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>', '', page)
+    if re.search(r'<[a-z][^>]*\son[a-z]+="', page, re.I):
+        raise BuildError('an inline event handler (on...="...") would be blocked by the Content-Security-Policy: '
+                         + re.search(r'<[a-z][^>]*\son[a-z]+="[^"]{0,40}', page, re.I).group(0))
+    hashes = sorted({"'sha256-%s'" % base64.b64encode(hashlib.sha256(x.encode('utf-8')).digest()).decode()
+                     for x in re.findall(r'<script>(.*?)</script>', page, re.S)})
+    meta = '<meta http-equiv="Content-Security-Policy" content="%s">' % (CSP % {'hashes': ' '.join(hashes)})
+    return page.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + meta, 1)
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else OUT
     try:
-        page = build()
+        page = with_csp(build())
     except BuildError as e:
         sys.exit('build_site: %s' % e)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)

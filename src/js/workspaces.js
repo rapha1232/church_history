@@ -7,15 +7,10 @@
    into backups with the other hcc.* keys. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
+var U = HCCUtil, $ = U.$, esc = U.esc, get = U.get, put = U.put, toast = U.toast, uid = U.uid;
 var KEY = "hcc.workspaces", CUR = "hcc.ws.cur", MAX = 12;
 function all(){ var w = get(KEY, []); return Array.isArray(w) ? w : []; }
 function save(W){ if(!put(KEY, W)) toast("Could not save: this device's storage is full"); }
-function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
 function byId(id){ return all().filter(function(w){ return w.id === id; })[0] || null; }
 
 /* what the page in view is called: its title, with the passage or the item it shows */

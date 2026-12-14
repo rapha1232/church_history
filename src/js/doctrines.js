@@ -4,9 +4,7 @@
    text in the app. Data: site/bible/doctrines.js, built and checked by tools/doctrines.py. */
 (function(){
 "use strict";
-var $ = function(s, r){ return (r || document).querySelector(s); };
-var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc;
 var A = document.getElementById("ref-doctrines"); if(!A) return;
 var M = $(".dt-mount", A), B = function(){ return window.HCCBible || {}; };
 var DATA = null, wait = [], cur = "";

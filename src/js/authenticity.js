@@ -4,7 +4,7 @@
    Studies. Kinds: genuine · debated (genuine but with a live scholarly question) · disputed · spurious. */
 (function(){
 "use strict";
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, esc = U.esc;
 
 var KIND = {genuine: "Genuine", debated: "Genuine, with open questions", disputed: "Disputed", spurious: "Not authentic"};
 var BMCR = {t: "Bryn Mawr Classical Review 2020.10.39 (on the Ignatius debate)", u: "https://bmcr.brynmawr.edu/?p=49314"};

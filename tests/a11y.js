@@ -25,7 +25,7 @@ const KNOWN = [];
   const browser = await chromium.launch();
   const found = [], report = process.env.A11Y_REPORT === '1';
   for (const theme of THEMES) for (const vp of [PHONE, DESK]) for (const hash of ROUTES) {
-    const p = await browser.newPage({ viewport: vp });
+    const p = await browser.newPage({ viewport: vp, bypassCSP: true });
     await p.addInitScript(t => { try { const [th, lk] = t.split(':'); localStorage.setItem('hcc.onb', '1'); localStorage.setItem('hcc.ia2', 'true'); localStorage.setItem('theme', th); if (lk) localStorage.setItem('hcc.look', JSON.stringify(lk)); } catch (e) {} }, theme);
     await p.goto(URL + hash);
     await p.waitForTimeout(1500);

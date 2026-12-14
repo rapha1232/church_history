@@ -7,12 +7,10 @@
    matches, the episode's own summary is shown and marked as such. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+var U = HCCUtil, $ = U.$, esc = U.esc, norm = U.norm, pageHtml = U.pageHtml;
 var X = (window.__X__ || {}).people || {}, PL = (window.__PLACES__ || {}).places || {}, EP = window.__EP__ || {}, ORDER = (window.__DATA__ || {}).order || [];
 var art = document.getElementById("ref-threads"), mount = art && $("#thMount", art); if(!mount) return;
 var POS = {}; ORDER.forEach(function(id, i){ POS[id] = i; });
-function norm(s){ return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
 /* every thread: people and places */
 var ALL = Object.keys(X).map(function(id){ var p = X[id]; return {id: id, k: "p", n: p.name, d: p.d || "", s: p.sum || "", ep: p.ep || [], b: p.b}; })
   .concat(Object.keys(PL).map(function(id){ var p = PL[id]; return {id: "pl-" + id, pid: id, k: "pl", n: p.n, d: "Place", s: (p.t && p.t[0] && p.t[0][0]) || "", ep: (p.ep || []).map(function(e){ return e[0]; })}; }))
@@ -28,7 +26,6 @@ function words(x){
   else if(parts.length) out.push(parts[parts.length - 1]);
   return out.filter(function(w, i, a){ return w.length > 3 && a.indexOf(w) === i; });
 }
-function pageHtml(id){ var a = document.getElementById(id); if(!a) return ""; var s = a.querySelector(':scope > script[type="text/x-page"]'); return s ? s.textContent : a.innerHTML; }
 function paras(html){
   /* the narrative only: no notes section, citations, footnote markers or evidence buttons */
   var cutAt = html.search(/<section class="notes/); if(cutAt >= 0) html = html.slice(0, cutAt);   /* notes, sources and the verification register close every episode */

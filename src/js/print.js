@@ -1,14 +1,9 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, t = U.t, toast = U.toast, APP = U.app(), slug = function(s){ return U.slug(s, "page"); };
 /* Print or save as PDF (the button next to Bookmark on every episode and reference page).
    In a browser: print the current page alone, in the light theme, with folded sections opened and a title at the top.
    In the Android app (the WebView has no window.print): save the page as a standalone HTML file to print from there. */
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var APP = window.HCCApp && window.HCCApp.isApp ? window.HCCApp : null;
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m){ if(window.HCCToast) HCCToast(m); }
 function current(){ return $("main > article.active"); }
 function heading(a){
   var title = a.dataset.title || (a.querySelector("h1,h2") || {}).textContent || "", sub = a.dataset.ep ? a.dataset.ep : (a.querySelector(".eyebrow") || {}).textContent || "";
@@ -47,7 +42,6 @@ function standalone(a){
     '<p class="k">History of the Christian Church' + (h.sub ? ' · ' + esc(h.sub) : "") + '</p><h1>' + esc(h.title) + '</h1>' + c.innerHTML +
     '<footer>Saved from History of the Christian Church on ' + esc(new Date().toLocaleDateString()) + '.</footer></body></html>';
 }
-function slug(s){ return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "page"; }
 function go(){
   var a = current(); if(!a) return;
   if(APP && APP.saveFile){ try{ APP.saveFile(slug(heading(a).title) + ".html", "text/html", standalone(a)); toast(t("Saved. Open the file to print it or save it as PDF.")); }catch(e){ toast(t("Could not save the page")); } return; }

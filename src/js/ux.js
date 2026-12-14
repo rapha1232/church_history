@@ -1,11 +1,7 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, get = U.get, put = U.put, esc = U.esc, tr = U.t;
 /* Edition 20: UX. Feedback with undo, back keeps your place, resume an episode, a useful empty search. */
-var $ = function(s,r){return (r||document).querySelector(s)};
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function tr(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
 
 /* ---------- toast: short confirmation, optional action (Undo, View) ---------- */
 var toast = document.createElement("div"); toast.className = "hcc-toast"; toast.setAttribute("role","status"); toast.setAttribute("aria-live","polite");
@@ -23,21 +19,35 @@ toast.addEventListener("pointerenter", function(){ clearTimeout(tT); });
 toast.addEventListener("pointerleave", function(){ tT = setTimeout(hide, 1800); });
 addEventListener("hashchange", function(){ setTimeout(hide, 0); });
 
-/* ---------- ask: the app's own confirmation sheet (instead of the browser's confirm()) ----------
-   HCCAsk({title, text, list: [..], ok: "Merge", cancel: "Cancel"}, function(yes){ ... }) */
+/* ---------- ask: the app's own confirmation sheet (instead of the browser's confirm() and prompt()) ----------
+   HCCAsk({title, text, list: [..], ok: "Merge", cancel: "Cancel"}, function(yes){ ... })
+   alt: "Keep both" adds a third choice; the answer is then true, false or "alt".
+   input: {label, value} asks for a line of text; the answer is the text (trimmed), or false if cancelled or empty. */
 window.HCCAsk = function(o, cb){
-  o = o || {}; var back = document.activeElement, done = false;
+  o = o || {}; var back = document.activeElement, done = false, inp = o.input;
   var w = document.createElement("div"); w.className = "ed21-dlg hcc-ask";
   w.innerHTML = '<div class="ed21-scrim" data-ask="0"></div><div class="ed21-panel" role="alertdialog" aria-modal="true" aria-labelledby="hccAskT" aria-describedby="hccAskB">' +
     '<div class="ed21-ph"><h3 id="hccAskT">'+esc(tr(o.title || ""))+'</h3></div><div class="ed21-body" id="hccAskB">' +
     (o.text ? '<p>'+esc(tr(o.text))+'</p>' : "") + (o.list && o.list.length ? '<ul>'+o.list.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>' : "") +
-    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-ask="1">'+esc(tr(o.ok || "Continue"))+'</button>'+(o.cancel === false ? "" : '<button type="button" class="btn-sm" data-ask="0">'+esc(tr(o.cancel || "Cancel"))+'</button>')+'</div></div></div>';
+    (inp ? '<label class="st-lab" for="hccAskI">'+esc(tr(inp.label || ""))+'</label><input id="hccAskI" class="hcc-ask-in" maxlength="'+(inp.max || 120)+'" autocomplete="off" value="'+esc(inp.value || "")+'">' : "") +
+    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-ask="1">'+esc(tr(o.ok || "Continue"))+'</button>' +
+    (o.alt ? '<button type="button" class="btn-sm" data-ask="alt">'+esc(tr(o.alt))+'</button>' : "") +
+    (o.cancel === false ? "" : '<button type="button" class="btn-sm" data-ask="0">'+esc(tr(o.cancel || "Cancel"))+'</button>')+'</div></div></div>';
   document.body.appendChild(w);
-  function end(v){ if(done) return; done = true; w.remove(); document.removeEventListener("keydown", key, true); try{ back && back.focus && back.focus(); }catch(e){} cb && cb(v); }
-  function key(e){ if(e.key === "Escape"){ e.stopPropagation(); end(false); } if(e.key === "Tab"){ var f = [].slice.call(w.querySelectorAll("button")); var i = f.indexOf(document.activeElement); if(e.shiftKey && i <= 0){ e.preventDefault(); f[f.length-1].focus(); } else if(!e.shiftKey && i === f.length-1){ e.preventDefault(); f[0].focus(); } } }
+  var field = w.querySelector("#hccAskI");
+  function end(v){
+    if(done) return; done = true;
+    if(field) v = v === "1" && field.value.trim() ? field.value.trim() : false; else v = v === "alt" ? "alt" : v === "1";
+    w.remove(); document.removeEventListener("keydown", key, true); try{ back && back.focus && back.focus(); }catch(e){} cb && cb(v);
+  }
+  function key(e){
+    if(e.key === "Escape"){ e.stopPropagation(); end("0"); }
+    if(e.key === "Enter" && e.target === field){ e.preventDefault(); end("1"); }
+    if(e.key === "Tab"){ var f = [].slice.call(w.querySelectorAll("button,input")), i = f.indexOf(document.activeElement); if(e.shiftKey && i <= 0){ e.preventDefault(); f[f.length-1].focus(); } else if(!e.shiftKey && i === f.length - 1){ e.preventDefault(); f[0].focus(); } }
+  }
   document.addEventListener("keydown", key, true);
-  w.addEventListener("click", function(e){ var b = e.target.closest("[data-ask]"); if(b) end(b.dataset.ask === "1"); });
-  setTimeout(function(){ var b = w.querySelector('[data-ask="1"]'); if(b) b.focus(); }, 30);
+  w.addEventListener("click", function(e){ var b = e.target.closest("[data-ask]"); if(b) end(b.dataset.ask); });
+  setTimeout(function(){ var b = field || w.querySelector('[data-ask="1"]'); if(b){ b.focus(); if(field) field.select(); } }, 30);
 };
 
 /* ---------- storage full: say so, and offer a backup (js/head/sync-clock.js raises the event) ---------- */
@@ -46,6 +56,10 @@ addEventListener("hcc:storage-full", function(){
   if(Date.now() - fullShown < 60000) return; fullShown = Date.now();
   HCCToast("This device’s storage for the app is full, so your last change was not saved.", {action: "Back up now", ms: 9000, run: function(){ location.hash = "ref-settings"; setTimeout(function(){ var el = document.getElementById("setSync"); if(el) el.scrollIntoView({block: "start"}); }, 300); }});
 });
+
+/* the back-to-top button, and search forms that filter in place (no inline handlers: see the Content-Security-Policy in scripts/build_site.py) */
+document.addEventListener("click", function(e){ if(e.target.closest(".totop")){ e.preventDefault(); window.scrollTo(0, 0); } });
+document.addEventListener("submit", function(e){ if(e.target.closest("form[role=search]")) e.preventDefault(); });
 
 /* bookmarks: say what happened and where to find it */
 var mb = $("#markBtn");

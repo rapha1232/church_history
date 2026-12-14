@@ -1,8 +1,7 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, hashId = U.hashId, esc = U.esc;
 var D = window.__DATA__;
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var store = {get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}, set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 var articles = $$("main article");
 var byId = {}; articles.forEach(function(a){byId[a.id]=a});
@@ -35,7 +34,6 @@ function show(id, scrollTarget){
   document.body.classList.remove("navopen");
   hidePop();
 }
-function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h; }
 function route(){ var h = hashId() || "home"; show(h, h); }
 window.addEventListener("hashchange", route);
 document.addEventListener("click", function(e){
@@ -372,7 +370,6 @@ function drawFilioque(el){
   el.innerHTML = s+'</svg>';
 }
 
-function esc(s){ return String(s).replace(/[&<>"]/g, function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
 
 route();
 renderMarks();

@@ -7,13 +7,7 @@
    follows along, highlighting the verse the app reports and turning the chapter when the app moves on. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m){ if(window.HCCToast) HCCToast(m); }
+var U = HCCUtil, $ = U.$, $$ = U.$$, get = U.get, put = U.put, esc = U.esc, t = U.t, toast = U.toast;
 var SS = window.speechSynthesis, tools = $("#bibTools"), view = $("#bibView");
 if(!tools || !view) return;
 

@@ -1,19 +1,14 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc, get = U.get, put = U.put, tr = U.t;
 /* Saints and feasts (#ref-calendar) and the saint of the day on the home page. Data: data/SAINTS.json.
    Fixed feasts: [month, day, name, traditions, note, link]. Movable: [base, offset, name, traditions, note, link]
    where base is W (Western Easter), E (Orthodox Pascha), SUN ("month-nth-weekday": nth Sunday of a month), ADV (Advent Sunday)
    or NEAR ("month-day": the Sunday nearest that date). Coptic and Ethiopian feasts (alex): [month 1-13, day, name, traditions, note,
    link, "J" = kept on its Julian date] in the Alexandrian calendar, turned into civil dates for each year. */
 var S = window.__SAINTS__, X = (window.__X__ || {}).people || {};
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]}); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 if(!S) return;
 /* the reader's language: names and notes from content/l10n/saints (through HCCL10N.saints), dates by Intl */
-function tr(x){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(x) : x; }
 function sx(x){ var m = window.HCCL10N && HCCL10N.saints ? HCCL10N.saints() : null; return x && m && m[x] || x; }
 function noteOf(r){ var n = r.note ? sx(r.note) : ""; return r.nat ? (n ? n + " " : "") + "(" + r.nat + ")" : n; }
 function loc(){ var l = window.HCCSettings && HCCSettings.lang ? HCCSettings.lang() : "en"; return {es: "es", pt: "pt-PT", fr: "fr", ar: "ar-LB-u-nu-latn"}[l] || ""; }

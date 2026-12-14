@@ -41,8 +41,14 @@ or if a page's id doesn't match its file name. Nothing can be forgotten or inclu
 **Add a feature.** Create `css/<feature>.css` and/or `js/<feature>.js` and list them in `index.html`. Put the
 stylesheet before `design.css` unless it must override the design layer, and the script after anything it
 uses (for example after `js/bible.js` if it calls `window.HCCBible`). Follow the existing features:
-wrap the script in `(function(){ "use strict"; … })();`, expose only what other scripts need on `window.HCC…`,
-and read `DESIGN.md` before choosing colours, type or components.
+wrap the script in `(function(){ "use strict"; … })();`, take shared helpers from `js/util.js` in one line
+(`var U = HCCUtil, esc = U.esc, $ = U.$;`: escaping, storage, translation, toasts, dates, saving files, ZIP) instead of
+writing your own, expose only what other scripts need on `window.HCC…`,
+and read `DESIGN.md` before choosing colours, type or components. Don't write inline event handlers (`onclick="…"`):
+the page's Content-Security-Policy blocks them, and the build refuses them (see `scripts/build_site.py`).
+
+**Add a kind of study evidence.** Add it to `KIND` in `js/navigation-studies.js` (its name, words, view, form and
+check) and to `TYPES` and `item()` in `js/schema.js`, which cleans imported study files.
 
 **Change data.** Edit the JSON in `data/`. If the data comes from a generator in `tools/`, change the
 generator instead and run it again.

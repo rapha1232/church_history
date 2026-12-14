@@ -6,7 +6,7 @@ R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')) + '/'
 OUT = (sys.argv[1].rstrip('/') + '/') if len(sys.argv) > 1 else R + 'pwa/'
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 sys.path.insert(0, R + 'scripts')
-from build_site import build
+from build_site import build, with_csp
 s = build()  # the page, built from src/
 s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
@@ -122,7 +122,7 @@ function card(){
 setTimeout(card, 500); addEventListener("hashchange", function(){ setTimeout(card, 100); });
 })();</script>''' % {'files': json.dumps(files), 'mb': round(total / 1e6), 'neds': WORDS.get(NEDS, NEDS)}
 k = s.rindex('</body>'); s = s[:k] + css + js + s[k:]
-open(OUT + 'index.html', 'w', encoding='utf-8').write(s)
+open(OUT + 'index.html', 'w', encoding='utf-8').write(with_csp(s))
 open(OUT + '_headers', 'w').write('/sw.js\n  Cache-Control: no-cache\n/index.html\n  Cache-Control: no-cache\n')
 open(OUT + '.nojekyll', 'w').write('')
 n = sum(len(fs) for _, _, fs in os.walk(OUT)); size = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(OUT) for f in fs)

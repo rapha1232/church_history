@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, get = U.get, put = U.put, esc = U.esc, t = U.t, norm = U.norm, toast = U.toast, art = U.art, APP = U.app();
 /* Finding things. The app has many tools, and readers miss most of them or forget they exist. This file keeps one
    list of every feature (FEATURES) and uses it in five places:
    1. Search: a "Pages and tools" group, so typing "harmony", "widget" or "map" finds the tool itself.
@@ -9,16 +10,7 @@
    5. Library: "Recently opened", the last pages visited.
    What the reader has opened is kept in hcc.seen (page and tool ids with the time); nothing leaves the device. */
 
-var $ = function(s,r){ return (r||document).querySelector(s); };
-var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function norm(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[’']/g,""); }
-function art(id){ var a = document.getElementById(id); return a && a.tagName === "ARTICLE" ? a : null; }
 var X = window.__X__ || {}, X3 = window.__X3__ || {}, EP = window.__EP__ || {}, D = window.__DATA__ || {};
-var APP = window.HCCApp && HCCApp.isApp ? HCCApp : null;
 
 /* ====================================================================== the list of features
    [id, group, title, what it does, extra search words, where it goes]
@@ -161,7 +153,6 @@ function act(id){
   if(id === "do:keys"){ toast(t("/ search · [ ] previous and next chapter · Esc close")); return true; }
   return false;
 }
-function toast(m){ if(window.HCCToast) HCCToast(m); else alert(m); }
 
 /* ====================================================================== what the reader has opened */
 var SEEN = get("hcc.seen", {}) || {};

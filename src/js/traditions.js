@@ -1,8 +1,8 @@
 (function(){
 "use strict";
+var U = HCCUtil, $$ = U.$$;
 /* What the churches teach (#ref-traditions, built by tools/traditions.py): chips choose which traditions are shown,
    so two or three can be compared side by side. The choice is kept on this device. */
-var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
 var a = document.getElementById("ref-traditions"); if(!a) return;
 var off = {}; try{ off = JSON.parse(localStorage.getItem("hcc.trf") || "{}") || {}; }catch(e){}
 function apply(){

@@ -1,6 +1,7 @@
 
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, $$ = U.$$, get = U.get, put = U.put, esc = U.esc, t = U.t, toast = U.toast, hashId = U.hashId, art = U.art, activeId = U.activeId, uid = U.uid, APP = U.app(), download = U.saveFile, slug = function(s){ return U.slug(s, "study"); };
 /* Edition 21: navigation and Studies.
    1. Navigation: five real sections (Home, Series, Bible, Studies, Library) as a top menu on wide screens and the
       bottom bar on phones; Settings has its own gear button (no longer hidden behind the Aa reading panel); the
@@ -10,18 +11,8 @@
       Church Fathers, documents, episodes, notes and links. Saved on the device (and in the backup file),
       exportable as Markdown and shareable as a file. See DESIGN.md §4 and §5. */
 
-var $ = function(s,r){ return (r||document).querySelector(s); };
-var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
 var body = document.body, D = window.__DATA__ || {}, EP = window.__EP__ || {}, SE = window.__SEASONS__ || [], IMG = window.__IMG__ || {};
-var APP = window.HCCApp && HCCApp.isApp ? HCCApp : null;
-function art(id){ var a = document.getElementById(id); return a && a.tagName === "ARTICLE" ? a : null; }
 function titleOf(id){ var a = art(id); return a ? a.dataset.title : id; }
-function hashId(){ var h = location.hash.slice(1); try{ h = decodeURIComponent(h); }catch(e){} return h; }
 
 var ICON = {
   reply: '<path d="M9 7L4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 6 6v1"/>',
@@ -43,7 +34,6 @@ function svg(k, cls){ return '<svg class="'+(cls||"")+'" viewBox="0 0 24 24" fil
 var ORDER = D.order || [];
 var SERIES = {series: 1};
 (function(){ var a = ORDER.indexOf("method"), b = ORDER.indexOf("ref-timeline"); if(a < 0) a = 0; if(b < 0) b = ORDER.length; ORDER.slice(a, b).forEach(function(id){ SERIES[id] = 1; }); })();
-function activeId(){ var a = $("main > article.active"); return a ? a.id : "home"; }
 /* the five tabs: Today · Bible · Pray · Library · You (docs/product-audit/11-information-architecture.md §2) */
 var PRAY = {prayers: 1, "ref-calendar": 1, "ref-office": 1, "ref-rule": 1, "ref-counter": 1, "ref-examen": 1};
 var YOU = {you: 1, studies: 1, "ref-notebook": 1, "ref-memory": 1, "ref-journal": 1, "ref-workspaces": 1, "ref-plans": 1, "ref-settings": 1};
@@ -260,7 +250,8 @@ function folderId(name){
   if(!x){ x = {id: uid(), name: name}; f.push(x); saveFolders(f); }
   return x.id;
 }
-function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+/* a name for a new folder or study, in the app's own sheet; cb gets the trimmed name, or "" if cancelled */
+function askName(title, value, cb){ HCCAsk({title: title, input: {label: "Name", value: value, max: 80}, ok: "Save"}, function(v){ cb(v || ""); }); }
 function find(id){ return studies().filter(function(s){ return s.id === id; })[0] || null; }
 function update(id, fn){ var list = studies(), s = list.filter(function(x){ return x.id === id; })[0]; if(!s) return null; fn(s); s.updated = Date.now(); saveStudies(list); return s; }
 function newStudy(title){
@@ -305,61 +296,163 @@ var BIB = function(){ return window.HCCBible || {}; };
 function vLabel(it){ var B = BIB(); var l = B.label ? B.label(it.b, it.c, it.v, it.v2) : (it.b + " " + it.c + ":" + it.v + (it.v2 && it.v2 !== it.v ? "–" + it.v2 : "")); return l; }
 function docs(){ if(window.HCCPages) HCCPages.ready("ref-texts"); return $$("details.doctext").map(function(d){ return {id: d.dataset.docId, title: d.dataset.title, date: d.dataset.date, fam: d.dataset.fam, el: d.id}; }); }
 function docBy(id){ return docs().filter(function(d){ return d.id === id; })[0] || null; }
-var TYPES = {verse: "Scripture", father: "Church Father", doc: "Document", ep: "Episode", note: "Note", link: "Link"};
 
 /* imported study files are untrusted: only known item types, and only http(s) links */
 function safeType(t){ return Object.prototype.hasOwnProperty.call(TYPES, t) ? t : "note"; }
 function safeUrl(u){
   try { var x = new URL(String(u), location.href); return (x.protocol === "http:" || x.protocol === "https:") ? x.href : ""; } catch(e){ return ""; }
 }
+/* ====================================================================== Studies: kinds of evidence
+   Every kind in one place. A kind gives:
+     name        the label in the study and the "Kind of evidence" choice
+     plain(it)   {h, sub, body, url}: its words, for the Word handout, Markdown, slides and cards
+     html(it)    {head, main}: the item in the study, with its links (default: built from plain)
+     form(it, F) the fields of the add/edit sheet (F: field, inp, area, sel helpers)
+     check(x)    an error sentence, or ""
+     card        true if "Share card" makes a quotation card of it
+     keep        fields carried over that the form does not show (ids from where it was added)
+   Imported files are cleaned by js/schema.js, which knows the same kinds: add a new kind there too. */
+var X3 = window.__X3__ || {};
+function councilOf(id){ return (X3.councils || {})[id] || null; }
+function tradName(id){ var l = (window.HCCPrayers && HCCPrayers.trads) || []; return (l.filter(function(x){ return x[0] === id; })[0] || [])[1] || ""; }
+function prayerOf(id){ return window.HCCPrayers && HCCPrayers.get ? HCCPrayers.get(id) : null; }
+function quoteHTML(q){ return q ? '<blockquote class="st-q">'+esc(q)+'</blockquote>' : ""; }
+/* "What the churches teach" (#ref-traditions, a lazy page): its topics, and each tradition's summary and first quotation */
+var TEACH = null;
+function teach(){
+  if(TEACH) return TEACH;
+  var d = document.createElement("div"); d.innerHTML = U.pageHtml("ref-traditions"); TEACH = [];
+  $$(".tr-topic", d).forEach(function(sec){
+    var h = $("h3", sec), topic = {id: sec.id.replace(/^tr-/, ""), title: h ? h.textContent.trim() : sec.id, rows: []};
+    $$(".tr-row", sec).forEach(function(r){
+      var q = $(".tr-q p", r), f = $(".tr-q footer", r);
+      topic.rows.push({trad: r.dataset.trad, name: ($(".tr-t", r) || {}).textContent || r.dataset.trad, text: ($(".tr-s", r) || {}).textContent || "", quote: q ? q.textContent.replace(/^[“"]|[”"]$/g, "") : "", src: f ? f.textContent.trim() : ""});
+    });
+    TEACH.push(topic);
+  });
+  return TEACH;
+}
+var TEXTS = null;
+function texts(cb){ if(TEXTS) return cb(TEXTS); if(!window.HCCTexts) return cb([]); HCCTexts.catalog(function(c){ TEXTS = c || []; cb(TEXTS); }); }
+
+var KIND = {
+  verse: {name: "Scripture", card: true, keep: ["b", "c", "v", "v2"],
+    plain: function(it){ return {h: vLabel(it), sub: it.ed || "", body: it.text || ""}; },
+    html: function(it){ return {head: '<button type="button" class="st-ref" data-goverse="'+esc(it.b+"~"+it.c+"~"+it.v)+'">'+esc(vLabel(it))+'</button>' + (it.ed ? ' <small>'+esc(it.ed)+'</small>' : ""),
+      main: '<p class="st-q" data-vtext="'+esc(it.id)+'">'+(it.text ? esc(it.text) : '<span class="st-load">Loading the verse…</span>')+'</p>'}; },
+    form: function(it, F){ return F.field("ref", "Bible reference", F.inp("ref", it.b ? vLabel(it) : "", "Matthew 16:18-19"), "A book, chapter and verse or range, e.g. Jn 21:15-17") + '<div class="ed21-prev" aria-live="polite"></div>'; },
+    check: function(x){ return x.b ? "" : "Enter a Bible reference, e.g. John 21:15-17."; }},
+  father: {name: "Church Father", card: true, keep: ["ft", "src"],
+    plain: function(it){ return {h: it.author || "Church Father", sub: [it.work, it.date].filter(Boolean).join(", "), body: it.quote || "", src: it.src}; },
+    html: function(it){
+      var m = quoteHTML(it.quote), au = window.HCCAuth ? HCCAuth.match(it.author, it.work) : "";
+      if(it.ft) m += '<p class="st-ctx"><a href="#ref-fathers~'+esc(it.ft)+'">Read in context</a>'+(it.src ? ' <small>'+esc(it.src)+'</small>' : "")+'</p>';
+      if(au) m += HCCAuth.box(au, false);
+      return {head: '<b>'+esc(it.author || "Unknown")+'</b>' + (it.work || it.date ? ' <small>'+esc([it.work, it.date].filter(Boolean).join(" · "))+'</small>' : ""), main: m};
+    },
+    label: function(it){ return (it.author || "Father") + (it.work ? ", " + it.work : ""); },
+    form: function(it, F){ return '<div class="ed21-find"><p>Find a Father’s comment on a verse</p><div class="ed21-row">'+F.inp("fref", "", "Matthew 16:18")+'<button type="button" class="btn-sm" data-ff="1">Find</button></div><div class="ed21-fl" aria-live="polite"></div></div>' +
+      F.field("author", "Author", F.inp("author", it.author, "Irenaeus of Lyons")) + F.field("work", "Work and passage", F.inp("work", it.work, "Against Heresies 3.3.2")) + F.field("date", "Date", F.inp("date", it.date, "c. 180")) + F.field("quote", "Quotation", F.area("quote", it.quote, 4)); },
+    check: function(x){ return x.author || x.quote ? "" : "Add at least the author or the quotation."; }},
+  text: {name: "Early text", card: true, keep: ["src", "author"],
+    plain: function(it){ return {h: it.work || "Early Christian text", sub: it.author || "", body: it.quote || "", src: it.src}; },
+    html: function(it){ return {head: '<b>'+esc(it.work || "Early Christian text")+'</b>' + (it.author ? ' <small>'+esc(it.author)+'</small>' : ""),
+      main: quoteHTML(it.quote) + (it.ft ? '<p class="st-ctx"><a href="#ref-fathers~'+esc(it.ft)+'">Read in context</a>'+(it.src ? ' <small>'+esc(it.src)+'</small>' : "")+'</p>' : "")}; },
+    form: function(it, F){
+      var w = String(it.ft || "").split("~");
+      setTimeout(function(){ texts(function(c){ var s = document.getElementById("ed21f-tw"); if(!s) return; s.innerHTML = '<option value="">Choose a text…</option>' + c.map(function(m){ return '<option value="'+esc(m.id)+'"'+(m.id === w[0] ? " selected" : "")+'>'+esc(m.author + ", " + m.title)+'</option>'; }).join(""); if(w[0]) s.dispatchEvent(new Event("change", {bubbles: true})); }); }, 0);
+      return F.field("tw", "Text", '<select id="ed21f-tw" data-x="tw"><option value="">Loading the texts…</option></select>') + F.field("tn", "Chapter or section", '<select id="ed21f-tn" data-x="tn" data-was="'+esc(w[1] || "")+'"></select>') +
+        F.field("quote", "Passage", F.area("quote", it.quote, 4), "Paste the sentences that matter, from the text in this app.") + '<input type="hidden" data-f="ft" value="'+esc(it.ft || "")+'"><input type="hidden" data-f="work" value="'+esc(it.work || "")+'">';
+    },
+    change: function(e, P){
+      var c = TEXTS || [], wsel = P.querySelector("#ed21f-tw"), nsel = P.querySelector("#ed21f-tn"); if(!wsel || !nsel) return;
+      var m = c.filter(function(x){ return x.id === wsel.value; })[0];
+      if(e.target === wsel){ nsel.innerHTML = m ? (m.chapters || []).map(function(ch){ return '<option value="'+esc(ch[0])+'"'+(ch[0] === nsel.dataset.was ? " selected" : "")+'>'+esc(ch[0] === "0" ? (ch[1] || "Preface") : ch[0] + (ch[1] ? " · " + ch[1] : ""))+'</option>'; }).join("") : ""; nsel.dataset.was = ""; }
+      var ft = P.querySelector('[data-f="ft"]'), wk = P.querySelector('[data-f="work"]');
+      if(m && nsel.value){ ft.value = m.id + "~" + nsel.value; wk.value = HCCTexts.cite(m.id, nsel.value) || m.title; P._extra = {author: m.author, src: "trans. " + m.tr}; } else { ft.value = ""; wk.value = ""; }
+    },
+    check: function(x){ return x.ft ? "" : "Choose a text and a chapter."; }},
+  doc: {name: "Document", card: true,
+    plain: function(it){ var d = docBy(it.doc); return {h: d ? d.title : it.title || "Document", sub: d && d.date || "", body: it.quote || ""}; },
+    html: function(it){ var d = docBy(it.doc); return {head: d ? '<a href="#'+esc(d.el)+'" data-opendoc="'+esc(d.el)+'">'+esc(d.title)+'</a> <small>'+esc(d.date || "")+'</small>' : '<b>'+esc(it.title || "Document")+'</b>', main: quoteHTML(it.quote)}; },
+    form: function(it, F){
+      var fams = {}; docs().forEach(function(d){ (fams[d.fam] = fams[d.fam] || []).push(d); });
+      return F.field("doc", "Document", F.sel("doc", '<option value="">Choose a document…</option>' + Object.keys(fams).map(function(f){ return '<optgroup label="'+esc(f)+'">' + fams[f].map(function(d){ return '<option value="'+esc(d.id)+'"'+(d.id === it.doc ? " selected" : "")+'>'+esc(d.title)+(d.date ? " ("+esc(d.date)+")" : "")+'</option>'; }).join("") + '</optgroup>'; }).join(""))) +
+        F.field("quote", "Excerpt (optional)", F.area("quote", it.quote, 4), "Paste the sentence that matters.");
+    },
+    check: function(x){ return x.doc ? "" : "Choose a document."; }},
+  council: {name: "Council", card: true,
+    plain: function(it){ var c = councilOf(it.council); return {h: c ? c.n : it.title || "Council", sub: [it.title && c ? it.title : "", c ? (c.s === c.e ? c.s : c.s + "–" + c.e) + (c.pl ? ", " + c.pl : "") : ""].filter(Boolean).join(" · "), body: it.quote || (c && !it.note ? c.d : "")}; },
+    html: function(it){ var c = councilOf(it.council), p = KIND.council.plain(it);
+      return {head: (c ? '<a href="#'+esc(c.ep || "ref-councils")+'">'+esc(c.n)+'</a>' : '<b>'+esc(p.h)+'</b>') + (p.sub ? ' <small>'+esc(p.sub)+'</small>' : ""), main: it.quote ? quoteHTML(it.quote) : p.body ? '<p class="st-q st-syn">'+esc(p.body)+'</p>' : ""}; },
+    label: function(it){ var c = councilOf(it.council); return (c ? c.n : "Council") + (it.title ? ", " + it.title : ""); },
+    form: function(it, F){
+      var C = X3.councils || {}, ids = Object.keys(C).sort(function(a, b){ return C[a].s - C[b].s; });
+      return F.field("council", "Council", F.sel("council", '<option value="">Choose a council…</option>' + ids.map(function(id){ return '<option value="'+esc(id)+'"'+(id === it.council ? " selected" : "")+'>'+esc(C[id].n + " (" + C[id].s + ")")+'</option>'; }).join(""))) +
+        F.field("title", "Canon or session (optional)", F.inp("title", it.title, "Canon 6")) + F.field("quote", "Text (optional)", F.area("quote", it.quote, 4), "The words of the canon or decree.");
+    },
+    check: function(x){ return x.council ? "" : "Choose a council."; }},
+  teach: {name: "Church teaching", card: true, keep: ["topic", "trad", "tradName", "title", "text", "quote", "src"],
+    plain: function(it){ return {h: (it.tradName || it.trad || "") + ": " + (it.title || ""), sub: it.src || "", body: it.quote ? "“" + it.quote + "”" : it.text || ""}; },
+    html: function(it){ return {head: '<a href="#ref-traditions">'+esc((it.tradName || it.trad) + ": " + (it.title || ""))+'</a>', main: (it.text ? '<p class="st-q st-syn">'+esc(it.text)+'</p>' : "") + (it.quote ? quoteHTML(it.quote) : "") + (it.src ? '<p class="st-ctx"><small>'+esc(it.src)+'</small></p>' : "")}; },
+    form: function(it, F){
+      var T = teach();
+      return F.field("tt", "What the churches teach", '<select id="ed21f-tt" data-x="tt"><option value="">Choose a topic and a church…</option>' + T.map(function(tp){ return '<optgroup label="'+esc(tp.title)+'">' + tp.rows.map(function(r){ var v = tp.id + "~" + r.trad; return '<option value="'+esc(v)+'"'+(v === it.topic + "~" + it.trad ? " selected" : "")+'>'+esc(r.name)+'</option>'; }).join("") + '</optgroup>'; }).join("") + '</select>') +
+        '<div class="ed21-prev st-tprev" aria-live="polite"></div>';
+    },
+    change: function(e, P){
+      var v = (P.querySelector("#ed21f-tt") || {}).value || "", p = v.split("~"), tp = teach().filter(function(x){ return x.id === p[0]; })[0], r = tp && tp.rows.filter(function(x){ return x.trad === p[1]; })[0];
+      P._extra = r ? {topic: tp.id, trad: r.trad, tradName: r.name, title: tp.title, text: r.text, quote: r.quote, src: r.src} : {};
+      var pv = P.querySelector(".st-tprev"); if(pv) pv.innerHTML = r ? '<p class="ed21-pt">'+esc(r.text)+'</p>' + (r.quote ? '<p class="ed21-pt">“'+esc(r.quote)+'” <small>'+esc(r.src)+'</small></p>' : "") : "";
+    },
+    check: function(x){ return x.topic && x.trad ? "" : "Choose a topic and a church."; }},
+  prayer: {name: "Prayer", card: true, keep: ["title", "trad"],
+    plain: function(it){ var p = prayerOf(it.pid); return {h: it.title || (p && p.t) || "Prayer", sub: it.trad || "", body: it.quote || (p && HCCPrayers.plain ? String(HCCPrayers.plain(p) || "").slice(0, 900) : "")}; },
+    html: function(it){ var pl = KIND.prayer.plain(it); return {head: '<button type="button" class="st-ref" data-openprayer="'+esc(it.pid)+'">'+esc(pl.h)+'</button>' + (pl.sub ? ' <small>'+esc(pl.sub)+'</small>' : ""), main: pl.body ? quoteHTML(pl.body.length > 600 ? pl.body.slice(0, 597).replace(/\s\S*$/, "") + "…" : pl.body) : ""}; },
+    form: function(it, F){
+      var L = window.HCCPrayers ? HCCPrayers.list : [], by = {};
+      L.forEach(function(p){ (by[p.tr || ""] = by[p.tr || ""] || []).push(p); });
+      return F.field("pid", "Prayer", F.sel("pid", '<option value="">Choose a prayer…</option>' + Object.keys(by).map(function(k){ return '<optgroup label="'+esc(tradName(k) || "Your prayers")+'">' + by[k].map(function(p){ return '<option value="'+esc(p.id)+'"'+(p.id === it.pid ? " selected" : "")+'>'+esc(p.t)+'</option>'; }).join("") + '</optgroup>'; }).join(""))) +
+        F.field("quote", "Words to quote (optional)", F.area("quote", it.quote, 3), "Leave empty to show the prayer itself.");
+    },
+    change: function(e, P){ var s = P.querySelector('[data-f="pid"]'), p = s && prayerOf(s.value); P._extra = p ? {title: p.t, trad: tradName(p.tr)} : {}; },
+    check: function(x){ return x.pid ? "" : "Choose a prayer."; }},
+  ep: {name: "Episode",
+    plain: function(it){ var e = EP[it.ep]; return {h: e ? e.t : titleOf(it.ep), sub: e && e.g || "", body: e && e.y || ""}; },
+    html: function(it){ var e = EP[it.ep]; return {head: e ? '<a href="#'+esc(it.ep)+'">'+esc(e.t)+'</a> <small>'+esc(e.g || "")+'</small>' : '<b>'+esc(titleOf(it.ep))+'</b>', main: e && e.y && !it.note ? '<p class="st-q st-syn">'+esc(e.y)+'</p>' : ""}; },
+    form: function(it, F){ return F.field("ep", "Episode", F.sel("ep", '<option value="">Choose an episode…</option>' + SE.map(function(se){ return '<optgroup label="'+esc((se.l ? se.l + ": " : "") + se.t)+'">' + (se.e || []).map(function(id){ var e = EP[id]; return e ? '<option value="'+id+'"'+(id === it.ep ? " selected" : "")+'>'+esc(e.g + " · " + e.t)+'</option>' : ""; }).join("") + '</optgroup>'; }).join(""))); },
+    check: function(x){ return x.ep ? "" : "Choose an episode."; }},
+  note: {name: "Note", ownNote: true,
+    plain: function(it){ return {h: it.title || "Note", sub: "", body: it.text || ""}; },
+    html: function(it){ return {head: '<b>'+esc(it.title || "Note")+'</b>', main: it.text ? '<p class="st-q st-pre">'+esc(it.text)+'</p>' : ""}; },
+    label: function(it){ return it.title || String(it.text || "Note").slice(0, 60); },
+    form: function(it, F){ return F.field("title", "Title (optional)", F.inp("title", it.title)) + F.field("text", "Note", F.area("text", it.text, 5)); },
+    check: function(x){ return x.text || x.title ? "" : "Write the note first."; }},
+  link: {name: "Link",
+    plain: function(it){ return {h: it.title || it.url || "Link", sub: "", body: "", url: safeUrl(it.url)}; },
+    html: function(it){ var su = it.url ? safeUrl(it.url) : "";
+      return {head: su ? '<a href="'+esc(su)+'" target="_blank" rel="noopener noreferrer">'+esc(it.title || it.url)+' ↗</a>' : '<b>'+esc(it.title || "Link")+'</b>', main: it.url ? '<p class="st-url">'+esc(String(it.url).replace(/^https?:\/\//, "").slice(0, 70))+'</p>' : ""}; },
+    form: function(it, F){ return F.field("title", "Title", F.inp("title", it.title, "Article or book title")) + F.field("url", "Web address", F.inp("url", it.url, "https://")); },
+    check: function(x){ return /^https?:\/\/\S+\.\S+/.test(x.url || "") ? "" : "Enter a full web address starting with https://"; }}
+};
+var TYPES = {}; Object.keys(KIND).forEach(function(k){ TYPES[k] = KIND[k].name; });
+function kindOf(it){ return KIND[safeType(it && it.type)]; }
+function plainOf(it){ return kindOf(it).plain(it); }
 function itemHTML(it, si, ii, n, L){
   var head = "", main = "", go = "";
   if(safeType(it.type) !== it.type){ it = {id: it.id, type: "note", title: it.title, text: it.text || it.quote, note: it.note}; }
-  if(it.type === "verse"){
-    head = '<button type="button" class="st-ref" data-goverse="'+esc(it.b+"~"+it.c+"~"+it.v)+'">'+esc(vLabel(it))+'</button>' + (it.ed ? ' <small>'+esc(it.ed)+'</small>' : "");
-    main = '<p class="st-q" data-vtext="'+esc(it.id)+'">'+(it.text ? esc(it.text) : '<span class="st-load">Loading the verse…</span>')+'</p>';
-  } else if(it.type === "father"){
-    head = '<b>'+esc(it.author || "Unknown")+'</b>' + (it.work ? ' <small>'+esc(it.work)+(it.date ? ' · '+esc(it.date) : "")+'</small>' : (it.date ? ' <small>'+esc(it.date)+'</small>' : ""));
-    if(it.quote) main = '<blockquote class="st-q">'+esc(it.quote)+'</blockquote>';
-    if(it.ft) main += '<p class="st-ctx"><a href="#ref-fathers~'+esc(it.ft)+'">Read in context</a>'+(it.src ? ' <small>'+esc(it.src)+'</small>' : "")+'</p>';
-    var au = window.HCCAuth ? HCCAuth.match(it.author, it.work) : "";
-    if(au) main += HCCAuth.box(au, false);
-  } else if(it.type === "doc"){
-    var d = docBy(it.doc);
-    head = d ? '<a href="#'+esc(d.el)+'" data-opendoc="'+esc(d.el)+'">'+esc(d.title)+'</a> <small>'+esc(d.date || "")+'</small>' : '<b>'+esc(it.title || "Document")+'</b>';
-    if(it.quote) main = '<blockquote class="st-q">'+esc(it.quote)+'</blockquote>';
-  } else if(it.type === "ep"){
-    var e = EP[it.ep];
-    head = e ? '<a href="#'+esc(it.ep)+'">'+esc(e.t)+'</a> <small>'+esc(e.g || "")+'</small>' : '<b>'+esc(titleOf(it.ep))+'</b>';
-    if(e && e.y && !it.note) main = '<p class="st-q st-syn">'+esc(e.y)+'</p>';
-  } else if(it.type === "note"){
-    head = '<b>'+esc(it.title || "Note")+'</b>';
-    if(it.text) main = '<p class="st-q st-pre">'+esc(it.text)+'</p>';
-  } else if(it.type === "link"){
-    var su = it.url ? safeUrl(it.url) : "";
-    head = su ? '<a href="'+esc(su)+'" target="_blank" rel="noopener noreferrer">'+esc(it.title || it.url)+' ↗</a>' : '<b>'+esc(it.title || "Link")+'</b>';
-    if(it.url) main = '<p class="st-url">'+esc(String(it.url).replace(/^https?:\/\//, "").slice(0, 70))+'</p>';
-  }
+  var hm = kindOf(it).html(it); head = hm.head; main = hm.main;
   var re = L && it.answers && L.at[it.answers] ? '<p class="st-re">'+svg("reply")+'<span>Answers '+goBtn(L, it.answers)+'</span></p>' : "";
   var rby = L && L.by[it.id] ? '<p class="st-rby"><span>Answered by '+L.by[it.id].map(function(id){ return goBtn(L, id); }).join(", ")+'</span></p>' : "";
   return '<li class="st-it t-'+esc(it.type)+(L && L.by[it.id] ? " is-answered" : "")+'" data-si="'+(+si)+'" data-ii="'+(+ii)+'" data-id="'+esc(it.id || "")+'">'+re+'<p class="st-kind">'+esc(TYPES[it.type] || "")+'</p><div class="st-head">'+head+'</div>'+main+
     (it.note ? '<p class="st-note">'+esc(it.note)+'</p>' : "") + rby +
-    '<div class="st-acts"><button type="button" data-st="edit">Edit</button><button type="button" data-st="answer">Answer this</button>'+((it.type === "verse" || (it.type === "father" && it.quote) || (it.type === "doc" && it.quote)) && window.HCCCard ? '<button type="button" data-st="card">Share card</button>' : "")+'<button type="button" data-st="move">Move to '+esc(shortSide(si === 0 ? 1 : 0))+'</button>' +
+    '<div class="st-acts"><button type="button" data-st="edit">Edit</button><button type="button" data-st="answer">Answer this</button>'+((it.type === "verse" || (kindOf(it).card && plainOf(it).body)) && window.HCCCard ? '<button type="button" data-st="card">Share card</button>' : "")+'<button type="button" data-st="move">Move to '+esc(shortSide(si === 0 ? 1 : 0))+'</button>' +
     (ii > 0 ? '<button type="button" data-st="up" aria-label="Move up">↑</button>' : "") + (ii < n - 1 ? '<button type="button" data-st="down" aria-label="Move down">↓</button>' : "") +
     '<button type="button" data-st="del" class="st-del">Delete</button></div></li>';
 }
 var CUR = null, VIEW = "cols";
 /* linked answers: an item may record the id of the item it answers (it.answers) */
-function itemLabel(it){
-  if(!it) return "";
-  if(it.type === "verse") return vLabel(it);
-  if(it.type === "father") return (it.author || "Father") + (it.work ? ", " + it.work : "");
-  if(it.type === "doc"){ var d = docBy(it.doc); return d ? d.title : it.title || "Document"; }
-  if(it.type === "ep"){ var e = EP[it.ep]; return e ? e.t : titleOf(it.ep); }
-  if(it.type === "note") return it.title || String(it.text || "Note").slice(0, 60);
-  if(it.type === "link") return it.title || it.url || "Link";
-  return "";
-}
+function itemLabel(it){ if(!it) return ""; var k = kindOf(it); return k.label ? k.label(it) : k.plain(it).h; }
 function links(s){
   var at = {}, by = {};
   s.sides.forEach(function(sd, si){ sd.items.forEach(function(it, ii){ at[it.id] = {si: si, ii: ii, it: it}; }); });
@@ -371,33 +464,111 @@ function shortSide(i){ var s = CUR && CUR.sides[i]; return s ? s.label : (i ? "A
 
 /* ====================================================================== Studies: views */
 var STV = art("studies"), showSide = 0;
+/* the list: search, sort, folders, and a select mode for moving, sharing or deleting several studies at once */
+var FIND = "", SORT = "updated", SEL = null;
 function renderStudies(){
   if(!STV) return;
   var parts = hashId().split("~"), id = parts[1];
   if(id){ var s = find(id); if(s){ renderStudy(s); return; } }
   CUR = null;
-  var list = studies();
-  var html = '<p class="eyebrow">Your research</p><h2>Studies</h2><p class="lede">Gather the evidence on a question, for and against: Scripture, the Church Fathers, councils and documents, episodes and your own notes.</p>' +
-    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-st="new">'+svg("plus")+'New study</button><button type="button" class="btn-sm" data-st="ready">Ready-made studies</button><button type="button" class="btn-sm" data-st="newfold">New folder</button><label class="btn-sm">Import study files<input type="file" multiple accept="application/json,.json,application/zip,.zip" hidden data-st="import"></label></div>';
-  var fs = folders(), inF = {};
+  var none = !studies().length && !folders().length;
+  STV.innerHTML = '<p class="eyebrow">Your research</p><h2>Studies</h2><p class="lede">Gather the evidence on a question, for and against: Scripture, the Church Fathers, councils and documents, episodes and your own notes.</p>' +
+    '<div class="ed21-acts"><button type="button" class="btn-sm pri" data-st="new">'+svg("plus")+'New study</button><button type="button" class="btn-sm" data-st="ready">Ready-made studies</button><button type="button" class="btn-sm" data-st="newfold">New folder</button><label class="btn-sm">Import study files<input type="file" multiple accept="application/json,.json,application/zip,.zip" hidden data-st="import"></label>' +
+    (none ? "" : '<button type="button" class="btn-sm" data-st="select" aria-pressed="'+!!SEL+'">'+esc(t(SEL ? "Done" : "Select"))+'</button>') + '</div>' +
+    (none ? "" : '<div class="st-tools-row"><label class="vh" for="stFind">'+esc(t("Find a study"))+'</label><input id="stFind" type="search" placeholder="'+esc(t("Find a study"))+'" value="'+esc(FIND)+'" autocomplete="off">' +
+      '<label class="vh" for="stSort">'+esc(t("Sort"))+'</label><select id="stSort">' + [["updated", "Recently changed"], ["title", "Title"], ["size", "Most evidence"]].map(function(o){ return '<option value="'+o[0]+'"'+(SORT === o[0] ? " selected" : "")+'>'+esc(t(o[1]))+'</option>'; }).join("") + '</select></div>') +
+    '<div class="st-listbox"></div>';
+  renderList();
+}
+function size(s){ return s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0); }
+function renderList(){
+  var box = STV && $(".st-listbox", STV); if(!box) return;
+  var all = studies(), fs = folders(), inF = {}, q = U.norm(FIND.trim());
   fs.forEach(function(f){ inF[f.id] = 1; });
-  function rowsOf(l){ return '<ul class="st-list">' + l.map(function(s){
-      var a = s.sides[0] || {items: []}, b = s.sides[1] || {items: []};
-      return '<li><a href="#studies~'+esc(s.id)+'"><strong>'+esc(s.title)+'</strong>' + (s.overview ? '<span>'+esc(s.overview.length > 160 ? s.overview.slice(0, 157).replace(/\s\S*$/, "") + "…" : s.overview)+'</span>' : "") +
-        '<em>'+esc(a.label)+' '+a.items.length+' · '+esc(b.label)+' '+b.items.length+' · '+esc(new Date(s.updated || s.created).toLocaleDateString())+'</em></a></li>';
-    }).join("") + '</ul>'; }
-  if(!list.length && !fs.length){
+  var list = all.filter(function(s){ return !q || U.norm(s.title + " " + (s.overview || "")).indexOf(q) >= 0; });
+  list.sort(SORT === "title" ? function(x, y){ return x.title.localeCompare(y.title); } : SORT === "size" ? function(x, y){ return size(y) - size(x); } : function(x, y){ return (y.updated || y.created) - (x.updated || x.created); });
+  function row(s){
+    var a = s.sides[0] || {items: []}, b = s.sides[1] || {items: []};
+    var inner = '<strong>'+esc(s.title)+'</strong>' + (s.overview ? '<span>'+esc(s.overview.length > 160 ? s.overview.slice(0, 157).replace(/\s\S*$/, "") + "…" : s.overview)+'</span>' : "") +
+      '<em>'+esc(a.label)+' '+a.items.length+' · '+esc(b.label)+' '+b.items.length+' · '+esc(new Date(s.updated || s.created).toLocaleDateString())+'</em>';
+    return SEL ? '<li><label class="st-pick"><input type="checkbox" data-pick="'+esc(s.id)+'"'+(SEL[s.id] ? " checked" : "")+'><span class="st-pickb">'+inner+'</span></label></li>'
+               : '<li><a href="#studies~'+esc(s.id)+'">'+inner+'</a></li>';
+  }
+  function rowsOf(l){ return '<ul class="st-list">' + l.map(row).join("") + '</ul>'; }
+  var html = "", n = SEL ? Object.keys(SEL).length : 0;
+  if(SEL) html += '<div class="st-selbar" role="region" aria-label="'+esc(t("Selected studies"))+'"><b>'+esc(t(n === 1 ? "1 selected" : "{n} selected", {n: n}))+'</b>' +
+    '<label class="vh" for="stMoveTo">'+esc(t("Move to folder"))+'</label><select id="stMoveTo"'+(n ? "" : " disabled")+'><option value="">'+esc(t("Move to folder"))+'…</option><option value="__out">'+esc(t("Not in a folder"))+'</option>' + fs.map(function(f){ return '<option value="'+esc(f.id)+'">'+esc(f.name)+'</option>'; }).join("") + '<option value="__new">'+esc(t("New folder"))+'…</option></select>' +
+    '<button type="button" class="btn-sm" data-st="selzip"'+(n ? "" : " disabled")+'>'+esc(t("Share as a ZIP"))+'</button><button type="button" class="btn-sm st-del" data-st="seldel"'+(n ? "" : " disabled")+'>'+esc(t("Delete"))+'</button>' +
+    '<button type="button" class="btn-sm" data-st="selall">'+esc(t(n === list.length && n ? "Select none" : "Select all"))+'</button></div>';
+  if(!all.length && !fs.length){
     html += '<div class="st-empty"><h3>Start with a question</h3><p>For example: “Was the papacy part of the early Church?” Add the verses, Fathers and documents you find on each side as you read. Every verse menu, Fathers excerpt, document and episode has <b>Add to study</b>.</p><button type="button" class="btn-sm pri" data-st="new">New study</button></div>';
+  } else if(!list.length && q){
+    html += '<p class="ed21-empty">'+esc(t("No study matches “{q}”.", {q: FIND.trim()}))+' <button type="button" class="btn-sm" data-st="clearfind">'+esc(t("Show all studies"))+'</button></p>';
   } else {
     var loose = list.filter(function(s){ return !inF[s.folder]; });
     html += fs.map(function(f){
       var l = list.filter(function(s){ return s.folder === f.id; });
-      return '<details class="st-fold" data-fold="'+esc(f.id)+'"'+(f.shut ? "" : " open")+'><summary>'+esc(f.name)+' <small>'+l.length+'</small></summary>' +
-        '<div class="ed21-acts"><button type="button" class="btn-sm" data-st="renfold">Rename folder</button><button type="button" class="btn-sm" data-st="delfold">Delete folder</button></div>' +
+      if(q && !l.length) return "";
+      return '<details class="st-fold" data-fold="'+esc(f.id)+'"'+(f.shut && !q ? "" : " open")+'><summary>'+esc(f.name)+' <small>'+l.length+'</small></summary>' +
+        '<div class="ed21-acts"><button type="button" class="btn-sm" data-st="zipfold"'+(l.length ? "" : " disabled")+'>'+esc(t("Share folder"))+'</button><button type="button" class="btn-sm" data-st="renfold">Rename folder</button><button type="button" class="btn-sm" data-st="delfold">Delete folder</button></div>' +
         (l.length ? rowsOf(l) : '<p class="ed21-empty">No studies here yet. Open a study and choose this folder.</p>') + '</details>';
     }).join("") + (fs.length && loose.length ? '<h3 class="st-fh">Not in a folder</h3>' : "") + (loose.length ? rowsOf(loose) : "");
   }
-  STV.innerHTML = html;
+  box.innerHTML = html;
+}
+/* a study as the file "Share as a file" writes, and several as one ZIP (which "Import study files" reads back) */
+function studyFile(s){ var c = JSON.parse(JSON.stringify(s)); delete c.folder; return JSON.stringify({app: "church-history", kind: "study", v: 1, study: c}, null, 1); }
+function fileName(s){ return String(s || "").replace(/[\\\/:*?"<>|\u0000-\u001f]+/g, "-").trim().slice(0, 80) || "Studies"; }
+function shareZip(name, list){
+  var used = {};
+  var files = list.map(function(s){ var b = slug(s.title), k = b, i = 2; while(used[k]) k = b + "-" + i++; used[k] = 1; return [k + ".study.json", studyFile(s)]; });
+  download(fileName(name) + ".zip", "application/zip", U.zip(files));
+}
+function selected(){ return studies().filter(function(s){ return SEL && SEL[s.id]; }); }
+/* the argument map (roadmap F-11): each claim with the answers given to it, drawn left to right as boxes and curves.
+   mapLayout is pure (positions only); mapSVG draws it. A box opens the item in "Both sides"; Threads is the same as a list. */
+var AM = {w: 232, gap: 64, line: 17, pad: 12, vgap: 14, chars: 30, lines: 4};
+function wrap(text, n, max){
+  var words = String(text || "").split(/\s+/), out = [], cur = "";
+  words.forEach(function(w){ if((cur + " " + w).trim().length > n && cur){ out.push(cur); cur = w; } else cur = (cur + " " + w).trim(); });
+  if(cur) out.push(cur);
+  if(out.length > max){ out = out.slice(0, max); out[max - 1] = out[max - 1].replace(/\s*\S*$/, "") + "…"; }
+  return out.length ? out : [""];
+}
+function mapLayout(s, L){
+  var seen = {}, nodes = [], edges = [], y = 0;
+  function place(id, depth){
+    var x = L.at[id]; if(!x || seen[id]) return null; seen[id] = 1;
+    var lines = wrap(itemLabel(x.it), AM.chars, AM.lines), h = AM.pad * 2 + 14 + lines.length * AM.line;
+    var n = {id: id, si: x.si, kind: TYPES[x.it.type] || "", lines: lines, x: depth * (AM.w + AM.gap), w: AM.w, h: h}, kids = [];
+    nodes.push(n);
+    (L.by[id] || []).forEach(function(k){ var c = place(k, depth + 1); if(c){ kids.push(c); edges.push([n, c]); } });
+    if(kids.length){ var top = kids[0].y + kids[0].h / 2, bot = kids[kids.length - 1].y + kids[kids.length - 1].h / 2; n.y = Math.max((top + bot) / 2 - h / 2, kids[0].y); y = Math.max(y, n.y + h + AM.vgap); }
+    else { n.y = y; y += h + AM.vgap; }
+    return n;
+  }
+  var roots = [];
+  s.sides.forEach(function(sd){ sd.items.forEach(function(it){ if(!it.answers || !L.at[it.answers] || it.answers === it.id) roots.push(it.id); }); });
+  roots.forEach(function(id){ place(id, 0); });
+  Object.keys(L.at).forEach(function(id){ place(id, 0); });   /* items caught in a loop of answers */
+  var W = 0, H = 0; nodes.forEach(function(n){ W = Math.max(W, n.x + n.w); H = Math.max(H, n.y + n.h); });
+  return {nodes: nodes, edges: edges, W: W, H: H};
+}
+function mapSVG(s, M, standalone){
+  var css = standalone ? '<style>text{font:13px Georgia,serif;fill:#2a241c}.k{font:600 10px sans-serif;letter-spacing:.08em;fill:#6b6155}rect{fill:#fbf8f1;stroke-width:1.5}.s0 rect{stroke:#2f5d8a}.s1 rect{stroke:#7a2e4b}path{fill:none;stroke:#9c917f;stroke-width:1.3}</style>' : "";
+  return '<svg xmlns="http://www.w3.org/2000/svg" class="am-svg" viewBox="-2 -2 '+(M.W + 4)+' '+(M.H + 4)+'" width="'+(M.W + 4)+'" height="'+(M.H + 4)+'" role="group" aria-label="'+esc(t("Argument map"))+'">' + css +
+    M.edges.map(function(e){ var a = e[0], b = e[1], x1 = a.x + a.w, y1 = a.y + a.h / 2, x2 = b.x, y2 = b.y + b.h / 2, mx = (x1 + x2) / 2; return '<path class="am-e" d="M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2+'"/>'; }).join("") +
+    M.nodes.map(function(n){
+      var side = s.sides[n.si] ? s.sides[n.si].label : "";
+      return '<g class="am-n s'+n.si+'" transform="translate('+n.x+' '+n.y+')"'+(standalone ? "" : ' tabindex="0" role="button" data-goit="'+esc(n.id)+'" aria-label="'+esc(side + ": " + n.lines.join(" "))+'"')+'>' +
+        '<rect width="'+n.w+'" height="'+n.h+'" rx="4"/><text class="k" x="'+AM.pad+'" y="'+(AM.pad + 9)+'">'+esc((side + " · " + n.kind).toUpperCase().slice(0, 40))+'</text>' +
+        n.lines.map(function(l, i){ return '<text x="'+AM.pad+'" y="'+(AM.pad + 14 + (i + 1) * AM.line - 3)+'">'+esc(l)+'</text>'; }).join("") + '</g>';
+    }).join("") + '</svg>';
+}
+function mapHTML(s, L){
+  var M = mapLayout(s, L);
+  if(!M.nodes.length) return '<p class="ed21-empty">Nothing here yet.</p>';
+  return '<p class="st-tnote">Each claim with the answers given to it, left to right. Select a box to open it. <button type="button" class="btn-sm" data-st="mapsave">'+esc(t("Save the map as an image"))+'</button></p><div class="am-wrap">' + mapSVG(s, M, false) + '</div>';
 }
 function threadsHTML(s, L){
   var seen = {};
@@ -412,6 +583,16 @@ function threadsHTML(s, L){
   Object.keys(L.at).forEach(function(id){ if(!seen[id]) html += node(id, 0); }); /* items caught in a loop of answers */
   return '<p class="st-tnote">Each claim with the answers given to it, and the answers to those answers.</p><ol class="st-thread st-root">' + (html || '<li class="ed21-empty">Nothing here yet.</li>') + '</ol>';
 }
+/* how much evidence each position has, and how much of it is answered: a count, never a verdict (CHARTER.md) */
+function balance(s, L){
+  var c = s.sides.map(function(sd){ return sd.items.length; }), ans = 0, open = 0;
+  s.sides.forEach(function(sd){ sd.items.forEach(function(it){ if(it.answers && L.at[it.answers]) ans++; if(!L.by[it.id]) open++; }); });
+  if(!c.some(Boolean)) return "";
+  var hi = Math.max.apply(null, c), lo = Math.min.apply(null, c);
+  return '<p class="st-bal">' + s.sides.map(function(sd, i){ return esc(sd.label) + ' <b>' + c[i] + '</b>'; }).join(" · ") +
+    ' · ' + esc(t(ans === 1 ? "1 answers another item" : "{n} answer another item", {n: ans})) + ' · ' + esc(t("{n} unanswered", {n: open})) +
+    (s.sides.length > 1 && hi >= 4 && lo * 2 < hi ? '<span class="st-bal-n">' + esc(t("One position has much less evidence so far. Each side’s own sources may be missing.")) + '</span>' : "") + '</p>';
+}
 function renderStudy(s){
   CUR = s;
   var L = links(s);
@@ -423,8 +604,9 @@ function renderStudy(s){
       '<label class="st-lab" for="stQs">Questions for discussion, one per line</label><textarea id="stQs" class="st-ov" rows="3" data-stf="qs">'+esc((s.qs || []).join("\n"))+'</textarea></details>' +
     '<label class="st-lab" for="stFold">Folder</label><select id="stFold" class="st-fsel"><option value="">'+esc(t("Not in a folder"))+'</option>' + folders().map(function(f){ return '<option value="'+esc(f.id)+'"'+(f.id === s.folder ? " selected" : "")+'>'+esc(f.name)+'</option>'; }).join("") + '<option value="__new">'+esc(t("New folder"))+'…</option></select>' +
     '<div class="ed21-acts st-tools"><button type="button" class="btn-sm pri" data-st="present">Present</button><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
-    '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
-    (VIEW === "threads" ? threadsHTML(s, L) : '<div class="st-seg" role="tablist" aria-label="Positions">' + s.sides.map(function(sd, i){ return '<button type="button" role="tab" data-side="'+i+'" aria-selected="'+(i === showSide)+'">'+esc(sd.label)+' <small>'+sd.items.length+'</small></button>'; }).join("") + '</div>' +
+    '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"],["map","Map"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
+    balance(s, L) +
+    (VIEW === "map" ? mapHTML(s, L) : VIEW === "threads" ? threadsHTML(s, L) : '<div class="st-seg" role="tablist" aria-label="Positions">' + s.sides.map(function(sd, i){ return '<button type="button" role="tab" data-side="'+i+'" aria-selected="'+(i === showSide)+'">'+esc(sd.label)+' <small>'+sd.items.length+'</small></button>'; }).join("") + '</div>' +
     '<div class="st-cols" data-show="'+showSide+'">' + s.sides.map(function(sd, i){
       return '<section class="st-col" data-i="'+i+'"><header><label class="vh" for="stSide'+i+'">Position name</label><input id="stSide'+i+'" class="st-side" value="'+esc(sd.label)+'" data-stf="side" data-i="'+i+'"><span>'+sd.items.length+'</span></header>' +
         '<ol class="st-items">' + sd.items.map(function(it, ii){ return VIEW === "open" && L.by[it.id] ? "" : itemHTML(it, i, ii, sd.items.length, L); }).join("") + '</ol>' +
@@ -452,6 +634,7 @@ function grow(ta){ if(!ta) return; ta.style.height = "auto"; ta.style.height = M
 /* field edits */
 var ft = {};   /* one timer per field, so moving to the next field does not drop an edit */
 if(STV) STV.addEventListener("input", function(e){
+  if(e.target.id === "stFind"){ FIND = e.target.value; renderList(); return; }
   var f = e.target.closest("[data-stf]"); if(!f || !CUR) return;
   if(f.tagName === "TEXTAREA") grow(f);
   var id = CUR.id, k = f.dataset.stf, val = f.value, i = +f.dataset.i; clearTimeout(ft[k + i]);
@@ -465,13 +648,14 @@ if(STV) STV.addEventListener("input", function(e){
 if(STV) STV.addEventListener("click", function(e){
   var g = e.target.closest("[data-goverse]");
   if(g){ var p = g.dataset.goverse.split("~"), B = BIB(); if(B.go) B.go(null, p[0], +p[1], +p[2]); return; }
+  var op = e.target.closest("[data-openprayer]"); if(op){ if(window.HCCPrayers) HCCPrayers.open(op.dataset.openprayer); return; }
   var od = e.target.closest("[data-opendoc]"); if(od){ var dd = document.getElementById(od.dataset.opendoc); if(dd) dd.open = true; return; }
   var sd = e.target.closest("[data-side]"); if(sd && sd.closest(".st-seg")){ showSide = +sd.dataset.side; $$(".st-seg [data-side]", STV).forEach(function(b){ b.setAttribute("aria-selected", String(b === sd)); }); var c = $(".st-cols", STV); if(c) c.dataset.show = showSide; return; }
   var vw = e.target.closest("[data-view]"); if(vw && CUR){ VIEW = vw.dataset.view; renderStudy(CUR); return; }
   var gi = e.target.closest("[data-goit]");
   if(gi && CUR){
     var tid = gi.dataset.goit, Lk = links(CUR).at[tid];
-    if(VIEW === "open" && links(CUR).by[tid]){ VIEW = "cols"; renderStudy(CUR); }
+    if(VIEW === "map" || (VIEW === "open" && links(CUR).by[tid])){ VIEW = "cols"; renderStudy(CUR); }
     if(Lk && VIEW === "cols" && showSide !== Lk.si && window.matchMedia("(max-width:899px)").matches){ showSide = Lk.si; renderStudy(CUR); }
     var el = STV.querySelector('.st-it[data-id="'+(window.CSS && CSS.escape ? CSS.escape(tid) : tid)+'"]');
     if(el){ el.scrollIntoView({block: "center", behavior: "smooth"}); el.classList.remove("st-flash"); void el.offsetWidth; el.classList.add("st-flash"); var f = el.querySelector("button,a"); if(f) f.focus({preventScroll: true}); }
@@ -480,11 +664,24 @@ if(STV) STV.addEventListener("click", function(e){
   var b = e.target.closest("[data-st]"); if(!b || b.tagName === "INPUT") return;
   var a = b.dataset.st;
   if(a === "ready"){ openReady(); return; }
-  if(a === "newfold"){ if(folderId(prompt(t("Name of the new folder"), ""))) renderStudies(); return; }
+  if(a === "select"){ SEL = SEL ? null : {}; renderStudies(); return; }
+  if(a === "clearfind"){ FIND = ""; renderStudies(); return; }
+  if(a === "selall"){ var vis = $$("[data-pick]", STV).map(function(x){ return x.dataset.pick; }), allOn = vis.length && vis.every(function(x){ return SEL[x]; }); SEL = {}; if(!allOn) vis.forEach(function(x){ SEL[x] = 1; }); renderList(); return; }
+  if(a === "selzip"){ var sl = selected(); if(sl.length) shareZip(sl.length === 1 ? sl[0].title : "Studies", sl); return; }
+  if(a === "seldel"){
+    var sd2 = selected(); if(!sd2.length) return;
+    HCCAsk({title: t(sd2.length === 1 ? "Delete 1 study?" : "Delete {n} studies?", {n: sd2.length}), text: "They are removed from this device. You can undo for a few seconds.", list: sd2.map(function(x){ return x.title; }), ok: t(sd2.length === 1 ? "Delete 1 study" : "Delete {n} studies", {n: sd2.length})}, function(y){
+      if(!y) return; var before = studies(); saveStudies(before.filter(function(x){ return !SEL[x.id]; })); SEL = {}; renderStudies();
+      toast(t(sd2.length === 1 ? "1 study deleted" : "{n} studies deleted", {n: sd2.length}), {action: "Undo", run: function(){ saveStudies(before); renderStudies(); }});
+    });
+    return;
+  }
+  if(a === "newfold"){ askName("New folder", "", function(nm){ if(folderId(nm)) renderStudies(); }); return; }
   var fd = b.closest("[data-fold]");
-  if(fd && (a === "renfold" || a === "delfold")){
+  if(fd && (a === "renfold" || a === "delfold" || a === "zipfold")){
     var fs = folders(), fo = fs.filter(function(x){ return x.id === fd.dataset.fold; })[0]; if(!fo) return;
-    if(a === "renfold"){ var nn = prompt(t("Folder name"), fo.name); if(nn && nn.trim()){ fo.name = nn.trim().slice(0, 80); saveFolders(fs); renderStudies(); } return; }
+    if(a === "zipfold"){ var inFo = studies().filter(function(x){ return x.folder === fo.id; }); if(inFo.length) shareZip(fo.name, inFo); return; }
+    if(a === "renfold"){ askName("Rename folder", fo.name, function(nn){ if(nn){ fo.name = nn.slice(0, 80); saveFolders(fs); renderStudies(); } }); return; }
     var drop = function(){ saveFolders(fs.filter(function(x){ return x !== fo; })); renderStudies(); toast("Folder deleted"); };
     if(!window.HCCAsk) return drop();
     HCCAsk({title: "Delete the folder “" + fo.name + "”?", text: "Its studies are kept, outside any folder.", ok: "Delete folder"}, function(y){ if(y) drop(); });
@@ -494,9 +691,10 @@ if(STV) STV.addEventListener("click", function(e){
   if(!CUR) return;
   if(a === "add"){ openAdd({side: +b.dataset.i, study: CUR.id}); return; }
   if(a === "present"){ present(CUR); return; }
+  if(a === "mapsave"){ download(slug(CUR.title) + "-map.svg", "image/svg+xml", mapSVG(CUR, mapLayout(CUR, links(CUR)), true)); return; }
   if(a === "md"){ download(slug(CUR.title) + ".md", "text/markdown", toMD(CUR)); return; }
   if(a === "docx"){ if(window.HCCDocx && HCCDocx.save(slug(CUR.title) + ".docx", CUR.title, toDoc(CUR))) toast("Saved " + slug(CUR.title) + ".docx"); return; }
-  if(a === "share"){ download(slug(CUR.title) + ".study.json", "application/json", JSON.stringify({app: "church-history", kind: "study", v: 1, study: CUR}, null, 1)); return; }
+  if(a === "share"){ download(slug(CUR.title) + ".study.json", "application/json", studyFile(CUR)); return; }
   if(a === "delstudy"){ confirmDelete(CUR); return; }
   var li = b.closest(".st-it"); if(!li) return;
   var si = +li.dataset.si, ii = +li.dataset.ii, id = CUR.id;
@@ -504,8 +702,7 @@ if(STV) STV.addEventListener("click", function(e){
   if(a === "card"){
     var ci = CUR.sides[si].items[ii];
     if(ci.type === "verse"){ var vt = (STV.querySelector('[data-vtext="'+ci.id+'"]') || {}).textContent || ci.text || ""; if(!vt || /Loading/.test(vt)) return; var M0 = window.__BIBMAN__ || {eds: []}, e0 = M0.eds.filter(function(x){ return x.short === ci.ed; })[0]; window.HCCCard({q: vt, by: vLabel(ci), sub: "", src: e0 ? e0.name + (e0.year ? ", " + e0.year : "") : (ci.ed || "")}); }
-    else if(ci.type === "father") window.HCCCard({q: ci.quote, by: ci.author || "", sub: [ci.work, ci.date].filter(Boolean).join(" · "), src: ci.src ? ci.src.replace(/^trans\./, "Trans.") : ""});
-    else if(ci.type === "doc"){ var dd = docBy(ci.doc); window.HCCCard({q: ci.quote, by: dd ? dd.title : (ci.title || ""), sub: dd && dd.date ? dd.date : "", src: ""}); }
+    else { var pl = plainOf(ci); if(pl.body) window.HCCCard({q: pl.body, by: pl.h, sub: pl.sub, src: pl.src ? pl.src.replace(/^trans\./, "Trans.") : ""}); }
     return;
   }
   if(a === "answer"){ var src = CUR.sides[si].items[ii]; if(!src.id){ CUR = update(id, function(s){ s.sides[si].items[ii].id = uid(); }); src = CUR.sides[si].items[ii]; } openAdd({study: id, side: si ? 0 : 1, answers: src.id, type: "note"}); return; }
@@ -523,16 +720,27 @@ if(STV) STV.addEventListener("click", function(e){
   });
   renderStudy(CUR);
 });
+/* the map's boxes are SVG groups with role=button: Enter and Space open them */
+if(STV) STV.addEventListener("keydown", function(e){ var g = (e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("g[data-goit]"); if(g){ e.preventDefault(); g.dispatchEvent(new MouseEvent("click", {bubbles: true})); } });
 if(STV) STV.addEventListener("toggle", function(e){
   var d = e.target, fs, fo; if(!d.dataset || !d.dataset.fold) return;
   fs = folders(); fo = fs.filter(function(x){ return x.id === d.dataset.fold; })[0];
   if(fo && !fo.shut !== d.open){ fo.shut = !d.open; saveFolders(fs); }
 }, true);
 if(STV) STV.addEventListener("change", function(e){
+  var pk = e.target.closest("[data-pick]"); if(pk && SEL){ if(pk.checked) SEL[pk.dataset.pick] = 1; else delete SEL[pk.dataset.pick]; var keep = document.activeElement === pk; renderList(); if(keep){ var again = STV.querySelector('[data-pick="'+(window.CSS && CSS.escape ? CSS.escape(pk.dataset.pick) : pk.dataset.pick)+'"]'); if(again) again.focus(); } return; }
+  if(e.target.id === "stSort"){ SORT = e.target.value; renderList(); return; }
+  if(e.target.id === "stMoveTo"){
+    var mv = e.target.value, ids = SEL || {}; if(!mv) return;
+    var move = function(fid){ var l = studies(); l.forEach(function(x){ if(ids[x.id]){ if(fid) x.folder = fid; else delete x.folder; } }); saveStudies(l); renderList(); toast("Moved"); };
+    if(mv === "__new"){ askName("New folder", "", function(nm){ var fid = folderId(nm); if(fid) move(fid); else renderList(); }); return; }
+    move(mv === "__out" ? "" : mv); return;
+  }
   if(e.target.id === "stFold" && CUR){
     var v = e.target.value;
-    if(v === "__new"){ v = folderId(prompt(t("Name of the new folder"), "")); if(!v){ e.target.value = CUR.folder || ""; return; } }
-    CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR);
+    var put1 = function(v){ CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR); };
+    if(v === "__new"){ var sel = e.target; askName("New folder", "", function(nm){ var id = folderId(nm); if(id) put1(id); else sel.value = CUR.folder || ""; }); return; }
+    put1(v);
     return;
   }
   var f = e.target.closest('input[type=file][data-st="import"]'); if(!f || !f.files || !f.files.length) return;
@@ -545,51 +753,63 @@ if(STV) STV.addEventListener("change", function(e){
       if(r2.ok) ok.push({s: r2.value, folder: x.folder}); else { bad++; err = r2.error; }
     });
     if(!ok.length){ toast(err || "No study was found in that file."); return; }
-    if(ok.length === 1 && !bad){
-      var s = ok[0].s, fo = ok[0].folder, n = s.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0);
-      if(!window.HCCAsk) return addStudy(s, "Study imported", fo);
-      HCCAsk({title: "Import this study?", text: "“" + s.title + "”", list: s.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }), ok: "Import " + n + (n === 1 ? " item" : " items")}, function(yes){ if(yes) addStudy(s, "Study imported", fo); });
-      return;
-    }
-    var all = function(){ ok.slice().reverse().forEach(function(x){ addStudy(x.s, "", x.folder, true); }); renderStudies(); toast(ok.length + " studies imported"); };
-    if(!window.HCCAsk) return all();
-    HCCAsk({title: "Import " + ok.length + " studies?", text: bad ? bad + (bad === 1 ? " file is not a shared study and will be skipped." : " files are not shared studies and will be skipped.") : (ok[0].folder ? "They go in the folder “" + ok[0].folder + "”." : ""), list: ok.map(function(x){ return x.s.title; }), ok: "Import " + ok.length + " studies"}, function(yes){ if(yes) all(); });
+    importStudies(ok, bad);
   });
 });
+/* what makes two copies of a study the same, whatever their ids: title, positions and evidence */
+function print1(s){
+  return JSON.stringify([s.title, s.overview || "", s.sides.map(function(sd){ return [sd.label, sd.items.map(function(it){
+    var o = {}; Object.keys(it).sort().forEach(function(k){ if(k !== "id" && k !== "answers" && k !== "text" && k !== "ed") o[k] = it[k]; }); if(it.type !== "verse" && it.text) o.text = it.text; return o;
+  })]; })]);
+}
+/* bring in checked studies [{s, folder}]: the same study twice is skipped; one with the title of a study you have
+   can replace it (keeping its place and folder) or come in as a second copy */
+function importStudies(ok, bad){
+  var have = studies(), same = {}, byTitle = {};
+  have.forEach(function(x){ same[print1(x)] = 1; byTitle[x.title] = x; });
+  var fresh = ok.filter(function(x){ return !same[print1(x.s)]; }), skip = ok.length - fresh.length;
+  var clash = fresh.filter(function(x){ return byTitle[x.s.title]; });
+  var notes = [];
+  if(skip) notes.push(t(skip === 1 ? "1 study is already here and will be skipped." : "{n} studies are already here and will be skipped.", {n: skip}));
+  if(bad) notes.push(t(bad === 1 ? "1 file is not a shared study and will be skipped." : "{n} files are not shared studies and will be skipped.", {n: bad}));
+  if(clash.length) notes.push(t(clash.length === 1 ? "1 has the title of a study you already have." : "{n} have the titles of studies you already have.", {n: clash.length}));
+  else if(fresh.length && fresh[0].folder) notes.push(t("They go in the folder “{f}”.", {f: fresh[0].folder}));
+  if(!fresh.length){ toast(notes[0] || "Nothing new to import."); return; }
+  function run(replace){
+    fresh.slice().reverse().forEach(function(x){ var old = replace && byTitle[x.s.title]; addStudy(x.s, "", x.folder, true, old ? old.id : ""); });
+    if(fresh.length === 1){ var top = replace && byTitle[fresh[0].s.title]; location.hash = "studies~" + (top ? top.id : studies()[0].id); toast("Study imported"); }
+    else { renderStudies(); toast(t("{n} studies imported", {n: fresh.length})); }
+  }
+  var one = fresh.length === 1 ? fresh[0].s : null, n = one ? one.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0) : 0;
+  HCCAsk({
+    title: one ? "Import this study?" : t("Import {n} studies?", {n: fresh.length}),
+    text: (one ? "“" + one.title + "”. " : "") + notes.join(" "),
+    list: one ? one.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }) : fresh.map(function(x){ return x.s.title; }),
+    ok: clash.length ? "Replace mine" : one ? t(n === 1 ? "Import 1 item" : "Import {n} items", {n: n}) : t("Import {n} studies", {n: fresh.length}),
+    alt: clash.length ? "Keep both" : ""
+  }, function(v){ if(v) run(v === true && clash.length > 0); });
+}
 /* one picked file: a .study.json, or a .zip of them (put in a folder named after the zip) */
 function readStudyFile(file){
   return file.arrayBuffer().then(function(ab){
     var u = new Uint8Array(ab);
-    if(u[0] !== 0x50 || u[1] !== 0x4b) return [{text: new TextDecoder().decode(u)}];
+    if(!U.isZip(u)) return [{text: new TextDecoder().decode(u)}];
     var fo = String(file.name || "").replace(/\.zip$/i, "") || "Imported studies";
-    return unzip(u).then(function(l){ return l.map(function(x){ return {text: x, folder: fo}; }); });
+    return U.unzip(u, function(name){ return /\.json$/i.test(name) && !/(^|\/)(__MACOSX|\.)/.test(name); }).then(function(l){ return l.map(function(x){ return {text: x.text, folder: fo}; }); });
   }).catch(function(){ return [{text: ""}]; });
-}
-/* the .json files in a zip, stored or deflated, inflated by the browser's own DecompressionStream */
-function unzip(u){
-  var d = new DataView(u.buffer, u.byteOffset, u.byteLength), e = u.length - 22, out = [];
-  while(e >= 0 && d.getUint32(e, true) !== 0x06054b50) e--;
-  if(e < 0) return Promise.resolve([]);
-  var n = Math.min(d.getUint16(e + 10, true), 200), p = d.getUint32(e + 16, true);
-  for(var i = 0; i < n && d.getUint32(p, true) === 0x02014b50; i++){
-    var m = d.getUint16(p + 10, true), cs = d.getUint32(p + 20, true), us = d.getUint32(p + 24, true), nl = d.getUint16(p + 28, true), lo = d.getUint32(p + 42, true);
-    var name = new TextDecoder().decode(u.subarray(p + 46, p + 46 + nl));
-    p += 46 + nl + d.getUint16(p + 30, true) + d.getUint16(p + 32, true);
-    if(!/\.json$/i.test(name) || /(^|\/)(__MACOSX|\.)/.test(name) || us > 5e6) continue;
-    var st = lo + 30 + d.getUint16(lo + 26, true) + d.getUint16(lo + 28, true), raw = u.subarray(st, st + cs);
-    out.push(m === 0 ? Promise.resolve(new TextDecoder().decode(raw)) : m === 8 && typeof DecompressionStream === "function" ? new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text() : Promise.resolve(""));
-  }
-  return Promise.all(out.map(function(x){ return x.catch(function(){ return ""; }); }));
 }
 
 /* add a study from a file or the ready-made set: new ids, links between items kept */
-function addStudy(s, msg, folder, stay){
+function addStudy(s, msg, folder, stay, over){
   s = JSON.parse(JSON.stringify(s));
   s.id = uid(); s.created = s.updated = Date.now(); var remap = {};
   s.sides.forEach(function(sd){ sd.items = sd.items || []; sd.items.forEach(function(it){ var nid = uid() + Object.keys(remap).length.toString(36); if(it.id) remap[it.id] = nid; it.id = nid; }); });
   s.sides.forEach(function(sd){ sd.items.forEach(function(it){ if(it.answers) it.answers = remap[it.answers] || ""; if(!it.answers) delete it.answers; }); });
   delete s.folder; if(folder) s.folder = folderId(folder);
-  var list = studies(); list.unshift(s); saveStudies(list); if(stay) return; location.hash = "studies~" + s.id; toast(msg);
+  var list = studies(), at = over ? list.map(function(x){ return x.id; }).indexOf(over) : -1;
+  if(at >= 0){ s.id = over; s.created = list[at].created; if(!folder && list[at].folder) s.folder = list[at].folder; list[at] = s; }
+  else list.unshift(s);
+  saveStudies(list); if(stay) return; location.hash = "studies~" + s.id; toast(msg);
 }
 /* ready-made studies (site/bible/studies.js, built and checked by tools/studies.py) */
 var READY = null, readyWait = [];
@@ -619,12 +839,6 @@ function confirmDelete(s){
 }
 
 /* export */
-function slug(s){ return String(s || "study").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50) || "study"; }
-function download(name, mime, text){
-  if(APP && APP.saveFile){ try{ APP.saveFile(name, mime, text); toast("Saved " + name); return; }catch(e){} }
-  var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: mime})); a.download = name;
-  document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-}
 /* the same study as Word blocks (js/docx.js): a handout with each position, its evidence and the replies */
 function toDoc(s){
   var out = [], L = links(s);
@@ -635,15 +849,9 @@ function toDoc(s){
     out.push({h: 1, t: sd.label + " (" + sd.items.length + ")"});
     if(!sd.items.length) out.push({p: {t: "Nothing yet.", i: true}});
     sd.items.forEach(function(it){
-      var head = [], body = null;
-      if(it.type === "verse"){ head = [{t: vLabel(it), b: true}, it.ed ? " (" + it.ed + ")" : ""]; body = it.text; }
-      else if(it.type === "father"){ head = [{t: it.author || "", b: true}, it.work ? ", " : "", {t: it.work || "", i: true}, it.date ? " (" + it.date + ")" : ""]; body = it.quote; }
-      else if(it.type === "doc"){ var d = docBy(it.doc); head = [{t: d ? d.title : it.title || "Document", b: true}, d && d.date ? " (" + d.date + ")" : ""]; body = it.quote; }
-      else if(it.type === "ep"){ var e = EP[it.ep]; head = [{t: "Episode: ", b: true}, e ? e.t + " (" + e.g + ")" : it.ep]; }
-      else if(it.type === "note"){ head = [{t: it.title || "Note", b: true}]; body = it.text; }
-      else if(it.type === "link"){ head = [{t: it.title || it.url, b: true}, it.title ? " · " + it.url : ""]; }
-      out.push({h: 2, t: head.map(function(r){ return typeof r === "string" ? r : r.t; }).join("")});
-      if(body) out.push({q: body});
+      var pl = plainOf(it);
+      out.push({h: 2, t: pl.h + (pl.sub ? " (" + pl.sub + ")" : "") + (pl.url ? " · " + pl.url : "")});
+      if(pl.body) out.push({q: pl.body});
       if(it.note) out.push({p: {t: it.note, i: true}});
       if(it.answers && L.at[it.answers]) out.push({small: "Answers: " + itemLabel(L.at[it.answers].it) + " (" + s.sides[L.at[it.answers].si].label + ")"});
     });
@@ -660,13 +868,8 @@ function present(s){
     sl.push({k: sd.label, h: sd.label, body: sd.items.length + (sd.items.length === 1 ? " piece of evidence" : " pieces of evidence")});
     sd.items.forEach(function(it){
       var x = {k: sd.label + " · " + (TYPES[safeType(it.type)] || ""), h: "", body: "", foot: ""};
-      if(it.type === "verse"){ x.h = vLabel(it); x.body = it.text || ""; x.foot = it.ed || "";
-        if(!it.text && BIB().text){ wait++; BIB().text({b: it.b, c: it.c, v: it.v, v2: it.v2 || it.v}, function(r){ if(r){ x.body = r.text; x.foot = r.ed; } if(!--wait) go(); }); } }
-      else if(it.type === "father"){ x.h = it.author || "Church Father"; x.body = it.quote || ""; x.foot = [it.work, it.date].filter(Boolean).join(", "); }
-      else if(it.type === "doc"){ var d = docBy(it.doc); x.h = d ? d.title : it.title || "Document"; x.body = it.quote || ""; x.foot = d && d.date || ""; }
-      else if(it.type === "ep"){ var e = EP[it.ep]; x.h = e ? e.t : titleOf(it.ep); x.body = e && e.y || ""; x.foot = e && e.g || ""; }
-      else if(it.type === "note"){ x.h = it.title || "Note"; x.body = it.text || ""; }
-      else { x.h = it.title || it.url || "Link"; x.body = it.url || ""; }
+      var pl = plainOf(it); x.h = pl.h; x.body = pl.body || pl.url || ""; x.foot = pl.sub;
+      if(it.type === "verse" && !it.text && BIB().text){ wait++; BIB().text({b: it.b, c: it.c, v: it.v, v2: it.v2 || it.v}, function(r){ if(r){ x.body = r.text; x.foot = r.ed; } if(!--wait) go(); }); }
       if(it.note) x.body += (x.body ? "\n\n" : "") + it.note;
       sl.push(x);
     });
@@ -682,13 +885,7 @@ function toMD(s){
     out.push("## " + sd.label, "");
     if(!sd.items.length) out.push("_Nothing yet._", "");
     sd.items.forEach(function(it){
-      var line = "";
-      if(it.type === "verse") line = "**" + vLabel(it) + "**" + (it.ed ? " (" + it.ed + ")" : "") + (it.text ? "  \n> " + it.text : "");
-      else if(it.type === "father") line = "**" + (it.author || "") + "**" + (it.work ? ", _" + it.work + "_" : "") + (it.date ? " (" + it.date + ")" : "") + (it.quote ? "  \n> " + it.quote : "");
-      else if(it.type === "doc"){ var d = docBy(it.doc); line = "**" + (d ? d.title : it.title || "Document") + "**" + (d && d.date ? " (" + d.date + ")" : "") + (it.quote ? "  \n> " + it.quote : ""); }
-      else if(it.type === "ep"){ var e = EP[it.ep]; line = "**Episode:** " + (e ? e.t + " (" + e.g + ")" : it.ep); }
-      else if(it.type === "note") line = "**" + (it.title || "Note") + "**" + (it.text ? "  \n" + it.text : "");
-      else if(it.type === "link") line = "[" + (it.title || it.url) + "](" + it.url + ")";
+      var pl = plainOf(it), line = (pl.url ? "[" + pl.h + "](" + pl.url + ")" : "**" + pl.h + "**" + (pl.sub ? " (" + pl.sub + ")" : "")) + (pl.body ? "  \n> " + pl.body : "");
       var re = it.answers && L.at[it.answers] ? "  \n  ↳ _Answers: " + itemLabel(L.at[it.answers].it) + " (" + s.sides[L.at[it.answers].si].label + ")_" : "";
       out.push("- " + line.replace(/\n/g, "\n  ") + (it.note ? "  \n  _" + it.note + "_" : "") + re, "");
     });
@@ -722,38 +919,19 @@ function openAdd(o){
   var sid = o.study || (CUR && find(CUR.id) ? CUR.id : list[0].id), s = find(sid) || list[0];
   var editing = o.edit != null ? s.sides[o.side].items[o.edit] : null;
   var it = editing ? JSON.parse(JSON.stringify(editing)) : {type: o.type || "verse"};
-  if(!editing){ ["b","c","v","v2","ed","author","work","date","quote","doc","ep","title","text","url","answers","ft","src"].forEach(function(k){ if(o[k] != null) it[k] = o[k]; }); }
+  if(!editing){ ["b","c","v","v2","ed","author","work","date","quote","doc","ep","title","text","url","answers","ft","src","council","pid","topic","trad","tradName"].forEach(function(k){ if(o[k] != null) it[k] = o[k]; }); }
   function answerOpts(st){
     return '<option value="">'+esc(t("Nothing (a new point)"))+'</option>' + st.sides.map(function(sd){ return '<optgroup label="'+esc(sd.label)+'">' + sd.items.filter(function(x){ return x.id && x.id !== it.id; }).map(function(x){ var l = itemLabel(x); return '<option value="'+esc(x.id)+'"'+(x.id === it.answers ? " selected" : "")+'>'+esc(l.length > 70 ? l.slice(0, 68) + "…" : l)+'</option>'; }).join("") + '</optgroup>'; }).join("");
   }
   var side = o.side != null ? o.side : 0;
-  var DOCS = docs(), fams = {};
-  DOCS.forEach(function(d){ (fams[d.fam] = fams[d.fam] || []).push(d); });
   function sel(name, opts, val){ return '<select id="ed21f-'+name+'" data-f="'+name+'">' + opts + '</select>'; }
   function field(name, label, inner, hint){ return '<div class="ed21-fld"><label for="ed21f-'+name+'">'+esc(label)+'</label>'+inner+(hint ? '<small>'+esc(hint)+'</small>' : "")+'</div>'; }
   function inp(name, val, ph){ return '<input id="ed21f-'+name+'" data-f="'+name+'" value="'+esc(val || "")+'"'+(ph ? ' placeholder="'+esc(ph)+'"' : "")+' autocomplete="off">'; }
   function area(name, val, rows){ return '<textarea id="ed21f-'+name+'" data-f="'+name+'" rows="'+(rows || 3)+'">'+esc(val || "")+'</textarea>'; }
+  var F = {field: field, inp: inp, area: area, sel: sel};
   function formFor(ty){
-    var h = "";
-    if(ty === "verse"){
-      var ref = it.b ? vLabel(it) : "";
-      h = field("ref", "Bible reference", inp("ref", ref, "Matthew 16:18-19"), "A book, chapter and verse or range, e.g. Jn 21:15-17") + '<div class="ed21-prev" aria-live="polite"></div>';
-    } else if(ty === "father"){
-      h = '<div class="ed21-find"><p>Find a Father’s comment on a verse</p><div class="ed21-row">'+inp("fref", "", "Matthew 16:18")+'<button type="button" class="btn-sm" data-ff="1">Find</button></div><div class="ed21-fl" aria-live="polite"></div></div>' +
-        field("author", "Author", inp("author", it.author, "Irenaeus of Lyons")) + field("work", "Work and passage", inp("work", it.work, "Against Heresies 3.3.2")) + field("date", "Date", inp("date", it.date, "c. 180")) + field("quote", "Quotation", area("quote", it.quote, 4));
-    } else if(ty === "doc"){
-      h = field("doc", "Document", sel("doc", '<option value="">Choose a document…</option>' + Object.keys(fams).map(function(f){ return '<optgroup label="'+esc(f)+'">' + fams[f].map(function(d){ return '<option value="'+esc(d.id)+'"'+(d.id === it.doc ? " selected" : "")+'>'+esc(d.title)+(d.date ? " ("+esc(d.date)+")" : "")+'</option>'; }).join("") + '</optgroup>'; }).join(""))) +
-        field("quote", "Excerpt (optional)", area("quote", it.quote, 4), "Paste the sentence that matters.");
-    } else if(ty === "ep"){
-      h = field("ep", "Episode", sel("ep", '<option value="">Choose an episode…</option>' + SE.map(function(se){ return '<optgroup label="'+esc((se.l ? se.l + ": " : "") + se.t)+'">' + (se.e || []).map(function(id){ var e = EP[id]; return e ? '<option value="'+id+'"'+(id === it.ep ? " selected" : "")+'>'+esc(e.g + " · " + e.t)+'</option>' : ""; }).join("") + '</optgroup>'; }).join("")));
-    } else if(ty === "note"){
-      h = field("title", "Title (optional)", inp("title", it.title)) + field("text", "Note", area("text", it.text, 5));
-    } else if(ty === "link"){
-      h = field("title", "Title", inp("title", it.title, "Article or book title")) + field("url", "Web address", inp("url", it.url, "https://"));
-    }
-    if(ty !== "note") h += field("note", "Your note (optional)", area("note", it.note, 2), "Why it matters, or how the other side reads it.");
-    else h += '<input type="hidden" data-f="note" value="">';
-    return h;
+    var k = KIND[ty];
+    return k.form(it, F) + (k.ownNote ? '<input type="hidden" data-f="note" value="">' : field("note", "Your note (optional)", area("note", it.note, 2), "Why it matters, or how the other side reads it."));
   }
   var studyOpts = list.map(function(x){ return '<option value="'+esc(x.id)+'"'+(x.id === s.id ? " selected" : "")+'>'+esc(x.title)+'</option>'; }).join("") + (editing ? "" : '<option value="__new">New study…</option>');
   var d = dialog(
@@ -777,9 +955,10 @@ function openAdd(o){
   P.addEventListener("input", function(e){ if(e.target.dataset.f === "ref"){ clearTimeout(pt); pt = setTimeout(preview, 300); } });
   if(it.type === "verse" && it.b) setTimeout(preview, 50);
   P.addEventListener("change", function(e){
+    if(KIND[it.type].change && e.target.closest(".ed21-form")) KIND[it.type].change(e, P);
     var g = e.target.dataset.g;
     if(g === "study"){
-      if(e.target.value === "__new"){ var nm = prompt(t("Name of the new study"), ""); if(!nm){ e.target.value = s.id; return; } var ns = newStudy(nm); list = studies(); s = ns; e.target.insertAdjacentHTML("afterbegin", '<option value="'+esc(ns.id)+'">'+esc(ns.title)+'</option>'); e.target.value = ns.id; }
+      if(e.target.value === "__new"){ var sel = e.target; sel.value = s.id; askName("New study", "", function(nm){ if(!nm) return; var ns = newStudy(nm); list = studies(); s = ns; sel.insertAdjacentHTML("afterbegin", '<option value="'+esc(ns.id)+'">'+esc(ns.title)+'</option>'); sel.value = ns.id; sel.dispatchEvent(new Event("change", {bubbles: true})); }); return; }
       else s = find(e.target.value) || s;
       var sideSel = $("#ed21f-side", P); if(sideSel) sideSel.innerHTML = s.sides.map(function(x, i){ return '<option value="'+i+'">'+esc(x.label)+'</option>'; }).join("");
       it.answers = ""; var ans = $("#ed21f-answers", P); if(ans) ans.innerHTML = answerOpts(s);
@@ -787,7 +966,7 @@ function openAdd(o){
   });
   P.addEventListener("click", function(e){
     var ty = e.target.closest("[data-ty]");
-    if(ty && !ty.disabled){ it = collect(); it.type = ty.dataset.ty; $$("[data-ty]", P).forEach(function(b){ b.setAttribute("aria-checked", String(b === ty)); }); form.innerHTML = formFor(it.type); return; }
+    if(ty && !ty.disabled){ it = collect(); it.type = ty.dataset.ty; P._extra = {}; $$("[data-ty]", P).forEach(function(b){ b.setAttribute("aria-checked", String(b === ty)); }); form.innerHTML = formFor(it.type); return; }
     if(e.target.closest("[data-ff]")){
       var fl = $(".ed21-fl", P), B = BIB(), r = B.parse ? B.parse(val("fref")) : null;
       if(!r){ fl.innerHTML = '<p class="ed21-err">Enter a verse, e.g. Matthew 16:18.</p>'; return; }
@@ -804,7 +983,8 @@ function openAdd(o){
   });
   function collect(){
     var o2 = {id: it.id || uid(), type: it.type};
-    if(it.type === "father"){ if(it.ft) o2.ft = it.ft; if(it.src) o2.src = it.src; }
+    (KIND[it.type].keep || []).forEach(function(k){ if(it[k] != null) o2[k] = it[k]; });
+    var ex = P._extra || {}; Object.keys(ex).forEach(function(k){ o2[k] = ex[k]; });
     $$("[data-f]", form).forEach(function(f){ if(f.dataset.f !== "ref" && f.dataset.f !== "fref") o2[f.dataset.f] = f.value.trim(); });
     if(it.type === "verse"){ var r = BIB().parse ? BIB().parse(val("ref")) : null; if(r){ o2.b = r.b; o2.c = r.c; o2.v = r.v; o2.v2 = r.v2; } else if(it.b){ o2.b = it.b; o2.c = it.c; o2.v = it.v; o2.v2 = it.v2; } }
     return o2;
@@ -812,12 +992,7 @@ function openAdd(o){
   d.on("[data-dok]", function(){
     var x = collect(), err = "", av = ($("#ed21f-answers", P) || {value: ""}).value;
     if(av) x.answers = av; else delete x.answers;
-    if(x.type === "verse" && !x.b) err = "Enter a Bible reference, e.g. John 21:15-17.";
-    if(x.type === "father" && !x.author && !x.quote) err = "Add at least the author or the quotation.";
-    if(x.type === "doc" && !x.doc) err = "Choose a document.";
-    if(x.type === "ep" && !x.ep) err = "Choose an episode.";
-    if(x.type === "note" && !x.text && !x.title) err = "Write the note first.";
-    if(x.type === "link" && !/^https?:\/\/\S+\.\S+/.test(x.url || "")) err = "Enter a full web address starting with https://";
+    err = KIND[x.type].check(x);
     var eb = $(".ed21-err.top", P); if(eb) eb.remove();
     if(err){ $(".ed21-dact", P).insertAdjacentHTML("beforebegin", '<p class="ed21-err top" role="alert">'+esc(err)+'</p>'); return; }
     var si = editing ? o.side : +($("#ed21f-side", P) || {value: side}).value;

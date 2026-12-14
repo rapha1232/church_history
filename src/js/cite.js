@@ -1,11 +1,8 @@
 (function(){
 "use strict";
+var U = HCCUtil, $ = U.$, esc = U.esc, t = U.t, toast = U.toast;
 /* Cite this page (the "Cite" button next to Print on every episode and reference page): the page's citation in
    Chicago, MLA and APA style and as BibTeX, with a stable link to the web app. */
-var $ = function(s, r){ return (r || document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
-function toast(m){ if(window.HCCToast) HCCToast(m); }
 var WEB = "https://rapha1232.github.io/church_history/", SITE = "History of the Christian Church";
 var SEASONS = window.__SEASONS__ || [], EP = window.__EP__ || {};
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];

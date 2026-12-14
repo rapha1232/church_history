@@ -8,11 +8,7 @@
    Progress is saved as hcc.year ({done: [day numbers]}) and so goes into backups with the other hcc.* keys. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
+var U = HCCUtil, $ = U.$, get = U.get, put = U.put, esc = U.esc, t = U.t;
 var D = window.__DATA__ || {}, EP = window.__EP__ || {};
 var DAYS = 365, KEY = "hcc.year";
 

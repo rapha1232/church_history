@@ -6,7 +6,7 @@
 "use strict";
 
 var LIM = {title: 300, label: 120, text: 20000, id: 80, items: 600, sides: 6, keys: 4000, value: 4000000, total: 20000000};
-var TYPES = ["verse", "father", "doc", "ep", "note", "link"];
+var TYPES = ["verse", "father", "text", "doc", "council", "teach", "prayer", "ep", "note", "link"];   /* the kinds in js/navigation-studies.js (KIND) */
 var BOOK = /^[1-4A-Z][A-Z0-9]{2}$/;
 
 function isObj(x){ return !!x && typeof x === "object" && !Array.isArray(x); }
@@ -28,6 +28,16 @@ function item(it){
     if(it.ft) o.ft = str(it.ft, LIM.id); if(it.src) o.src = str(it.src, LIM.title);
   } else if(t === "doc"){
     o.doc = str(it.doc, LIM.id); if(it.title) o.title = str(it.title, LIM.title); if(it.quote) o.quote = str(it.quote);
+  } else if(t === "text"){
+    o.ft = str(it.ft, LIM.id).replace(/[^\w~.\-]/g, ""); o.work = str(it.work, LIM.title); o.quote = str(it.quote);
+    if(it.author) o.author = str(it.author, LIM.title); if(it.src) o.src = str(it.src, LIM.title);
+  } else if(t === "council"){
+    o.council = str(it.council, LIM.id).replace(/[^\w-]/g, ""); if(it.title) o.title = str(it.title, LIM.title); if(it.quote) o.quote = str(it.quote);
+  } else if(t === "teach"){
+    o.topic = str(it.topic, LIM.id).replace(/[^\w-]/g, ""); o.trad = str(it.trad, LIM.id).replace(/[^\w-]/g, "");
+    ["tradName", "title", "src"].forEach(function(k){ if(it[k]) o[k] = str(it[k], LIM.title); }); ["text", "quote"].forEach(function(k){ if(it[k]) o[k] = str(it[k]); });
+  } else if(t === "prayer"){
+    o.pid = str(it.pid, LIM.id).replace(/[^\w~.\-]/g, ""); if(it.title) o.title = str(it.title, LIM.title); if(it.trad) o.trad = str(it.trad, LIM.title); if(it.quote) o.quote = str(it.quote);
   } else if(t === "ep"){
     o.ep = str(it.ep, LIM.id).replace(/[^\w~.-]/g, "");
   } else if(t === "note"){

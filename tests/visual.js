@@ -22,7 +22,7 @@ const FONTS = path.join(ROOT, 'android', 'assets');
 const fontCSS = fs.readFileSync(path.join(FONTS, 'fonts.css'), 'utf8').replace(/url\(fonts\//g, 'url(https://fonts.local/');
 
 async function shoot(browser, hash, theme) {
-  const ctx = await browser.newContext({ viewport: { width: 900, height: 680 }, deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'en-GB', timezoneId: 'UTC' });
+  const ctx = await browser.newContext({ viewport: { width: 900, height: 680 }, bypassCSP: true, deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'en-GB', timezoneId: 'UTC' });
   await ctx.route('https://fonts.googleapis.com/**', r => r.fulfill({ contentType: 'text/css', body: fontCSS }));
   await ctx.route('https://fonts.local/**', r => r.fulfill({ contentType: 'font/woff2', body: fs.readFileSync(path.join(FONTS, 'fonts', path.basename(new URL(r.request().url()).pathname))) }));
   await ctx.route('https://fonts.gstatic.com/**', r => r.abort());

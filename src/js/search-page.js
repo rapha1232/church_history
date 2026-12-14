@@ -3,8 +3,7 @@
    dropdown under the search field (js/search.js), so the two always agree. Roadmap P1-09, audit UX-04. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function t(s){ return window.HCCSettings && HCCSettings.t ? HCCSettings.t(s) : s; }
+var U = HCCUtil, $ = U.$, t = U.t;
 var art = document.getElementById("search"), mount = $("#sxpRes"), inp = $("#sxpQ"), sum = $("#sxpSum"), form = $("#sxpForm");
 if(!art || !mount || !window.HCCSearch) return;
 var page = null;

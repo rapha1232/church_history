@@ -1,7 +1,6 @@
 (function(){
 "use strict";
-var $ = function(s,r){return (r||document).querySelector(s)};
-var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var U = HCCUtil, $ = U.$, $$ = U.$$, esc = U.esc;
 var st = {get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}, set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 /* ---------- Full-text reader ---------- */
@@ -43,7 +42,6 @@ function openDoc(id){
   rbody.scrollTop = 0; $("#rclose").focus();
   st.set("hcc-lastdoc", id);
 }
-function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 /* the questions of a catechism: paragraphs marked as questions ("Q. 12 …"), or, in Luther's Small Catechism, the
    commandment, article or petition that each "What does this mean?" explains */
 function questions(body){

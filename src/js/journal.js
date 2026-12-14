@@ -6,15 +6,10 @@
    so included in backups with the other hcc.* keys. No reminders and no sharing. */
 (function(){
 "use strict";
-var $ = function(s,r){ return (r||document).querySelector(s); };
-function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-function get(k,d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-function put(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } }
-function toast(m, o){ if(window.HCCToast) HCCToast(m, o); }
+var U = HCCUtil, $ = U.$, esc = U.esc, get = U.get, put = U.put, toast = U.toast, uid = U.uid;
 var KEY = "hcc.journal", J;
 function load(){ J = get(KEY, null) || {}; if(!Array.isArray(J.int)) J.int = []; if(!Array.isArray(J.ent)) J.ent = []; }
 function save(){ if(!put(KEY, J)) toast("Could not save: this device's storage is full"); }
-function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
 function date(t){ try{ return new Date(t).toLocaleDateString(undefined, {day: "numeric", month: "long", year: "numeric"}); }catch(e){ return new Date(t).toDateString(); } }
 /* what an entry can be linked to: the Bible passage last read, the page last opened */
 function links(){
