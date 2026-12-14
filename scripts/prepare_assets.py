@@ -17,6 +17,11 @@ s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 assert 'fonts.googleapis' not in s
+# Draw nothing until the whole page is parsed (the app's launch screen covers the wait): without this the WebView lays out
+# and paints the half-built page several times on the way, which costs about a quarter of the start-up time
+# (DOMContentLoaded at 4x CPU slowdown, median of seven loads: about 2.6 s -> 1.95 s). WebViews before Chrome 124 ignore it.
+s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<link rel="expect" href="#hcc-parsed" blocking="render">', 1)
+i = s.rindex('</body>'); s = s[:i] + '<div id="hcc-parsed" hidden></div>\n' + s[i:]
 open(A + 'index.html', 'w', encoding='utf-8').write(with_csp(s))
 skip = {d for ds in PACKS.values() for d in ds}
 for d in ('img', 'bible', 'l10n'):

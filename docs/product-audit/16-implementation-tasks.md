@@ -126,8 +126,8 @@ Line numbers refer to commit `03928d2`.
 |---|---|---|
 | T-20 · Move rarely used inline data out of the page | `scripts/build_site.py`, consumers of `window.__X__`, `__WORLD__`, `__SPREAD__` | Page −1.5 MB; those pages still render (crawl) |
 | T-21 · Hashed filenames for data files | `build_site.py`, `build_pwa.py` | Files are named `name.<hash>.js`; the service worker precache lists them |
-| T-22 · Android: back up before switching origin | `android/.../MainActivity.kt`, `Bridge.kt` | A release writes `hcc-migrate.json` to app storage on start |
-| T-23 · Android: `WebViewAssetLoader` | `MainActivity.kt`, `build.gradle.kts` (androidx.webkit) | App loads from `https://appassets.androidplatform.net/`; data restored from T-22; `allowFileAccess=false` |
+| T-22 · Android: back up before switching origin (**done December 2026**: the switching version copies the data itself first, see 18 · P1-10) | `android/.../MainActivity.kt`, `Bridge.kt` | A release writes `hcc-migrate.json` to app storage on start |
+| T-23 · Android: `WebViewAssetLoader` (**done December 2026**) | `MainActivity.kt`, `build.gradle.kts` (androidx.webkit) | App loads from `https://appassets.androidplatform.net/`; data restored from T-22; `allowFileAccess=false` |
 | T-24 · CSP (report-only, then enforced) | `src/index.html` meta; remove inline handlers | No CSP violations in the crawl |
 | T-25 · Page chunks on demand | `build_site.py` (write `pages/*.html`), router | Initial DOM < 5,000 nodes; `DOMContentLoaded` < 1.2 s at 4× |
 | T-26 · Unit tests for pure logic | `tests/unit/*.test.js`, `package.json` (devDeps pinned) | Calendar, reference parser, merge and search ranking covered |
