@@ -36,6 +36,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -78,7 +79,7 @@ class NativeActivity : ComponentActivity() {
 
     /** Open an address (#iv-6, #bible~web~JOH~3~16) in the page: MainActivity reads the "hash" extra. */
     private fun openPage(hash: String) {
-        startActivity(Intent(this, MainActivity::class.java).putExtra("hash", Widgets.safeHash(hash, "home"))
+        startActivity(Intent(this, MainActivity::class.java).putExtra("hash", hash.takeIf { MainActivity.HASH.matches(it) } ?: "home")
             .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
     }
 
@@ -98,6 +99,8 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
     val c = LocalContext.current
     var tab by rememberSaveable { mutableIntStateOf(start) }
     var episode by rememberSaveable { mutableStateOf<String?>(null) }
+    var searching by rememberSaveable { mutableStateOf(false) }
+    var prayer by rememberSaveable { mutableStateOf<String?>(null) }
     // an address opens natively when its screen is native, and in the page otherwise
     val open: (String) -> Unit = { h -> if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
@@ -109,7 +112,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
                         icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
-                        onClick = { tab = i; episode = null },
+                        onClick = { tab = i; episode = null; searching = false; prayer = null },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -121,7 +124,22 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
         },
     ) { pad ->
         Box(Modifier.padding(pad)) {
-            when (tab) { 0 -> Today(open) { tab = 1 }; 1 -> BibleScreen(open); 2 -> PrayScreen(open); 3 -> LibraryScreen({ episode = it }, open); else -> YouScreen(open) }
+            val search = { searching = true }
+            when (tab) {
+                0 -> Today(open, search) { tab = 1 }
+                1 -> BibleScreen(open)
+                2 -> key(prayer) { PrayScreen(open, prayer) }
+                3 -> LibraryScreen({ episode = it }, open, search)
+                else -> YouScreen(open)
+            }
+            if (searching) {
+                BackHandler { searching = false }
+                SearchScreen(
+                    open = { h -> searching = false; open(h) },
+                    openBible = { b, n -> BiblePlace.put(c, BiblePlace.get(c).first, b.code, n); searching = false; episode = null; tab = 1 },
+                    openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
+                )
+            }
             episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) }
         }
     }
@@ -130,7 +148,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
 private data class Step(val key: String, val kind: String, val title: String, val sub: String, val img: String, val hash: String)
 
 @Composable
-private fun Today(open: (String) -> Unit, openBible: () -> Unit) {
+private fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> Unit) {
     val c = LocalContext.current
     val ed = remember { Widgets.defEd(c) }
     val verse = remember { Widgets.verse(c) }
@@ -152,7 +170,10 @@ private fun Today(open: (String) -> Unit, openBible: () -> Unit) {
     ) {
         Spacer(Modifier.height(12.dp))
         Column {
-            Text(DateFormat.getDateInstance(DateFormat.FULL).format(Date()).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(DateFormat.getDateInstance(DateFormat.FULL).format(Date()).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
+                SearchPill(search)
+            }
             Text(NativeActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), style = MaterialTheme.typography.displaySmall)
         }
 
@@ -237,4 +258,11 @@ internal fun assetImage(path: String, sample: Int = 4): ImageBitmap? {
     return remember(path) {
         try { c.assets.open(path).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap() } } catch (_: Exception) { null }
     }
+}
+
+/** The search button in a tab's header. */
+@Composable
+internal fun SearchPill(onClick: () -> Unit) {
+    Box(Modifier.clip(RoundedCornerShape(999.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).clickable(role = Role.Button, onClick = onClick)
+        .padding(horizontal = 16.dp, vertical = 8.dp)) { Text("Search", style = MaterialTheme.typography.bodyMedium) }
 }

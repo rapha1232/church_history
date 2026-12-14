@@ -114,7 +114,7 @@ private fun prayerText(x: String, muted: androidx.compose.ui.graphics.Color, acc
 }
 
 @Composable
-fun PrayScreen(open: (String) -> Unit) {
+fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val all = remember { Prayers.list(c) }
@@ -123,7 +123,7 @@ fun PrayScreen(open: (String) -> Unit) {
     val now = remember { Prayers.forHour(c) }
     val favs = remember { Reader.data(c).optString("hcc.prayers.fav").let { s -> try { JSONArray(s).let { a -> (0 until a.length()).map { a.getString(it) }.toSet() } } catch (_: Exception) { emptySet() } } }
     var theme by rememberSaveable { mutableStateOf("") }
-    var reading by rememberSaveable { mutableStateOf<String?>(null) }
+    var reading by rememberSaveable { mutableStateOf(initial) }
     reading?.let { id -> all.firstOrNull { it.id == id }?.let { pr -> androidx.activity.compose.BackHandler { reading = null }; PrayerView(pr, trads[pr.trad] ?: "") { reading = null }; return } }
 
     val shown = all.filter { theme.isEmpty() || theme in it.themes }.sortedByDescending { it.id in favs }   // the reader's favourites first

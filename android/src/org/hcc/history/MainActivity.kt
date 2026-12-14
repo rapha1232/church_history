@@ -26,7 +26,7 @@ class MainActivity : Activity() {
         const val REQ_NOTIFY = 7
         const val REQ_LOC = 8
         const val COARSE = "android.permission.ACCESS_COARSE_LOCATION"
-        private val HASH = Regex("[A-Za-z0-9~_-]{1,80}")
+        val HASH = Regex("[A-Za-z0-9~_%.-]{1,200}")   // % for encoded words (#search~holy%20spirit); no quotes, so safe in location.hash='…'
         fun hashOf(i: Intent?): String? = i?.getStringExtra("hash")?.takeIf { HASH.matches(it) }
     }
 
