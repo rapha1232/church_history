@@ -6,7 +6,7 @@
 python3 scripts/build_site.py
 ```
 
-The result is still a single self-contained `index.html`. The Android app opens it from `file://`, where
+The result is `index.html` and, beside it, `index.pages.js`: the text of the lazy pages (below), kept out of the HTML so the page starts faster. The Android app opens it from `file://`, where
 ES modules and `fetch()` of local files don't work, so everything the page needs at start is inlined. The large
 libraries (`site/bible/`, `site/img/`) are separate files, loaded on demand with `<script>` and `<img>` tags.
 
@@ -21,7 +21,7 @@ libraries (`site/bible/`, `site/img/`) are separate files, loaded on demand with
 | `data/` | JSON published as globals: `data/X.json` becomes `window.__X__`. Pretty-printed in the source and minified in the page. |
 
 **Lazy pages.** To start faster, episodes and season pages are kept in the built page as text (`<script type="text/x-page">`
-inside their `<article>`) and become HTML the first time they are opened, searched or printed (`js/pages-lazy.js`). A script
+inside their `<article>`, empty in the build, with the text in `index.pages.js`) and become HTML the first time they are opened, searched or printed (`js/pages-lazy.js`). A script
 that reads an episode's content must call `HCCPages.ready(id)` first (or `HCCPages.all()`), or listen for the `hcc:page`
 event. `node tests/lazy_pages.js` checks that every page ends up exactly as it would without lazy pages.
 
