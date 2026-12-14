@@ -88,9 +88,11 @@ def img_id(e):
 def runs(e, marks=None):
     out = []
     marks = marks or {}
-    for k in e.kids:
+    for i, k in enumerate(e.kids):
         if isinstance(k, str):
             out.append(dict(marks, text=k)); continue
+        if i and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'b':
+            out.append(dict(marks, text=' '))   # a label and its text side by side in a CSS grid (ref-otd): keep a space between
         if k.tag == 'svg' or k.tag in ('input', 'output'):
             continue
         if k.tag not in INLINE:
@@ -260,6 +262,11 @@ def check(pid, art, data):
         raise ValueError('%s: words missing from the JSON: %s' % (pid, ' '.join(sorted(lost)[:20])))
 
 
+# reference and study pages that are plain text: the app draws these too; the rest stay in the web view
+TEXT_PAGES = ['parts/p3-profiles.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
+    'bib', 'charter', 'churches', 'controversies', 'debates', 'docs', 'images', 'myths', 'originals', 'otd', 'register', 'report')]
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'site', 'native')
     os.makedirs(os.path.join(out, 'pages'), exist_ok=True)
@@ -273,12 +280,12 @@ def main():
         if m: titles[m.group(1)] = [html_unescape(m.group(2)), re.sub(r'\s+', ' ', html_unescape(re.sub(r'<[^>]+>', '', lede.group(1)))).strip() if lede else '']
     with open(os.path.join(out, 'titles.json'), 'w', encoding='utf-8') as f:
         json.dump(titles, f, ensure_ascii=False, separators=(',', ':'))
-    order = [l for l in every if l.startswith('seasons/')]
+    order = [l for l in every if l.startswith('seasons/')] + TEXT_PAGES
     listed = []
     for rel in order:
         html = open(os.path.join(PAGES, rel), encoding='utf-8').read()
         art = next(parse(html).find(lambda x: x.tag == 'article'))
-        if not art.a.get('data-ep'):
+        if not art.a.get('data-ep') and rel not in TEXT_PAGES:
             continue                                         # a season page: the app draws it from data
         try:
             data = page(html); check(data['id'], art, data)
@@ -286,10 +293,10 @@ def main():
             sys.exit('FAIL: %s: %s (teach scripts/build_native.py this markup)' % (rel, ex))
         with open(os.path.join(out, 'pages', data['id'] + '.json'), 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
-        listed.append({k: data[k] for k in ('id', 'title', 'vol', 'ep', 'period', 'min', 'synopsis')})
+        if rel not in TEXT_PAGES: listed.append({k: data[k] for k in ('id', 'title', 'vol', 'ep', 'period', 'min', 'synopsis')})
     with open(os.path.join(out, 'pages.json'), 'w', encoding='utf-8') as f:
         json.dump(listed, f, ensure_ascii=False, separators=(',', ':'))
-    print('native: %d episodes -> %s' % (len(listed), os.path.relpath(out, ROOT)))
+    print('native: %d episodes, %d text pages -> %s' % (len(listed), len(TEXT_PAGES), os.path.relpath(out, ROOT)))
 
 
 if __name__ == '__main__':

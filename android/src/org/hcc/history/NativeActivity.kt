@@ -102,7 +102,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
     var searching by rememberSaveable { mutableStateOf(false) }
     var prayer by rememberSaveable { mutableStateOf<String?>(null) }
     // an address opens natively when its screen is native, and in the page otherwise
-    val open: (String) -> Unit = { h -> if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null) episode = h else openPage(h) }
+    val open: (String) -> Unit = { h -> if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,

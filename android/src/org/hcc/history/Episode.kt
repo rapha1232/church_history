@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -51,6 +53,8 @@ import androidx.compose.ui.unit.em
 import org.json.JSONArray
 import org.json.JSONObject
 
+private val LocalInCard = androidx.compose.runtime.compositionLocalOf { false }
+
 /**
  * An episode, drawn natively from its JSON (scripts/build_native.py documents the blocks and runs).
  * Links to another episode stay native; anything else (people, glossary, the register, documents) opens in the page.
@@ -61,15 +65,21 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
     val p = MaterialTheme.colorScheme
     val page = remember(id) { Series.page(c, id) }
     val ep = remember(id) { Series.episode(c, id) }
-    if (page == null || ep == null) { Box(Modifier.fillMaxSize().background(p.background)); LaunchedEffect(id) { open(id) }; return }
-    val blocks = remember(id) { page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } } ?: emptyList() }
+    if (page == null) { Box(Modifier.fillMaxSize().background(p.background)); LaunchedEffect(id) { open(id) }; return }
+    val blocks = remember(id) {
+        val all = page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } } ?: emptyList()
+        if (ep == null) all.firstOrNull { it.optString("t") == "h" }?.put("title", true)   // a reference page's own heading is its title
+        all
+    }
     val state = rememberLazyListState()
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
-    LaunchedEffect(id) { snapshotFlow { seen }.collect { Series.setWatched(c, id, it.coerceAtMost(1.0)) } }
+    if (ep != null) LaunchedEffect(id) { snapshotFlow { seen }.collect { Series.setWatched(c, id, it.coerceAtMost(1.0)) } }
 
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
+            // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
+            if (ep == null) { Spacer(Modifier.statusBarsPadding()); return@item }
             Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
                 assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
             }
@@ -88,10 +98,12 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
     val p = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
     when (b.optString("t")) {
-        "h" -> Text(runs(b, p, open), style = if (b.optInt("level") <= 3) type.titleLarge else type.titleLarge.copy(fontSize = type.bodyLarge.fontSize),
+        "h" -> Text(runs(b, p, open), style = if (b.optBoolean("title")) type.displaySmall else if (b.optInt("level") <= 3) type.titleLarge else type.titleLarge.copy(fontSize = type.bodyLarge.fontSize),
             modifier = Modifier.padding(top = 14.dp))
         "p" -> when (b.optString("kind")) {
             "shelf-h", "dk" -> Text(runs(b, p, open), style = type.titleLarge)
+            "eyebrow" -> Text(runs(b, p, open).text.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
+            "lede" -> Text(runs(b, p, open), style = type.bodyLarge, color = p.onSurfaceVariant)
             "caption", "dnote" -> Text(runs(b, p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
             else -> Text(runs(b, p, open), style = type.bodyLarge)
         }
@@ -106,7 +118,11 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             Box(Modifier.width(3.dp).height(24.dp).background(p.primary))
             Column(Modifier.padding(start = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) { children(b.getJSONArray("blocks"), open) }
         }
-        "box" -> if (b.optString("kind") == "diagram") Unit else Card { children(b.getJSONArray("blocks"), open) }
+        "box" -> when {
+            b.optString("kind") == "diagram" || b.getJSONArray("blocks").length() == 0 -> Unit   // drawn by the page's script: nothing to show here
+            LocalInCard.current -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { children(b.getJSONArray("blocks"), open) }   // no card in a card
+            else -> Card { CompositionLocalProvider(LocalInCard provides true) { children(b.getJSONArray("blocks"), open) } }
+        }
         "image" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             assetImage("img/${b.optString("img")}.webp", 2)?.let {
                 Image(it, contentDescription = null, contentScale = ContentScale.FillWidth, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
