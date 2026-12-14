@@ -9,8 +9,8 @@ Output: <out_dir>/pages/<id>.json and <out_dir>/pages.json (the list, in order).
 Page JSON: {id, title, vol, ep, period, min, topics, synopsis, blocks}. A block is {"t": kind, ...}:
   h {level, id, runs} · p {runs, kind?} · list {ordered, items: [[block]]} · quote {kind?, blocks}
   table {rows: [[runs]], head} · defs {items: [{term: runs, blocks}]} · box {kind, label?, blocks}
-  hero {img, credit} · image {img, caption} · gallery {images} · cast {people} · map {places}
-  notes {title, items: [{id, runs}]} · sources {bib} · docs {items: [{doc, runs}]} · upnext {id}
+  hero {img, credit} · image {img, caption} · gallery {images} · cast {people: [{id, name}]} · map {places}
+  notes {title, items: [{id, runs}]} · sources {bib: [{id, text}]} · docs {items: [{doc, runs}]} · upnext {id}
 A run is {"text": ...} with marks when set: b, i, small, href, bib, fn, ev, gl, person, doc, tag.
 Season strips and the season pages themselves are left out: the app draws them from data/SEASONS.json and EP.json.
 
@@ -191,7 +191,7 @@ def block(e):
         if enl: b['credit'] = tidy(runs(enl))
         return [b]
     if 'cast' in cl:
-        return [{'t': 'cast', 'people': [x.a['data-person'] for x in e.find(lambda x: x.a.get('data-person'))]}]
+        return [{'t': 'cast', 'people': [{'id': x.a['data-person'], 'name': next(x.find(lambda y: y.tag == 'b')).text()} for x in e.find(lambda x: x.a.get('data-person'))]}]
     if 'strip' in cl:
         return [{'t': 'gallery', 'images': [x.a['data-img'] for x in e.find(lambda x: 'tile' in x.cls)]}]
     if 'sbreak' in cl:
@@ -204,7 +204,7 @@ def block(e):
         return [{'t': 'notes', 'title': h.text() if h else '', 'items': [{'id': li.a['id'], 'runs': tidy(runs(next(li.find(lambda x: 'nt' in x.cls))))}
                                          for li in e.find(lambda x: x.tag == 'li')]}]
     if 'quick' in cl:
-        return [{'t': 'sources', 'bib': [a.a['href'].lstrip('#').replace('bib-', '', 1) for a in e.find(lambda x: 'bib' in x.cls)]}]
+        return [{'t': 'sources', 'bib': [{'id': a.a['href'].lstrip('#').replace('bib-', '', 1), 'text': a.text()} for a in e.find(lambda x: 'bib' in x.cls)]}]
     if 'upnext' in cl:
         return [{'t': 'upnext', 'id': e.a.get('data-next')}]
     if cl & {'docstrip', 'afterq'}:

@@ -5,6 +5,7 @@ import android.content.Intent
 import android.graphics.BitmapFactory
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Image
@@ -93,8 +94,12 @@ class NativeActivity : ComponentActivity() {
 }
 
 @Composable
-private fun Tabs(start: Int, open: (String) -> Unit) {
+private fun Tabs(start: Int, openPage: (String) -> Unit) {
+    val c = LocalContext.current
     var tab by rememberSaveable { mutableIntStateOf(start) }
+    var episode by rememberSaveable { mutableStateOf<String?>(null) }
+    // an address opens natively when its screen is native, and in the page otherwise
+    val open: (String) -> Unit = { h -> if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -104,7 +109,7 @@ private fun Tabs(start: Int, open: (String) -> Unit) {
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
                         icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
-                        onClick = { if (i < 2) tab = i else open(hash) },
+                        onClick = { if (i < 2 || i == 3) { tab = i; episode = null } else open(hash) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -115,7 +120,10 @@ private fun Tabs(start: Int, open: (String) -> Unit) {
             }
         },
     ) { pad ->
-        Box(Modifier.padding(pad)) { if (tab == 0) Today(open) { tab = 1 } else BibleScreen(open) }
+        Box(Modifier.padding(pad)) {
+            when (tab) { 0 -> Today(open) { tab = 1 }; 1 -> BibleScreen(open); else -> LibraryScreen({ episode = it }, open) }
+            episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) }
+        }
     }
 }
 
@@ -224,9 +232,9 @@ internal fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit
 
 /** A picture from the app's own library (assets/img), or null when the build left it out. */
 @Composable
-private fun assetImage(path: String): ImageBitmap? {
+internal fun assetImage(path: String, sample: Int = 4): ImageBitmap? {
     val c = LocalContext.current
     return remember(path) {
-        try { c.assets.open(path).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = 4 })?.asImageBitmap() } } catch (_: Exception) { null }
+        try { c.assets.open(path).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap() } } catch (_: Exception) { null }
     }
 }

@@ -1,0 +1,221 @@
+package org.hcc.history
+
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.material3.ColorScheme
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.BaselineShift
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withLink
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import org.json.JSONArray
+import org.json.JSONObject
+
+/**
+ * An episode, drawn natively from its JSON (scripts/build_native.py documents the blocks and runs).
+ * Links to another episode stay native; anything else (people, glossary, the register, documents) opens in the page.
+ */
+@Composable
+fun EpisodeScreen(id: String, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val page = remember(id) { Series.page(c, id) }
+    val ep = remember(id) { Series.episode(c, id) }
+    if (page == null || ep == null) { Box(Modifier.fillMaxSize().background(p.background)); LaunchedEffect(id) { open(id) }; return }
+    val blocks = remember(id) { page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } } ?: emptyList() }
+    val state = rememberLazyListState()
+    // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
+    val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
+    LaunchedEffect(id) { snapshotFlow { seen }.collect { Series.setWatched(c, id, it.coerceAtMost(1.0)) } }
+
+    LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
+        item {
+            Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
+                assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+            }
+            Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                Text(ep.title, style = MaterialTheme.typography.displaySmall)
+                Text(page.optString("synopsis"), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
+            }
+        }
+        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, open) } } }
+    }
+}
+
+@Composable
+private fun Block(b: JSONObject, open: (String) -> Unit) {
+    val p = MaterialTheme.colorScheme
+    val type = MaterialTheme.typography
+    when (b.optString("t")) {
+        "h" -> Text(runs(b, p, open), style = if (b.optInt("level") <= 3) type.titleLarge else type.titleLarge.copy(fontSize = type.bodyLarge.fontSize),
+            modifier = Modifier.padding(top = 14.dp))
+        "p" -> when (b.optString("kind")) {
+            "shelf-h", "dk" -> Text(runs(b, p, open), style = type.titleLarge)
+            "caption", "dnote" -> Text(runs(b, p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
+            else -> Text(runs(b, p, open), style = type.bodyLarge)
+        }
+        "list" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            val items = b.getJSONArray("items")
+            for (i in 0 until items.length()) Row {
+                Text(if (b.optBoolean("ordered")) "${i + 1}." else "•", style = type.bodyLarge, color = p.primary, modifier = Modifier.width(26.dp))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) { children(items.getJSONArray(i), open) }
+            }
+        }
+        "quote" -> Row {
+            Box(Modifier.width(3.dp).height(24.dp).background(p.primary))
+            Column(Modifier.padding(start = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) { children(b.getJSONArray("blocks"), open) }
+        }
+        "box" -> if (b.optString("kind") == "diagram") Unit else Card { children(b.getJSONArray("blocks"), open) }
+        "image" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            assetImage("img/${b.optString("img")}.webp", 2)?.let {
+                Image(it, contentDescription = null, contentScale = ContentScale.FillWidth, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
+            }
+            Text(runs(b.optJSONArray("caption") ?: JSONArray(), p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
+        }
+        "gallery" -> LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            val a = b.getJSONArray("images")
+            items((0 until a.length()).map { a.getString(it) }) { img ->
+                assetImage("img/$img.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(140.dp, 105.dp).clip(RoundedCornerShape(12.dp))) }
+            }
+        }
+        "cast" -> {
+            val a = b.getJSONArray("people")
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text("STARRING", style = type.labelMedium, color = p.onSurfaceVariant)
+                Text(buildAnnotatedString {
+                    for (i in 0 until a.length()) { val o = a.getJSONObject(i); if (i > 0) append(" · "); link(o.optString("id"), p, open) { append(o.optString("name")) } }
+                }, style = type.bodyMedium)
+            }
+        }
+        "map" -> {
+            val a = b.getJSONArray("places")
+            Text("Where this episode happens: " + (0 until a.length()).joinToString(" · ") { a.getString(it) }, style = type.bodyMedium, color = p.onSurfaceVariant)
+        }
+        "notes" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(b.optString("title", "Notes"), style = type.titleLarge, modifier = Modifier.padding(top = 14.dp))
+            val a = b.getJSONArray("items")
+            for (i in 0 until a.length()) Text(AnnotatedString("${i + 1}. ") + runs(a.getJSONObject(i), p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
+        }
+        "sources" -> {
+            val a = b.getJSONArray("bib")
+            if (a.length() > 0) Text(buildAnnotatedString {
+                append("Works cited: ")
+                for (i in 0 until a.length()) { val o = a.getJSONObject(i); if (i > 0) append(" · "); link("bib-" + o.optString("id"), p, open) { append(o.optString("text")) } }
+            }, style = type.bodyMedium, color = p.onSurfaceVariant)
+        }
+        "docs" -> {   // the full texts open in the page's reader, at this episode
+            val here = LocalEpisode.current
+            val a = b.getJSONArray("items")
+            Card(onClick = { open("page:$here") }) {
+                for (i in 0 until a.length()) Text(runs(a.getJSONObject(i), p, open), style = type.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary)
+            }
+        }
+        "table" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            val rows = b.getJSONArray("rows")
+            for (r in 0 until rows.length()) {
+                val cells = rows.getJSONArray(r)
+                Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(p.surfaceContainer).padding(12.dp)) {
+                    for (k in 0 until cells.length()) Text(runs(cells.getJSONArray(k), p, open),
+                        style = if (k == 0 || (r == 0 && b.optBoolean("head"))) type.bodyMedium.copy(fontWeight = FontWeight.SemiBold) else type.bodyMedium)
+                }
+            }
+        }
+        "defs" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            val a = b.getJSONArray("items")
+            for (i in 0 until a.length()) { val o = a.getJSONObject(i)
+                Text(runs(o.getJSONArray("term"), p, open), style = type.titleLarge)
+                children(o.getJSONArray("blocks"), open)
+            }
+        }
+        "upnext" -> {
+            val next = Series.episode(LocalContext.current, b.optString("id")) ?: return
+            Card(onClick = { open(next.id) }) {
+                Text("UP NEXT · " + next.label.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
+                Text(next.title, style = type.titleLarge)
+                Text(next.synopsis, style = type.bodyMedium, color = p.onSurfaceVariant)
+            }
+        }
+        "hero" -> Unit   // drawn at the top from the episode list
+    }
+}
+
+private val LocalEpisode = staticCompositionLocalOf { "" }
+
+@Composable
+private fun children(a: JSONArray, open: (String) -> Unit) { for (i in 0 until a.length()) Block(a.getJSONObject(i), open) }
+
+private fun runs(o: JSONObject, p: ColorScheme, open: (String) -> Unit) = runs(o.optJSONArray("runs") ?: JSONArray(), p, open)
+
+/** Marked-up text: bold, italics, links, note numbers, evidence labels and glossary terms. */
+private fun runs(a: JSONArray, p: ColorScheme, open: (String) -> Unit): AnnotatedString = buildAnnotatedString {
+    for (i in 0 until a.length()) {
+        val r = a.getJSONObject(i); val t = r.optString("text")
+        val st = SpanStyle(
+            fontWeight = if (r.has("b")) FontWeight.SemiBold else null,
+            fontStyle = if (r.has("i")) FontStyle.Italic else null,
+            fontSize = if (r.has("small")) 0.85.em else androidx.compose.ui.unit.TextUnit.Unspecified,
+        )
+        when {
+            r.has("fn") -> withStyle(SpanStyle(fontSize = 0.62.em, baselineShift = BaselineShift.Superscript, color = p.primary, fontWeight = FontWeight.SemiBold)) { append(t) }
+            // an evidence label: small capitals in the label's colour (DESIGN.md evidence badges)
+            r.has("ev") -> withStyle(SpanStyle(fontSize = 0.72.em, fontWeight = FontWeight.SemiBold, letterSpacing = 0.04.em, color = evColor(r.optString("ev"), p))) { append(t.uppercase()) }
+            r.has("href") -> link(r.optString("href").removePrefix("#"), p, open) { withStyle(st) { append(t) } }
+            r.has("bib") -> link("bib-" + r.optString("bib"), p, open) { withStyle(st) { append(t) } }
+            r.has("person") -> link(r.optString("person"), p, open) { withStyle(st) { append(t) } }
+            r.has("gl") -> withStyle(st.merge(SpanStyle(textDecoration = TextDecoration.Underline))) { append(t) }   // ponytail: the glossary pop-up comes with the glossary port
+            else -> withStyle(st) { append(t) }
+        }
+    }
+}
+
+private fun evColor(kind: String, p: ColorScheme): Color = when (kind) {
+    "doc", "con" -> p.secondary
+    "dis", "unc" -> p.primary
+    else -> p.onSurfaceVariant
+}
+
+private inline fun AnnotatedString.Builder.link(hash: String, p: ColorScheme, noinline open: (String) -> Unit, body: AnnotatedString.Builder.() -> Unit) {
+    if (hash.isEmpty() || hash.startsWith("fn")) { body(); return }
+    withLink(LinkAnnotation.Clickable(hash, TextLinkStyles(SpanStyle(color = p.primary))) { open(hash) }) { body() }
+}
