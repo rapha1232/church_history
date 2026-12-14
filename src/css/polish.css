@@ -1,0 +1,131 @@
+/* Polish (js/polish.js): the app dressed like a modern daily-prayer app, after Hallow and Ascension (patterns only).
+   Codex type and colours stay; what changes is the surface: soft cards without hairlines, larger radii, pill buttons,
+   pictures from the app's own library, grouped lists, large page titles. DESIGN.md §11. */
+:root{
+  --r-card:20px;
+  --card:color-mix(in srgb,var(--ink) 4.5%,var(--paper));
+  --card-2:color-mix(in srgb,var(--ink) 9%,var(--paper));
+  --card-press:color-mix(in srgb,var(--ink) 13%,var(--paper));
+}
+
+/* ---------- buttons: pills, tonal by default, ink for the primary ---------- */
+.btn-sm,.btn-ghost,.qbtns .btn-sm,.ch-acts .btn-sm,.yr-act .btn-sm{border-radius:999px!important;border-color:transparent!important;background:var(--card-2)!important;color:var(--ink)!important;min-height:40px;padding-inline:16px!important;font-weight:600!important;transition:background-color var(--t-fast,.12s),transform var(--t-fast,.12s)}
+.btn-sm:hover,.btn-ghost:hover{background:var(--card-press)!important}
+.btn-sm:active,.btn-ghost:active{transform:scale(.97)}
+.btn-sm.pri,.btn-sm[aria-pressed="true"].pri{background:var(--ink)!important;color:var(--paper)!important}
+.billboard .btn-ghost{background:rgba(255,255,255,.14)!important;color:#fff!important}
+
+/* ---------- cards: soft, borderless, rounder ---------- */
+#home .shelves>.dv-card,#home .shelves>.cy-card,#home .shelves>.yr-card,#home .shelves>.tp-card,#home .shelves>.cal-home,
+#home .shelves>.pr-home,#home .shelves>.votd,#home .shelves>.qotd,#home .shelves>.otd,#prayers .pr-now{
+  background:var(--card)!important;border:0!important;border-radius:var(--r-card)!important;box-shadow:none!important;padding:20px!important}
+.cy-card{border-top:0!important}
+.cy-card .badge-season{border:0;background:var(--card-2)}
+#home .shelves>*{margin-bottom:16px}
+
+/* section labels inside cards read as titles, not as small rubrics */
+#home .shelves .shelf-h,#prayers .pr-now>.shelf-h{margin:0 0 12px;font:600 1.15rem/1.3 var(--font-display)!important;letter-spacing:-.005em!important;text-transform:none!important;color:var(--ink)!important}
+#home .shelves .shelf-h::after,#home .pr-home .shelf-h::after{display:none}
+
+/* long texts on Today stay short; the full text is one tap away */
+#home .pr-home .pr-text{max-height:11.5em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+#home .pr-home h3{font-size:1.35rem}
+
+/* ---------- Today ---------- */
+.pl-hello{padding:4px 0 14px}
+.pl-hello p{margin:0;font:600 12px/1.3 var(--font-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pl-hello h2{margin:4px 0 0;font:600 clamp(2rem,1.6rem + 2vw,2.6rem)/1.05 var(--font-display);letter-spacing:-.02em}
+.pl-hello h2::before{display:none!important}
+#home .shelves>.today-h{display:none!important}
+@media (max-width:760px){
+  .pl-hello{padding:0 0 14px;margin-top:-6px}
+  #home .billboard.bleed{width:auto!important;margin:0!important;border-radius:24px;min-height:min(50svh,430px)!important;padding:0 20px 16px!important}
+  #home .bb-dots{flex-wrap:nowrap;gap:4px;width:100%}
+  #home .bb-dots button{flex:1 1 0;width:auto;min-width:0}
+  #home .billboard .bb-dots{inset-inline:20px}
+  #home .bb-brand{display:none}
+  #prayers>.lede,#library>.lede,#you>.lede{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  #home .shelves{padding-top:20px}
+}
+
+/* Today's path: artwork thumbnails, a check on what is done */
+.tp-card .tp-h h3{font-size:1.35rem}
+.tp-step{gap:14px;min-height:76px;padding:10px 0}
+.tp-list li+li{border-top:0}
+.tp-dot{position:relative;width:56px;height:56px;border:0!important;border-radius:14px;overflow:hidden;background:var(--card-2)}
+.tp-dot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp-dot i{position:relative;font-style:normal}
+.tp-dot:has(img) i{display:none}
+.tp-ok .tp-dot{background:var(--card-2)!important}
+.tp-ok .tp-dot img{opacity:.35}
+.tp-ok .tp-dot i{display:grid!important;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--paper);font-size:15px}
+.tp-t b{font-size:1.08rem}
+
+/* ---------- hub pages: large titles, no repeated rubric ---------- */
+#prayers>.eyebrow,#library>.eyebrow,#you>.eyebrow{display:none}
+#prayers>h2,#library>h2,#you>h2{font:600 clamp(2.2rem,1.8rem + 2vw,3rem)/1.05 var(--font-display)!important;letter-spacing:-.02em;margin-top:4px}
+#prayers>.lede,#library>.lede,#you>.lede{font-size:1rem;color:var(--muted);max-width:52ch}
+#prayers>.ed21-ptools{display:none}
+
+/* ---------- Pray: picture tiles ---------- */
+.pr-more.pl-tiles{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:18px 0 22px}
+.pl-tiles a{position:relative;display:flex;align-items:flex-end;min-height:132px;padding:12px 14px!important;border:0!important;border-radius:18px!important;overflow:hidden;background:var(--card-2)!important;color:#fff!important;text-decoration:none;font:600 15px/1.25 var(--font-ui)!important;isolation:isolate}
+.pl-tiles a .pl-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .4s var(--ease)}
+.pl-tiles a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(12,10,8,.86),rgba(12,10,8,.15) 70%)}   /* legibility over the picture */
+.pl-tiles a:active .pl-art{transform:scale(1.04)}
+.pl-tiles a span{text-shadow:0 1px 2px rgba(0,0,0,.4)}
+
+/* ---------- Library and You: covers, season row, grouped lists ---------- */
+.ed21-lsec{margin-top:26px}
+.ed21-h{margin:0 0 10px!important;font:600 1.2rem/1.3 var(--font-display)!important;letter-spacing:-.005em!important;text-transform:none!important;color:var(--ink)!important}
+.ed21-rows{border:0!important;background:var(--card);border-radius:var(--r-card);overflow:hidden;padding:2px 0}
+.ed21-rows li{border:0!important;position:relative}
+.ed21-rows li+li::before{content:"";position:absolute;top:0;inset-inline:16px;border-top:1px solid var(--rule)}
+.ed21-rows a{position:relative;padding:14px 44px 14px 16px!important;border-radius:0!important}
+[dir=rtl] .ed21-rows a{padding:14px 16px 14px 44px!important}
+.ed21-rows a::after{content:"";position:absolute;inset-inline-end:18px;top:50%;width:8px;height:8px;border-top:2px solid var(--muted);border-inline-end:2px solid var(--muted);transform:translateY(-50%) rotate(45deg);opacity:.7}
+[dir=rtl] .ed21-rows a::after{transform:translateY(-50%) rotate(-45deg)}
+.ed21-rows a:active{background:var(--card-press)}
+.ed21-rows b{font-size:1.02rem}
+.ed21-rows span{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#library>.ed21-lsec:first-of-type>.ed21-rows{display:block}
+.ed21-empty{padding:16px;background:var(--card);border-radius:var(--r-card)}
+.pl-ban{height:132px;margin:0 0 12px;border-radius:var(--r-card);overflow:hidden;background:var(--card-2)}
+.pl-ban img{width:100%;height:100%;object-fit:cover}
+.hn-lidx{border-radius:0}
+.pl-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 16px 14px;margin:0 -16px;scrollbar-width:none;overscroll-behavior-x:contain}
+.pl-rail::-webkit-scrollbar{display:none}
+.pl-season{flex:0 0 148px;scroll-snap-align:start;color:var(--ink);text-decoration:none}
+.pl-season img{display:block;width:148px;height:186px;object-fit:cover;border-radius:16px;background:var(--card-2);margin-bottom:8px}
+.pl-season small{display:block;font:600 11.5px/1.3 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.pl-season b{display:block;font:600 14.5px/1.3 var(--font-display)}
+@media (min-width:761px){.pl-rail{margin:0;padding-inline:0}}
+
+/* ---------- top bar on phones: a quiet bar; search is a button until used ---------- */
+@media (max-width:960px){
+  .topbar{border-bottom-color:transparent!important;background:var(--paper)!important}
+  body.scrolled .topbar{border-bottom-color:var(--rule)!important}
+  .topbar .brand{margin-inline-end:auto}
+  body:not(.search-on) .searchbox{flex:0 0 40px!important;width:40px}
+  body:not(.search-on) .searchbox input{padding:0!important;border-radius:50%!important;color:transparent;background:transparent!important;border-color:transparent!important;cursor:pointer}
+  body:not(.search-on) .searchbox input::placeholder{color:transparent}
+  body:not(.search-on) .searchbox svg{inset-inline-start:12px;width:18px;height:18px;stroke:var(--ink);pointer-events:none}
+  body.search-on .searchbox input{border-radius:999px!important}
+}
+
+/* ---------- sheets ---------- */
+@media (max-width:760px){
+  .vsheet:not(.docked),.bpick-in{border-radius:24px 24px 0 0!important;border:0!important}
+  .ed21-panel{border:0!important;border-radius:24px!important}
+}
+.vs-tabs [role=tab]{border-radius:999px}
+
+@media (prefers-reduced-motion:reduce){.pl-tiles a .pl-art{transition:none}.btn-sm:active,.btn-ghost:active{transform:none}}
+
+/* the featured prayer sits in its card without a second frame */
+#prayers .pr-now .pr-card{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+
+/* ---------- Bible: a floating bar without a frame ---------- */
+.bib-bar{border:0!important;border-radius:999px!important;background:color-mix(in srgb,var(--card-2) 92%,transparent)!important}
+.bib-bar .bib-chip.bk{border-radius:999px}
+.bib-seg{border-radius:999px}

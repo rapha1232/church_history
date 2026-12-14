@@ -37,12 +37,13 @@ function done(){ var s = get("hcc.path", null); return s && s.d === today() && A
 function tick(k){ var d = done(); if(d.indexOf(k) < 0) d.push(k); put("hcc.path", {d: today(), done: d}); draw(); }
 function steps(){
   var sh = $("#home .shelves"), out = [];
-  out.push({k: "read", kind: T("Read"), title: T("Today’s readings"), sub: T("The lectionary of your tradition"),
+  out.push({k: "read", img: "i5fc7c1b9f", kind: T("Read"), title: T("Today’s readings"), sub: T("The lectionary of your tradition"),
     go: function(){ if(window.HCCReadings) HCCReadings.open(null); else location.hash = "bible"; }});
   var pr = window.HCCPrayers && HCCPrayers.now ? HCCPrayers.now() : null;
-  if(pr) out.push({k: "pray", kind: T("Pray"), title: pr.t, sub: T("A prayer for this hour"), go: function(){ HCCPrayers.open(pr.id); }});
+  if(pr) out.push({k: "pray", img: "ieb3fe8e66", kind: T("Pray"), title: pr.t, sub: T("A prayer for this hour"), go: function(){ HCCPrayers.open(pr.id); }});
   var a = sh && sh.querySelector('.otd a[href^="#"]:not([href="#ref-otd"])'), li = a && a.closest("li");
-  out.push({k: "hist", kind: T("Remember"), title: li ? (li.querySelector("span") || li).textContent.replace(/[→\s]+$/, "").replace(/\s+/g, " ").trim() : T("On this day"), sub: T("On this day in the Church"),
+  var ep = a && (window.__EP__ || {})[a.getAttribute("href").slice(1)];
+  out.push({k: "hist", img: ep && ep.i || "i4ad462670", kind: T("Remember"), title: li ? (li.querySelector("span") || li).textContent.replace(/[→\s]+$/, "").replace(/\s+/g, " ").trim() : T("On this day"), sub: T("On this day in the Church"),
     go: function(){ location.hash = a ? a.getAttribute("href").slice(1) : "ref-otd"; }});
   return out;
 }
@@ -55,7 +56,7 @@ function draw(){
   list = steps(); var d = done(), n = list.filter(function(x){ return d.indexOf(x.k) >= 0; }).length;
   box.innerHTML = '<div class="tp-h"><h3 id="tpH">' + esc(T("Today’s path")) + '</h3><span class="tp-n">' + (n === list.length ? esc(T("Done for today")) + ' ✓' : n + ' / ' + list.length) + '</span></div><ol class="tp-list">' +
     list.map(function(x, i){ var ok = d.indexOf(x.k) >= 0;
-      return '<li><button type="button" class="tp-step' + (ok ? ' tp-ok' : '') + '" data-tp="' + i + '"><span class="tp-dot" aria-hidden="true">' + (ok ? '✓' : i + 1) + '</span><span class="tp-t"><small>' + esc(x.kind) + (ok ? ' · ' + esc(T("done")) : '') + '</small><b>' + esc(x.title) + '</b><span>' + esc(x.sub) + '</span></span></button></li>'; }).join("") + '</ol>';
+      return '<li><button type="button" class="tp-step' + (ok ? ' tp-ok' : '') + '" data-tp="' + i + '"><span class="tp-dot" aria-hidden="true">' + (window.HCCPolishArt && HCCPolishArt(x.img) ? '<img src="' + esc(HCCPolishArt(x.img)) + '" alt="" loading="lazy">' : '') + '<i>' + (ok ? '✓' : i + 1) + '</i></span><span class="tp-t"><small>' + esc(x.kind) + (ok ? ' · ' + esc(T("done")) : '') + '</small><b>' + esc(x.title) + '</b><span>' + esc(x.sub) + '</span></span></button></li>'; }).join("") + '</ol>';
 }
 /* the other cards are drawn at different moments, so draw again as they arrive */
 setTimeout(draw, 700); setTimeout(draw, 2000);

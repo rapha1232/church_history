@@ -454,6 +454,20 @@ How moving around the app feels, after the patterns of daily-prayer apps such as
 - **Today leaves the day in sight.** On phones the season hero is shorter, so the greeting and Continue show on the first screen.
 - **Close buttons never leave the screen.** A sheet's header wraps its actions on phones; the close button is pinned to the corner.
 
+## 11. Polish (December 2026)
+
+The owner asked for the app to look as clean and polished as Hallow and Ascension. Codex type and colours stay; the surface changes. `src/css/polish.css`, `src/js/polish.js`. Where this section and §3.3 differ, this section wins.
+
+- **Cards** are soft and borderless: `--card` (ink at 4.5% over paper), radius `--r-card` 20px, 20px padding. No hairline frames on Today, Pray or the hubs; a card never sits inside another card's frame.
+- **Buttons** are pills: tonal (`--card-2`) by default, ink-filled for the one primary action.
+- **Titles inside cards** are Literata 1.15rem, sentence case, not small rubricated caps. The eyebrow stays for page kickers (dates, seasons).
+- **Hub pages** (Pray, Library, You) open on a large title with a two-line intro; the repeated rubric above the title is gone.
+- **Pictures**: the app's own library (`site/img`, credited in Visual sources), chosen for their subject: Pray's shortcuts are picture tiles (a neutral scrim keeps the label legible), Library groups have a cover, the Series is a row of season covers, Today's path shows a thumbnail per step. Decorative here, so `alt=""`.
+- **Lists** (Library, You) are grouped: one rounded card per group, inset hairlines between rows, a chevron at the end.
+- **Today** opens on the greeting, then the season hero as an inset rounded card, then Today's path.
+- **Top bar on phones** is quiet: the mark, then search as an icon (the field opens when tapped), Aa and Settings. A hairline appears only once the page scrolls.
+- **Sheets** have 24px top corners and no frame.
+
 ## Sources
 
 - Creative Bloq, "Everything looks the same. Now what?": https://www.creativebloq.com/ai/everything-looks-the-same-now-what

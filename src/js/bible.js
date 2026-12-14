@@ -132,8 +132,9 @@ function save(){ put("hcc.bible", st); }
 addEventListener("hcc:bible-state", function(){ var b = get("hcc.bible", {}); ["cmp", "cmp3"].forEach(function(k){ st[k] = b[k] && ED[b[k]] ? b[k] : ""; }); if(b.ed && ED[b.ed]) st.ed = b.ed; save(); rendered = false; });
 addEventListener("hcc:trad", function(){ var b = get("hcc.bible", {}); if(b.ed && ED[b.ed]) st.ed = b.ed; if(b.lt) st.lt = b.lt; save(); rendered = false; });
 function onBible(){ return /^#bible(~|$)/.test(location.hash); }
+var routed = false;   /* the address is read once (onRoute) before it is ever written: an early render must not replace a #bible~ed~… link with the saved edition */
 function syncUrl(){
-  if(!onBible() || mode !== "read") return;
+  if(!routed || !onBible() || mode !== "read") return;
   var h = "#bible~" + st.ed + "~" + st.b + "~" + st.c;
   if(location.hash !== h) try{ history.replaceState(history.state, "", h); }catch(e){}
 }
@@ -1767,7 +1768,8 @@ window.HCCReadings = {
 /* the language changes: the readings open now are drawn again in it */
 addEventListener("hcc:lang", function(){ if(followLang()){ rendered = false; if(onBible() && mode !== "today") try{ render(); }catch(e){} } if(mode === "today") try{ XMODE.today(); }catch(e){} });
 /* a reader already using another language opens their language's Bible (after settings.js, which knows the language, has run) */
-if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", function(){ try{ if(followLang()){ if(rendered && onBible() && mode !== "today") render(); else rendered = false; } }catch(e){} }); else try{ followLang(); }catch(e){}
+/* an address that names an edition (#bible~bsb~…), already opened, wins over the language's default edition */
+if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", function(){ try{ if(!(routed && /^#bible~/.test(location.hash)) && followLang()){ if(rendered && onBible() && mode !== "today") render(); else rendered = false; } }catch(e){} }); else try{ followLang(); }catch(e){}
 window.HCCOrthodoxDay = function(y, m, d, cb){ script("bible/lect2.js", function(){ return !!LECT2; }, function(){ cb(orthodoxDay(new Date(y, m - 1, d))); }); };
 
 /* ---------- long-press a verse ---------- */
@@ -1791,6 +1793,7 @@ function openVerseTab(v, t){ if(["orig","eds","links","comm"].indexOf(t) < 0) re
 /* ---------- route ---------- */
 var rendered = false;
 function onRoute(){
+  routed = true;
   var h = location.hash.slice(1);
   if(h.indexOf("bible~") === 0){
     var p = h.split("~"), same = p.length === 4 && p[1] === st.ed && p[2] === st.b && +p[3] === st.c && rendered && mode === "read";
