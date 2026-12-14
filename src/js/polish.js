@@ -21,6 +21,8 @@ function hello(){
   var h = $(".pl-hello", home);
   if(!h){ h = document.createElement("header"); h.className = "pl-hello"; bb.parentNode.insertBefore(h, bb); }
   var d = new Date(), hr = d.getHours();
+  /* the resume chip sat on top of every hero slide; give it its own row under the hero */
+  var r = document.getElementById("bbResume"); if(r && r.parentNode !== bb.parentNode) bb.parentNode.insertBefore(r, bb.nextSibling);
   h.innerHTML = '<p>' + esc(d.toLocaleDateString(undefined, {weekday: "long", day: "numeric", month: "long"})) + '</p><h2>' + esc(T(hr < 5 ? "Good night" : hr < 12 ? "Good morning" : hr < 18 ? "Good afternoon" : "Good evening")) + '</h2>';
 }
 

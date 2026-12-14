@@ -1768,8 +1768,9 @@ window.HCCReadings = {
 /* the language changes: the readings open now are drawn again in it */
 addEventListener("hcc:lang", function(){ if(followLang()){ rendered = false; if(onBible() && mode !== "today") try{ render(); }catch(e){} } if(mode === "today") try{ XMODE.today(); }catch(e){} });
 /* a reader already using another language opens their language's Bible (after settings.js, which knows the language, has run) */
-/* an address that names an edition (#bible~bsb~…), already opened, wins over the language's default edition */
-if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", function(){ try{ if(!(routed && /^#bible~/.test(location.hash)) && followLang()){ if(rendered && onBible() && mode !== "today") render(); else rendered = false; } }catch(e){} }); else try{ followLang(); }catch(e){}
+/* an address that names an edition (#bible~bsb~…) wins over the language's default edition: switching first would also
+   drop settings that need that edition (English order needs the BSB) */
+if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", function(){ try{ if(!/^#bible~/.test(location.hash) && followLang()){ if(rendered && onBible() && mode !== "today") render(); else rendered = false; } }catch(e){} }); else try{ followLang(); }catch(e){}
 window.HCCOrthodoxDay = function(y, m, d, cb){ script("bible/lect2.js", function(){ return !!LECT2; }, function(){ cb(orthodoxDay(new Date(y, m - 1, d))); }); };
 
 /* ---------- long-press a verse ---------- */
