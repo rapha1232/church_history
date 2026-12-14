@@ -173,7 +173,8 @@ body.chrome-off .tchip{opacity:0!important}
 .vs-mark .hcb{width:30px;height:30px;flex:0 0 auto}
 .vs-mark .vs-nt{flex:1 1 100%}
 .vs-mark:has(.vs-nt:not([hidden])){flex-wrap:wrap}
-@media (max-width:760px){.vs-head{flex-direction:row;align-items:flex-start}.vs-acts .vs-x{position:static}.vs-acts{flex-wrap:nowrap}}
+/* phones: title on its own line, actions wrap under it, close pinned to the corner so it never leaves the screen */
+@media (max-width:760px){.vs-head{flex-direction:column;align-items:stretch;position:relative}.vs-head>div:first-child{padding-inline-end:48px}.vs-acts{flex-wrap:wrap;justify-content:flex-start}.vs-acts .vs-x{position:absolute;top:10px;inset-inline-end:12px}}
 /* home alignment */
 @media (max-width:999px){
   .today-h{padding:0}

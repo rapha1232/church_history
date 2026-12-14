@@ -108,6 +108,9 @@ blockquote[lang="ar"]{font-size:1.15rem;line-height:1.9}
 .bib-bar .bib-chip.bk{flex:0 1 auto;min-width:0}
 .bib-bar .bib-chip.bk .bk-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bib-bar .bib-chip.bk svg{flex:0 0 auto}
+/* phones: the book name never shrinks to one letter; the edition chip drops its chevron first */
+@media (max-width:420px){.bib-bar .bib-chip.bk{min-width:5.6em}.bib-bar .bib-chip.ed svg{display:none}.bib-bar{gap:4px}}
+@media (max-width:360px){.bib-bar .bib-chip.bk{min-width:0}}
 @media (max-width:350px){.bib-seg button{padding:0 7px}.bib-bar{gap:4px}}
 /* the churches' statements in the passage's timeline (P4-02) */
 .fp-sec .fa-doc .tr-vq{margin:6px 0 0}
