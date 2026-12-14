@@ -15,6 +15,7 @@ import android.webkit.WebView
 import android.widget.FrameLayout
 import android.widget.Toast
 import android.window.OnBackInvokedDispatcher
+import androidx.webkit.WebViewAssetLoader
 
 /** The app: one WebView showing the bundled site, with a bridge for notifications, widgets, files, packs and backups. */
 class MainActivity : Activity() {
@@ -31,6 +32,9 @@ class MainActivity : Activity() {
 
     lateinit var web: WebView
     lateinit var packs: Packs
+    lateinit var assets: WebViewAssetLoader
+    /** A page asked for by a notification or widget while the first start copies the reader's data (Migrate.kt). */
+    private var startHash: String? = null
     var pendingText: String? = null
     var pendingBytes: ByteArray? = null
     private var fileCallback: ValueCallback<Array<Uri>>? = null
@@ -42,12 +46,14 @@ class MainActivity : Activity() {
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         packs = Packs(applicationContext)
+        assets = WebViewAssetLoader.Builder().setDomain(Migrate.HOST)
+            .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this)).build()
         ReadAloud.page = java.lang.ref.WeakReference(this)
         web = WebView(this).apply {
             setBackgroundColor(0xFF0B0C10.toInt())
             settings.javaScriptEnabled = true
             settings.domStorageEnabled = true
-            settings.allowFileAccess = true
+            settings.allowFileAccess = false   // the page is served over https by the asset loader; file:///android_asset/ still works
             settings.textZoom = 100
             settings.setGeolocationEnabled(true)
             isHapticFeedbackEnabled = true
@@ -60,11 +66,20 @@ class MainActivity : Activity() {
         holdLaunchScreen(root)
         edgeToEdge(root)
         backHandling()
-        val h = hashOf(intent)
-        if (state != null && h == null) web.restoreState(state)
-        else web.loadUrl("file:///android_asset/index.html" + (if (h != null) "#$h" else ""))
+        startHash = hashOf(intent)
+        // a page restored after Android closed the app comes back only if it is already on the new origin
+        val restored = state != null && startHash == null && Migrate.moved(this) &&
+            web.restoreState(state)?.currentItem?.url?.startsWith(Migrate.HOME) == true
+        if (!restored) startPage()
         Daily.schedule(this)
         Updater.checkOnStart(this)
+    }
+
+    /** Open the page: on its own origin, or first copy the reader's data there (Migrate.kt). If the copy failed,
+     *  the page opens where the data still is, and the copy is tried again next start. */
+    fun startPage(fallback: Boolean = false) {
+        val tail = startHash?.let { "#$it" } ?: ""
+        web.loadUrl(when { fallback -> Migrate.FALLBACK + tail; Migrate.moved(this) -> Migrate.HOME + tail; else -> Migrate.OLD })
     }
 
     private fun holdLaunchScreen(root: FrameLayout) {
@@ -130,7 +145,7 @@ class MainActivity : Activity() {
     override fun onNewIntent(i: Intent) {
         super.onNewIntent(i)
         setIntent(i)
-        hashOf(i)?.let { web.evaluateJavascript("location.hash='$it'", null) }
+        hashOf(i)?.let { startHash = it; web.evaluateJavascript("location.hash='$it'", null) }
     }
 
     fun askNotify() {
@@ -143,7 +158,7 @@ class MainActivity : Activity() {
     }
 
     fun openExternal(u: Uri): Boolean {
-        if (u.scheme == "file") return false
+        if (u.scheme == "file" || u.host == Migrate.HOST) return false
         try { startActivity(Intent(Intent.ACTION_VIEW, u)) } catch (_: Exception) { }
         return true
     }

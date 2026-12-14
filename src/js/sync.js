@@ -169,7 +169,7 @@ function unpack(s, cb){
     new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text().then(function(x){ cb(JSON.parse(x)); }, function(){ cb(null); });
   }catch(e){ cb(null); }
 }
-function base(){ return /^https?:/.test(location.protocol) && !/localhost|127\.0\.0\.1/.test(location.host) ? location.origin + location.pathname : WEB; }
+function base(){ return /^https?:/.test(location.protocol) && !/localhost|127\.0\.0\.1|appassets\.androidplatform\.net/.test(location.host) ? location.origin + location.pathname : WEB; }
 function makeLink(){
   var out = $("#syncLink"); if(!out) return;
   out.innerHTML = '<p class="set-p">' + esc(t("Preparing…")) + '</p>';

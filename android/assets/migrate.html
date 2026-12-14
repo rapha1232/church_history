@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- First start after the page moved to https://appassets.androidplatform.net/ (android/src/.../Migrate.kt):
+     runs on the old origin (file://), hands everything the reader has to the app, then the app opens the page.
+     Nothing here is changed or deleted. -->
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
+<body style="background:#0B0C10;margin:0">
+<script>
+(function(){
+  var A = window.HCCApp;
+  if(!A || !A.migratePut){ location.replace("index.html"); return; }
+  function fail(){ A.migrateFailed(); }
+  try{
+    A.migrateBegin();
+    var o = {}, n = 0;
+    for(var i = 0; i < localStorage.length; i++){ var k = localStorage.key(i); o[k] = localStorage.getItem(k); n++; }
+    if(n && !A.migratePut("ls.json", JSON.stringify(o))) return fail();
+    var U = []; try{ U = JSON.parse(o["hcc.useds"] || "[]") || []; }catch(e){}
+    if(!U.length) return A.migrateDone();
+    // the text of Bible editions the reader added from a file (js/bible-user-editions.js)
+    var r = indexedDB.open("hcc-editions", 1);
+    r.onupgradeneeded = function(){ r.result.createObjectStore("eds"); };
+    r.onerror = fail;
+    r.onsuccess = function(){
+      try{
+        var q = r.result.transaction("eds").objectStore("eds").getAll();
+        q.onerror = fail;
+        q.onsuccess = function(){
+          var ok = true;
+          (q.result || []).forEach(function(x, j){ if(x && x.id) ok = A.migratePut("ed-" + j + ".json", JSON.stringify(x)) && ok; });
+          if(ok) A.migrateDone(); else fail();
+        };
+      }catch(e){ fail(); }
+    };
+  }catch(e){ fail(); }
+})();
+</script>
+</body></html>

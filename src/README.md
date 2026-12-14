@@ -6,8 +6,9 @@
 python3 scripts/build_site.py
 ```
 
-The result is `index.html` and, beside it, `index.pages.js`: the text of the lazy pages (below), kept out of the HTML so the page starts faster. The Android app opens it from `file://`, where
-ES modules and `fetch()` of local files don't work, so everything the page needs at start is inlined. The large
+The result is `index.html` and, beside it, `index.pages.js`: the text of the lazy pages (below), kept out of the HTML so the page starts faster. The Android app used to open it from `file://`, where
+ES modules and `fetch()` of local files don't work, so everything the page needs at start is inlined. (It now serves it from
+`https://appassets.androidplatform.net/assets/`, see `android/src/org/hcc/history/Migrate.kt`, so splitting the page is possible.) The large
 libraries (`site/bible/`, `site/img/`) are separate files, loaded on demand with `<script>` and `<img>` tags.
 
 | Path | What it holds |
