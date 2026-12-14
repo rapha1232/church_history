@@ -512,9 +512,9 @@ async function finish(browser) {
     if (l[0] !== 'Genesis 1:1' || !/^H0*430/.test(l[1] || '') || !l[2]) fail('english-order', 'the phrase “God” opens: ' + JSON.stringify(l));
     await p.close();
     const q = await page(browser, 'english-order', PHONE);
-    await q.goto(URL + '#bible~bsb~JOH~1'); await q.waitForTimeout(1500);
-    await q.evaluate(() => { const b = JSON.parse(localStorage.getItem('hcc.bible') || '{}'); b.il = true; b.ilo = 'e'; b.study = false; localStorage.setItem('hcc.bible', JSON.stringify(b)); });
-    await q.reload(); await q.waitForSelector('.il-rev', {timeout: 15000}).catch(() => {});
+    // stored before the page loads: a write followed at once by reload() is sometimes lost in Chromium on file:// pages
+    await q.addInitScript(() => { const b = JSON.parse(localStorage.getItem('hcc.bible') || '{}'); b.il = true; b.ilo = 'e'; b.study = false; localStorage.setItem('hcc.bible', JSON.stringify(b)); });
+    await q.goto(URL + '#bible~bsb~JOH~1'); await q.waitForSelector('.il-rev', {timeout: 15000}).catch(() => {});
     const n = await q.evaluate(() => [((document.querySelector('.il-v[data-v="1"] .il-r b') || {}).textContent || '').normalize('NFC'), document.documentElement.scrollWidth <= innerWidth, (document.querySelector('[data-ilo="e"]') || {}).ariaPressed]);
     if (n[0] !== 'Ἐν'.normalize('NFC') || !n[1] || n[2] !== 'true') fail('english-order', 'John 1 on a phone: ' + JSON.stringify(n));
     if (!failures.some(f => f.startsWith('english-order'))) console.log('  ok   english-order');
