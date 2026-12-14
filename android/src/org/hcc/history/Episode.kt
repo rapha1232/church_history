@@ -33,6 +33,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -176,15 +177,22 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             }
         }
         "table" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            // a phone-width table: one card per row; with a header row, each cell is labelled by its column
             val rows = b.getJSONArray("rows")
-            for (r in 0 until rows.length()) {
+            val head = if (b.optBoolean("head")) rows.getJSONArray(0) else null
+            for (r in (if (head != null) 1 else 0) until rows.length()) {
                 val cells = rows.getJSONArray(r)
                 Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(p.surfaceContainer).padding(12.dp)) {
-                    for (k in 0 until cells.length()) Text(runs(cells.getJSONArray(k), p, open),
-                        style = if (k == 0 || (r == 0 && b.optBoolean("head"))) type.bodyMedium.copy(fontWeight = FontWeight.SemiBold) else type.bodyMedium)
+                    for (k in 0 until cells.length()) {
+                        val label = if (k > 0) head?.optJSONArray(k)?.let { runs(it, p, open).text } else null
+                        Text(if (label.isNullOrEmpty()) runs(cells.getJSONArray(k), p, open) else buildAnnotatedString {
+                            withStyle(SpanStyle(color = p.onSurfaceVariant)) { append("$label  ") }; append(runs(cells.getJSONArray(k), p, open)) },
+                            style = if (k == 0) type.bodyMedium.copy(fontWeight = FontWeight.SemiBold) else type.bodyMedium)
+                    }
                 }
             }
         }
+        "widget" -> Widget(b.optString("name"))
         "defs" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val a = b.getJSONArray("items")
             for (i in 0 until a.length()) { val o = a.getJSONObject(i)
@@ -264,4 +272,27 @@ private fun GlossaryCard(g: JSONArray, close: () -> Unit, open: (String) -> Unit
         dismissButton = if (ep.isEmpty()) null else ({ androidx.compose.material3.TextButton(onClick = { open(ep) }) { Text("Read the episode") } }),
         containerColor = MaterialTheme.colorScheme.surface,
     )
+}
+
+/** A page script drawn natively (build_native.py's WIDGETS). */
+@Composable
+private fun Widget(name: String) {
+    when (name) {
+        "easter" -> {
+            val p = MaterialTheme.colorScheme
+            var y by remember { mutableStateOf(java.util.Calendar.getInstance().get(java.util.Calendar.YEAR)) }
+            val fmt = { d: IntArray -> java.text.DateFormat.getDateInstance(java.text.DateFormat.LONG).format(Feasts.date(y, d[0], d[1]).time) }
+            val w = Feasts.westernEaster(y); val o = Feasts.orthodoxEaster(y)
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Chip("← ${y - 1}", false) { y-- }
+                    Text("$y", style = MaterialTheme.typography.titleLarge)
+                    Chip("${y + 1} →", false) { y++ }
+                }
+                Text("Western Easter: " + fmt(w), style = MaterialTheme.typography.bodyLarge)
+                Text("Orthodox Pascha: " + fmt(o), style = MaterialTheme.typography.bodyLarge)
+                if (w.contentEquals(o)) Text("This year the churches keep Easter on the same day.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+        }
+    }
 }
