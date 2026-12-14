@@ -124,6 +124,8 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     val favs = remember { Reader.data(c).optString("hcc.prayers.fav").let { s -> try { JSONArray(s).let { a -> (0 until a.length()).map { a.getString(it) }.toSet() } } catch (_: Exception) { emptySet() } } }
     var theme by rememberSaveable { mutableStateOf("") }
     var reading by rememberSaveable { mutableStateOf(initial) }
+    var calendar by rememberSaveable { mutableStateOf(false) }
+    if (calendar) { androidx.activity.compose.BackHandler { calendar = false }; CalendarScreen(open) { calendar = false }; return }
     reading?.let { id -> all.firstOrNull { it.id == id }?.let { pr -> androidx.activity.compose.BackHandler { reading = null }; PrayerView(pr, trads[pr.trad] ?: "") { reading = null }; return } }
 
     val shown = all.filter { theme.isEmpty() || theme in it.themes }.sortedByDescending { it.id in favs }   // the reader's favourites first
@@ -141,8 +143,9 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
         item {
             // the rest of Pray opens in the page until it is ported
             val more = listOf("Morning and Evening Prayer" to "ref-office", "My rule of prayer" to "ref-rule", "Prayer beads" to "ref-counter",
-                "Examination of conscience" to "ref-examen", "Church calendar and fasts" to "ref-calendar")
+                "Examination of conscience" to "ref-examen")
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                item { Chip("Church calendar", false) { calendar = true } }
                 items(more) { (label, hash) -> Chip(label, false) { open(hash) } }
             }
         }
