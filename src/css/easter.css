@@ -1,5 +1,5 @@
 /* The date of Easter (#ref-easter) */
-.ea-list{max-width:var(--measure);padding-left:1.2em}
+.ea-list{max-width:var(--measure);padding-inline-start:1.2em}
 .ea-list li{margin:0 0 .6em}
 .ea-y{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:600 14px var(--font-ui)}
 .ea-y input{width:6.5em;min-height:44px;padding:0 10px;border:1px solid var(--muted);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:600 16px var(--font-ui)}
@@ -17,7 +17,7 @@
 .ea-col li small{font:13px/1.4 var(--font-ui);color:var(--muted)}
 .ea-tw{overflow-x:auto}
 .ea-t{border-collapse:collapse;width:100%;max-width:640px;font:14.5px var(--font-ui)}
-.ea-t th,.ea-t td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule)}
+.ea-t th,.ea-t td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--rule)}
 .ea-t thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .ea-t tr.ea-same td{color:var(--ink);font-weight:600}
 .ea-t tr.ea-same th a::after{content:" ✦";color:var(--gold)}

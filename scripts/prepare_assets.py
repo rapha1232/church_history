@@ -9,8 +9,10 @@ PACKS = {'study': ['bible/orig', 'bible/bsbr', 'bible/lex', 'bible/conc', 'bible
          'spanish': ['bible/rv1909'], 'french': ['bible/lsg1910'], 'portuguese': ['bible/bpm']}
 
 sys.path.insert(0, R + 'scripts')
-from build_site import build, with_csp
-s = build()  # the page, built from src/
+from build_site import build, with_csp, pages_js
+ext = {}
+s = build(ext=ext, ext_name='index.pages.js')  # the page, built from src/, and its lazy pages' text
+open(A + 'index.pages.js', 'w', encoding='utf-8').write(pages_js(ext))
 s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')

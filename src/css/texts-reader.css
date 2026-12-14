@@ -21,7 +21,7 @@
 .ft-here{background:var(--wash);box-shadow:0 0 0 6px var(--wash);border-radius:2px;transition:background 1.2s var(--ease),box-shadow 1.2s var(--ease)}
 .ft-notes{margin:4px 0 10px;font:14px/1.55 var(--font-ui);color:var(--muted)}
 .ft-notes summary{min-height:40px;display:flex;align-items:center;cursor:pointer;font-weight:600}
-.ft-notes ol{margin:4px 0 0;padding-left:22px}
+.ft-notes ol{margin:4px 0 0;padding-inline-start:22px}
 .ft-notes li{margin:0 0 6px;padding:2px 4px}
 .ft-acts{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
 .ft-apph{margin:36px 0 6px;font:600 1.3rem/1.3 var(--font-display)}
@@ -30,7 +30,7 @@
 /* original language beside the translation */
 .ft-otog{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:12px 0 0}
 .ft-osrc{max-width:var(--measure);font:13.5px/1.5 var(--font-ui);color:var(--muted)}
-.ft-o{margin:0 0 14px;padding:12px 14px;border-left:2px solid var(--rule-strong);background:var(--panel);border-radius:0 var(--r-md) var(--r-md) 0}
+.ft-o{margin:0 0 14px;padding:12px 14px;border-inline-start:2px solid var(--rule-strong);background:var(--panel);border-radius:0 var(--r-md) var(--r-md) 0}
 .ft-o p{margin:0 0 10px;font:17px/1.7 var(--font-body);color:var(--ink)}
 .ft-o p:last-child{margin-bottom:0}
 .ft-o sup{font:600 11px var(--font-ui);color:var(--muted)}
@@ -42,9 +42,9 @@
   #ref-fathers.ft-par .ft-o{margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){.ft-here{transition:none}}
-.ft-o[lang="syr"]{border-left:0;border-right:2px solid var(--rule-strong);border-radius:var(--r-md) 0 0 var(--r-md);text-align:right}
+.ft-o[lang="syr"]{border-inline-start:0;border-inline-end:2px solid var(--rule-strong);border-radius:var(--r-md) 0 0 var(--r-md);text-align:end}
 .ft-o[lang="syr"] p{font:19px/1.9 "Noto Sans Syriac","Estrangelo Edessa","Serto Jerusalem",var(--font-body)}
-.ft-o[lang="syr"] .ft-ol{direction:ltr;text-align:left}
+.ft-o[lang="syr"] .ft-ol{direction:ltr;text-align:start}
 /* works in several books: one catalogue row with a link to each book, and previous / next book in the reader */
 .ed21-rows .ft-set>a{padding-bottom:4px}
 .ft-books{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px;padding:0 4px}

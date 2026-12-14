@@ -22,7 +22,7 @@ function openBio(pid, from){
   $(".bio-card", bio).innerHTML = '<div class="bio-hd" style="--bsc:'+(sc||"#666")+'"><div class="bio-ph">'+(im?'<img src="'+im.src+'" alt="">':'')+'</div><div'+lg+'><h3>'+esc(t?t.name:p.name)+'</h3><p>'+esc(t?t.d:p.d)+'</p></div><button type="button" class="bio-x" aria-label="'+esc(tt("Close"))+'">✕</button></div>'+
     '<p class="bio-sum"'+lg+'>'+esc(t?t.sum:p.sum)+'</p>'+
     (eps.length?'<div class="bio-eps"><h4>'+esc(tt(eps.length>1 ? "Appears in {n} episodes" : "Appears in 1 episode").replace("{n}", eps.length))+'</h4>'+eps.map(function(e){ var x = window.HCCL10N && HCCL10N.ep(e); return '<a href="#'+e+'" data-bio-close><b>'+esc(EP[e].g)+'</b><span'+(x?lg:'')+'>'+esc(x?x[0]:EP[e].t)+'</span></a>'; }).join("")+'</div>':'')+
-    relHTML(pid)+
+    relHTML(pid)+(window.HCCStudies ? HCCStudies.backlinks({k: "person", name: p.name}) : "")+
     (p.link?'<a class="bio-more" href="#'+p.link+'" data-bio-close>'+esc(tt("Read more →"))+'</a>':'')+'<a class="bio-more" href="#ref-people" data-bio-close>'+esc(tt("All people"))+'</a>';
   bio.hidden = false; requestAnimationFrame(function(){ bio.classList.add("on"); }); $(".bio-x", bio).focus(); haptic("tick");
 }

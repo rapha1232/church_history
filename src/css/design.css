@@ -98,7 +98,7 @@ input,select,textarea,button,table,.data,figcaption,.tc,small{font-variant-numer
 
 /* drop cap: rubricated initial in episodes only, never on reference ledes */
 article>h2:first-of-type + p::first-letter{color:inherit!important;font:inherit!important;float:none!important;padding:0!important}
-article[data-ep]>.coldopen+p::first-letter{font-family:var(--font-display)!important;font-weight:600!important;color:var(--rubric)!important;float:left!important;font-size:3.6em!important;line-height:.84!important;padding:.07em .09em 0 0!important;font-variation-settings:"opsz" 72}
+article[data-ep]>.coldopen+p::first-letter{font-family:var(--font-display)!important;font-weight:600!important;color:var(--rubric)!important;float:inline-start!important;font-size:3.6em!important;line-height:.84!important;padding:.07em .09em 0 0!important;font-variation-settings:"opsz" 72}
 
 /* links */
 a{color:var(--lapis);text-decoration-thickness:1px;text-underline-offset:3px}
@@ -124,17 +124,17 @@ body.scrolled .topbar{border-bottom-color:var(--rule)}
 .progress{background:var(--accent);height:2px}
 
 /* sidebar: ruled contents with rubricated numerals */
-.sidebar{background:var(--paper);border-right:1px solid var(--rule)}
+.sidebar{background:var(--paper);border-inline-end:1px solid var(--rule)}
 .navtabs{gap:2px;border-bottom:1px solid var(--rule)}
 .navtabs button,.navtabs button[aria-selected="true"]{border-radius:0!important;background:none!important;border:0!important;box-shadow:none!important;color:var(--muted);font:600 13.5px var(--font-ui)!important;padding:10px 10px 9px!important;position:relative}
 .navtabs button[aria-selected="true"]{color:var(--ink)!important}
-.navtabs button[aria-selected="true"]::after{content:"";position:absolute;left:10px;right:10px;bottom:-1px;height:2px;background:var(--accent)}
+.navtabs button[aria-selected="true"]::after{content:"";position:absolute;inset-inline-start:10px;inset-inline-end:10px;bottom:-1px;height:2px;background:var(--accent)}
 .toc summary{font:600 14px/1.35 var(--font-ui)!important}
 .toc summary .vnum,.toc .vnum{font-family:var(--font-display)!important;font-weight:600!important;color:var(--rubric)!important;font-variant-numeric:lining-nums}
 .toc li a{font:15px/1.4 var(--font-ui);color:color-mix(in srgb,var(--ink) 86%,var(--muted))}
 .toc li a:hover{background:var(--wash)}
 .sidebar,.sidebar *{hyphens:manual!important;-webkit-hyphens:manual!important}
-.toc a[aria-current="page"],.navlist a[aria-current="page"]{background:none!important;color:var(--ink)!important;font-weight:600;border-left:2px solid var(--accent)!important;border-radius:0!important;box-shadow:none!important}
+.toc a[aria-current="page"],.navlist a[aria-current="page"]{background:none!important;color:var(--ink)!important;font-weight:600;border-inline-start:2px solid var(--accent)!important;border-radius:0!important;box-shadow:none!important}
 
 /* tab bar: opaque, rule-top indicator instead of a tinted pill */
 .tabbar.tb2{background:var(--panel);border-top:1px solid var(--rule)}
@@ -142,19 +142,19 @@ body.scrolled .topbar{border-bottom-color:var(--rule)}
 .tabbar.tb2 button svg{padding:3px 18px!important;background:none!important;border-radius:0!important}
 .tabbar.tb2 button[aria-current="true"]{color:var(--ink);font-weight:600!important}
 .tabbar.tb2 button[aria-current="true"] svg{color:var(--accent);background:none!important}
-.tabbar.tb2 button[aria-current="true"]::before{content:"";position:absolute;top:-6px;left:50%;width:28px;height:2px;margin-left:-14px;background:var(--accent)}
+.tabbar.tb2 button[aria-current="true"]::before{content:"";position:absolute;top:-6px;inset-inline-start:50%;width:28px;height:2px;margin-inline-start:-14px;background:var(--accent)}
 .tabbar.tb2 button:active svg{background:none!important;transform:scale(.94)}
 
 /* back to top: a real button, only after scrolling */
 a.totop{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;display:grid!important;place-items:center;width:44px;height:44px;padding:0;border-radius:var(--r-md)!important;background:var(--elev)!important;border:1px solid var(--rule)!important;color:var(--ink)!important;text-decoration:none!important;font:600 18px/1 var(--font-ui);box-shadow:var(--shadow-1)!important;opacity:0!important;pointer-events:none!important;transform:translateY(8px);transition:opacity var(--t-med) var(--ease),transform var(--t-med) var(--ease)}
 body.ed20-deep a.totop{opacity:1!important;pointer-events:auto!important;transform:none}
 body.chrome-off a.totop{opacity:0!important;pointer-events:none!important}
-@media (min-width:961px){a.totop{right:24px;bottom:24px}}
-@media (max-width:960px){a.totop{right:16px;bottom:calc(var(--tabh) + 16px + env(safe-area-inset-bottom,0px))}}
+@media (min-width:961px){a.totop{inset-inline-end:24px;bottom:24px}}
+@media (max-width:960px){a.totop{inset-inline-end:16px;bottom:calc(var(--tabh) + 16px + env(safe-area-inset-bottom,0px))}}
 @media print{a.totop{display:none!important}}
 
 /* year trail: never over the hero, opaque, ruled */
-.trail ol{background:var(--paper);border-left:1px solid var(--rule)}
+.trail ol{background:var(--paper);border-inline-start:1px solid var(--rule)}
 body.ed20-hero .trail{opacity:0!important;pointer-events:none!important}
 body.ed20-hero .src-fab{opacity:0;pointer-events:none}
 
@@ -212,7 +212,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--accent);width:18px;hei
 .why{background:var(--panel)!important;border:1px solid var(--rule)!important;border-radius:var(--r-md)!important}
 .why .shelf-h::before{content:"";display:block;width:24px;height:2px;background:var(--accent);margin:0 0 10px}
 .takeaways{background:var(--panel)}
-article blockquote{border-left:2px solid var(--rule-strong)}
+article blockquote{border-inline-start:2px solid var(--rule-strong)}
 
 /* evidence badges and static tags: small square tags, not pills */
 .ev{border-radius:var(--r-sm)!important;font:600 11px/1.6 var(--font-ui)!important;letter-spacing:.06em;text-transform:uppercase;padding:1px 7px!important;background:color-mix(in srgb,currentColor 10%,transparent)!important;border:1px solid color-mix(in srgb,currentColor 28%,transparent)!important}

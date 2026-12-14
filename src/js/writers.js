@@ -42,6 +42,7 @@ function show(id){
   h += '<section class="gd-sec"><h4>'+esc(tr("On the Bible"))+'</h4><p>'+esc(tr(w.bk.length === 1 ? "{n} excerpts on 1 book. Choose a book or a chapter to read them in the Bible, with {w} selected." : "{n} excerpts on {b} books. Choose a book or a chapter to read them in the Bible, with {w} selected.", {n: num(w.c), b: w.bk.length, w: t ? t.name : w.n}))+'</p>' + bars(w) +
     '<h5 class="wr-h5">'+esc(tr("The chapters {w} comments on most", {w: t ? t.name : w.n}))+'</h5><p class="wr-chs">' + w.ch.map(function(c){ return '<button type="button" class="chip" data-wrgo="'+esc(c[0])+'~'+c[1]+'">'+esc(bk(c[0]))+' '+c[1]+' <span>'+c[2]+'</span></button>'; }).join("") + '</p>' +
     '<h5 class="wr-h5">'+esc(tr("Most quoted works"))+'</h5><ol class="wr-wk">' + w.wk.map(function(x){ return '<li>'+esc(x[0])+' <span>'+num(x[1])+'</span></li>'; }).join("") + '</ol></section>';
+  if(window.HCCStudies) h = h.replace('</header>', '</header>' + HCCStudies.backlinks({k: "person", name: p ? p.name : w.n}));
   M.innerHTML = h;
   /* the titles of their works in the texts library */
   if(w.tx && window.HCCTexts) HCCTexts.catalog(function(cat){

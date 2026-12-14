@@ -33,7 +33,7 @@ function lang(){ return W && W.HCCSettings && W.HCCSettings.lang ? W.HCCSettings
 function art(id){ var a = document.getElementById(id); return a && a.tagName === "ARTICLE" ? a : null; }
 function active(){ return $("main article.active"); }
 function activeId(){ var a = $("main>article.active"); return a ? a.id : "home"; }
-function pageHtml(id){ var a = document.getElementById(id); if(!a) return ""; var s = a.querySelector(':scope>script[type="text/x-page"]'); return s ? s.textContent : a.innerHTML; }
+function pageHtml(id){ var a = document.getElementById(id); if(!a) return ""; var s = a.querySelector(':scope>script[type="text/x-page"]'); return s ? s.textContent || (window.__PAGES__ || {})[id] || "" : a.innerHTML; }
 
 /* dates in local time */
 function day0(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }

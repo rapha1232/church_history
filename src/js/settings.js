@@ -151,12 +151,15 @@ var IDX = {en:-1, es:0, pt:1, fr:2, ar:3};
 function deviceLang(){ var l = (navigator.language || "en").slice(0,2).toLowerCase(); return IDX[l] != null ? l : "en"; }
 var LANG = get("hcc.lang", "") || (has("getLanguage") ? (function(){ try{ return APP.getLanguage(); }catch(e){ return ""; } })() : "") || deviceLang();
 if(IDX[LANG] == null) LANG = "en";
+/* Arabic mirrors the whole layout (P2-12): the CSS uses logical properties (margin-inline-start, inset-inline-end…) */
+function setDir(){ document.documentElement.lang = LANG; document.documentElement.dir = LANG === "ar" ? "rtl" : "ltr"; }
+setDir();
 function t(en){ var r = T[en]; return r && IDX[LANG] >= 0 ? r[IDX[LANG]] : en; }
 var SCOPE = "a[href='#main'].iconbtn, .bib-cmpl, .bib-words, .tabbar, #prayers, .xcard > span, .pr-home .qbtns, .ch-acts, .tr-nav > a, .ed21-nav, .ed21-tabs, .ed21-acts, .ed21-h, .ed21-sh, .ed21-ptools, .ed21-ph, .ed21-fld > label, .ed21-types, .ed21-dact, .st-acts, .st-kind, .st-back, .st-add, .st-lab, .ed21-addv, .ed21-addf, .ed21-addvs, .ed21-adddoc, .co-act, #series > .eyebrow, #series > h2, #library > .eyebrow, #studies > .eyebrow, #studies > h2, .bib-seg, .navtabs, .rset, .today-h, .today-jump, .qotd, .votd, .bib-tools, .vs-tabs, .vs-acts, .shelf-h, .shelves > p, .onb, #ref-settings, .wset, .card-set summary, .takeaways > h4, .why .shelf-h, .cal-bar, .cal-mvh, .hx-bar, .newed, .rail .lbl, .sc-tabs, .sp-views, .sp-h, .sx-f, .mw-h";
 var ORIG = typeof WeakMap === "function" ? new WeakMap() : null;
 function translate(){
   if(!ORIG) return;
-  document.documentElement.lang = LANG;
+  setDir();
   $$(SCOPE).forEach(function(root){
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
     while((n = w.nextNode())){

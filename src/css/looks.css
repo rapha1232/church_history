@@ -75,7 +75,7 @@
 /* ---------- the look picker (Settings, reading panel, onboarding) ---------- */
 .look-row{display:flex;gap:8px;flex-wrap:wrap}
 .look-row button{flex:1 1 0;min-width:88px;min-height:44px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 10px;
-  border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:600 .9rem/1.2 var(--font-ui);text-align:left;cursor:pointer}
+  border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);font:600 .9rem/1.2 var(--font-ui);text-align:start;cursor:pointer}
 .look-row button small{font-weight:400;font-size:.78rem;color:var(--muted)}
 .look-row button[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
 .look-row button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

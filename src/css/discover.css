@@ -3,7 +3,7 @@
 .dv-count{font:14px/1.5 var(--font-ui);color:var(--muted);margin:10px 0 6px}
 .dv-empty{font:15px/1.5 var(--font-ui);color:var(--muted)}
 .dv-sec{margin:22px 0 0}
-.dv-new,.dv-un{font:600 11px/1 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.dv-new,.dv-un{font:600 11px/1 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;margin-inline-start:6px;vertical-align:2px;white-space:nowrap}
 .dv-new{color:var(--accent)}
 .dv-un{color:var(--muted)}
 #home .dv-card{margin:0 var(--gut,20px) 14px;padding:20px 22px 16px;background:var(--panel);border:1px solid var(--rule);border-radius:var(--r-md)}
@@ -30,7 +30,7 @@ article.wide>.dv-further{max-width:none}
 .dv-rows a:hover{background:var(--wash)}
 .dv-rows b{font:600 1.05rem/1.3 var(--font-display)}
 .dv-rows span{font:14px/1.45 var(--font-ui);color:var(--muted)}
-#home .dv-card{margin-left:0;margin-right:0}
+#home .dv-card{margin-inline-start:0;margin-inline-end:0}
 @media (min-width:1000px){ #home .shelves>.dv-card{grid-column:1/-1} }
 @media print{ .dv-further,.dv-card{display:none!important} }
 .fa-t mark,.sx mark{background:color-mix(in srgb,var(--gold) 28%,transparent);color:inherit;border-radius:2px}
@@ -59,7 +59,7 @@ article.wide>.dv-further{max-width:none}
 .pp-mono{display:flex;align-items:center;justify-content:center;background:var(--elev);border:1px solid var(--rule)}
 .pp-mono span{font:600 1.6rem/1 var(--font-display);color:var(--muted);letter-spacing:.02em}
 .prels{display:grid;gap:3px;margin-top:8px;font:13px/1.45 var(--font-ui);color:var(--muted)}
-.prels i,.bio-rel i{font-style:normal;font-weight:600;color:var(--muted);margin-right:2px}
+.prels i,.bio-rel i{font-style:normal;font-weight:600;color:var(--muted);margin-inline-end:2px}
 .prel{padding:0;border:0;background:none;font:inherit;color:var(--lapis);cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .prel:hover{color:var(--accent)}
 .bio-rel{margin:12px 0 4px;padding-top:10px;border-top:1px solid var(--rule);font:14px/1.5 var(--font-ui)}
@@ -76,7 +76,7 @@ article.wide>.dv-further{max-width:none}
 .tr-row[hidden]{display:none}
 .tr-t{margin:0;font:600 1rem/1.35 var(--font-display)}
 .tr-s{margin:0 0 8px;font:15.5px/1.55 var(--font-body);max-width:66ch}
-.tr-q{margin:6px 0 10px;padding:0 0 0 14px;border-left:1px solid var(--rule-strong);max-width:66ch}
+.tr-q{margin:6px 0 10px;padding:0 0 0 14px;border-inline-start:1px solid var(--rule-strong);max-width:66ch}
 .tr-q p{margin:0;font:italic 15px/1.55 var(--font-body)}
 .tr-q footer{margin-top:4px}
 .tr-note{margin:4px 0 8px;font:14px/1.5 var(--font-ui);color:var(--muted)}
@@ -128,21 +128,20 @@ article.wide>.dv-further{max-width:none}
 .l10n-sum p{margin:0 0 6px;font:16px/1.55 var(--font-body)}
 .l10n-k{font:600 11.5px/1.3 var(--font-ui)!important;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 4px!important}
 .l10n-note{font:13px/1.45 var(--font-ui)!important;color:var(--muted)}
-.l10n-g{margin:6px 0 0;padding:6px 0 0 12px;border-left:1px solid var(--rule-strong);color:var(--ink);font:15px/1.55 var(--font-body)}
-.l10n-g[dir="rtl"],.l10n-sum[dir="rtl"] p,.l10n-m[dir="rtl"]{text-align:right}
-.l10n-g[dir="rtl"]{border-left:0;border-right:1px solid var(--rule-strong);padding:6px 12px 0 0}
+.l10n-g{margin:6px 0 0;padding:6px 0 0 12px;border-inline-start:1px solid var(--rule-strong);color:var(--ink);font:15px/1.55 var(--font-body)}
+.l10n-g[dir="rtl"],.l10n-sum[dir="rtl"] p,.l10n-m[dir="rtl"]{text-align:end}
+.l10n-g[dir="rtl"]{border-inline-start:0;border-inline-end:1px solid var(--rule-strong);padding:6px 12px 0 0}
 .l10n-m{margin-top:10px;padding-top:10px;border-top:1px dashed var(--rule)}
 .l10n-m h4{margin:2px 0 4px}
 .l10n-v{font:600 13px var(--font-ui);color:var(--muted)}
 .l10n-pop{margin-top:8px;padding-top:8px;border-top:1px solid var(--rule)}
 
-/* Arabic interface (roadmap P2-12): the app's own chrome reads right to left (the top bar and the tab bar, whose order
-   mirrors, and the back arrow, which points right). The history, the Bible in English and other English text stay left
-   to right; Arabic content blocks set dir="rtl" themselves (js/l10n.js, the Arabic Bible). */
-html[lang="ar"] .topbar,html[lang="ar"] .tabbar{direction:rtl}
-html[lang="ar"] .hn-back svg{transform:scaleX(-1)}
+/* Arabic interface (roadmap P2-12): <html dir="rtl"> mirrors the whole layout (js/settings.js); the stylesheets use
+   logical properties, so nothing else changes direction by hand. Arrows that point back or forward are flipped. */
+html[dir="rtl"]{--dirx:-1}
+html[dir="rtl"] :is(.hn-back,[data-fstep],[aria-label^="Previous"],[aria-label^="Next"],[aria-label^="Back"]:not(.totop)) svg{transform:scaleX(-1)}
 html[lang="ar"] #q{unicode-bidi:plaintext;text-align:start}
-html[lang="ar"] #results{direction:ltr;text-align:left}
+html[lang="ar"] #results{direction:ltr;text-align:start}
 /* each paragraph takes its direction from its own text: Arabic paragraphs (translated settings, labels, summaries) read
    right to left and English ones keep reading left to right, in the same page */
 html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,small,.lede){unicode-bidi:plaintext}
@@ -158,11 +157,11 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .th-d{font:14px var(--font-ui);color:var(--muted);margin:0 0 8px}
 .th-s{font:1rem/1.6 var(--font-display);color:var(--ink);margin:0 0 8px}
 .th-more{font:14px var(--font-ui);margin:0 0 18px}
-.th-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--rule)}
+.th-tl{list-style:none;margin:0;padding:0 0 0 18px;border-inline-start:2px solid var(--rule)}
 .th-tl>li{position:relative;padding:0 0 20px 6px}
-.th-tl>li::before{content:"";position:absolute;left:-25px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--rubric)}
+.th-tl>li::before{content:"";position:absolute;inset-inline-start:-25px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--rubric)}
 .th-ep{margin:0 0 6px;font:600 15px/1.4 var(--font-ui)}
-.th-ep span{font:600 11.5px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--rubric);margin-right:4px}
+.th-ep span{font:600 11.5px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--rubric);margin-inline-end:4px}
 .th-p{font:.98rem/1.65 var(--font-display);color:var(--ink);margin:0 0 8px}
 .th-p mark{background:color-mix(in srgb,var(--rubric) 20%,transparent);color:inherit;border-radius:2px;padding:0 1px}
 .th-sum span{font:600 12px var(--font-ui);color:var(--muted)}
@@ -185,7 +184,7 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .hb-dl dt{font:600 15px var(--font-ui);margin:12px 0 2px;text-transform:capitalize}
 .hb-dl dd{margin:0;font:16px/1.55 var(--font-body)}
 .hb-tr{width:100%}
-.hb-tr th{text-align:left;font:600 14px var(--font-ui);white-space:nowrap;padding:8px 12px 8px 0;vertical-align:top;width:1%}
+.hb-tr th{text-align:start;font:600 14px var(--font-ui);white-space:nowrap;padding:8px 12px 8px 0;vertical-align:top;width:1%}
 .hb-tr td{font:15px/1.5 var(--font-body);padding:8px 0}
 @media (max-width:520px){.hb-tr th,.hb-tr td{display:block;width:auto;padding:0}.hb-tr tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule)}.hb-tr th{white-space:normal}}
 .hb-note{font:14px/1.5 var(--font-ui);color:var(--muted);margin:10px 0 0}
@@ -200,7 +199,7 @@ html[lang="ar"] :is(p,h1,h2,h3,h4,h5,li,summary,dt,dd,figcaption,blockquote,smal
 .pr-ab{width:100%}
 .pr-ab th,.pr-ab td{text-align:start;padding:6px 10px 6px 0;font:15px/1.4 var(--font-ui);vertical-align:top}
 .pr-ab .pr-l{font:24px/1.2 var(--font-body);white-space:nowrap}
-.pr-voc{margin:0;padding-left:2.2em;columns:2 300px;column-gap:28px}
+.pr-voc{margin:0;padding-inline-start:2.2em;columns:2 300px;column-gap:28px}
 .pr-voc li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--rule);font:15px/1.45 var(--font-ui)}
 .pr-voc b{font:20px/1.2 var(--font-body)}
 .pr-voc i{color:var(--muted)}
