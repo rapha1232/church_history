@@ -83,8 +83,8 @@ class Bridge(private val act: MainActivity) {
     /* ---------- widgets ---------- */
 
     @JavascriptInterface fun openWidgets() = act.startActivity(Intent(act, WidgetConfig::class.java))
-    /** Settings → Native app preview: the screens already drawn natively (TodayActivity). */
-    @JavascriptInterface fun openNative() = act.startActivity(Intent(act, TodayActivity::class.java))
+    /** Settings → Native app preview: the screens already drawn natively (NativeActivity). */
+    @JavascriptInterface fun openNative() = act.startActivity(Intent(act, NativeActivity::class.java))
     @JavascriptInterface fun canPinWidgets() = Widgets.canPin(act)
     @JavascriptInterface fun pinWidget(key: String?) = Widgets.pin(act, Widgets.kindByKey(key))
     @JavascriptInterface fun widgetCount() = Widgets.placed(act).size

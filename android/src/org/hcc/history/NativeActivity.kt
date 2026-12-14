@@ -19,7 +19,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -28,10 +28,16 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -51,17 +57,23 @@ import java.util.Calendar
 import java.util.Date
 
 /**
+ * The native app (docs: "Plan: a native Android app beside the website"): tabs as on the page (Today, Bible, Pray,
+ * Library, You). Today and the Bible are native; the other tabs open the page there until they are ported.
+ *
  * Today, drawn natively (step 2 of the native app, docs: "Plan: a native Android app beside the website").
  * Same content and order as the page's Today (js/today.js): greeting and date, Today's path, the verse and quote of
  * the day, on this day. The data is what the widgets already read (Widgets.java, Daily.java), so both agree.
  * Anything not yet native opens in the page at its address, as agreed for the early release.
  */
-class TodayActivity : ComponentActivity() {
+class NativeActivity : ComponentActivity() {
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         enableEdgeToEdge()
-        setContent { HccTheme { Today(::openPage) } }
+        val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
+        setContent { HccTheme { Tabs(start, ::openPage) } }
     }
+
+    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i) }
 
     /** Open an address (#iv-6, #bible~web~JOH~3~16) in the page: MainActivity reads the "hash" extra. */
     private fun openPage(hash: String) {
@@ -80,16 +92,43 @@ class TodayActivity : ComponentActivity() {
     }
 }
 
+@Composable
+private fun Tabs(start: Int, open: (String) -> Unit) {
+    var tab by rememberSaveable { mutableIntStateOf(start) }
+    val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        bottomBar = {
+            NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
+                tabs.forEachIndexed { i, (label, hash) ->
+                    NavigationBarItem(
+                        selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
+                        icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
+                        onClick = { if (i < 2) tab = i else open(hash) },
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
+                            indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                            unselectedIconColor = MaterialTheme.colorScheme.onSurfaceVariant, unselectedTextColor = MaterialTheme.colorScheme.onSurfaceVariant,
+                        ),
+                    )
+                }
+            }
+        },
+    ) { pad ->
+        Box(Modifier.padding(pad)) { if (tab == 0) Today(open) { tab = 1 } else BibleScreen(open) }
+    }
+}
+
 private data class Step(val key: String, val kind: String, val title: String, val sub: String, val img: String, val hash: String)
 
 @Composable
-private fun Today(open: (String) -> Unit) {
+private fun Today(open: (String) -> Unit, openBible: () -> Unit) {
     val c = LocalContext.current
     val ed = remember { Widgets.defEd(c) }
     val verse = remember { Widgets.verse(c) }
     val quote = remember { Daily.today(c) }
     val otd = remember { Widgets.otdAt(c, 0) }
-    var done by remember { mutableStateOf(TodayActivity.done(c)) }
+    var done by remember { mutableStateOf(NativeActivity.done(c)) }
     val steps = remember(otd) {
         listOf(
             Step("read", "Read", "Today’s readings", "The lectionary of your tradition", "i5fc7c1b9f", "bible"),
@@ -100,13 +139,13 @@ private fun Today(open: (String) -> Unit) {
     }
     val p = MaterialTheme.colorScheme
     Column(
-        Modifier.fillMaxSize().background(p.background).safeDrawingPadding().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
+        Modifier.fillMaxSize().background(p.background).statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         Spacer(Modifier.height(12.dp))
         Column {
             Text(DateFormat.getDateInstance(DateFormat.FULL).format(Date()).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-            Text(TodayActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), style = MaterialTheme.typography.displaySmall)
+            Text(NativeActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), style = MaterialTheme.typography.displaySmall)
         }
 
         Card {
@@ -119,7 +158,7 @@ private fun Today(open: (String) -> Unit) {
                 val ok = s.key in done
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                        .clickable(role = Role.Button) { TodayActivity.tick(c, s.key); done = TodayActivity.done(c); open(s.hash) }.padding(vertical = 8.dp),
+                        .clickable(role = Role.Button) { NativeActivity.tick(c, s.key); done = NativeActivity.done(c); open(s.hash) }.padding(vertical = 8.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
                     Box(Modifier.size(52.dp).clip(CircleShape).background(p.surfaceContainerHigh), contentAlignment = Alignment.Center) {
@@ -141,7 +180,7 @@ private fun Today(open: (String) -> Unit) {
 
         if (verse != null) {
             val num = Widgets.vNum(verse, ed)
-            Card(onClick = { open("bible~${Widgets.vEd(verse, ed)}~${verse.optString("b")}~${num[0]}~${num[1]}") }) {
+            Card(onClick = { BiblePlace.put(c, Widgets.vEd(verse, ed), verse.optString("b"), num[0]); openBible() }) {
                 Text("Verse of the day", style = MaterialTheme.typography.titleLarge)
                 Text("“" + Widgets.vText(verse, ed) + "”", style = MaterialTheme.typography.bodyLarge)
                 Text(Widgets.vBy(verse, ed), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
@@ -174,7 +213,7 @@ private fun Today(open: (String) -> Unit) {
 
 /** A soft card, as in polish.css: ink 4.5% over paper, 20dp corners, no border or shadow. */
 @Composable
-private fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit) {
+internal fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit) {
     val shape = RoundedCornerShape(Hcc.CARD_RADIUS.dp)
     Column(
         Modifier.fillMaxWidth().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer)
