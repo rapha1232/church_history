@@ -303,7 +303,9 @@ var mount = art.querySelector("#offMount"); if(!mount) return;
 var OFF = null, LECT = null, cur = null, kind = null;
 /* the office for the time of day, unless the reader chose one */
 function nowKind(){ var h = new Date().getHours(); return h < 12 ? "mp" : h < 20 ? "ep" : "cp"; }
-var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["rh", "Roman Day Hours"], ["rc", "Roman Compline"], ["bv", "Byzantine Vespers"]];
+var KINDS = [["mp", "Morning Prayer"], ["ep", "Evening Prayer"], ["cp", "Compline"], ["rh", "Roman Day Hours"], ["rc", "Roman Compline"], ["bv", "Byzantine Vespers"], ["ah", "Armenian Hours"], ["ag", "Agpeya"]];
+/* the Armenian Hours and the Agpeya (site/bible/orientalhours.js, made by tools/orientalhours.py; roadmap P2-11) */
+var OH = null, ohHour = null; root.__ORIENTAL = function(d){ OH = d; };
 var VSP = null, RCP = null, LH = null, RV = null, RL = null, MM = null, lhHour = null; root.__RVESP = function(d){ RV = d; }; root.__RMATT = function(d){ MM = d; }; root.__RLAUDS = function(d){ RL = d; }; root.__VESPERS = function(d){ VSP = d; }; root.__COMPLINE = function(d){ RCP = d; }; root.__HOURS = function(d){ LH = d; };
 root.__OFFICE = function(d){ OFF = d; };
 function load(file, ready, cb){ if(ready()) return cb(true); var s = doc.createElement("script"); s.src = file; s.async = true; s.onload = function(){ cb(ready()); }; s.onerror = function(){ s.remove(); cb(false); }; doc.head.appendChild(s); }
@@ -698,8 +700,42 @@ function renderPrime(d, top, say, star){
   mount.innerHTML = h;
 }
 
+function renderOH(d, tabs, k0){
+  if(!OH){ mount.innerHTML = tabs + '<div class="bib-load"><span></span><span></span><span></span></div>';
+    load("bible/orientalhours.js", function(){ return !!OH; }, function(ok){ if(ok) render(); else mount.innerHTML = tabs + '<p class="vs-none">' + esc(tr("The office could not be loaded. It needs the app’s Bible files; try again when you are online.")) + '</p>'; });
+    return; }
+  var arm = k0 === "ah", L = arm ? OH.arm : OH.ag, hr = new Date().getHours(), n = 0;
+  /* the hour nearest the time of day, unless the reader chose one */
+  var auto = arm ? (hr < 12 ? "t" : hr < 15 ? "s" : "n") : (hr < 8 ? "p" : hr < 11 ? "t" : hr < 14 ? "s" : hr < 17 ? "n" : hr < 20 ? "v" : "c");
+  var H = L.filter(function(x){ return x.k === ohHour; })[0] || L.filter(function(x){ return x.k === auto; })[0];
+  function say(sp, t){ return '<p class="bv-t">' + (sp ? '<span class="bv-sp">' + esc(tr(sp)) + (sp === "Thrice" ? ":" : ".") + '</span> ' : "") + esc(t) + '</p>'; }
+  var h = tabs + head(d, null, "", null) + '<div class="st-view lh-hour" role="radiogroup" aria-label="' + esc(tr("Hour")) + '">' + L.map(function(x){ return '<button type="button" role="radio" data-ohh="' + x.k + '" aria-checked="' + (x === H) + '">' + esc(tr(x.name)) + '</button>'; }).join("") + '</div>';
+  if(arm){
+    h += '<p class="of-day">' + esc(tr("The Armenian Hours")) + ' · ' + esc(tr(H.title)) + '</p>' + rub("The daily prayer of the Armenian Apostolic Church, from its Book of Hours (Zhamagirk), in the oldest manuscripts. The three day hours are given here; the night office, Matins, Prime, Vespers and the hours of Peace and of Rest are not.") + '<p class="of-s"><i>' + esc(H.about) + '</i></p>';
+    H.s.forEach(function(sec){
+      h += part(sec[0], sec[1].map(function(it){
+        if(it[0] === "r") return rub(it[1]);
+        if(it[0] === "t") return say(it[1], it[2]);
+        if(it[0] === "ps") return '<h4>' + esc(it[1].replace(/^Psalm/, tr("Psalm"))) + ' <small>' + esc(it[2]) + '</small></h4>' + slot("ohPs" + (n++), it[1]);
+        if(it[0] === "lit") return OH.lit.map(function(x){ return say(x[1], x[2]); }).join("");
+        return "";
+      }).join(""));
+    });
+    h += '<p class="vs-cite">' + esc(OH.armSrc) + '</p>';
+  } else {
+    h += '<p class="of-day">' + esc(tr("The Agpeya")) + ' · ' + esc(tr(H.name)) + '</p>' + '<p class="of-s">' + esc(tr(H.time)) + '. ' + esc(tr(H.theme)) + '</p>' +
+      '<p class="of-note">' + esc(tr("The Coptic Book of Hours. Its own prayers are not given here, for want of a public-domain English translation; the psalms and the Gospel of each hour are, from your Bible edition.")) + '</p>' + rub(OH.agOrder);
+    h += part("The beginning", rub("The Lord’s Prayer and the Prayer of Thanksgiving, then:") + '<h4>' + esc(tr("Psalm")) + ' 50 <small>Psalm 51</small></h4>' + slot("ohPs" + (n++), "Psalm 51"));
+    h += part("The psalms of the hour", rub("The Agpeya numbers the psalms as the Greek Septuagint; your Bible may number them one higher.") + H.ps.map(function(p){ return '<h4>' + esc(tr("Psalm")) + ' ' + p[0] + ' <small>' + esc(p[1]) + '</small></h4>' + slot("ohPs" + (n++), p[1]); }).join(""));
+    h += part("The Gospel", '<h4>' + esc(H.gospel) + '</h4>' + slot("ohG", H.gospel));
+    h += '<p class="vs-cite">' + esc(OH.agSrc) + '</p>';
+  }
+  mount.innerHTML = h; fill();
+}
+
 function render(){
   var k0 = kind || nowKind();
+  if(k0 === "ah" || k0 === "ag") return renderOH(cur || new Date(), '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === k0) + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>', k0);
   if(k0 === "rh"){ var dR = cur || new Date(); return renderRH(dR, '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === k0) + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>'); }
   if(k0 === "bv" || k0 === "rc"){ var dB = cur || new Date(), tB = '<div class="st-view of-kind" role="radiogroup" aria-label="' + esc(tr("Office")) + '">' + KINDS.map(function(q){ return '<button type="button" role="radio" data-ofk="' + q[0] + '" aria-checked="' + (q[0] === k0) + '">' + esc(tr(q[1])) + '</button>'; }).join("") + '</div>'; return k0 === "bv" ? renderBV(dB, tB) : renderRC(dB, tB); }
   if(!OFF || !LECT){ mount.innerHTML = '<div class="bib-load"><span></span><span></span><span></span></div>';
@@ -738,6 +774,7 @@ function render(){
   mount.innerHTML = h; fill();
 }
 mount.addEventListener("click", function(e){
+  var oh = e.target.closest("[data-ohh]"); if(oh){ ohHour = oh.dataset.ohh; render(); var g0 = mount.querySelector('[data-ohh="' + ohHour + '"]'); if(g0) g0.focus(); return; }
   var hb = e.target.closest("[data-lhh]"); if(hb){ lhHour = hb.dataset.lhh; render(); var g = mount.querySelector('[data-lhh="' + lhHour + '"]'); if(g) g.focus(); return; }
   var kb = e.target.closest("[data-ofk]"); if(kb){ kind = kb.dataset.ofk; try{ history.replaceState(null, "", "#ref-office~" + kind); }catch(err){} render(); var f = mount.querySelector('[data-ofk="' + kind + '"]'); if(f) f.focus(); return; }
   var b = e.target.closest("[data-ofd]");
@@ -745,6 +782,6 @@ mount.addEventListener("click", function(e){
   var g = e.target.closest("[data-ofgo]"); if(g){ e.preventDefault(); var p = g.dataset.ofgo.split("~"); HCCBible.go(null, p[0], +p[1], +p[2] || 0); }
 });
 mount.addEventListener("change", function(e){ if(e.target.id === "ofDate" && e.target.value){ var p = e.target.value.split("-"); cur = new Date(+p[0], p[1] - 1, +p[2]); render(); } });
-function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp|rh|rc|bv)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
+function route(){ if(/^#ref-office(~|$)/.test(location.hash)){ var m = location.hash.match(/~(\d{4})-(\d\d)-(\d\d)/), q = location.hash.match(/~(mp|ep|cp|rh|rc|bv|ah|ag)\b/); if(m) cur = new Date(+m[1], m[2] - 1, +m[3]); if(q) kind = q[1]; render(); } }
 root.addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 })(typeof window !== "undefined" ? window : this);
