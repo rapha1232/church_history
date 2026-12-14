@@ -135,8 +135,11 @@ async function finish(browser) {
       const r = await p.evaluate(() => [document.querySelector('main > article.active').id, (document.querySelector('.tabbar.ed21-tabs [aria-current="true"]') || {dataset: {}}).dataset.sec]);
       if (r[0] !== id || r[1] !== tab) fail('tabs', '#' + h + ' shows ' + r[0] + ' with tab ' + r[1] + ' (want ' + id + ', ' + tab + ')');
     }
-    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(300);
-    if (await p.evaluate(() => location.hash) !== '#prayers') fail('tabs', 'Pray tab does not open #prayers');
+    // each tab keeps its place (js/flow.js): Pray goes back to the last Pray page (the calendar), a second tap to its first page
+    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(600);
+    if (await p.evaluate(() => location.hash) !== '#ref-calendar') fail('tabs', 'Pray tab does not return to #ref-calendar');
+    await p.click('.tabbar.ed21-tabs [data-sec="pray"]'); await p.waitForTimeout(600);
+    if (await p.evaluate(() => location.hash) !== '#prayers') fail('tabs', 'a second tap on Pray does not open #prayers');
     await p.click('.tabbar.ed21-tabs [data-sec="you"]'); await p.waitForTimeout(300);
     const you = await p.$$eval('#you a[href]', x => x.map(a => a.getAttribute('href')));
     if (!['#ref-notebook', '#studies', '#ref-settings'].every(h => you.includes(h))) fail('tabs', 'You lacks ' + you.join(' '));
@@ -1444,6 +1447,22 @@ async function finish(browser) {
     const cols = await p.$$eval('#plCols .hg-col p sup', l => l.length);
     if (lex < 1 || fa < 20 || cols < 10) fail('bible-tools', 'lexicon ' + lex + ', Fathers ' + fa + ', parallel verses ' + cols);
     else console.log('  ok   bible-tools');
+    await p.close();
+  }
+
+  // Today's path (js/today.js): three steps for the day; a step opens its page and is ticked for today
+  {
+    const p = await page(browser, 'today-path', PHONE);
+    await p.goto(URL + '#home'); await p.waitForTimeout(2500);
+    const n = await p.$$eval('.tp-card .tp-step', x => x.length);
+    if (n !== 3) fail('today-path', 'Today\'s path has ' + n + ' steps (want 3)');
+    else {
+      await p.click('.tp-step >> nth=1'); await p.waitForTimeout(800);
+      if (await p.evaluate(() => location.hash) !== '#prayers') fail('today-path', 'the Pray step does not open #prayers');
+      await p.evaluate(() => { location.hash = 'home'; }); await p.waitForTimeout(800);
+      if (!(await p.$('.tp-step.tp-ok'))) fail('today-path', 'the Pray step is not ticked');
+    }
+    if (!failures.some(f => f.startsWith('today-path'))) console.log('  ok   today-path');
     await p.close();
   }
 

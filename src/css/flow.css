@@ -1,0 +1,24 @@
+/* Flow (js/flow.js): page transitions, and the grab handle on the verse sheet. */
+/* the bars stay put while the page underneath changes */
+.topbar{view-transition-name:hcc-top}
+.tabbar.ed21-tabs{view-transition-name:hcc-tabs}
+::view-transition-group(hcc-top),::view-transition-group(hcc-tabs){animation:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--t-med,.26s);animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+html[data-vt=fwd]::view-transition-old(root){animation-name:vt-out-s}
+html[data-vt=fwd]::view-transition-new(root){animation-name:vt-in-e}
+html[data-vt=back]::view-transition-old(root){animation-name:vt-out-e}
+html[data-vt=back]::view-transition-new(root){animation-name:vt-in-s}
+[dir=rtl][data-vt=fwd]::view-transition-new(root){animation-name:vt-in-s}
+[dir=rtl][data-vt=back]::view-transition-new(root){animation-name:vt-in-e}
+@keyframes vt-in-e{from{opacity:0;transform:translateX(28px)}}
+@keyframes vt-in-s{from{opacity:0;transform:translateX(-28px)}}
+@keyframes vt-out-s{to{opacity:0;transform:translateX(-14px)}}
+@keyframes vt-out-e{to{opacity:0;transform:translateX(14px)}}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+/* phones: the verse sheet shows it can be pulled down */
+@media (max-width:760px){
+  .vsheet:not(.docked)::before{content:"";display:block;width:36px;height:4px;margin:8px auto 0;border-radius:2px;background:var(--rule);flex:0 0 auto}
+  .vsheet:not(.docked),.bpick-in,.ed21-panel{touch-action:pan-y}
+}
+/* phones: Today opens on the story's hero but leaves the day (greeting, Continue) in sight below it, like a feed */
+@media (max-width:760px){#home .billboard{min-height:min(64svh,560px)}}
