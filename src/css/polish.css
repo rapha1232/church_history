@@ -129,3 +129,5 @@
 .bib-bar{border:0!important;border-radius:999px!important;background:color-mix(in srgb,var(--card-2) 92%,transparent)!important}
 .bib-bar .bib-chip.bk{border-radius:999px}
 .bib-seg{border-radius:999px}
+/* the hero no longer starts the page: it must not slide up under the greeting */
+#home .pl-hello+.billboard{margin-top:0!important}
