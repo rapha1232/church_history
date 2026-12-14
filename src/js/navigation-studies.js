@@ -338,7 +338,7 @@ function texts(cb){ if(TEXTS) return cb(TEXTS); if(!window.HCCTexts) return cb([
 var KIND = {
   verse: {name: "Scripture", card: true, keep: ["b", "c", "v", "v2"],
     plain: function(it){ return {h: vLabel(it), sub: it.ed || "", body: it.text || ""}; },
-    html: function(it){ return {head: '<button type="button" class="st-ref" data-goverse="'+esc(it.b+"~"+it.c+"~"+it.v)+'">'+esc(vLabel(it))+'</button>' + (it.ed ? ' <small>'+esc(it.ed)+'</small>' : ""),
+    html: function(it){ return {head: '<button type="button" class="st-ref" data-goverse="'+esc(it.b+"~"+it.c+"~"+it.v)+'">'+esc(vLabel(it))+'</button>' + (it.ed ? ' <small>'+esc(it.ed)+'</small>' : "") + ' <button type="button" class="st-par" data-parverse="'+esc(it.b+"~"+it.c+"~"+it.v)+'">'+esc(t("Parallel"))+'</button>',
       main: '<p class="st-q" data-vtext="'+esc(it.id)+'">'+(it.text ? esc(it.text) : '<span class="st-load">Loading the verse…</span>')+'</p>'}; },
     form: function(it, F){ return F.field("ref", "Bible reference", F.inp("ref", it.b ? vLabel(it) : "", "Matthew 16:18-19"), "A book, chapter and verse or range, e.g. Jn 21:15-17") + '<div class="ed21-prev" aria-live="polite"></div>'; },
     check: function(x){ return x.b ? "" : "Enter a Bible reference, e.g. John 21:15-17."; }},
@@ -683,6 +683,8 @@ if(STV) STV.addEventListener("input", function(e){
 
 /* actions */
 if(STV) STV.addEventListener("click", function(e){
+  var pv = e.target.closest("[data-parverse]");
+  if(pv){ var q = pv.dataset.parverse.split("~"), B1 = BIB(); if(B1.compare) B1.compare(q[0], +q[1], +q[2]); return; }
   var g = e.target.closest("[data-goverse]");
   if(g){ var p = g.dataset.goverse.split("~"), B = BIB(); if(B.go) B.go(null, p[0], +p[1], +p[2]); return; }
   var op = e.target.closest("[data-openprayer]"); if(op){ if(window.HCCPrayers) HCCPrayers.open(op.dataset.openprayer); return; }

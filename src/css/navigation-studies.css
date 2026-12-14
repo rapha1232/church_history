@@ -127,6 +127,7 @@ input.st-side:focus{outline:none!important;border-bottom-color:var(--accent)!imp
 .st-head a{color:var(--lapis)}
 .st-head small{font:13px var(--font-ui);color:var(--muted)}
 .st-ref{border:0;background:none;padding:0;cursor:pointer;text-align:left;color:var(--lapis);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.st-par{margin-inline-start:8px;min-height:28px;padding:2px 10px;border:1px solid var(--rule);border-radius:999px;background:none;font:13px/1.4 var(--font-ui);color:var(--ink);cursor:pointer;vertical-align:middle}
 .st-q{margin:8px 0 0;font:16px/1.6 var(--font-body);color:var(--ink)}
 blockquote.st-q{padding:0 0 0 12px;border-left:2px solid var(--rule-strong)}
 .st-syn,.st-url{color:var(--muted)}
