@@ -59,7 +59,7 @@ import java.util.Date
 
 /**
  * The native app (docs: "Plan: a native Android app beside the website"): tabs as on the page (Today, Bible, Pray,
- * Library, You). Today and the Bible are native; the other tabs open the page there until they are ported.
+ * Library, You), all native; what is not ported yet (the reference pages, studies, the notebook) opens in the page.
  *
  * Today, drawn natively (step 2 of the native app, docs: "Plan: a native Android app beside the website").
  * Same content and order as the page's Today (js/today.js): greeting and date, Today's path, the verse and quote of
@@ -109,7 +109,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
                         icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
-                        onClick = { if (i < 2 || i == 3) { tab = i; episode = null } else open(hash) },
+                        onClick = { tab = i; episode = null },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -121,7 +121,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
         },
     ) { pad ->
         Box(Modifier.padding(pad)) {
-            when (tab) { 0 -> Today(open) { tab = 1 }; 1 -> BibleScreen(open); else -> LibraryScreen({ episode = it }, open) }
+            when (tab) { 0 -> Today(open) { tab = 1 }; 1 -> BibleScreen(open); 2 -> PrayScreen(open); 3 -> LibraryScreen({ episode = it }, open); else -> YouScreen(open) }
             episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) }
         }
     }
