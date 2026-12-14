@@ -131,3 +131,13 @@
 .bib-seg{border-radius:999px}
 /* the hero no longer starts the page: it must not slide up under the greeting */
 #home .pl-hello+.billboard{margin-top:0!important}
+
+/* Continue chip: its own row under the hero, not over the slides */
+#home .billboard~.bb-resume{position:static;inset:auto;z-index:auto;display:flex;width:100%;max-width:none;margin:12px 0 0;padding:10px 16px 10px 10px;gap:14px;
+  background:var(--card);border:0;border-radius:var(--r-card);backdrop-filter:none;-webkit-backdrop-filter:none;color:var(--ink);box-sizing:border-box}
+#home .billboard~.bb-resume[hidden]{display:none}
+#home .billboard~.bb-resume img{width:72px;height:48px;border-radius:12px}
+#home .billboard~.bb-resume small{color:var(--accent)}
+#home .billboard~.bb-resume b{max-width:none;font:600 15px/1.3 var(--font-ui)}
+#home .billboard~.bb-resume span{min-width:0;flex:1}
+#home .billboard~.bb-resume:active{background:var(--card-press)}
