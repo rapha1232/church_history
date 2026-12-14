@@ -19,6 +19,8 @@ local.properties
 # the page is built from src/ by scripts/build_site.py
 site/index.html
 site/*.pages.js
+# the native app's content, built from src/ by scripts/build_native.py
+site/native/
 site/_lazy_test.html
 site/_eager_test.html
 # test dependencies (npm install --no-save)
