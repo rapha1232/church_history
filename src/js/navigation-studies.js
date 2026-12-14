@@ -795,10 +795,19 @@ if(STV) STV.addEventListener("change", function(e){
   });
 });
 /* what makes two copies of a study the same, whatever their ids: title, positions and evidence */
-function print1(s){
-  return JSON.stringify([s.title, s.overview || "", s.sides.map(function(sd){ return [sd.label, sd.items.map(function(it){
-    var o = {}; Object.keys(it).sort().forEach(function(k){ if(k !== "id" && k !== "answers" && k !== "text" && k !== "ed") o[k] = it[k]; }); if(it.type !== "verse" && it.text) o.text = it.text; return o;
-  })]; })]);
+function itemSig(it){ var o = {}; Object.keys(it).sort().forEach(function(k){ if(it[k] !== "" && it[k] != null && k !== "id" && k !== "answers" && k !== "text" && k !== "ed") o[k] = it[k]; }); if(it.type !== "verse" && it.text) o.text = it.text; return JSON.stringify(o); }
+function print1(s){ return JSON.stringify([s.title, s.overview || "", s.sides.map(function(sd){ return [sd.label, sd.items.map(itemSig)]; })]); }
+/* what a newer copy of a study changes in mine, side by side: "For: 2 added (Matthew 16:18, …), 1 removed (…)" */
+function diffLines(mine, next){
+  function few(l){ return l.slice(0, 3).map(itemLabel).join("; ") + (l.length > 3 ? "; …" : ""); }
+  var out = next.sides.map(function(sd, i){
+    var a = ((mine.sides[i] || {}).items || []), have = a.map(itemSig), got = sd.items.map(itemSig);
+    var add = sd.items.filter(function(x, j){ return have.indexOf(got[j]) < 0; }), rem = a.filter(function(x, j){ return got.indexOf(have[j]) < 0; });
+    if(!add.length && !rem.length) return "";
+    return sd.label + ": " + [add.length ? t(add.length === 1 ? "1 added" : "{n} added", {n: add.length}) + " (" + few(add) + ")" : "", rem.length ? t(rem.length === 1 ? "1 removed" : "{n} removed", {n: rem.length}) + " (" + few(rem) + ")" : ""].filter(Boolean).join(", ");
+  }).filter(Boolean);
+  if((mine.overview || "") !== (next.overview || "")) out.push(t("The overview changed."));
+  return out.length ? out : [t("Only the order or the links between items changed.")];
 }
 /* bring in checked studies [{s, folder}]: the same study twice is skipped; one with the title of a study you have
    can replace it (keeping its place and folder) or come in as a second copy */
@@ -820,9 +829,10 @@ function importStudies(ok, bad){
   }
   var one = fresh.length === 1 ? fresh[0].s : null, n = one ? one.sides.reduce(function(a, sd){ return a + sd.items.length; }, 0) : 0;
   HCCAsk({
-    title: one ? "Import this study?" : t("Import {n} studies?", {n: fresh.length}),
+    title: one && clash.length ? "Changes to a study you have" : one ? "Import this study?" : t("Import {n} studies?", {n: fresh.length}),
     text: (one ? "“" + one.title + "”. " : "") + notes.join(" "),
-    list: one ? one.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }) : fresh.map(function(x){ return x.s.title; }),
+    list: one && clash.length ? diffLines(byTitle[one.title], one) : one ? one.sides.map(function(sd){ return sd.label + ": " + sd.items.length + (sd.items.length === 1 ? " item" : " items"); }) :
+      fresh.map(function(x){ var o = byTitle[x.s.title]; return x.s.title + (o ? " · " + diffLines(o, x.s).join(" · ") : ""); }),
     ok: clash.length ? "Replace mine" : one ? t(n === 1 ? "Import 1 item" : "Import {n} items", {n: n}) : t("Import {n} studies", {n: fresh.length}),
     alt: clash.length ? "Keep both" : ""
   }, function(v){ if(v) run(v === true && clash.length > 0); });
