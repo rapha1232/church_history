@@ -1450,5 +1450,21 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Today's path (js/today.js): three steps for the day; a step opens its page and is ticked for today
+  {
+    const p = await page(browser, 'today-path', PHONE);
+    await p.goto(URL + '#home'); await p.waitForTimeout(2500);
+    const n = await p.$$eval('.tp-card .tp-step', x => x.length);
+    if (n !== 3) fail('today-path', 'Today\'s path has ' + n + ' steps (want 3)');
+    else {
+      await p.click('.tp-step >> nth=1'); await p.waitForTimeout(800);
+      if (await p.evaluate(() => location.hash) !== '#prayers') fail('today-path', 'the Pray step does not open #prayers');
+      await p.evaluate(() => { location.hash = 'home'; }); await p.waitForTimeout(800);
+      if (!(await p.$('.tp-step.tp-ok'))) fail('today-path', 'the Pray step is not ticked');
+    }
+    if (!failures.some(f => f.startsWith('today-path'))) console.log('  ok   today-path');
+    await p.close();
+  }
+
   await finish(browser);
 })().catch(e => { console.error(e); process.exit(1); });

@@ -450,6 +450,7 @@ How moving around the app feels, after the patterns of daily-prayer apps such as
 - **Tab roots have no back arrow or page actions.** Today, Bible, Pray, Library and You are first pages.
 - **Page transitions.** Moving to another page uses View Transitions: forward slides in from the reading side, back the other way, a tab switch cross-fades; the top bar and tab bar stay still. Steps within one page (the next Bible chapter) do not animate. None with reduced motion or without browser support.
 - **Sheets close by pulling down** on phones (verse panel, pickers, dialogs), from the header or when their content is scrolled to the top. The verse panel shows a grab handle.
+- **Today's path.** Under the greeting, three steps for the day: the readings, the prayer for this hour, and the Church on this day. Each is ticked once opened, for today only (`hcc.path`); no streaks. `src/js/today.js`.
 - **Today leaves the day in sight.** On phones the season hero is shorter, so the greeting and Continue show on the first screen.
 - **Close buttons never leave the screen.** A sheet's header wraps its actions on phones; the close button is pinned to the corner.
 
