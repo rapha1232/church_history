@@ -174,7 +174,7 @@ A.addEventListener("click", function(e){
     window.HCCCard({q: q, by: m.author, sub: m.title.replace(/, Book [IVXLC]+$/, "") + " " + ref.replace(m.cite + " ", "") + (m.date ? " · " + m.date.replace(/ \(.*\)$/, "") : ""), src: "Trans. " + m.tr + ". " + m.ed});
     return;
   }
-  if(b.dataset.ft === "link"){ copy(location.href.split("#")[0] + "#ref-fathers~" + m.id + "~" + n + (sec ? "~" + sec : ""), "Link copied"); return; }
+  if(b.dataset.ft === "link"){ copy((/^https?:/.test(location.protocol) && !/appassets\.androidplatform\.net/.test(location.host) ? location.href.split("#")[0] : "https://rapha1232.github.io/church_history/") + "#ref-fathers~" + m.id + "~" + n + (sec ? "~" + sec : ""), "Link copied"); return; }
   if(b.dataset.ft === "add"){
     var quote = sel || $$(".ft-p", chEl).map(function(p){ return plain(p.innerHTML); }).join(" ");
     if(!sel && quote.length > 1200) quote = quote.slice(0, 1200).replace(/\s\S*$/, "") + " …";

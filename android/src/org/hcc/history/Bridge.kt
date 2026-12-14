@@ -143,6 +143,16 @@ class Bridge(private val act: MainActivity) {
     @JavascriptInterface fun backupGet(): String = Backup.get(act)
     @JavascriptInterface fun backupTime(): Long = Backup.time(act)
 
+    /* ---------- moving the page to its new origin (see Migrate.kt) ---------- */
+
+    @JavascriptInterface fun migrateBegin() = Migrate.begin(act)
+    @JavascriptInterface fun migratePut(name: String?, json: String?): Boolean = name != null && json != null && Migrate.put(act, name, json)
+    @JavascriptInterface fun migrateDone() { Migrate.finish(act); act.runOnUiThread { act.startPage() } }
+    @JavascriptInterface fun migrateFailed() = act.runOnUiThread { act.startPage(fallback = true) }
+    @JavascriptInterface fun migrateNames(): String = Migrate.names(act)
+    @JavascriptInterface fun migrateGet(name: String?): String = if (name == null) "" else Migrate.get(act, name)
+    @JavascriptInterface fun migrateDrop(name: String?) { if (name != null) Migrate.drop(act, name) }
+
     /* ---------- language and updates ---------- */
 
     @JavascriptInterface fun setLanguage(tag: String?) = Lang.set(act, tag ?: "")
