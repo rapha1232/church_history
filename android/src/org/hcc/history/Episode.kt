@@ -74,7 +74,9 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
         all
     }
     var term by remember { mutableStateOf<String?>(null) }
-    val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else open(h) }   // a glossary term opens over the page
+    var person by remember { mutableStateOf<String?>(null) }
+    // a glossary term or a person opens over the page
+    val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else if (People.get(c, h) != null) person = h else open(h) }
     val state = rememberLazyListState()
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
@@ -95,6 +97,7 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
         }
         items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, openHere) } } }
     }
+    person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
     term?.let { t -> Glossary.entry(c, t)?.let { g -> GlossaryCard(g, { term = null }) { term = null; open(it) } } ?: run { term = null } }
 }
 

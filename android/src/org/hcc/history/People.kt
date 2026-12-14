@@ -1,0 +1,91 @@
+package org.hcc.history
+
+import android.content.Context
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import org.json.JSONArray
+import org.json.JSONObject
+
+/** The people directory (native/PEOPLE.json, from src/data/X.json): who someone was and how they connect. */
+object People {
+    private var all: JSONObject? = null
+    fun all(c: Context): JSONObject = all ?: (try { JSONObject(Widgets.asset(c, "native/PEOPLE.json")) } catch (_: Exception) { JSONObject() }).also { all = it }
+    fun get(c: Context, id: String): JSONObject? = all(c).optJSONObject(id)
+    private fun ids(a: JSONArray?) = a?.let { (0 until it.length()).map(it::getString) } ?: emptyList()
+
+    /** Learned from, taught, succeeded, succeeded by, in conflict with: the reverse links are worked out here, as the page does. */
+    fun relations(c: Context, id: String): List<Pair<String, List<String>>> {
+        val p = all(c); val r = p.optJSONObject(id)?.optJSONObject("rel") ?: JSONObject()
+        val back = mapOf("t" to mutableListOf<String>(), "s" to mutableListOf(), "o" to mutableListOf())
+        for (k in p.keys()) p.getJSONObject(k).optJSONObject("rel")?.let { q -> for ((x, l) in back) if (id in ids(q.optJSONArray(x))) l += k }
+        val opp = ids(r.optJSONArray("o")).let { it + back["o"]!!.filter { k -> k !in it } }
+        return listOf("Learned from" to ids(r.optJSONArray("t")), "Taught" to back["t"]!!, "Succeeded" to ids(r.optJSONArray("s")),
+            "Succeeded by" to back["s"]!!, "In conflict with" to opp).map { (l, ks) -> l to ks.filter { p.has(it) } }.filter { it.second.isNotEmpty() }
+    }
+}
+
+/** A person's card, over the page: portrait, dates, summary, episodes and relations. Tapping a relation shows that person. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun PersonSheet(id: String, show: (String) -> Unit, close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val who = remember(id) { People.get(c, id) } ?: return close()
+    val rel = remember(id) { People.relations(c, id) }
+    val eps = remember(id) { who.optJSONArray("ep")?.let { a -> (0 until a.length()).map(a::getString) } ?: emptyList() }
+    val link: @Composable (String, () -> Unit) -> Unit = { label, go ->
+        Text(label, style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
+            modifier = Modifier.clickable(role = Role.Button, onClick = go).padding(vertical = 6.dp))
+    }
+    ModalBottomSheet(onDismissRequest = close, containerColor = p.background) {
+        Column(Modifier.verticalScroll(rememberScrollState()).padding(start = 24.dp, end = 24.dp, bottom = 32.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                Box(Modifier.size(72.dp).clip(CircleShape).background(p.surfaceContainerHigh)) {
+                    assetImage("img/${who.optString("img")}.webp")?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize()) }
+                }
+                Column(Modifier.weight(1f)) {
+                    Text(who.optString("name"), style = MaterialTheme.typography.titleLarge)
+                    Text(who.optString("d"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                }
+            }
+            if (who.optString("sum").isNotEmpty()) Text(who.optString("sum"), style = MaterialTheme.typography.bodyLarge)
+            if (eps.isNotEmpty()) Column {
+                Text(if (eps.size > 1) "APPEARS IN ${eps.size} EPISODES" else "APPEARS IN 1 EPISODE", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                eps.forEach { e -> link(Titles.of(c, e)) { close(); open(e) } }
+            }
+            rel.forEach { (label, ks) ->
+                Column {
+                    Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic), color = p.onSurfaceVariant)
+                    ks.forEach { k -> link(People.get(c, k)!!.optString("name")) { show(k) } }
+                }
+            }
+            link("All people →") { close(); open("ref-people") }
+        }
+    }
+}
