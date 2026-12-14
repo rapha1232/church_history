@@ -51,7 +51,7 @@
 .cy-ex summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 .9rem var(--font-ui);color:var(--ink)}
 .cy-ex p{margin:6px 0;max-width:62ch}
 .cy-set{margin:10px 0 0;color:var(--muted);font:.9rem var(--font-ui)}
-.cy-ex summary::before{content:"▸";margin-right:8px;color:var(--muted)}
+.cy-ex summary::before{content:"▸";margin-inline-end:8px;color:var(--muted)}
 .cy-ex[open] summary::before{content:"▾"}
 
 /* The liturgical colour (P1-07): --season follows the church season for Western and Maronite readers (data-season on

@@ -4,7 +4,7 @@
 /* lexicon */
 .lx-res{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--rule)}
 .lx-res li{border-bottom:1px solid var(--rule)}
-.lx-res button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;padding:10px 4px;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;border-radius:var(--r-sm);transition:background-color var(--t-fast)}
+.lx-res button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;padding:10px 4px;border:0;background:none;color:var(--ink);text-align:start;cursor:pointer;border-radius:var(--r-sm);transition:background-color var(--t-fast)}
 .lx-res button:hover{background:var(--wash)}
 .lx-w b{font:600 1.2rem/1.3 var(--font-body)}
 .lx-w i{font:italic 15px var(--font-body);color:var(--muted)}
@@ -28,7 +28,7 @@
 .bx-more{max-width:42rem;margin:28px auto 0;padding-top:4px}
 .bx-more .shelf-h{margin-top:18px}
 .bx-pars{display:grid;gap:8px;margin:8px 0 6px}
-.bx-par{display:grid;gap:2px;width:100%;padding:10px 14px;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--panel);color:var(--ink);text-align:left;cursor:pointer;transition:border-color var(--t-fast)}
+.bx-par{display:grid;gap:2px;width:100%;padding:10px 14px;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--panel);color:var(--ink);text-align:start;cursor:pointer;transition:border-color var(--t-fast)}
 .bx-par:hover{border-color:var(--rule-strong)}
 .bx-par b{font:600 1rem/1.3 var(--font-display)}
 .bx-par small{font:13px/1.4 var(--font-ui);color:var(--muted)}
@@ -49,7 +49,7 @@
 
 /* the notes page */
 .bn-tags{margin-top:6px}
-.bn-cc i.hcb{display:inline-block;width:12px;height:12px;margin-right:6px;border:0;vertical-align:-1px;cursor:inherit}
+.bn-cc i.hcb{display:inline-block;width:12px;height:12px;margin-inline-end:6px;border:0;vertical-align:-1px;cursor:inherit}
 .bn-bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}
 .bn-bar input{flex:1 1 200px;min-width:0;min-height:42px;padding:0 12px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--elev);color:var(--ink);font:15px var(--font-ui)}
 .bn-bar select{min-height:42px;padding:0 10px;border:1px solid var(--rule-strong);border-radius:var(--r-sm);background:var(--elev);color:var(--ink);font:14px var(--font-ui)}
@@ -63,7 +63,7 @@
 /* Arabic editions: right to left, in a naskh face from the system (Noto Naskh on Android, Geeza or Al Nile on Apple) */
 [lang="ar"]{font-family:"Noto Naskh Arabic","Amiri","Scheherazade New","Geeza Pro","Al Nile","Traditional Arabic","Times New Roman",serif;font-variant-numeric:normal}
 .bib-text[lang="ar"]{font-size:calc(1.32rem * var(--rs,1));line-height:2.05}
-.bib-text.poetry[lang="ar"] p{padding-left:0;padding-right:1.6em}
+.bib-text.poetry[lang="ar"] p{padding-inline-start:0;padding-inline-end:1.6em}
 .bib-row p[lang="ar"]{font-size:1.12rem;line-height:1.95}
 blockquote[lang="ar"]{font-size:1.15rem;line-height:1.9}
 /* Listen: read-along bar (js/listen.js) */

@@ -2,9 +2,9 @@
 /* Edition 27: the deuterocanon in the New Testament */
 #bible-dcnt .dc-legend{max-width:var(--measure);margin:0 0 20px;font:14.5px/1.55 var(--font-ui);color:var(--muted)}
 #bible-dcnt .dc-legend p{margin:0 0 6px}
-.dc-k{display:inline-block;margin-right:6px;padding:1px 7px;border:1px solid currentColor;border-radius:var(--r-sm);font:600 12px/1.5 var(--font-ui)}
+.dc-k{display:inline-block;margin-inline-end:6px;padding:1px 7px;border:1px solid currentColor;border-radius:var(--r-sm);font:600 12px/1.5 var(--font-ui)}
 .dc-strong{color:var(--lapis)}.dc-history,.dc-event{color:var(--verdigris)}.dc-partial{color:var(--gold)}.dc-weak{color:var(--muted)}
-.dc-pair{margin:0 0 18px;padding:14px 16px;border:1px solid var(--rule);border-left:3px solid currentColor;border-radius:0;background:var(--panel)}
+.dc-pair{margin:0 0 18px;padding:14px 16px;border:1px solid var(--rule);border-inline-start:3px solid currentColor;border-radius:0;background:var(--panel)}
 .dc-pair h4{margin:0 0 10px;font:600 1.1rem/1.35 var(--font-display);color:var(--ink)}
 .dc-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 @media (max-width:699px){.dc-cols{grid-template-columns:1fr}}
