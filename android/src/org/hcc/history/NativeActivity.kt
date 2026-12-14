@@ -94,6 +94,9 @@ class NativeActivity : ComponentActivity() {
     }
 }
 
+/** The reference tools drawn natively; any other address opens in the page. */
+private val TOOLS = setOf("ref-people", "ref-timeline")
+
 @Composable
 private fun Tabs(start: Int, openPage: (String) -> Unit) {
     val c = LocalContext.current
@@ -102,9 +105,9 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
     var searching by rememberSaveable { mutableStateOf(false) }
     var prayer by rememberSaveable { mutableStateOf<String?>(null) }
     // an address opens natively when its screen is native, and in the page otherwise
-    var people by rememberSaveable { mutableStateOf(false) }
+    var tool by rememberSaveable { mutableStateOf<String?>(null) }   // a native reference tool open over the tabs, by its page address
     var person by rememberSaveable { mutableStateOf<String?>(null) }
-    val open: (String) -> Unit = { h -> if (h == "people" || h == "ref-people") people = true else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
+    val open: (String) -> Unit = { h -> if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -114,7 +117,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
                         icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
-                        onClick = { tab = i; episode = null; searching = false; prayer = null; people = false },
+                        onClick = { tab = i; episode = null; searching = false; prayer = null; tool = null },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -143,7 +146,11 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
                 )
             }
             episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) }
-            if (people) { BackHandler { people = false }; PeopleScreen({ people = false }) { h -> people = false; open(h) } }
+            tool?.let { t ->
+                BackHandler { tool = null }
+                val go: (String) -> Unit = { h -> tool = null; open(h) }
+                when (t) { "ref-people" -> PeopleScreen({ tool = null }, go); "ref-timeline" -> TimelineScreen({ tool = null }, go) }
+            }
             person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
         }
     }

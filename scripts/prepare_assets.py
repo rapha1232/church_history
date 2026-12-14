@@ -44,6 +44,11 @@ def link(l):
 json.dump({'fixed': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['fixed']],
            'movable': [r[:5] + [link(r[5] if len(r) > 5 else '')] for r in S['movable']],
            'alex': [r[:5] + [link(r[5] if len(r) > 5 else '')] + r[6:] for r in S.get('alex', [])]}, open(A + 'saints.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# the native timeline: tracks [id, name, colour] and events [year, label, text, track, link]; CSS colours resolved to the day palette
+D = json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))
+css = dict(re.findall(r'--(lapis|porphyry|gold):\s*(#[0-9a-fA-F]+)', open(R + 'src/css/design.css', encoding='utf-8').read()))
+json.dump({'tracks': [[k, v, re.sub(r'var\(--(\w+)\)', lambda m: css[m.group(1)], D['trackColors'][k])] for k, v in D['tracks'].items()], 'items': D['timeline']},
+          open(A + 'native/TIMELINE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native app's people cards: who someone was, where they appear, and who they learned from, taught, succeeded and opposed
 json.dump({k: {f: p[f] for f in ('name', 'd', 'sum', 'img', 'ep', 'link', 'rel', 'b', 'trad') if p.get(f)} for k, p in X.items()},
           open(A + 'native/PEOPLE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

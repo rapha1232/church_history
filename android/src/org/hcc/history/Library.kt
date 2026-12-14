@@ -112,10 +112,14 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
             }
         }
         item {
-            Box(Modifier.padding(horizontal = 20.dp)) {
-                Card(onClick = { open("people") }) {
-                    Text("People", style = MaterialTheme.typography.titleLarge)
-                    Text("Everyone in the edition: who they were, where they appear, and who they learned from and opposed.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            // the native reference tools
+            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                listOf("ref-people" to "Everyone in the edition: who they were, where they appear, and who they learned from and opposed.",
+                    "ref-timeline" to "Every dated event from Volumes I–XV, by track.").forEach { (id, sub) ->
+                    Card(onClick = { open(id) }) {
+                        Text(if (id == "ref-people") "People" else Titles.of(LocalContext.current, id), style = MaterialTheme.typography.titleLarge)
+                        Text(sub, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                    }
                 }
             }
         }
