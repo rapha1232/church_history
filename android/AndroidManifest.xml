@@ -22,6 +22,8 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        <!-- the native screens (Compose), opened from Settings → Native app preview until they replace the page -->
+        <activity android:name=".TodayActivity" android:exported="false"/>
         <receiver android:name=".DailyReceiver" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>

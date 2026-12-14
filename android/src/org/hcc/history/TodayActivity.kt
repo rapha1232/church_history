@@ -1,0 +1,193 @@
+package org.hcc.history
+
+import android.content.Context
+import android.content.Intent
+import android.graphics.BitmapFactory
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import java.text.DateFormat
+import java.util.Calendar
+import java.util.Date
+
+/**
+ * Today, drawn natively (step 2 of the native app, docs: "Plan: a native Android app beside the website").
+ * Same content and order as the page's Today (js/today.js): greeting and date, Today's path, the verse and quote of
+ * the day, on this day. The data is what the widgets already read (Widgets.java, Daily.java), so both agree.
+ * Anything not yet native opens in the page at its address, as agreed for the early release.
+ */
+class TodayActivity : ComponentActivity() {
+    override fun onCreate(state: Bundle?) {
+        super.onCreate(state)
+        enableEdgeToEdge()
+        setContent { HccTheme { Today(::openPage) } }
+    }
+
+    /** Open an address (#iv-6, #bible~web~JOH~3~16) in the page: MainActivity reads the "hash" extra. */
+    private fun openPage(hash: String) {
+        startActivity(Intent(this, MainActivity::class.java).putExtra("hash", Widgets.safeHash(hash, "home"))
+            .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
+    }
+
+    companion object {
+        /** Steps of Today's path done today, as js/today.js keeps them (hcc.path), here in the app's own prefs. */
+        private fun prefs(c: Context) = c.getSharedPreferences("today", Context.MODE_PRIVATE)
+        private fun day() = DateFormat.getDateInstance(DateFormat.SHORT).format(Date())
+        fun done(c: Context): Set<String> = prefs(c).let { if (it.getString("d", "") == day()) it.getStringSet("done", emptySet())!! else emptySet() }
+        fun tick(c: Context, k: String) = prefs(c).edit().putString("d", day()).putStringSet("done", done(c) + k).apply()
+
+        fun greeting(hour: Int) = when (hour) { in 4..11 -> "Good morning"; in 12..17 -> "Good afternoon"; else -> "Good evening" }
+    }
+}
+
+private data class Step(val key: String, val kind: String, val title: String, val sub: String, val img: String, val hash: String)
+
+@Composable
+private fun Today(open: (String) -> Unit) {
+    val c = LocalContext.current
+    val ed = remember { Widgets.defEd(c) }
+    val verse = remember { Widgets.verse(c) }
+    val quote = remember { Daily.today(c) }
+    val otd = remember { Widgets.otdAt(c, 0) }
+    var done by remember { mutableStateOf(TodayActivity.done(c)) }
+    val steps = remember(otd) {
+        listOf(
+            Step("read", "Read", "Today’s readings", "The lectionary of your tradition", "i5fc7c1b9f", "bible"),
+            Step("pray", "Pray", "A prayer for this hour", "Prayers from the whole Church", "ieb3fe8e66", "prayers"),
+            Step("hist", "Remember", otd?.optString(3)?.takeIf { it.isNotEmpty() } ?: "On this day", "On this day in the Church",
+                "i4ad462670", Widgets.otdHash(otd)),
+        )
+    }
+    val p = MaterialTheme.colorScheme
+    Column(
+        Modifier.fillMaxSize().background(p.background).safeDrawingPadding().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
+    ) {
+        Spacer(Modifier.height(12.dp))
+        Column {
+            Text(DateFormat.getDateInstance(DateFormat.FULL).format(Date()).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+            Text(TodayActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), style = MaterialTheme.typography.displaySmall)
+        }
+
+        Card {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Today’s path", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+                val n = steps.count { it.key in done }
+                Text(if (n == steps.size) "Done for today ✓" else "$n / ${steps.size}", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+            steps.forEachIndexed { i, s ->
+                val ok = s.key in done
+                Row(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
+                        .clickable(role = Role.Button) { TodayActivity.tick(c, s.key); done = TodayActivity.done(c); open(s.hash) }.padding(vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    Box(Modifier.size(52.dp).clip(CircleShape).background(p.surfaceContainerHigh), contentAlignment = Alignment.Center) {
+                        val pic = assetImage("img/${s.img}.webp")
+                        if (pic != null) {
+                            Image(pic, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+                            Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = .4f)))
+                        }
+                        Text(if (ok) "✓" else "${i + 1}", style = MaterialTheme.typography.titleLarge, color = if (pic != null) Color.White else if (ok) p.primary else p.onSurface)
+                    }
+                    Column(Modifier.weight(1f)) {
+                        Text(s.kind.uppercase() + if (ok) " · DONE" else "", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                        Text(s.title, style = MaterialTheme.typography.titleLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        Text(s.sub, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                    }
+                }
+            }
+        }
+
+        if (verse != null) {
+            val num = Widgets.vNum(verse, ed)
+            Card(onClick = { open("bible~${Widgets.vEd(verse, ed)}~${verse.optString("b")}~${num[0]}~${num[1]}") }) {
+                Text("Verse of the day", style = MaterialTheme.typography.titleLarge)
+                Text("“" + Widgets.vText(verse, ed) + "”", style = MaterialTheme.typography.bodyLarge)
+                Text(Widgets.vBy(verse, ed), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+        }
+
+        if (quote != null) {
+            Card {
+                Text("From the Fathers", style = MaterialTheme.typography.titleLarge)
+                Text("“" + quote.optString("q") + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
+                Text(Daily.cite(quote), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+        }
+
+        if (otd != null) {
+            Card(onClick = { open(Widgets.otdHash(otd)) }) {
+                Text("On this day", style = MaterialTheme.typography.titleLarge)
+                Text(Widgets.dayMonth(c, otd) + " · " + Widgets.otdBy(c, otd), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                Text(otd.optString(3), style = MaterialTheme.typography.bodyLarge)
+            }
+        }
+
+        Button(
+            onClick = { open("home") }, modifier = Modifier.fillMaxWidth().height(52.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = p.onSurface, contentColor = p.surface),
+        ) { Text("Open the full app", style = MaterialTheme.typography.bodyMedium) }
+        Spacer(Modifier.height(24.dp))
+    }
+}
+
+/** A soft card, as in polish.css: ink 4.5% over paper, 20dp corners, no border or shadow. */
+@Composable
+private fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit) {
+    val shape = RoundedCornerShape(Hcc.CARD_RADIUS.dp)
+    Column(
+        Modifier.fillMaxWidth().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer)
+            .then(if (onClick != null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier).padding(20.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) { content() }
+}
+
+/** A picture from the app's own library (assets/img), or null when the build left it out. */
+@Composable
+private fun assetImage(path: String): ImageBitmap? {
+    val c = LocalContext.current
+    return remember(path) {
+        try { c.assets.open(path).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = 4 })?.asImageBitmap() } } catch (_: Exception) { null }
+    }
+}
