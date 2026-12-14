@@ -28,7 +28,8 @@ function cmCard(id){
   box.innerHTML = '<p class="pk">'+(c.s===c.e?c.s:c.s+"–"+c.e)+' · '+esc(cx(c.pl))+'</p><h3>'+esc(cx(c.n))+'</h3>'+
     '<dl><dt>'+esc(T("Present"))+'</dt><dd>'+esc(cx(c.b))+'</dd><dt>'+esc(T("Called by"))+'</dt><dd>'+esc(cx(c.by))+'</dd><dt>'+esc(T("Decided"))+'</dt><dd>'+esc(cx(c.d))+'</dd></dl>'+
     '<div class="rchips">'+(X3.trads||[]).map(function(t){ var v = c.r[t[0]]||""; return v ? '<span class="rchip r-'+v+'"><b>'+esc(T(t[1]))+'</b>'+esc(T(X3.rec[v]))+'</span>' : ''; }).join("")+'</div>'+
-    (EP[c.ep]?'<a class="btn-sm" href="#'+c.ep+'">'+esc(T("Read: %s →").replace("%s", epT(c.ep)))+'</a>':'');
+    (EP[c.ep]?'<a class="btn-sm" href="#'+c.ep+'">'+esc(T("Read: %s →").replace("%s", epT(c.ep)))+'</a>':'') +
+    (window.HCCStudies ? HCCStudies.backlinks({k: "council", id: id}) : "");
   $$(".cpin").forEach(function(p){ p.classList.toggle("sel", p.dataset.c === id); });
   $$(".cmtab tr[data-c]").forEach(function(r){ r.classList.toggle("sel", r.dataset.c === id); });
 }

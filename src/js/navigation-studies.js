@@ -462,6 +462,34 @@ function links(s){
 function goBtn(L, id){ var x = L.at[id]; return x ? '<button type="button" class="st-go" data-goit="'+esc(id)+'">'+esc(itemLabel(x.it))+'</button> <small>'+esc(shortSide(x.si))+'</small>' : ""; }
 function shortSide(i){ var s = CUR && CUR.sides[i]; return s ? s.label : (i ? "Against" : "For"); }
 
+/* ====================================================================== Studies: backlinks from the rest of the app
+   "In your studies: Papacy (For, 3 items)" under a verse, on an episode, a person, a writer or a council. */
+function sameName(a, b){ a = U.norm(a); b = U.norm(b); return !!a && !!b && (a.indexOf(b) >= 0 || b.indexOf(a) >= 0); }
+var MATCH = {
+  verse: function(q, it){ return it.type === "verse" && it.b === q.b && +it.c === +q.c && +q.v >= +it.v && +q.v <= +(it.v2 || it.v); },
+  council: function(q, it){ return it.type === "council" && it.council === q.id; },
+  ep: function(q, it){ return it.type === "ep" && it.ep === q.id; },
+  person: function(q, it){ return (it.type === "father" || it.type === "text") && sameName(it.author, q.name); }
+};
+function backlinks(q){
+  var m = MATCH[q && q.k], hits = []; if(!m) return "";
+  studies().forEach(function(s){ (s.sides || []).forEach(function(sd, si){ var n = (sd.items || []).filter(function(it){ return m(q, it); }).length; if(n) hits.push({s: s, sd: sd, n: n}); }); });
+  if(!hits.length) return "";
+  return '<p class="st-bl">' + svg("studies") + '<span>' + esc(t("In your studies:")) + ' ' + hits.slice(0, 6).map(function(h){
+    return '<a href="#studies~' + esc(h.s.id) + '">' + esc(h.s.title) + '</a> <small>(' + esc(h.sd.label) + ', ' + esc(t(h.n === 1 ? "1 item" : "{n} items", {n: h.n})) + ')</small>'; }).join(", ") + '</span></p>';
+}
+/* the doctrine hubs a study belongs to: the one the reader chose, or those its title names (js/hubs.js) */
+function hubsOf(s){ return s.hub ? [s.hub] : window.HCCHubs && HCCHubs.guess ? HCCHubs.guess(s.title) : []; }
+function forHub(k){ return studies().filter(function(s){ return hubsOf(s).indexOf(k) >= 0; }); }
+/* an episode page ends with the line, when a study cites it */
+function epLinks(id){
+  var a = art(id); if(!a || !EP[id]) return;
+  var old = $(".st-bl-ep", a), h = backlinks({k: "ep", id: id});
+  if(!h){ if(old) old.remove(); return; }
+  if(!old){ old = document.createElement("aside"); old.className = "st-bl-ep"; a.appendChild(old); }
+  if(old._h !== h){ old.innerHTML = h; old._h = h; }
+}
+
 /* ====================================================================== Studies: views */
 var STV = art("studies"), showSide = 0;
 /* the list: search, sort, folders, and a select mode for moving, sharing or deleting several studies at once */
@@ -593,6 +621,14 @@ function balance(s, L){
     ' · ' + esc(t(ans === 1 ? "1 answers another item" : "{n} answer another item", {n: ans})) + ' · ' + esc(t("{n} unanswered", {n: open})) +
     (s.sides.length > 1 && hi >= 4 && lo * 2 < hi ? '<span class="st-bal-n">' + esc(t("One position has much less evidence so far. Each side’s own sources may be missing.")) + '</span>' : "") + '</p>';
 }
+/* the doctrine hub(s) a study goes with: chosen, or found from its title; "Open the hub" for each */
+function hubPick(s){
+  var H = window.HCCHubs; if(!H || !H.matrix) return "";
+  var M = H.matrix(), keys = H.keys.filter(function(k){ return M[k]; }), on = hubsOf(s).filter(function(k){ return M[k]; });
+  return '<label class="st-lab" for="stHub">'+esc(t("Doctrine hub"))+'</label><select id="stHub" class="st-fsel"><option value="">'+esc(t("Found from the title"))+'</option>' +
+    keys.map(function(k){ return '<option value="'+esc(k)+'"'+(k === s.hub ? " selected" : "")+'>'+esc(M[k].name)+'</option>'; }).join("") + '</select>' +
+    (on.length ? '<p class="st-hubs">'+esc(t("Open the hub:"))+' '+on.map(function(k){ return '<a href="#ref-hubs~'+esc(k)+'">'+esc(M[k].name)+'</a>'; }).join(", ")+'</p>' : "");
+}
 function renderStudy(s){
   CUR = s;
   var L = links(s);
@@ -603,6 +639,7 @@ function renderStudy(s){
       '<label class="st-lab" for="stLead">Notes for the class</label><textarea id="stLead" class="st-ov" rows="3" data-stf="lead" placeholder="How to use this study, what to read first">'+esc(s.lead || "")+'</textarea>' +
       '<label class="st-lab" for="stQs">Questions for discussion, one per line</label><textarea id="stQs" class="st-ov" rows="3" data-stf="qs">'+esc((s.qs || []).join("\n"))+'</textarea></details>' +
     '<label class="st-lab" for="stFold">Folder</label><select id="stFold" class="st-fsel"><option value="">'+esc(t("Not in a folder"))+'</option>' + folders().map(function(f){ return '<option value="'+esc(f.id)+'"'+(f.id === s.folder ? " selected" : "")+'>'+esc(f.name)+'</option>'; }).join("") + '<option value="__new">'+esc(t("New folder"))+'…</option></select>' +
+    hubPick(s) +
     '<div class="ed21-acts st-tools"><button type="button" class="btn-sm pri" data-st="present">Present</button><button type="button" class="btn-sm" data-st="docx">Save as Word</button><button type="button" class="btn-sm" data-st="md">Export as Markdown</button><button type="button" class="btn-sm" data-st="share">Share as a file</button><button type="button" class="btn-sm st-del" data-st="delstudy">Delete study</button></div>' +
     '<div class="st-view" role="radiogroup" aria-label="View">' + [["cols","Both sides"],["open","Unanswered"],["threads","Threads"],["map","Map"]].map(function(v){ return '<button type="button" role="radio" data-view="'+v[0]+'" aria-checked="'+(VIEW === v[0])+'">'+esc(t(v[1]))+'</button>'; }).join("") + '</div>' +
     balance(s, L) +
@@ -736,6 +773,7 @@ if(STV) STV.addEventListener("change", function(e){
     if(mv === "__new"){ askName("New folder", "", function(nm){ var fid = folderId(nm); if(fid) move(fid); else renderList(); }); return; }
     move(mv === "__out" ? "" : mv); return;
   }
+  if(e.target.id === "stHub" && CUR){ var hv = e.target.value; CUR = update(CUR.id, function(s){ if(hv) s.hub = hv; else delete s.hub; }) || CUR; renderStudy(CUR); return; }
   if(e.target.id === "stFold" && CUR){
     var v = e.target.value;
     var put1 = function(v){ CUR = update(CUR.id, function(s){ if(v) s.folder = v; else delete s.folder; }) || CUR; renderStudy(CUR); };
@@ -1016,6 +1054,9 @@ function hook(){
     new MutationObserver(function(){
       $$(".fa", sh).forEach(function(fa){ if($(".ed21-addf", fa)) return; var b = document.createElement("button"); b.type = "button"; b.className = "ed21-addf"; b.textContent = t("Add to study"); fa.appendChild(b); });
       var acts = $(".vs-acts", sh); if(acts && !$(".ed21-addvs", acts)){ var b2 = document.createElement("button"); b2.type = "button"; b2.className = "btn-sm ed21-addvs"; b2.textContent = t("Add to study"); acts.insertBefore(b2, acts.firstChild); }
+      var c = BIB().cur && BIB().cur(), hd = $(".vs-head", sh), bl = $(".st-bl", sh), h = c ? backlinks({k: "verse", b: c.b, c: c.c, v: c.v}) : "";
+      if(h === sh._bl && (!h || bl)) return; sh._bl = h;   /* only when it changed: this observer sees its own edit */
+      if(bl) bl.remove(); if(h && hd) hd.insertAdjacentHTML("afterend", h);
     }).observe(sh, {childList: true, subtree: true});
     sh.addEventListener("click", function(e){
       var c = BIB().cur && BIB().cur();
@@ -1041,6 +1082,7 @@ function onRoute(){
   else if(id === "library") renderLibrary();
   else if(id === "studies") renderStudies();
   else if(id === "you") renderYou();
+  else if(EP[id]) epLinks(id);
   syncNav(); pageTools(); hook();
 }
 window.addEventListener("hashchange", function(){ setTimeout(onRoute, 0); });
@@ -1054,7 +1096,7 @@ document.addEventListener("click", function(e){
 });
 seed();
 setTimeout(onRoute, 0); setTimeout(hook, 800);
-window.HCCStudies = {open: openAdd, list: studies,
+window.HCCStudies = {open: openAdd, list: studies, backlinks: backlinks, forHub: forHub,
   /* a ready-made study by its id (the doctrine hubs offer the one on their doctrine) */
   addReady: function(id){ ready(function(){ var r = (READY || []).filter(function(x){ return x.id === id; })[0]; if(!r){ toast("The ready-made studies could not be loaded"); return; } var have = studies().filter(function(x){ return x.title === r.title || x.title === r.study.title; })[0]; if(have){ location.hash = "studies~" + have.id; return; } addStudy(r.study, "Study added"); }); }};
 })();

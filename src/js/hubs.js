@@ -77,6 +77,9 @@ function hub(k){
   /* episodes */
   var eps = ORDER.filter(function(id){ var e = EP[id]; return e && document.getElementById(id) && R.test((e.t || "") + " " + (e.y || "")); });
   if(eps.length){ toc.push(["ep", "In the history"]); h += sec("ep", "In the history", '<ul class="hb-list">' + eps.slice(0, 14).map(function(id){ var e = EP[id]; return '<li><a href="#' + esc(id) + '"><b>' + esc(e.t) + '</b></a> <span>' + esc(e.g || "") + '</span>' + (e.y ? '<p>' + esc(e.y) + '</p>' : "") + '</li>'; }).join("") + '</ul>' + (eps.length > 14 ? '<p class="hb-more">' + (eps.length - 14) + ' more episodes: <a href="#search~' + encodeURIComponent(M.name) + '">search for them</a></p>' : "")); }
+  /* the reader's own studies on it (js/navigation-studies.js) */
+  var own = window.HCCStudies && HCCStudies.forHub ? HCCStudies.forHub(k) : [];
+  if(own.length){ toc.push(["own", "Your studies"]); h += sec("own", "Your studies", '<ul class="hb-list">' + own.map(function(s){ var n = s.sides.map(function(sd){ return sd.label + " " + sd.items.length; }).join(" · "); return '<li><a href="#studies~' + esc(s.id) + '"><b>' + esc(s.title) + '</b></a> <span>' + esc(n) + '</span></li>'; }).join("") + '</ul>'); }
   if(m.st){ toc.push(["st", "Study it"]); h += sec("st", "Study it", '<p>A ready-made study of the texts cited on each side, every quotation checked against its source.</p><p><button type="button" class="btn-sm pri" data-hbst="' + esc(m.st) + '">Add the study “' + esc(M.name) + '”</button></p>'); }
   h = h.replace('tabindex="-1">' + esc(M.name) + '</h3>', 'tabindex="-1">' + esc(M.name) + '</h3><nav class="hb-toc" aria-label="On this page"><ul>' + toc.map(function(x){ return '<li><a href="#ref-hubs~' + k + '" data-hbto="hb-' + x[0] + '">' + esc(x[1]) + '</a></li>'; }).join("") + '</ul></nav>');
   return h;
@@ -105,7 +108,8 @@ var cur = null;
 function route(){
   var h = decodeURIComponent(location.hash.slice(1)).split("~"); if(h[0] !== "ref-hubs") return;
   var k = MAP[h[1]] && matrix()[h[1]] ? h[1] : "";
-  if(k === cur && mount.innerHTML) return; cur = k;
+  var sig = k + "|" + (window.HCCStudies && k ? HCCStudies.forHub(k).map(function(s){ return s.id + s.title; }).join() : "");
+  if(sig === cur && mount.innerHTML) return; cur = sig;
   mount.innerHTML = k ? hub(k) : index(); if(k){ fill(k); var t = $("#hbH", mount); if(t) setTimeout(function(){ t.scrollIntoView({block: "start"}); scrollBy(0, -80); }, 40); }
 }
 mount.addEventListener("click", function(e){
@@ -113,5 +117,7 @@ mount.addEventListener("click", function(e){
   var b = e.target.closest("[data-hbst]"); if(b && window.HCCStudies && HCCStudies.addReady) HCCStudies.addReady(b.dataset.hbst);
 });
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 90);
-window.HCCHubs = {keys: Object.keys(MAP), matrix: matrix};
+/* the hubs a study's title names: by the hub's own words, or its name ("Mary", "Purgatory") */
+function guess(title){ var M = matrix(); return Object.keys(MAP).filter(function(k){ return M[k] && (rx(k).test(title || "") || new RegExp("\\b" + M[k].name.replace(/\W+/g, "\\W+") + "\\b", "i").test(title || "")); }); }
+window.HCCHubs = {keys: Object.keys(MAP), matrix: matrix, guess: guess};
 })();
