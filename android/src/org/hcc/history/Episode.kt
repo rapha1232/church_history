@@ -30,6 +30,8 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -71,6 +73,8 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
         if (ep == null) all.firstOrNull { it.optString("t") == "h" }?.put("title", true)   // a reference page's own heading is its title
         all
     }
+    var term by remember { mutableStateOf<String?>(null) }
+    val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else open(h) }   // a glossary term opens over the page
     val state = rememberLazyListState()
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
@@ -89,8 +93,9 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
                 Text(page.optString("synopsis"), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
             }
         }
-        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, open) } } }
+        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, openHere) } } }
     }
+    term?.let { t -> Glossary.entry(c, t)?.let { g -> GlossaryCard(g, { term = null }) { term = null; open(it) } } ?: run { term = null } }
 }
 
 @Composable
@@ -219,7 +224,7 @@ private fun runs(a: JSONArray, p: ColorScheme, open: (String) -> Unit): Annotate
             r.has("href") -> link(r.optString("href").removePrefix("#"), p, open) { withStyle(st) { append(t) } }
             r.has("bib") -> link("bib-" + r.optString("bib"), p, open) { withStyle(st) { append(t) } }
             r.has("person") -> link(r.optString("person"), p, open) { withStyle(st) { append(t) } }
-            r.has("gl") -> withStyle(st.merge(SpanStyle(textDecoration = TextDecoration.Underline))) { append(t) }   // ponytail: the glossary pop-up comes with the glossary port
+            r.has("gl") -> withLink(LinkAnnotation.Clickable("gl:" + r.optString("gl"), TextLinkStyles(st.merge(SpanStyle(textDecoration = TextDecoration.Underline)))) { open("gl:" + r.optString("gl")) }) { append(t) }
             else -> withStyle(st) { append(t) }
         }
     }
@@ -234,4 +239,26 @@ private fun evColor(kind: String, p: ColorScheme): Color = when (kind) {
 private inline fun AnnotatedString.Builder.link(hash: String, p: ColorScheme, noinline open: (String) -> Unit, body: AnnotatedString.Builder.() -> Unit) {
     if (hash.isEmpty() || hash.startsWith("fn")) { body(); return }
     withLink(LinkAnnotation.Clickable(hash, TextLinkStyles(SpanStyle(color = p.primary))) { open(hash) }) { body() }
+}
+
+/** The glossary: a term, its definition and the episode that tells its story (assets/glossary.json, in the app's language). */
+object Glossary {
+    // ponytail: matches the English term ids, so a translated glossary finds only terms it spells the same; key glossary rows by id if that matters
+    fun entry(c: android.content.Context, term: String): JSONArray? {
+        val g = Widgets.glossary(c)
+        return (0 until g.length()).map { g.getJSONArray(it) }.firstOrNull { it.optString(0).equals(term, true) || it.optString(0).replace(' ', '-').equals(term, true) }
+    }
+}
+
+@Composable
+private fun GlossaryCard(g: JSONArray, close: () -> Unit, open: (String) -> Unit) {
+    val ep = g.optString(2)
+    androidx.compose.material3.AlertDialog(
+        onDismissRequest = close,
+        title = { Text(g.optString(0)) },
+        text = { Text(g.optString(1), style = MaterialTheme.typography.bodyLarge) },
+        confirmButton = { androidx.compose.material3.TextButton(onClick = close) { Text("Close") } },
+        dismissButton = if (ep.isEmpty()) null else ({ androidx.compose.material3.TextButton(onClick = { open(ep) }) { Text("Read the episode") } }),
+        containerColor = MaterialTheme.colorScheme.surface,
+    )
 }
