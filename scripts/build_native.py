@@ -1,0 +1,285 @@
+#!/usr/bin/env python3
+"""Turn each episode page (src/pages/seasons/**) into JSON the native Android app draws with Compose.
+
+    python3 scripts/build_native.py [out_dir]        # default: site/native/
+
+The website keeps using the HTML; this is a second view of the same source, so content is written once.
+Output: <out_dir>/pages/<id>.json and <out_dir>/pages.json (the list, in order).
+
+Page JSON: {id, title, vol, ep, period, min, topics, synopsis, blocks}. A block is {"t": kind, ...}:
+  h {level, id, runs} · p {runs, kind?} · list {ordered, items: [[block]]} · quote {kind?, blocks}
+  table {rows: [[runs]], head} · defs {items: [{term: runs, blocks}]} · box {kind, label?, blocks}
+  hero {img, credit} · image {img, caption} · gallery {images} · cast {people} · map {places}
+  notes {title, items: [{id, runs}]} · sources {bib} · docs {items: [{doc, runs}]} · upnext {id}
+A run is {"text": ...} with marks when set: b, i, small, href, bib, fn, ev, gl, person, doc, tag.
+Season strips and the season pages themselves are left out: the app draws them from data/SEASONS.json and EP.json.
+
+The build fails on a tag it does not know, and if any word of an episode's text is missing from its JSON,
+so nothing on a page can be silently dropped from the app.
+"""
+import collections, json, os, re, sys
+from html.parser import HTMLParser
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAGES = os.path.join(ROOT, 'src', 'pages')
+VOID = {'img', 'br', 'input', 'hr', 'source', 'wbr'}
+INLINE = {'b', 'strong', 'em', 'i', 'cite', 'small', 'a', 'sup', 'sub', 'span', 'button', 'br', 'img', 'svg', 'output', 'input', 'abbr', 'code', 'q', 'time', 'mark'}
+BLOCK = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'blockquote', 'figure', 'figcaption', 'div', 'section',
+         'aside', 'header', 'table', 'thead', 'tbody', 'tr', 'td', 'th', 'dl', 'dt', 'dd', 'details', 'summary'}
+# derived from data or pure controls: the app draws these itself
+SKIP_CLS = {'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
+
+
+class El:
+    def __init__(s, tag, attrs):
+        s.tag, s.a, s.kids = tag, dict(attrs), []
+
+    @property
+    def cls(s):
+        return (s.a.get('class') or '').split()
+
+    def find(s, test):
+        for k in s.kids:
+            if isinstance(k, El):
+                if test(k):
+                    yield k
+                yield from k.find(test)
+
+    def text(s):
+        return ''.join(k if isinstance(k, str) else k.text() for k in s.kids)
+
+
+class Tree(HTMLParser):
+    def __init__(s):
+        super().__init__(convert_charrefs=True)
+        s.root = El('#root', {}); s.stack = [s.root]
+
+    def handle_starttag(s, tag, attrs):
+        if tag in BLOCK and tag not in ('td', 'th', 'tr', 'li', 'dt', 'dd'):  # as in browsers, a block start ends an open <p>
+            for i in range(len(s.stack) - 1, 0, -1):
+                if s.stack[i].tag == 'p':
+                    del s.stack[i:]; break
+        e = El(tag, attrs); s.stack[-1].kids.append(e)
+        if tag not in VOID:
+            s.stack.append(e)
+
+    def handle_endtag(s, tag):
+        for i in range(len(s.stack) - 1, 0, -1):
+            if s.stack[i].tag == tag:
+                del s.stack[i:]; return
+
+    def handle_data(s, d):
+        s.stack[-1].kids.append(d)
+
+
+def parse(html):
+    t = Tree(); t.feed(html); t.close(); return t.root
+
+
+def img_id(e):
+    m = next(e.find(lambda x: x.tag == 'img'), None) if e.tag != 'img' else e
+    src = (m.a.get('src') or '') if m else ''
+    return e.a.get('data-img') or os.path.splitext(os.path.basename(src))[0]
+
+
+# ---- inline ---------------------------------------------------------------------------------------------------
+
+def runs(e, marks=None):
+    out = []
+    marks = marks or {}
+    for k in e.kids:
+        if isinstance(k, str):
+            out.append(dict(marks, text=k)); continue
+        if k.tag == 'svg' or k.tag in ('input', 'output'):
+            continue
+        if k.tag not in INLINE:
+            raise ValueError('block <%s class="%s"> inside text' % (k.tag, ' '.join(k.cls)))
+        m = dict(marks)
+        if k.tag in ('b', 'strong'): m['b'] = 1
+        elif k.tag in ('em', 'i', 'cite'): m['i'] = 1
+        elif k.tag == 'small': m['small'] = 1
+        elif k.tag == 'br': out.append(dict(marks, text='\n')); continue
+        elif k.tag == 'img': continue
+        elif k.tag == 'sup' and 'fn' in k.cls:
+            a = next(k.find(lambda x: x.tag == 'a'))
+            out.append({'text': k.text(), 'fn': a.a['href'].lstrip('#')}); continue
+        elif k.tag == 'a':
+            h = k.a.get('href', '')
+            if 'bib' in k.cls: m['bib'] = h.lstrip('#').replace('bib-', '', 1)
+            else: m['href'] = h
+        elif k.tag == 'button':
+            if 'ev' in k.cls: m['ev'] = k.a.get('data-ev')
+            elif 'gl' in k.cls: m['gl'] = k.a.get('data-term')
+            elif k.a.get('data-person'): m['person'] = k.a['data-person']
+            elif k.a.get('data-doc'): m['doc'] = k.a['data-doc']
+        elif k.tag == 'span' and k.cls and k.cls[0] in ('stype', 'qreg', 'fin'):
+            m['tag'] = ' '.join(k.cls)
+        out.extend(runs(k, m))
+    return out
+
+
+def tidy(rs):
+    """join neighbours with the same marks, fold whitespace, trim the ends"""
+    out = []
+    for r in rs:
+        r = dict(r, text=re.sub(r'[ \t\r\n]+', ' ', r['text']) if r['text'] != '\n' else '\n')
+        if out and {k: v for k, v in out[-1].items() if k != 'text'} == {k: v for k, v in r.items() if k != 'text'} and 'fn' not in r:
+            out[-1]['text'] += r['text']
+        elif r['text']:
+            out.append(r)
+    if out: out[0]['text'] = out[0]['text'].lstrip()
+    if out: out[-1]['text'] = out[-1]['text'].rstrip()
+    return [r for r in out if r['text']]
+
+
+# ---- blocks ---------------------------------------------------------------------------------------------------
+
+def has_block(e):
+    return any(isinstance(k, El) and k.tag in BLOCK for k in e.kids)
+
+
+def blocks(e):
+    """the children of e as blocks; loose text between blocks becomes a paragraph"""
+    out, loose = [], El('p', {})
+    def flush():
+        r = tidy(runs(loose))
+        if r: out.append({'t': 'p', 'runs': r})
+        loose.kids.clear()
+    for k in e.kids:
+        if isinstance(k, El) and k.tag in BLOCK:
+            flush(); out.extend(block(k))
+        else:
+            loose.kids.append(k)
+    flush()
+    return out
+
+
+def block(e):
+    c, cl = e.cls, set(e.cls)
+    if cl & SKIP_CLS:
+        return []
+    if e.tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6'):
+        b = {'t': 'h', 'level': int(e.tag[1]), 'runs': tidy(runs(e))}
+        if e.a.get('id'): b['id'] = e.a['id']
+        return [b]
+    if e.tag == 'p' or (e.tag in ('figcaption', 'summary', 'dt', 'td', 'th') and not has_block(e)):
+        r = tidy(runs(e))
+        if not r: return []
+        b = {'t': 'p', 'runs': r}
+        if c: b['kind'] = c[0]
+        return [b]
+    if e.tag in ('ul', 'ol'):
+        return [{'t': 'list', 'ordered': e.tag == 'ol', 'items': [blocks(li) for li in e.kids if isinstance(li, El) and li.tag == 'li']}]
+    if e.tag == 'blockquote':
+        b = {'t': 'quote', 'blocks': blocks(e)}
+        if c[1:]: b['kind'] = c[1]
+        return [b]
+    if e.tag == 'table':
+        rows = list(e.find(lambda x: x.tag == 'tr'))
+        return [{'t': 'table', 'head': any(x.tag == 'th' for x in rows[0].kids if isinstance(x, El)) if rows else False,
+                 'rows': [[tidy(runs(td)) for td in tr.kids if isinstance(td, El)] for tr in rows]}]
+    if e.tag == 'dl':
+        items = []
+        for k in e.kids:
+            if not isinstance(k, El): continue
+            if k.tag == 'dt': items.append({'term': tidy(runs(k)), 'blocks': []})
+            elif k.tag == 'dd': items[-1]['blocks'] += blocks(k)
+        return [{'t': 'defs', 'items': items}]
+    if e.tag == 'header' and 'coldopen' in cl:
+        enl = next(e.find(lambda x: 'co-enl' in x.cls), None)
+        b = {'t': 'hero', 'img': img_id(enl or e)}
+        if enl: b['credit'] = tidy(runs(enl))
+        return [b]
+    if 'cast' in cl:
+        return [{'t': 'cast', 'people': [x.a['data-person'] for x in e.find(lambda x: x.a.get('data-person'))]}]
+    if 'strip' in cl:
+        return [{'t': 'gallery', 'images': [x.a['data-img'] for x in e.find(lambda x: 'tile' in x.cls)]}]
+    if 'sbreak' in cl:
+        cap = next(e.find(lambda x: x.tag == 'figcaption'), None)
+        return [{'t': 'image', 'img': img_id(next(e.find(lambda x: 'sb-media' in x.cls))), 'caption': tidy(runs(cap)) if cap else []}]
+    if 'emap' in cl:
+        return [{'t': 'map', 'places': [t.text() for t in e.find(lambda x: x.tag == 'title')]}]
+    if 'notes' in cl:
+        h = next(e.find(lambda x: x.tag == 'h3'), None)
+        return [{'t': 'notes', 'title': h.text() if h else '', 'items': [{'id': li.a['id'], 'runs': tidy(runs(next(li.find(lambda x: 'nt' in x.cls))))}
+                                         for li in e.find(lambda x: x.tag == 'li')]}]
+    if 'quick' in cl:
+        return [{'t': 'sources', 'bib': [a.a['href'].lstrip('#').replace('bib-', '', 1) for a in e.find(lambda x: 'bib' in x.cls)]}]
+    if 'upnext' in cl:
+        return [{'t': 'upnext', 'id': e.a.get('data-next')}]
+    if cl & {'docstrip', 'afterq'}:
+        return [{'t': 'docs', 'items': [{'doc': x.a['data-doc'], 'runs': tidy(runs(x))} for x in e.find(lambda x: x.a.get('data-doc'))]}]
+    if e.tag in ('div', 'section', 'aside', 'figure', 'details', 'header', 'thead', 'tbody', 'li', 'dd', 'td', 'th', 'figcaption', 'summary'):
+        inner = blocks(e)
+        if not c and e.tag in ('div', 'thead', 'tbody'):
+            return inner                                     # a plain wrapper
+        b = {'t': 'box', 'kind': c[0] if c else e.tag, 'blocks': inner}
+        if e.a.get('aria-label'): b['label'] = e.a['aria-label']
+        if e.tag == 'details': b['kind'] = 'details:' + b['kind']
+        return [b]
+    raise ValueError('unknown <%s class="%s">' % (e.tag, ' '.join(c)))
+
+
+def page(html):
+    art = next(parse(html).find(lambda x: x.tag == 'article'))
+    a = art.a
+    syn = next(art.find(lambda x: 'co-syn' in x.cls), None)
+    return {'id': a['id'], 'title': a.get('data-title', ''), 'vol': a.get('data-vol', ''), 'ep': a.get('data-ep', ''),
+            'period': a.get('data-period', ''), 'min': int(a.get('data-min') or 0),
+            'topics': [t for t in a.get('data-topics', '').split(',') if t],
+            'synopsis': syn.text().strip() if syn else '', 'blocks': [b for b in blocks(art) if not (b['t'] == 'p' and b.get('kind') == 'co-syn')]}
+
+
+# ---- the check: every word of the page's own text is in the JSON -------------------------------------------------
+
+def words_html(e):
+    """words a reader sees in the page, without what the app draws from data (season strip, controls, labels)"""
+    out = []
+    for k in e.kids:
+        if isinstance(k, str): out.append(k)
+        elif k.tag not in ('svg', 'title', 'script') and not (set(k.cls) & (SKIP_CLS | {'co-enl', 'upnext', 'cast', 'strip', 'emap', 'quick', 'co-syn'})) \
+                and not (k.tag == 'a' and k.a.get('href', '').startswith('#fnr-')):
+            out.append(words_html(k))
+    return ' '.join(out)
+
+
+def words_json(o):
+    if isinstance(o, dict):
+        return ' '.join(words_json(v) for k, v in o.items() if k in ('text', 'title', 'runs', 'blocks', 'items', 'rows', 'term', 'credit', 'caption'))
+    if isinstance(o, list):
+        return ' '.join(words_json(v) for v in o)
+    return o if isinstance(o, str) else ''
+
+
+def check(pid, art, data):
+    want = collections.Counter(re.findall(r'\w+', words_html(art)))
+    have = collections.Counter(re.findall(r'\w+', words_json(data['blocks'])))
+    lost = want - have
+    if lost:
+        raise ValueError('%s: words missing from the JSON: %s' % (pid, ' '.join(sorted(lost)[:20])))
+
+
+def main():
+    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'site', 'native')
+    os.makedirs(os.path.join(out, 'pages'), exist_ok=True)
+    order = [l.strip() for l in open(os.path.join(PAGES, 'order.txt'), encoding='utf-8') if l.strip().startswith('seasons/')]
+    listed = []
+    for rel in order:
+        html = open(os.path.join(PAGES, rel), encoding='utf-8').read()
+        art = next(parse(html).find(lambda x: x.tag == 'article'))
+        if not art.a.get('data-ep'):
+            continue                                         # a season page: the app draws it from data
+        try:
+            data = page(html); check(data['id'], art, data)
+        except (ValueError, StopIteration, KeyError) as ex:
+            sys.exit('FAIL: %s: %s (teach scripts/build_native.py this markup)' % (rel, ex))
+        with open(os.path.join(out, 'pages', data['id'] + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+        listed.append({k: data[k] for k in ('id', 'title', 'vol', 'ep', 'period', 'min', 'synopsis')})
+    with open(os.path.join(out, 'pages.json'), 'w', encoding='utf-8') as f:
+        json.dump(listed, f, ensure_ascii=False, separators=(',', ':'))
+    print('native: %d episodes -> %s' % (len(listed), os.path.relpath(out, ROOT)))
+
+
+if __name__ == '__main__':
+    main()
