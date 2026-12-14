@@ -6,15 +6,15 @@ set -euo pipefail
 
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 
-python3 scripts/build_site.py "$TMP/a.html"
-python3 scripts/build_site.py "$TMP/b.html"
-if ! cmp -s "$TMP/a.html" "$TMP/b.html" || ! cmp -s "$TMP/a.pages.js" "$TMP/b.pages.js"; then
+python3 scripts/build_site.py "$TMP/a/index.html"
+python3 scripts/build_site.py "$TMP/b/index.html"
+if ! cmp -s "$TMP/a/index.html" "$TMP/b/index.html" || ! cmp -s "$TMP/a/index.pages.js" "$TMP/b/index.pages.js"; then
   echo "FAIL: two builds of the same sources differ (the build is not deterministic)"
   exit 1
 fi
 echo "ok   page builds from src/ and the build is deterministic"
 
-python3 tests/links.py "$TMP/a.html"
+python3 tests/links.py "$TMP/a/index.html"
 python3 tests/licenses.py
 
 # the doctrine timeline: every quotation must still be found word for word in its source text
