@@ -102,7 +102,9 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
     var searching by rememberSaveable { mutableStateOf(false) }
     var prayer by rememberSaveable { mutableStateOf<String?>(null) }
     // an address opens natively when its screen is native, and in the page otherwise
-    val open: (String) -> Unit = { h -> if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
+    var people by rememberSaveable { mutableStateOf(false) }
+    var person by rememberSaveable { mutableStateOf<String?>(null) }
+    val open: (String) -> Unit = { h -> if (h == "people" || h == "ref-people") people = true else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -112,7 +114,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
                         icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
-                        onClick = { tab = i; episode = null; searching = false; prayer = null },
+                        onClick = { tab = i; episode = null; searching = false; prayer = null; people = false },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -141,6 +143,8 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
                 )
             }
             episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) }
+            if (people) { BackHandler { people = false }; PeopleScreen({ people = false }) { h -> people = false; open(h) } }
+            person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
         }
     }
 }

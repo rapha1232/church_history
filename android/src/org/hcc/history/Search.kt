@@ -77,6 +77,7 @@ object Search {
             val r = t.getJSONArray(id)
             out += Entry(Hit("Page", id, r.optString(0), r.optString(1)), norm(r.optString(0)), norm(r.optString(1)))
         }
+        People.all(c).let { o -> for (id in o.keys()) o.getJSONObject(id).let { q -> out += Entry(Hit("Person", id, q.optString("name"), q.optString("d")), norm(q.optString("name")), norm(q.optString("d") + " " + q.optString("sum"))) } }
         out.also { index = it }
     }
 
