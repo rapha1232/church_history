@@ -12,10 +12,13 @@
    Each page made ready fires "hcc:page" on document, with the article as event.detail. */
 var main = document.getElementById("main"); if(!main) return;
 function src(a){ var s = a && a.firstElementChild; return s && s.tagName === "SCRIPT" && s.type === "text/x-page" ? s : null; }
+/* a lazy page's text: in its <script>, or (the built app) in window.__PAGES__ from index.pages.js, a file of its own */
+var P = window.__PAGES__ || {};
+function text(a){ var s = src(a); return s ? s.textContent || P[a.id] || "" : null; }
 function ready(a){
   if(typeof a === "string") a = document.getElementById(a);
   var s = src(a); if(!s) return a;
-  var t = document.createElement("template"); t.innerHTML = s.textContent;
+  var t = document.createElement("template"); t.innerHTML = text(a);
   a.replaceChild(t.content, s);
   try{ document.dispatchEvent(new CustomEvent("hcc:page", {detail: a})); }catch(e){}
   return a;
@@ -26,7 +29,7 @@ function owner(id){
   var el = document.getElementById(id); if(el) return el.closest("article");
   /* look in the pages not yet made HTML */
   var needle = 'id="' + id + '"', arts = main.querySelectorAll(":scope > article");
-  for(var i = 0; i < arts.length; i++){ var s = src(arts[i]); if(s && s.textContent.indexOf(needle) >= 0) return arts[i]; }
+  for(var i = 0; i < arts.length; i++){ var x = text(arts[i]); if(x && x.indexOf(needle) >= 0) return arts[i]; }
   return null;
 }
 /* run fn(article) once the page's contents exist: now if they do, or when the page is first made HTML. For scripts that

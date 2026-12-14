@@ -8,7 +8,7 @@ TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 
 python3 scripts/build_site.py "$TMP/a.html"
 python3 scripts/build_site.py "$TMP/b.html"
-if ! cmp -s "$TMP/a.html" "$TMP/b.html"; then
+if ! cmp -s "$TMP/a.html" "$TMP/b.html" || ! cmp -s "$TMP/a.pages.js" "$TMP/b.pages.js"; then
   echo "FAIL: two builds of the same sources differ (the build is not deterministic)"
   exit 1
 fi

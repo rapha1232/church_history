@@ -12,7 +12,13 @@ Links built by scripts from these data are covered by 2; links written inside sc
 import html, json, os, re, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-page = open(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'site', 'index.html'), encoding='utf-8').read()
+built = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'site', 'index.html')
+page = open(built, encoding='utf-8').read()
+# the lazy pages' text is in a file of its own beside the page (index.html -> index.pages.js; scripts/build_site.py)
+pj = os.path.splitext(built)[0] + '.pages.js'
+if os.path.exists(pj):
+    t = open(pj, encoding='utf-8').read()
+    page += ''.join(json.loads(json.loads(t[t.index('JSON.parse(') + 11:t.rindex(')')])).values())
 D = lambda n: json.load(open(os.path.join(ROOT, 'src', 'data', n + '.json'), encoding='utf-8'))
 ids = set(re.findall(r'\sid="([^"]+)"', page))
 arts = set(re.findall(r'<article id="([^"]+)"', page))

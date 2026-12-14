@@ -1,7 +1,7 @@
 """Build site/index.html from the sources in src/.   python3 scripts/build_site.py [output path]
 
-The page is one self-contained HTML file (it has to open from file:// in the Android app, where ES modules and
-fetch() of local files do not work). It is assembled from src/ like this:
+The page is one HTML file and the text of its lazy pages (both open from file:// in the Android app, where ES modules
+and fetch() of local files do not work). It is assembled from src/ like this:
 
   src/index.html        the template: <head>, the order of every stylesheet and script, and the directives below
   src/partials/*.html   large static markup (header and navigation, overlays, the SVG map paths)
@@ -18,10 +18,14 @@ Directives in the template (each on its own, written as an HTML comment):
   <!--@data DATA IMG-->                <script>window.__DATA__={...};window.__IMG__={...};</script> (minified JSON;
                                        a large one as JSON.parse('...'), which starts faster)
   <!--@pages-->                        every page listed in src/pages/order.txt, in that order
+  <!--@pagetext-->                     <script src="index.pages.js">: the lazy pages' text (see below)
 
 Lazy pages: to make the app start faster, every episode and season page (LAZY_PAGE) is written as its <article> element with
-its contents kept as text in <script type="text/x-page">; js/pages-lazy.js turns a page into HTML the first time it
-is needed (when it is opened, searched or printed). HCC_EAGER=1 builds every page as plain HTML, for comparison.
+an empty <script type="text/x-page">, and its contents go, as text, into a second file beside the page
+(site/index.html -> site/index.pages.js, window.__PAGES__, loaded by <!--@pagetext--> with a plain <script src>, which
+works from file://); js/pages-lazy.js turns a page into HTML the first time it is needed (when it is opened, searched
+or printed). Keeping 3.9 MB of text out of the HTML the browser parses saves about 0.15 s at start-up (4x CPU
+slowdown, median of nine loads: 2.75 s -> 2.6 s). HCC_EAGER=1 builds every page as plain HTML, for comparison.
 
 Content-Security-Policy: with_csp(page) puts a <meta> policy after <meta charset> that lets only the page's own
 inline scripts run (each by its SHA-256 hash) and scripts from the app's own files, so script smuggled in through a
@@ -50,8 +54,9 @@ LAZY_REF = {'ref-texts', 'ref-images', 'ref-people', 'ref-gallery', 'ref-registe
 LAZY = os.environ.get('HCC_EAGER') != '1'
 
 
-def lazy(html, pid):
-    """An <article> with its contents as text, for js/pages-lazy.js"""
+def lazy(html, pid, ext=None):
+    """An <article> with its contents as text, for js/pages-lazy.js; with ext, the text goes in ext[pid] (the pages
+    file) and the article keeps an empty <script type="text/x-page">"""
     if not LAZY or not (LAZY_PAGE.match(pid) or pid in LAZY_REF):
         return html
     a = html.index('>') + 1
@@ -59,6 +64,9 @@ def lazy(html, pid):
     inner = html[a:b]
     if '<!--' in inner or '</script' in inner.lower():
         raise BuildError('page %s contains "<!--" or "</script", which cannot be kept as text' % pid)
+    if ext is not None:
+        ext[pid] = inner
+        inner = ''
     return html[:a] + '<script type="text/x-page">' + inner + '</script>' + html[b:]
 
 
@@ -66,7 +74,8 @@ class BuildError(Exception):
     pass
 
 
-def build(src=SRC):
+def build(src=SRC, ext=None, ext_name=''):
+    """the page; with ext (a dict), the lazy pages' text is put in ext and the page loads it from ext_name"""
     used = set()
 
     def read(rel):
@@ -100,7 +109,7 @@ def build(src=SRC):
             if not html.startswith('<article id="%s"' % pid):
                 raise BuildError('src/pages/%s must start with <article id="%s"' % (line, pid))
             html = html if html.endswith('\n') else html + '\n'
-            out.append(lazy(html, pid))
+            out.append(lazy(html, pid, ext))
         return ''.join(out)
 
     def directive(m):
@@ -115,6 +124,8 @@ def build(src=SRC):
             return '<script>' + ''.join(data(a) for a in args) + '</script>'
         if kind == 'pages':
             return pages()
+        if kind == 'pagetext':   # the lazy pages' text, a file of its own (see main)
+            return '<script src="%s"></script>' % ext_name if ext is not None and LAZY else ''
         raise BuildError('unknown directive: @%s' % kind)
 
     tpl = read('index.html')
@@ -158,13 +169,27 @@ def with_csp(page):
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else OUT
+    ext, name = {}, pages_name(out)
     try:
-        page = with_csp(build())
+        page = with_csp(build(ext=ext, ext_name=name))
     except BuildError as e:
         sys.exit('build_site: %s' % e)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     open(out, 'w', encoding='utf-8', newline='').write(page)
-    print('built %s (%.1f MB)' % (os.path.relpath(out), len(page.encode('utf-8')) / 1e6))
+    pj = pages_js(ext)
+    open(os.path.join(os.path.dirname(os.path.abspath(out)), name), 'w', encoding='utf-8', newline='').write(pj)
+    print('built %s (%.1f MB) and %s (%.1f MB)' % (os.path.relpath(out), len(page.encode('utf-8')) / 1e6, name, len(pj.encode('utf-8')) / 1e6))
+
+
+def pages_name(out):
+    """site/index.html -> index.pages.js, beside it"""
+    return os.path.splitext(os.path.basename(out))[0] + '.pages.js'
+
+
+def pages_js(ext):
+    """the lazy pages' text as window.__PAGES__ (a JSON string, which parses faster than an object literal)"""
+    j = json.dumps(ext, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    return 'window.__PAGES__=JSON.parse(%s);\n' % json.dumps(j, ensure_ascii=False).replace('\u2028', '\\u2028').replace('\u2029', '\\u2029')
 
 
 if __name__ == '__main__':

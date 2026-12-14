@@ -6,8 +6,13 @@ R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')) + '/'
 OUT = (sys.argv[1].rstrip('/') + '/') if len(sys.argv) > 1 else R + 'pwa/'
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 sys.path.insert(0, R + 'scripts')
-from build_site import build, with_csp
-s = build()  # the page, built from src/
+from build_site import build, with_csp, pages_js
+ext = {}
+s = build(ext=ext, ext_name='index.pages.js')  # the page, built from src/, and its lazy pages' text
+open(OUT + 'index.pages.js', 'w', encoding='utf-8').write(pages_js(ext))
+# the page asks for exactly its own version of the pages file (a new release never reads an old copy from the cache)
+PJ = 'index.pages.js?v=' + hashlib.sha1(pages_js(ext).encode()).hexdigest()[:10]
+s = s.replace('<script src="index.pages.js">', '<script src="%s">' % PJ)
 s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
@@ -40,8 +45,8 @@ files.sort()
 # every data file is cached under its content hash (path?v=hash), so a changed file is fetched again and an unchanged
 # one stays saved for offline across releases (audit SEC-04)
 vers = {f: hashlib.sha1(open(OUT + f, 'rb').read()).hexdigest()[:10] for f in files}
-ver = hashlib.sha1((s + json.dumps(vers, sort_keys=True) + json.dumps(manifest, sort_keys=True)).encode()).hexdigest()[:10]
-shell = ['./', 'index.html', 'fonts.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'] + [f for f in files if f.startswith('fonts/')]
+ver = hashlib.sha1((s + pages_js(ext) + json.dumps(vers, sort_keys=True) + json.dumps(manifest, sort_keys=True)).encode()).hexdigest()[:10]
+shell = ['./', 'index.html', PJ, 'fonts.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'] + [f for f in files if f.startswith('fonts/')]
 sw = r'''/* Church History offline support */
 const SHELL = "hcc-shell-%(ver)s", DATA = "hcc-data-v2";
 const SHELL_FILES = %(shell)s;
