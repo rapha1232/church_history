@@ -99,7 +99,7 @@ fun PersonSheet(id: String, show: (String) -> Unit, close: () -> Unit, open: (St
                     ks.forEach { k -> link(People.get(c, k)!!.optString("name")) { show(k) } }
                 }
             }
-            link("All people →") { close(); open("people") }
+            link("All people →") { close(); open("ref-people") }
         }
     }
 }
