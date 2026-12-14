@@ -80,14 +80,19 @@ object Series {
 }
 
 @Composable
-fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit) {
+fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search: () -> Unit = {}) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val seasons = remember { Series.seasons(c) }
     val watched = remember { Series.watched(c) }
     val cont = remember { Series.continueId(c)?.let { Series.episode(c, it) } }
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
-        item { Text("Library", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp, bottom = 16.dp)) }
+        item {
+            Row(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                Text("Library", style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
+                SearchPill(search)
+            }
+        }
         if (cont != null) item {
             Box(Modifier.padding(horizontal = 20.dp, vertical = 4.dp)) {
                 Card(onClick = { openEpisode(cont.id) }) {
