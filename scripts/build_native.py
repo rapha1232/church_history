@@ -28,7 +28,7 @@ INLINE = {'b', 'strong', 'em', 'i', 'cite', 'small', 'a', 'sup', 'sub', 'span', 
 BLOCK = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'blockquote', 'figure', 'figcaption', 'div', 'section',
          'aside', 'header', 'table', 'thead', 'tbody', 'tr', 'td', 'th', 'dl', 'dt', 'dd', 'details', 'summary'}
 # derived from data or pure controls: the app draws these itself
-SKIP_CLS = {'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
+SKIP_CLS = {'filterbar', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
 
 
 class El:
@@ -93,7 +93,7 @@ def runs(e, marks=None):
             out.append(dict(marks, text=k)); continue
         if i and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'b':
             out.append(dict(marks, text=' '))   # a label and its text side by side in a CSS grid (ref-otd): keep a space between
-        if k.tag == 'svg' or k.tag in ('input', 'output'):
+        if k.tag == 'svg' or k.tag in ('input', 'output') or set(k.cls) & SKIP_CLS:
             continue
         if k.tag not in INLINE:
             raise ValueError('block <%s class="%s"> inside text' % (k.tag, ' '.join(k.cls)))
@@ -157,10 +157,16 @@ def blocks(e):
     return out
 
 
+# page scripts the app draws natively instead: element id -> widget name (Episode.kt's Widget())
+WIDGETS = {'eaCalc': 'easter'}
+
+
 def block(e):
     c, cl = e.cls, set(e.cls)
     if cl & SKIP_CLS:
         return []
+    if e.a.get('id') in WIDGETS:
+        return [{'t': 'widget', 'name': WIDGETS[e.a['id']]}]
     if e.tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6'):
         b = {'t': 'h', 'level': int(e.tag[1]), 'runs': tidy(runs(e))}
         if e.a.get('id'): b['id'] = e.a['id']
@@ -240,7 +246,7 @@ def words_html(e):
     out = []
     for k in e.kids:
         if isinstance(k, str): out.append(k)
-        elif k.tag not in ('svg', 'title', 'script') and not (set(k.cls) & (SKIP_CLS | {'co-enl', 'upnext', 'cast', 'strip', 'emap', 'quick', 'co-syn'})) \
+        elif k.tag not in ('svg', 'title', 'script') and k.a.get('id') not in WIDGETS and not (set(k.cls) & (SKIP_CLS | {'co-enl', 'upnext', 'cast', 'strip', 'emap', 'quick', 'co-syn'})) \
                 and not (k.tag == 'a' and k.a.get('href', '').startswith('#fnr-')):
             out.append(words_html(k))
     return ' '.join(out)
@@ -264,7 +270,8 @@ def check(pid, art, data):
 
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
 TEXT_PAGES = ['parts/p3-profiles.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
-    'bib', 'charter', 'churches', 'controversies', 'debates', 'docs', 'images', 'myths', 'originals', 'otd', 'register', 'report')]
+    'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
+    'register', 'report', 'succession')]
 
 
 def main():
