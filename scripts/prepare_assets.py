@@ -31,7 +31,7 @@ for d in ('img', 'bible', 'l10n'):
 shutil.rmtree(A + 'native', ignore_errors=True)
 import subprocess
 subprocess.run([sys.executable, R + 'scripts/build_native.py', A + 'native'], check=True)
-for f in ('EP.json', 'SEASONS.json'):
+for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 for f in ('quotes.json', 'onthisday.json', 'verses.json'):
     shutil.copy(R + 'tools/' + f, A + f)

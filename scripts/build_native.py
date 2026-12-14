@@ -4,7 +4,7 @@
     python3 scripts/build_native.py [out_dir]        # default: site/native/
 
 The website keeps using the HTML; this is a second view of the same source, so content is written once.
-Output: <out_dir>/pages/<id>.json and <out_dir>/pages.json (the list, in order).
+Output: <out_dir>/pages/<id>.json, <out_dir>/pages.json (the list, in order) and <out_dir>/titles.json (every page's [title, lede]).
 
 Page JSON: {id, title, vol, ep, period, min, topics, synopsis, blocks}. A block is {"t": kind, ...}:
   h {level, id, runs} · p {runs, kind?} · list {ordered, items: [[block]]} · quote {kind?, blocks}
@@ -18,6 +18,7 @@ The build fails on a tag it does not know, and if any word of an episode's text 
 so nothing on a page can be silently dropped from the app.
 """
 import collections, json, os, re, sys
+from html import unescape as html_unescape
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -262,7 +263,17 @@ def check(pid, art, data):
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'site', 'native')
     os.makedirs(os.path.join(out, 'pages'), exist_ok=True)
-    order = [l.strip() for l in open(os.path.join(PAGES, 'order.txt'), encoding='utf-8') if l.strip().startswith('seasons/')]
+    every = [l.strip() for l in open(os.path.join(PAGES, 'order.txt'), encoding='utf-8') if l.strip() and not l.startswith('#')]
+    # every page's title, for links and bookmarks to pages that open in the web view
+    titles = {}
+    for rel in every:
+        src = open(os.path.join(PAGES, rel), encoding='utf-8').read()
+        m = re.search(r'<article id="([^"]+)"[^>]*?data-title="([^"]*)"', src[:2000])
+        lede = re.search(r'<p class="lede">(.*?)</p>', src, re.S)
+        if m: titles[m.group(1)] = [html_unescape(m.group(2)), re.sub(r'\s+', ' ', html_unescape(re.sub(r'<[^>]+>', '', lede.group(1)))).strip() if lede else '']
+    with open(os.path.join(out, 'titles.json'), 'w', encoding='utf-8') as f:
+        json.dump(titles, f, ensure_ascii=False, separators=(',', ':'))
+    order = [l for l in every if l.startswith('seasons/')]
     listed = []
     for rel in order:
         html = open(os.path.join(PAGES, rel), encoding='utf-8').read()
