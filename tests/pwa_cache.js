@@ -35,8 +35,14 @@ const fail = m => { console.log('FAIL pwa-cache: ' + m); process.exitCode = 1; }
     fs.writeFileSync(file, '/*changed*/' + orig);
     fs.writeFileSync(path.join(DIR, 'sw.js'), sw.replace('"' + changed + '":"' + vers[changed] + '"', '"' + changed + '":"0000000000"').replace(/hcc-shell-[0-9a-f]+/, 'hcc-shell-test'));
     for (let i = 0; i < 2; i++) { await p.reload(); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(800); }
-    // wait until the new worker has finished activating (it deletes the old shell cache as part of that)
-    for (let i = 0; i < 50 && (await p.evaluate(() => caches.keys())).length > 2; i++) await p.waitForTimeout(200);
+    // wait until the new worker has installed and finished activating (it creates the new shell cache and deletes the
+    // old one). The page registers the worker on "load", so on a slow machine the update may not have been found yet:
+    // ask for it again instead of relying on the two reloads above.
+    const swapped = () => p.evaluate(() => caches.keys().then(ks => ks.includes('hcc-shell-test') && ks.length <= 2));
+    for (let i = 0; i < 75 && !(await swapped()); i++) {
+      if (i % 10 === 0) await p.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {}));
+      await p.waitForTimeout(200);
+    }
     const b = await read(changed);
     if (!b.startsWith('/*changed*/')) fail('the changed file is still served from the old cache');
     const keys = await p.evaluate(() => caches.open('hcc-data-v2').then(c => c.keys()).then(ks => ks.map(k => new URL(k.url).pathname + new URL(k.url).search)));
