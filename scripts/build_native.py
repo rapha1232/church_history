@@ -28,7 +28,7 @@ INLINE = {'b', 'strong', 'em', 'i', 'cite', 'small', 'a', 'sup', 'sub', 'span', 
 BLOCK = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'blockquote', 'figure', 'figcaption', 'div', 'section',
          'aside', 'header', 'footer', 'table', 'thead', 'tbody', 'tr', 'td', 'th', 'dl', 'dt', 'dd', 'details', 'summary'}
 # derived from data or pure controls: the app draws these itself
-SKIP_CLS = {'filterbar', 'tr-chips', 'hx-bar', 'hx-count', 'rt-head', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
+SKIP_CLS = {'filterbar', 'tr-chips', 'hx-bar', 'hx-count', 'rt-head', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title', 'pth-done', 'cm-chips', 'zoomhint'}
 
 
 class El:
@@ -93,10 +93,16 @@ def runs(e, marks=None):
             out.append(dict(marks, text=k)); continue
         if i and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'b':
             out.append(dict(marks, text=' '))   # a label and its text side by side in a CSS grid (ref-otd): keep a space between
-        elif i and e.tag == 'summary' and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'span':
+        elif i and e.tag in ('summary', 'figcaption') and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'span':
             out.append(dict(marks, text=' · '))   # a summary laid out as columns (ref-heresies: date, name, subject)
         if k.tag == 'svg' or k.tag in ('input', 'output') or set(k.cls) & SKIP_CLS:
             continue
+        if k.tag == 'span' and 'cv' in k.cls:   # a book in a canon list (bible-canon): its standing in words, as the page's colour
+            out.append(dict(marks, text=k.text() + ('' if 'cv-Y' in k.cls else ' (%s)' % k.a.get('title', '').lower())))
+            if any(isinstance(x, El) and 'cv' in x.cls for x in e.kids[i + 1:]): out.append(dict(marks, text=' ·'))
+            continue
+        if k.tag == 'span' and 'cn-reg' in k.cls:   # the region beside a canon list's name
+            out.append(dict({x: y for x, y in marks.items() if x != 'b'}, text='· ' + k.text())); continue
         if k.tag == 'div' and 'caption' in k.cls:   # a note under a table cell's text (p3-matrix): its own small line
             out.append(dict(marks, text='\n')); out += runs(k, dict(marks, small=1)); continue
         if k.tag not in INLINE:
@@ -221,9 +227,10 @@ def block(e):
         return [{'t': 'cast', 'people': [{'id': x.a['data-person'], 'name': next(x.find(lambda y: y.tag == 'b')).text()} for x in e.find(lambda x: x.a.get('data-person'))]}]
     if 'strip' in cl:
         return [{'t': 'gallery', 'images': [x.a['data-img'] for x in e.find(lambda x: 'tile' in x.cls)]}]
-    if 'sbreak' in cl:
+    if 'sbreak' in cl or (e.tag == 'figure' and 'hero' in cl):   # a picture with its caption and credit
         cap = next(e.find(lambda x: x.tag == 'figcaption'), None)
-        return [{'t': 'image', 'img': img_id(next(e.find(lambda x: 'sb-media' in x.cls))), 'caption': tidy(runs(cap)) if cap else []}]
+        media = next(e.find(lambda x: 'sb-media' in x.cls or x.a.get('data-img')), e)
+        return [{'t': 'image', 'img': img_id(media), 'caption': tidy(runs(cap)) if cap else []}]
     if 'emap' in cl:
         return [{'t': 'map', 'places': [t.text() for t in e.find(lambda x: x.tag == 'title')]}]
     if 'notes' in cl:
@@ -289,7 +296,7 @@ def check(pid, art, data):
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
 TEXT_PAGES = ['parts/p3-profiles.html', 'parts/p3-matrix.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
     'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
-    'register', 'report', 'succession', 'heresies', 'rites', 'traditions', 'buildings')]
+    'register', 'report', 'succession', 'heresies', 'rites', 'traditions', 'buildings', 'paths')] + ['bible/bible-canon.html', 'intro/method.html']
 
 
 def main():

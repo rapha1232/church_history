@@ -71,6 +71,9 @@ _pl = open(R + 'src/pages/reference/ref-plans.html', encoding='utf-8').read()
 _bl = dict(re.findall(r'data-plan="(\w+)"><div class="plan-hd"><p class="pk">[^<]*</p><h3>[^<]*</h3><p>([^<]*)</p>', _pl))
 json.dump([[p['id'], p['t'], _bl.get(p['id'], ''), p['eps']] for p in json.load(open(R + 'src/data/X2.json', encoding='utf-8'))['plans']],
           open(A + 'native/PLANS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# the traditions the reader can choose (js/look.js TRADS): [id, name, blurb, Bible edition, readings]
+json.dump(json.loads(re.search(r'var TRADS = (\[.*?\]\]);', open(R + 'src/js/look.js', encoding='utf-8').read(), re.S).group(1)),
+          open(A + 'native/TRADS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native family tree: the page's own SVG (splits, axis, branches) with each branch's colour, story and run [x0, x1, y] for taps
 _tv = open(R + 'src/pages/reference/ref-tree.html', encoding='utf-8').read()
 _tc = dict(re.findall(r'\.tb\[data-t="(\w+)"\]\{--sc:(#[0-9a-f]+)\}', open(R + 'src/css/tree-otd-plans.css', encoding='utf-8').read()))
