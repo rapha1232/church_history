@@ -52,7 +52,7 @@ object Updater {
         else @Suppress("DEPRECATION") c.packageManager.getInstallerPackageName(c.packageName)
     } catch (_: Exception) { null }
 
-    fun selfManaged(c: Context) = installer(c) !in STORES
+    fun selfManaged(c: Context) = !BuildConfig.PLAY && installer(c) !in STORES
     fun enabled(c: Context) = c.getSharedPreferences(P, 0).getBoolean("on", true)
     fun setEnabled(c: Context, on: Boolean) = c.getSharedPreferences(P, 0).edit().putBoolean("on", on).apply()
 
@@ -102,6 +102,7 @@ object Updater {
     /** From Settings: always answers. */
     fun checkNow(a: Activity) {
         bind(a)
+        if (BuildConfig.PLAY) return post("store")   // Play updates the Play build: no call to GitHub
         Thread {
             val r = latest()
             when {

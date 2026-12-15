@@ -89,7 +89,7 @@ It is then served at `https://<owner>.github.io/church_history/`.
 python3 scripts/build_site.py                      # the page: site/index.html (open it in a browser)
 python3 scripts/build_pwa.py pwa                     # web app into pwa/
 KEYSTORE=release.jks KEYSTORE_PASS=... bash scripts/build_apk.sh 1900 19.0   # APK and AAB into dist/
-(cd android && ./gradlew testReleaseUnitTest)                                   # unit tests
+(cd android && ./gradlew testDirectReleaseUnitTest)                                 # unit tests
 ```
 
 `build_apk.sh` needs JDK 17 or later, the Android SDK (platform android-36; set `ANDROID_HOME`) and Python 3.

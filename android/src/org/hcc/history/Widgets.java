@@ -497,8 +497,11 @@ class Widgets {
     /* request codes: sixteen per widget */
     static final int RQ_OPEN = 0, RQ_NEXT = 1, RQ_RESET = 2, RQ_SHARE = 3, RQ_SEC = 4, RQ_LIST = 12, RQ_FATHERS = 15;
 
+    /** Where taps on widgets and notifications land: the native app in the Play build (native first), the page otherwise. */
+    static final Class<?> HOME = BuildConfig.PLAY ? NativeActivity.class : MainActivity.class;
+
     static PendingIntent open(Context c, String hash, int req) {
-        Intent i = new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        Intent i = new Intent(c, HOME).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
         i.putExtra("hash", hash);
         i.setData(Uri.parse("hcc://open/" + req));
         return PendingIntent.getActivity(c, req, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
@@ -506,7 +509,7 @@ class Widgets {
 
     /** Taps on the items of a scrolling widget: each item fills in its own "hash", so this one has to be mutable. */
     static PendingIntent template(Context c, int id) {
-        Intent i = new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        Intent i = new Intent(c, HOME).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
         i.setData(Uri.parse("hcc://list/" + id));
         return PendingIntent.getActivity(c, id * 16 + RQ_LIST, i,
                 PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 31 ? PendingIntent.FLAG_MUTABLE : 0));

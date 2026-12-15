@@ -22,7 +22,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <!-- the native screens (Compose), opened from Settings → Native app preview until they replace the page -->
+        <!-- the native app (Compose): the launcher in the Play build (play/AndroidManifest.xml), Settings → Native app in the direct APK -->
         <activity android:name=".NativeActivity" android:exported="false"/>
         <receiver android:name=".DailyReceiver" android:exported="true">
             <intent-filter>

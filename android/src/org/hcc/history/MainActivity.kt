@@ -117,10 +117,13 @@ class MainActivity : Activity() {
     @Deprecated("Android 12 and older")
     override fun onBackPressed() = goBack()
 
+    private var entry = 0   // the history index of the page the native app opened (onNewIntent); 0 on a fresh start
     private fun goBack() {
         web.evaluateJavascript(BACK_JS) { v ->
             if (v != null && v.contains("h")) return@evaluateJavascript
-            if (web.canGoBack()) web.goBack() else finish()
+            // opened from the native app: back past the page it opened returns there, not through older web history
+            val atEntry = intent.getBooleanExtra("native", false) && web.copyBackForwardList().currentIndex <= entry
+            if (web.canGoBack() && !atEntry) web.goBack() else finish()
         }
     }
 
@@ -145,7 +148,7 @@ class MainActivity : Activity() {
     override fun onNewIntent(i: Intent) {
         super.onNewIntent(i)
         setIntent(i)
-        hashOf(i)?.let { startHash = it; web.evaluateJavascript("location.hash='$it'", null) }
+        hashOf(i)?.let { entry = web.copyBackForwardList().currentIndex + 1; startHash = it; web.evaluateJavascript("location.hash='$it'", null) }
     }
 
     fun askNotify() {

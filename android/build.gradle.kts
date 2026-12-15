@@ -29,6 +29,17 @@ android {
         assets.srcDirs("assets")
     }
     sourceSets["test"].java.srcDirs("test")
+    testOptions.unitTests {
+        isIncludeAndroidResources = true
+        all { t -> prop("ROBO_REPO")?.let { t.systemProperty("robolectric.dependency.repo.url", it) } }   // a Maven mirror, where Central is rate-limited
+    }
+    // two builds of one app: "direct" (the APK on GitHub, which updates itself) and "play" (the Play Store AAB, which Play updates)
+    flavorDimensions += "store"
+    productFlavors {
+        create("direct") { dimension = "store"; buildConfigField("boolean", "PLAY", "false") }
+        create("play") { dimension = "store"; buildConfigField("boolean", "PLAY", "true") }
+    }
+    sourceSets["play"].manifest.srcFile("play/AndroidManifest.xml")
 
     signingConfigs {
         create("release") {
@@ -77,4 +88,8 @@ dependencies {
     implementation("androidx.activity:activity-compose:1.11.0")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
+    // NavTest: every native screen opens, navigates and goes back without a crash (Robolectric, no emulator)
+    testImplementation("org.robolectric:robolectric:4.16")
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
 }

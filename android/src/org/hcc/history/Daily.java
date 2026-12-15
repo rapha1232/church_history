@@ -116,7 +116,7 @@ class Daily {
             ch.setDescription(Widgets.s(c, R.string.widget_desc_short));
             nm.createNotificationChannel(ch);
         }
-        Intent open = new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        Intent open = new Intent(c, Widgets.HOME).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
         PendingIntent pi = PendingIntent.getActivity(c, 1, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         String q = o.optString("q");
         SharedPreferences pr = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
