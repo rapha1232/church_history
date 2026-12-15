@@ -1,0 +1,85 @@
+# ref-myths · français · traduit de l’anglais avec l’aide de l’IA
+@ title 5da4c986
+Idées reçues courantes
+@ db1c7845
+Référence
+@ 6ff412ef
+Chaque affirmation ci-dessous est très répandue. Chaque verdict repose sur les éléments examinés dans cette édition.
+@ 1c677af4
+« Constantin a fait du christianisme la religion officielle de l’Empire romain. »
+@ 78318ed3
+Faux
+@ 88118c7a
+Constantin a accordé la tolérance et un large patronage. Le christianisme nicéen est devenu religion officielle par la loi sous Théodose Ier (<em>Cunctos populos</em>, 380), et les sacrifices païens ont été interdits en 391–392. Voir <a href="#iv-2">IV.2</a> et <a href="#iv-9">IV.9</a>.
+@ 39d83d89
+« L’édit de Milan a fait du christianisme la religion d’État. »
+@ 78318ed3
+Faux
+@ 86346309
+Le texte de 313 accordait la liberté de culte aux chrétiens « et à tous les autres » et restituait les biens de l’Église. Voir <a href="#iv-3">IV.3</a>.
+@ a7a754d4
+« Le concile de Nicée a décidé quels livres font partie de la Bible. »
+@ fade4ede
+Aucune preuve
+@ b1da4769
+Aucune source ancienne ne relie Nicée au canon biblique. L’affirmation semble venir d’un récit bien plus tardif, la légende du <em>Synodicon Vetus</em> sur des livres posés sur un autel, et de la polémique de l’époque moderne. Les listes du canon ont été discutées dans des synodes régionaux (p. ex. Laodicée, v. 363, dont la liste du canon 60 est peut-être un ajout ; Hippone 393 ; Carthage 397) et par des auteurs comme Athanase dans sa Lettre festale 39 (367). Voir <a href="#iv-6">IV.6</a>.
+@ bf171e31
+« La Trinité a été inventée en 325. »
+@ 1dc6de7f
+Trompeur
+@ b8269ed2
+Les chrétiens baptisaient et priaient au triple nom dès le Ier siècle (Mt 28,19 ; la Didachè). Le vocabulaire technique (<em>homoousios</em>, une <em>ousia</em> en trois <em>hypostases</em>) a été élaboré entre 325 et 381, et la doctrine de l’Esprit a été fixée en 381. Nicée a défini la pleine divinité du Fils contre Arius ; il n’a pas créé la foi au Père, au Fils et à l’Esprit. Voir <a href="#iv-8">IV.8</a>.
+@ f337fbe5
+« La divinité de Jésus a été décidée par un vote serré à Nicée. »
+@ 78318ed3
+Faux
+@ 7c0b4c76
+La divinité du Fils n’était pas en cause entre les partis. Arius aussi l’appelait Dieu, en un sens dérivé. La question était de savoir s’il était éternel et de même être que le Père. Deux évêques seulement ont refusé de signer. Voir <a href="#iv-6">IV.6</a>.
+@ 678642c2
+« Saint Nicolas a giflé Arius à Nicée. »
+@ b6f6713d
+Légende tardive
+@ b393cc32
+Nicolas de Myre ne figure pas sur les plus anciennes listes de signatures de Nicée. L’histoire n’apparaît que dans l’hagiographie médiévale et postérieure.<sup class="fn"><a id="fnr-ref-myths-1" href="#fn-ref-myths-1" aria-label="Note 1">1</a></sup> <button type="button" class="ev leg" data-ev="leg" aria-label="Preuves : Légende tardive">Légende tardive</button>
+@ 79719eaa
+« L’Église s’est divisée en catholique et orthodoxe en 1054. »
+@ 429cbbb3
+Trop simple
+@ bc6bd2e3
+En 1054, il y eut des excommunications personnelles qui ne visaient pas à rompre la communion entre Églises. La séparation fut un processus du IXe au XVe siècle, avec 1204 comme tournant dans le sentiment populaire et 1484 comme rejet orthodoxe formel de l’union. Voir <a href="#ix-2">IX.2</a> et <a href="#ix-7">IX.7</a>.
+@ 386080df
+« La déclaration de 1965 a mis fin au schisme. »
+@ 78318ed3
+Faux
+@ 1dc387d7
+Elle a effacé de la mémoire les excommunications de 1054 et a dit expressément que cela ne suffisait pas à rétablir la communion. Voir <a href="#ix-5">IX.5</a>.
+@ 74fe5d82
+« L’Église de l’Orient est l’Église fondée par Nestorius. »
+@ 78318ed3
+Faux
+@ 7f8d8067
+L’Église perse s’est organisée en 410 et a proclamé son indépendance juridictionnelle en 424, avant Éphèse. Sa théologie vient surtout de Théodore de Mopsueste. « Nestorien » est une étiquette polémique. Voir <a href="#v-1">V.1</a>.
+@ 0bd919b5
+« Les orthodoxes orientaux sont des monophysites qui nient l’humanité du Christ. »
+@ 78318ed3
+Faux
+@ 496cd13e
+Ils anathématisent Eutychès et confessent l’humanité du Christ complète et consubstantielle à la nôtre. Leur formule est celle de Cyrille : « une seule nature incarnée ». Voir <a href="#v-3">V.3</a>.
+@ 1ed2b92e
+« Toutes les Églises d’Orient sont orthodoxes. »
+@ 78318ed3
+Faux
+@ a912fc52
+Le christianisme oriental comprend les orthodoxes, les orthodoxes orientaux, les Églises assyrienne et ancienne de l’Orient et plus de vingt Églises catholiques orientales en communion avec Rome. Voir <a href="#v-2">V.2</a>.
+@ 38cd15a8
+« L’Église ancienne a été gouvernée dès le début par cinq patriarches. »
+@ e9ffa5c3
+Anachronique
+@ 4ab7f39f
+La pentarchie a pris forme entre 381 et le VIe siècle. Jérusalem n’est devenue patriarcat qu’en 451. Voir <a href="#vii-5">VII.5</a>.
+@ 0fcf0ef2
+« La papauté définie en 1870 existait inchangée depuis Pierre » / « Rome n’avait aucun rôle particulier avant le Moyen Âge. »
+@ 3fea9b90
+Deux simplifications
+@ bea1993f
+Rome a occupé une première place reconnue et exercé une influence dès la fin du Ier siècle. La forme et l’étendue de son autorité se sont développées et ont été contestées. Voir <a href="#vii-1">VII.1</a> et <a href="#vii-6">VII.6</a>.

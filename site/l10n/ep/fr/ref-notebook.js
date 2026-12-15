@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-notebook","n":2,"b":["Vos surlignages et notes","Vos surlignages et notes des épisodes et de la Bible, en un seul endroit. Ajoutez des #étiquettes à une note pour regrouper les notes. Tout reste sur cet appareil ; exportez-le quand vous voulez."],"q":[],"bib":{},"t":"Mon carnet"});

@@ -1,0 +1,273 @@
+# ref-texts · português · traduzido do inglês com ajuda de IA
+@ title bef306fb
+Credos e confissões: textos completos
+@ db1c7845
+Referência
+@ 0bce2b52
+<span><b>Credo niceno</b> — Symbolum Nicaeno-Constantinopolitanum. Ícone que representa o Primeiro Concílio de Niceia com dez homens e um texto de…</span><span class="credit">Autor desconhecido · Domínio público</span>
+@ 8b4c2382
+Os textos completos dos credos, definições conciliares e confissões tratados nesta edição, em traduções inglesas de domínio público, com uma breve nota sobre cada um. Toque num título para o expandir, ou abra-o no leitor para uma leitura confortável e com índice.
+@ 4ce469bf
+Obras extensas como as Institutas de Calvino ou o Livro de Concórdia não são reproduzidas; siga as ligações da <a href="#ref-docs">biblioteca de documentos</a>. As traduções são sobretudo as dos <cite>Creeds of Christendom</cite> de Philip Schaff (1877, com revisões posteriores) e dos Padres nicenos e pós-nicenos; a linguagem é antiga mas fiel. Quando uma fonte imprime texto entre parênteses retos, estes são do tradutor.
+@ 671b63fd
+O credo batismal da igreja de Roma, conhecido em grego por Marcelo de Ancira (c. 340) e em latim por Rufino (c. 400). É o antepassado do Credo dos Apóstolos: comparando os dois, destacam-se os acrescentos posteriores («criador do céu e da terra», «desceu aos infernos», «a comunhão dos santos», «a vida eterna»).
+@ aa039000
+Os candidatos ao batismo em Roma confessavam esta fé em três perguntas e respostas, seguindo o tríplice nome de Mateus 28:19.
+@ 927215f4
+Ampliado na Gália nos séculos seguintes até se tornar o Credo dos Apóstolos. O comentário de Rufino (c. 404) tornou o texto romano amplamente conhecido no Ocidente.
+@ 8bc76c8f
+<button type="button" class="txtbtn sm" data-doc="apostles">The Apostles’ Creed</button> <button type="button" class="txtbtn sm" data-doc="nicaea325">The Creed of Nicaea</button>
+@ 92aa3757
+Fonte: Translation after the text of Rufinus, Commentary on the Apostles’ Creed; domínio público.
+@ 818bc4cd
+O credo batismal do Ocidente. A lenda de que cada um dos doze apóstolos contribuiu com uma cláusula é medieval; o texto nasceu do Antigo Credo Romano e atingiu esta «forma recebida» na Gália no início do século VIII. É usado por católicos, luteranos, anglicanos, reformados e metodistas, mas nunca foi um credo litúrgico das Igrejas ortodoxas.
+@ 6839eb6f
+Nasceu do credo batismal romano à medida que as igrejas da Gália e da Hispânia acrescentavam cláusulas como «desceu aos infernos» e «a comunhão dos santos».
+@ eeedf160
+Tornou-se o credo batismal padrão do Ocidente; as reformas de Carlos Magno difundiram-no. As igrejas luteranas, reformadas, anglicanas e metodistas mantiveram-no, e catecismos como o de Heidelberg baseiam-se nele. Os ortodoxos nunca o adotaram liturgicamente: em Ferrara (1438) os delegados gregos disseram que não o conheciam.
+@ 6cba3d63
+<button type="button" class="txtbtn sm" data-doc="old-roman">The Old Roman Creed</button> <button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button> <button type="button" class="txtbtn sm" data-doc="heidelberg">The Heidelberg Catechism</button> <button type="button" class="txtbtn sm" data-doc="art39">The Thirty-Nine Articles of Religion</button>
+@ 4ce7b74a
+Fonte: Traditional English text as in the Book of Common Prayer (1662); domínio público. Schaff, Creeds of Christendom II.
+@ 7c2a71ce
+O credo promulgado pelo Concílio de Niceia contra Ário. É mais curto do que o credo hoje recitado na igreja: termina abruptamente em «o Espírito Santo» e acrescenta anátemas que condenam lemas arianos. A sua palavra-chave é homoousios, «da mesma substância».
+@ 754ec914
+O ensino de Ário de que o Filho era uma criatura, «houve um tempo em que não existia», dividiu Alexandria e espalhou-se pelo Oriente a partir de cerca de 318.
+@ 388dc42c
+Encontrou resistência durante décadas: muitos bispos não gostavam de homoousios, e os concílios imperiais da década de 350 substituíram-no. Atanásio e depois os capadócios defenderam-no, e Constantinopla (381) confirmou-o no credo ampliado hoje chamado niceno.
+@ 60b58b15
+<button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button> <button type="button" class="txtbtn sm" data-doc="chalcedon">The Definition of Chalcedon</button> <button type="button" class="txtbtn sm" data-doc="cyril12">The Twelve Anathemas of Cyril of Alexandria</button>
+@ 08676104
+Fonte: Schaff, Creeds of Christendom II (1877), Symbolum Nicænum A.D. 325; domínio público.
+@ 2a283600
+O credo habitualmente chamado «o Credo niceno», recitado na Eucaristia nas Igrejas ortodoxas, orientais, católica, anglicana e luteranas. Está associado ao Concílio de Constantinopla (381) e foi lido em Calcedónia (451). O original grego diz que o Espírito procede «do Pai»; as igrejas ocidentais acrescentaram depois «e do Filho» (Filioque), aqui mostrado entre parênteses retos.
+@ 89010a30
+O acordo sob Teodósio I após cinquenta anos de conflito, e o novo debate sobre a divindade do Espírito Santo.
+@ 76c30348
+Lido em Calcedónia (451) como o credo dos 150 padres, tornou-se o credo da Eucaristia no Oriente e no Ocidente. O acrescento latino do Filioque (Toledo, 589; Roma, 1014) tornou-se um ponto duradouro de divisão. Várias comunidades anglicanas e luteranas permitem ou recomendam hoje recitá-lo sem o acrescento.
+@ c2914dac
+<button type="button" class="txtbtn sm" data-doc="nicaea325">The Creed of Nicaea</button> <button type="button" class="txtbtn sm" data-doc="athanasian">The Athanasian Creed (Quicunque vult)</button> <button type="button" class="txtbtn sm" data-doc="apostles">The Apostles’ Creed</button> <button type="button" class="txtbtn sm" data-doc="chalcedon">The Definition of Chalcedon</button>
+@ b5e123f9
+Fonte: Schaff, Creeds of Christendom II, Forma recepta Ecclesiæ Occidentalis (Protestant English text); domínio público.
+@ c84fd93e
+A definição cristológica do Concílio de Calcedónia: um só Cristo «reconhecido em duas naturezas», sem confusão, mudança, divisão ou separação. Aceite pela Igreja católica, pelas ortodoxas e pela maioria das protestantes; rejeitada pelas Igrejas ortodoxas orientais, cuja disputa com ela é hoje amplamente considerada sobretudo verbal.
+@ 15cdbf0a
+O conflito entre os herdeiros de Cirilo e a tradição antioquena, a condenação de Êutiques em 448 e o «Sínodo dos Ladrões» de 449.
+@ 1ea19fc8
+Aceite por Roma e Constantinopla, mas rejeitada por grande parte do Egito, da Síria e da Arménia, onde tomaram forma as Igrejas ortodoxas orientais. O Henotikon (482) não conseguiu sarar a divisão. As declarações comuns modernas (1973, 1989–90) concluíram que ambos os lados confessam a mesma fé com palavras diferentes.
+@ c6639031
+<button type="button" class="txtbtn sm" data-doc="cyril12">The Twelve Anathemas of Cyril of Alexandria</button> <button type="button" class="txtbtn sm" data-doc="const3">Definition of Faith of Constantinople III</button> <button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button>
+@ f466fee2
+Fonte: Schaff, Creeds of Christendom II, Symbolum Chalcedonense; domínio público.
+@ 2a425420
+Uma declaração latina, quase um hino, da doutrina trinitária e cristológica. Atanásio não a escreveu; foi composta no Ocidente latino, provavelmente no sul da Gália por volta de 500. Inclui o Filioque (v. 23) e as suas cláusulas de advertência foram longamente debatidas.
+@ 27e67b04
+O ensino ocidental sobre a Trindade e Cristo moldado por Agostinho, provavelmente escrito para instruir o clero do sul da Gália.
+@ 316491f8
+Cantado no ofício diário do Ocidente medieval e incluído no Livro de Concórdia luterano (1580) e no Livro de Oração Comum anglicano. As suas cláusulas de advertência («quem não crer…») são debatidas desde o século XIX. Não tem lugar na liturgia oriental.
+@ 082970cb
+<button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button> <button type="button" class="txtbtn sm" data-doc="chalcedon">The Definition of Chalcedon</button> <button type="button" class="txtbtn sm" data-doc="augsburg">The Augsburg Confession</button>
+@ ac437747
+Fonte: Schaff, Creeds of Christendom II, “Old Translation Revised”; domínio público.
+@ 21812452
+Anexados à terceira carta de Cirilo a Nestório (novembro de 430). Exigiu-se a Nestório que os assinasse e ele recusou. Tornaram-se um ponto de atrito duradouro: a Igreja do Oriente rejeita-os, Calcedónia não os adotou formalmente e Constantinopla II (553) defendeu-os.
+@ 2cb6df44
+A recusa de Nestório em chamar a Maria Theotokos e a sua pregação de que o Verbo e o homem Jesus deviam ser distinguidos.
+@ 81dc0dbe
+Nestório rejeitou-os, e os antioquenos, liderados por João de Antioquia e Teodoreto, atacaram-nos como apolinaristas. A Fórmula de União (433) passou-os em silêncio. O Segundo Concílio de Constantinopla (553) reabilitou o ensino de Cirilo contra a crítica de Teodoreto.
+@ c5ab78f3
+<button type="button" class="txtbtn sm" data-doc="chalcedon">The Definition of Chalcedon</button> <button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button>
+@ 9b2815c2
+Fonte: NPNF II/14 (H. R. Percival, 1900), Council of Ephesus; domínio público.
+@ cf49095b
+A definição do Sexto Concílio Ecuménico contra o monotelismo: Cristo tem duas vontades naturais e duas operações naturais, seguindo a vontade humana livremente a divina. Condena também pelo nome o papa Honório I.
+@ 9b8cc896
+Tentativas imperiais (o monoenergismo, depois a Ekthesis de 638 e o Typos de 648) de reconciliar os miafisitas falando de uma só vontade em Cristo.
+@ d90c5365
+Pôs fim à política monotelita e reabilitou Máximo, o Confessor, e o papa Martinho I, ambos mortos após maus-tratos. A sua condenação do papa Honório foi citada no debate do século XIX sobre a infalibilidade papal.
+@ 2d73ba65
+<button type="button" class="txtbtn sm" data-doc="chalcedon">The Definition of Chalcedon</button> <button type="button" class="txtbtn sm" data-doc="nicaea2">Definition of Nicaea II on Icons</button> <button type="button" class="txtbtn sm" data-doc="pastor">Pastor aeternus: the definition of infallibility</button>
+@ ea1867ae
+Fonte: NPNF II/14 (Percival, 1900), Sixth Ecumenical Council, Definition of Faith; domínio público.
+@ 135c9101
+O decreto do Sétimo Concílio Ecuménico que restaurou os ícones. A sua distinção-chave é entre a honra ou veneração (proskynesis) e a adoração (latreia) devida só a Deus, e o seu princípio-chave é que a honra prestada à imagem passa ao seu protótipo.
+@ 3518215e
+A iconoclastia imposta pelos imperadores Leão III e Constantino V e confirmada pelo Concílio de Hieria (754).
+@ 1eb83e5f
+A iconoclastia regressou em 815 até à restauração final de 843, celebrada todos os anos como o «Triunfo da Ortodoxia». No Ocidente, uma má tradução latina levou os Libri Carolini francos e o Concílio de Frankfurt (794) a rejeitá-lo; Roma aceitou-o. A maioria das igrejas protestantes rejeita a veneração de imagens.
+@ 8ea26fba
+<button type="button" class="txtbtn sm" data-doc="const3">Definition of Faith of Constantinople III</button>
+@ 0699f3c4
+Fonte: NPNF II/14 (Percival, 1900), Seventh Ecumenical Council, Decree; domínio público.
+@ c09b03dc
+Não é um édito promulgado em Milão, mas uma carta publicada por Licínio em Nicomédia, registando o que ele e Constantino tinham acordado em Milão. Concede liberdade de culto aos cristãos e a todos os outros e manda devolver os bens eclesiásticos confiscados.
+@ ba78ff55
+A Grande Perseguição (303–311), o édito de tolerância de Galério (311) e a vitória de Constantino na Ponte Mílvia (312).
+@ 4f5b1e43
+Pôs fim à perseguição e devolveu os bens confiscados, iniciando a passagem da Igreja de minoria tolerada a favorita imperial que levou às leis de Teodósio que fizeram do cristianismo niceno a religião do império (380).
+@ 2a0ecfc4
+<button type="button" class="txtbtn sm" data-doc="nicaea325">The Creed of Nicaea</button>
+@ 3715dab9
+Fonte: Lactantius, On the Deaths of the Persecutors 48, trans. W. Fletcher, ANF 7; domínio público.
+@ 4bc69630
+A bula de Bonifácio VIII promulgada durante o seu conflito com Filipe IV de França: uma só Igreja, fora da qual não há salvação; duas espadas, a espiritual e a temporal; e a definição final de que a submissão ao Romano Pontífice é necessária para a salvação.
+@ 85326a2b
+O conflito entre Bonifácio VIII e Filipe IV de França sobre a tributação do clero e a autoridade régia sobre os bispos.
+@ b90402a5
+Os homens de Filipe prenderam Bonifácio em Anagni (1303); morreu semanas depois. Clemente V declarou (Meruit, 1306) que a bula nada alterava na posição da França. A sua frase final é considerada uma definição solene, mas o ensino católico posterior, sobretudo o Vaticano II, situou-a num contexto mais amplo.
+@ 2cb74674
+<button type="button" class="txtbtn sm" data-doc="pastor">Pastor aeternus: the definition of infallibility</button> <button type="button" class="txtbtn sm" data-doc="tridentine">Profession of the Tridentine Faith</button>
+@ 15ab85b8
+Fonte: Schaff, Creeds of Christendom II, Appendix III; domínio público.
+@ 86e58605
+A sessão VI de Trento, o seu decreto doutrinal mais importante: dezasseis capítulos que expõem a doutrina católica da justificação e trinta e três cânones que rejeitam posições atribuídas aos reformadores. A Declaração conjunta sobre a doutrina da justificação de 1999 considerou que as suas condenações não se aplicam ao ensino luterano ali apresentado.
+@ e2cb259e
+O ensino de Lutero e dos reformadores sobre a justificação só pela fé, exposto na Confissão de Augsburgo e na sua Apologia.
+@ 978796f4
+Atacado por teólogos protestantes, nomeadamente no Exame do Concílio de Trento de Martin Chemnitz (1565–73), permaneceu ensino católico. A Declaração conjunta de 1999 afirmou que as condenações mútuas do século XVI não se aplicam ao ensino que cada igreja hoje apresenta.
+@ cc25fe45
+<button type="button" class="txtbtn sm" data-doc="augsburg">The Augsburg Confession</button> <button type="button" class="txtbtn sm" data-doc="dort">The Canons of Dort</button> <button type="button" class="txtbtn sm" data-doc="westminster">The Westminster Confession of Faith</button> <button type="button" class="txtbtn sm" data-doc="tridentine">Profession of the Tridentine Faith</button>
+@ f97e8dd4
+Fonte: Schaff, Creeds of Christendom II (Waterworth translation, revised); domínio público.
+@ a151533a
+Promulgada por Pio IV após Trento e exigida a bispos, teólogos e convertidos até 1967. Acrescenta ao Credo niceno um resumo do ensino de Trento sobre a tradição, os sacramentos, o purgatório, os santos, as imagens, as indulgências e a Igreja romana.
+@ e6af4207
+A necessidade, após Trento, de uma prova única da fé católica para o clero, os professores e os convertidos.
+@ d4d1c678
+Exigida durante quatro séculos; substituída em 1967 por uma profissão mais curta e em 1989 pela atual Profissão de fé.
+@ 97139c0e
+<button type="button" class="txtbtn sm" data-doc="trent6">Council of Trent, Decree on Justification</button> <button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button> <button type="button" class="txtbtn sm" data-doc="pastor">Pastor aeternus: the definition of infallibility</button>
+@ 25e0b62a
+Fonte: Schaff, Creeds of Christendom II; domínio público.
+@ ff025796
+A frase definidora da bula de Pio IX sobre a Imaculada Conceição de Maria, o primeiro dogma definido por um papa sem concílio. As Igrejas ortodoxas e protestantes não o aceitam.
+@ 3e936bf4
+Séculos de devoção e debate sobre a conceição de Maria (franciscanos a favor, muitos dominicanos contra), e a consulta de Pio IX aos bispos em 1849.
+@ beead981
+Recebida com celebrações nos países católicos; em Lourdes, em 1858, Bernadette relatou as palavras «Eu sou a Imaculada Conceição». As igrejas ortodoxas e protestantes em geral não a aceitam como dogma, embora muitos ortodoxos honrem Maria como a toda santa.
+@ 2cb74674
+<button type="button" class="txtbtn sm" data-doc="pastor">Pastor aeternus: the definition of infallibility</button> <button type="button" class="txtbtn sm" data-doc="tridentine">Profession of the Tridentine Faith</button>
+@ 939b77dc
+Fonte: Schaff, Creeds of Christendom II (translation of the definition); domínio público.
+@ e682708d
+A secção final do capítulo 4 da constituição do Concílio Vaticano I sobre a Igreja. Repare nas condições: o papa fala ex cathedra, como pastor de todos os cristãos, definindo uma doutrina de fé ou de moral a ser mantida por toda a Igreja.
+@ 6d434a43
+A perda dos Estados Pontifícios, o liberalismo e as visões galicanas e conciliaristas da autoridade da Igreja.
+@ 85fb821c
+Uma minoria de bispos deixou Roma para não votar contra. Döllinger foi excomungado (1871) e formaram-se as igrejas veterocatólicas; na Alemanha seguiu-se a Kulturkampf. O Vaticano II (Lumen gentium) colocou o primado papal ao lado da colegialidade dos bispos, e a Ut unum sint de João Paulo II (1995) convidou as outras igrejas a discutir como o primado é exercido.
+@ 6dc506a7
+<button type="button" class="txtbtn sm" data-doc="unam">Unam sanctam</button> <button type="button" class="txtbtn sm" data-doc="ineffabilis">Ineffabilis Deus: the definition</button> <button type="button" class="txtbtn sm" data-doc="const3">Definition of Faith of Constantinople III</button>
+@ 05453eb2
+Fonte: Schaff, Creeds of Christendom II, Vatican Council, Constitutio dogmatica prima de Ecclesia Christi, ch. 4; domínio público.
+@ 7538c14b
+As proposições latinas de Lutero para uma disputa académica sobre as indulgências, enviadas ao arcebispo Alberto de Mainz. Discute-se se foram também pregadas na porta da igreja do castelo. Contestam a pregação das indulgências, ainda não o papado nem a justificação enquanto tal.
+@ f32d5dcf
+A pregação de indulgências de Johann Tetzel para a reconstrução de São Pedro e as dívidas do arcebispo Alberto de Mainz.
+@ 23023ff7
+Impressas e difundidas por toda a Alemanha em poucas semanas. Seguiram-se debates em Heidelberg (1518) e Leipzig (1519), e Leão X excomungou Lutero em 1521. O 31 de outubro é celebrado como Dia da Reforma.
+@ 1d768139
+<button type="button" class="txtbtn sm" data-doc="augsburg">The Augsburg Confession</button> <button type="button" class="txtbtn sm" data-doc="trent6">Council of Trent, Decree on Justification</button>
+@ 503ac530
+Fonte: Works of Martin Luther, vol. 1 (Philadelphia: Holman, 1915), trans. C. M. Jacobs, via Project Gutenberg #274; domínio público.
+@ 7b535c9b
+Redigida por Filipe Melanchthon e lida perante Carlos V na Dieta de Augsburgo, é a confissão fundamental das Igrejas luteranas. A primeira parte (artigos I–XXI) expõe a doutrina e sublinha a continuidade com a fé católica; a segunda (XXII–XXVIII) trata dos abusos que os reformadores tinham corrigido.
+@ a9a3284f
+A convocação de Carlos V para a Dieta de Augsburgo a fim de resolver as divisões religiosas do Império.
+@ 54a01254
+Os teólogos católicos responderam com a Confutação (1530) e Melanchthon replicou com a Apologia. A Paz de Augsburgo (1555) reconheceu os territórios luteranos. Continua a ser a confissão fundamental das igrejas luteranas.
+@ df9808d2
+<button type="button" class="txtbtn sm" data-doc="theses95">The Ninety-Five Theses</button> <button type="button" class="txtbtn sm" data-doc="trent6">Council of Trent, Decree on Justification</button> <button type="button" class="txtbtn sm" data-doc="art39">The Thirty-Nine Articles of Religion</button> <button type="button" class="txtbtn sm" data-doc="athanasian">The Athanasian Creed (Quicunque vult)</button>
+@ 4e6ec177
+Fonte: Schaff, Creeds of Christendom III, English translation by C. P. Krauth (1868, rev. 1874); domínio público.
+@ b5285280
+Redigido em Heidelberg sob o eleitor Frederico III, sobretudo por Zacarias Ursino. As suas 129 perguntas seguem o esquema de Romanos: a nossa miséria, a nossa libertação, a nossa gratidão. Abre com a sua pergunta mais conhecida: «Qual é o teu único conforto na vida e na morte?»
+@ 58ea1ba9
+A passagem do eleitor Frederico III à fé reformada no Palatinado e a necessidade de a ensinar.
+@ 8202f81d
+Adotado em Dort (1618–19) como uma das «Três Formas de Unidade», com a Confissão Belga e os Cânones de Dort; traduzido em dezenas de línguas. Algumas igrejas puseram depois entre parênteses retos a pergunta 80, que chama à missa «idolatria maldita».
+@ 9151e1c5
+<button type="button" class="txtbtn sm" data-doc="belgic">The Belgic Confession</button> <button type="button" class="txtbtn sm" data-doc="dort">The Canons of Dort</button> <button type="button" class="txtbtn sm" data-doc="apostles">The Apostles’ Creed</button>
+@ 07fa8c26
+Fonte: Schaff, Creeds of Christendom III (American Reformed translation); domínio público.
+@ 0e133d40
+Composta em francês por Guido de Brès, pregador reformado do sul dos Países Baixos executado em 1567. Revista no Sínodo de Dort, é uma das «Três Formas de Unidade» das Igrejas reformadas neerlandesas, com o Catecismo de Heidelberg e os Cânones de Dort.
+@ 4d298032
+A perseguição dos protestantes nos Países Baixos espanhóis; de Brès escreveu-a para mostrar às autoridades que os crentes reformados não eram rebeldes.
+@ 66a1462e
+De Brès foi executado em 1567. Revista em Dort (1619), tornou-se uma das Três Formas de Unidade da tradição reformada neerlandesa.
+@ 0d11b096
+<button type="button" class="txtbtn sm" data-doc="heidelberg">The Heidelberg Catechism</button> <button type="button" class="txtbtn sm" data-doc="dort">The Canons of Dort</button>
+@ d8a2ead2
+Fonte: Schaff, Creeds of Christendom III (text of the Reformed Church in America); domínio público.
+@ 844c5fe6
+A resposta do Sínodo de Dordrecht aos cinco artigos dos remonstrantes (arminianos). Os seus cinco «capítulos de doutrina» estão na origem do que os anglófonos resumiram mais tarde como os «cinco pontos do calvinismo».
+@ 2729e57b
+A Remonstrância de 1610, em que os seguidores de Jacó Armínio contestaram o ensino reformado sobre a predestinação e a graça.
+@ 44ae8b79
+Os ministros remonstrantes foram depostos; a disputa estava ligada à política neerlandesa, e o estadista Oldenbarnevelt foi executado em 1619. O acrónimo «TULIP» para os seus cinco pontos é uma invenção muito posterior.
+@ de4b7c40
+<button type="button" class="txtbtn sm" data-doc="belgic">The Belgic Confession</button> <button type="button" class="txtbtn sm" data-doc="heidelberg">The Heidelberg Catechism</button> <button type="button" class="txtbtn sm" data-doc="westminster">The Westminster Confession of Faith</button> <button type="button" class="txtbtn sm" data-doc="trent6">Council of Trent, Decree on Justification</button>
+@ d8a2ead2
+Fonte: Schaff, Creeds of Christendom III (text of the Reformed Church in America); domínio público.
+@ eb357c2b
+Redigida pela Assembleia de teólogos de Westminster convocada pelo Parlamento inglês durante a guerra civil. Tornou-se a confissão da Igreja da Escócia e das Igrejas presbiterianas de todo o mundo. Os presbiterianos norte-americanos reviram depois os capítulos sobre o magistrado civil.
+@ 1079577b
+O plano do Parlamento, durante a guerra civil, para uma Igreja de Inglaterra reformada em consonância com a Escócia.
+@ ed54d4ac
+Nunca foi adotada por muito tempo em Inglaterra, mas foi-o pela Igreja da Escócia (1647) e pelos presbiterianos de todo o mundo. Os congregacionalistas (Declaração de Savoy, 1658) e os batistas (1689) adaptaram-na; os presbiterianos norte-americanos reviram-na em 1788 e 1903.
+@ 00d11be7
+<button type="button" class="txtbtn sm" data-doc="wsc">The Westminster Shorter Catechism</button> <button type="button" class="txtbtn sm" data-doc="dort">The Canons of Dort</button> <button type="button" class="txtbtn sm" data-doc="art39">The Thirty-Nine Articles of Religion</button>
+@ a2292210
+Fonte: Schaff, Creeds of Christendom III (with the American alterations noted); domínio público.
+@ b323465b
+As 107 perguntas da Assembleia de Westminster para ensinar os jovens, que começam por «Qual é o fim principal do homem?»
+@ 7d5e4920
+O plano da Assembleia de Westminster para ensinar a sua doutrina às crianças e aos novos crentes.
+@ 7ec4994a
+Memorizado durante gerações na Escócia, em Inglaterra e na América; a sua primeira resposta, que o nosso fim principal é «glorificar a Deus e gozá-lo para sempre», tornou-se proverbial.
+@ dd060989
+<button type="button" class="txtbtn sm" data-doc="westminster">The Westminster Confession of Faith</button> <button type="button" class="txtbtn sm" data-doc="heidelberg">The Heidelberg Catechism</button>
+@ 751b3743
+Fonte: Schaff, Creeds of Christendom III; domínio público.
+@ ec1830cd
+A declaração doutrinal da Igreja de Inglaterra, concluída sob Isabel I. A edição inglesa de 1571, aqui dada na ortografia original, é o texto oficial; navega entre Roma e os anabatistas e inclina-se para o lado reformado nos sacramentos.
+@ cea93a15
+O acordo religioso isabelino após os reinados de Eduardo VI e Maria I.
+@ b4ffbe1c
+A lei exigiu a sua subscrição ao clero a partir de 1571. O Tract 90 de Newman (1841) defendeu que podiam ser lidos em sentido católico, causando grande alvoroço. A subscrição foi atenuada em 1865 e 1975. Wesley resumiu-os para os metodistas norte-americanos.
+@ 00193e73
+<button type="button" class="txtbtn sm" data-doc="methodist">The Methodist Articles of Religion</button> <button type="button" class="txtbtn sm" data-doc="westminster">The Westminster Confession of Faith</button> <button type="button" class="txtbtn sm" data-doc="augsburg">The Augsburg Confession</button>
+@ aacfe923
+Fonte: Schaff, Creeds of Christendom III, English edition of 1571; domínio público.
+@ 2c8fd9cc
+John Wesley reduziu os Trinta e Nove Artigos a vinte e quatro para os metodistas norte-americanos; a Conferência de Natal de 1784 acrescentou um artigo sobre os governantes civis dos novos Estados Unidos. Continuam a ser normas doutrinais do metodismo unido e de igrejas afins.
+@ 3aba7999
+A independência americana e a decisão de Wesley de dar aos metodistas norte-americanos o seu próprio ministério e as suas próprias normas doutrinais.
+@ 4e438801
+Adotados na Conferência de Natal em Baltimore (1784), com um artigo acrescentado sobre o governo americano, perfazendo vinte e cinco. As «regras restritivas» metodistas unidas protegem-nos de alterações.
+@ be176a90
+<button type="button" class="txtbtn sm" data-doc="art39">The Thirty-Nine Articles of Religion</button>
+@ 751b3743
+Fonte: Schaff, Creeds of Christendom III; domínio público.
+@ aa252609
+Quatro pontos propostos pelos bispos episcopais norte-americanos em Chicago (1886) e adotados pela Conferência de Lambeth (1888) como base para a reunificação. Marcou o ecumenismo anglicano durante o século seguinte.
+@ f5045fec
+As esperanças do século XIX de reunificação entre as igrejas protestantes e com as igrejas históricas.
+@ eaeb3d0d
+Tornou-se a base das propostas ecuménicas anglicanas, incluindo a Igreja do Sul da Índia (1947) e acordos anglicano-luteranos posteriores como Porvoo (1992) e Called to Common Mission (1999).
+@ 7a9a1a29
+<button type="button" class="txtbtn sm" data-doc="nicene">The Niceno-Constantinopolitan (Nicene) Creed</button> <button type="button" class="txtbtn sm" data-doc="apostles">The Apostles’ Creed</button>
+@ 0a606d50
+Fonte: Resolution 11 of the Lambeth Conference of 1888; domínio público.
+@ d698544e
+O catecismo do metropolita Filareto de Moscovo, aprovado pelo Santo Sínodo da Igreja russa em 1830. Durante um século foi o resumo do ensino ortodoxo mais usado: o Credo, a oração e os mandamentos, em 600 perguntas e respostas.
+@ a170d3c8
+Fonte: Translated by R. W. Blackmore (Aberdeen, 1845), in Schaff, Creeds of Christendom II; domínio público.
+@ 08643936
+O catecismo de Lutero para as famílias: os Dez Mandamentos, o Credo, o Pai-Nosso, o Batismo, a Confissão e o Sacramento do Altar, cada um com «Que significa isto?». Faz parte do Livro de Concórdia luterano.
+@ 1735dd3c
+Fonte: English translation in Schaff, Creeds of Christendom III; domínio público.
+@ b04bb5f6
+A confissão dos batistas particulares (calvinistas) de Londres, impressa pela primeira vez em 1677 e reeditada em 1688–89, adotada depois pela Associação de Filadélfia. Segue de perto a Confissão de Westminster; estes são os capítulos em que difere, sobre a Igreja, o magistrado civil e o batismo, tal como Schaff os imprime com as suas notas.
+@ 8ad0f008
+Fonte: Schaff, Creeds of Christendom III (selection by Howard Osgood); domínio público.

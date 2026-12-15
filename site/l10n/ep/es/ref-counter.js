@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-counter","n":2,"b":["Orar · Contar oraciones","El Rosario, con los misterios del día, y un cordón de oración para la Oración de Jesús. Toca en cualquier lugar para pasar a la cuenta siguiente. No se cuenta nada más allá de la oración que estás rezando."],"q":[],"bib":{},"t":"Cuentas de oración"});

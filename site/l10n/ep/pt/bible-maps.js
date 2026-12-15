@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"bible-maps","n":3,"b":["Biblioteca · Escritura","As viagens de Abraão e o Êxodo, as tribos de Israel, o ministério de Jesus e as viagens de Paulo. Escolha um mapa para traçar o percurso; toque numa paragem para ler a passagem.","Percurso"],"q":[],"bib":{},"t":"Mapas bíblicos"});

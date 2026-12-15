@@ -26,8 +26,8 @@ object Titles {
     private var t: JSONObject? = null
     @Synchronized private fun row(c: android.content.Context, id: String) =
         (t ?: (try { JSONObject(Widgets.asset(c, "native/titles.json")) } catch (_: Exception) { JSONObject() }).also { t = it }).optJSONArray(id)
-    fun of(c: android.content.Context, id: String): String = L10n.row(c, "ep", id)?.optString(0) ?: row(c, id)?.optString(0) ?: id
-    fun lede(c: android.content.Context, id: String): String = row(c, id)?.optString(1) ?: ""
+    fun of(c: android.content.Context, id: String): String = (L10n.row(c, "ep", id) ?: L10n.row(c, "se", id))?.optString(0) ?: row(c, id)?.optString(0)?.let { L10n.tr(c, it) } ?: id
+    fun lede(c: android.content.Context, id: String): String = row(c, id)?.optString(1)?.let { L10n.tr(c, it) } ?: ""
 }
 
 /** You: the reader's own things, as on the page (js/navigation-studies.js renderYou). The tools open in the page. */
@@ -40,7 +40,7 @@ fun YouScreen(open: (String) -> Unit) {
     val studies = remember { try { JSONObject(data.optString("hcc.studies", "{}")).optJSONArray("list")?.length() ?: 0 } catch (_: Exception) { 0 } }
     val work = listOf(
         Triple("ref-notebook", Titles.of(c, "ref-notebook"), Titles.lede(c, "ref-notebook")),
-        Triple("studies", "Studies", "$studies ${if (studies == 1) "study" else "studies"} · questions with the evidence for and against"),
+        Triple("studies", "Studies", "$studies · " + L10n.tr(c, "questions with the evidence for and against")),
         Triple("ref-plans", Titles.of(c, "ref-plans"), Titles.lede(c, "ref-plans")),
         Triple("ref-memory", Titles.of(c, "ref-memory"), Titles.lede(c, "ref-memory")),
         Triple("ref-journal", Titles.of(c, "ref-journal"), Titles.lede(c, "ref-journal")),
@@ -67,13 +67,13 @@ fun YouScreen(open: (String) -> Unit) {
 }
 
 @Composable
-private fun Heading(t: String) = Text(t, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 20.dp, top = 24.dp, bottom = 4.dp))
+private fun Heading(t: String) = Text(tr(t), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 20.dp, top = 24.dp, bottom = 4.dp))
 
 @Composable
 private fun Row(title: String, sub: String, onClick: () -> Unit) {
     Column(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp)) {
-        Text(title, style = MaterialTheme.typography.bodyLarge)
-        if (sub.isNotEmpty()) Text(sub, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2,
+        Text(tr(title), style = MaterialTheme.typography.bodyLarge)
+        if (sub.isNotEmpty()) Text(tr(sub), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2,
             overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
     }
 }

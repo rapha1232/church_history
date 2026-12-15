@@ -362,7 +362,7 @@ private inline fun AnnotatedString.Builder.link(hash: String, p: ColorScheme, no
 /** The glossary: a term, its definition and the episode that tells its story (assets/glossary.json, in the app's language). */
 object Glossary {
     /** A row of the verification register (native/REG.json), in the glossary card's shape: [title, text, episode]. */
-    fun register(c: android.content.Context, id: String): JSONArray? = try { JSONObject(Widgets.asset(c, "native/REG.json")).optJSONArray(id) } catch (_: Exception) { null }
+    fun register(c: android.content.Context, id: String): JSONArray? = try { JSONObject(Widgets.asset(c, "native/REG.json")).let { it.optJSONObject(L10n.lang(c)) ?: it.getJSONObject("en") }.optJSONArray(id) } catch (_: Exception) { null }
     // a translated row carries its English term last, so links (by English term) find it
     fun entry(c: android.content.Context, term: String): JSONArray? {
         val g = Widgets.glossary(c)

@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-journal","n":2,"b":["Vous · Privé","Les personnes et les besoins pour lesquels vous priez, les prières exaucées et un journal de ce que vous lisez et priez. Privé, sur cet appareil."],"q":[],"bib":{},"t":"Intentions et journal"});

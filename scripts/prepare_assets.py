@@ -195,7 +195,24 @@ for rid, row in re.findall(r'<tr class="regrow" id="(reg-[\w-]+)"[^>]*>(.*?)</tr
     td = [plain(_h.unescape(x)) for x in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)]
     ep = re.search(r'href="#([\w-]+)"', row)
     if len(td) >= 6: _reg[rid] = [td[0] + ' · ' + td[1], '\n\n'.join(x for x in (td[2], 'Source: ' + td[4] if td[4] else '', td[5] + ('. ' + td[6] if len(td) > 6 and td[6] else '')) if x), ep.group(1) if ep else '']
-json.dump(_reg, open(A + 'native/REG.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# each language's pages translated whole (site/l10n/ep/<lang>/<id>.js): English block -> translated block, for the register's rows and the tools' titles and ledes
+sys.path.insert(0, R + 'tools'); import l10n_ep
+LANGS = ('es', 'pt', 'fr', 'ar')
+def _epl(lang, pid):
+    f = R + 'site/l10n/ep/%s/%s.js' % (lang, pid)
+    if not os.path.exists(f): return None
+    t = open(f, encoding='utf-8').read(); return json.loads(t[t.index('(') + 1:t.rindex(')')])
+def _pairs(lang, pid):
+    d = _epl(lang, pid); e = l10n_ep.english(pid) if d else []
+    return {plain(_h.unescape(a)): plain(_h.unescape(b)) for a, b in zip(e, d['b']) if b} if d and len(e) == d['n'] else {}
+_SRC = {'es': 'Fuente: ', 'pt': 'Fonte: ', 'fr': 'Source : ', 'ar': 'المصدر: '}
+_regl = {'en': _reg}
+for _l in LANGS:
+    _p = _pairs(_l, 'ref-register'); _regl[_l] = {}
+    for rid, row in re.findall(r'<tr class="regrow" id="(reg-[\w-]+)"[^>]*>(.*?)</tr>', _rg, re.S):
+        td = [_p.get(x, x) for x in (plain(_h.unescape(x)) for x in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S))]
+        if len(td) >= 6: _regl[_l][rid] = [td[0] + ' · ' + td[1], '\n\n'.join(x for x in (td[2], _SRC[_l] + td[4] if td[4] else '', td[5] + ('. ' + td[6] if len(td) > 6 and td[6] else '')) if x), _reg[rid][2]]
+json.dump(_regl, open(A + 'native/REG.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 # the interface's words for the native screens: the page's own (js/settings.js T, js/strings-more.js) and the native app's (android/native_ui.json); en -> [es, pt, fr, ar]
 _ui = {}
@@ -204,5 +221,12 @@ for f in ('src/js/settings.js', 'src/js/strings-more.js'):
         try: _ui[json.loads(k)] = json.loads(v)
         except ValueError: pass
 _ui = {**{k: v for k, v in json.load(open(R + 'android/native_ui.json', encoding='utf-8')).items() if k != '_'}, **_ui}   # the page's wording wins
-json.dump({l: {k: v[i] for k, v in _ui.items() if len(v) > i and v[i]} for i, l in enumerate(('es', 'pt', 'fr', 'ar'))},
+_uil = {l: {k: v[i] for k, v in _ui.items() if len(v) > i and v[i]} for i, l in enumerate(LANGS)}
+for _id, (_ti, _le) in json.load(open(A + 'native/titles.json', encoding='utf-8')).items():   # the tools' titles and ledes, from their pages' translations
+    for _l in LANGS:
+        _d = _epl(_l, _id)
+        if not _d: continue
+        if _d.get('t'): _uil[_l].setdefault(_ti, plain(_h.unescape(_d['t'])))
+        if _le and _le in _pairs(_l, _id): _uil[_l].setdefault(_le, _pairs(_l, _id)[_le])
+json.dump(_uil,
           open(A + 'native/UI.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

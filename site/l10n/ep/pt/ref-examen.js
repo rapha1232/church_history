@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-examen","n":2,"b":["Rezar · Antes da confissão ou ao fim do dia","Reveja o dia, ou a sua vida, à luz da palavra de Deus. Três formas: o Exame geral de Santo Inácio, os Dez Mandamentos e as Bem-aventuranças."],"q":[],"bib":{},"t":"Exame de consciência"});

@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-notebook","n":2,"b":["Tus subrayados y notas","Tus subrayados y notas de los episodios y de la Biblia, en un solo lugar. Añade #etiquetas a una nota para agrupar notas. Todo se queda en este dispositivo; expórtalo cuando quieras."],"q":[],"bib":{},"t":"Mi cuaderno"});

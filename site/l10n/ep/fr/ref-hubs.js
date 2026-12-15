@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-hubs","n":2,"b":["Référence · Doctrine","Vingt-quatre doctrines, chacune sur une page : les définitions, ce qu’enseignent douze Églises, les passages clés, les témoins au fil des siècles, les conciles et les épisodes qui en racontent l’histoire."],"q":[],"bib":{},"t":"Pôles doctrinaux"});

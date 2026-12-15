@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"bible-maps","n":3,"b":["Biblioteca · Escritura","Los viajes de Abraham y el Éxodo, las tribus de Israel, el ministerio de Jesús y los viajes de Pablo. Elige un mapa para trazar la ruta; toca una parada para leer el pasaje.","Ruta"],"q":[],"bib":{},"t":"Mapas bíblicos"});

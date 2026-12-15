@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-hubs","n":2,"b":["Referencia · Doctrina","Veinticuatro doctrinas, cada una en una página: las definiciones, lo que enseñan doce iglesias, los pasajes clave, los testigos a lo largo de los siglos, los concilios y los episodios que cuentan su historia."],"q":[],"bib":{},"t":"Centros doctrinales"});

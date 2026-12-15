@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-rule","n":2,"b":["Prier · La vôtre","Une règle de prière est l’ensemble des prières que vous gardez chaque jour. Choisissez les vôtres, mettez-les en ordre et priez-les une à une. Elle est enregistrée sur cet appareil et incluse dans vos sauvegardes."],"q":[],"bib":{},"t":"Ma règle de prière"});

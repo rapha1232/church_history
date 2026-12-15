@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-journal","n":2,"b":["Tú · Privado","Las personas y necesidades por las que oras, las oraciones respondidas y un diario de lo que lees y oras. Privado, en este dispositivo."],"q":[],"bib":{},"t":"Intenciones y diario"});

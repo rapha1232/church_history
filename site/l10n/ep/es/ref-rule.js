@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-rule","n":2,"b":["Orar · La tuya","Una regla de oración es el conjunto de oraciones que rezas cada día. Elige las tuyas, ordénalas y récalas una a una. Se guarda en este dispositivo y entra en tus copias de seguridad."],"q":[],"bib":{},"t":"Mi regla de oración"});

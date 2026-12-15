@@ -1,0 +1,7 @@
+# ref-notebook · français · traduit de l’anglais avec l’aide de l’IA
+@ title 89b01d69
+Mon carnet
+@ c7d25344
+Vos surlignages et notes
+@ e3a21370
+Vos surlignages et notes des épisodes et de la Bible, en un seul endroit. Ajoutez des #étiquettes à une note pour regrouper les notes. Tout reste sur cet appareil ; exportez-le quand vous voulez.

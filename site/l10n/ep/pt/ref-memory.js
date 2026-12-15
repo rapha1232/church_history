@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-memory","n":2,"b":["Você · Prática","Aprenda de cor versículos, orações e o credo, e recorde o que leu da história. Cada item volta quando chega a sua vez."],"q":[],"bib":{},"t":"Aprender de cor"});

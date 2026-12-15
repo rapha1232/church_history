@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-examen","n":2,"b":["Orar · Antes de la confesión o al final del día","Repasa el día, o tu vida, a la luz de la palabra de Dios. Tres formas: el Examen general de san Ignacio, los Diez Mandamientos y las Bienaventuranzas."],"q":[],"bib":{},"t":"Examen de conciencia"});
