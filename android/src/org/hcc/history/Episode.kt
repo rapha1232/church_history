@@ -88,7 +88,9 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
         item {
             // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
             if (ep == null) { BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp)); return@item }
-            Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
+            // the two Part 3 tools (profiles, matrix) have no cover: back link alone, no empty picture box
+            if (ep.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp))
+            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
                 assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
                 // over the picture: on a pill so it reads on any image
                 BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(12.dp)
@@ -97,10 +99,7 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
             Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(ep.title, style = MaterialTheme.typography.displaySmall)
-                // the synopsis, unless the episode opens with the same words (most do: it would read twice)
-                val syn = page.optString("synopsis")
-                val first = blocks.firstOrNull { it.optString("t") == "p" }?.optJSONArray("runs")?.let { r -> (0 until r.length()).joinToString("") { r.getJSONObject(it).optString("text") } } ?: ""
-                if (syn.isNotEmpty() && !first.startsWith(syn.take(60))) Text(syn, style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
+                // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
         items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, openHere) } } }

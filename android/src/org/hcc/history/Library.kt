@@ -135,6 +135,7 @@ private fun Poster(e: Series.Episode, progress: Double, onClick: () -> Unit) {
     Column(Modifier.width(168.dp).clip(RoundedCornerShape(16.dp)).clickable(role = Role.Button, onClick = onClick)) {
         Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).clip(RoundedCornerShape(16.dp)).background(p.surfaceContainerHigh)) {
             assetImage("img/${e.img}.webp", 2)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                ?: Text(e.label, style = MaterialTheme.typography.titleLarge, color = p.onSurfaceVariant, modifier = Modifier.align(androidx.compose.ui.Alignment.Center))
             if (progress > 0) Box(Modifier.align(androidx.compose.ui.Alignment.BottomStart).fillMaxWidth().padding(8.dp)) { Progress(progress) }
         }
         Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
