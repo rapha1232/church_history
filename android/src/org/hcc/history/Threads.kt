@@ -109,13 +109,13 @@ fun ThreadsScreen(close: () -> Unit, open: (String) -> Unit) {
                 if (x.sum.isNotEmpty()) Text(x.sum, style = MaterialTheme.typography.bodyLarge)
                 Pill(if (x.person) "In the people directory" else "In the gazetteer") { open(if (x.person) x.id else "ref-places~" + x.id.removePrefix("pl-")) }
                 if (links.isNotEmpty()) {
-                    Text("Connections", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
+                    Text(tr("Connections"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
                     Text("The people and places in the most episodes with ${x.name}. Tap one to follow it.", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         links.forEach { (t, n) -> Pill("${t.name} · $n") { cur = t.id } }
                     }
                 }
-                Text("Through the history", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
+                Text(tr("Through the history"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
             }
         }
         items(x.ep) { id ->
@@ -125,8 +125,8 @@ fun ThreadsScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(e?.title ?: Titles.of(c, id), style = MaterialTheme.typography.titleMedium)
                 val ps = found?.get(id)
                 when {
-                    ps == null -> Text("…", color = p.onSurfaceVariant)
-                    ps.isEmpty() -> Text("Summary of the episode: " + (e?.synopsis ?: ""), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                    ps == null -> Text(tr("…"), color = p.onSurfaceVariant)
+                    ps.isEmpty() -> Text(tr("Summary of the episode: ") + (e?.synopsis ?: ""), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
                     else -> ps.forEach { t0 ->
                         val r = w.first { it.containsMatchIn(t0) }
                         val t = if (t0.length <= 420) t0 else r.find(t0)!!.range.first.let { i -> val s = maxOf(0, i - 150); (if (s > 0) "…" else "") + t0.substring(s, minOf(t0.length, s + 420)).let { if (s > 0) it.substringAfter(' ') else it }.substringBeforeLast(' ') + "…" }

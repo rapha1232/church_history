@@ -82,7 +82,7 @@ fun WritersScreen(close: () -> Unit, open: (String) -> Unit) {
                 }
             }
             w.optJSONArray("tx")?.let { tx ->
-                item { Text("Read in full", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp)) }
+                item { Text(tr("Read in full"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp)) }
                 // a set of books (Augustine's Confessions) shows once, as on the page
                 items((0 until tx.length()).map(tx::getString).distinctBy { t -> texts[t]?.optString("set")?.ifEmpty { null } ?: t }) { t ->
                     val m = texts[t]
@@ -96,8 +96,8 @@ fun WritersScreen(close: () -> Unit, open: (String) -> Unit) {
             val max = bks.maxOfOrNull { it.getInt(1) } ?: 1
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("On the Bible", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp))
-                    Text("%,d excerpts on %d %s. Choose a book or a chapter to read it.".format(w.optInt("c"), bks.size, if (bks.size == 1) "book" else "books"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                    Text(tr("On the Bible"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp))
+                    Text(tr("%,d excerpts on %d %s. Choose a book or a chapter to read it.").format(w.optInt("c"), bks.size, if (bks.size == 1) "book" else "books"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
                     val top = bks.sortedByDescending { it.getInt(1) }.take(12)
                     bks.filter { it in top }.forEach { r ->
                         Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).clickable(role = Role.Button) { ch(r.getString(0), 1) }.padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -105,15 +105,15 @@ fun WritersScreen(close: () -> Unit, open: (String) -> Unit) {
                             Box(Modifier.weight(1f).height(10.dp).clip(RoundedCornerShape(5.dp)).background(p.surfaceContainer)) {
                                 Box(Modifier.fillMaxWidth(maxOf(0.02f, r.getInt(1).toFloat() / max)).fillMaxHeight().background(p.primary))
                             }
-                            Text("%,d".format(r.getInt(1)), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.width(56.dp).padding(start = 8.dp))
+                            Text(tr("%,d").format(r.getInt(1)), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.width(56.dp).padding(start = 8.dp))
                         }
                     }
                     if (bks.size > 12) Text("And ${bks.size - 12} other books: " + bks.filter { it !in top }.joinToString(", ") { bk(it.getString(0)) } + ".", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
-                    Text("The chapters they comment on most", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
+                    Text(tr("The chapters they comment on most"), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         rows(w.optJSONArray("ch")).forEach { r -> Pill("${bk(r.getString(0))} ${r.getInt(1)} · ${r.getInt(2)}") { ch(r.getString(0), r.getInt(1)) } }
                     }
-                    Text("Most quoted works", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
+                    Text(tr("Most quoted works"), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
                     rows(w.optJSONArray("wk")).forEach { r -> Text("${r.getString(0)}  ·  %,d".format(r.getInt(1)), style = MaterialTheme.typography.bodyMedium) }
                     Box(Modifier.height(24.dp))
                 }

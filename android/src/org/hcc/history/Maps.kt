@@ -144,8 +144,8 @@ fun AtlasScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 BackLink(close = close)
-                Text("Atlas", style = MaterialTheme.typography.displaySmall)
-                Text("Pinch to zoom; tap a place for its history. Coastlines are modern: ancient borders were fluid and are not drawn.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text(tr("Atlas"), style = MaterialTheme.typography.displaySmall)
+                Text(tr("Pinch to zoom; tap a place for its history. Coastlines are modern: ancient borders were fluid and are not drawn."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(listOf("med" to "Mediterranean & Near East", "levant" to "Holy Land & Syria", "asia" to "Asia (Church of the East)")) { (k, l) -> Chip(l, which == k) { which = k } }
@@ -155,7 +155,7 @@ fun AtlasScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(pl.getString("n"), style = MaterialTheme.typography.titleLarge)
                 Text(KIND[pl.optString("k")]?.first ?: "", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(pl.optString("t"), style = MaterialTheme.typography.bodyLarge)
-                pl.optString("s").takeIf { it.isNotEmpty() }?.let { Text("Read: " + (Series.episode(c, it)?.title ?: Titles.of(c, it)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary) }
+                pl.optString("s").takeIf { it.isNotEmpty() }?.let { Text(tr("Read: ") + (Series.episode(c, it)?.title ?: Titles.of(c, it)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary) }
             } } }
         }
         item {
@@ -187,8 +187,8 @@ fun SpreadScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 BackLink(close = close)
-                Text("How Christianity spread", style = MaterialTheme.typography.displaySmall)
-                Text("Drag the year or press play. Each point marks where the faith is first attested; the newest are labelled.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text(tr("How Christianity spread"), style = MaterialTheme.typography.displaySmall)
+                Text(tr("Drag the year or press play. Each point marks where the faith is first attested; the newest are labelled."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
             Box(Modifier.padding(12.dp)) {
                 SvgMap(if (world) land.second else land.first, if (world) floatArrayOf(-28f, 62f, 1000f, 420f) else floatArrayOf(-20f, -80f, 1000f, 940f), pins) { picked = shown[it] }
@@ -204,7 +204,7 @@ fun SpreadScreen(close: () -> Unit, open: (String) -> Unit) {
             (picked ?: shown.lastOrNull())?.let { r -> Box(Modifier.padding(20.dp)) { Card(onClick = { open(r.optString(5)) }) {
                 Text("${r.getInt(0)} · ${r.getString(1)}", style = MaterialTheme.typography.titleLarge)
                 Text(r.getString(4), style = MaterialTheme.typography.bodyLarge)
-                Text("Read: " + (Series.episode(c, r.optString(5))?.title ?: Titles.of(c, r.optString(5))) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
+                Text(tr("Read: ") + (Series.episode(c, r.optString(5))?.title ?: Titles.of(c, r.optString(5))) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
             } } }
         }
     }
@@ -237,8 +237,8 @@ fun CouncilMapScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 BackLink(close = close)
-                Text("Map of the councils", style = MaterialTheme.typography.displaySmall)
-                Text("Thirty councils from Jerusalem to Vatican II and Crete: where they met, who called them, what they decided, and which churches receive them today.",
+                Text(tr("Map of the councils"), style = MaterialTheme.typography.displaySmall)
+                Text(tr("Thirty councils from Jerusalem to Vatican II and Crete: where they met, who called them, what they decided, and which churches receive them today."),
                     style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -283,7 +283,7 @@ private fun CouncilCard(cm: JSONObject, x: JSONObject, open: (String) -> Unit) {
                 Text(t.getString(1) + ": " + rec.optString(v), style = MaterialTheme.typography.labelLarge, color = Color(CREC[v] ?: 0xFF7A6A55),
                     modifier = Modifier.clip(RoundedCornerShape(50)).background(Color(CREC[v] ?: 0xFF7A6A55).copy(alpha = .12f)).padding(horizontal = 10.dp, vertical = 5.dp)) }
         }
-        if (ep.isNotEmpty()) Text("Read: " + (Series.episode(c, ep)?.title ?: Titles.of(c, ep)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
+        if (ep.isNotEmpty()) Text(tr("Read: ") + (Series.episode(c, ep)?.title ?: Titles.of(c, ep)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
     }
 }
 
@@ -330,7 +330,7 @@ fun BibleMapsScreen(close: () -> Unit, open: (String) -> Unit) {
                 if (ref != null && book != null) Card(onClick = { open("bible~web~${ref[0]}~${ref[1]}~${ref[2]}") }) {
                     Text("${stops[sel].getString(0)} · ${book.name} ${ref[1]}:${ref[2]}", style = MaterialTheme.typography.labelMedium, color = p.primary)
                     verse?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
-                    Text("Read the chapter →", style = MaterialTheme.typography.labelLarge, color = p.primary)
+                    Text(tr("Read the chapter →"), style = MaterialTheme.typography.labelLarge, color = p.primary)
                 }
                 Text(m.optString("note"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
@@ -356,7 +356,7 @@ fun ArcsScreen(close: () -> Unit, open: (String) -> Unit) {
     val arcs = remember { data.optJSONArray("a")?.let { a -> (0 until a.length()).map { a.getJSONArray(it).let { r -> Triple(r.getInt(0), r.getInt(1), r.getInt(2)) } } } ?: emptyList() }
     val names = remember { Bible.editions(c).firstOrNull { it.id == "web" }?.books?.associate { it.code to it.name } ?: emptyMap() }
     var sel by rememberSaveable { mutableStateOf(-1) }
-    if (ch.isEmpty()) { Text("The connections chart is missing from this build.", Modifier.padding(24.dp)); return }
+    if (ch.isEmpty()) { Text(tr("The connections chart is missing from this build."), Modifier.padding(24.dp)); return }
     val maxN = arcs.firstOrNull()?.third ?: 1
     fun idx(b: String) = ch.indexOfFirst { it.first == b }.coerceAtLeast(0)
     fun name(i: Int) = (names[ch[i].first] ?: ch[i].first) + " " + ch[i].second
@@ -364,8 +364,8 @@ fun ArcsScreen(close: () -> Unit, open: (String) -> Unit) {
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp)) {
         item {
             BackLink(close = close)
-            Text("The Bible’s web of connections", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp, bottom = 8.dp))
-            Text("Every arc joins two chapters that readers and the Treasury of Scripture Knowledge link together. Colour shows distance: short arcs within a book, long arcs between the Testaments.",
+            Text(tr("The Bible’s web of connections"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp, bottom = 8.dp))
+            Text(tr("Every arc joins two chapters that readers and the Treasury of Scripture Knowledge link together. Colour shows distance: short arcs within a book, long arcs between the Testaments."),
                 style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             val ink = p.onSurface; val label = p.onSurfaceVariant
             val measurer = rememberTextMeasurer()
@@ -392,7 +392,7 @@ fun ArcsScreen(close: () -> Unit, open: (String) -> Unit) {
                 if (sel >= 0) drawRect(ink, Offset(x(sel) - 1, axis - 4), androidx.compose.ui.geometry.Size(2.dp.toPx(), 18.dp.toPx()))
             }
             if (sel < 0) {
-                Text("Tap anywhere along the bar to pick a chapter, or try:", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text(tr("Tap anywhere along the bar to pick a chapter, or try:"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
                 LazyRow(contentPadding = PaddingValues(vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     items(listOf("GEN" to 1, "ISA" to 53, "PSA" to 22, "JOH" to 1, "HEB" to 1)) { (b, n) -> Chip((names[b] ?: b) + " $n", false) { sel = idx(b) + n - 1 } }
                 }
@@ -410,6 +410,6 @@ fun ArcsScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text("${links[k].third} links", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
             }
         }
-        item { Text("Data: OpenBible.info cross-references (CC BY), aggregated by chapter.", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp)) }
+        item { Text(tr("Data: OpenBible.info cross-references (CC BY), aggregated by chapter."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp)) }
     }
 }

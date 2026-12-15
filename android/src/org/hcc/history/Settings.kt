@@ -62,11 +62,11 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
     val tr = remember { trads(c) }
     val packs = remember { Packs(c) }
     var trad by remember { mutableStateOf(Reader.str(c, "hcc.trad")) }
-    @Composable fun H(t: String) = Text(t, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 20.dp, bottom = 8.dp))
+    @Composable fun H(t: String) = Text(tr(t), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 20.dp, bottom = 8.dp))
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp)) {
         item {
             BackLink(close = close)
-            Text("Settings", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
+            Text(tr("Settings"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
             H("Theme")
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } }
@@ -85,25 +85,25 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
                 Look.SIZES.zip(listOf("Small", "Normal", "Large", "Larger")).forEach { (k, l) -> Chip(l, Look.scale == k) { Look.set(c, scale = k) } }
             }
             H("Your tradition")
-            Text("Sets the Bible edition, the daily readings and the calendar. Change any time.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            Text(tr("Sets the Bible edition, the daily readings and the calendar. Change any time."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         }
         items(tr) { t ->
             val on = trad == t.getString(0)
             Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { setTrad(c, t); trad = t.getString(0) }.padding(vertical = 10.dp)) {
-                Text((if (on) "✓ " else "") + t.getString(1), style = MaterialTheme.typography.bodyLarge, color = if (on) p.primary else p.onSurface)
-                Text(t.getString(2), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text((if (on) "✓ " else "") + tr(t.getString(1)), style = MaterialTheme.typography.bodyLarge, color = if (on) p.primary else p.onSurface)
+                Text(tr(t.getString(2)), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
         }
         item {
             H("Default Bible")
-            Text("Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            Text(tr("Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             var def by remember { mutableStateOf(Reader.str(c, "hcc.bible.def")) }
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
                 Chip("The one I am reading", def.isEmpty()) { def = ""; Reader.put(c, "hcc.bible.def", JSONObject.quote("")) }
                 remember { Bible.editions(c) }.forEach { e -> Chip(e.short, def == e.id) { def = e.id; Reader.put(c, "hcc.bible.def", JSONObject.quote(e.id)) } }
             }
             H("Offline study packs")
-            Text("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            Text(tr("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         }
         items(PACKS.filterKeys { it in packs.index }.toList()) { (k, l) -> PackRow(packs, k, l.first, l.second) }
         item {
@@ -115,7 +115,7 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
             Pill("Customize widgets →", Modifier.fillMaxWidth()) { c.startActivity(android.content.Intent(c, WidgetConfig::class.java)) }
             H("About")
             Pill("Editorial charter and privacy →", Modifier.fillMaxWidth()) { open("ref-charter") }
-            Text("Version " + BuildConfig.VERSION_NAME, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 10.dp))
+            Text(tr("Version ") + BuildConfig.VERSION_NAME, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 10.dp))
             H("Language")
             LangRow()
         }
@@ -167,17 +167,17 @@ private fun BackupRow() {
         if (uri != null) { val d = try { c.contentResolver.openInputStream(uri)!!.use { it.readBytes().toString(Charsets.UTF_8) } } catch (_: Exception) { "" }.let(Backup::read)
             if (d == null) msg = "This file is not a Church History backup." else pending = d }
     }
-    Text("Bookmarks, notes, highlights, reading plans, chapters read and settings. Save them to a file to move them to another phone; your phone’s backup keeps a copy too.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+    Text(tr("Bookmarks, notes, highlights, reading plans, chapters read and settings. Save them to a file to move them to another phone; your phone’s backup keeps a copy too."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
         Pill("Save to a file", Modifier.weight(1f)) { save.launch("church-history-backup-" + java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).format(java.util.Date()) + ".json") }
         Pill("Restore from a file", Modifier.weight(1f)) { load.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }
     }
     if (msg.isNotEmpty()) Text(msg, style = MaterialTheme.typography.bodyMedium, color = p.primary, modifier = Modifier.padding(top = 6.dp))
     pending?.let { d ->
-        androidx.compose.material3.AlertDialog(onDismissRequest = { pending = null }, title = { Text("Replace what is on this device?") },
+        androidx.compose.material3.AlertDialog(onDismissRequest = { pending = null }, title = { Text(tr("Replace what is on this device?")) },
             text = { Text("Your notes, bookmarks, progress and settings on this device are replaced by the file’s (${d.length()} items).") },
-            confirmButton = { androidx.compose.material3.TextButton(onClick = { Backup.restore(c, d); pending = null; msg = "Restored your reading progress." }) { Text("Replace") } },
-            dismissButton = { androidx.compose.material3.TextButton(onClick = { pending = null }) { Text("Keep mine") } }, containerColor = p.surface)
+            confirmButton = { androidx.compose.material3.TextButton(onClick = { Backup.restore(c, d); pending = null; msg = "Restored your reading progress." }) { Text(tr("Replace")) } },
+            dismissButton = { androidx.compose.material3.TextButton(onClick = { pending = null }) { Text(tr("Keep mine")) } }, containerColor = p.surface)
     }
 }
 
@@ -195,10 +195,10 @@ private fun EditionsRow() {
                     "Added: ${b.size} books · ${b.values.sumOf { a -> (0 until a.length()).sumOf { a.getJSONArray(it).getJSONArray(1).length() } }} verses." }
             } catch (_: Exception) { "This file could not be read as a Bible." } } }
     }
-    Text("Add a Bible you have as a JSON file. It stays on this phone and shows with the other editions.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+    Text(tr("Add a Bible you have as a JSON file. It stays on this phone and shows with the other editions."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
-        androidx.compose.material3.OutlinedTextField(name, { name = it }, Modifier.weight(2f), label = { Text("Name") }, singleLine = true)
-        androidx.compose.material3.OutlinedTextField(short, { short = it.take(8) }, Modifier.weight(1f), label = { Text("Short") }, singleLine = true)
+        androidx.compose.material3.OutlinedTextField(name, { name = it }, Modifier.weight(2f), label = { Text(tr("Name")) }, singleLine = true)
+        androidx.compose.material3.OutlinedTextField(short, { short = it.take(8) }, Modifier.weight(1f), label = { Text(tr("Short")) }, singleLine = true)
     }
     Pill("Choose a file", Modifier.fillMaxWidth().padding(top = 8.dp)) { pick.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }
     if (msg.isNotEmpty()) Text(msg, style = MaterialTheme.typography.bodyMedium, color = p.primary, modifier = Modifier.padding(top = 6.dp))
@@ -214,12 +214,13 @@ private fun EditionsRow() {
 private fun LangRow() {
     val c = LocalContext.current
     var l by remember { mutableStateOf(Reader.str(c, "hcc.lang").ifEmpty { Lang.get(c) }.ifEmpty { "en" }) }
-    Text("The glossary, the pages and the Bible open in your language, unless you picked a Bible above; the app’s own screens stay in English for now.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Text(tr("The menus, the episodes and most pages change, translated with AI help. The Bible opens in a public-domain Bible in your language unless you pick another edition; footnotes and some data stay in English."), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
         listOf("en" to "English", "es" to "Español", "pt" to "Português", "fr" to "Français", "ar" to "العربية").forEach { (k, n) ->
             Chip(n, l == k) { l = k; Reader.put(c, "hcc.lang", JSONObject.quote(k)); Lang.set(c, if (k == "en") "" else k)
                 if (Reader.str(c, "hcc.bible.def").isEmpty()) { val (_, b, ch) = BiblePlace.get(c); val e = LANGED[k] ?: Widgets.defEd(c)   // the Bible follows, as the page's followLang
-                    if (Bible.editions(c).any { x -> x.id == e && x.books.any { it.code == b } }) BiblePlace.put(c, e, b, ch) } }
+                    if (Bible.editions(c).any { x -> x.id == e && x.books.any { it.code == b } }) BiblePlace.put(c, e, b, ch) }
+                (c as? android.app.Activity)?.recreate() }   // every screen redrawn in the new language
         }
     }
 }

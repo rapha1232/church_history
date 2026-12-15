@@ -255,8 +255,34 @@ def block(e):
     raise ValueError('unknown <%s class="%s">' % (e.tag, ' '.join(c)))
 
 
-def page(html):
+L10N_BLK = {'p', 'h3', 'h4', 'li', 'figcaption', 'dt', 'dd'}
+L10N_NOT = {'coldopen', 'cast', 'strip', 'notes', 'quick', 'upnext', 'l10n-sum', 'dv-further', 'l10n-skip'}
+
+
+def translate(art, d):
+    """put a whole-episode translation (site/l10n/ep/<lang>/<id>.js) into the tree, block for block, as js/l10n.js whole() does"""
+    k = set(L10N_BLK)
+    if 'data-l10n-cells' in art.a: k |= {'th', 'td', 'caption', 'summary'}
+    if 'data-l10n-heads' in art.a: k |= {'h1', 'h2'}
+    got = []
+    def walk(e):
+        for c in e.kids:
+            if not isinstance(c, El) or set(c.cls) & L10N_NOT: continue
+            if c.tag in k: got.append(c)
+            else: walk(c)
+    walk(art)
+    if len(got) != d['n']: return False   # the page changed under the translation: keep it in English
+    for e, t in zip(got, d['b']):
+        if t: e.kids = parse(t).kids
+    if d.get('t'):
+        h2 = next((c for c in art.kids if isinstance(c, El) and c.tag == 'h2'), None)
+        if h2: h2.kids = parse(d['t']).kids
+    return True
+
+
+def page(html, tr=None):
     art = next(parse(html).find(lambda x: x.tag == 'article'))
+    if tr is not None and not translate(art, tr): return None
     a = art.a
     syn = next(art.find(lambda x: 'co-syn' in x.cls), None)
     return {'id': a['id'], 'title': a.get('data-title', ''), 'vol': a.get('data-vol', ''), 'ep': a.get('data-ep', ''),
@@ -327,6 +353,21 @@ def main():
         with open(os.path.join(out, 'pages', data['id'] + '.json'), 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
         if rel not in TEXT_PAGES: listed.append({k: data[k] for k in ('id', 'title', 'vol', 'ep', 'period', 'min', 'synopsis')})
+    # each language: the pages translated whole, in pages/<lang>/ (the app falls back to English for the rest)
+    l10n = os.path.join(ROOT, 'site', 'l10n', 'ep')
+    for lang in sorted(os.listdir(l10n)) if os.path.isdir(l10n) else []:
+        n = 0; os.makedirs(os.path.join(out, 'pages', lang), exist_ok=True)
+        for rel in order:
+            html = open(os.path.join(PAGES, rel), encoding='utf-8').read()
+            pid = re.search(r'<article id="([^"]+)"', html).group(1)
+            f = os.path.join(l10n, lang, pid + '.js')
+            if not os.path.exists(f): continue
+            t = open(f, encoding='utf-8').read()
+            data = page(html, json.loads(t[t.index('(') + 1:t.rindex(')')]))
+            if data is None: continue
+            with open(os.path.join(out, 'pages', lang, pid + '.json'), 'w', encoding='utf-8') as fo:
+                json.dump(data, fo, ensure_ascii=False, separators=(',', ':')); n += 1
+        print('native %s: %d pages translated' % (lang, n))
     with open(os.path.join(out, 'pages.json'), 'w', encoding='utf-8') as f:
         json.dump(listed, f, ensure_ascii=False, separators=(',', ':'))
     print('native: %d episodes, %d text pages -> %s' % (len(listed), len(TEXT_PAGES), os.path.relpath(out, ROOT)))

@@ -68,7 +68,7 @@ fun SideBySideScreen(close: () -> Unit, open: (String) -> Unit) {
             }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 Pill(name(a), Modifier.weight(1f)) { picking = 1 }
-                Text("⇄", style = MaterialTheme.typography.titleLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { val t = a; a = b; b = t }.padding(8.dp))
+                Text(tr("⇄"), style = MaterialTheme.typography.titleLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { val t = a; a = b; b = t }.padding(8.dp))
                 Pill(name(b), Modifier.weight(1f)) { picking = 2 }
             }
         }
@@ -83,7 +83,7 @@ fun SideBySideScreen(close: () -> Unit, open: (String) -> Unit) {
                 }
             }
         }
-        if (a == b) { item { Text("Choose two different ones.", color = p.onSurfaceVariant) }; return@LazyColumn }
+        if (a == b) { item { Text(tr("Choose two different ones."), color = p.onSurfaceVariant) }; return@LazyColumn }
         when (k) {
             "p" -> { val pa = P.optJSONObject(a) ?: return@LazyColumn; val pb = P.optJSONObject(b) ?: return@LazyColumn
                 fun l(o: JSONObject, key: String) = o.optJSONArray(key)?.let { x -> (0 until x.length()).map(x::getString) } ?: emptyList()
@@ -96,7 +96,7 @@ fun SideBySideScreen(close: () -> Unit, open: (String) -> Unit) {
                     Cell("Main episode", pa.optString("link").let { if (it.isEmpty()) "" else ep(it) }, pb.optString("link").let { if (it.isEmpty()) "" else ep(it) },
                         pa.optString("link").takeIf { it.isNotEmpty() }?.let { { open(it) } }, pb.optString("link").takeIf { it.isNotEmpty() }?.let { { open(it) } })
                     Cell("Episodes", "${l(pa, "ep").size}", "${l(pb, "ep").size}")
-                    Text("Where their stories meet", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
+                    Text(tr("Where their stories meet"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
                     val meet = ArrayList<String>()
                     if (pa.has("b") && pa.has("dd") && pb.has("b") && pb.has("dd")) {
                         val lo = maxOf(pa.getInt("b"), pb.getInt("b")); val hi = minOf(pa.getInt("dd"), pb.getInt("dd"))
@@ -129,7 +129,7 @@ fun SideBySideScreen(close: () -> Unit, open: (String) -> Unit) {
                         ca.optString("ep").takeIf { it.isNotEmpty() }?.let { { open(it) } }, cb.optString("ep").takeIf { it.isNotEmpty() }?.let { { open(it) } })
                     val gap = kotlin.math.abs(cb.optInt("s") - ca.optInt("s"))
                     val agree = TR.count { (t, _) -> ca.optJSONObject("r")?.optString(t).orEmpty() == cb.optJSONObject("r")?.optString(t).orEmpty() }
-                    Text("Between them", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
+                    Text(tr("Between them"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
                     Text((if (gap > 0) "$gap years apart." else "The same year.") + " The traditions receive them alike in $agree of ${TR.size} cases.", style = MaterialTheme.typography.bodyLarge)
                 }
             }
@@ -147,11 +147,11 @@ fun SideBySideScreen(close: () -> Unit, open: (String) -> Unit) {
     if (picking > 0) {
         var q by remember { mutableStateOf("") }
         val n = Search.norm(q.trim())
-        AlertDialog(onDismissRequest = { picking = 0 }, confirmButton = { TextButton(onClick = { picking = 0 }) { Text("Cancel") } }, containerColor = p.surface,
+        AlertDialog(onDismissRequest = { picking = 0 }, confirmButton = { TextButton(onClick = { picking = 0 }) { Text(tr("Cancel")) } }, containerColor = p.surface,
             title = { Text(if (picking == 1) "First" else "Second") },
             text = {
                 Column {
-                    if (k != "t") OutlinedTextField(q, { q = it }, Modifier.fillMaxWidth(), label = { Text("Find") }, singleLine = true)
+                    if (k != "t") OutlinedTextField(q, { q = it }, Modifier.fillMaxWidth(), label = { Text(tr("Find")) }, singleLine = true)
                     LazyColumn(Modifier.heightIn(max = 420.dp)) {
                         items(ids(k).filter { n.isEmpty() || n in Search.norm(name(it)) }) { id ->
                             Text(name(id), style = MaterialTheme.typography.bodyLarge, fontWeight = if (id == a || id == b) FontWeight.Bold else null,

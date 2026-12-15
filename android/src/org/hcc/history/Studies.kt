@@ -117,8 +117,8 @@ private fun Ask(title: String, label: String, dismiss: () -> Unit, multi: Boolea
     var v by remember { mutableStateOf(init) }
     AlertDialog(onDismissRequest = dismiss, title = { Text(title) },
         text = { OutlinedTextField(v, { v = it }, label = { Text(label) }, singleLine = !multi, minLines = if (multi) 3 else 1, modifier = Modifier.fillMaxWidth()) },
-        confirmButton = { TextButton(onClick = { if (v.isNotBlank()) ok(v.trim()) }) { Text("Save") } },
-        dismissButton = { TextButton(onClick = dismiss) { Text("Cancel") } },
+        confirmButton = { TextButton(onClick = { if (v.isNotBlank()) ok(v.trim()) }) { Text(tr("Save")) } },
+        dismissButton = { TextButton(onClick = dismiss) { Text(tr("Cancel")) } },
         containerColor = MaterialTheme.colorScheme.surface)
 }
 
@@ -152,7 +152,7 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
         sides.forEachIndexed { si, sd ->
             item(key = "h$si") { Text(sd.optString("label"), style = MaterialTheme.typography.titleLarge, color = p.primary, modifier = Modifier.padding(top = 16.dp).clickable(role = Role.Button, onClickLabel = "Rename the side") { editing = "side$si" }) }
             val items = StudyStore.arr(sd.optJSONArray("items"))
-            if (items.isEmpty()) item(key = "e$si") { Text("No evidence yet.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
+            if (items.isEmpty()) item(key = "e$si") { Text(tr("No evidence yet."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
             items.forEachIndexed { ii, it ->
                 item(key = "i$si.${it.optString("id")}.$ii") {
                     val (h, sub, body0) = StudyStore.plain(c, it)
@@ -184,13 +184,13 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
                     }
                 }
             }
-            item(key = "a$si") { Text("+ Add evidence", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = si }.padding(vertical = 6.dp)) }
+            item(key = "a$si") { Text(tr("+ Add evidence"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = si }.padding(vertical = 6.dp)) }
         }
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 16.dp)) {
                 Pill("Delete study", Modifier.weight(1f)) { deleting = true }
             }
-            Text("Tap the title, the overview or a side’s name to change it. Verses and the Fathers can also be added from the Bible with “Add to study”.", style = MaterialTheme.typography.bodySmall,
+            Text(tr("Tap the title, the overview or a side’s name to change it. Verses and the Fathers can also be added from the Bible with “Add to study”."), style = MaterialTheme.typography.bodySmall,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
         }
     }
@@ -203,12 +203,12 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
             Ask(if (k == "text") "Edit the note" else "Your comment", if (k == "text") "Note" else "Comment", { editing = "" }, multi = true, init = it.optString(k)) { v -> it.put(k, v); editing = ""; save() } }
     }
     if (deleting) AlertDialog(onDismissRequest = { deleting = false }, title = { Text("Delete “${st.optString("title")}”?") },
-        text = { Text("The study and all its evidence go. This cannot be undone.") },
+        text = { Text(tr("The study and all its evidence go. This cannot be undone.")) },
         confirmButton = { TextButton(onClick = {
             val a = s.getJSONArray("list"); (0 until a.length()).firstOrNull { a.getJSONObject(it).optString("id") == st.optString("id") }?.let(a::remove)
             StudyStore.save(c, s); deleting = false; close()
-        }) { Text("Delete study") } },
-        dismissButton = { TextButton(onClick = { deleting = false }) { Text("Keep it") } }, containerColor = MaterialTheme.colorScheme.surface)
+        }) { Text(tr("Delete study")) } },
+        dismissButton = { TextButton(onClick = { deleting = false }) { Text(tr("Keep it")) } }, containerColor = MaterialTheme.colorScheme.surface)
 }
 
 /** "Add to study" from anywhere: pick a study and a side, or start a new study; the item goes at the end of that side. */
@@ -223,7 +223,7 @@ internal fun AddToStudy(item: JSONObject, close: () -> Unit) {
     var done by remember { mutableStateOf("") }
     androidx.compose.material3.ModalBottomSheet(onDismissRequest = close, containerColor = p.background) {
         Column(Modifier.padding(start = 24.dp, end = 24.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text("Add to a study", style = MaterialTheme.typography.titleLarge)
+            Text(tr("Add to a study"), style = MaterialTheme.typography.titleLarge)
             Text(StudyStore.plain(c, item).first, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             if (done.isNotEmpty()) { Text("Added to “$done”.", style = MaterialTheme.typography.bodyLarge, color = p.primary); Pill("Done", Modifier.fillMaxWidth(), onClick = close); return@Column }
             all.forEach { st ->
@@ -236,7 +236,7 @@ internal fun AddToStudy(item: JSONObject, close: () -> Unit) {
             }
             if (naming) {   // in the sheet, not a dialog over it
                 var t by remember { mutableStateOf("") }
-                OutlinedTextField(t, { t = it }, label = { Text("New study: question or title") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(t, { t = it }, label = { Text(tr("New study: question or title")) }, singleLine = true, modifier = Modifier.fillMaxWidth())
                 Pill("Start it and add", Modifier.fillMaxWidth()) {
                     if (t.isNotBlank()) {
                         val ns = JSONObject().put("id", newId()).put("title", t.trim()).put("overview", "").put("created", System.currentTimeMillis()).put("updated", System.currentTimeMillis())
@@ -320,9 +320,9 @@ private fun AddEvidence(side: String, close: () -> Unit, open: (String) -> Unit,
                     "note" -> { F("title", "Title (optional)"); F("text", "Note", multi = true) }
                     "verse" -> F("ref", "Bible reference", hint = "Matthew 16:18-19")
                     "father" -> { F("author", "Author", hint = "Irenaeus of Lyons"); F("work", "Work and passage", hint = "Against Heresies 3.3.2"); F("date", "Date", hint = "c. 180"); F("quote", "Quotation", multi = true)
-                        Text("Or find a Father’s comment from a verse in the Bible: Original words, Fathers → Add to study.", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) }
+                        Text(tr("Or find a Father’s comment from a verse in the Bible: Original words, Fathers → Add to study."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) }
                     "link" -> { F("title", "Title", hint = "Article or book title"); F("url", "Web address", hint = "https://") }
-                    else -> OutlinedTextField(q, { q = it }, label = { Text("Find " + KINDS[kind]!!.lowercase()) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                    else -> OutlinedTextField(q, { q = it }, label = { Text(tr("Find ") + KINDS[kind]!!.lowercase()) }, singleLine = true, modifier = Modifier.fillMaxWidth())
                 }
             }
         }

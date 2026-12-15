@@ -120,7 +120,7 @@ for f in sorted(os.listdir(R + 'site/l10n')) if os.path.isdir(R + 'site/l10n') e
     if not m: continue
     t = open(R + 'site/l10n/' + f, encoding='utf-8').read(); d = json.loads(t[t.index('(') + 1:t.rindex(')')])
     gl = d.get('glossary') or {}
-    if gl: json.dump([[v[0], plain(v[1]), (G.get(k) or ['', ''])[1] if len(G.get(k) or []) > 1 else ''] for k, v in sorted(gl.items(), key=lambda kv: kv[1][0])],
+    if gl: json.dump([[v[0], plain(v[1]), (G.get(k) or ['', ''])[1] if len(G.get(k) or []) > 1 else '', k] for k, v in sorted(gl.items(), key=lambda kv: kv[1][0])],
                      open(A + 'glossary_%s.json' % m.group(1), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 packs = {}
 for name, dirs in PACKS.items():
@@ -196,3 +196,13 @@ for rid, row in re.findall(r'<tr class="regrow" id="(reg-[\w-]+)"[^>]*>(.*?)</tr
     ep = re.search(r'href="#([\w-]+)"', row)
     if len(td) >= 6: _reg[rid] = [td[0] + ' · ' + td[1], '\n\n'.join(x for x in (td[2], 'Source: ' + td[4] if td[4] else '', td[5] + ('. ' + td[6] if len(td) > 6 and td[6] else '')) if x), ep.group(1) if ep else '']
 json.dump(_reg, open(A + 'native/REG.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# the interface's words for the native screens: the page's own (js/settings.js T, js/strings-more.js) and the native app's (android/native_ui.json); en -> [es, pt, fr, ar]
+_ui = {}
+for f in ('src/js/settings.js', 'src/js/strings-more.js'):
+    for k, v in re.findall(r'("(?:[^"\\]|\\.)+")\s*:\s*(\[\s*(?:"(?:[^"\\]|\\.)*"\s*,?\s*){4}\])', open(R + f, encoding='utf-8').read()):
+        try: _ui[json.loads(k)] = json.loads(v)
+        except ValueError: pass
+_ui = {**{k: v for k, v in json.load(open(R + 'android/native_ui.json', encoding='utf-8')).items() if k != '_'}, **_ui}   # the page's wording wins
+json.dump({l: {k: v[i] for k, v in _ui.items() if len(v) > i and v[i]} for i, l in enumerate(('es', 'pt', 'fr', 'ar'))},
+          open(A + 'native/UI.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

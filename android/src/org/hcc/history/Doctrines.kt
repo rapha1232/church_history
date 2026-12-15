@@ -50,7 +50,7 @@ fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
                 BackLink(close = close)
                 Text(Titles.of(c, "ref-doctrines"), style = MaterialTheme.typography.displaySmall)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { all.forEach { Chip(it.optString("title"), it.optString("id") == id) { id = it.optString("id") } } }
-                Text("The statement each witness is placed against", style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant)
+                Text(tr("The statement each witness is placed against"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant)
                 Text(d.optString("statement"), style = MaterialTheme.typography.titleLarge)
             }
         }
@@ -73,7 +73,7 @@ fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
                 } else it.optString("q")
                 if (q.isNotEmpty()) Text(if (r != null) q else "“$q”", style = MaterialTheme.typography.bodyLarge, fontStyle = FontStyle.Italic)
                 if (it.optString("note").isNotEmpty()) Text(it.optString("note"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                Text("Add to study", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
+                Text(tr("Add to study"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
                     adding = when (it.optString("type")) {
                         "bible" -> JSONObject().put("type", "verse").put("b", r?.optString(0)).put("c", r?.optInt(1)).put("v", r?.optInt(2)).put("v2", r?.optInt(3)).put("ed", "web").put("text", q)
                         "father" -> JSONObject().put("type", "father").put("author", it.optString("who")).put("work", it.optString("cite")).put("date", it.optString("date")).put("quote", q)
@@ -83,7 +83,7 @@ fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
             }
         }
         item {
-            Text("Every quotation is checked word for word against the text in this app when the timeline is built. “Read both ways” marks witnesses whose meaning is disputed; they are not counted for either side.",
+            Text(tr("Every quotation is checked word for word against the text in this app when the timeline is built. “Read both ways” marks witnesses whose meaning is disputed; they are not counted for either side."),
                 style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(bottom = 24.dp))
         }
     }

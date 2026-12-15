@@ -154,8 +154,8 @@ fun MemoryScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             BackLink(close = close)
             Text(Titles.of(c, "ref-memory"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
-            Text("Verses and prayers", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
-            if (items.isEmpty()) Text("Choose verses and prayers to learn. Each comes back when it is due: soon at first, then less often as you remember it.",
+            Text(tr("Verses and prayers"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
+            if (items.isEmpty()) Text(tr("Choose verses and prayers to learn. Each comes back when it is due: soon at first, then less often as you remember it."),
                 style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             else Pill(if (nDue > 0) "Practise now ($nDue)" else "Nothing due today") { if (nDue > 0) sess = "learn" }
         }
@@ -166,14 +166,14 @@ fun MemoryScreen(close: () -> Unit, open: (String) -> Unit) {
                     val n = it.optInt("d", Mem.today()) - Mem.today()
                     Text(if (n <= 0) "Due today" else if (n == 1) "Due tomorrow" else "Due in $n days", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                 }
-                Text("Remove", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) {
+                Text(tr("Remove"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) {
                     val a = m.getJSONArray("items"); (0 until a.length()).firstOrNull { i -> Mem.id(a.getJSONObject(i)) == Mem.id(it) }?.let(a::remove); Mem.save(c, m); rev++
                 }.padding(8.dp))
             }
         }
         item {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
-                OutlinedTextField(ref, { ref = it; err = "" }, Modifier.weight(1f), label = { Text("Add a verse, e.g. Psalm 23:1-4") }, singleLine = true,
+                OutlinedTextField(ref, { ref = it; err = "" }, Modifier.weight(1f), label = { Text(tr("Add a verse, e.g. Psalm 23:1-4")) }, singleLine = true,
                     isError = err.isNotEmpty(), supportingText = if (err.isEmpty()) null else ({ Text(err) }))
                 Pill("Add") {
                     val it = Mem.parse(c, ref)
@@ -181,20 +181,20 @@ fun MemoryScreen(close: () -> Unit, open: (String) -> Unit) {
                 }
             }
             if (bms.isNotEmpty()) {
-                Text("From your Bible bookmarks", style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp, bottom = 6.dp))
+                Text(tr("From your Bible bookmarks"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp, bottom = 6.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { bms.forEach { b -> Chip("+ " + Mem.title(c, b), false) { add(b) } } }
             }
             if (prs.isNotEmpty()) {
-                Text("Prayers and the creed", style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp, bottom = 6.dp))
+                Text(tr("Prayers and the creed"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp, bottom = 6.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { prs.forEach { b -> Chip("+ " + Mem.title(c, b), false) { add(b) } } }
             }
-            Text("Recall", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 24.dp, bottom = 4.dp))
-            Text("Questions on the history, made from the timeline and the glossary. Each answer links to where it is told.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            Text(tr("Recall"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 24.dp, bottom = 4.dp))
+            Text(tr("Questions on the history, made from the timeline and the glossary. Each answer links to where it is told."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 10.dp)) {
                 Pill("When did it happen?", Modifier.weight(1f)) { sess = "tl" }
                 Pill("Which term?", Modifier.weight(1f)) { sess = "gl" }
             }
-            Text("There are no scores, streaks or badges. Everything stays on this device and goes into your backups.", style = MaterialTheme.typography.bodySmall,
+            Text(tr("There are no scores, streaks or badges. Everything stays on this device and goes into your backups."), style = MaterialTheme.typography.bodySmall,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(top = 16.dp))
         }
     }
@@ -233,7 +233,7 @@ private fun Practise(kind: String, open: (String) -> Unit, done: () -> Unit) {
                 style = MaterialTheme.typography.bodyLarge, color = if (!shown && md == "memory") p.onSurfaceVariant else p.onSurface)
             if (!shown) Pill("Show the text") { shown = true }
             else {
-                Text("How well did you know it?", style = MaterialTheme.typography.titleMedium)
+                Text(tr("How well did you know it?"), style = MaterialTheme.typography.titleMedium)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf(0 to "Again", 3 to "Hard", 4 to "Good", 5 to "Easy").forEach { (q, l) ->
                         Pill(l, Modifier.weight(1f)) {
@@ -259,7 +259,7 @@ private fun Practise(kind: String, open: (String) -> Unit, done: () -> Unit) {
             }
             picked?.let { pk ->
                 Text(if (pk == q.right) "Right." else "The answer is ${q.right}.", style = MaterialTheme.typography.titleMedium)
-                if (q.ep.isNotEmpty()) Text("Told in " + (Series.episode(c, q.ep)?.title ?: Titles.of(c, q.ep)) + " →", style = MaterialTheme.typography.labelLarge, color = p.primary,
+                if (q.ep.isNotEmpty()) Text(tr("Told in ") + (Series.episode(c, q.ep)?.title ?: Titles.of(c, q.ep)) + " →", style = MaterialTheme.typography.labelLarge, color = p.primary,
                     modifier = Modifier.clickable(role = Role.Button) { done(); open(q.ep) }.padding(vertical = 4.dp))
                 Pill(if (at == total - 1) "Finish" else "Next") { next() }
             }

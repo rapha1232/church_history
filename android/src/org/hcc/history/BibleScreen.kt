@@ -120,7 +120,7 @@ fun BibleScreen(open: (String) -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val eds = remember { Bible.editions(c) }
-    if (eds.isEmpty()) { Text("The Bible library is missing from this build.", Modifier.padding(24.dp)); return }
+    if (eds.isEmpty()) { Text(tr("The Bible library is missing from this build."), Modifier.padding(24.dp)); return }
     var place by remember { mutableStateOf(BiblePlace.get(c)) }
     val ed = eds.firstOrNull { it.id == place.first } ?: eds.first { it.id == "web" }
     val book = ed.books.firstOrNull { it.code == place.second } ?: ed.books.first { it.code == "JOH" }
@@ -159,7 +159,7 @@ fun BibleScreen(open: (String) -> Unit) {
             when {
                 verses == null && list == null -> item { Spacer(Modifier.height(200.dp)) }
                 list.isNullOrEmpty() -> item {
-                    Text("This chapter could not be loaded. It may be in a study pack that needs the internet once.", style = MaterialTheme.typography.bodyMedium,
+                    Text(tr("This chapter could not be loaded. It may be in a study pack that needs the internet once."), style = MaterialTheme.typography.bodyMedium,
                         color = p.onSurfaceVariant, modifier = Modifier.padding(vertical = 24.dp))
                 }
                 else -> items(list) { para -> Verses(para) { v -> verseSheet = v } }
@@ -169,7 +169,7 @@ fun BibleScreen(open: (String) -> Unit) {
                     Pill("← Previous", Modifier.weight(1f)) { step(-1) }
                     Pill("Next →", Modifier.weight(1f)) { step(1) }
                 }
-                Text("Tap a verse to highlight it, bookmark it or add a note. The original words, the Fathers and cross-references are one tap further.", style = MaterialTheme.typography.bodyMedium,
+                Text(tr("Tap a verse to highlight it, bookmark it or add a note. The original words, the Fathers and cross-references are one tap further."), style = MaterialTheme.typography.bodyMedium,
                     color = p.onSurfaceVariant, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 16.dp))
             }
         }
@@ -267,7 +267,7 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
                 Spacer(Modifier.weight(1f))
                 Pill(if (n.optBoolean("k")) "★ Bookmarked" else "☆ Bookmark") { set { put("k", !optBoolean("k")) } }
             }
-            OutlinedTextField(note, { note = it }, Modifier.fillMaxWidth(), label = { Text("Your note on this verse") }, minLines = 2)
+            OutlinedTextField(note, { note = it }, Modifier.fillMaxWidth(), label = { Text(tr("Your note on this verse")) }, minLines = 2)
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Pill("Done", Modifier.weight(1f)) { save(); close() }
                 Pill("Original words, Fathers →", Modifier.weight(1.6f)) { save(); study() }
@@ -295,6 +295,6 @@ private fun Verses(para: Para, tap: (Int) -> Unit) {
 internal fun Pill(label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Box(modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(999.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)
         .clickable(role = Role.Button, onClick = onClick).padding(horizontal = 18.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
-        Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold))
+        Text(tr(label), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold))
     }
 }

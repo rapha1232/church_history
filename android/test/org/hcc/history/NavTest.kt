@@ -48,7 +48,7 @@ class NavTest {
 
     /** Every native page (episodes and reference pages) draws every one of its blocks without a crash. */
     @Test fun pages() {
-        val ids = rule.activity.assets.list("native/pages")!!.map { it.removeSuffix(".json") }
+        val ids = rule.activity.assets.list("native/pages")!!.filter { it.endsWith(".json") }.map { it.removeSuffix(".json") }
         for (id in ids) {
             val n = org.json.JSONObject(rule.activity.assets.open("native/pages/$id.json").bufferedReader().readText()).getJSONArray("blocks").length()
             rule.runOnUiThread { rule.activity.incoming.value = id }; rule.waitForIdle()

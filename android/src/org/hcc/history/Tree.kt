@@ -67,8 +67,8 @@ fun TreeScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
                 BackLink(close = close)
-                Text("Family tree of the churches", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
-                Text("From one apostolic movement to the families of churches today. Each line is a tradition; it branches where communion broke. Tap a branch to read its story.",
+                Text(tr("Family tree of the churches"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
+                Text(tr("From one apostolic movement to the families of churches today. Each line is a tradition; it branches where communion broke. Tap a branch to read its story."),
                     style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp, bottom = 12.dp))
             }
             Box(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 12.dp)) {
@@ -114,7 +114,7 @@ fun TreeScreen(close: () -> Unit, open: (String) -> Unit) {
             }
         }
         item {
-            Text("Simplified: churches have often re-united, split again, or exist in partial communion. Dates mark the conventional turning points, not the whole process.",
+            Text(tr("Simplified: churches have often re-united, split again, or exist in partial communion. Dates mark the conventional turning points, not the whole process."),
                 style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp))
         }
     }
@@ -134,6 +134,6 @@ private fun BranchCard(b: JSONArray, open: (String) -> Unit) {
         }
         Text(years(b), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         Text(b.getString(8), style = MaterialTheme.typography.bodyLarge)
-        Text("Read: " + (Series.episode(c, ep)?.let { it.label + " " + it.title } ?: Titles.of(c, ep)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
+        Text(tr("Read: ") + (Series.episode(c, ep)?.let { it.label + " " + it.title } ?: Titles.of(c, ep)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
     }
 }

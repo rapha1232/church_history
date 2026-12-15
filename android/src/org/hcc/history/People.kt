@@ -38,8 +38,12 @@ import org.json.JSONObject
 
 /** The people directory (native/PEOPLE.json, from src/data/X.json): who someone was and how they connect. */
 object People {
-    private var all: JSONObject? = null
-    fun all(c: Context): JSONObject = all ?: (try { JSONObject(Widgets.asset(c, "native/PEOPLE.json")) } catch (_: Exception) { JSONObject() }).also { all = it }
+    private var all: JSONObject? = null; private var lang = ""
+    /** Everyone, with name, dates and summary in the reader's language where the page has them (l10n "pe"). */
+    @Synchronized fun all(c: Context): JSONObject = all?.takeIf { lang == L10n.lang(c) } ?: (try { JSONObject(Widgets.asset(c, "native/PEOPLE.json")) } catch (_: Exception) { JSONObject() }).also { a ->
+        lang = L10n.lang(c); all = a
+        for (k in a.keys()) L10n.row(c, "pe", k)?.let { r -> a.getJSONObject(k).put("name", r.optString(0)).put("d", r.optString(1)).put("sum", r.optString(2)) }
+    }
     fun get(c: Context, id: String): JSONObject? = all(c).optJSONObject(id)
     private fun ids(a: JSONArray?) = a?.let { (0 until it.length()).map(it::getString) } ?: emptyList()
 

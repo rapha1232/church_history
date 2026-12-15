@@ -86,7 +86,7 @@ fun PrimerScreen(close: () -> Unit, open: (String) -> Unit) {
             val r = L.optJSONArray("read") ?: JSONArray()
             when (k) {
                 "s" -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text("The Lord’s Prayer (Matthew 6:9–13) in the Peshitta, word by word: each word as written, how to say it, its dictionary form, and the King James Version beneath.", style = MaterialTheme.typography.bodyMedium)
+                    Text(tr("The Lord’s Prayer (Matthew 6:9–13) in the Peshitta, word by word: each word as written, how to say it, its dictionary form, and the King James Version beneath."), style = MaterialTheme.typography.bodyMedium)
                     extra?.optJSONArray("prayer")?.let { a -> (0 until a.length()).map(a::getJSONArray) }?.forEach { v ->
                         Card(onClick = { open("bible~kjv~MAT~6~${v.optInt(0)}") }) {
                             CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
@@ -145,7 +145,7 @@ fun PrimerScreen(close: () -> Unit, open: (String) -> Unit) {
                     Card(onClick = { ref.split('~').let { r -> if (r.size >= 3) open("bible~" + (if (k == "l") "vul" else "kjv") + "~${r[0]}~${r[1]}~${r[2]}") } }) {
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             script(w.optString(0), MaterialTheme.typography.titleLarge)
-                            Text("%,d times".format(w.optInt(1)) + (if (k == "s" && w.optString(8).isNotEmpty()) " · say " + w.optString(8) else ""), style = MaterialTheme.typography.bodySmall, color = muted, modifier = Modifier.padding(top = 6.dp))
+                            Text(tr("%,d times").format(w.optInt(1)) + (if (k == "s" && w.optString(8).isNotEmpty()) " · say " + w.optString(8) else ""), style = MaterialTheme.typography.bodySmall, color = muted, modifier = Modifier.padding(top = 6.dp))
                         }
                         script(a, MaterialTheme.typography.bodyLarge)
                         Text("$b  $lab", style = MaterialTheme.typography.bodySmall, color = muted)

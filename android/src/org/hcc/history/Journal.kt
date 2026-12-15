@@ -66,9 +66,9 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             BackLink(close = close)
             Text(Titles.of(c, "ref-journal"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
-            Text("Intentions", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
+            Text(tr("Intentions"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedTextField(newInt, { newInt = it }, Modifier.weight(1f), label = { Text("Someone to pray for") }, singleLine = true)
+                OutlinedTextField(newInt, { newInt = it }, Modifier.weight(1f), label = { Text(tr("Someone to pray for")) }, singleLine = true)
                 Pill("Add") {
                     val t = newInt.trim(); if (t.isNotEmpty()) { edit("int") { it += JSONObject().put("id", newId()).put("t", t).put("at", System.currentTimeMillis()).put("ans", JSONObject.NULL) }; newInt = "" }
                 }
@@ -76,11 +76,11 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
         }
         val open0 = ints.filter { it.isNull("ans") || it.optLong("ans") == 0L }
         val done = ints - open0.toSet()
-        if (open0.isEmpty()) item { Text("Nothing here yet. The people and needs you add stay on this device.", color = p.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium) }
+        if (open0.isEmpty()) item { Text(tr("Nothing here yet. The people and needs you add stay on this device."), color = p.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium) }
         items(open0, key = { "i" + it.optString("id") }) { x ->
             Column {
                 Text(x.optString("t"), style = MaterialTheme.typography.bodyLarge)
-                Text("Since " + date(x.optLong("at")), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                Text(tr("Since ") + date(x.optLong("at")), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                 Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
                     Act("Answered") { edit("int") { l -> l.find { it.optString("id") == x.optString("id") }?.put("ans", System.currentTimeMillis()) } }
                     Act("Remove") { edit("int") { l -> l.removeAll { it.optString("id") == x.optString("id") } } }
@@ -96,8 +96,8 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
             }
         }
         item {
-            Text("Journal", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
-            OutlinedTextField(newEnt, { newEnt = it }, Modifier.fillMaxWidth(), label = { Text("New entry") }, minLines = 3)
+            Text(tr("Journal"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
+            OutlinedTextField(newEnt, { newEnt = it }, Modifier.fillMaxWidth(), label = { Text(tr("New entry")) }, minLines = 3)
             Pill("Save entry", Modifier.padding(top = 8.dp)) {
                 val t = newEnt.trim(); if (t.isNotEmpty()) { edit("ent") { it += JSONObject().put("id", newId()).put("at", System.currentTimeMillis()).put("t", t).put("ln", JSONObject.NULL) }; newEnt = "" }
             }
@@ -110,6 +110,6 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
                 Act("Delete") { edit("ent") { l -> l.removeAll { it.optString("id") == x.optString("id") } } }
             }
         }
-        item { Text("Kept on this device only and in your own backups. Nothing is sent anywhere.", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 16.dp)) }
+        item { Text(tr("Kept on this device only and in your own backups. Nothing is sent anywhere."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 16.dp)) }
     }
 }

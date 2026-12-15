@@ -100,7 +100,8 @@ class Widgets {
             int n = otd.length(); if (n == 0) return null;
             Calendar now = Calendar.getInstance();
             int start = otdStart(otd, now.get(Calendar.MONTH) + 1, now.get(Calendar.DAY_OF_MONTH));
-            return otd.getJSONArray(((start + off) % n + n) % n);
+            JSONArray r = new JSONArray(otd.getJSONArray(((start + off) % n + n) % n).toString());
+            return r.put(3, L10n.INSTANCE.str(c, "otd", r.getString(3)));   // in the reader's language, as the page's
         } catch (Exception e) { return null; }
     }
 
@@ -140,10 +141,12 @@ class Widgets {
     }
 
     /** The glossary: [[term, definition, episode], …], in the app's language when a translation is bundled. */
+    private static String glossaryLang = "";
     static JSONArray glossary(Context c) {
         try {
-            if (glossary == null) {
-                String l = loc(c).getLanguage(), t = asset(c, "glossary_" + l + ".json");
+            String l = L10n.INSTANCE.lang(c);
+            if (glossary == null || !l.equals(glossaryLang)) {
+                glossaryLang = l; String t = asset(c, "glossary_" + l + ".json");
                 glossary = new JSONArray(t.length() > 0 ? t : asset(c, "glossary.json"));
             }
         } catch (Exception e) { glossary = new JSONArray(); }

@@ -135,7 +135,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
 private fun Bookmark(id: String) {
     val c = LocalContext.current
     var on by remember(id) { mutableStateOf(id in Reader.marks(c)) }
-    Text(if (on) "★ Bookmarked" else "☆ Bookmark", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary,
+    Text(if (on) "★ " + tr("Bookmarked") else "☆ " + tr("Bookmark"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary,
         modifier = Modifier.clip(RoundedCornerShape(50)).clickable(role = Role.Button) { on = Reader.toggleMark(c, id) }.padding(horizontal = 10.dp, vertical = 8.dp))
 }
 
@@ -197,15 +197,15 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
         "cast" -> {
             val a = b.getJSONArray("people")
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text("STARRING", style = type.labelMedium, color = p.onSurfaceVariant)
+                Text(tr("STARRING"), style = type.labelMedium, color = p.onSurfaceVariant)
                 Text(buildAnnotatedString {
-                    for (i in 0 until a.length()) { val o = a.getJSONObject(i); if (i > 0) append(" · "); link(o.optString("id"), p, open) { append(o.optString("name")) } }
+                    for (i in 0 until a.length()) { val o = a.getJSONObject(i); if (i > 0) append(" · "); link(o.optString("id"), p, open) { append(People.get(LocalContext.current, o.optString("id"))?.optString("name") ?: o.optString("name")) } }
                 }, style = type.bodyMedium)
             }
         }
         "map" -> {
             val a = b.getJSONArray("places")
-            Text("Where this episode happens: " + (0 until a.length()).joinToString(" · ") { a.getString(it) }, style = type.bodyMedium, color = p.onSurfaceVariant)
+            Text(tr("Where this episode happens: ") + (0 until a.length()).joinToString(" · ") { a.getString(it) }, style = type.bodyMedium, color = p.onSurfaceVariant)
         }
         "notes" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(b.optString("title", "Notes"), style = type.titleLarge, modifier = Modifier.padding(top = 14.dp))
@@ -256,7 +256,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
         "upnext" -> {
             val next = Series.episode(LocalContext.current, b.optString("id")) ?: return
             Card(onClick = { open(next.id) }) {
-                Text("UP NEXT · " + next.label.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
+                Text(tr("UP NEXT · ") + next.label.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
                 Text(next.title, style = type.titleLarge)
                 Text(next.synopsis, style = type.bodyMedium, color = p.onSurfaceVariant)
             }
@@ -284,7 +284,7 @@ private fun Para(t: androidx.compose.ui.text.AnnotatedString) {
     val noted = m.list.filter { t.text.contains(it.optString("text")) && it.optString("note").isNotEmpty() }
     Column(Modifier.pointerInput(t) { detectTapGestures(onLongPress = { m.edit(t.text) }) }) {
         Text(shown, style = MaterialTheme.typography.bodyLarge)
-        noted.forEach { n -> Text("✎ " + n.optString("note"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp)) }
+        noted.forEach { n -> Text(tr("✎ ") + n.optString("note"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp)) }
     }
 }
 
@@ -313,10 +313,10 @@ private fun MarkSheet(art: String, text: String, old: JSONObject?, done: () -> U
                         .then(if (k == col) Modifier.border(3.dp, MaterialTheme.colorScheme.onSurface, androidx.compose.foundation.shape.CircleShape) else Modifier)
                         .clickable(role = Role.RadioButton, onClickLabel = mapOf("y" to "Yellow", "g" to "Green", "b" to "Blue", "p" to "Pink")[k]) { col = k }) }
                 }
-                androidx.compose.material3.OutlinedTextField(note, { note = it }, label = { Text("Note (optional)") }, modifier = Modifier.fillMaxWidth())
+                androidx.compose.material3.OutlinedTextField(note, { note = it }, label = { Text(tr("Note (optional)")) }, modifier = Modifier.fillMaxWidth())
             }
         },
-        confirmButton = { androidx.compose.material3.TextButton({ save(true) }) { Text("Save") } },
+        confirmButton = { androidx.compose.material3.TextButton({ save(true) }) { Text(tr("Save")) } },
         dismissButton = { androidx.compose.material3.TextButton({ if (old != null) save(false) else done() }) { Text(if (old != null) "Remove" else "Cancel") } })
 }
 
@@ -361,12 +361,12 @@ private inline fun AnnotatedString.Builder.link(hash: String, p: ColorScheme, no
 
 /** The glossary: a term, its definition and the episode that tells its story (assets/glossary.json, in the app's language). */
 object Glossary {
-    // ponytail: matches the English term ids, so a translated glossary finds only terms it spells the same; key glossary rows by id if that matters
     /** A row of the verification register (native/REG.json), in the glossary card's shape: [title, text, episode]. */
     fun register(c: android.content.Context, id: String): JSONArray? = try { JSONObject(Widgets.asset(c, "native/REG.json")).optJSONArray(id) } catch (_: Exception) { null }
+    // a translated row carries its English term last, so links (by English term) find it
     fun entry(c: android.content.Context, term: String): JSONArray? {
         val g = Widgets.glossary(c)
-        return (0 until g.length()).map { g.getJSONArray(it) }.firstOrNull { it.optString(0).equals(term, true) || it.optString(0).replace(' ', '-').equals(term, true) }
+        return (0 until g.length()).map { g.getJSONArray(it) }.firstOrNull { r -> listOf(r.optString(0), r.optString(3)).any { it.equals(term, true) || it.replace(' ', '-').equals(term, true) } }
     }
 }
 
@@ -377,8 +377,8 @@ private fun GlossaryCard(g: JSONArray, close: () -> Unit, open: (String) -> Unit
         onDismissRequest = close,
         title = { Text(g.optString(0)) },
         text = { Text(g.optString(1), style = MaterialTheme.typography.bodyLarge) },
-        confirmButton = { androidx.compose.material3.TextButton(onClick = close) { Text("Close") } },
-        dismissButton = if (ep.isEmpty()) null else ({ androidx.compose.material3.TextButton(onClick = { open(ep) }) { Text("Read the episode") } }),
+        confirmButton = { androidx.compose.material3.TextButton(onClick = close) { Text(tr("Close")) } },
+        dismissButton = if (ep.isEmpty()) null else ({ androidx.compose.material3.TextButton(onClick = { open(ep) }) { Text(tr("Read the episode")) } }),
         containerColor = MaterialTheme.colorScheme.surface,
     )
 }
@@ -398,9 +398,9 @@ private fun Widget(name: String) {
                     Text("$y", style = MaterialTheme.typography.titleLarge)
                     Chip("${y + 1} →", false) { y++ }
                 }
-                Text("Western Easter: " + fmt(w), style = MaterialTheme.typography.bodyLarge)
-                Text("Orthodox Pascha: " + fmt(o), style = MaterialTheme.typography.bodyLarge)
-                if (w.contentEquals(o)) Text("This year the churches keep Easter on the same day.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text(tr("Western Easter: ") + fmt(w), style = MaterialTheme.typography.bodyLarge)
+                Text(tr("Orthodox Pascha: ") + fmt(o), style = MaterialTheme.typography.bodyLarge)
+                if (w.contentEquals(o)) Text(tr("This year the churches keep Easter on the same day."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
         }
     }

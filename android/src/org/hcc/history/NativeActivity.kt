@@ -178,7 +178,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
             NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
                 tabs.forEachIndexed { i, (label, hash) ->
                     NavigationBarItem(
-                        selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
+                        selected = tab == i, label = { Text(tr(label), style = MaterialTheme.typography.labelMedium) },
                         icon = { androidx.compose.material3.Icon(TabIcons[i], contentDescription = null) },
                         onClick = { tab = i; episode = null; searching = false; prayer = null; tool = null; season = null },
                         colors = NavigationBarItemDefaults.colors(
@@ -267,7 +267,7 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
 
         Card {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("Today’s path", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+                Text(tr("Today’s path"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
                 val n = steps.count { it.key in done }
                 Text(if (n == steps.size) "Done for today ✓" else "$n / ${steps.size}", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
@@ -299,7 +299,7 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
         val plan = remember { Plans.active(c)?.let { pl -> Plans.state(c, pl).takeIf { it.next != null }?.let { pl to it } } }
         plan?.let { (pl, st) -> Series.episode(c, st.next!!)?.let { e ->
             Card(onClick = { open(e.id) }) {
-                Text("TODAY’S READING · " + pl.title.uppercase() + " · DAY ${st.done + 1} OF ${pl.eps.size}", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                Text(tr("TODAY’S READING · ") + pl.title.uppercase() + " · DAY ${st.done + 1} OF ${pl.eps.size}", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(e.title, style = MaterialTheme.typography.titleLarge)
                 Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
@@ -308,23 +308,23 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
         if (verse != null) {
             val num = Widgets.vNum(verse, ed)
             Card(onClick = { BiblePlace.put(c, Widgets.vEd(verse, ed), verse.optString("b"), num[0]); openBible() }) {
-                Text("Verse of the day", style = MaterialTheme.typography.titleLarge)
-                Text("“" + Widgets.vText(verse, ed) + "”", style = MaterialTheme.typography.bodyLarge)
+                Text(tr("Verse of the day"), style = MaterialTheme.typography.titleLarge)
+                Text(tr("“") + Widgets.vText(verse, ed) + "”", style = MaterialTheme.typography.bodyLarge)
                 Text(Widgets.vBy(verse, ed), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
         }
 
         if (quote != null) {
             Card {
-                Text("From the Fathers", style = MaterialTheme.typography.titleLarge)
-                Text("“" + quote.optString("q") + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
+                Text(tr("From the Fathers"), style = MaterialTheme.typography.titleLarge)
+                Text(tr("“") + quote.optString("q") + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
                 Text(Daily.cite(quote), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
         }
 
         if (otd != null) {
             Card(onClick = { open(Widgets.otdHash(otd)) }) {
-                Text("On this day", style = MaterialTheme.typography.titleLarge)
+                Text(tr("On this day"), style = MaterialTheme.typography.titleLarge)
                 Text(Widgets.dayMonth(c, otd) + " · " + Widgets.otdBy(c, otd), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(otd.optString(3), style = MaterialTheme.typography.bodyLarge)
             }
@@ -333,7 +333,7 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
         Button(
             onClick = { open("home") }, modifier = Modifier.fillMaxWidth().height(52.dp),
             colors = ButtonDefaults.buttonColors(containerColor = p.onSurface, contentColor = p.surface),
-        ) { Text("Open the full app", style = MaterialTheme.typography.bodyMedium) }
+        ) { Text(tr("Open the full app"), style = MaterialTheme.typography.bodyMedium) }
         Spacer(Modifier.height(24.dp))
     }
 }
@@ -362,5 +362,5 @@ internal fun assetImage(path: String, sample: Int = 4): ImageBitmap? {
 @Composable
 internal fun SearchPill(onClick: () -> Unit) {
     Box(Modifier.clip(RoundedCornerShape(999.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).clickable(role = Role.Button, onClick = onClick)
-        .padding(horizontal = 16.dp, vertical = 8.dp)) { Text("Search", style = MaterialTheme.typography.bodyMedium) }
+        .padding(horizontal = 16.dp, vertical = 8.dp)) { Text(tr("Search"), style = MaterialTheme.typography.bodyMedium) }
 }
