@@ -40,7 +40,7 @@ fun PlacesScreen(close: () -> Unit, open: (String) -> Unit) {
     val data = remember { JSONObject(Widgets.asset(c, "native/PLACES.json")) }
     val regions = remember { data.getJSONArray("regions").let { a -> (0 until a.length()).map(a::getString) } }
     val all = remember { data.getJSONObject("places").let { o -> o.keys().asSequence().map { it to o.getJSONObject(it) }.sortedBy { it.second.getString("n") }.toList() } }
-    var picked by remember { mutableStateOf<JSONObject?>(null) }
+    var picked by remember { mutableStateOf(data.getJSONObject("places").optJSONObject(toolArg)) }
     ToolList("Places", "Find a place", "No place by that name.", all, { it.first }, { it.second.getString("n") + " " + it.second.optJSONArray("aka")?.join(" ") },
         { regions.getOrElse(it.second.optInt("r")) { "" } }, close) { (_, pl) ->
         Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { picked = pl }.padding(horizontal = 20.dp, vertical = 10.dp)) {
