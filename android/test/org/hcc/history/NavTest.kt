@@ -29,14 +29,23 @@ class NavTest {
     }
     private fun back() { rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle() }
 
-    @Test fun tabs() { for (t in listOf("Bible", "Pray", "Library", "You", "Today")) tap(t) }
+    private fun tr(en: String) = L10n.tr(rule.activity, en)
+
+    @Test fun tabs() { for (t in listOf("Bible", "Pray", "Library", "You", "Today")) tap(tr(t)) }
 
     @Test fun tools() {
-        tap("Library")
+        tap(tr("Library"))
         for (id in TOOLS.keys - YOU_TOOLS - PRAY_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
-        tap("You"); for (id in YOU_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
-        tap("Pray"); for (id in PRAY_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
-        rule.onAllNodesWithText("Library").onFirst()   // still on Library
+        tap(tr("You")); for (id in YOU_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
+        tap(tr("Pray")); for (id in PRAY_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
+    }
+
+    /** The release check in every language: tabs, tools and every translated page, right to left in Arabic. */
+    @Test fun everyLanguage() {
+        for (l in listOf("es", "pt", "fr", "ar")) {
+            Reader.put(rule.activity, "hcc.lang", org.json.JSONObject.quote(l)); rule.activityRule.scenario.recreate(); rule.waitForIdle()   // as Settings does
+            try { tabs(); tools(); tap(tr("Today")); pages(l) } finally { Reader.put(rule.activity, "hcc.lang", org.json.JSONObject.quote("en")) }
+        }
     }
 
     @Test fun calendar() { tap("Pray"); tap("Church calendar"); tap("Day after →"); back() }
@@ -47,10 +56,13 @@ class NavTest {
     }
 
     /** Every native page (episodes and reference pages) draws every one of its blocks without a crash. */
-    @Test fun pages() {
-        val ids = rule.activity.assets.list("native/pages")!!.filter { it.endsWith(".json") }.map { it.removeSuffix(".json") }
+    @Test fun pages() = pages("")
+
+    private fun pages(lang: String) {
+        val dir = if (lang.isEmpty()) "native/pages" else "native/pages/$lang"
+        val ids = rule.activity.assets.list(dir)!!.filter { it.endsWith(".json") }.map { it.removeSuffix(".json") }
         for (id in ids) {
-            val n = org.json.JSONObject(rule.activity.assets.open("native/pages/$id.json").bufferedReader().readText()).getJSONArray("blocks").length()
+            val n = org.json.JSONObject(rule.activity.assets.open("$dir/$id.json").bufferedReader().readText()).getJSONArray("blocks").length()
             rule.runOnUiThread { rule.activity.incoming.value = id }; rule.waitForIdle()
             val list = rule.onAllNodes(hasScrollToNodeAction()).onFirst()
             for (i in 0..n step 4) list.performScrollToIndex(i)

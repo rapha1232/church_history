@@ -1,0 +1,1827 @@
+# ref-register · العربية · مترجم من الإنجليزية بمساعدة الذكاء الاصطناعي
+@ title 6e1822fe
+سجل التحقق
+@ db1c7845
+مراجع
+@ 822aac2a
+كل اقتباس مباشر في هذه الطبعة، ومجموعة مختارة من الادعاءات الوقائعية الأساسية، مع المصدر المستعمل وطريقة التحقق منه. فئات الحالة محددة بدقة. «رُوجع على نص طبعة» يعني أن الصياغة قورنت بطبعة في الملك العام أثناء الإعداد. «من الأدبيات العلمية» يعني أن الادعاء يعكس البحث المعتمد لكنه لم يُراجع على مصدر في هذه الجلسة.
+@ 89f89c02
+المعرّف
+@ 3deb7456
+النوع
+@ ecdda59a
+البند
+@ 525f61b6
+الموضع
+@ 6da13add
+المصدر
+@ bae7d5be
+الحالة
+@ 70440046
+ملاحظات
+@ 7fd25d74
+<strong>Q01</strong>
+@ 5a232fc6
+اقتباس
+@ 218f675d
+حلم قسطنطين؛ الشعار على التروس
+@ 77f21a4f
+<a href="#iv-2">اهتداء قسطنطين</a>
+@ e7fec041
+Lactantius, DMP 44.5; ANF 7 (Fletcher)
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 9683c9e1
+<strong>Q02</strong>
+@ 5a232fc6
+اقتباس
+@ 464cad85
+أوسابيوس: صليب من نور، «بهذا تغلب»
+@ 77f21a4f
+<a href="#iv-2">اهتداء قسطنطين</a>
+@ ff6a86ca
+Eusebius, VC 1.28; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ a5f97b0a
+<strong>Q03</strong>
+@ 5a232fc6
+اقتباس
+@ 788d48b2
+حرية اتباع الدين الذي يفضّله كل واحد
+@ 6ef3b2a9
+<a href="#iv-3">ما يُسمّى مرسوم ميلانو (313)</a>
+@ fd2b8774
+Lactantius, DMP 48.2; ANF 7
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 07471b74
+العبارة مُراجَعة على نص New Advent؛ الكلمات الافتتاحية بين معقوفين من إضافة هذه الطبعة.
+@ 22b26dfd
+<strong>Q04</strong>
+@ 5a232fc6
+اقتباس
+@ 9a24dd9f
+آريوس: «للابن بداية»
+@ 6a7c0514
+<a href="#iv-5">آريوس واندلاع الخلاف</a>
+@ be23e420
+Theodoret, HE 1.4; NPNF II/3
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 011a6d06
+<strong>Q05</strong>
+@ 5a232fc6
+اقتباس
+@ 23b3f20b
+قانون إيمان نيقية (325)
+@ 3089ff53
+<a href="#iv-6">الطريق إلى نيقية ودستور إيمان 325</a>
+@ d4a446e7
+Percival, NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 16294cd5
+<strong>Q06</strong>
+@ 5a232fc6
+اقتباس
+@ 0d77d727
+«تجاوزوا المئتين والخمسين»
+@ 3089ff53
+<a href="#iv-6">الطريق إلى نيقية ودستور إيمان 325</a>
+@ c3598dfc
+Eusebius, VC 3.8; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ ccb824b9
+<strong>Q07</strong>
+@ 5a232fc6
+اقتباس
+@ fa763124
+«ثلاثمئة وثمانية عشر»
+@ 3089ff53
+<a href="#iv-6">الطريق إلى نيقية ودستور إيمان 325</a>
+@ cb09ee4c
+Socrates, HE 1.8; NPNF II/2
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 4a4871c4
+<strong>Q08</strong>
+@ 5a232fc6
+اقتباس
+@ 50eff27f
+«صار إنسانًا لكي نصير نحن آلهة»
+@ dab5d339
+<a href="#iv-7">بعد نيقية: أثناسيوس والأحزاب (325–361)</a>
+@ 21f77d53
+Athanasius, De Inc. 54.3; NPNF II/4
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ f35a7daa
+<strong>Q09</strong>
+@ 5a232fc6
+اقتباس
+@ 531a1512
+«ما لم يُتَّخذ لم يُشفَ»
+@ 7800e0c6
+<a href="#iv-8">الكبادوكيون ولغة الثالوث</a>
+@ 2956f0e7
+Gregory Naz., Ep. 101; NPNF II/7
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 5e5995da
+<strong>Q10</strong>
+@ 5a232fc6
+اقتباس
+@ c8e503db
+«الإكرام المقدَّم للأيقونة يعبر إلى الأصل»
+@ 7800e0c6
+<a href="#iv-8">الكبادوكيون ولغة الثالوث</a>
+@ 93356988
+Basil, De Sp. S. 18.45; NPNF II/8
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 5572657d
+<strong>Q11</strong>
+@ 5a232fc6
+اقتباس
+@ 5fd6cd1e
+قانون إيمان 381، البند الخاص بالروح
+@ bbee3f67
+<a href="#iv-9">ثيودوسيوس (380–381) والتسوية النيقاوية</a>
+@ d4a446e7
+Percival, NPNF II/14
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 5996f9e0
+رُوجع على مقطعين مقابل نص New Advent.
+@ 8626d3a1
+<strong>Q12</strong>
+@ 5a232fc6
+اقتباس
+@ e600d0ba
+القسطنطينية الأول، القانون 3
+@ bbee3f67
+<a href="#iv-9">ثيودوسيوس (380–381) والتسوية النيقاوية</a>
+@ 271cce25
+As read at Chalcedon Session 16; NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ a3b6d279
+تعذّر الوصول إلى نص القانون في قسم القوانين من الطبعة الإلكترونية؛ تم التحقق عبر أعمال خلقيدونية وسقراط، التاريخ الكنسي 5.8.
+@ 949a36ea
+<strong>Q13</strong>
+@ 5a232fc6
+اقتباس
+@ 2674489e
+أنسطاسيوس: «لا يدعُ أحدٌ مريمَ والدةَ الإله»
+@ 6a1b28f5
+<a href="#iv-11">نسطوريوس وكيرلس وأفسس (428–433)</a>
+@ f00cd080
+Socrates, HE 7.32; NPNF II/2
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ ee584867
+<strong>Q14</strong>
+@ 5a232fc6
+اقتباس
+@ 8f6cd11a
+كيرلس، الحرم الأول
+@ 6a1b28f5
+<a href="#iv-11">نسطوريوس وكيرلس وأفسس (428–433)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ df3a32d4
+<strong>Q15</strong>
+@ 5a232fc6
+اقتباس
+@ 5244f94c
+حكم عزل نسطوريوس
+@ 6a1b28f5
+<a href="#iv-11">نسطوريوس وكيرلس وأفسس (428–433)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 0c39da6f
+<strong>Q16</strong>
+@ 5a232fc6
+اقتباس
+@ b534a3b6
+أفسس، القانون 7
+@ 25a8134e
+<a href="#vi-3">أفسس (431)</a>
+@ d3490f52
+NPNF II/14 (Percival, 1900), via CCEL
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 54c5b2bb
+رُوجع القانون كله كلمة كلمة مقابل نص CCEL في NPNF II/14.
+@ 35849cbe
+<strong>Q17</strong>
+@ 5a232fc6
+اقتباس
+@ 30a8bdf2
+صيغة المصالحة (433)
+@ 6a1b28f5
+<a href="#iv-11">نسطوريوس وكيرلس وأفسس (428–433)</a>
+@ acbc9e3a
+Cyril, Letter to John; NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 37db835d
+<strong>Q18</strong>
+@ 5a232fc6
+اقتباس
+@ 49f1eea1
+طومس لاون: «كل طبيعة تعمل ما يخصّها»
+@ dab709a8
+<a href="#iv-12">من أوطيخا إلى خلقيدونية (448–451)</a>
+@ bba0ec3c
+Leo, Ep. 28.4; NPNF II/12
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ f1ae946a
+رُوجع التاريخ (13 حزيران 449) أيضًا.
+@ 5caf938d
+<strong>Q19</strong>
+@ 5a232fc6
+اقتباس
+@ 8b1aa020
+«بطرس نطق هكذا بفم لاون»
+@ dab709a8
+<a href="#iv-12">من أوطيخا إلى خلقيدونية (448–451)</a>
+@ 9d9e30cc
+Chalcedon Session 2 (Percival); NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 17919478
+ترقيم الجلسات يختلف بين الطبعات.
+@ 79d0244a
+<strong>Q20</strong>
+@ 5a232fc6
+اقتباس
+@ b5815feb
+تحديد خلقيدونية (الجوهر)
+@ dab709a8
+<a href="#iv-12">من أوطيخا إلى خلقيدونية (448–451)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 7bcaccbb
+<strong>Q21</strong>
+@ 5a232fc6
+اقتباس
+@ 7dd1d41d
+خلقيدونية، القانون 28
+@ d222933d
+<a href="#vi-4">خلقيدونية (451)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 8f06d4d1
+<strong>Q22</strong>
+@ 5a232fc6
+اقتباس
+@ 734fba53
+خلقيدونية، القانون 9 (الاستئنافات)
+@ d222933d
+<a href="#vi-4">خلقيدونية (451)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 74705cab
+<strong>Q23</strong>
+@ 5a232fc6
+اقتباس
+@ 331f762a
+لاون: «لا يستطيع أن يجعلها كرسيًا رسوليًا»
+@ 496bed8e
+<a href="#vii-3">صعود القسطنطينية</a>
+@ 8f6c6f8d
+Leo, Ep. 104.3; NPNF II/12
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 6108d703
+<strong>Q24</strong>
+@ 5a232fc6
+اقتباس
+@ bc644001
+نيقية، القانون 6
+@ 29f452b0
+<a href="#vi-1">نيقية الأول (325)</a>
+@ d3490f52
+NPNF II/14 (Percival, 1900), via CCEL
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 54c5b2bb
+رُوجع القانون كله كلمة كلمة مقابل نص CCEL في NPNF II/14.
+@ 298a5d81
+<strong>Q25</strong>
+@ 5a232fc6
+اقتباس
+@ f9a4972b
+سرديكا، القانون 3 (الاستئناف إلى يوليوس)
+@ c5062eb6
+<a href="#vi-other">مجامع وسينودسات أخرى من الحقبة نفسها</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 512c399b
+<strong>Q26</strong>
+@ 5a232fc6
+اقتباس
+@ fd2d0bff
+رسالة إقليمس الأولى 1.1
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ e943925a
+<strong>Q27</strong>
+@ 5a232fc6
+اقتباس
+@ 4f1821cd
+إغناطيوس، الرسالة إلى أهل رومة، التحية
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 5eab8318
+<strong>Q28</strong>
+@ 5a232fc6
+اقتباس
+@ bebbbb4b
+إيريناوس، ضد الهرطقات 3.3.2
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 56e00e3f
+رُوجع النص الإنكليزي؛ اللاتيني من الطبعات المعتمدة (مع الإشارة إلى القراءة potiorem).
+@ 770c41c8
+<strong>Q29</strong>
+@ 5a232fc6
+اقتباس
+@ ca60453c
+محرّر ANF: مقطع الأولوية عند كبريانوس «مزيّف بلا أدنى شك»
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ 72a599d1
+ANF 5, note to De unit. 4
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ fa1c6a1a
+مقتبس لتوضيح حكم تحريري متجاوَز.
+@ ef861c8e
+<strong>Q30</strong>
+@ 5a232fc6
+اقتباس
+@ 9ad8af77
+كبريانوس: «العادة بلا حق هي قِدَم الضلال»
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ ea75d84e
+Cyprian, Ep. 73.9 (ANF); ANF 5
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 37c13ec8
+<strong>Q31</strong>
+@ 5a232fc6
+اقتباس
+@ 11f454cf
+لاون: رعاية الكنيسة الجامعة تلتقي عند كرسي بطرس
+@ 5ead6764
+<a href="#vii-4">النظرية البابوية من داماسوس إلى غريغوريوس الكبير</a>
+@ ccddf2ad
+Leo, Ep. 14.11; NPNF II/12
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ d1955ef2
+<strong>Q32</strong>
+@ 5a232fc6
+اقتباس
+@ fce2e871
+غريغوريوس الأول: «لتبتعد الألفاظ التي تنفخ الغرور…»
+@ 5ead6764
+<a href="#vii-4">النظرية البابوية من داماسوس إلى غريغوريوس الكبير</a>
+@ 586423f8
+Gregory, Reg. 8.29 (NPNF 8.30); NPNF II/12
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 39a64943
+العبارات مُراجَعة على نص New Advent؛ علامة الحذف تصل جملًا غير متجاورة.
+@ 790bfe46
+<strong>Q33</strong>
+@ 5a232fc6
+اقتباس
+@ 80a24a42
+القسطنطينية الثالث: مشيئتان طبيعيتان
+@ 37e09849
+<a href="#vi-6">القسطنطينية الثالث (680–681)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 60ac4c7e
+<strong>Q34</strong>
+@ 5a232fc6
+اقتباس
+@ fe1b4446
+القسطنطينية الثالث: رفض رسالة هونوريوس
+@ 37e09849
+<a href="#vi-6">القسطنطينية الثالث (680–681)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 9bcc3de6
+مذكور بإعادة صياغة مع عبارة قصيرة.
+@ c9ee3747
+<strong>Q35</strong>
+@ 5a232fc6
+اقتباس
+@ 2e7fc538
+نيقية الثاني: الإكرام يعبر إلى الأصل
+@ 06f5b890
+<a href="#vi-7">نيقية الثاني (787)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ d520779a
+<strong>Q36</strong>
+@ 5a232fc6
+اقتباس
+@ 27b44790
+القسطنطينية الثاني، الحرم 12
+@ 2aa44979
+<a href="#vi-5">القسطنطينية الثاني (553)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 5cc09654
+<strong>Q37</strong>
+@ 5a232fc6
+اقتباس
+@ 9884ea4d
+إعلان 1965: «إزالتها من الذاكرة ومن وسط الكنيسة»
+@ aca4c16e
+<a href="#ix-5">نحو المصالحة (1964–2026)</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ a206e8da
+اقتباس قصير من نص محفوظ الحقوق.
+@ 06297120
+<strong>Q38</strong>
+@ 5a232fc6
+اقتباس
+@ 4bac1e2a
+إعلان 1994: «شرعية هذه التعابير وصوابها»
+@ 69803cef
+<a href="#v-5">الحوارات الكريستولوجية الحديثة</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ a206e8da
+اقتباس قصير من نص محفوظ الحقوق.
+@ dbf3f94c
+<strong>Q39</strong>
+@ 5a232fc6
+اقتباس
+@ ba967fd8
+إعلان 2025: نيقية «حدث عنائي للوحدة»
+@ 29f452b0
+<a href="#vi-1">نيقية الأول (325)</a>
+@ 70fb5da2
+Official text: Joint Declaration of Leo XIV and Bartholomew I, 29 November 2025 (vatican.va)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 2d262921
+رُوجع على النص الرسمي في vatican.va أثناء مراجعة الطبعة 4.
+@ 43bf3d11
+<strong>Q40</strong>
+@ 5a232fc6
+اقتباس
+@ 239b7dd3
+جلاسيوس، Duo quippe sunt
+@ 5ead6764
+<a href="#vii-4">النظرية البابوية من داماسوس إلى غريغوريوس الكبير</a>
+@ 0f9eca24
+Ep. 12.2 (Thiel 1868, pp. 350–351)
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 311d23cd
+رُوجع اللاتيني على نسخة Internet Archive من Thiel, Epistolae Romanorum Pontificum I (1868)، الرسالة 12 رقم 2. الترجمة الإنكليزية من هذه الطبعة.
+@ 5a92ed6c
+<strong>Q41</strong>
+@ 5a232fc6
+اقتباس
+@ f8500d94
+لاون: «non iudicio, sed latrocinio»
+@ dab709a8
+<a href="#iv-12">من أوطيخا إلى خلقيدونية (448–451)</a>
+@ d5f689b6
+Leo, Ep. 95.2 (Ballerini ed., 1753)
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ f5924a4e
+رُوجع اللاتيني على نسخة Internet Archive من طبعة Ballerini لأعمال لاون («in illo Ephesino non judicio, sed latrocinio»)؛ وُحّد رسم i/j.
+@ 2312bdc3
+<strong>C01</strong>
+@ dc4e08a4
+ادعاء
+@ 2707e024
+معركة جسر ميلفيو، 28 تشرين الأول 312
+@ 77f21a4f
+<a href="#iv-2">اهتداء قسطنطين</a>
+@ a8044c75
+Lactantius DMP 44.4
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 9441d70c
+رُوجع نص المجموعة («السادس قبل غرّة تشرين الثاني»).
+@ 5dfbb65a
+<strong>C02</strong>
+@ dc4e08a4
+ادعاء
+@ 0d31b42d
+«مرسوم ميلانو» رسالة من ليكينيوس نُشرت في حزيران 313
+@ 6ef3b2a9
+<a href="#iv-3">ما يُسمّى مرسوم ميلانو (313)</a>
+@ 2d50e892
+Lactantius DMP 48; Eusebius HE 10.5
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 3f710669
+رُوجعت عبارة التاريخ («منتصف حزيران»)؛ والتفسير إجماع علمي.
+@ cd29c014
+<strong>C03</strong>
+@ dc4e08a4
+ادعاء
+@ 85ee8114
+صدور Cunctos populos في 27/28 شباط 380
+@ bbee3f67
+<a href="#iv-9">ثيودوسيوس (380–381) والتسوية النيقاوية</a>
+@ 8ec9a739
+CTh 16.1.2
+@ c6cc0d02
+<span class="qreg S">نص/مرجع معتمد؛ لم يُراجع</span>
+@ 0347e376
+تاريخ معتمد؛ لم يُعَد التحقق منه في طبعة.
+@ fc23bc88
+<strong>C04</strong>
+@ dc4e08a4
+ادعاء
+@ 825aa3f1
+لا أساقفة غربيين في القسطنطينية 381
+@ bbee3f67
+<a href="#iv-9">ثيودوسيوس (380–381) والتسوية النيقاوية</a>
+@ 82d5f15b
+Acts/subscription lists; scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ f93c0702
+<strong>C05</strong>
+@ dc4e08a4
+ادعاء
+@ 73dd7929
+افتتاح أفسس في 22 حزيران 431 قبل وصول يوحنا الأنطاكي
+@ 6a1b28f5
+<a href="#iv-11">نسطوريوس وكيرلس وأفسس (428–433)</a>
+@ 46901127
+Acts of Ephesus; Price & Graumann 2020
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 90d6f212
+<strong>C06</strong>
+@ dc4e08a4
+ادعاء
+@ 8dd2788b
+حضور خلقيدونية نحو 350–370 (التقليد: 630)
+@ dab709a8
+<a href="#iv-12">من أوطيخا إلى خلقيدونية (448–451)</a>
+@ 52ecb80d
+Price & Gaddis 2005
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ cebe3fd4
+<strong>C07</strong>
+@ dc4e08a4
+ادعاء
+@ ca4919c2
+«في» مقابل «من» طبيعتين في تحديد خلقيدونية
+@ dab709a8
+<a href="#iv-12">من أوطيخا إلى خلقيدونية (448–451)</a>
+@ 749b9ef3
+Percival's note; scholarship
+@ 55f27e8a
+<span class="qreg D">متنازع عليه؛ معروض على هذا الأساس</span>
+@ b7536656
+موصوف بأنه متنازع عليه.
+@ 09dcb6ac
+<strong>C08</strong>
+@ dc4e08a4
+ادعاء
+@ c4b710c1
+مجمع 410 يعترف بجاثليق ساليق وقطيسفون
+@ 8e4c69cf
+<a href="#v-1">كنيسة المشرق</a>
+@ 82af39e3
+Synodicon Orientale (Chabot 1902)
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 0d5274cc
+<strong>C09</strong>
+@ dc4e08a4
+ادعاء
+@ 4381387f
+مجمع 424 يعلن أن الجاثليق غير خاضع للأساقفة الغربيين
+@ 8e4c69cf
+<a href="#v-1">كنيسة المشرق</a>
+@ 184a9ece
+Synodicon Orientale
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ c2aca7ed
+<strong>C10</strong>
+@ dc4e08a4
+ادعاء
+@ eeec8f1a
+نُصبت مسلّة شيان سنة 781؛ وصل ألوبن سنة 635
+@ 8e4c69cf
+<a href="#v-1">كنيسة المشرق</a>
+@ 35301bcb
+Stele text (Legge 1888)
+@ c6cc0d02
+<span class="qreg S">نص/مرجع معتمد؛ لم يُراجع</span>
+@ da39a3ee
+
+@ 32d3b0a1
+<strong>C11</strong>
+@ dc4e08a4
+ادعاء
+@ 0d2847a6
+رسامة يعقوب البرادعي نحو 542/3
+@ 9b48a43c
+<a href="#v-2">ما بعد خلقيدونية والكنائس الأرثوذكسية المشرقية</a>
+@ ff1a2c02
+John of Ephesus; Menze 2008
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ 5a4ffebb
+أعداد الرسامات مضخّمة في المصادر.
+@ 0aa3a268
+<strong>C12</strong>
+@ dc4e08a4
+ادعاء
+@ 1392b96a
+مجمعا دوين الأرمنيان 506 ونحو 555
+@ 9b48a43c
+<a href="#v-2">ما بعد خلقيدونية والكنائس الأرثوذكسية المشرقية</a>
+@ f5ad414b
+Garsoïan 1999
+@ 55f27e8a
+<span class="qreg D">متنازع عليه؛ معروض على هذا الأساس</span>
+@ b46ac8d5
+التواريخ والمضمون موضع جدل.
+@ 9dadcb81
+<strong>C13</strong>
+@ dc4e08a4
+ادعاء
+@ 4d6479f9
+البطريركية الإثيوبية 1959؛ الاستقلال الإريتري في التسعينيات
+@ 9b48a43c
+<a href="#v-2">ما بعد خلقيدونية والكنائس الأرثوذكسية المشرقية</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 5627516b
+<strong>C14</strong>
+@ dc4e08a4
+ادعاء
+@ 71b6bde2
+القسطنطينية الثالث يدين هونوريوس
+@ 37e09849
+<a href="#vi-6">القسطنطينية الثالث (680–681)</a>
+@ ac5e6847
+Session 13 sentence; NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 2c46e1bd
+<strong>C15</strong>
+@ dc4e08a4
+ادعاء
+@ 2d8c787f
+حضر نيقية الثاني نحو 350 أسقفًا
+@ 06f5b890
+<a href="#vi-7">نيقية الثاني (787)</a>
+@ dfa24684
+Scholarship; Price 2018
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 91e9108f
+<strong>C16</strong>
+@ dc4e08a4
+ادعاء
+@ 55f6f797
+تروس لاون الثالث الفضية وعليها قانون الإيمان بلا «والابن»
+@ d46723b0
+<a href="#viii-5">الفيليوكوي</a>
+@ 93d48fe4
+Liber Pontificalis (Leo III)
+@ c6cc0d02
+<span class="qreg S">نص/مرجع معتمد؛ لم يُراجع</span>
+@ 504f8bdc
+لم يُعَد التحقق منه مقابل طبعة كتاب الباباوات.
+@ 0b6a73b9
+<strong>C17</strong>
+@ dc4e08a4
+ادعاء
+@ 5dc2486a
+أول ترنيم لـ«والابن» في روما سنة 1014
+@ d46723b0
+<a href="#viii-5">الفيليوكوي</a>
+@ 280b1649
+Berno of Reichenau
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ ec297b97
+<strong>C18</strong>
+@ dc4e08a4
+ادعاء
+@ 6bdc1c36
+دفورنيك: «الانشقاق الفوتي الثاني» أسطورة
+@ 7cd05416
+<a href="#viii-6">فوتيوس وبلغاريا وأزمة القرن التاسع</a>
+@ 23016858
+Dvornik 1948
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ 39c6a1ad
+هو الآن الرأي المجمع عليه.
+@ 5b866fb0
+<strong>C19</strong>
+@ dc4e08a4
+ادعاء
+@ f86be38a
+توفي لاون التاسع في 19 نيسان 1054؛ وُضعت البراءة في 16 تموز 1054
+@ bcdbec3b
+<a href="#ix-2">أحداث تموز/يوليو 1054</a>
+@ 60b612ea
+Will 1861; Bayer 2002
+@ c6cc0d02
+<span class="qreg S">نص/مرجع معتمد؛ لم يُراجع</span>
+@ da39a3ee
+
+@ 6f1b0dfb
+<strong>C20</strong>
+@ dc4e08a4
+ادعاء
+@ 17e40444
+مجمع كيرولاريوس حرم المندوبين لا البابا
+@ bcdbec3b
+<a href="#ix-2">أحداث تموز/يوليو 1054</a>
+@ d9238d94
+Semeioma (Will 1861)
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 327899b2
+<strong>C21</strong>
+@ dc4e08a4
+ادعاء
+@ 86caba5c
+مجمع 1089 لم يجد سجلًا لقطيعة قانونية
+@ 325053f8
+<a href="#ix-3">بعد 1054: الحملات الصليبية ونهب القسطنطينية</a>
+@ 0fb3e9bd
+Holtzmann 1928
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 3722a113
+<strong>C22</strong>
+@ dc4e08a4
+ادعاء
+@ 2c180aa2
+نهب القسطنطينية في 12–13 نيسان 1204
+@ 325053f8
+<a href="#ix-3">بعد 1054: الحملات الصليبية ونهب القسطنطينية</a>
+@ 6b35424b
+Choniates; Villehardouin
+@ c6cc0d02
+<span class="qreg S">نص/مرجع معتمد؛ لم يُراجع</span>
+@ da39a3ee
+
+@ 626beb05
+<strong>C23</strong>
+@ dc4e08a4
+ادعاء
+@ 1da4882e
+إعلان اتحاد فلورنسا في 6 تموز 1439
+@ 86d81f01
+<a href="#ix-4">ليون (1274) وفلورنسا (1439) وسقوط القسطنطينية</a>
+@ c8f9bf65
+Papalencyclicals.net (CF edition)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 8a87a1b8
+رُوجع التاريخ.
+@ b1cc8205
+<strong>C24</strong>
+@ dc4e08a4
+ادعاء
+@ 2b6cc240
+إعلان الاتحاد في آيا صوفيا في 12 كانون الأول 1452؛ رُفض سنة 1484
+@ 86d81f01
+<a href="#ix-4">ليون (1274) وفلورنسا (1439) وسقوط القسطنطينية</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 6db3cb34
+<strong>C25</strong>
+@ dc4e08a4
+ادعاء
+@ ab24b37b
+إعلان 1965: الحرمان استهدف أشخاصًا لا كنائس؛ ولا ينهي الانشقاق
+@ aca4c16e
+<a href="#ix-5">نحو المصالحة (1964–2026)</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ 2d440529
+<strong>C26</strong>
+@ dc4e08a4
+ادعاء
+@ 06ef04ed
+إعلان 1994 لا يقيم شركة كاملة
+@ 69803cef
+<a href="#v-5">الحوارات الكريستولوجية الحديثة</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ 43b40d2b
+<strong>C27</strong>
+@ dc4e08a4
+ادعاء
+@ 8eb31dec
+لاون الرابع عشر وبرثلماوس في إزنيق في 28 تشرين الثاني 2025؛ الإعلان في 29 تشرين الثاني 2025
+@ aca4c16e
+<a href="#ix-5">نحو المصالحة (1964–2026)</a>
+@ 4fdcc523
+vatican.va; news reports
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ ec5e8e17
+<strong>C28</strong>
+@ dc4e08a4
+ادعاء
+@ 5361b4b7
+لجنة التنسيق، بانونهالما، حزيران 2026: مسودة العصمة تحتاج إلى مراجعة
+@ 8c1a3ec4
+<a href="#vii-6">الأولية والسلطة العليا والحوار الحديث</a>
+@ 54f61f8e
+christianunity.va communiqué
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ cd867000
+<strong>C29</strong>
+@ dc4e08a4
+ادعاء
+@ 1c442824
+اللجنة الكاثوليكية–الآشورية، الجلسة العامة السابعة عشرة، 27–28 تشرين الأول 2025
+@ 69803cef
+<a href="#v-5">الحوارات الكريستولوجية الحديثة</a>
+@ d59fe296
+christianunity.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ b7c289a0
+<strong>C30</strong>
+@ dc4e08a4
+ادعاء
+@ d4863295
+اللجنة التنفيذية الكاثوليكية–الأرثوذكسية الشرقية، 12–13 أيار 2026
+@ 69803cef
+<a href="#v-5">الحوارات الكريستولوجية الحديثة</a>
+@ d59fe296
+christianunity.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ cd4327c4
+<strong>C31</strong>
+@ dc4e08a4
+ادعاء
+@ 5f5d9f6a
+صيغتا كبريانوس، في الوحدة 4، كلتاهما أصيلتان (بيفنو)
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ e045805c
+إجماع لا إطباق.
+@ 291fa207
+<strong>C32</strong>
+@ dc4e08a4
+ادعاء
+@ 985bd349
+الأسقفية الأحادية في روما مشهودة بوضوح منذ نحو منتصف القرن الثاني
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ cb531713
+Lampe 2003; Schatz 1996
+@ 55f27e8a
+<span class="qreg D">متنازع عليه؛ معروض على هذا الأساس</span>
+@ 29540cfe
+موصوف بأنه موضع جدل.
+@ cba38bb4
+<strong>C33</strong>
+@ dc4e08a4
+ادعاء
+@ 441e9a9f
+وجود بطرس وموته في روما
+@ 060e6934
+<a href="#vii-1">كنيسة روما الأولى (نحو 50–260)</a>
+@ c564bcb0
+1 Clem 5; Ign. Rom. 4; Eus. HE 2.25
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ dcdf65f3
+رأي الأغلبية؛ موصوف بأنه إجماع لا واقعة موثّقة.
+@ a2a62bc0
+<strong>Q42</strong>
+@ 5a232fc6
+اقتباس
+@ b470e0fc
+يوسيفوس: «ثلاث مذاهب فلسفية»
+@ 9e59976e
+<a href="#i-4">يهودية الهيكل الثاني: جماعات وأسفار ورجاء</a>
+@ 5e41453f
+Josephus, Ant. 18.1.2; Whiston
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 493a3a4b
+رُوجع على نص Whiston الإلكتروني.
+@ 3804c331
+<strong>Q43</strong>
+@ 5a232fc6
+اقتباس
+@ b0f02ef8
+الشهادة الفلافية (مقاطع)
+@ b032ed11
+<a href="#ii-1">مصادر معرفتنا بيسوع</a>
+@ 647c255a
+Josephus, Ant. 18.3.3; Whiston
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 76af42fe
+رُوجع مقطعان؛ علامة الحذف تُسقط الأسطر المتنازع عليها.
+@ 7646a917
+<strong>Q44</strong>
+@ 5a232fc6
+اقتباس
+@ b2e65cd5
+يوسيفوس عن يعقوب «أخي يسوع الذي يُدعى المسيح»
+@ a2707e37
+<a href="#ii-6">موت يعقوب وبطرس وبولس</a>
+@ 60998137
+Josephus, Ant. 20.9.1; Whiston, via CCEL
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ ae3f2daa
+رُوجع كلمة كلمة مقابل ترجمة Whiston (CCEL). أُبقي الآن البديل الذي وضعه Whiston بين معقوفين، «[أو بعض رفاقه]».
+@ b6986ff9
+<strong>Q45</strong>
+@ 5a232fc6
+اقتباس
+@ 38566123
+تاسيتوس عن المسيح وبيلاطس
+@ b032ed11
+<a href="#ii-1">مصادر معرفتنا بيسوع</a>
+@ 8513a47d
+Tacitus, Annals 15.44; Church & Brodribb
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 65ca4420
+رُوجع مقطعان على ويكي مصدر؛ وحُدّد المترجم من الطبعة المعتمدة.
+@ ff6c3953
+<strong>Q46</strong>
+@ 5a232fc6
+اقتباس
+@ 2ff5244d
+بابياس عن مرقس مترجمًا لبطرس
+@ b032ed11
+<a href="#ii-1">مصادر معرفتنا بيسوع</a>
+@ 7daacfa6
+Eusebius, HE 3.39.15; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 87c45418
+<strong>Q48</strong>
+@ 5a232fc6
+اقتباس
+@ e5422dc6
+رسالة إقليمس الأولى 5 عن استشهاد بطرس
+@ a2707e37
+<a href="#ii-6">موت يعقوب وبطرس وبولس</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 9e3fd3eb
+<strong>Q49</strong>
+@ 5a232fc6
+اقتباس
+@ 60967bbd
+إغناطيوس: «حيث يكون يسوع المسيح فهناك الكنيسة الجامعة»
+@ f949f04b
+<a href="#iii-1">الآباء الرسوليون</a>
+@ 9b037e69
+Ignatius, Smyrn. 8.2; ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 357d4d69
+<strong>Q50</strong>
+@ 5a232fc6
+اقتباس
+@ 03210aec
+الديداخي 9، الصلاة الإفخارستية
+@ 0f811d38
+<a href="#iii-8">الخدمة والعبادة: من إغناطيوس إلى كبريانوس</a>
+@ 158bc162
+ANF 7
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 38880e2e
+<strong>Q51</strong>
+@ 5a232fc6
+اقتباس
+@ bc800959
+الديداخي 7 عن المعمودية
+@ 6c3f43f7
+<a href="#ii-8">العبادة والخدمة في الجماعات الأولى</a>
+@ 158bc162
+ANF 7
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 3d2c30cb
+<strong>Q52</strong>
+@ 5a232fc6
+اقتباس
+@ 54578676
+يوستينوس: عبادة يوم الأحد
+@ 0d9fcde8
+<a href="#iii-3">المدافعون</a>
+@ 113a07f3
+Justin, 1 Apol. 67; ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 20b5e023
+<strong>Q53</strong>
+@ 5a232fc6
+اقتباس
+@ 63cf7cc2
+يوستينوس: «لا كخبز عادي»
+@ 0f811d38
+<a href="#iii-8">الخدمة والعبادة: من إغناطيوس إلى كبريانوس</a>
+@ 221a40a8
+Justin, 1 Apol. 66; ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ e6ad2bc1
+<strong>Q54</strong>
+@ 5a232fc6
+اقتباس
+@ 75792588
+بوليكاربوس: «ستة وثمانون عامًا»
+@ 76fb482c
+<a href="#iii-2">الاضطهاد والاستشهاد (نحو 100–311)</a>
+@ b198262a
+Mart. Pol. 9.3; ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 4647a723
+<strong>Q55</strong>
+@ 5a232fc6
+اقتباس
+@ 810dec41
+ترتليانوس: «دم المسيحيين بذار»
+@ 76fb482c
+<a href="#iii-2">الاضطهاد والاستشهاد (نحو 100–311)</a>
+@ 62f4c7bc
+Tertullian, Apol. 50.13; ANF 3
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 75cb8f38
+<strong>Q56</strong>
+@ 5a232fc6
+اقتباس
+@ caebfbf7
+ترتليانوس: الوحدة في ثالوث، جوهر واحد
+@ 78ea3a3a
+<a href="#iii-6">ترتليانوس وإكليمنضس وأوريجانس</a>
+@ 67235982
+Tertullian, Adv. Prax. 2; ANF 3
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ e714276e
+<strong>Q57</strong>
+@ 5a232fc6
+اقتباس
+@ d36e6a27
+إيريناوس: الأناجيل الأربعة
+@ f71193f2
+<a href="#ii-9">العهد الجديد: الكتابة والنقل والقانون</a>
+@ 3be5a29c
+Irenaeus, AH 3.11.8; ANF 1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 3ec3c804
+<strong>Q58</strong>
+@ 5a232fc6
+اقتباس
+@ 4d394034
+رسالة أثناسيوس الفصحية 39: «ينابيع الخلاص»
+@ f71193f2
+<a href="#ii-9">العهد الجديد: الكتابة والنقل والقانون</a>
+@ e03c42c0
+NPNF II/4
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ f4dfdfb1
+<strong>Q59</strong>
+@ 5a232fc6
+اقتباس
+@ 999c5253
+هيبوليتس عن نوئيتس
+@ 663da263
+<a href="#iii-7">المونارخية واللوغوس</a>
+@ e3b52a82
+Against Noetus 1; ANF 5
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 12b461d9
+<strong>Q61</strong>
+@ 5a232fc6
+اقتباس
+@ 481877f1
+1 كورنثوس 15: 3–7
+@ 627d3705
+<a href="#ii-3">الصلب والإيمان بالقيامة</a>
+@ ff08847c
+King James Version, eBible.org text (the Bible in this app)
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ f6ab17c3
+رُوجع كلمة كلمة مقابل نص KJV المستعمل في كتاب هذا التطبيق المقدس؛ خُفّضت الحروف الكبيرة في بداية الآيتين 4 و6 لوصل الآيات.
+@ bfe8cec2
+<strong>Q62</strong>
+@ 5a232fc6
+اقتباس
+@ ad6e96e1
+كبريانوس: «الله أبًا له… والكنيسة أمًّا له»
+@ 0f811d38
+<a href="#iii-8">الخدمة والعبادة: من إغناطيوس إلى كبريانوس</a>
+@ 6326272b
+Cyprian, De unit. 6; ANF 5
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ b1d9361d
+رُوجع أيضًا: في الوحدة 5 («الأسقفية واحدة…»).
+@ 2e8c7bd7
+<strong>C34</strong>
+@ dc4e08a4
+ادعاء
+@ b529e21b
+نقش بيلاطس المكتشف في قيصرية (1961)
+@ a0d55235
+<a href="#i-6">اليهودية والجليل في زمن يسوع</a>
+@ 238dc9aa
+Archaeological publication; scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 77aa51a7
+<strong>C35</strong>
+@ dc4e08a4
+ادعاء
+@ d5d094c8
+ولاية غاليون نحو 51–52 (نقش دلفي)
+@ b6a77c84
+<a href="#ii-5">بولس: الرسالة والرسائل</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ fdc46cb8
+<strong>C36</strong>
+@ dc4e08a4
+ادعاء
+@ ef70a65a
+إحصاء كرنيليوس لإكليروس روما (251)
+@ 0f811d38
+<a href="#iii-8">الخدمة والعبادة: من إغناطيوس إلى كبريانوس</a>
+@ 7f57c445
+Eusebius, HE 6.43.11; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ fc41c2cc
+<strong>C37</strong>
+@ dc4e08a4
+ادعاء
+@ 9bf2630c
+حكم أورليانوس في مبنى كنيسة أنطاكية (272)
+@ 6facad0b
+<a href="#iii-11">كيف كانت الكنيسة منظّمة قبل 313</a>
+@ c7f6f7de
+Eusebius, HE 7.30.19; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 7e356c8f
+<strong>C38</strong>
+@ dc4e08a4
+ادعاء
+@ 94074581
+قائمة أثناسيوس بأسفار العهد الجديد السبعة والعشرين (367)
+@ f71193f2
+<a href="#ii-9">العهد الجديد: الكتابة والنقل والقانون</a>
+@ 6e3ab433
+Festal Letter 39; NPNF II/4
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 885881c5
+<strong>C39</strong>
+@ dc4e08a4
+ادعاء
+@ c24c5ea3
+الصلب نحو 30 أو 33
+@ 9c51ad4b
+<a href="#ii-2">يسوع الناصري: ما يستطيع المؤرخون قوله</a>
+@ da0f3e5b
+Scholarship
+@ 55f27e8a
+<span class="qreg D">متنازع عليه؛ معروض على هذا الأساس</span>
+@ 0132e1af
+كلا التاريخين له من يدافع عنه.
+@ 22c08be0
+<strong>C40</strong>
+@ dc4e08a4
+ادعاء
+@ bc5b96d3
+معظم الشواهد الميثرائية لاحقة للعهد الجديد
+@ 682bac0f
+<a href="#i-5">العالم اليوناني الروماني</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ a0a09acb
+<strong>Q63</strong>
+@ 5a232fc6
+اقتباس
+@ ce7d4b06
+الأكويني: «النعمة لا تهدم الطبيعة بل تكمّلها»
+@ a484d4eb
+<a href="#x-3">السكولاستية والجامعات</a>
+@ b1d09c45
+ST I q.1 a.8 ad 2; English Dominicans
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ 1e9064a8
+<strong>Q64</strong>
+@ 5a232fc6
+اقتباس
+@ 59e1c0a1
+الأكويني: المحرّك الأول
+@ a484d4eb
+<a href="#x-3">السكولاستية والجامعات</a>
+@ 07af0e73
+ST I q.2 a.3
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ da39a3ee
+
+@ ce2aa3f8
+<strong>Q65</strong>
+@ 5a232fc6
+اقتباس
+@ 3ce6850f
+Unam sanctam، الجملة الأخيرة
+@ 8afcf7e0
+<a href="#x-6">الملكية البابوية وأفينيون والانشقاق الغربي والمجمعانية</a>
+@ 72f869cc
+Latin Wikisource; papalencyclicals.net (English)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ ac8bfb76
+رُوجع اللاتيني على ويكي مصدر اللاتيني (الذي يقرأ «definimus»)؛ والعبارة الإنكليزية على papalencyclicals.net.
+@ 5320817a
+<strong>Q66</strong>
+@ 5a232fc6
+اقتباس
+@ 7efc383f
+لوثر، الأطروحة 1 (باللاتينية)
+@ dd162497
+<a href="#xi-2">مارتن لوثر والإصلاح اللوثري</a>
+@ c7f3a7b5
+Latin Wikisource (Disputatio pro declaratione virtutis indulgentiarum)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 74aa33d9
+رُوجع اللاتيني كلمة كلمة على ويكي مصدر اللاتيني، الذي يوحّد الرسم (poenitentiam)؛ والرسم هنا يتبع طبعات 1517. الإنكليزية من هذه الطبعة، ورُوجع معناها مقابل luther.de.
+@ bf173df1
+<strong>Q67</strong>
+@ 5a232fc6
+اقتباس
+@ 9e619c96
+لوثر، الأطروحة 27 (باللاتينية)
+@ dd162497
+<a href="#xi-2">مارتن لوثر والإصلاح اللوثري</a>
+@ c7f3a7b5
+Latin Wikisource (Disputatio pro declaratione virtutis indulgentiarum)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ c6753f81
+كما في Q66 (ويكي مصدر يقرأ «praedicant»).
+@ dd28bfc7
+<strong>Q68</strong>
+@ 5a232fc6
+اقتباس
+@ 578e7ab0
+اعتراف أوغسبورغ، المادة الرابعة
+@ f1d5dc09
+<a href="#xi-6">الجدالات اللاهوتية</a>
+@ b0be1958
+Schaff, Creeds of Christendom 3 (CCEL)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ 8d771645
+<strong>Q69</strong>
+@ 5a232fc6
+اقتباس
+@ 8e9ac056
+ترنتو، الجلسة 6، القانون 9
+@ f1d5dc09
+<a href="#xi-6">الجدالات اللاهوتية</a>
+@ 7373568e
+Waterworth (1848) via papalencyclicals.net
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ c5ac9145
+<strong>Q70</strong>
+@ 5a232fc6
+اقتباس
+@ 47ae19e3
+كالفن، المبادئ 1.1.1
+@ 86f14637
+<a href="#xi-3">زوينغلي وكالفن والتقليد المصلَح</a>
+@ 2a95019e
+Beveridge (1845) via CCEL
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 14a94742
+رُوجعت الجملة كلها مقابل نص CCEL لترجمة Beveridge؛ وأُعيد الحرف الكبير W في «Wisdom».
+@ f9cfa4ac
+<strong>Q71</strong>
+@ 5a232fc6
+اقتباس
+@ 72373792
+البنود التسعة والثلاثون، البند الحادي عشر (مع عبارات من السادس والحادي والعشرين)
+@ 6ca13dd4
+<a href="#xi-5">الإصلاح الإنكليزي</a>
+@ a6990a1a
+Church of England website
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ dc6b2628
+<strong>Q73</strong>
+@ 5a232fc6
+اقتباس
+@ d015c39a
+وسلي: «شعرت بقلبي يتّقد على نحو غريب»
+@ 974cd079
+<a href="#xiv-3">التقوية والميثودية والنهضات</a>
+@ a3e989a7
+Wesley, Journal, 24 May 1738, via CCEL
+@ 7b1b35ae
+<span class="qreg T">رُوجع على نص طبعة</span>
+@ 359d56b2
+رُوجع مقابل نص CCEL ليوميات وسلي.
+@ 26eee0fc
+<strong>C41</strong>
+@ dc4e08a4
+ادعاء
+@ a07625ca
+المسيحيون 2.3 مليار (28.8%) سنة 2020؛ 31% في أفريقيا جنوب الصحراء، 22% في أوروبا
+@ abbec5d8
+<a href="#xv-8">خلافات معاصرة وعدد المسيحيين في العالم</a>
+@ 3958a141
+Pew Research Center (June 2025)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ 12406984
+<strong>C42</strong>
+@ dc4e08a4
+ادعاء
+@ 99183e32
+التصويت النهائي في الفاتيكان الأول 533–2 (18 تموز 1870)
+@ f956344e
+<a href="#xiv-7">المجمع الفاتيكاني الأول ونهاية الدولة البابوية</a>
+@ de516809
+Scholarship (O'Malley 2018)
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 1bc4511d
+<strong>C43</strong>
+@ dc4e08a4
+ادعاء
+@ 60e9a35e
+تراجع غاليليو في 22 حزيران 1633؛ خطاب يوحنا بولس الثاني 1992
+@ f44731e7
+<a href="#xiv-1">العلم وقضية غاليليو</a>
+@ 974cd4d3
+Finocchiaro 1989; scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 1769c7e8
+<strong>C44</strong>
+@ dc4e08a4
+ادعاء
+@ 0ee4af3a
+نحو 12.5 مليون أفريقي حُمّلوا في تجارة الرقيق الأطلسية
+@ 7ecc3a41
+<a href="#xiv-4">الإرساليات والاستعمار والعبودية وإلغاؤها</a>
+@ 368b369f
+Trans-Atlantic Slave Trade Database (Eltis & Richardson)
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 0dd8ea0e
+<strong>C45</strong>
+@ dc4e08a4
+ادعاء
+@ f24bc1b6
+إعدامات محاكم التفتيش الإسبانية بالآلاف القليلة
+@ 486ede7d
+<a href="#x-5">القانون الكنسي والهرطقة ومحاكم التفتيش</a>
+@ 03c04674
+Henningsen; Contreras; Kamen
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ 5af32fda
+الرقم يتوقف على الحقبة والمصدر.
+@ cee95344
+<strong>C46</strong>
+@ dc4e08a4
+ادعاء
+@ 5c9795df
+وليم الصوري عن مونوثيليتية الموارنة (التاريخ 22.8)
+@ b35acd44
+<a href="#xiii-5">كنائس أنطاكية والتقليد الماروني</a>
+@ 3259d82e
+William of Tyre; scholarship
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ 25dedd4f
+معروض إلى جانب التقليد الماروني؛ متنازع عليه.
+@ 399617e8
+<strong>C47</strong>
+@ dc4e08a4
+ادعاء
+@ 2c03fdf3
+المجمع المقدس الكبير حضرته عشر كنائس من أربع عشرة (2016)
+@ 2c357c46
+<a href="#xv-6">الأرثوذكسية في العالم الحديث</a>
+@ 3f5e9dfc
+Scholarship; Church statements
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ 47177ca0
+<strong>C48</strong>
+@ dc4e08a4
+ادعاء
+@ cf748c3f
+23 كنيسة كاثوليكية شرقية ذات حق خاص
+@ 60135554
+<a href="#xiii-6">الكنائس الكاثوليكية الشرقية وعلاقاتها</a>
+@ 4ca8cc2d
+Annuario Pontificio
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ da39a3ee
+
+@ b7dbff1d
+<strong>C49</strong>
+@ dc4e08a4
+ادعاء
+@ 9f8fbc38
+تقديرات أعداد المنتمين إلى التقاليد (الجزء الثالث)
+@ 74c80b06
+<a href="#p3-profiles">لمحات عن التقاليد</a>
+@ 166db2ed
+World bodies; surveys
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ bd0498e8
+لم يُتحقق منه منفردًا؛ مُعلَّم كغير مؤكد في النص.
+@ b8efdafd
+<strong>C50</strong>
+@ dc4e08a4
+ادعاء
+@ 9cd94aae
+صيغة هرمسداس وقّعها البطريرك يوحنا الثاني في 28 آذار 519، ثم معظم الأساقفة الشرقيين
+@ 5ead6764
+<a href="#vii-4">النظرية البابوية من داماسوس إلى غريغوريوس الكبير</a>
+@ 909471ef
+Collectio Avellana (CSEL 35); DH 363–365
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ b6129054
+ذكرت الطبعة 3 رقمًا غير مسند هو 250 أسقفًا؛ صُحّح.
+@ 1f618f88
+<strong>C51</strong>
+@ dc4e08a4
+ادعاء
+@ 8824e9ef
+ترنتو: نحو 30 أسقفًا في الافتتاح؛ 255 موقّعًا في الختام (1563)، نحو 200 منهم أساقفة
+@ eb35ee9b
+<a href="#xii-1">مجمع ترنت (1545–1563)</a>
+@ 3fb736ce
+Tanner, Decrees, vol. 2 (list of signatories); O'Malley 2013
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 629e4889
+قالت الطبعة 3 إن نحو 200 وقّعوا؛ صُحّح.
+@ ab797409
+<strong>C52</strong>
+@ dc4e08a4
+ادعاء
+@ 63a8f1f1
+حرب الثلاثين عامًا: مات ربما خُمس سكان الإمبراطورية (نحو 5 ملايين)
+@ 8ae2a6f1
+<a href="#xii-3">محاكم التفتيش والفهرس والحروب وويستفاليا</a>
+@ 49d2ecd2
+Wilson 2009
+@ ce52254c
+<span class="qreg L">من الأدبيات العلمية؛ لم يُراجع منفردًا</span>
+@ ba0104eb
+ذكرت الطبعة 3 نطاق 20–40% لأسوأ المناطق دون رقم إجمالي؛ صُحّح.
+@ c1a1e996
+<strong>C53</strong>
+@ dc4e08a4
+ادعاء
+@ e7594789
+كنيسة المشرق القديمة: انتُخب كيوركيس الثالث يونان في تشرين الثاني 2022 ورُسم في 9 حزيران 2023؛ الكنيسة الآشورية بقيادة مار آوا الثالث (2021–)
+@ 74c80b06
+<a href="#p3-profiles">لمحات عن التقاليد</a>
+@ b8d2f2d6
+Church announcements as reported at the time
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ f1d16eb1
+<strong>C54</strong>
+@ dc4e08a4
+ادعاء
+@ cbdcf965
+1.406 مليار كاثوليكي معمَّد في نهاية 2023
+@ 74c80b06
+<a href="#p3-profiles">لمحات عن التقاليد</a>
+@ fb43608d
+Annuarium Statisticum Ecclesiae 2023 (Holy See Press Office, 2025)
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ 608e9ac1
+<strong>C55</strong>
+@ dc4e08a4
+ادعاء
+@ deea49a5
+لاتران الرابع، القانون 1 يستعمل اسم المفعول transsubstantiatis
+@ 486ede7d
+<a href="#x-5">القانون الكنسي والهرطقة ومحاكم التفتيش</a>
+@ 02461d8a
+Tanner, Decrees, vol. 1; DH 802; papalencyclicals.net text
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 14511cbb
+قالت الطبعة 3 إن المجمع استعمل مصطلح الاستحالة الجوهرية؛ أُعيدت الصياغة.
+@ 1474b14c
+<strong>C56</strong>
+@ dc4e08a4
+ادعاء
+@ d8a5982d
+Ordinatio sacerdotalis مؤرخة في 22 أيار 1994
+@ abbec5d8
+<a href="#xv-8">خلافات معاصرة وعدد المسيحيين في العالم</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ fc2b5ba9
+<strong>C57</strong>
+@ dc4e08a4
+ادعاء
+@ 26afe2f5
+قائمة الأضاليل (1864)، القضايا 15 و77–80 عن الحرية الدينية والحضارة الحديثة
+@ 539b356d
+<a href="#xiv-2">التنوير والتسامح والثورة</a>
+@ 4bcf1914
+papalencyclicals.net text; DH 2915, 2977–2980
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ 796b3521
+<strong>C58</strong>
+@ dc4e08a4
+ادعاء
+@ d330b21d
+Apostolicae curae (13 أيلول 1896) أعلنت بطلان الرسامات الأنغليكانية
+@ f956344e
+<a href="#xiv-7">المجمع الفاتيكاني الأول ونهاية الدولة البابوية</a>
+@ 99ee6cf1
+papalencyclicals.net text; DH 3315–3319
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ da39a3ee
+
+@ d703a37e
+<strong>C59</strong>
+@ dc4e08a4
+ادعاء
+@ d04a72f2
+مؤلفو مداخل موسوعة ستانفورد المذكورة وتواريخها
+@ a484d4eb
+<a href="#x-3">السكولاستية والجامعات</a>
+@ 78d13076
+plato.stanford.edu
+@ d123ea97
+<span class="qreg O">رُوجع على مصدر رسمي/إلكتروني</span>
+@ 2d0ac936
+الأكويني (Pasnau)، أنسلم (Williams)، لوثر (Leppin)، أوغسطين (Tornau).

@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-threads","n":2,"b":["Biblioteca · Seguir através do tempo","Siga uma pessoa ou um lugar ao longo de toda a história: cada episódio que os nomeia, por ordem, com os parágrafos onde aparecem."],"q":[],"bib":{},"t":"Fios"});

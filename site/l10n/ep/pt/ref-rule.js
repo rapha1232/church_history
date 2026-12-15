@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-rule","n":2,"b":["Rezar · A sua","Uma regra de oração é o conjunto de orações que reza cada dia. Escolha as suas, ponha-as por ordem e reze-as uma a uma. Fica guardada neste dispositivo e entra nas suas cópias de segurança."],"q":[],"bib":{},"t":"A minha regra de oração"});

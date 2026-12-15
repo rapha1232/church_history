@@ -1,0 +1,7 @@
+# ref-tools · español · traducido del inglés con ayuda de IA
+@ title bba2d5e6
+Todo lo que hay en la aplicación
+@ b8100f5b
+Biblioteca
+@ 11d43510
+Cada página y herramienta en una sola lista. Las que aún no has abierto están marcadas, para que nada quede oculto.

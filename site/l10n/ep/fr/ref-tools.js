@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-tools","n":2,"b":["Bibliothèque","Chaque page et chaque outil dans une seule liste. Ceux que vous n’avez pas encore ouverts sont signalés, pour que rien ne reste caché."],"q":[],"bib":{},"t":"Tout ce que contient l’application"});

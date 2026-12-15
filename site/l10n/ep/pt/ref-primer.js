@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-primer","n":2,"b":["Biblioteca · Escritura","Grego, hebraico, latim e siríaco: os alfabetos do Novo Testamento, da Bíblia hebraica, da Vulgata e da Peshitta, as palavras mais frequentes e um primeiro texto para ler."],"q":[],"bib":{},"t":"Introduções às línguas"});

@@ -1,0 +1,7 @@
+# ref-notebook · español · traducido del inglés con ayuda de IA
+@ title 89b01d69
+Mi cuaderno
+@ c7d25344
+Tus subrayados y notas
+@ e3a21370
+Tus subrayados y notas de los episodios y de la Biblia, en un solo lugar. Añade #etiquetas a una nota para agrupar notas. Todo se queda en este dispositivo; expórtalo cuando quieras.

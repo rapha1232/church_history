@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-primer","n":2,"b":["Bibliothèque · Écriture","Grec, hébreu, latin et syriaque : les alphabets du Nouveau Testament, de la Bible hébraïque, de la Vulgate et de la Peshitta, les mots les plus fréquents et un premier texte à lire."],"q":[],"bib":{},"t":"Initiations aux langues"});

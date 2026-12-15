@@ -1,0 +1,1827 @@
+# ref-register · português · traduzido do inglês com ajuda de IA
+@ title 6e1822fe
+Registo de verificação
+@ db1c7845
+Referência
+@ 822aac2a
+Cada citação direta desta edição e uma seleção de afirmações factuais importantes, com a fonte utilizada e o modo como foi verificada. As categorias de estado são definidas de forma estrita. "Conferido com o texto de uma edição" significa que a redação foi comparada com uma edição de domínio público durante a preparação. "Segundo a literatura académica" significa que a afirmação reflete a investigação corrente, mas não foi novamente conferida com uma fonte nesta sessão.
+@ 89f89c02
+ID
+@ 3deb7456
+Tipo
+@ ecdda59a
+Item
+@ 525f61b6
+Onde
+@ 6da13add
+Fonte
+@ bae7d5be
+Estado
+@ 70440046
+Notas
+@ 7fd25d74
+<strong>Q01</strong>
+@ 5a232fc6
+Citação
+@ 218f675d
+O sonho de Constantino; o monograma nos escudos
+@ 77f21a4f
+<a href="#iv-2">A conversão de Constantino</a>
+@ e7fec041
+Lactantius, DMP 44.5; ANF 7 (Fletcher)
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 9683c9e1
+<strong>Q02</strong>
+@ 5a232fc6
+Citação
+@ 464cad85
+Eusébio: cruz de luz, “Vence com isto”
+@ 77f21a4f
+<a href="#iv-2">A conversão de Constantino</a>
+@ ff6a86ca
+Eusebius, VC 1.28; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ a5f97b0a
+<strong>Q03</strong>
+@ 5a232fc6
+Citação
+@ 788d48b2
+Liberdade de seguir a religião que cada um preferir
+@ 6ef3b2a9
+<a href="#iv-3">O chamado Édito de Milão (313)</a>
+@ fd2b8774
+Lactantius, DMP 48.2; ANF 7
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 07471b74
+Frase conferida com o texto do New Advent; as palavras iniciais entre colchetes foram acrescentadas por esta edição.
+@ 22b26dfd
+<strong>Q04</strong>
+@ 5a232fc6
+Citação
+@ 9a24dd9f
+Ário: “o Filho tem um começo”
+@ 6a7c0514
+<a href="#iv-5">Ário e o início da controvérsia</a>
+@ be23e420
+Theodoret, HE 1.4; NPNF II/3
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 011a6d06
+<strong>Q05</strong>
+@ 5a232fc6
+Citação
+@ 23b3f20b
+Credo de Niceia (325)
+@ 3089ff53
+<a href="#iv-6">O caminho para Niceia e o Credo de 325</a>
+@ d4a446e7
+Percival, NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 16294cd5
+<strong>Q06</strong>
+@ 5a232fc6
+Citação
+@ 0d77d727
+“passavam de duzentos e cinquenta”
+@ 3089ff53
+<a href="#iv-6">O caminho para Niceia e o Credo de 325</a>
+@ c3598dfc
+Eusebius, VC 3.8; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ ccb824b9
+<strong>Q07</strong>
+@ 5a232fc6
+Citação
+@ fa763124
+“trezentos e dezoito”
+@ 3089ff53
+<a href="#iv-6">O caminho para Niceia e o Credo de 325</a>
+@ cb09ee4c
+Socrates, HE 1.8; NPNF II/2
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 4a4871c4
+<strong>Q08</strong>
+@ 5a232fc6
+Citação
+@ 50eff27f
+“Ele se fez homem para que nós fôssemos feitos Deus”
+@ dab5d339
+<a href="#iv-7">Depois de Niceia: Atanásio e os partidos (325–361)</a>
+@ 21f77d53
+Athanasius, De Inc. 54.3; NPNF II/4
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ f35a7daa
+<strong>Q09</strong>
+@ 5a232fc6
+Citação
+@ 531a1512
+“o que não foi assumido não foi curado”
+@ 7800e0c6
+<a href="#iv-8">Os capadócios e a linguagem da Trindade</a>
+@ 2956f0e7
+Gregory Naz., Ep. 101; NPNF II/7
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 5e5995da
+<strong>Q10</strong>
+@ 5a232fc6
+Citação
+@ c8e503db
+“a honra prestada à imagem passa ao protótipo”
+@ 7800e0c6
+<a href="#iv-8">Os capadócios e a linguagem da Trindade</a>
+@ 93356988
+Basil, De Sp. S. 18.45; NPNF II/8
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 5572657d
+<strong>Q11</strong>
+@ 5a232fc6
+Citação
+@ 5fd6cd1e
+Credo de 381, artigo sobre o Espírito
+@ bbee3f67
+<a href="#iv-9">Teodósio, 380–381, e o acordo niceno</a>
+@ d4a446e7
+Percival, NPNF II/14
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 5996f9e0
+Conferido em dois trechos com o texto do New Advent.
+@ 8626d3a1
+<strong>Q12</strong>
+@ 5a232fc6
+Citação
+@ e600d0ba
+Constantinopla I, cânon 3
+@ bbee3f67
+<a href="#iv-9">Teodósio, 380–381, e o acordo niceno</a>
+@ 271cce25
+As read at Chalcedon Session 16; NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ a3b6d279
+O texto do cânon na seção de cânones da edição online não estava acessível; verificado pelas atas de Calcedônia e por Sócrates, HE 5,8.
+@ 949a36ea
+<strong>Q13</strong>
+@ 5a232fc6
+Citação
+@ 2674489e
+Anastácio: “Ninguém chame Maria de Theotokos”
+@ 6a1b28f5
+<a href="#iv-11">Nestório, Cirilo e Éfeso (428–433)</a>
+@ f00cd080
+Socrates, HE 7.32; NPNF II/2
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ ee584867
+<strong>Q14</strong>
+@ 5a232fc6
+Citação
+@ 8f6cd11a
+Cirilo, primeiro anátema
+@ 6a1b28f5
+<a href="#iv-11">Nestório, Cirilo e Éfeso (428–433)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ df3a32d4
+<strong>Q15</strong>
+@ 5a232fc6
+Citação
+@ 5244f94c
+Sentença que depõe Nestório
+@ 6a1b28f5
+<a href="#iv-11">Nestório, Cirilo e Éfeso (428–433)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 0c39da6f
+<strong>Q16</strong>
+@ 5a232fc6
+Citação
+@ b534a3b6
+Éfeso, cânon 7
+@ 25a8134e
+<a href="#vi-3">Éfeso (431)</a>
+@ d3490f52
+NPNF II/14 (Percival, 1900), via CCEL
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 54c5b2bb
+Cânon inteiro conferido palavra por palavra com o texto da CCEL de NPNF II/14.
+@ 35849cbe
+<strong>Q17</strong>
+@ 5a232fc6
+Citação
+@ 30a8bdf2
+Fórmula de União (433)
+@ 6a1b28f5
+<a href="#iv-11">Nestório, Cirilo e Éfeso (428–433)</a>
+@ acbc9e3a
+Cyril, Letter to John; NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 37db835d
+<strong>Q18</strong>
+@ 5a232fc6
+Citação
+@ 49f1eea1
+Tomo de Leão: “cada forma faz o que lhe é próprio”
+@ dab709a8
+<a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ bba0ec3c
+Leo, Ep. 28.4; NPNF II/12
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ f1ae946a
+A data (13 de junho de 449) também foi conferida.
+@ 5caf938d
+<strong>Q19</strong>
+@ 5a232fc6
+Citação
+@ 8b1aa020
+“Pedro falou assim por meio de Leão”
+@ dab709a8
+<a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ 9d9e30cc
+Chalcedon Session 2 (Percival); NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 17919478
+A numeração das sessões difere entre edições.
+@ 79d0244a
+<strong>Q20</strong>
+@ 5a232fc6
+Citação
+@ b5815feb
+Definição de Calcedônia (núcleo)
+@ dab709a8
+<a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 7bcaccbb
+<strong>Q21</strong>
+@ 5a232fc6
+Citação
+@ 7dd1d41d
+Calcedônia, cânon 28
+@ d222933d
+<a href="#vi-4">Calcedónia (451)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 8f06d4d1
+<strong>Q22</strong>
+@ 5a232fc6
+Citação
+@ 734fba53
+Calcedônia, cânon 9 (apelações)
+@ d222933d
+<a href="#vi-4">Calcedónia (451)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 74705cab
+<strong>Q23</strong>
+@ 5a232fc6
+Citação
+@ 331f762a
+Leão: “não pode torná-la sé apostólica”
+@ 496bed8e
+<a href="#vii-3">A ascensão de Constantinopla</a>
+@ 8f6c6f8d
+Leo, Ep. 104.3; NPNF II/12
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 6108d703
+<strong>Q24</strong>
+@ 5a232fc6
+Citação
+@ bc644001
+Niceia, cânon 6
+@ 29f452b0
+<a href="#vi-1">Niceia I (325)</a>
+@ d3490f52
+NPNF II/14 (Percival, 1900), via CCEL
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 54c5b2bb
+Cânon inteiro conferido palavra por palavra com o texto da CCEL de NPNF II/14.
+@ 298a5d81
+<strong>Q25</strong>
+@ 5a232fc6
+Citação
+@ f9a4972b
+Sárdica, cânon 3 (apelação a Júlio)
+@ c5062eb6
+<a href="#vi-other">Outros concílios e sínodos do período</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 512c399b
+<strong>Q26</strong>
+@ 5a232fc6
+Citação
+@ fd2d0bff
+1 Clemente 1,1
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ e943925a
+<strong>Q27</strong>
+@ 5a232fc6
+Citação
+@ 4f1821cd
+Inácio, Romanos, saudação
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 5eab8318
+<strong>Q28</strong>
+@ 5a232fc6
+Citação
+@ bebbbb4b
+Ireneu, AH 3,3,2
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 56e00e3f
+Inglês conferido; latim conforme as edições correntes (variante potiorem indicada).
+@ 770c41c8
+<strong>Q29</strong>
+@ 5a232fc6
+Citação
+@ ca60453c
+Editor da ANF: passagem de Cipriano sobre o primado “sem dúvida espúria”
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ 72a599d1
+ANF 5, note to De unit. 4
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ fa1c6a1a
+Citado para ilustrar um juízo editorial ultrapassado.
+@ ef861c8e
+<strong>Q30</strong>
+@ 5a232fc6
+Citação
+@ 9ad8af77
+Cipriano: “o costume sem verdade é a velhice do erro”
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ ea75d84e
+Cyprian, Ep. 73.9 (ANF); ANF 5
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 37c13ec8
+<strong>Q31</strong>
+@ 5a232fc6
+Citação
+@ 11f454cf
+Leão: o cuidado da Igreja universal converge para a sé de Pedro
+@ 5ead6764
+<a href="#vii-4">A teoria papal de Dâmaso a Gregório Magno</a>
+@ ccddf2ad
+Leo, Ep. 14.11; NPNF II/12
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ d1955ef2
+<strong>Q32</strong>
+@ 5a232fc6
+Citação
+@ fce2e871
+Gregório I: “Longe as palavras que inflam a vaidade…”
+@ 5ead6764
+<a href="#vii-4">A teoria papal de Dâmaso a Gregório Magno</a>
+@ 586423f8
+Gregory, Reg. 8.29 (NPNF 8.30); NPNF II/12
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 39a64943
+Frases conferidas com o texto do New Advent; as reticências unem frases não contíguas.
+@ 790bfe46
+<strong>Q33</strong>
+@ 5a232fc6
+Citação
+@ 80a24a42
+Constantinopla III: duas vontades naturais
+@ 37e09849
+<a href="#vi-6">Constantinopla III (680–681)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 60ac4c7e
+<strong>Q34</strong>
+@ 5a232fc6
+Citação
+@ fe1b4446
+Constantinopla III: rejeição da carta de Honório
+@ 37e09849
+<a href="#vi-6">Constantinopla III (680–681)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 9bcc3de6
+Citado em paráfrase com uma frase curta.
+@ c9ee3747
+<strong>Q35</strong>
+@ 5a232fc6
+Citação
+@ 2e7fc538
+Niceia II: a honra passa ao protótipo
+@ 06f5b890
+<a href="#vi-7">Niceia II (787)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ d520779a
+<strong>Q36</strong>
+@ 5a232fc6
+Citação
+@ 27b44790
+Constantinopla II, anátema 12
+@ 2aa44979
+<a href="#vi-5">Constantinopla II (553)</a>
+@ 7d35bc17
+NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 5cc09654
+<strong>Q37</strong>
+@ 5a232fc6
+Citação
+@ 9884ea4d
+Declaração de 1965: “apagar da memória e do meio da Igreja”
+@ aca4c16e
+<a href="#ix-5">Rumo à reconciliação (1964–2026)</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ a206e8da
+Citação curta de texto protegido por direitos autorais.
+@ 06297120
+<strong>Q38</strong>
+@ 5a232fc6
+Citação
+@ 4bac1e2a
+Declaração de 1994: “legitimidade e retidão dessas expressões”
+@ 69803cef
+<a href="#v-5">Os diálogos cristológicos modernos</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ a206e8da
+Citação curta de texto protegido por direitos autorais.
+@ dbf3f94c
+<strong>Q39</strong>
+@ 5a232fc6
+Citação
+@ ba967fd8
+Declaração de 2025: Niceia, “um acontecimento providencial de unidade”
+@ 29f452b0
+<a href="#vi-1">Niceia I (325)</a>
+@ 70fb5da2
+Official text: Joint Declaration of Leo XIV and Bartholomew I, 29 November 2025 (vatican.va)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 2d262921
+Conferido com o texto oficial em vatican.va durante a revisão da edição 4.
+@ 43bf3d11
+<strong>Q40</strong>
+@ 5a232fc6
+Citação
+@ 239b7dd3
+Gelásio, Duo quippe sunt
+@ 5ead6764
+<a href="#vii-4">A teoria papal de Dâmaso a Gregório Magno</a>
+@ 0f9eca24
+Ep. 12.2 (Thiel 1868, pp. 350–351)
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 311d23cd
+Latim conferido com a digitalização do Internet Archive de Thiel, Epistolae Romanorum Pontificum I (1868), ep. 12 n. 2. O inglês é tradução desta edição.
+@ 5a92ed6c
+<strong>Q41</strong>
+@ 5a232fc6
+Citação
+@ f8500d94
+Leão: “non iudicio, sed latrocinio”
+@ dab709a8
+<a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ d5f689b6
+Leo, Ep. 95.2 (Ballerini ed., 1753)
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ f5924a4e
+Latim conferido com a digitalização do Internet Archive da edição Ballerini das obras de Leão (“in illo Ephesino non judicio, sed latrocinio”); grafia i/j normalizada.
+@ 2312bdc3
+<strong>C01</strong>
+@ dc4e08a4
+Afirmação
+@ 2707e024
+Batalha da Ponte Mílvia, 28 de outubro de 312
+@ 77f21a4f
+<a href="#iv-2">A conversão de Constantino</a>
+@ a8044c75
+Lactantius DMP 44.4
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 9441d70c
+Texto do Corpus conferido (“sexto das calendas de novembro”).
+@ 5dfbb65a
+<strong>C02</strong>
+@ dc4e08a4
+Afirmação
+@ 0d31b42d
+O “Édito de Milão” é uma carta de Licínio publicada em junho de 313
+@ 6ef3b2a9
+<a href="#iv-3">O chamado Édito de Milão (313)</a>
+@ 2d50e892
+Lactantius DMP 48; Eusebius HE 10.5
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 3f710669
+Expressão da data (“idos de junho”) conferida; a interpretação é consenso acadêmico.
+@ cd29c014
+<strong>C03</strong>
+@ dc4e08a4
+Afirmação
+@ 85ee8114
+Cunctos populos, promulgado em 27/28 de fevereiro de 380
+@ bbee3f67
+<a href="#iv-9">Teodósio, 380–381, e o acordo niceno</a>
+@ 8ec9a739
+CTh 16.1.2
+@ c6cc0d02
+<span class="qreg S">Texto/referência padrão; não reconferido</span>
+@ 0347e376
+Data corrente; não reconferida numa edição.
+@ fc23bc88
+<strong>C04</strong>
+@ dc4e08a4
+Afirmação
+@ 825aa3f1
+Nenhum bispo ocidental em Constantinopla 381
+@ bbee3f67
+<a href="#iv-9">Teodósio, 380–381, e o acordo niceno</a>
+@ 82d5f15b
+Acts/subscription lists; scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ f93c0702
+<strong>C05</strong>
+@ dc4e08a4
+Afirmação
+@ 73dd7929
+Éfeso abriu em 22 de junho de 431 antes de João de Antioquia chegar
+@ 6a1b28f5
+<a href="#iv-11">Nestório, Cirilo e Éfeso (428–433)</a>
+@ 46901127
+Acts of Ephesus; Price & Graumann 2020
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 90d6f212
+<strong>C06</strong>
+@ dc4e08a4
+Afirmação
+@ 8dd2788b
+Presença em Calcedônia c. 350–370 (tradição: 630)
+@ dab709a8
+<a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ 52ecb80d
+Price & Gaddis 2005
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ cebe3fd4
+<strong>C07</strong>
+@ dc4e08a4
+Afirmação
+@ ca4919c2
+“Em” versus “de” duas naturezas na Definição de Calcedônia
+@ dab709a8
+<a href="#iv-12">De Eutiques a Calcedónia (448–451)</a>
+@ 749b9ef3
+Percival's note; scholarship
+@ 55f27e8a
+<span class="qreg D">Contestado; apresentado como tal</span>
+@ b7536656
+Apresentado como discutido.
+@ 09dcb6ac
+<strong>C08</strong>
+@ dc4e08a4
+Afirmação
+@ c4b710c1
+O sínodo de 410 reconhece o católico de Selêucia-Ctesifonte
+@ 8e4c69cf
+<a href="#v-1">A Igreja do Oriente</a>
+@ 82af39e3
+Synodicon Orientale (Chabot 1902)
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 0d5274cc
+<strong>C09</strong>
+@ dc4e08a4
+Afirmação
+@ 4381387f
+O sínodo de 424 declara o católico não sujeito aos bispos ocidentais
+@ 8e4c69cf
+<a href="#v-1">A Igreja do Oriente</a>
+@ 184a9ece
+Synodicon Orientale
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ c2aca7ed
+<strong>C10</strong>
+@ dc4e08a4
+Afirmação
+@ eeec8f1a
+Estela de Xi'an erguida em 781; Alopen chega em 635
+@ 8e4c69cf
+<a href="#v-1">A Igreja do Oriente</a>
+@ 35301bcb
+Stele text (Legge 1888)
+@ c6cc0d02
+<span class="qreg S">Texto/referência padrão; não reconferido</span>
+@ da39a3ee
+
+@ 32d3b0a1
+<strong>C11</strong>
+@ dc4e08a4
+Afirmação
+@ 0d2847a6
+Jacó Baradeu consagrado c. 542/3
+@ 9b48a43c
+<a href="#v-2">O pós-Calcedónia e as Igrejas ortodoxas orientais</a>
+@ ff1a2c02
+John of Ephesus; Menze 2008
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ 5a4ffebb
+Os números de ordenações são inflados nas fontes.
+@ 0aa3a268
+<strong>C12</strong>
+@ dc4e08a4
+Afirmação
+@ 1392b96a
+Sínodos armênios de Dvin, 506 e c. 555
+@ 9b48a43c
+<a href="#v-2">O pós-Calcedónia e as Igrejas ortodoxas orientais</a>
+@ f5ad414b
+Garsoïan 1999
+@ 55f27e8a
+<span class="qreg D">Contestado; apresentado como tal</span>
+@ b46ac8d5
+Datas e conteúdo debatidos.
+@ 9dadcb81
+<strong>C13</strong>
+@ dc4e08a4
+Afirmação
+@ 4d6479f9
+Patriarcado etíope, 1959; autocefalia eritreia, anos 1990
+@ 9b48a43c
+<a href="#v-2">O pós-Calcedónia e as Igrejas ortodoxas orientais</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 5627516b
+<strong>C14</strong>
+@ dc4e08a4
+Afirmação
+@ 71b6bde2
+Constantinopla III condena Honório
+@ 37e09849
+<a href="#vi-6">Constantinopla III (680–681)</a>
+@ ac5e6847
+Session 13 sentence; NPNF II/14
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 2c46e1bd
+<strong>C15</strong>
+@ dc4e08a4
+Afirmação
+@ 2d8c787f
+Niceia II com a presença de c. 350 bispos
+@ 06f5b890
+<a href="#vi-7">Niceia II (787)</a>
+@ dfa24684
+Scholarship; Price 2018
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 91e9108f
+<strong>C16</strong>
+@ dc4e08a4
+Afirmação
+@ 55f6f797
+Os escudos de prata de Leão III com o credo sem Filioque
+@ d46723b0
+<a href="#viii-5">O Filioque</a>
+@ 93d48fe4
+Liber Pontificalis (Leo III)
+@ c6cc0d02
+<span class="qreg S">Texto/referência padrão; não reconferido</span>
+@ 504f8bdc
+Não reconferido com a edição do LP.
+@ 0b6a73b9
+<strong>C17</strong>
+@ dc4e08a4
+Afirmação
+@ 5dc2486a
+O Filioque é cantado pela primeira vez em Roma em 1014
+@ d46723b0
+<a href="#viii-5">O Filioque</a>
+@ 280b1649
+Berno of Reichenau
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ ec297b97
+<strong>C18</strong>
+@ dc4e08a4
+Afirmação
+@ 6bdc1c36
+Dvornik: o “segundo cisma de Fócio” é lendário
+@ 7cd05416
+<a href="#viii-6">Fócio, a Bulgária e a crise do século IX</a>
+@ 23016858
+Dvornik 1948
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ 39c6a1ad
+Hoje é a visão de consenso.
+@ 5b866fb0
+<strong>C19</strong>
+@ dc4e08a4
+Afirmação
+@ f86be38a
+Leão IX morreu em 19 de abril de 1054; a bula foi depositada em 16 de julho de 1054
+@ bcdbec3b
+<a href="#ix-2">Os acontecimentos de julho de 1054</a>
+@ 60b612ea
+Will 1861; Bayer 2002
+@ c6cc0d02
+<span class="qreg S">Texto/referência padrão; não reconferido</span>
+@ da39a3ee
+
+@ 6f1b0dfb
+<strong>C20</strong>
+@ dc4e08a4
+Afirmação
+@ 17e40444
+O sínodo de Cerulário anatematizou os legados, não o papa
+@ bcdbec3b
+<a href="#ix-2">Os acontecimentos de julho de 1054</a>
+@ d9238d94
+Semeioma (Will 1861)
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 327899b2
+<strong>C21</strong>
+@ dc4e08a4
+Afirmação
+@ 86caba5c
+O sínodo de 1089 não achou registro de ruptura canônica
+@ 325053f8
+<a href="#ix-3">Depois de 1054: as cruzadas e o saque de Constantinopla</a>
+@ 0fb3e9bd
+Holtzmann 1928
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 3722a113
+<strong>C22</strong>
+@ dc4e08a4
+Afirmação
+@ 2c180aa2
+Saque de Constantinopla, 12–13 de abril de 1204
+@ 325053f8
+<a href="#ix-3">Depois de 1054: as cruzadas e o saque de Constantinopla</a>
+@ 6b35424b
+Choniates; Villehardouin
+@ c6cc0d02
+<span class="qreg S">Texto/referência padrão; não reconferido</span>
+@ da39a3ee
+
+@ 626beb05
+<strong>C23</strong>
+@ dc4e08a4
+Afirmação
+@ 1da4882e
+União de Florença promulgada em 6 de julho de 1439
+@ 86d81f01
+<a href="#ix-4">Lyon (1274), Florença (1439) e a queda de Constantinopla</a>
+@ c8f9bf65
+Papalencyclicals.net (CF edition)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 8a87a1b8
+Data conferida.
+@ b1cc8205
+<strong>C24</strong>
+@ dc4e08a4
+Afirmação
+@ 2b6cc240
+União proclamada em Santa Sofia em 12 de dezembro de 1452; repudiada em 1484
+@ 86d81f01
+<a href="#ix-4">Lyon (1274), Florença (1439) e a queda de Constantinopla</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 6db3cb34
+<strong>C25</strong>
+@ dc4e08a4
+Afirmação
+@ ab24b37b
+Declaração de 1965: as censuras visavam pessoas, não Igrejas; não encerra o cisma
+@ aca4c16e
+<a href="#ix-5">Rumo à reconciliação (1964–2026)</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ 2d440529
+<strong>C26</strong>
+@ dc4e08a4
+Afirmação
+@ 06ef04ed
+A declaração de 1994 não estabelece a plena comunhão
+@ 69803cef
+<a href="#v-5">Os diálogos cristológicos modernos</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ 43b40d2b
+<strong>C27</strong>
+@ dc4e08a4
+Afirmação
+@ 8eb31dec
+Leão XIV e Bartolomeu em İznik, 28 nov. 2025; declaração de 29 nov. 2025
+@ aca4c16e
+<a href="#ix-5">Rumo à reconciliação (1964–2026)</a>
+@ 4fdcc523
+vatican.va; news reports
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ ec5e8e17
+<strong>C28</strong>
+@ dc4e08a4
+Afirmação
+@ 5361b4b7
+Comitê de Coordenação, Pannonhalma, junho de 2026: o rascunho sobre a infalibilidade precisa de revisão
+@ 8c1a3ec4
+<a href="#vii-6">Primado, supremacia e o diálogo moderno</a>
+@ 54f61f8e
+christianunity.va communiqué
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ cd867000
+<strong>C29</strong>
+@ dc4e08a4
+Afirmação
+@ 1c442824
+Comissão católico-assíria, 17.ª plenária, 27–28 out. 2025
+@ 69803cef
+<a href="#v-5">Os diálogos cristológicos modernos</a>
+@ d59fe296
+christianunity.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ b7c289a0
+<strong>C30</strong>
+@ dc4e08a4
+Afirmação
+@ d4863295
+Comitê Executivo católico-ortodoxo oriental, 12–13 de maio de 2026
+@ 69803cef
+<a href="#v-5">Os diálogos cristológicos modernos</a>
+@ d59fe296
+christianunity.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ cd4327c4
+<strong>C31</strong>
+@ dc4e08a4
+Afirmação
+@ 5f5d9f6a
+As duas versões de Cipriano, De unitate 4, são autênticas (Bévenot)
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ e045805c
+Consenso, não unanimidade.
+@ 291fa207
+<strong>C32</strong>
+@ dc4e08a4
+Afirmação
+@ 985bd349
+Monoepiscopado em Roma claramente atestado desde meados do século II
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ cb531713
+Lampe 2003; Schatz 1996
+@ 55f27e8a
+<span class="qreg D">Contestado; apresentado como tal</span>
+@ 29540cfe
+Apresentado como debatido.
+@ cba38bb4
+<strong>C33</strong>
+@ dc4e08a4
+Afirmação
+@ 441e9a9f
+Presença e morte de Pedro em Roma
+@ 060e6934
+<a href="#vii-1">A Igreja de Roma primitiva (c. 50–260)</a>
+@ c564bcb0
+1 Clem 5; Ign. Rom. 4; Eus. HE 2.25
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ dcdf65f3
+Visão majoritária; apresentada como consenso, não como fato documentado.
+@ a2a62bc0
+<strong>Q42</strong>
+@ 5a232fc6
+Citação
+@ b470e0fc
+Josefo: “três escolas de filosofia”
+@ 9e59976e
+<a href="#i-4">O judaísmo do Segundo Templo: grupos, escrituras, esperanças</a>
+@ 5e41453f
+Josephus, Ant. 18.1.2; Whiston
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 493a3a4b
+Conferido com o texto online de Whiston.
+@ 3804c331
+<strong>Q43</strong>
+@ 5a232fc6
+Citação
+@ b0f02ef8
+Testimonium Flavianum (trechos)
+@ b032ed11
+<a href="#ii-1">As fontes sobre Jesus</a>
+@ 647c255a
+Josephus, Ant. 18.3.3; Whiston
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 76af42fe
+Dois trechos conferidos; as reticências omitem linhas discutidas.
+@ 7646a917
+<strong>Q44</strong>
+@ 5a232fc6
+Citação
+@ b2e65cd5
+Josefo sobre Tiago, “o irmão de Jesus, chamado Cristo”
+@ a2707e37
+<a href="#ii-6">A morte de Tiago, Pedro e Paulo</a>
+@ 60998137
+Josephus, Ant. 20.9.1; Whiston, via CCEL
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ ae3f2daa
+Conferido palavra por palavra com a tradução de Whiston (CCEL). A alternativa entre colchetes do próprio Whiston, “[ou, alguns de seus companheiros]”, agora é mantida.
+@ b6986ff9
+<strong>Q45</strong>
+@ 5a232fc6
+Citação
+@ 38566123
+Tácito sobre Cristo e Pilatos
+@ b032ed11
+<a href="#ii-1">As fontes sobre Jesus</a>
+@ 8513a47d
+Tacitus, Annals 15.44; Church & Brodribb
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 65ca4420
+Dois trechos conferidos no Wikisource; tradutor identificado pela edição corrente.
+@ ff6c3953
+<strong>Q46</strong>
+@ 5a232fc6
+Citação
+@ 2ff5244d
+Papias sobre Marcos como intérprete de Pedro
+@ b032ed11
+<a href="#ii-1">As fontes sobre Jesus</a>
+@ 7daacfa6
+Eusebius, HE 3.39.15; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 87c45418
+<strong>Q48</strong>
+@ 5a232fc6
+Citação
+@ e5422dc6
+1 Clemente 5 sobre o martírio de Pedro
+@ a2707e37
+<a href="#ii-6">A morte de Tiago, Pedro e Paulo</a>
+@ 4fdce6b6
+ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 9e3fd3eb
+<strong>Q49</strong>
+@ 5a232fc6
+Citação
+@ 60967bbd
+Inácio: “onde está Jesus Cristo, aí está a Igreja católica”
+@ f949f04b
+<a href="#iii-1">Os Padres apostólicos</a>
+@ 9b037e69
+Ignatius, Smyrn. 8.2; ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 357d4d69
+<strong>Q50</strong>
+@ 5a232fc6
+Citação
+@ 03210aec
+Didaqué 9, oração eucarística
+@ 0f811d38
+<a href="#iii-8">Ministério e culto: de Inácio a Cipriano</a>
+@ 158bc162
+ANF 7
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 38880e2e
+<strong>Q51</strong>
+@ 5a232fc6
+Citação
+@ bc800959
+Didaqué 7 sobre o batismo
+@ 6c3f43f7
+<a href="#ii-8">Culto e ministério nas primeiras comunidades</a>
+@ 158bc162
+ANF 7
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 3d2c30cb
+<strong>Q52</strong>
+@ 5a232fc6
+Citação
+@ 54578676
+Justino: o culto dominical
+@ 0d9fcde8
+<a href="#iii-3">Os apologistas</a>
+@ 113a07f3
+Justin, 1 Apol. 67; ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 20b5e023
+<strong>Q53</strong>
+@ 5a232fc6
+Citação
+@ 63cf7cc2
+Justino: “não como pão comum”
+@ 0f811d38
+<a href="#iii-8">Ministério e culto: de Inácio a Cipriano</a>
+@ 221a40a8
+Justin, 1 Apol. 66; ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ e6ad2bc1
+<strong>Q54</strong>
+@ 5a232fc6
+Citação
+@ 75792588
+Policarpo: “Oitenta e seis anos”
+@ 76fb482c
+<a href="#iii-2">Perseguição e martírio (c. 100–311)</a>
+@ b198262a
+Mart. Pol. 9.3; ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 4647a723
+<strong>Q55</strong>
+@ 5a232fc6
+Citação
+@ 810dec41
+Tertuliano: “o sangue dos cristãos é semente”
+@ 76fb482c
+<a href="#iii-2">Perseguição e martírio (c. 100–311)</a>
+@ 62f4c7bc
+Tertullian, Apol. 50.13; ANF 3
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 75cb8f38
+<strong>Q56</strong>
+@ 5a232fc6
+Citação
+@ caebfbf7
+Tertuliano: a unidade em trindade, uma substância
+@ 78ea3a3a
+<a href="#iii-6">Tertuliano, Clemente e Orígenes</a>
+@ 67235982
+Tertullian, Adv. Prax. 2; ANF 3
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ e714276e
+<strong>Q57</strong>
+@ 5a232fc6
+Citação
+@ d36e6a27
+Ireneu: os quatro Evangelhos
+@ f71193f2
+<a href="#ii-9">O Novo Testamento: redação, transmissão e cânone</a>
+@ 3be5a29c
+Irenaeus, AH 3.11.8; ANF 1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 3ec3c804
+<strong>Q58</strong>
+@ 5a232fc6
+Citação
+@ 4d394034
+Carta festal 39 de Atanásio: “fontes de salvação”
+@ f71193f2
+<a href="#ii-9">O Novo Testamento: redação, transmissão e cânone</a>
+@ e03c42c0
+NPNF II/4
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ f4dfdfb1
+<strong>Q59</strong>
+@ 5a232fc6
+Citação
+@ 999c5253
+Hipólito sobre Noeto
+@ 663da263
+<a href="#iii-7">O monarquianismo e o Logos</a>
+@ e3b52a82
+Against Noetus 1; ANF 5
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 12b461d9
+<strong>Q61</strong>
+@ 5a232fc6
+Citação
+@ 481877f1
+1 Coríntios 15,3–7
+@ 627d3705
+<a href="#ii-3">A crucificação e a fé na ressurreição</a>
+@ ff08847c
+King James Version, eBible.org text (the Bible in this app)
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ f6ab17c3
+Conferido palavra por palavra com o texto KJV usado na Bíblia deste app; maiúsculas no início dos versículos 4 e 6 passadas a minúsculas para unir os versículos.
+@ bfe8cec2
+<strong>Q62</strong>
+@ 5a232fc6
+Citação
+@ ad6e96e1
+Cipriano: “Deus por Pai… a Igreja por mãe”
+@ 0f811d38
+<a href="#iii-8">Ministério e culto: de Inácio a Cipriano</a>
+@ 6326272b
+Cyprian, De unit. 6; ANF 5
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ b1d9361d
+Também conferido: De unit. 5 (“o episcopado é um…”).
+@ 2e8c7bd7
+<strong>C34</strong>
+@ dc4e08a4
+Afirmação
+@ b529e21b
+Inscrição de Pilatos achada em Cesareia (1961)
+@ a0d55235
+<a href="#i-6">Judeia e Galileia no tempo de Jesus</a>
+@ 238dc9aa
+Archaeological publication; scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 77aa51a7
+<strong>C35</strong>
+@ dc4e08a4
+Afirmação
+@ d5d094c8
+Proconsulado de Galião c. 51–52 (inscrição de Delfos)
+@ b6a77c84
+<a href="#ii-5">Paulo: missão e cartas</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ fdc46cb8
+<strong>C36</strong>
+@ dc4e08a4
+Afirmação
+@ ef70a65a
+Contagem de Cornélio do clero romano (251)
+@ 0f811d38
+<a href="#iii-8">Ministério e culto: de Inácio a Cipriano</a>
+@ 7f57c445
+Eusebius, HE 6.43.11; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ fc41c2cc
+<strong>C37</strong>
+@ dc4e08a4
+Afirmação
+@ 9bf2630c
+Decisão de Aureliano sobre a igreja de Antioquia (272)
+@ 6facad0b
+<a href="#iii-11">Como se organizava a Igreja antes de 313</a>
+@ c7f6f7de
+Eusebius, HE 7.30.19; NPNF II/1
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 7e356c8f
+<strong>C38</strong>
+@ dc4e08a4
+Afirmação
+@ 94074581
+Lista de Atanásio de 27 livros do NT (367)
+@ f71193f2
+<a href="#ii-9">O Novo Testamento: redação, transmissão e cânone</a>
+@ 6e3ab433
+Festal Letter 39; NPNF II/4
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 885881c5
+<strong>C39</strong>
+@ dc4e08a4
+Afirmação
+@ c24c5ea3
+Crucificação c. 30 ou 33
+@ 9c51ad4b
+<a href="#ii-2">Jesus de Nazaré: o que os historiadores podem dizer</a>
+@ da0f3e5b
+Scholarship
+@ 55f27e8a
+<span class="qreg D">Contestado; apresentado como tal</span>
+@ 0132e1af
+Ambas as datas são defendidas.
+@ 22c08be0
+<strong>C40</strong>
+@ dc4e08a4
+Afirmação
+@ bc5b96d3
+A maior parte das evidências mitraicas é posterior ao Novo Testamento
+@ 682bac0f
+<a href="#i-5">O mundo greco-romano</a>
+@ da0f3e5b
+Scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ a0a09acb
+<strong>Q63</strong>
+@ 5a232fc6
+Citação
+@ ce7d4b06
+Tomás de Aquino: “a graça não destrói a natureza, mas a aperfeiçoa”
+@ a484d4eb
+<a href="#x-3">A escolástica e as universidades</a>
+@ b1d09c45
+ST I q.1 a.8 ad 2; English Dominicans
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ 1e9064a8
+<strong>Q64</strong>
+@ 5a232fc6
+Citação
+@ 59e1c0a1
+Tomás de Aquino: o primeiro motor
+@ a484d4eb
+<a href="#x-3">A escolástica e as universidades</a>
+@ 07af0e73
+ST I q.2 a.3
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ da39a3ee
+
+@ ce2aa3f8
+<strong>Q65</strong>
+@ 5a232fc6
+Citação
+@ 3ce6850f
+Unam sanctam, frase final
+@ 8afcf7e0
+<a href="#x-6">Monarquia papal, Avinhão, o Cisma do Ocidente e o conciliarismo</a>
+@ 72f869cc
+Latin Wikisource; papalencyclicals.net (English)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ ac8bfb76
+Latim conferido com o Wikisource latino (que lê “definimus”); frase inglesa conferida com papalencyclicals.net.
+@ 5320817a
+<strong>Q66</strong>
+@ 5a232fc6
+Citação
+@ 7efc383f
+Lutero, tese 1 (latim)
+@ dd162497
+<a href="#xi-2">Martinho Lutero e a Reforma luterana</a>
+@ c7f3a7b5
+Latin Wikisource (Disputatio pro declaratione virtutis indulgentiarum)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 74aa33d9
+Latim conferido palavra por palavra com o Wikisource latino, que normaliza a grafia (poenitentiam); a grafia aqui segue as impressões de 1517. Inglês desta edição, conferido no sentido com luther.de.
+@ bf173df1
+<strong>Q67</strong>
+@ 5a232fc6
+Citação
+@ 9e619c96
+Lutero, tese 27 (latim)
+@ dd162497
+<a href="#xi-2">Martinho Lutero e a Reforma luterana</a>
+@ c7f3a7b5
+Latin Wikisource (Disputatio pro declaratione virtutis indulgentiarum)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ c6753f81
+Como Q66 (o Wikisource lê “praedicant”).
+@ dd28bfc7
+<strong>Q68</strong>
+@ 5a232fc6
+Citação
+@ 578e7ab0
+Confissão de Augsburgo, art. IV
+@ f1d5dc09
+<a href="#xi-6">As disputas teológicas</a>
+@ b0be1958
+Schaff, Creeds of Christendom 3 (CCEL)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ 8d771645
+<strong>Q69</strong>
+@ 5a232fc6
+Citação
+@ 8e9ac056
+Trento, sessão 6, cânon 9
+@ f1d5dc09
+<a href="#xi-6">As disputas teológicas</a>
+@ 7373568e
+Waterworth (1848) via papalencyclicals.net
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ c5ac9145
+<strong>Q70</strong>
+@ 5a232fc6
+Citação
+@ 47ae19e3
+Calvino, Institutas 1,1,1
+@ 86f14637
+<a href="#xi-3">Zwinglio, Calvino e a tradição reformada</a>
+@ 2a95019e
+Beveridge (1845) via CCEL
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 14a94742
+Frase inteira conferida com o texto da CCEL da tradução de Beveridge; restaurado o W maiúsculo de “Wisdom”.
+@ f9cfa4ac
+<strong>Q71</strong>
+@ 5a232fc6
+Citação
+@ 72373792
+Trinta e Nove Artigos, art. XI (com frases de VI e XXI)
+@ 6ca13dd4
+<a href="#xi-5">A Reforma inglesa</a>
+@ a6990a1a
+Church of England website
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ dc6b2628
+<strong>Q73</strong>
+@ 5a232fc6
+Citação
+@ d015c39a
+Wesley: “senti meu coração estranhamente aquecido”
+@ 974cd079
+<a href="#xiv-3">Pietismo, metodismo e os despertares</a>
+@ a3e989a7
+Wesley, Journal, 24 May 1738, via CCEL
+@ 7b1b35ae
+<span class="qreg T">Conferido com o texto de uma edição</span>
+@ 359d56b2
+Conferido com o texto da CCEL do Diário de Wesley.
+@ 26eee0fc
+<strong>C41</strong>
+@ dc4e08a4
+Afirmação
+@ a07625ca
+2,3 bilhões de cristãos (28,8%) em 2020; 31% na África subsaariana, 22% na Europa
+@ abbec5d8
+<a href="#xv-8">Controvérsias atuais e a população cristã mundial</a>
+@ 3958a141
+Pew Research Center (June 2025)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ 12406984
+<strong>C42</strong>
+@ dc4e08a4
+Afirmação
+@ 99183e32
+Votação final do Vaticano I, 533–2 (18 de julho de 1870)
+@ f956344e
+<a href="#xiv-7">O Concílio Vaticano I e o fim dos Estados Pontifícios</a>
+@ de516809
+Scholarship (O'Malley 2018)
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 1bc4511d
+<strong>C43</strong>
+@ dc4e08a4
+Afirmação
+@ 60e9a35e
+Galileu abjurou em 22 de junho de 1633; discurso de João Paulo II em 1992
+@ f44731e7
+<a href="#xiv-1">A ciência e o caso Galileu</a>
+@ 974cd4d3
+Finocchiaro 1989; scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 1769c7e8
+<strong>C44</strong>
+@ dc4e08a4
+Afirmação
+@ 0ee4af3a
+~12,5 milhões de africanos embarcados no tráfico atlântico
+@ 7ecc3a41
+<a href="#xiv-4">Missões, colonialismo, escravatura e abolição</a>
+@ 368b369f
+Trans-Atlantic Slave Trade Database (Eltis & Richardson)
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 0dd8ea0e
+<strong>C45</strong>
+@ dc4e08a4
+Afirmação
+@ f24bc1b6
+Execuções da Inquisição espanhola na casa de poucos milhares
+@ 486ede7d
+<a href="#x-5">Direito canónico, heresia e inquisições</a>
+@ 03c04674
+Henningsen; Contreras; Kamen
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ 5af32fda
+O número depende do período e da fonte.
+@ cee95344
+<strong>C46</strong>
+@ dc4e08a4
+Afirmação
+@ 5c9795df
+Guilherme de Tiro sobre o monotelismo maronita (História 22,8)
+@ b35acd44
+<a href="#xiii-5">As Igrejas de Antioquia e a tradição maronita</a>
+@ 3259d82e
+William of Tyre; scholarship
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ 25dedd4f
+Apresentado ao lado da tradição maronita; discutido.
+@ 399617e8
+<strong>C47</strong>
+@ dc4e08a4
+Afirmação
+@ 2c03fdf3
+Santo e Grande Concílio com dez de catorze Igrejas (2016)
+@ 2c357c46
+<a href="#xv-6">A ortodoxia no mundo moderno</a>
+@ 3f5e9dfc
+Scholarship; Church statements
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ 47177ca0
+<strong>C48</strong>
+@ dc4e08a4
+Afirmação
+@ cf748c3f
+23 Igrejas católicas orientais sui iuris
+@ 60135554
+<a href="#xiii-6">As Igrejas católicas orientais e as suas relações</a>
+@ 4ca8cc2d
+Annuario Pontificio
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ da39a3ee
+
+@ b7dbff1d
+<strong>C49</strong>
+@ dc4e08a4
+Afirmação
+@ 9f8fbc38
+Estimativas de fiéis das tradições (Parte III)
+@ 74c80b06
+<a href="#p3-profiles">Perfis das tradições</a>
+@ 166db2ed
+World bodies; surveys
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ bd0498e8
+Não verificado individualmente; marcado como incerto no texto.
+@ b8efdafd
+<strong>C50</strong>
+@ dc4e08a4
+Afirmação
+@ 9cd94aae
+Fórmula de Hormisdas assinada pelo patriarca João II em 28 de março de 519, e depois pela maioria dos bispos orientais
+@ 5ead6764
+<a href="#vii-4">A teoria papal de Dâmaso a Gregório Magno</a>
+@ 909471ef
+Collectio Avellana (CSEL 35); DH 363–365
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ b6129054
+A edição 3 dava um número sem fundamento de 250 bispos; corrigido.
+@ 1f618f88
+<strong>C51</strong>
+@ dc4e08a4
+Afirmação
+@ 8824e9ef
+Trento: cerca de 30 bispos na abertura; 255 signatários no encerramento (1563), cerca de 200 deles bispos
+@ eb35ee9b
+<a href="#xii-1">O Concílio de Trento (1545–1563)</a>
+@ 3fb736ce
+Tanner, Decrees, vol. 2 (list of signatories); O'Malley 2013
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 629e4889
+A edição 3 dizia que cerca de 200 assinaram; corrigido.
+@ ab797409
+<strong>C52</strong>
+@ dc4e08a4
+Afirmação
+@ 63a8f1f1
+Guerra dos Trinta Anos: talvez um quinto da população do Império (cerca de 5 milhões) morreu
+@ 8ae2a6f1
+<a href="#xii-3">Inquisição, Índex, guerras e Vestefália</a>
+@ 49d2ecd2
+Wilson 2009
+@ ce52254c
+<span class="qreg L">Segundo a literatura académica; não reconferido individualmente</span>
+@ ba0104eb
+A edição 3 dava uma faixa de 20–40% para as piores regiões sem número global; corrigido.
+@ c1a1e996
+<strong>C53</strong>
+@ dc4e08a4
+Afirmação
+@ e7594789
+Antiga Igreja do Oriente: Gewargis III Younan eleito em nov. 2022, consagrado em 9 de junho de 2023; Igreja Assíria sob Mar Awa III (2021–)
+@ 74c80b06
+<a href="#p3-profiles">Perfis das tradições</a>
+@ b8d2f2d6
+Church announcements as reported at the time
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ f1d16eb1
+<strong>C54</strong>
+@ dc4e08a4
+Afirmação
+@ cbdcf965
+1,406 bilhão de católicos batizados no fim de 2023
+@ 74c80b06
+<a href="#p3-profiles">Perfis das tradições</a>
+@ fb43608d
+Annuarium Statisticum Ecclesiae 2023 (Holy See Press Office, 2025)
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ 608e9ac1
+<strong>C55</strong>
+@ dc4e08a4
+Afirmação
+@ deea49a5
+Latrão IV, cânon 1, usa o particípio transsubstantiatis
+@ 486ede7d
+<a href="#x-5">Direito canónico, heresia e inquisições</a>
+@ 02461d8a
+Tanner, Decrees, vol. 1; DH 802; papalencyclicals.net text
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 14511cbb
+A edição 3 dizia que o concílio usou o termo transubstanciação; reformulado.
+@ 1474b14c
+<strong>C56</strong>
+@ dc4e08a4
+Afirmação
+@ d8a5982d
+Ordinatio sacerdotalis, datada de 22 de maio de 1994
+@ abbec5d8
+<a href="#xv-8">Controvérsias atuais e a população cristã mundial</a>
+@ 16543ed6
+vatican.va
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ fc2b5ba9
+<strong>C57</strong>
+@ dc4e08a4
+Afirmação
+@ 26afe2f5
+Syllabus de erros (1864), proposições 15 e 77–80 sobre liberdade religiosa e civilização moderna
+@ 539b356d
+<a href="#xiv-2">Iluminismo, tolerância e revolução</a>
+@ 4bcf1914
+papalencyclicals.net text; DH 2915, 2977–2980
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ 796b3521
+<strong>C58</strong>
+@ dc4e08a4
+Afirmação
+@ d330b21d
+Apostolicae curae (13 de setembro de 1896) declarou nulas as ordens anglicanas
+@ f956344e
+<a href="#xiv-7">O Concílio Vaticano I e o fim dos Estados Pontifícios</a>
+@ 99ee6cf1
+papalencyclicals.net text; DH 3315–3319
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ da39a3ee
+
+@ d703a37e
+<strong>C59</strong>
+@ dc4e08a4
+Afirmação
+@ d04a72f2
+Autores e datas dos verbetes citados da Stanford Encyclopedia
+@ a484d4eb
+<a href="#x-3">A escolástica e as universidades</a>
+@ 78d13076
+plato.stanford.edu
+@ d123ea97
+<span class="qreg O">Conferido com uma fonte oficial/online</span>
+@ 2d0ac936
+Aquinas (Pasnau), Anselm (Williams), Luther (Leppin), Augustine (Tornau).

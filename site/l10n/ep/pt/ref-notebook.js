@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-notebook","n":2,"b":["Os seus destaques e notas","Os seus destaques e notas dos episódios e da Bíblia, num só lugar. Acrescente #etiquetas a uma nota para agrupar notas. Tudo fica neste dispositivo; exporte quando quiser."],"q":[],"bib":{},"t":"O meu caderno"});

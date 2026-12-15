@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-examen","n":2,"b":["Prier · Avant la confession ou en fin de journée","Repassez la journée, ou votre vie, à la lumière de la parole de Dieu. Trois formes : l’Examen général de saint Ignace, les Dix Commandements et les Béatitudes."],"q":[],"bib":{},"t":"Examen de conscience"});

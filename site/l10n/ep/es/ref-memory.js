@@ -1,0 +1,1 @@
+__L10NEP({"lang":"es","id":"ref-memory","n":2,"b":["Tú · Práctica","Aprende de memoria versículos, oraciones y el credo, y recuerda lo que has leído de la historia. Cada elemento vuelve cuando le toca."],"q":[],"bib":{},"t":"Aprender de memoria"});

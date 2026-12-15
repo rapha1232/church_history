@@ -1,0 +1,7 @@
+# ref-notebook · português · traduzido do inglês com ajuda de IA
+@ title 89b01d69
+O meu caderno
+@ c7d25344
+Os seus destaques e notas
+@ e3a21370
+Os seus destaques e notas dos episódios e da Bíblia, num só lugar. Acrescente #etiquetas a uma nota para agrupar notas. Tudo fica neste dispositivo; exporte quando quiser.

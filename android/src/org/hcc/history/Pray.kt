@@ -52,7 +52,7 @@ object Prayers {
     @Synchronized private fun data(c: Context) = data ?: (try { JSONObject(Widgets.asset(c, "native/PRAYERS.json")) } catch (_: Exception) { JSONObject() }).also { data = it }
 
     private fun pairs(c: Context, key: String): List<Pair<String, String>> =
-        data(c).optJSONArray(key)?.let { a -> (0 until a.length()).map { a.getJSONArray(it).let { r -> r.getString(0) to r.getString(1) } } } ?: emptyList()
+        data(c).optJSONArray(key)?.let { a -> (0 until a.length()).map { a.getJSONArray(it).let { r -> r.getString(0) to L10n.tr(c, r.getString(1)) } } } ?: emptyList()
     fun themes(c: Context) = pairs(c, "themes")
     fun trads(c: Context) = pairs(c, "trads").toMap()
 

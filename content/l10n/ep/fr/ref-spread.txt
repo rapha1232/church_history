@@ -1,0 +1,9 @@
+# ref-spread · français · traduit de l’anglais avec l’aide de l’IA
+@ title 6fe4cc1e
+Comment le christianisme s’est répandu
+@ c68fff45
+Référence · Cartes
+@ 7757f751
+Deux mille ans sur une seule carte. Faites glisser l’année ou appuyez sur lecture pour voir la foi partir de Jérusalem autour de la Méditerranée, vers la Perse, l’Inde et la Chine, au nord jusqu’aux Slaves et à la Scandinavie, et à partir du XVIe siècle vers tous les continents.
+@ 9044e756
+Chaque point marque la première attestation sûre d’une Église, ou la conversion d’un souverain, non la conversion de tout un peuple, qui prit des générations. Les dates marquées « tradition » ne reposent sur aucun témoignage contemporain. Le christianisme a aussi reculé : l’Afrique du Nord, la Nubie, l’Asie centrale et la Chine ont perdu la plupart ou la totalité de leurs Églises entre le VIIe et le XIVe siècle. Voir <a href="#v-1">L’Église de l’Orient</a> et <a href="#xv-7">Les chrétiens du Moyen-Orient</a>.

@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"bible-maps","n":3,"b":["Bibliothèque · Écriture","Les voyages d’Abraham et l’Exode, les tribus d’Israël, le ministère de Jésus et les voyages de Paul. Choisissez une carte pour suivre l’itinéraire ; touchez une étape pour lire le passage.","Itinéraire"],"q":[],"bib":{},"t":"Cartes bibliques"});

@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-memory","n":2,"b":["Vous · Pratique","Apprenez par cœur des versets, des prières et le credo, et rappelez-vous ce que vous avez lu de l’histoire. Chaque élément revient quand il est dû."],"q":[],"bib":{},"t":"Apprendre par cœur"});

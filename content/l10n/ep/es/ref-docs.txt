@@ -1,0 +1,7 @@
+# ref-docs · español · traducido del inglés con ayuda de IA
+@ title 5f104444
+Biblioteca de documentos históricos
+@ db1c7845
+Referencia
+@ 1316cf92
+<strong>Novedad de la edición 5:</strong> los textos completos de 25 credos, definiciones conciliares y confesiones están ahora incluidos y funcionan sin conexión. Ábrelos desde la <a href="#ref-texts">biblioteca de textos completos</a> o con los botones «Texto completo» de abajo. Textos primarios clave, con enlaces a ediciones de libre acceso. New Advent alberga las traducciones de dominio público ANF/NPNF citadas en esta edición. Cuando un enlace directo no se verificó durante la preparación, el enlace lleva a la página de índice.

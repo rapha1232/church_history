@@ -1,0 +1,1 @@
+__L10NEP({"lang":"fr","id":"ref-counter","n":2,"b":["Prier · Compter les prières","Le Rosaire, avec les mystères du jour, et une corde de prière pour la Prière de Jésus. Touchez n’importe où pour passer au grain suivant. Rien n’est compté au-delà de la prière que vous priez."],"q":[],"bib":{},"t":"Chapelet et chotki"});

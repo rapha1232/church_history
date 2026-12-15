@@ -1,0 +1,1 @@
+__L10NEP({"lang":"pt","id":"ref-counter","n":2,"b":["Rezar · Contar orações","O Rosário, com os mistérios do dia, e um cordão de oração para a Oração de Jesus. Toque em qualquer lugar para passar à conta seguinte. Nada é contado além da oração que está a rezar."],"q":[],"bib":{},"t":"Contas de oração"});
