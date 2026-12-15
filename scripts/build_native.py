@@ -250,6 +250,7 @@ def block(e):
         b = {'t': 'box', 'kind': c[0] if c else e.tag, 'blocks': inner}
         if e.a.get('aria-label'): b['label'] = e.a['aria-label']
         if e.tag == 'details': b['kind'] = 'details:' + b['kind']
+        if e.tag == 'details' and e.a.get('id'): b['id'] = e.a['id']    # a text in ref-texts, opened from elsewhere (ref-texts~doc)
         return [b]
     raise ValueError('unknown <%s class="%s">' % (e.tag, ' '.join(c)))
 

@@ -75,8 +75,10 @@ private val LocalInCard = androidx.compose.runtime.compositionLocalOf { false }
  * Links to another episode stay native; anything else (people, glossary, the register, documents) opens in the page.
  */
 @Composable
-fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
+fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     val c = LocalContext.current
+    // "ref-texts~nicaea325": the page, scrolled to that text and open
+    val id = at.substringBefore('~'); val anchor = at.substringAfter('~', "").let { if (it.isEmpty()) "" else "text-$it" }
     val p = MaterialTheme.colorScheme
     val page = remember(id) { Series.page(c, id) }
     val ep = remember(id) { Series.episode(c, id) }
@@ -97,6 +99,7 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
     val state = rememberLazyListState()
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
+    if (anchor.isNotEmpty()) LaunchedEffect(anchor) { blocks.indexOfFirst { it.optString("id") == anchor }.takeIf { it >= 0 }?.let { state.scrollToItem(it + 1) } }
     if (ep != null) LaunchedEffect(id) { snapshotFlow { seen }.collect { Series.setWatched(c, id, it.coerceAtMost(1.0)) } }
 
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
@@ -120,7 +123,7 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
                 // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
-        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id, LocalMarks provides marks) { Block(b, openHere) } } }
+        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor) { Block(b, openHere) } } }
     }
     person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
     marking?.let { t -> MarkSheet(id, t, noteList.firstOrNull { t.contains(it.optString("text")) }) { marking = null; rev++ } }
@@ -148,6 +151,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             "eyebrow" -> Text(runs(b, p, open).text.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
             "lede" -> Text(runs(b, p, open), style = type.bodyLarge, color = p.onSurfaceVariant)
             "caption", "dnote" -> Text(runs(b, p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
+            "docrel" -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) { b.getJSONArray("runs").let { a -> for (i in 0 until a.length()) a.getJSONObject(i).takeIf { it.has("doc") }?.let { r -> Text(runs(JSONArray().put(r), p, open), style = type.bodyLarge) } } }
             else -> Para(runs(b, p, open))
         }
         "list" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -165,7 +169,8 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             b.optString("kind") == "diagram" || b.getJSONArray("blocks").length() == 0 -> Unit   // drawn by the page's script: nothing to show here
             b.optString("kind").startsWith("details:") -> {
                 // a <details>, as on the page: the summary line, the rest on a tap
-                var shown by remember(b) { mutableStateOf(false) }
+                val anchor = LocalAnchor.current
+                var shown by remember(b) { mutableStateOf(anchor.isNotEmpty() && b.optString("id") == anchor) }
                 val all = b.getJSONArray("blocks"); val sum = all.getJSONObject(0)
                 Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(p.surfaceContainer)
                     .clickable(role = Role.Button, onClickLabel = if (shown) "Close" else "Open") { shown = !shown }.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -214,12 +219,9 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
                 for (i in 0 until a.length()) { val o = a.getJSONObject(i); if (i > 0) append(" · "); link("bib-" + o.optString("id"), p, open) { append(o.optString("text")) } }
             }, style = type.bodyMedium, color = p.onSurfaceVariant)
         }
-        "docs" -> {   // the full texts open in the page's reader, at this episode
-            val here = LocalEpisode.current
+        "docs" -> {   // the full texts, in Creeds and confessions (ref-texts), open at the text
             val a = b.getJSONArray("items")
-            Card(onClick = { open("page:$here") }) {
-                for (i in 0 until a.length()) Text(runs(a.getJSONObject(i), p, open), style = type.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary)
-            }
+            for (i in 0 until a.length()) a.getJSONObject(i).let { d -> Card(onClick = { open("ref-texts~" + d.optString("doc")) }) { Text(runs(d, p, open), style = type.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary) } }
         }
         "table" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             // a phone-width table: one card per row; with a header row, each cell is labelled by its column
@@ -263,7 +265,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
     }
 }
 
-private val LocalEpisode = staticCompositionLocalOf { "" }
+private val LocalAnchor = staticCompositionLocalOf { "" }
 
 /** This page's highlights (hcc.notes, shared with the page) and the long-press that makes or edits one. */
 private class Marks(val list: List<JSONObject>, val edit: (String) -> Unit)
@@ -336,6 +338,7 @@ private fun runs(a: JSONArray, p: ColorScheme, open: (String) -> Unit): Annotate
             r.has("fn") -> withStyle(SpanStyle(fontSize = 0.62.em, baselineShift = BaselineShift.Superscript, color = p.primary, fontWeight = FontWeight.SemiBold)) { append(t) }
             // an evidence label: small capitals in the label's colour (DESIGN.md evidence badges)
             r.has("ev") -> withStyle(SpanStyle(fontSize = 0.72.em, fontWeight = FontWeight.SemiBold, letterSpacing = 0.04.em, color = evColor(r.optString("ev"), p))) { append(t.uppercase()) }
+            r.has("doc") -> link("ref-texts~" + r.optString("doc"), p, open) { withStyle(st) { append(t) } }
             r.has("href") -> link(r.optString("href").removePrefix("#"), p, open) { withStyle(st) { append(t) } }
             r.has("bib") -> link("bib-" + r.optString("bib"), p, open) { withStyle(st) { append(t) } }
             r.has("person") -> link(r.optString("person"), p, open) { withStyle(st) { append(t) } }

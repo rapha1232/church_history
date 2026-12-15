@@ -57,7 +57,7 @@ fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
             val go = when (it.optString("type")) {
                 "bible" -> "bible~web~${r?.optString(0)}~${r?.optInt(1)}~${r?.optInt(2)}"
                 "father" -> "ref-fathers~${it.optString("work")}~${it.optString("n")}"
-                else -> "ref-texts"   // ponytail: opens the documents page, not the document itself; add an anchor when native text pages get one
+                else -> "ref-texts~" + it.optString("doc")
             }
             Card(onClick = { open(go) }) {
                 Text(it.optString("date"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant)
