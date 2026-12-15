@@ -172,6 +172,17 @@ def block(e):
         return []
     if e.a.get('id') in WIDGETS:
         return [{'t': 'widget', 'name': WIDGETS[e.a['id']]}]
+    if e.tag == 'figure' and 'fp' in cl:   # a floor plan (ref-buildings): its SVG shapes, drawn natively, then its key
+        svg = next(e.find(lambda x: x.tag == 'svg'))
+        shapes = []
+        def walk(n, g):
+            for k in n.kids:
+                if not isinstance(k, El) or k.tag == 'title': continue
+                if k.tag == 'g': walk(k, (k.cls or [g])[0]); continue
+                shapes.append([k.tag, (k.cls or [g])[0], {a: v for a, v in k.a.items() if a in ('x', 'y', 'width', 'height', 'cx', 'cy', 'r', 'd', 'x1', 'y1', 'x2', 'y2')}, k.text().strip()])
+        walk(svg, '')
+        cap = next(e.find(lambda x: x.tag == 'figcaption'), None)
+        return [{'t': 'plan', 'vb': [float(v) for v in (svg.a.get('viewBox') or svg.a['viewbox']).split()], 'shapes': shapes, 'label': next(svg.find(lambda x: x.tag == 'title')).text().strip()}] + (blocks(cap) if cap else [])
     if e.tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6'):
         b = {'t': 'h', 'level': int(e.tag[1]), 'runs': tidy(runs(e))}
         if e.a.get('id'): b['id'] = e.a['id']
@@ -191,7 +202,8 @@ def block(e):
         return [b]
     if e.tag == 'table':
         rows = list(e.find(lambda x: x.tag == 'tr'))
-        return [{'t': 'table', 'head': any(x.tag == 'th' for x in rows[0].kids if isinstance(x, El)) if rows else False,
+        cap = next(e.find(lambda x: x.tag == 'caption'), None)
+        return ([{'t': 'p', 'kind': 'caption', 'runs': tidy(runs(cap))}] if cap else []) + [{'t': 'table', 'head': any(x.tag == 'th' for x in rows[0].kids if isinstance(x, El)) if rows else False,
                  'rows': [[[{'text': '%s (%s)' % (td.a['title'], td.text().strip())}] if td.tag == 'th' and td.a.get('title') else tidy(runs(td)) for td in tr.kids if isinstance(td, El)] for tr in rows]}]   # an abbreviated header spells out its title
     if e.tag == 'dl':
         items = []
@@ -277,7 +289,7 @@ def check(pid, art, data):
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
 TEXT_PAGES = ['parts/p3-profiles.html', 'parts/p3-matrix.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
     'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
-    'register', 'report', 'succession', 'heresies', 'rites', 'traditions')]
+    'register', 'report', 'succession', 'heresies', 'rites', 'traditions', 'buildings')]
 
 
 def main():
