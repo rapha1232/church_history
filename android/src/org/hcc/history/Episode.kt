@@ -2,6 +2,7 @@ package org.hcc.history
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -293,6 +294,23 @@ private fun Widget(name: String) {
                 Text("Orthodox Pascha: " + fmt(o), style = MaterialTheme.typography.bodyLarge)
                 if (w.contentEquals(o)) Text("This year the churches keep Easter on the same day.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
+        }
+    }
+}
+
+/** The glossary as a list: every term, its definition and its episode. */
+@Composable
+fun GlossaryScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val all = remember { Widgets.glossary(c).let { g -> (0 until g.length()).map { g.getJSONArray(it) } } }
+    ToolList("Glossary", "Find a term", "No term by that name.", all, { it.optString(0) }, { it.optString(0) + " " + it.optString(1) }, { "" }, close) { g ->
+        val ep = g.optString(2)
+        Column(Modifier.fillMaxWidth().then(if (ep.isNotEmpty()) Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) { open(ep) } else Modifier)
+            .padding(horizontal = 20.dp, vertical = 10.dp)) {
+            Text(g.optString(0), style = MaterialTheme.typography.titleLarge)
+            Text(g.optString(1), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            if (ep.isNotEmpty()) Text(Titles.of(c, ep) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
         }
     }
 }

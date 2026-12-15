@@ -94,8 +94,12 @@ class NativeActivity : ComponentActivity() {
     }
 }
 
-/** The reference tools drawn natively; any other address opens in the page. */
-private val TOOLS = setOf("ref-people", "ref-timeline")
+/** The reference tools drawn natively, by page address: Library's line about each, and the screen (close, open). Any other address opens in the page. */
+internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -> Unit) -> Unit>> = linkedMapOf(
+    "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
+    "ref-timeline" to ("Every dated event from Volumes I–XV, by track." to { x, o -> TimelineScreen(x, o) }),
+    "ref-glossary" to ("Every term the edition explains, with the episode that tells its story." to { x, o -> GlossaryScreen(x, o) }),
+)
 
 @Composable
 private fun Tabs(start: Int, openPage: (String) -> Unit) {
@@ -149,7 +153,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
             tool?.let { t ->
                 BackHandler { tool = null }
                 val go: (String) -> Unit = { h -> tool = null; open(h) }
-                when (t) { "ref-people" -> PeopleScreen({ tool = null }, go); "ref-timeline" -> TimelineScreen({ tool = null }, go) }
+                TOOLS[t]?.second?.invoke({ tool = null }, go)
             }
             person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
         }
