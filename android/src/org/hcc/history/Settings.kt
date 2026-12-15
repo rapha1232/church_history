@@ -107,13 +107,17 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
         }
         items(PACKS.filterKeys { it in packs.index }.toList()) { (k, l) -> PackRow(packs, k, l.first, l.second) }
         item {
+            H("Your reading and notes")
+            BackupRow()
+            H("Bible editions from a file")
+            EditionsRow()
             H("Widgets")
             Pill("Customize widgets →", Modifier.fillMaxWidth()) { c.startActivity(android.content.Intent(c, WidgetConfig::class.java)) }
             H("About")
             Pill("Editorial charter and privacy →", Modifier.fillMaxWidth()) { open("ref-charter") }
             Text("Version " + BuildConfig.VERSION_NAME, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 10.dp))
-            H("More")
-            Pill("Language, backup, editions from a file →", Modifier.fillMaxWidth()) { open("page:ref-settings") }
+            H("Language")
+            LangRow()
         }
     }
 }
@@ -149,3 +153,75 @@ private fun PackRow(packs: Packs, k: String, name: String, sub: String) {
         }
     }
 }
+
+/** Save the reader's data to a file and restore it, as the page's settings; Android's backup keeps a copy as well. */
+@Composable
+private fun BackupRow() {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    var msg by remember { mutableStateOf("") }
+    var pending by remember { mutableStateOf<JSONObject?>(null) }
+    val save = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        if (uri != null) msg = try { c.contentResolver.openOutputStream(uri)!!.use { it.write(Backup.snapshot(c).toByteArray()) }; "Saved." } catch (_: Exception) { "The file could not be saved." }
+    }
+    val load = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) { val d = try { c.contentResolver.openInputStream(uri)!!.use { it.readBytes().toString(Charsets.UTF_8) } } catch (_: Exception) { "" }.let(Backup::read)
+            if (d == null) msg = "This file is not a Church History backup." else pending = d }
+    }
+    Text("Bookmarks, notes, highlights, reading plans, chapters read and settings. Save them to a file to move them to another phone; your phone’s backup keeps a copy too.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+        Pill("Save to a file", Modifier.weight(1f)) { save.launch("church-history-backup-" + java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).format(java.util.Date()) + ".json") }
+        Pill("Restore from a file", Modifier.weight(1f)) { load.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }
+    }
+    if (msg.isNotEmpty()) Text(msg, style = MaterialTheme.typography.bodyMedium, color = p.primary, modifier = Modifier.padding(top = 6.dp))
+    pending?.let { d ->
+        androidx.compose.material3.AlertDialog(onDismissRequest = { pending = null }, title = { Text("Replace what is on this device?") },
+            text = { Text("Your notes, bookmarks, progress and settings on this device are replaced by the file’s (${d.length()} items).") },
+            confirmButton = { androidx.compose.material3.TextButton(onClick = { Backup.restore(c, d); pending = null; msg = "Restored your reading progress." }) { Text("Replace") } },
+            dismissButton = { androidx.compose.material3.TextButton(onClick = { pending = null }) { Text("Keep mine") } }, containerColor = p.surface)
+    }
+}
+
+/** Add a Bible from a JSON file (the page's three formats), list the added ones with Remove. */
+@Composable
+private fun EditionsRow() {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    var name by remember { mutableStateOf("") }; var short by remember { mutableStateOf("") }
+    var msg by remember { mutableStateOf("") }; var eds by remember { mutableStateOf(UserEds.list(c)) }
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    val pick = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) { msg = "Reading the file…"; scope.launch(kotlinx.coroutines.Dispatchers.IO) {
+            msg = try { val b = UserEds.parse(c, org.json.JSONTokener(c.contentResolver.openInputStream(uri)!!.use { it.readBytes().toString(Charsets.UTF_8) }).nextValue())
+                if (b.isEmpty()) "No books were recognised in this file." else { UserEds.add(c, name.trim().ifEmpty { "My Bible" }, short.trim().ifEmpty { "MINE" }, b); eds = UserEds.list(c); name = ""; short = ""
+                    "Added: ${b.size} books · ${b.values.sumOf { a -> (0 until a.length()).sumOf { a.getJSONArray(it).getJSONArray(1).length() } }} verses." }
+            } catch (_: Exception) { "This file could not be read as a Bible." } } }
+    }
+    Text("Add a Bible you have as a JSON file. It stays on this phone and shows with the other editions.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+        androidx.compose.material3.OutlinedTextField(name, { name = it }, Modifier.weight(2f), label = { Text("Name") }, singleLine = true)
+        androidx.compose.material3.OutlinedTextField(short, { short = it.take(8) }, Modifier.weight(1f), label = { Text("Short") }, singleLine = true)
+    }
+    Pill("Choose a file", Modifier.fillMaxWidth().padding(top = 8.dp)) { pick.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }
+    if (msg.isNotEmpty()) Text(msg, style = MaterialTheme.typography.bodyMedium, color = p.primary, modifier = Modifier.padding(top = 6.dp))
+    eds.forEach { e -> Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+        Text("${e.name} (${e.short}) · ${e.books.size} books", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Pill("Remove") { UserEds.remove(c, e.id); eds = UserEds.list(c) }
+    } }
+}
+
+/** The reader's language, shared with the page (hcc.lang) and Android's per-app language. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LangRow() {
+    val c = LocalContext.current
+    var l by remember { mutableStateOf(Reader.str(c, "hcc.lang").ifEmpty { Lang.get(c) }.ifEmpty { "en" }) }
+    Text("The glossary, the pages and the Bible open in your language, unless you picked a Bible above; the app’s own screens stay in English for now.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+        listOf("en" to "English", "es" to "Español", "pt" to "Português", "fr" to "Français", "ar" to "العربية").forEach { (k, n) ->
+            Chip(n, l == k) { l = k; Reader.put(c, "hcc.lang", JSONObject.quote(k)); Lang.set(c, if (k == "en") "" else k)
+                if (Reader.str(c, "hcc.bible.def").isEmpty()) { val (_, b, ch) = BiblePlace.get(c); val e = LANGED[k] ?: Widgets.defEd(c)   // the Bible follows, as the page's followLang
+                    if (Bible.editions(c).any { x -> x.id == e && x.books.any { it.code == b } }) BiblePlace.put(c, e, b, ch) } }
+        }
+    }
+}
+
+private val LANGED = mapOf("es" to "rv1909", "fr" to "lsg1910", "pt" to "bpm", "ar" to "arb")
