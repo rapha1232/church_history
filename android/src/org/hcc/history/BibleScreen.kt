@@ -249,6 +249,11 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
     var note by remember(key) { mutableStateOf(n.optString("n")) }
     fun set(patch: JSONObject.() -> Unit) { VerseNotes.set(c, key, ref, txt, ed, patch); n = VerseNotes.all(c).optJSONObject(key) ?: JSONObject() }
     fun save() { if (note.trim() != n.optString("n")) set { put("n", note.trim()) } }
+    var adding by remember { mutableStateOf(false) }
+    if (adding) key.split('.').let { k ->   // the note key: BOOK.chapter.verse, psalms in the Hebrew numbering, as studies keep them
+        AddToStudy(JSONObject().put("type", "verse").put("b", k[0]).put("c", k[1].toInt()).put("v", k[2].toInt()).put("v2", k[2].toInt()).put("ed", ed).put("text", txt).put("note", "")) { adding = false }
+        return   // one sheet at a time
+    }
     ModalBottomSheet(onDismissRequest = { save(); close() }, containerColor = p.background) {
         Column(Modifier.padding(start = 24.dp, end = 24.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Text(ref, style = MaterialTheme.typography.titleLarge, color = p.primary)
@@ -267,6 +272,7 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
                 Pill("Done", Modifier.weight(1f)) { save(); close() }
                 Pill("Original words, Fathers →", Modifier.weight(1.6f)) { save(); study() }
             }
+            Pill("Add to study", Modifier.fillMaxWidth()) { save(); adding = true }
         }
     }
 }
