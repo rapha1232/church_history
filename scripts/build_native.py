@@ -28,7 +28,7 @@ INLINE = {'b', 'strong', 'em', 'i', 'cite', 'small', 'a', 'sup', 'sub', 'span', 
 BLOCK = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'blockquote', 'figure', 'figcaption', 'div', 'section',
          'aside', 'header', 'table', 'thead', 'tbody', 'tr', 'td', 'th', 'dl', 'dt', 'dd', 'details', 'summary'}
 # derived from data or pure controls: the app draws these itself
-SKIP_CLS = {'filterbar', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
+SKIP_CLS = {'filterbar', 'hx-bar', 'hx-count', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
 
 
 class El:
@@ -93,6 +93,8 @@ def runs(e, marks=None):
             out.append(dict(marks, text=k)); continue
         if i and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'b':
             out.append(dict(marks, text=' '))   # a label and its text side by side in a CSS grid (ref-otd): keep a space between
+        elif i and e.tag == 'summary' and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'span':
+            out.append(dict(marks, text=' · '))   # a summary laid out as columns (ref-heresies: date, name, subject)
         if k.tag == 'svg' or k.tag in ('input', 'output') or set(k.cls) & SKIP_CLS:
             continue
         if k.tag == 'div' and 'caption' in k.cls:   # a note under a table cell's text (p3-matrix): its own small line
@@ -273,7 +275,7 @@ def check(pid, art, data):
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
 TEXT_PAGES = ['parts/p3-profiles.html', 'parts/p3-matrix.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
     'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
-    'register', 'report', 'succession')]
+    'register', 'report', 'succession', 'heresies')]
 
 
 def main():

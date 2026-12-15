@@ -3,6 +3,7 @@ package org.hcc.history
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -135,6 +136,17 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
         }
         "box" -> when {
             b.optString("kind") == "diagram" || b.getJSONArray("blocks").length() == 0 -> Unit   // drawn by the page's script: nothing to show here
+            b.optString("kind").startsWith("details:") -> {
+                // a <details>, as on the page: the summary line, the rest on a tap
+                var shown by remember(b) { mutableStateOf(false) }
+                val all = b.getJSONArray("blocks"); val sum = all.getJSONObject(0)
+                Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(p.surfaceContainer)
+                    .clickable(role = Role.Button, onClickLabel = if (shown) "Close" else "Open") { shown = !shown }.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(buildAnnotatedString { append(if (shown) "▾  " else "▸  "); append(runs(sum.optJSONArray("runs") ?: JSONArray(), p, open)) },
+                        style = type.bodyLarge.copy(fontWeight = FontWeight.SemiBold))
+                    if (shown) CompositionLocalProvider(LocalInCard provides true) { children(JSONArray((1 until all.length()).map { all.get(it) }), open) }
+                }
+            }
             LocalInCard.current -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { children(b.getJSONArray("blocks"), open) }   // no card in a card
             else -> Card { CompositionLocalProvider(LocalInCard provides true) { children(b.getJSONArray("blocks"), open) } }
         }
