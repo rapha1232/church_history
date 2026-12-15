@@ -31,7 +31,7 @@ for d in ('img', 'bible', 'l10n'):
 shutil.rmtree(A + 'native', ignore_errors=True)
 import subprocess
 subprocess.run([sys.executable, R + 'scripts/build_native.py', A + 'native'], check=True)
-for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json'):
+for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 # each season's own page gives the native season screen its dates, introduction and cover
 import html as _h
