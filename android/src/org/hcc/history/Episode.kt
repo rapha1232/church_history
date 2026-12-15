@@ -186,10 +186,15 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             // a phone-width table: one card per row; with a header row, each cell is labelled by its column
             val rows = b.getJSONArray("rows")
             val head = if (b.optBoolean("head")) rows.getJSONArray(0) else null
+            // a wide comparison (p3-matrix: 12 traditions): chips pick the columns, as the page's filter bar does
+            var hidden by remember(b) { mutableStateOf(emptySet<Int>()) }
+            if (head != null && head.length() > 6) androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (k in 1 until head.length()) Chip(runs(head.getJSONArray(k), p, open).text, k !in hidden) { hidden = if (k in hidden) hidden - k else hidden + k }
+            }
             for (r in (if (head != null) 1 else 0) until rows.length()) {
                 val cells = rows.getJSONArray(r)
                 Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(p.surfaceContainer).padding(12.dp)) {
-                    for (k in 0 until cells.length()) {
+                    for (k in 0 until cells.length()) if (k !in hidden) {
                         val label = if (k > 0) head?.optJSONArray(k)?.let { runs(it, p, open).text } else null
                         Text(if (label.isNullOrEmpty()) runs(cells.getJSONArray(k), p, open) else buildAnnotatedString {
                             withStyle(SpanStyle(color = p.onSurfaceVariant)) { append("$label  ") }; append(runs(cells.getJSONArray(k), p, open)) },
