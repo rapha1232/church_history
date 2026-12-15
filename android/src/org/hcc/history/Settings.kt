@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -53,74 +54,116 @@ private fun setTrad(c: android.content.Context, t: JSONArray) {
     BiblePlace.get(c).let { (_, b, ch) -> BiblePlace.put(c, t.getString(3), b, ch) }
 }
 
-/** Settings drawn natively: theme, accent, text size, tradition, default Bible, study packs, widgets. Language, backup and editions from a file open in the page. */
+/** Settings drawn natively, in sections that each sit on their own card: how it looks, what you read, offline, your data, the app. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
-    val tr = remember { trads(c) }
+    val trs = remember { trads(c) }
     val packs = remember { Packs(c) }
     var trad by remember { mutableStateOf(Reader.str(c, "hcc.trad")) }
-    @Composable fun H(t: String) = Text(tr(t), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 20.dp, bottom = 8.dp))
-    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp)) {
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 32.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
-            BackLink(close = close)
-            Text(tr("Settings"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
-            H("Theme")
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } }
-            }
-            H("Accent")
-            Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                val night = p.background == Hcc.Night.paper
-                Look.ACCENTS.forEach { (k, v) ->
-                    Box(Modifier.size(40.dp).clip(CircleShape).background(Color(if (night) v.second else v.first))
-                        .then(if (Look.accent == k) Modifier.border(3.dp, p.onSurface, CircleShape) else Modifier)
-                        .semantics { contentDescription = k }.clickable(role = Role.Button) { Look.set(c, accent = k) })
+            BackLink(close = close, modifier = Modifier.padding(start = 4.dp))
+            Text(tr("Settings"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 4.dp, top = 8.dp, bottom = 4.dp))
+        }
+        item {
+            Section("Look") {
+                Field("Theme") {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } }
+                    }
+                }
+                Field("Accent") {
+                    Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                        val night = p.background == Hcc.Night.paper
+                        Look.ACCENTS.forEach { (k, v) ->
+                            val ring by androidx.compose.animation.core.animateDpAsState(if (Look.accent == k) 3.dp else 0.dp, label = "ring")
+                            Box(Modifier.size(40.dp).semantics { contentDescription = k }.tap(Role.Button, CircleShape) { Look.set(c, accent = k) }
+                                .background(Color(if (night) v.second else v.first)).border(ring, p.onSurface, CircleShape))
+                        }
+                    }
+                }
+                Field("Text size", last = true) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Look.SIZES.zip(listOf("Small", "Normal", "Large", "Larger")).forEach { (k, l) -> Chip(l, Look.scale == k) { Look.set(c, scale = k) } }
+                    }
                 }
             }
-            H("Text size")
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Look.SIZES.zip(listOf("Small", "Normal", "Large", "Larger")).forEach { (k, l) -> Chip(l, Look.scale == k) { Look.set(c, scale = k) } }
-            }
-            H("Your tradition")
-            Text(tr("Sets the Bible edition, the daily readings and the calendar. Change any time."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         }
-        items(tr) { t ->
-            val on = trad == t.getString(0)
-            Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { setTrad(c, t); trad = t.getString(0) }.padding(vertical = 10.dp)) {
-                Text((if (on) "✓ " else "") + tr(t.getString(1)), style = MaterialTheme.typography.bodyLarge, color = if (on) p.primary else p.onSurface)
-                Text(tr(t.getString(2)), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        item {
+            Section("Reading") {
+                Field("Your tradition", "Sets the Bible edition, the daily readings and the calendar. Change any time.") {
+                    trs.forEach { t ->
+                        val on = trad == t.getString(0)
+                        Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable(role = Role.RadioButton) { setTrad(c, t); trad = t.getString(0) }.padding(vertical = 10.dp, horizontal = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            androidx.compose.material3.RadioButton(on, null, Modifier.size(24.dp), colors = androidx.compose.material3.RadioButtonDefaults.colors(selectedColor = p.primary))
+                            Column(Modifier.weight(1f)) {
+                                Text(tr(t.getString(1)), style = MaterialTheme.typography.bodyLarge, color = if (on) p.primary else p.onSurface)
+                                Text(tr(t.getString(2)), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                            }
+                        }
+                    }
+                }
+                Field("Default Bible", "Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible.") {
+                    var def by remember { mutableStateOf(Reader.str(c, "hcc.bible.def")) }
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Chip("The one I am reading", def.isEmpty()) { def = ""; Reader.put(c, "hcc.bible.def", JSONObject.quote("")) }
+                        remember { Bible.editions(c) }.forEach { e -> Chip(e.short, def == e.id) { def = e.id; Reader.put(c, "hcc.bible.def", JSONObject.quote(e.id)) } }
+                    }
+                }
+                Field("Language", last = true) { LangRow() }
             }
         }
         item {
-            H("Default Bible")
-            Text(tr("Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-            var def by remember { mutableStateOf(Reader.str(c, "hcc.bible.def")) }
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
-                Chip("The one I am reading", def.isEmpty()) { def = ""; Reader.put(c, "hcc.bible.def", JSONObject.quote("")) }
-                remember { Bible.editions(c) }.forEach { e -> Chip(e.short, def == e.id) { def = e.id; Reader.put(c, "hcc.bible.def", JSONObject.quote(e.id)) } }
+            Section("Offline study packs") {
+                Text(tr("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                PACKS.filterKeys { it in packs.index }.toList().forEach { (k, l) -> PackRow(packs, k, tr(l.first), tr(l.second)) }
             }
-            H("Offline study packs")
-            Text(tr("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         }
-        items(PACKS.filterKeys { it in packs.index }.toList()) { (k, l) -> PackRow(packs, k, l.first, l.second) }
         item {
-            H("Your reading and notes")
-            BackupRow()
-            H("Bible editions from a file")
-            EditionsRow()
-            if (Updater.selfManaged(c)) { H("Updates"); UpdateRow() }
-            H("Widgets")
-            Pill("Customize widgets →", Modifier.fillMaxWidth()) { c.startActivity(android.content.Intent(c, WidgetConfig::class.java)) }
-            H("About")
-            Pill("Editorial charter and privacy →", Modifier.fillMaxWidth()) { open("ref-charter") }
-            Text(tr("Version ") + BuildConfig.VERSION_NAME, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 10.dp))
-            H("Language")
-            LangRow()
+            Section("Your data") {
+                Field("Your reading and notes") { BackupRow() }
+                Field("Bible editions from a file", last = true) { EditionsRow() }
+            }
+        }
+        item {
+            Section("App") {
+                if (Updater.selfManaged(c)) Field("Updates") { UpdateRow() }
+                Field("Widgets") { Pill("Customize widgets →", Modifier.fillMaxWidth()) { c.startActivity(android.content.Intent(c, WidgetConfig::class.java)) } }
+                Field("About", last = true) {
+                    Pill("Editorial charter and privacy →", Modifier.fillMaxWidth()) { open("ref-charter") }
+                    Text(tr("Version ") + BuildConfig.VERSION_NAME, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 10.dp))
+                }
+            }
         }
     }
+}
+
+/** A settings section: its name above a card that holds its fields. */
+@Composable
+private fun Section(title: String, content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Column {
+        Text(tr(title).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.primary, modifier = Modifier.padding(start = 8.dp, top = 12.dp, bottom = 8.dp))
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(p.surfaceContainer).padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp), content = content)
+    }
+}
+
+/** One field of a section: a label, an optional line on what it does, the controls, and a hairline before the next. */
+@Composable
+private fun Field(title: String, note: String = "", last: Boolean = false, content: @Composable () -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Column(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(tr(title), style = MaterialTheme.typography.titleLarge)
+        if (note.isNotEmpty()) Text(tr(note), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        content()
+    }
+    if (!last) androidx.compose.material3.HorizontalDivider(Modifier.padding(top = 6.dp), color = p.outline.copy(alpha = .18f))
 }
 
 private val PACKS = linkedMapOf("study" to ("Greek and Hebrew word study" to "Word by word, lexicons and concordance"), "greek" to ("Greek Bible" to "Septuagint and New Testament in Greek"),
@@ -137,21 +180,25 @@ private fun PackRow(packs: Packs, k: String, name: String, sub: String) {
     var failed by remember { mutableStateOf(0) }
     val scope = androidx.compose.runtime.rememberCoroutineScope()
     val mb = Math.round(files.sumOf { it.second } / 1e5) / 10.0
-    Column(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(name, style = MaterialTheme.typography.bodyLarge)
-        Text("$sub · $mb MB · " + when { have >= files.size -> "Downloaded"; have > 0 -> "$have of ${files.size} files"; else -> "Not downloaded" } +
-            if (failed > 0) " · $failed could not download; try again when online" else "", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-        if (busy >= 0f) androidx.compose.material3.LinearProgressIndicator(progress = { busy }, modifier = Modifier.fillMaxWidth())
-        else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (have < files.size) Pill("Download") {
-                busy = 0f; failed = 0
-                scope.launch(kotlinx.coroutines.Dispatchers.IO) {
-                    packs.downloadAll(k) { d, t, f -> busy = if (t > 0) d.toFloat() / t else 1f; failed = f }
-                    have = files.count { packs.have(it.first) }; busy = -1f
-                }
+    // name and state on the left, the action on the right; the progress bar under them while it downloads
+    Column(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(Modifier.weight(1f)) {
+                Text(name, style = MaterialTheme.typography.bodyLarge)
+                Text("$sub · $mb MB · " + tr(when { have >= files.size -> "Downloaded"; have > 0 -> "$have of ${files.size} files"; else -> "Not downloaded" }) +
+                    if (failed > 0) " · $failed could not download; try again when online" else "", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
-            if (have > 0) Pill("Remove") { packs.remove(k); have = 0 }
+            if (busy < 0f) {
+                if (have < files.size) Pill("Download") {
+                    busy = 0f; failed = 0
+                    scope.launch(kotlinx.coroutines.Dispatchers.IO) {
+                        packs.downloadAll(k) { d, t, f -> busy = if (t > 0) d.toFloat() / t else 1f; failed = f }
+                        have = files.count { packs.have(it.first) }; busy = -1f
+                    }
+                } else Pill("Remove") { packs.remove(k); have = 0 }
+            }
         }
+        if (busy >= 0f) androidx.compose.material3.LinearProgressIndicator(progress = { busy }, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(99.dp)))
     }
 }
 

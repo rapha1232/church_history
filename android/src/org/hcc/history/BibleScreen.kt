@@ -293,8 +293,8 @@ private fun Verses(para: Para, tap: (Int) -> Unit) {
 /** A pill button, tonal (polish.css .btn-sm). */
 @Composable
 internal fun Pill(label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    Box(modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(999.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)
-        .clickable(role = Role.Button, onClick = onClick).padding(horizontal = 18.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
+    Box(modifier.heightIn(min = 44.dp).tap(onClick = onClick).background(MaterialTheme.colorScheme.surfaceContainerHigh)
+        .padding(horizontal = 18.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
         Text(tr(label), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold))
     }
 }

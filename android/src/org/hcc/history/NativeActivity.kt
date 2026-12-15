@@ -13,6 +13,8 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.animation.togetherWith
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -183,6 +185,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
         BiblePlace.put(c, r[1], r[2], r[3].toInt()); bibleRev++; tab = 1; episode = null; tool = null; season = null; return true
     }
     val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
         incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; season = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
@@ -195,7 +198,8 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     NavigationBarItem(
                         selected = tab == i, label = { Text(tr(label), style = MaterialTheme.typography.labelMedium) },
                         icon = { androidx.compose.material3.Icon(TabIcons[i], contentDescription = null) },
-                        onClick = { tab = i; episode = null; searching = false; prayer = null; tool = null; season = null },
+                        onClick = { if (tab != i) haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.SegmentTick)
+                            tab = i; episode = null; searching = false; prayer = null; tool = null; season = null },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -208,7 +212,13 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     ) { pad ->
         Box(Modifier.padding(pad)) {
             val search = { searching = true }
-            androidx.compose.animation.Crossfade(tab, label = "tab") { t -> when (t) {
+            // the tabs slide the way you move along the bar, with a short fade (Android shortens or drops it when animations are turned down)
+            androidx.compose.animation.AnimatedContent(tab, label = "tab", transitionSpec = {
+                val dir = if (targetState > initialState) 1 else -1
+                val ease = androidx.compose.animation.core.spring<androidx.compose.ui.unit.IntOffset>(dampingRatio = .9f, stiffness = 500f)
+                (androidx.compose.animation.slideInHorizontally(ease) { dir * it / 6 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220, 60)))
+                    .togetherWith(androidx.compose.animation.slideOutHorizontally(ease) { -dir * it / 6 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(120)))
+            }) { t -> when (t) {
                 0 -> Today(open, search) { tab = 1 }
                 1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 2 -> key(prayer) { PrayScreen(open, prayer) }
@@ -223,11 +233,10 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
                 )
             }
-            Overlay(season) { id -> BackHandler { season = null }; SeasonScreen(id, { episode = it }) { season = null } }
+            Overlay(season, { season = null }) { id -> SeasonScreen(id, { episode = it }) { season = null } }
             androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
-            Overlay(episode) { id -> BackHandler { episode = null }; EpisodeScreen(id, open) { episode = null } }
-            Overlay(tool) { t ->
-                BackHandler { tool = null }
+            Overlay(episode, { episode = null }) { id -> EpisodeScreen(id, open) { episode = null } }
+            Overlay(tool, { tool = null }) { t ->
                 val go: (String) -> Unit = { h -> tool = null; open(h) }
                 toolArg = t.substringAfter('~', ""); TOOLS[t.substringBefore('~')]?.second?.invoke({ tool = null }, go)
             }
@@ -236,15 +245,28 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     }
 }
 
-/** A screen over the tabs that slides in and out, keeping its last value while it leaves. */
+/** A screen over the tabs: it slides in, and the back gesture pulls it with the finger (shrinking a little, corners rounding) before it slides away. */
 @Composable
-private fun <T : Any> Overlay(v: T?, content: @Composable (T) -> Unit) {
+private fun <T : Any> Overlay(v: T?, back: () -> Unit, content: @Composable (T) -> Unit) {
     var last by remember { mutableStateOf(v) }
     if (v != null) last = v
+    var pull by remember { androidx.compose.runtime.mutableFloatStateOf(0f) }   // 0..1, how far the back gesture has gone
+    var fromLeft by remember { mutableStateOf(true) }
+    if (v != null) androidx.activity.compose.PredictiveBackHandler { events ->
+        try { events.collect { e -> pull = e.progress; fromLeft = e.swipeEdge == androidx.activity.BackEventCompat.EDGE_LEFT }; back() }
+        catch (_: kotlin.coroutines.cancellation.CancellationException) { }
+        finally { pull = 0f }
+    }
+    val spring = androidx.compose.animation.core.spring<androidx.compose.ui.unit.IntOffset>(dampingRatio = .88f, stiffness = 420f)
     androidx.compose.animation.AnimatedVisibility(v != null,
-        enter = androidx.compose.animation.slideInHorizontally { it / 5 } + androidx.compose.animation.fadeIn(),
-        exit = androidx.compose.animation.slideOutHorizontally { it / 5 } + androidx.compose.animation.fadeOut()) {
-        last?.let { key(it) { content(it) } }
+        enter = androidx.compose.animation.slideInHorizontally(spring) { it / 3 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(200)),
+        exit = androidx.compose.animation.slideOutHorizontally(spring) { it / 3 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(160))) {
+        val k by androidx.compose.animation.core.animateFloatAsState(pull, label = "pull")
+        Box(Modifier.fillMaxSize().graphicsLayer {
+            val s = 1f - .1f * k; scaleX = s; scaleY = s
+            translationX = (if (fromLeft) 1 else -1) * k * size.width * .08f
+            shape = androidx.compose.foundation.shape.RoundedCornerShape((28 * k).dp); clip = k > 0f
+        }) { last?.let { key(it) { content(it) } } }
     }
 }
 

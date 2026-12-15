@@ -71,7 +71,7 @@ private fun Heading(t: String) = Text(tr(t), style = MaterialTheme.typography.ti
 
 @Composable
 private fun Row(title: String, sub: String, onClick: () -> Unit) {
-    Column(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp)) {
+    Column(Modifier.padding(horizontal = 8.dp).fillMaxWidth().tap(shape = androidx.compose.foundation.shape.RoundedCornerShape(16.dp), onClick = onClick).padding(horizontal = 12.dp, vertical = 10.dp)) {
         Text(tr(title), style = MaterialTheme.typography.bodyLarge)
         if (sub.isNotEmpty()) Text(tr(sub), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2,
             overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
