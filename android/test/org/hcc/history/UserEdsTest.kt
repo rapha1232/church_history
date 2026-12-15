@@ -7,8 +7,10 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35])   // the release build runs Java 17; SDK 36 needs 21
 class UserEdsTest {
     @Test fun parsesAllThreeFormatsAndReads() {
         val c = ApplicationProvider.getApplicationContext<android.content.Context>()

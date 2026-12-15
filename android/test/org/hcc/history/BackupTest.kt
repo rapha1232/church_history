@@ -6,9 +6,11 @@ import org.junit.Assert.assertNull
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 /** A saved backup restores the reader's keys, leaves out sync state, and refuses other files. */
 @RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35])   // the release build runs Java 17; SDK 36 needs 21
 class BackupTest {
     @Test fun roundTrip() {
         val c = ApplicationProvider.getApplicationContext<android.content.Context>()
