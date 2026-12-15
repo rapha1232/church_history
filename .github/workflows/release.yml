@@ -68,7 +68,10 @@ jobs:
         run: KEYSTORE="$RUNNER_TEMP/release.jks" bash scripts/build_apk.sh "${{ steps.v.outputs.code }}" "${{ steps.v.outputs.name }}"
 
       - name: Unit tests, after the build (NavTest reads the assets it prepared)
-        run: cd android && ./gradlew --no-daemon -q testDirectReleaseUnitTest
+        run: |
+          cd android && ./gradlew --no-daemon -q testDirectReleaseUnitTest || {
+            # name each failure in the log (the HTML report is not kept)
+            grep -l "<failure" build/test-results/testDirectReleaseUnitTest/*.xml | xargs grep -h -B1 -A3 "<failure" | cut -c1-400 | head -60; exit 1; }
 
       - name: Attach to the release
         env:
