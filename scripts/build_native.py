@@ -26,9 +26,9 @@ PAGES = os.path.join(ROOT, 'src', 'pages')
 VOID = {'img', 'br', 'input', 'hr', 'source', 'wbr'}
 INLINE = {'b', 'strong', 'em', 'i', 'cite', 'small', 'a', 'sup', 'sub', 'span', 'button', 'br', 'img', 'svg', 'output', 'input', 'abbr', 'code', 'q', 'time', 'mark'}
 BLOCK = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'blockquote', 'figure', 'figcaption', 'div', 'section',
-         'aside', 'header', 'table', 'thead', 'tbody', 'tr', 'td', 'th', 'dl', 'dt', 'dd', 'details', 'summary'}
+         'aside', 'header', 'footer', 'table', 'thead', 'tbody', 'tr', 'td', 'th', 'dl', 'dt', 'dd', 'details', 'summary'}
 # derived from data or pure controls: the app draws these itself
-SKIP_CLS = {'filterbar', 'hx-bar', 'hx-count', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
+SKIP_CLS = {'filterbar', 'tr-chips', 'hx-bar', 'hx-count', 'rt-head', 'sc-tabs', 'tr-nav', 'sstrip', 'smap-ctl', 'co-bars', 'co-act', 'co-bg', 'co-plate', 'un-act', 'co-kick', 'co-meta', 'co-title'}
 
 
 class El:
@@ -119,6 +119,7 @@ def runs(e, marks=None):
             elif 'gl' in k.cls: m['gl'] = k.a.get('data-term')
             elif k.a.get('data-person'): m['person'] = k.a['data-person']
             elif k.a.get('data-doc'): m['doc'] = k.a['data-doc']
+        elif k.tag == 'span' and k.cls and k.cls[0] in ('rt-r', 'lm-sp'): m['b'] = 1   # a row's rite, a liturgy's speaker (ref-rites)
         elif k.tag == 'span' and k.cls and k.cls[0] in ('stype', 'qreg', 'fin'):
             m['tag'] = ' '.join(k.cls)
         out.extend(runs(k, m))
@@ -175,11 +176,12 @@ def block(e):
         b = {'t': 'h', 'level': int(e.tag[1]), 'runs': tidy(runs(e))}
         if e.a.get('id'): b['id'] = e.a['id']
         return [b]
-    if e.tag == 'p' or (e.tag in ('figcaption', 'summary', 'dt', 'td', 'th') and not has_block(e)):
+    if e.tag == 'p' or (e.tag in ('figcaption', 'summary', 'dt', 'td', 'th', 'footer') and not has_block(e)):
         r = tidy(runs(e))
         if not r: return []
         b = {'t': 'p', 'runs': r}
         if c: b['kind'] = c[0]
+        elif e.tag == 'footer': b['kind'] = 'caption'   # a quotation's source
         return [b]
     if e.tag in ('ul', 'ol'):
         return [{'t': 'list', 'ordered': e.tag == 'ol', 'items': [blocks(li) for li in e.kids if isinstance(li, El) and li.tag == 'li']}]
@@ -275,7 +277,7 @@ def check(pid, art, data):
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
 TEXT_PAGES = ['parts/p3-profiles.html', 'parts/p3-matrix.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
     'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
-    'register', 'report', 'succession', 'heresies')]
+    'register', 'report', 'succession', 'heresies', 'rites', 'traditions')]
 
 
 def main():
