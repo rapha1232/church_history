@@ -93,7 +93,7 @@ def runs(e, marks=None):
             out.append(dict(marks, text=k)); continue
         if i and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'b':
             out.append(dict(marks, text=' '))   # a label and its text side by side in a CSS grid (ref-otd): keep a space between
-        elif i and e.tag in ('summary', 'figcaption') and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'span':
+        elif i and e.tag in ('summary', 'figcaption') and k.tag == 'span' and isinstance(e.kids[i - 1], El) and e.kids[i - 1].tag == 'span' and any(r.get('text', '').strip() for r in out):
             out.append(dict(marks, text=' · '))   # a summary laid out as columns (ref-heresies: date, name, subject)
         if k.tag == 'svg' or k.tag in ('input', 'output') or set(k.cls) & SKIP_CLS:
             continue
@@ -296,7 +296,7 @@ def check(pid, art, data):
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
 TEXT_PAGES = ['parts/p3-profiles.html', 'parts/p3-matrix.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
     'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
-    'register', 'report', 'succession', 'heresies', 'rites', 'traditions', 'buildings', 'paths')] + ['bible/bible-canon.html', 'intro/method.html']
+    'register', 'report', 'succession', 'heresies', 'rites', 'traditions', 'buildings', 'paths', 'texts')] + ['bible/bible-canon.html', 'intro/method.html']
 
 
 def main():
