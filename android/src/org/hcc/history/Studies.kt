@@ -63,6 +63,7 @@ private object StudyStore {
     fun target(it: JSONObject) = when (it.optString("type")) {
         "ep" -> it.optString("ep")
         "verse" -> "bible~web~${it.optString("b")}~${it.optInt("c")}~${it.optInt("v")}"
+        "father" -> it.optString("ft").let { f -> if (f.isEmpty()) "" else "ref-fathers~$f" }
         else -> ""
     }
 }
