@@ -51,6 +51,9 @@ for f in ('quotes.json', 'onthisday.json', 'verses.json'):
     shutil.copy(R + 'tools/' + f, A + f)
 # the Saint of the day and Word of the day widgets: the calendar and the glossary, from the page's own data
 X = json.load(open(R + 'src/data/X.json', encoding='utf-8'))['people']
+# the creeds compared (js/cast-maps-notebook.js renderCmp), with the page's tab labels
+json.dump({'tabs': [[k, _h.unescape(l)] for k, l in re.findall(r'data-c="(\w+)" aria-selected="\w+">([^<]+)', open(R + 'src/pages/reference/ref-compare.html', encoding='utf-8').read())],
+           'creeds': json.load(open(R + 'src/data/X.json', encoding='utf-8'))['creeds']}, open(A + 'native/CREEDS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 S = json.load(open(R + 'src/data/SAINTS.json', encoding='utf-8'))
 def link(l):
     if l.startswith('p-'): return X.get(l, {}).get('link', '') or 'ref-calendar'
@@ -89,6 +92,7 @@ json.dump({'splits': [[float(x), float(y), _h.unescape(l)] for x, y, l in re.fin
 # the native maps: the atlas's three maps (land, graticule, places) and the two shared outlines (landR: geoXY, landW: worldXY)
 _lp = open(R + 'src/partials/land-paths.html', encoding='utf-8').read()
 json.dump({'atlas': json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))['maps'],
+           'bible': json.load(open(R + 'src/data/BIBX.json', encoding='utf-8'))['maps'],   # Bible maps: stops already in landR coordinates
            'landR': re.search(r'id="landR" d="([^"]+)"', _lp).group(1), 'landW': re.search(r'id="landW" d="([^"]+)"', _lp).group(1),
            'spread': json.load(open(R + 'src/data/SPREAD.json', encoding='utf-8')),
            'councils': (lambda v, x3: {'box': [float(n) for n in re.search(r'<svg viewBox="([\d. ]+)" role="img" aria-label="Map of church councils"', v).group(1).split()],

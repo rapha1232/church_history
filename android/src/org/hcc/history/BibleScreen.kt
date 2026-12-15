@@ -178,7 +178,7 @@ fun BibleScreen(open: (String) -> Unit) {
         val v = verseSheet
         val txt = verses?.firstOrNull { it.n == v }?.text.orEmpty().replace("[", "").replace("]", "")
         VerseSheet(VerseNotes.key(book, ch, v), "${book.name} $ch:$v", txt, ed.id, { verseSheet = 0; notesRev++ }) {
-            verseSheet = 0; notesRev++; open("bible~${ed.id}~${book.code}~$ch~$v")
+            verseSheet = 0; notesRev++; open("page:bible~${ed.id}~${book.code}~$ch~$v")
         }
     }
 

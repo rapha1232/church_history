@@ -35,6 +35,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.layout.width
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
@@ -79,7 +82,7 @@ class Pin(val at: Offset, val colour: Color, val label: String, val on: Boolean 
  * Pinch to zoom, drag to move, tap a pin to pick it.
  */
 @Composable
-fun SvgMap(land: String, box: FloatArray, pins: List<Pin>, modifier: Modifier = Modifier, grat: String? = null, pick: (Int) -> Unit = {}) {
+fun SvgMap(land: String, box: FloatArray, pins: List<Pin>, modifier: Modifier = Modifier, grat: String? = null, route: Boolean = false, pick: (Int) -> Unit = {}) {
     val p = MaterialTheme.colorScheme
     var zoom by remember(land) { mutableFloatStateOf(1f) }
     var pan by remember(land) { mutableStateOf(Offset.Zero) }
@@ -107,6 +110,9 @@ fun SvgMap(land: String, box: FloatArray, pins: List<Pin>, modifier: Modifier = 
                 }
             }
             // pins and labels at screen size, so they stay legible when zoomed
+            if (route && pins.size > 1) drawPath(androidx.compose.ui.graphics.Path().apply {
+                pins.forEachIndexed { i, pin -> val o = Offset((pin.at.x - box[0]) * k, (pin.at.y - box[1]) * k); if (i == 0) moveTo(o.x, o.y) else lineTo(o.x, o.y) }
+            }, p.primary.copy(alpha = .7f), style = Stroke(2.dp.toPx(), pathEffect = androidx.compose.ui.graphics.PathEffect.dashPathEffect(floatArrayOf(10f, 8f))))
             pins.forEach { pin -> if (pin.on) {
                 val o = Offset((pin.at.x - box[0]) * k, (pin.at.y - box[1]) * k)
                 drawCircle(pin.colour, (if (pin.big) 7 else 5).dp.toPx(), o)
@@ -278,5 +284,132 @@ private fun CouncilCard(cm: JSONObject, x: JSONObject, open: (String) -> Unit) {
                     modifier = Modifier.clip(RoundedCornerShape(50)).background(Color(CREC[v] ?: 0xFF7A6A55).copy(alpha = .12f)).padding(horizontal = 10.dp, vertical = 5.dp)) }
         }
         if (ep.isNotEmpty()) Text("Read: " + (Series.episode(c, ep)?.title ?: Titles.of(c, ep)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
+    }
+}
+
+/** Bible maps (BIBX.json maps, as the page's bible.js): Abraham, the Exodus, the tribes, Jesus and Paul. Play traces the route; a tap on a stop reads its verse. */
+@Composable
+fun BibleMapsScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val maps = remember { Maps.data(c).getJSONArray("bible").let { a -> (0 until a.length()).map(a::getJSONObject) } }
+    val land = remember { Maps.data(c).getString("landR") }
+    var mi by rememberSaveable { mutableStateOf(0) }
+    var sel by remember(mi) { mutableStateOf(-1) }
+    var playing by remember(mi) { mutableStateOf(true) }
+    val m = maps[mi]
+    val stops = remember(mi) { m.getJSONArray("p").let { a -> (0 until a.length()).map(a::getJSONArray) } }
+    val box = remember(mi) { m.getString("vb").split(" ").map { it.toFloat() }.toFloatArray() }
+    LaunchedEffect(mi, playing) { if (playing && m.optBoolean("route")) { for (i in stops.indices) { if (!playing) break; sel = i; delay(1500) }; playing = false } }
+    val shownStops = if (m.optBoolean("route") && playing) stops.take(sel + 1) else stops
+    val pins = shownStops.mapIndexed { i, s -> Pin(Offset(s.getDouble(1).toFloat(), s.getDouble(2).toFloat()), p.primary, s.getString(0), big = i == sel) }
+    val ref = stops.getOrNull(sel)?.getString(3)?.split(" ")
+    val book = remember(ref) { ref?.let { r -> Bible.editions(c).firstOrNull { it.id == "web" }?.books?.firstOrNull { it.code == r[0] } } }
+    val verse by androidx.compose.runtime.produceState<String?>(null, ref) {
+        value = if (book == null || ref == null) null else kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+            Bible.chapter(c, book, ref[1].toInt())?.firstOrNull { it.n == ref[2].toInt() }?.text?.replace("[", "")?.replace("]", "") }
+    }
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                BackLink(close = close)
+                Text(Titles.of(c, "bible-maps"), style = MaterialTheme.typography.displaySmall)
+            }
+            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(maps.size) { i -> Chip(maps[i].getString("t"), i == mi) { mi = i } }
+            }
+            SvgMap(land, box, pins, Modifier.padding(horizontal = 20.dp), route = m.optBoolean("route")) { playing = false; sel = it }
+            Column(Modifier.padding(horizontal = 20.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text(m.getString("s"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                        Text(m.getString("t"), style = MaterialTheme.typography.titleLarge)
+                    }
+                    if (m.optBoolean("route")) Chip(if (playing) "Stop" else "▶ Play", playing) { if (!playing) sel = -1; playing = !playing }
+                }
+                if (ref != null && book != null) Card(onClick = { open("bible~web~${ref[0]}~${ref[1]}~${ref[2]}") }) {
+                    Text("${stops[sel].getString(0)} · ${book.name} ${ref[1]}:${ref[2]}", style = MaterialTheme.typography.labelMedium, color = p.primary)
+                    verse?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
+                    Text("Read the chapter →", style = MaterialTheme.typography.labelLarge, color = p.primary)
+                }
+                Text(m.optString("note"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+        }
+        items(stops.size) { i ->
+            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { playing = false; sel = i }.background(if (i == sel) p.surfaceContainer else Color.Transparent)
+                .padding(horizontal = 20.dp, vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (m.optBoolean("route")) Text("${i + 1}", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.width(24.dp))
+                Text(stops[i].getString(0), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Text(stops[i].getString(3).replace(Regex("^(\\w+) (\\d+) (\\d+)$"), "$1 $2:$3"), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+            }
+        }
+    }
+}
+
+/** The Bible's web of connections (bible/arcs.js, as the page's arc chart): every strong chapter-to-chapter link as an arc; tap the bar to pick a chapter. */
+@Composable
+fun ArcsScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val data = remember { try { JSONObject(Bible.unwrap(Widgets.asset(c, "bible/arcs.js"))) } catch (_: Exception) { JSONObject() } }
+    val ch = remember { data.optJSONArray("books")?.let { b -> (0 until b.length()).flatMap { i -> b.getJSONArray(i).let { r -> (1..r.getInt(1)).map { r.getString(0) to it } } } } ?: emptyList() }
+    val arcs = remember { data.optJSONArray("a")?.let { a -> (0 until a.length()).map { a.getJSONArray(it).let { r -> Triple(r.getInt(0), r.getInt(1), r.getInt(2)) } } } ?: emptyList() }
+    val names = remember { Bible.editions(c).firstOrNull { it.id == "web" }?.books?.associate { it.code to it.name } ?: emptyMap() }
+    var sel by rememberSaveable { mutableStateOf(-1) }
+    if (ch.isEmpty()) { Text("The connections chart is missing from this build.", Modifier.padding(24.dp)); return }
+    val maxN = arcs.firstOrNull()?.third ?: 1
+    fun idx(b: String) = ch.indexOfFirst { it.first == b }.coerceAtLeast(0)
+    fun name(i: Int) = (names[ch[i].first] ?: ch[i].first) + " " + ch[i].second
+    val links = if (sel < 0) emptyList() else arcs.filter { it.first == sel || it.second == sel }.sortedByDescending { it.third }.take(10)
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp)) {
+        item {
+            BackLink(close = close)
+            Text("The Bible’s web of connections", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp, bottom = 8.dp))
+            Text("Every arc joins two chapters that readers and the Treasury of Scripture Knowledge link together. Colour shows distance: short arcs within a book, long arcs between the Testaments.",
+                style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            val ink = p.onSurface; val label = p.onSurfaceVariant
+            val measurer = rememberTextMeasurer()
+            Canvas(Modifier.fillMaxWidth().aspectRatio(1.6f).padding(vertical = 12.dp).pointerInput(ch) {
+                detectTapGestures { t -> sel = ((t.x / size.width) * ch.size).toInt().coerceIn(0, ch.size - 1) }
+            }) {
+                val axis = size.height - 30.dp.toPx(); val w = size.width
+                fun x(i: Int) = (i + .5f) / ch.size * w
+                arcs.forEach { (a, b, n) ->
+                    val on = sel < 0 || a == sel || b == sel; if (!on) return@forEach
+                    val x1 = x(a); val x2 = x(b); val r = (x2 - x1) / 2; val h = minOf(axis - 4, r)
+                    val hue = (200 + 160 * kotlin.math.abs(b - a).toFloat() / ch.size) % 360
+                    drawArc(Color.hsl(hue, .7f, .5f, alpha = if (sel < 0) minOf(.5f, .06f + n.toFloat() / maxN * .6f) else .85f), 180f, 180f, false,
+                        Offset(x1, axis - h), androidx.compose.ui.geometry.Size(2 * r, 2 * h), style = Stroke(if (sel < 0) .6f else 1.6f))
+                }
+                var bx = 0
+                (data.getJSONArray("books")).let { bk -> for (k in 0 until bk.length()) { val n = bk.getJSONArray(k).getInt(1)
+                    drawRect(Color(if (k < 39) (if (k % 2 == 1) 0xFF8A6D3B else 0xFFB0905A) else (if (k % 2 == 1) 0xFF2C5B8C else 0xFF5A86B5)), Offset(bx.toFloat() / ch.size * w, axis + 4), androidx.compose.ui.geometry.Size(n.toFloat() / ch.size * w, 8.dp.toPx()))
+                    bx += n } }
+                listOf("Genesis" to 0, "Psalms" to idx("PSA"), "Matthew" to idx("MAT"), "Revelation" to ch.size - 1).forEach { (l, i) ->
+                    val tl = measurer.measure(l, TextStyle(fontSize = 11.sp, color = label))
+                    drawText(tl, topLeft = Offset((x(i) - tl.size.width / 2f).coerceIn(0f, w - tl.size.width), axis + 14.dp.toPx()))
+                }
+                if (sel >= 0) drawRect(ink, Offset(x(sel) - 1, axis - 4), androidx.compose.ui.geometry.Size(2.dp.toPx(), 18.dp.toPx()))
+            }
+            if (sel < 0) {
+                Text("Tap anywhere along the bar to pick a chapter, or try:", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                LazyRow(contentPadding = PaddingValues(vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(listOf("GEN" to 1, "ISA" to 53, "PSA" to 22, "JOH" to 1, "HEB" to 1)) { (b, n) -> Chip((names[b] ?: b) + " $n", false) { sel = idx(b) + n - 1 } }
+                }
+            } else {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(name(sel) + " · ${links.size} strongest links", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+                    Chip("Clear", false) { sel = -1 }
+                }
+            }
+        }
+        items(links.size) { k ->
+            val o = links[k].let { if (it.first == sel) it.second else it.first }
+            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { open("bible~web~${ch[o].first}~${ch[o].second}") }.padding(vertical = 10.dp)) {
+                Text(name(o) + " →", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Text("${links[k].third} links", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+            }
+        }
+        item { Text("Data: OpenBible.info cross-references (CC BY), aggregated by chapter.", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp)) }
     }
 }
