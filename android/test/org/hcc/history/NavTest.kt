@@ -8,6 +8,7 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performScrollToIndex
 import org.junit.Rule
 import org.junit.Test
@@ -55,5 +56,27 @@ class NavTest {
             for (i in 0..n step 4) list.performScrollToIndex(i)
             back()
         }
+    }
+
+    /** The study editor: a new study, then a council, a church's teaching and a verse, each from its own form. */
+    @Test fun studyEditor() {
+        val s0 = StudyStore.load(rule.activity)   // made here: a dialog does not get idle under Robolectric
+        s0.put("list", org.json.JSONArray().put(org.json.JSONObject("""{"id":"t1","title":"Primacy","overview":"","sides":[{"label":"For","items":[]},{"label":"Against","items":[]}]}""")))
+        StudyStore.save(rule.activity, s0)
+        rule.runOnUiThread { rule.activity.incoming.value = "studies" }; rule.waitForIdle()
+        tap("Primacy")
+        fun add(kind: String, pick: String?, field: String? = null) {
+            rule.onAllNodes(hasText("+ Add evidence") and hasClickAction()).onFirst().performClick(); rule.waitForIdle(); tap(kind)
+            if (field != null) rule.onAllNodes(androidx.compose.ui.test.hasSetTextAction()).onFirst().performTextInput(field)
+            if (pick != null) tap(pick)
+            tap("Add to “For”")
+        }
+        add("Council", "Council of Jerusalem (49)")
+        add("Church teaching", "Orthodox: Scripture and tradition")
+        add("Scripture", null, "Matthew 16:18-19")
+        val st = StudyStore.list(StudyStore.load(rule.activity)).first { it.optString("title") == "Primacy" }
+        val items = StudyStore.arr(StudyStore.arr(st.optJSONArray("sides"))[0].optJSONArray("items"))
+        org.junit.Assert.assertEquals(listOf("council", "teach", "verse"), items.map { it.optString("type") })
+        org.junit.Assert.assertEquals("orthodox", items[1].optString("trad")); org.junit.Assert.assertEquals(19, items[2].optInt("v2"))
     }
 }
