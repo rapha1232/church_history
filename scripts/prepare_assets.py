@@ -52,6 +52,12 @@ json.dump({'tracks': [[k, v, re.sub(r'var\(--(\w+)\)', lambda m: css[m.group(1)]
 # the native app's people cards: who someone was, where they appear, and who they learned from, taught, succeeded and opposed
 json.dump({k: {f: p[f] for f in ('name', 'd', 'sum', 'img', 'ep', 'link', 'rel', 'b', 'trad') if p.get(f)} for k, p in X.items()},
           open(A + 'native/PEOPLE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# the native image atlas, read from the page's own tiles: groups [id, name] and images [img, group, title, caption]
+import html as _h
+g = open(R + 'src/pages/reference/ref-gallery.html', encoding='utf-8').read()
+json.dump({'groups': [[v, _h.unescape(n)] for v, n in re.findall(r'class="chip"[^>]*data-v="(\w+)">([^<]+)', g) if v != 'all'],
+           'images': [[i, c, _h.unescape(t).strip(), _h.unescape(cap)] for i, c, t, cap in re.findall(r'data-img="(\w+)" data-cat="(\w+)">.*?<span class="tc">([^<]*)<small>([^<]*)</small>', g)]},
+          open(A + 'native/GALLERY.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 G = json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))['glossary']
 def plain(h): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', h)).strip()
 json.dump([[t[:1].upper() + t[1:], plain(d[0]), d[1] if len(d) > 1 else ''] for t, d in sorted(G.items())], open(A + 'glossary.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
