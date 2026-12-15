@@ -32,7 +32,8 @@ class NavTest {
 
     @Test fun tools() {
         tap("Library")
-        for (id in TOOLS.keys) { tap(Titles.of(rule.activity, id)); back() }
+        for (id in TOOLS.keys - YOU_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
+        tap("You"); for (id in YOU_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
         rule.onAllNodesWithText("Library").onFirst()   // still on Library
     }
 
