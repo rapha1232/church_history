@@ -128,3 +128,25 @@ for name, dirs in PACKS.items():
     packs[name] = sorted(files)
 json.dump(packs, open(A + 'packs.json', 'w'), separators=(',', ':'))
 print('assets ready; packs:', {k: round(sum(x[1] for x in v) / 1e6, 1) for k, v in packs.items()}, 'MB')
+
+# the doctrine hubs (js/hubs.js), gathered here once: definitions, the matrix row, key passages, councils, episodes
+_hj = open(R + 'src/js/hubs.js', encoding='utf-8').read()
+_map = json.loads(re.sub(r'(?<=[{,\s])(\w+):', r'"\1":', re.search(r'var MAP = (\{.*?\n\});', _hj, re.S).group(1)))
+_D = json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))
+_EP = json.load(open(R + 'src/data/EP.json', encoding='utf-8'))
+_CO = json.load(open(R + 'src/data/X3.json', encoding='utf-8'))['councils']
+_tops = {t: r for g in json.loads(open(R + 'site/bible/topics.js', encoding='utf-8').read().split('(', 1)[1].rsplit(')', 1)[0]) for t, r in g[1]}
+_mx = {}
+for k, row in re.findall(r'<tr data-key="(\w+)">(.*?)</tr>', open(R + 'src/pages/parts/p3-matrix.html', encoding='utf-8').read(), re.S):
+    go = re.search(r'class="go" href="#([^"]+)"', row); cap = re.search(r'<div class="caption">(.*?)</div>', row, re.S)
+    _mx[k] = {'name': plain(re.search(r'<strong>(.*?)</strong>', row, re.S).group(1)), 'go': go.group(1) if go else '', 'note': plain(cap.group(1)) if cap else '',
+              'cells': [[n, plain(c)] for t, n in _D['mxtrad'] for c in re.findall(r'<td data-t="' + re.escape(t) + r'">(.*?)</td>', row, re.S)[:1]]}
+def _hub(k, m):
+    r = re.compile(m['rx'], re.I); x = re.compile(m['x'], re.I) if m.get('x') else None
+    hit = lambda t: bool(r.search(t)) and not (x and x.search(t))
+    refs = list(dict.fromkeys(ref for t in m.get('tp', []) for ref in _tops.get(t, [])))[:12]
+    return dict(_mx[k], id=k, defs=[[t, _D['glossary'][t][0], _D['glossary'][t][1] if len(_D['glossary'][t]) > 1 else ''] for t in m.get('g', []) if t in _D['glossary']],
+                refs=refs, tp=m.get('tp', []), dc=m.get('dc', ''),
+                councils=[[c['n'], str(c['s']) + ('–' + str(c['e']) if c.get('e') and c['e'] != c['s'] else ''), c.get('d', '')] for c in sorted(_CO.values(), key=lambda c: c['s']) if hit(c.get('n', '') + ' ' + c.get('d', ''))],
+                eps=[e for e in _D['order'] if e in _EP and hit(_EP[e].get('t', '') + ' ' + _EP[e].get('y', ''))])
+json.dump([_hub(k, m) for k, m in _map.items() if k in _mx], open(A + 'native/HUBS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
