@@ -5,9 +5,11 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 /** The verse study's data: cross-references with their text, and the Fathers on a verse. */
 @RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35])   // the release build runs Java 17; SDK 36 needs 21
 class StudyTest {
     private val c get() = ApplicationProvider.getApplicationContext<android.content.Context>()
     @Test fun links() { val l = Study.linked(c, "web", "MAT", 16, 18); assertTrue(l.isNotEmpty() && l.first().second!!.third.isNotEmpty()) }
