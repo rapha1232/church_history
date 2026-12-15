@@ -18,22 +18,12 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Text
-import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.TextField
-import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -110,39 +100,17 @@ fun PeopleScreen(close: () -> Unit, open: (String) -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val all = remember { People.all(c).let { o -> o.keys().asSequence().map { it to o.getJSONObject(it) }.sortedBy { it.second.optInt("b", 9999) }.toList() } }
-    val trads = remember { all.map { it.second.optString("trad") }.filter { it.isNotEmpty() }.groupingBy { it }.eachCount().entries.sortedByDescending { it.value }.map { it.key } }
-    var q by rememberSaveable { mutableStateOf("") }
-    var trad by rememberSaveable { mutableStateOf("") }
     var shown by rememberSaveable { mutableStateOf<String?>(null) }
-    val n = Search.norm(q.trim())
-    val list = all.filter { (_, o) -> (trad.isEmpty() || o.optString("trad") == trad) && (n.isEmpty() || n in Search.norm(o.optString("name") + " " + o.optString("d"))) }
-    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
-        item {
-            Column(Modifier.padding(horizontal = 20.dp)) {
-                Text("← Back", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
-                    modifier = Modifier.clickable(role = Role.Button, onClick = close).padding(vertical = 8.dp))
-                Text("People", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp, bottom = 12.dp))
-                TextField(q, { q = it }, label = { Text("Find a person") }, singleLine = true, shape = RoundedCornerShape(16.dp),
-                    colors = TextFieldDefaults.colors(focusedContainerColor = p.surfaceContainerHigh, unfocusedContainerColor = p.surfaceContainerHigh,
-                        focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),
-                    modifier = Modifier.fillMaxWidth())
+    ToolList("People", "Find a person", "No one by that name in this edition.", all, { it.first },
+        { it.second.optString("name") + " " + it.second.optString("d") }, { it.second.optString("trad") }, close) { (id, o) ->
+        Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { shown = id }.padding(horizontal = 20.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            Box(Modifier.size(48.dp).clip(CircleShape).background(p.surfaceContainerHigh)) {
+                assetImage("img/${o.optString("img")}.webp", 8)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize()) }
             }
-            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                item { Chip("All", trad.isEmpty()) { trad = "" } }
-                items(trads) { t -> Chip(t, trad == t) { trad = if (trad == t) "" else t } }
-            }
-        }
-        if (list.isEmpty()) item { Text("No one by that name in this edition.", style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp)) }
-        items(list, key = { it.first }) { (id, o) ->
-            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { shown = id }.padding(horizontal = 20.dp, vertical = 10.dp),
-                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Box(Modifier.size(48.dp).clip(CircleShape).background(p.surfaceContainerHigh)) {
-                    assetImage("img/${o.optString("img")}.webp", 8)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize()) }
-                }
-                Column(Modifier.weight(1f)) {
-                    Text(o.optString("name"), style = MaterialTheme.typography.titleLarge)
-                    Text(o.optString("d"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                }
+            Column(Modifier.weight(1f)) {
+                Text(o.optString("name"), style = MaterialTheme.typography.titleLarge)
+                Text(o.optString("d"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
         }
     }
