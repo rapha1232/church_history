@@ -8,6 +8,7 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToIndex
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -40,5 +41,17 @@ class NavTest {
     /** Addresses from widgets and notifications: an episode, a reference page, a tool and a person open natively. */
     @Test fun addresses() {
         for (h in listOf("iv-2", "ref-myths", "ref-timeline", "p-john-wesley", "bible")) { rule.runOnUiThread { rule.activity.incoming.value = h }; rule.waitForIdle(); back() }
+    }
+
+    /** Every native page (episodes and reference pages) draws every one of its blocks without a crash. */
+    @Test fun pages() {
+        val ids = rule.activity.assets.list("native/pages")!!.map { it.removeSuffix(".json") }
+        for (id in ids) {
+            val n = org.json.JSONObject(rule.activity.assets.open("native/pages/$id.json").bufferedReader().readText()).getJSONArray("blocks").length()
+            rule.runOnUiThread { rule.activity.incoming.value = id }; rule.waitForIdle()
+            val list = rule.onAllNodes(hasScrollToNodeAction()).onFirst()
+            for (i in 0..n step 4) list.performScrollToIndex(i)
+            back()
+        }
     }
 }
