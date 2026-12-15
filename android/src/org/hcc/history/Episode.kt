@@ -64,7 +64,7 @@ private val LocalInCard = androidx.compose.runtime.compositionLocalOf { false }
  * Links to another episode stay native; anything else (people, glossary, the register, documents) opens in the page.
  */
 @Composable
-fun EpisodeScreen(id: String, open: (String) -> Unit) {
+fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val page = remember(id) { Series.page(c, id) }
@@ -87,9 +87,12 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
             // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
-            if (ep == null) { Spacer(Modifier.statusBarsPadding()); return@item }
+            if (ep == null) { BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp)); return@item }
             Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
                 assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                // over the picture: on a pill so it reads on any image
+                BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(12.dp)
+                    .background(p.background.copy(alpha = .85f), androidx.compose.foundation.shape.RoundedCornerShape(50)).padding(horizontal = 12.dp))
             }
             Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)

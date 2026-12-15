@@ -168,7 +168,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
                 )
             }
-            episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) }
+            episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) { episode = null } }
             tool?.let { t ->
                 BackHandler { tool = null }
                 val go: (String) -> Unit = { h -> tool = null; open(h) }
