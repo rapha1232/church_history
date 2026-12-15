@@ -115,7 +115,7 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
         item {
             // the native reference tools
             Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                TOOLS.filterKeys { it !in YOU_TOOLS }.forEach { (id, t) -> val sub = t.first
+                TOOLS.filterKeys { it !in YOU_TOOLS && it !in PRAY_TOOLS }.forEach { (id, t) -> val sub = t.first
                     Card(onClick = { open(id) }) {
                         Text(Titles.of(LocalContext.current, id), style = MaterialTheme.typography.titleLarge)
                         Text(sub, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
