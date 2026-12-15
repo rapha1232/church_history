@@ -50,7 +50,7 @@ fun CalendarScreen(open: (String) -> Unit, close: () -> Unit) {
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                BackLink("Pray", close)
+                BackLink(close = close)
                 Text("CHURCH CALENDAR", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp))
                 Text(DateFormat.getDateInstance(DateFormat.FULL).format(day.time), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 4.dp))
             }

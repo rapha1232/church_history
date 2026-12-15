@@ -52,6 +52,11 @@ json.dump({'tracks': [[k, v, re.sub(r'var\(--(\w+)\)', lambda m: css[m.group(1)]
 # the native app's people cards: who someone was, where they appear, and who they learned from, taught, succeeded and opposed
 json.dump({k: {f: p[f] for f in ('name', 'd', 'sum', 'img', 'ep', 'link', 'rel', 'b', 'trad') if p.get(f)} for k, p in X.items()},
           open(A + 'native/PEOPLE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# the native reading plans: [id, title, blurb, [episode ids]] (the blurb from the plans page)
+_pl = open(R + 'src/pages/reference/ref-plans.html', encoding='utf-8').read()
+_bl = dict(re.findall(r'data-plan="(\w+)"><div class="plan-hd"><p class="pk">[^<]*</p><h3>[^<]*</h3><p>([^<]*)</p>', _pl))
+json.dump([[p['id'], p['t'], _bl.get(p['id'], ''), p['eps']] for p in json.load(open(R + 'src/data/X2.json', encoding='utf-8'))['plans']],
+          open(A + 'native/PLANS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native image atlas, read from the page's own tiles: groups [id, name] and images [img, group, title, caption]
 import html as _h
 g = open(R + 'src/pages/reference/ref-gallery.html', encoding='utf-8').read()
