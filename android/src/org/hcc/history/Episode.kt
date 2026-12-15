@@ -94,7 +94,10 @@ fun EpisodeScreen(id: String, open: (String) -> Unit) {
             Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(ep.title, style = MaterialTheme.typography.displaySmall)
-                Text(page.optString("synopsis"), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
+                // the synopsis, unless the episode opens with the same words (most do: it would read twice)
+                val syn = page.optString("synopsis")
+                val first = blocks.firstOrNull { it.optString("t") == "p" }?.optJSONArray("runs")?.let { r -> (0 until r.length()).joinToString("") { r.getJSONObject(it).optString("text") } } ?: ""
+                if (syn.isNotEmpty() && !first.startsWith(syn.take(60))) Text(syn, style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
             }
         }
         items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, openHere) } } }
