@@ -3,6 +3,7 @@ package org.hcc.history
 import android.content.Context
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.rememberTransformableState
 import androidx.compose.foundation.gestures.transformable
@@ -200,5 +201,82 @@ fun SpreadScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text("Read: " + (Series.episode(c, r.optString(5))?.title ?: Titles.of(c, r.optString(5))) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
             } } }
         }
+    }
+}
+
+private val CKIND = mapOf("ecumenical" to 0xFFB3262E, "western" to 0xFF2C5B8C, "disputed" to 0xFF8A6D3B, "local" to 0xFF5B6E4A, "orthodox" to 0xFF6B3A7A, "protestant" to 0xFF2F7D4A)
+private val CREC = mapOf("E" to 0xFF2E8B57, "A" to 0xFF2C5B8C, "P" to 0xFFB8860B, "R" to 0xFFB0413E)
+
+/** The councils through time: where they met, who called them, what they decided and who receives them; drag the year or play them in order. */
+@Composable
+fun CouncilMapScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val cm = remember { Maps.data(c).getJSONObject("councils") }
+    val land = remember { Maps.data(c).getString("landR") }
+    val box = remember { cm.getJSONArray("box").let { b -> FloatArray(4) { b.getDouble(it).toFloat() } } }
+    val list = remember { cm.getJSONObject("list").let { o -> o.keys().asSequence().map { it to o.getJSONObject(it) }.sortedBy { it.second.getInt("s") }.toList() } }
+    val kinds = remember { cm.getJSONArray("kinds").let { a -> (0 until a.length()).map { a.getJSONArray(it).let { r -> r.getString(0) to r.getString(1) } } } }
+    var kind by rememberSaveable { mutableStateOf("") }
+    var year by rememberSaveable { mutableFloatStateOf(2016f) }
+    var sel by rememberSaveable { mutableStateOf<String?>(null) }
+    var playing by remember { mutableStateOf(false) }
+    val shown = list.filter { (kind.isEmpty() || it.second.optString("k") == kind) }
+    LaunchedEffect(playing) {
+        if (playing) { for ((id, x) in shown) { if (!playing) break; year = x.getInt("s").toFloat(); sel = id; delay(1400) }; playing = false }
+    }
+    val visible = shown.filter { it.second.getInt("s") <= year }
+    val pins = visible.map { (id, x) -> cm.getJSONObject("pins").getJSONArray(id).let { a -> Pin(Offset(a.getDouble(0).toFloat(), a.getDouble(1).toFloat()), Color(CKIND[x.optString("k")] ?: 0xFF7A6A55), x.optString("pl"), big = id == sel) } }
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                BackLink(close = close)
+                Text("Map of the councils", style = MaterialTheme.typography.displaySmall)
+                Text("Thirty councils from Jerusalem to Vatican II and Crete: where they met, who called them, what they decided, and which churches receive them today.",
+                    style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                item { Chip("All", kind.isEmpty()) { kind = "" } }
+                items(kinds) { (k, l) -> Chip(l, kind == k) { kind = if (kind == k) "" else k } }
+            }
+            Box(Modifier.padding(horizontal = 12.dp)) { SvgMap(land, box, pins) { sel = visible[it].first } }
+            Column(Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) {
+                Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                    Text("To ${year.toInt()}", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+                    Chip(if (playing) "Pause" else "Play in order", playing) { playing = !playing }
+                }
+                Slider(year, { year = it; playing = false }, valueRange = 49f..2016f)
+            }
+            sel?.let { id -> list.firstOrNull { it.first == id }?.second }?.let { x -> Box(Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) { CouncilCard(cm, x, open) } }
+        }
+        items(visible.reversed(), key = { it.first }) { (id, x) ->
+            Row(Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) { sel = id }.padding(horizontal = 20.dp, vertical = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                Box(Modifier.size(12.dp).clip(CircleShape).background(Color(CKIND[x.optString("k")] ?: 0xFF7A6A55)))
+                Text(x.getString("n"), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Text(x.getInt("s").toString(), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+        }
+    }
+}
+
+@Composable
+private fun CouncilCard(cm: JSONObject, x: JSONObject, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val ep = x.optString("ep")
+    Card(onClick = if (ep.isNotEmpty()) ({ open(ep) }) else null) {
+        Text((if (x.getInt("s") == x.getInt("e")) "${x.getInt("s")}" else "${x.getInt("s")}–${x.getInt("e")}") + " · " + x.optString("pl"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+        Text(x.getString("n"), style = MaterialTheme.typography.titleLarge)
+        for ((l, k) in listOf("Present" to "b", "Called by" to "by", "Decided" to "d")) if (x.optString(k).isNotEmpty()) Column {
+            Text(l, style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant); Text(x.optString(k), style = MaterialTheme.typography.bodyLarge)
+        }
+        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            val tr = cm.getJSONArray("trads"); val rec = cm.getJSONObject("rec"); val r = x.optJSONObject("r") ?: JSONObject()
+            for (i in 0 until tr.length()) { val t = tr.getJSONArray(i); val v = r.optString(t.getString(0)); if (v.isNotEmpty())
+                Text(t.getString(1) + ": " + rec.optString(v), style = MaterialTheme.typography.labelLarge, color = Color(CREC[v] ?: 0xFF7A6A55),
+                    modifier = Modifier.clip(RoundedCornerShape(50)).background(Color(CREC[v] ?: 0xFF7A6A55).copy(alpha = .12f)).padding(horizontal = 10.dp, vertical = 5.dp)) }
+        }
+        if (ep.isNotEmpty()) Text("Read: " + (Series.episode(c, ep)?.title ?: Titles.of(c, ep)) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
     }
 }
