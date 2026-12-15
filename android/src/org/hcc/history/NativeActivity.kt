@@ -139,6 +139,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "bible-arcs" to ("Every strong cross-reference between chapters, as arcs." to { x, o -> ArcsScreen(x, o) }),
     "ref-compare" to ("The great creeds word by word: what was added and what was left out." to { x, o -> CompareScreen(x, o) }),
     "ref-doctrines" to ("How three disputed doctrines developed: Scripture, Fathers, councils and confessions, each in its own words." to { x, o -> DoctrinesScreen(x, o) }),
+    "ref-hubs" to ("Each doctrine on one page: definitions, what the churches teach, key passages, councils and episodes." to { x, o -> HubsScreen(x, o) }),
     "ref-threads" to ("Follow a person or a place through every episode that names them." to { x, o -> ThreadsScreen(x, o) }),
     "ref-fathers" to ("Complete early Christian texts in public-domain translations, chapter by chapter." to { x, o -> FathersScreen(x, o) }),
     "ref-writers" to ("The Church Fathers by century, and what each wrote on the Bible." to { x, o -> WritersScreen(x, o) }),
@@ -190,13 +191,13 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     ) { pad ->
         Box(Modifier.padding(pad)) {
             val search = { searching = true }
-            when (tab) {
+            androidx.compose.animation.Crossfade(tab, label = "tab") { t -> when (t) {
                 0 -> Today(open, search) { tab = 1 }
                 1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 2 -> key(prayer) { PrayScreen(open, prayer) }
                 3 -> LibraryScreen({ episode = it }, open, search)
                 else -> YouScreen(open)
-            }
+            } }
             if (searching) {
                 BackHandler { searching = false }
                 SearchScreen(
@@ -205,16 +206,28 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
                 )
             }
-            season?.let { id -> BackHandler { season = null }; SeasonScreen(id, { episode = it }) { season = null } }
+            Overlay(season) { id -> BackHandler { season = null }; SeasonScreen(id, { episode = it }) { season = null } }
             androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
-            episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) { episode = null } }
-            tool?.let { t ->
+            Overlay(episode) { id -> BackHandler { episode = null }; EpisodeScreen(id, open) { episode = null } }
+            Overlay(tool) { t ->
                 BackHandler { tool = null }
                 val go: (String) -> Unit = { h -> tool = null; open(h) }
                 toolArg = t.substringAfter('~', ""); TOOLS[t.substringBefore('~')]?.second?.invoke({ tool = null }, go)
             }
             person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
         }
+    }
+}
+
+/** A screen over the tabs that slides in and out, keeping its last value while it leaves. */
+@Composable
+private fun <T : Any> Overlay(v: T?, content: @Composable (T) -> Unit) {
+    var last by remember { mutableStateOf(v) }
+    if (v != null) last = v
+    androidx.compose.animation.AnimatedVisibility(v != null,
+        enter = androidx.compose.animation.slideInHorizontally { it / 5 } + androidx.compose.animation.fadeIn(),
+        exit = androidx.compose.animation.slideOutHorizontally { it / 5 } + androidx.compose.animation.fadeOut()) {
+        last?.let { key(it) { content(it) } }
     }
 }
 
