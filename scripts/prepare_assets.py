@@ -27,6 +27,8 @@ skip = {d for ds in PACKS.values() for d in ds}
 for d in ('img', 'bible', 'l10n'):
     shutil.rmtree(A + d, ignore_errors=True)
     shutil.copytree(R + 'site/' + d, A + d, ignore=lambda src, names: [n for n in names if os.path.relpath(os.path.join(src, n), R + 'site').replace(os.sep, '/') in skip])
+# the full edition list, as the page has it (site/bible/manifest.js is an older, shorter copy)
+open(A + 'bible/manifest.js', 'w', encoding='utf-8').write('__BIBMAN(' + open(R + 'src/data/BIBMAN.json', encoding='utf-8').read().strip() + ');')
 # the native screens: every episode as JSON (scripts/build_native.py) and the season and episode lists
 shutil.rmtree(A + 'native', ignore_errors=True)
 import subprocess
