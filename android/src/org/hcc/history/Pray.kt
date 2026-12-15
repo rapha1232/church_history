@@ -189,8 +189,9 @@ private fun PrayerView(pr: Prayers.Prayer, trad: String, close: () -> Unit) {
 @Composable
 internal fun Chip(label: String, on: Boolean, onClick: () -> Unit) {
     val p = MaterialTheme.colorScheme
-    Box(Modifier.heightIn(min = 40.dp).clip(RoundedCornerShape(999.dp)).background(if (on) p.onSurface else p.surfaceContainerHigh)
-        .clickable(role = Role.Button, onClick = onClick).padding(horizontal = 16.dp, vertical = 9.dp), contentAlignment = Alignment.Center) {
-        Text(tr(label), style = MaterialTheme.typography.bodyMedium, color = if (on) p.surface else p.onSurface)
+    val bg by androidx.compose.animation.animateColorAsState(if (on) p.onSurface else p.surfaceContainerHigh, label = "chip")
+    val fg by androidx.compose.animation.animateColorAsState(if (on) p.surface else p.onSurface, label = "chipText")
+    Box(Modifier.heightIn(min = 40.dp).tap(onClick = onClick).background(bg).padding(horizontal = 16.dp, vertical = 9.dp), contentAlignment = Alignment.Center) {
+        Text(tr(label), style = MaterialTheme.typography.bodyMedium, color = fg)
     }
 }

@@ -1,5 +1,8 @@
 package org.hcc.history
 
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -66,3 +69,15 @@ fun <T> ToolList(
 fun BackLink(label: String = "Back", close: () -> Unit, modifier: Modifier = Modifier) =
     Text("← " + tr(label), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = MaterialTheme.colorScheme.primary,
         modifier = modifier.clickable(role = Role.Button, onClick = close).padding(vertical = 8.dp))
+
+
+/** Clickable with a little give: the control sinks a touch while pressed and springs back (the app's one press feedback). */
+@Composable
+fun Modifier.tap(role: Role = Role.Button, shape: androidx.compose.ui.graphics.Shape = RoundedCornerShape(999.dp), onClick: () -> Unit): Modifier {
+    val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val k by androidx.compose.animation.core.animateFloatAsState(if (pressed) .95f else 1f,
+        androidx.compose.animation.core.spring(dampingRatio = .55f, stiffness = 700f), label = "press")
+    return this.graphicsLayer { scaleX = k; scaleY = k }.clip(shape)
+        .clickable(interactionSource = src, indication = androidx.compose.material3.ripple(), role = role, onClick = onClick)
+}
