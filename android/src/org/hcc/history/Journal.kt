@@ -41,7 +41,6 @@ private object JournalStore {
     fun edit(c: android.content.Context, k: String, f: (MutableList<JSONObject>) -> Unit) {
         val j = load(c); val l = list(j, k).toMutableList(); f(l); j.put(k, JSONArray(l)); Reader.put(c, "hcc.journal", j.toString())
     }
-    fun uid() = System.currentTimeMillis().toString(36) + (0..4).map { "abcdefghijklmnopqrstuvwxyz0123456789".random() }.joinToString("")
 }
 
 private fun date(t: Long) = DateFormat.getDateInstance(DateFormat.LONG).format(Date(t))
@@ -71,7 +70,7 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(newInt, { newInt = it }, Modifier.weight(1f), label = { Text("Someone to pray for") }, singleLine = true)
                 Pill("Add") {
-                    val t = newInt.trim(); if (t.isNotEmpty()) { edit("int") { it += JSONObject().put("id", JournalStore.uid()).put("t", t).put("at", System.currentTimeMillis()).put("ans", JSONObject.NULL) }; newInt = "" }
+                    val t = newInt.trim(); if (t.isNotEmpty()) { edit("int") { it += JSONObject().put("id", newId()).put("t", t).put("at", System.currentTimeMillis()).put("ans", JSONObject.NULL) }; newInt = "" }
                 }
             }
         }
@@ -100,7 +99,7 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
             Text("Journal", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp, bottom = 4.dp))
             OutlinedTextField(newEnt, { newEnt = it }, Modifier.fillMaxWidth(), label = { Text("New entry") }, minLines = 3)
             Pill("Save entry", Modifier.padding(top = 8.dp)) {
-                val t = newEnt.trim(); if (t.isNotEmpty()) { edit("ent") { it += JSONObject().put("id", JournalStore.uid()).put("at", System.currentTimeMillis()).put("t", t).put("ln", JSONObject.NULL) }; newEnt = "" }
+                val t = newEnt.trim(); if (t.isNotEmpty()) { edit("ent") { it += JSONObject().put("id", newId()).put("at", System.currentTimeMillis()).put("t", t).put("ln", JSONObject.NULL) }; newEnt = "" }
             }
         }
         items(ents, key = { "e" + it.optString("id") }) { x ->
