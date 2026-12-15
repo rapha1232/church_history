@@ -3,6 +3,12 @@ package org.hcc.history
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.drawText
+import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.border
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -237,6 +243,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             }
         }
         "widget" -> Widget(b.optString("name"))
+        "plan" -> FloorPlan(b)
         "defs" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val a = b.getJSONArray("items")
             for (i in 0 until a.length()) { val o = a.getJSONObject(i)
@@ -410,3 +417,48 @@ fun GlossaryScreen(close: () -> Unit, open: (String) -> Unit) {
         }
     }
 }
+
+/** A floor plan from the page's SVG (build_native.py 'plan'): walls, colonnades, altars, numbered places, styled as explore.css styles them. */
+@Composable
+private fun FloorPlan(b: JSONObject) {
+    val p = MaterialTheme.colorScheme
+    val vb = b.getJSONArray("vb").let { a -> FloatArray(4) { a.getDouble(it).toFloat() } }
+    val shapes = remember(b) { b.getJSONArray("shapes").let { a -> (0 until a.length()).map { a.getJSONArray(it) } } }
+    val measurer = androidx.compose.ui.text.rememberTextMeasurer()
+    val gold = Color(0xFFB08A2E); val ink = p.onSurface; val muted = p.onSurfaceVariant; val rubric = p.primary
+    androidx.compose.foundation.Canvas(Modifier.fillMaxWidth().aspectRatio(vb[2] / vb[3]).semantics { contentDescription = b.optString("label") }) {
+        val k = size.width / vb[2]
+        fun f(o: JSONObject, n: String) = o.optString(n).toFloatOrNull() ?: 0f
+        fun xy(o: JSONObject, x: String, y: String) = androidx.compose.ui.geometry.Offset((f(o, x) - vb[0]) * k, (f(o, y) - vb[1]) * k)
+        for (s in shapes) {
+            val tag = s.getString(0); val cls = s.getString(1); val a = s.getJSONObject(2); val text = s.getString(3)
+            val dashed = cls == "fp-c" || cls == "dash"
+            val stroke = androidx.compose.ui.graphics.drawscope.Stroke(width = when (cls) { "fp-s" -> 3f; "fp-c", "dash" -> .8f; else -> 1.6f } * k,
+                pathEffect = if (dashed) androidx.compose.ui.graphics.PathEffect.dashPathEffect(floatArrayOf(3 * k, 3 * k)) else null)
+            val line = when (cls) { "fp-s" -> rubric; "fp-c", "dash" -> muted; else -> ink }
+            when (tag) {
+                "rect" -> { val tl = xy(a, "x", "y"); val sz = androidx.compose.ui.geometry.Size(f(a, "width") * k, f(a, "height") * k)
+                    if (cls == "fp-d") drawRect(gold, tl, sz) else { if (cls == "fp-w") drawRect(ink.copy(alpha = .05f), tl, sz); drawRect(line, tl, sz, style = stroke) } }
+                "circle" -> { val o = xy(a, "cx", "cy"); val r = f(a, "r") * k
+                    when (cls) {
+                        "fp-n" -> { drawCircle(rubric, r, o); drawCircle(p.surface, r, o, style = androidx.compose.ui.graphics.drawscope.Stroke(1.5f * k)) }
+                        "fp-d" -> drawCircle(gold, r, o)
+                        "fp-ch" -> { drawCircle(ink.copy(alpha = .05f), r, o); drawCircle(ink, r, o, style = androidx.compose.ui.graphics.drawscope.Stroke(1.4f * k)) }
+                        else -> drawCircle(line, r, o, style = stroke)
+                    } }
+                "path" -> withTransform({ translate(-vb[0] * k, -vb[1] * k); scale(k, k, androidx.compose.ui.geometry.Offset.Zero) }) {
+                    drawPath(androidx.compose.ui.graphics.vector.PathParser().parsePathString(a.optString("d")).toPath(), line,
+                        style = androidx.compose.ui.graphics.drawscope.Stroke(stroke.width / k, pathEffect = if (dashed) androidx.compose.ui.graphics.PathEffect.dashPathEffect(floatArrayOf(3f, 3f)) else null)) }
+                "line" -> drawLine(line, xy(a, "x1", "y1"), xy(a, "x2", "y2"), stroke.width, pathEffect = stroke.pathEffect)
+                "text" -> if (text.isNotEmpty()) {
+                    val st = TextStyle(color = if (cls == "fp-n") Color.White else muted, fontSize = (9 * k / density).sp, fontWeight = FontWeight.Bold)
+                    val m = measurer.measure(text, st); val o = xy(a, "x", "y")
+                    // the page anchors numbers at their middle and the compass at its end, on the baseline
+                    val x = if (cls == "fp-e") o.x - m.size.width else o.x - m.size.width / 2
+                    drawText(m, topLeft = androidx.compose.ui.geometry.Offset(x, o.y - m.firstBaseline))
+                }
+            }
+        }
+    }
+}
+
