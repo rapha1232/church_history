@@ -141,8 +141,8 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
             }
         }
         item {
-            // the prayer tools (native, except the Daily Office, which opens in the page)
-            val more = listOf("Morning and Evening Prayer" to "ref-office", "My rule of prayer" to "ref-rule", "Prayer beads" to "ref-counter",
+            // the prayer tools
+            val more = listOf("The Daily Office" to "ref-office", "My rule of prayer" to "ref-rule", "Prayer beads" to "ref-counter",
                 "Examination of conscience" to "ref-examen")
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 item { Chip("Church calendar", false) { calendar = true } }

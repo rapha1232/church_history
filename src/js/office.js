@@ -62,7 +62,7 @@ function lookup(d, LECT){
 var LORD = {"Jan 1": 1, "Feb 2": 1, "Aug 6": 1};
 function holyKey(C, d){
   var tail = " " + MONTHS[d.getMonth()] + " " + d.getDate();
-  return Object.keys(C || {}).filter(function(k){ return k.slice(-tail.length) === tail && !/Independence|Thanksgiving/.test(k); })[0] || null;
+  return Object.keys(C || {}).filter(function(k){ return k.slice(-tail.length) === tail && !/Independence|Thanksgiving|^Proper/.test(k); })[0] || null;
 }
 function find(C, title){ return Object.keys(C || {}).filter(function(k){ return k.indexOf(title) === 0; })[0] || null; }
 
