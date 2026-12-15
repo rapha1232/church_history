@@ -67,7 +67,7 @@ jobs:
       - name: Build APK and app bundle
         run: KEYSTORE="$RUNNER_TEMP/release.jks" bash scripts/build_apk.sh "${{ steps.v.outputs.code }}" "${{ steps.v.outputs.name }}"
 
-      - name: Unit tests (after the build: NavTest reads the assets it prepared)
+      - name: Unit tests, after the build (NavTest reads the assets it prepared)
         run: cd android && ./gradlew --no-daemon -q testDirectReleaseUnitTest
 
       - name: Attach to the release
