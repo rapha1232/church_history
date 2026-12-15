@@ -171,6 +171,8 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
     val hch = Study.engCh(book.src, book.code, ch)
     val ob = Study.origBook(book.code) ?: book.code
     val title = "${book.name} $ch:$v"
+    var adding by androidx.compose.runtime.remember { mutableStateOf<JSONObject?>(null) }
+    adding?.let { AddToStudy(it) { adding = null }; return }   // one sheet at a time: this one comes back after
     ModalBottomSheet(onDismissRequest = close, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = p.background) {
         Column(Modifier.padding(horizontal = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(ed.name, style = ty.labelMedium, color = muted)
@@ -272,6 +274,7 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                             Text(e.optString(3).replace(Regex("^Catena Aurea by Aquinas$"), "quoted in Aquinas, Catena Aurea (1262–64)") + if (e.optInt(1) != e.optInt(0)) " · on vv. ${e.optInt(0)}–${e.optInt(1)}" else "", style = ty.bodySmall, color = muted)
                             val t = e.optString(4)
                             Text(if (more || t.length <= 420) t else t.take(400).substringBeforeLast(' ') + " …", style = ty.bodyMedium)
+                            Text("Add to study", style = ty.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = JSONObject().put("type", "father").put("author", e.optString(2)).put("work", e.optString(3)).put("date", e.optString(5)).put("quote", t).put("note", "") }.padding(vertical = 4.dp))
                             if (t.length > 420) Text(if (more) "Show less" else "Read more", style = ty.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { more = !more }.padding(vertical = 4.dp))
                         }
                     } }

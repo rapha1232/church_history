@@ -1,5 +1,6 @@
 package org.hcc.history
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -33,6 +34,8 @@ import org.json.JSONObject
 fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
+    var adding by remember { androidx.compose.runtime.mutableStateOf<JSONObject?>(null) }
+    adding?.let { AddToStudy(it) { adding = null } }
     val data = remember { try { JSONArray(Bible.unwrap(Widgets.asset(c, "bible/doctrines.js"))) } catch (_: Exception) { JSONArray() } }
     val all = remember { (0 until data.length()).map(data::getJSONObject) }
     var id by rememberSaveable { mutableStateOf(toolArg.takeIf { a -> all.any { it.optString("id") == a } } ?: all.firstOrNull()?.optString("id") ?: "") }
@@ -70,6 +73,13 @@ fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
                 } else it.optString("q")
                 if (q.isNotEmpty()) Text(if (r != null) q else "“$q”", style = MaterialTheme.typography.bodyLarge, fontStyle = FontStyle.Italic)
                 if (it.optString("note").isNotEmpty()) Text(it.optString("note"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text("Add to study", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
+                    adding = when (it.optString("type")) {
+                        "bible" -> JSONObject().put("type", "verse").put("b", r?.optString(0)).put("c", r?.optInt(1)).put("v", r?.optInt(2)).put("v2", r?.optInt(3)).put("ed", "web").put("text", q)
+                        "father" -> JSONObject().put("type", "father").put("author", it.optString("who")).put("work", it.optString("cite")).put("date", it.optString("date")).put("quote", q)
+                        else -> JSONObject().put("type", "doc").put("doc", it.optString("doc")).put("title", it.optString("who")).put("quote", q)
+                    }.put("note", it.optString("note"))
+                }.padding(vertical = 4.dp))
             }
         }
         item {

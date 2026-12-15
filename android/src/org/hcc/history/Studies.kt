@@ -168,7 +168,7 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
                 Pill("Edit in full →", Modifier.weight(1f)) { open("page:studies~" + st.optString("id")) }
                 Pill("Delete study", Modifier.weight(1f)) { deleting = true }
             }
-            Text("Verses, Fathers, documents, councils and the churches' teaching are added in the full editor.", style = MaterialTheme.typography.bodySmall,
+            Text("Add verses and the Fathers from the Bible with “Add to study”; documents, councils and the churches' teaching are added in the full editor.", style = MaterialTheme.typography.bodySmall,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
         }
     }
@@ -182,4 +182,48 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
             StudyStore.save(c, s); deleting = false; close()
         }) { Text("Delete study") } },
         dismissButton = { TextButton(onClick = { deleting = false }) { Text("Keep it") } }, containerColor = MaterialTheme.colorScheme.surface)
+}
+
+/** "Add to study" from anywhere: pick a study and a side, or start a new study; the item goes at the end of that side. */
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class, androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+@Composable
+internal fun AddToStudy(item: JSONObject, close: () -> Unit) {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    val s = remember { StudyStore.load(c) }; val all = remember { StudyStore.list(s) }
+    var pick by remember { mutableStateOf(all.firstOrNull()?.optString("id") ?: "") }
+    var side by remember { mutableStateOf(0) }
+    var naming by remember { mutableStateOf(all.isEmpty()) }
+    var done by remember { mutableStateOf("") }
+    androidx.compose.material3.ModalBottomSheet(onDismissRequest = close, containerColor = p.background) {
+        Column(Modifier.padding(start = 24.dp, end = 24.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Text("Add to a study", style = MaterialTheme.typography.titleLarge)
+            Text(StudyStore.plain(c, item).first, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            if (done.isNotEmpty()) { Text("Added to “$done”.", style = MaterialTheme.typography.bodyLarge, color = p.primary); Pill("Done", Modifier.fillMaxWidth(), onClick = close); return@Column }
+            all.forEach { st ->
+                Text((if (st.optString("id") == pick) "✓ " else "") + st.optString("title"), style = MaterialTheme.typography.bodyLarge, color = if (st.optString("id") == pick) p.primary else p.onSurface,
+                    modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { pick = st.optString("id"); side = 0 }.padding(vertical = 8.dp))
+            }
+            val st = all.firstOrNull { it.optString("id") == pick }
+            if (st != null) androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                StudyStore.arr(st.optJSONArray("sides")).forEachIndexed { i, sd -> Chip(sd.optString("label"), i == side) { side = i } }
+            }
+            if (naming) {   // in the sheet, not a dialog over it
+                var t by remember { mutableStateOf("") }
+                OutlinedTextField(t, { t = it }, label = { Text("New study: question or title") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                Pill("Start it and add", Modifier.fillMaxWidth()) {
+                    if (t.isNotBlank()) {
+                        val ns = JSONObject().put("id", newId()).put("title", t.trim()).put("overview", "").put("created", System.currentTimeMillis()).put("updated", System.currentTimeMillis())
+                            .put("sides", JSONArray().put(JSONObject().put("label", "For").put("items", JSONArray().put(JSONObject(item.toString()).put("id", newId())))).put(JSONObject().put("label", "Against").put("items", JSONArray())))
+                        s.put("list", JSONArray(listOf(ns) + StudyStore.list(s))); StudyStore.save(c, s); naming = false; done = t.trim()
+                    }
+                }
+            } else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Pill("+ New study", Modifier.weight(1f)) { naming = true }
+                if (st != null) Pill("Add", Modifier.weight(1f)) {
+                    StudyStore.arr(st.optJSONArray("sides")).getOrNull(side)?.optJSONArray("items")?.put(JSONObject(item.toString()).put("id", newId()))
+                    st.put("updated", System.currentTimeMillis()); StudyStore.save(c, s); done = st.optString("title")
+                }
+            }
+        }
+    }
 }
