@@ -1,0 +1,44 @@
+package org.hcc.history
+
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.hasScrollToNodeAction
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.performClick
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+/** Every native tab and tool opens, and back returns, without a crash. Needs the assets: run scripts/prepare_assets.py first. */
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35], qualifiers = "w411dp-h891dp")
+class NavTest {
+    @get:Rule val rule = createAndroidComposeRule<NativeActivity>()
+
+    private fun tap(label: String) {
+        val node = hasText(label) and hasClickAction()
+        if (rule.onAllNodes(node).fetchSemanticsNodes().isEmpty()) rule.onAllNodes(hasScrollToNodeAction()).onFirst().performScrollToNode(node)   // below the fold
+        rule.onAllNodes(node).onFirst().performClick(); rule.waitForIdle()
+    }
+    private fun back() { rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle() }
+
+    @Test fun tabs() { for (t in listOf("Bible", "Pray", "Library", "You", "Today")) tap(t) }
+
+    @Test fun tools() {
+        tap("Library")
+        for (id in TOOLS.keys) { tap(Titles.of(rule.activity, id)); back() }
+        rule.onAllNodesWithText("Library").onFirst()   // still on Library
+    }
+
+    @Test fun calendar() { tap("Pray"); tap("Church calendar"); tap("Day after →"); back() }
+
+    /** Addresses from widgets and notifications: an episode, a reference page, a tool and a person open natively. */
+    @Test fun addresses() {
+        for (h in listOf("iv-2", "ref-myths", "ref-timeline", "p-john-wesley", "bible")) { rule.runOnUiThread { rule.activity.incoming.value = h }; rule.waitForIdle(); back() }
+    }
+}

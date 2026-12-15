@@ -72,14 +72,17 @@ class NativeActivity : ComponentActivity() {
         super.onCreate(state)
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
-        setContent { HccTheme { Tabs(start, ::openPage) } }
+        incoming.value = MainActivity.hashOf(intent)
+        setContent { HccTheme { Tabs(start, ::openPage, incoming) } }
     }
 
-    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i) }
+    /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */
+    internal val incoming = androidx.compose.runtime.mutableStateOf<String?>(null)
+    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i); incoming.value = MainActivity.hashOf(i) }
 
     /** Open an address (#iv-6, #bible~web~JOH~3~16) in the page: MainActivity reads the "hash" extra. */
     private fun openPage(hash: String) {
-        startActivity(Intent(this, MainActivity::class.java).putExtra("hash", hash.takeIf { MainActivity.HASH.matches(it) } ?: "home")
+        startActivity(Intent(this, MainActivity::class.java).putExtra("hash", hash.takeIf { MainActivity.HASH.matches(it) } ?: "home").putExtra("native", true)
             .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
     }
 
@@ -102,7 +105,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
 )
 
 @Composable
-private fun Tabs(start: Int, openPage: (String) -> Unit) {
+private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.compose.runtime.MutableState<String?>) {
     val c = LocalContext.current
     var tab by rememberSaveable { mutableIntStateOf(start) }
     var episode by rememberSaveable { mutableStateOf<String?>(null) }
@@ -113,6 +116,9 @@ private fun Tabs(start: Int, openPage: (String) -> Unit) {
     var person by rememberSaveable { mutableStateOf<String?>(null) }
     val open: (String) -> Unit = { h -> if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
+    androidx.compose.runtime.LaunchedEffect(incoming.value) {
+        incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
+    }
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
         bottomBar = {
