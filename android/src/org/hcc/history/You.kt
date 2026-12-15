@@ -26,7 +26,7 @@ object Titles {
     private var t: JSONObject? = null
     @Synchronized private fun row(c: android.content.Context, id: String) =
         (t ?: (try { JSONObject(Widgets.asset(c, "native/titles.json")) } catch (_: Exception) { JSONObject() }).also { t = it }).optJSONArray(id)
-    fun of(c: android.content.Context, id: String): String = row(c, id)?.optString(0) ?: id
+    fun of(c: android.content.Context, id: String): String = L10n.row(c, "ep", id)?.optString(0) ?: row(c, id)?.optString(0) ?: id
     fun lede(c: android.content.Context, id: String): String = row(c, id)?.optString(1) ?: ""
 }
 
@@ -52,14 +52,14 @@ fun YouScreen(open: (String) -> Unit) {
     )
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
-            Text("You", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp))
-            Text("Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings.", style = MaterialTheme.typography.bodyMedium,
+            Text(tr("You"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp))
+            Text(tr("Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings."), style = MaterialTheme.typography.bodyMedium,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
         }
         item { Heading("Your work") }
         items(work) { (id, title, sub) -> Row(title, sub) { open(id) } }
         item { Heading("Bookmarks") }
-        if (marks.isEmpty()) item { Text("Tap the bookmark on any page to keep it here.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp)) }
+        if (marks.isEmpty()) item { Text(tr("Tap the bookmark on any page to keep it here."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp)) }
         items(marks) { id -> val ep = Series.episode(c, id); Row(ep?.title ?: Titles.of(c, id), ep?.label ?: "") { open(id) } }
         item { Heading("Settings") }
         items(settings) { (id, title, sub) -> Row(title, sub) { open(id) } }

@@ -61,17 +61,17 @@ private fun PlaceSheet(pl: JSONObject, close: () -> Unit, open: (String) -> Unit
     ModalBottomSheet(close) {
         Column(Modifier.verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, bottom = 32.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(pl.getString("n"), style = MaterialTheme.typography.displaySmall)
-            pl.optJSONArray("aka")?.let { Text("Also: " + (0 until it.length()).joinToString(", ") { i -> it.getString(i) }, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
+            pl.optJSONArray("aka")?.let { Text(tr("Also: ") + (0 until it.length()).joinToString(", ") { i -> it.getString(i) }, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
             SvgMap(land, floatArrayOf(at.x - 110, at.y - 70, 220f, 140f), listOf(Pin(at, p.primary, pl.getString("n"), big = true)))
-            Text("%.2f°N, %.2f°E".format(pl.getDouble("lat"), pl.getDouble("lon")), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+            Text(tr("%.2f°N, %.2f°E").format(pl.getDouble("lat"), pl.getDouble("lon")), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
             rows(pl.optJSONArray("t")).forEach { r -> Linked(r.getString(0), r.optString(1), open) }
             val dated = rows(pl.optJSONArray("tl")).map { it.getString(0) to (it.getString(1) to it.optString(2)) } + rows(pl.optJSONArray("sp")).map { it.get(0).toString() to (it.getString(1) to it.optString(2)) }
             if (dated.isNotEmpty()) {
-                Text("Through time", style = MaterialTheme.typography.titleLarge)
+                Text(tr("Through time"), style = MaterialTheme.typography.titleLarge)
                 dated.sortedBy { it.first.filter(Char::isDigit).toIntOrNull() ?: 0 }.forEach { (y, r) -> Linked("$y · ${r.first}", r.second, open) }
             }
             pl.optJSONArray("pe")?.let { pe ->
-                Text("People", style = MaterialTheme.typography.titleLarge)
+                Text(tr("People"), style = MaterialTheme.typography.titleLarge)
                 androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     for (i in 0 until pe.length()) People.get(c, pe.getString(i))?.let { who -> Chip(who.optString("name"), false) { open(pe.getString(i)) } }
                 }
@@ -83,7 +83,7 @@ private fun PlaceSheet(pl: JSONObject, close: () -> Unit, open: (String) -> Unit
                 }
             }
             pl.optJSONArray("ep")?.let { ep ->
-                Text("Told in", style = MaterialTheme.typography.titleLarge)
+                Text(tr("Told in"), style = MaterialTheme.typography.titleLarge)
                 for (i in 0 until minOf(8, ep.length())) ep.getJSONArray(i).getString(0).let { id ->
                     Text((Series.episode(c, id)?.let { it.label + " · " + it.title } ?: Titles.of(c, id)) + " →", style = MaterialTheme.typography.bodyLarge, color = p.primary,
                         modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { open(id) }.padding(vertical = 4.dp))

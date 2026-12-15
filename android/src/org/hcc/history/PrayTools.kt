@@ -89,8 +89,8 @@ fun BeadsScreen(close: () -> Unit, open: (String) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(10.dp)) {
         BackLink(close = close)
         Text(Titles.of(c, "ref-counter"), style = MaterialTheme.typography.displaySmall)
-        Text("The Rosary", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
-        Text("Five decades, each a mystery from the life of Christ and of Mary, with the passage to read before it.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        Text(tr("The Rosary"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
+        Text(tr("Five decades, each a mystery from the life of Christ and of Mary, with the passage to read before it."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             SETS.forEach { s -> Chip(s.title.removePrefix("The ") + if (s.id == todaySet()) " · today" else "", s.id == set) { set = s.id; save() } }
         }
@@ -99,17 +99,17 @@ fun BeadsScreen(close: () -> Unit, open: (String) -> Unit) {
         }
         Text("Prayed on ${S.days}.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         Pill("Pray the Rosary") { mode = "rosary" }
-        Text("Prayer rope", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
-        Text("The Jesus Prayer, said once for each knot. Tap anywhere to count.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        Text(tr("Prayer rope"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
+        Text(tr("The Jesus Prayer, said once for each knot. Tap anywhere to count."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(33, 50, 100).forEach { n -> Chip("$n knots", n == knots) { knots = n; save() } }
             listOf("jesus-prayer", "kyrie").forEach { id -> prayers[id]?.let { Chip(it.title.removePrefix("The "), id == rp) { rp = id; save() } } }
         }
         Pill("Start counting") { mode = "rope" }
         Row(Modifier.clickable(role = Role.Checkbox) { vib = !vib; save() }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            androidx.compose.material3.Checkbox(vib, null); Text("Vibrate on each bead", style = MaterialTheme.typography.bodyMedium)
+            androidx.compose.material3.Checkbox(vib, null); Text(tr("Vibrate on each bead"), style = MaterialTheme.typography.bodyMedium)
         }
-        Text("Nothing is recorded: there is no count of days and no history. The days for each set of mysteries follow Rosarium Virginis Mariae (2002), which added the Luminous Mysteries.",
+        Text(tr("Nothing is recorded: there is no count of days and no history. The days for each set of mysteries follow Rosarium Virginis Mariae (2002), which added the Luminous Mysteries."),
             style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
     }
 }
@@ -152,9 +152,9 @@ private fun Praying(mode: String, S: Mysteries, knots: Int, rope: Prayers.Prayer
         Column(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp).clip(RoundedCornerShape(20.dp)).background(p.surfaceContainer)
             .clickable(role = Role.Button) { step(1) }.verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             if (meta.isNotEmpty()) { Text(meta.replace("-", "–"), style = MaterialTheme.typography.labelLarge, color = p.primary); Scripture(meta) }
-            else if (s?.k == "myst") Text("Tradition, not narrated in Scripture", color = p.onSurfaceVariant)
+            else if (s?.k == "myst") Text(tr("Tradition, not narrated in Scripture"), color = p.onSurfaceVariant)
             if (body.isNotEmpty()) Text(body.replace("[", "").replace("]", ""), style = MaterialTheme.typography.bodyLarge)
-            if (mode == "rope" && at >= knots) Text("Amen. The rope is finished.", style = MaterialTheme.typography.titleMedium, color = p.primary)
+            if (mode == "rope" && at >= knots) Text(tr("Amen. The rope is finished."), style = MaterialTheme.typography.titleMedium, color = p.primary)
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Pill(if (mode == "rope") "−1" else "←", Modifier.weight(1f)) { step(-1) }
@@ -199,14 +199,14 @@ fun ExamenScreen(close: () -> Unit, open: (String) -> Unit) {
         if (cur == "ignatius") {
             ign.forEach { (h, t) -> Text(androidx.compose.ui.text.buildAnnotatedString {
                 pushStyle(androidx.compose.ui.text.SpanStyle(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)); append("$h. "); pop(); append(t) }, style = MaterialTheme.typography.bodyLarge) }
-            Text("Our Father.", style = MaterialTheme.typography.bodyLarge)
-            Text("Spiritual Exercises §43, translated by Father Elder Mullan, S.J. (New York, 1914)", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+            Text(tr("Our Father."), style = MaterialTheme.typography.bodyLarge)
+            Text(tr("Spiritual Exercises §43, translated by Father Elder Mullan, S.J. (New York, 1914)"), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
         } else {
             Text(if (cur == "commandments") "Read slowly; stop at each commandment and ask where your life has kept it and where it has not. Churches number the commandments differently, so no numbers are shown."
                 else "Read slowly; stop at each blessing and ask where it is, and is not, true of you.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             Scripture(f.third)
         }
-        if (conf.isNotEmpty()) Text("Then pray", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp))
+        if (conf.isNotEmpty()) Text(tr("Then pray"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp))
         conf.forEach { pr ->
             Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { shown = if (shown == pr.id) "" else pr.id }.padding(vertical = 6.dp)) {
                 Text((if (shown == pr.id) "▾ " else "▸ ") + pr.title, style = MaterialTheme.typography.titleMedium)
@@ -214,7 +214,7 @@ fun ExamenScreen(close: () -> Unit, open: (String) -> Unit) {
                 if (shown == pr.id) Text(pr.text.replace("[", "").replace("]", ""), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 6.dp))
             }
         }
-        Text("Nothing here is saved or sent anywhere. There is no place to write, so what you call to mind stays between you and God.",
+        Text(tr("Nothing here is saved or sent anywhere. There is no place to write, so what you call to mind stays between you and God."),
             style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp))
     }
 }
@@ -256,8 +256,8 @@ fun RuleScreen(close: () -> Unit, open: (String) -> Unit) {
                 when (it.optString("k")) {
                     "p" -> Text(byId[it.optString("id")]?.text?.replace("[", "")?.replace("]", "") ?: "This prayer is no longer in the app. You can remove it from your rule.", style = MaterialTheme.typography.bodyLarge)
                     "psalm" -> Scripture("Psalm $psalm:1-200")
-                    "office" -> { Text("Tonight’s Evening Prayer, put together for the day.", style = MaterialTheme.typography.bodyLarge); Pill("Open Evening Prayer") { open("ref-office~ep") } }
-                    else -> { Text("%d:%02d".format(left / 60, left % 60), style = MaterialTheme.typography.displaySmall); Pill(if (running) "Pause" else if (left < it.optInt("m") * 60) "Resume" else "Start") { running = !running } }
+                    "office" -> { Text(tr("Tonight’s Evening Prayer, put together for the day."), style = MaterialTheme.typography.bodyLarge); Pill("Open Evening Prayer") { open("ref-office~ep") } }
+                    else -> { Text(tr("%d:%02d").format(left / 60, left % 60), style = MaterialTheme.typography.displaySmall); Pill(if (running) "Pause" else if (left < it.optInt("m") * 60) "Resume" else "Start") { running = !running } }
                 }
                 Text(kind(it), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
             }
@@ -275,7 +275,7 @@ fun RuleScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             BackLink(close = close)
             Text(Titles.of(c, "ref-rule"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp, bottom = 8.dp))
-            if (items.isEmpty()) Text("Your rule is empty. Add the prayers you want to pray each day, in the order you want to pray them.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            if (items.isEmpty()) Text(tr("Your rule is empty. Add the prayers you want to pray each day, in the order you want to pray them."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             else Pill("Pray my rule · ${items.size} ${if (items.size == 1) "item" else "items"}") { praying = 0 }
         }
         items.forEachIndexed { i, it ->
@@ -290,13 +290,13 @@ fun RuleScreen(close: () -> Unit, open: (String) -> Unit) {
                         Text(l, style = MaterialTheme.typography.titleLarge, color = if (j in items.indices) p.primary else p.outlineVariant,
                             modifier = Modifier.clickable(enabled = j in items.indices, role = Role.Button) { save(items.toMutableList().also { m -> m[i] = items[j]; m[j] = items[i] }) }.padding(10.dp))
                     }
-                    Text("✕", style = MaterialTheme.typography.titleLarge, color = p.primary,
+                    Text(tr("✕"), style = MaterialTheme.typography.titleLarge, color = p.primary,
                         modifier = Modifier.clickable(role = Role.Button) { save(items.filterIndexed { k, _ -> k != i }) }.padding(10.dp))
                 }
             }
         }
         item {
-            Text("Add to your rule", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
+            Text(tr("Add to your rule"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
             @OptIn(ExperimentalLayoutApi::class)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(vertical = 8.dp)) {
                 Chip("+ Evening Prayer", false) { add(JSONObject().put("k", "office")) }
@@ -304,7 +304,7 @@ fun RuleScreen(close: () -> Unit, open: (String) -> Unit) {
                 Chip("+ Silence, 2 min", false) { add(JSONObject().put("k", "silence").put("m", 2)) }
                 Chip("+ Silence, 5 min", false) { add(JSONObject().put("k", "silence").put("m", 5)) }
             }
-            androidx.compose.material3.OutlinedTextField(q, { q = it }, Modifier.fillMaxWidth(), label = { Text("Find a prayer") }, singleLine = true)
+            androidx.compose.material3.OutlinedTextField(q, { q = it }, Modifier.fillMaxWidth(), label = { Text(tr("Find a prayer")) }, singleLine = true)
         }
         found.forEach { pr ->
             item(key = "f" + pr.id) {

@@ -191,12 +191,12 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
         var word by rememberSaveable(tab, v) { mutableStateOf(-1) }
         LazyColumn(Modifier.fillMaxWidth(), contentPadding = androidx.compose.foundation.layout.PaddingValues(start = 24.dp, end = 24.dp, top = 12.dp, bottom = 40.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             val d = data
-            if (d == null) { item { Text("…", color = muted) }; return@LazyColumn }
+            if (d == null) { item { Text(tr("…"), color = muted) }; return@LazyColumn }
             if (hch != ch) item { Text("Psalm $ch here is Psalm $hch in the Hebrew and English numbering.", style = ty.bodySmall, color = muted) }
             when (shown) {
                 "orig" -> {
                     @Suppress("UNCHECKED_CAST") val ws = d as List<JSONArray>; val nt = Study.nt(ob)
-                    if (ws.isEmpty()) item { Text("No original-language words for this verse. The word-by-word text covers the Hebrew Old Testament and the Greek New Testament; it needs the study pack, which downloads once when you are online.", style = ty.bodyMedium, color = muted) }
+                    if (ws.isEmpty()) item { Text(tr("No original-language words for this verse. The word-by-word text covers the Hebrew Old Testament and the Greek New Testament; it needs the study pack, which downloads once when you are online."), style = ty.bodyMedium, color = muted) }
                     else {
                         item { Text((if (nt) "Greek New Testament (NA28 text)" else "Hebrew Bible (Leningrad Codex)") + " · tap a word for the lexicon", style = ty.labelMedium, color = muted) }
                         item {
@@ -224,30 +224,30 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                                     else {
                                         Text(x.optString(0) + "  ", style = ty.headlineSmall)
                                         Text(x.optString(1) + " · " + id, style = ty.bodySmall, fontStyle = FontStyle.Italic, color = muted)
-                                        Text("“" + x.optString(3) + "”", style = ty.titleMedium)
+                                        Text(tr("“") + x.optString(3) + "”", style = ty.titleMedium)
                                         val mo = w.optString(4).let { m -> if (m.isEmpty()) "" else if (id.startsWith("G")) Study.gmorph(m) else Study.hmorph(m) }
-                                        if (mo.isNotEmpty()) Text("Here: " + w.optString(0) + " · " + mo, style = ty.bodyMedium, color = p.primary)
+                                        if (mo.isNotEmpty()) Text(tr("Here: ") + w.optString(0) + " · " + mo, style = ty.bodyMedium, color = p.primary)
                                         Text(Study.plain(x.optString(4)), style = ty.bodyMedium)
                                     }
                                 }
                             }
                         }
-                        item { Text("Word data and lexicon: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0, from the Greek of Abbott-Smith and the Hebrew of Brown–Driver–Briggs.", style = ty.bodySmall, color = muted) }
+                        item { Text(tr("Word data and lexicon: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0, from the Greek of Abbott-Smith and the Hebrew of Brown–Driver–Briggs."), style = ty.bodySmall, color = muted) }
                     }
                 }
                 "links" -> {
                     @Suppress("UNCHECKED_CAST") val xs = d as List<Pair<Study.X, Triple<String, String, String>?>>
-                    if (xs.isEmpty()) item { Text("No cross-references for this verse.", style = ty.bodyMedium, color = muted) }
+                    if (xs.isEmpty()) item { Text(tr("No cross-references for this verse."), style = ty.bodyMedium, color = muted) }
                     else {
-                        item { Text("Passages readers link to this verse, strongest first", style = ty.labelMedium, color = muted) }
+                        item { Text(tr("Passages readers link to this verse, strongest first"), style = ty.labelMedium, color = muted) }
                         val max = xs.first().first.n.coerceAtLeast(1)
                         xs.forEach { (x, r) -> if (r != null) item {
                             Card(onClick = { close(); open("bible~${r.first}~${x.b}~${x.c}~${x.v}") }) {
-                                Row { Text(r.second + " " + x.label, style = ty.titleSmall, modifier = Modifier.weight(1f)); Text("●".repeat(1 + 4 * x.n / max).take(5), style = ty.labelSmall, color = p.primary) }
+                                Row { Text(r.second + " " + x.label, style = ty.titleSmall, modifier = Modifier.weight(1f)); Text(tr("●").repeat(1 + 4 * x.n / max).take(5), style = ty.labelSmall, color = p.primary) }
                                 Text(r.third, style = ty.bodyMedium)
                             }
                         } }
-                        item { Text("Cross-references: OpenBible.info (CC BY), drawn from the Treasury of Scripture Knowledge and readers’ votes.", style = ty.bodySmall, color = muted) }
+                        item { Text(tr("Cross-references: OpenBible.info (CC BY), drawn from the Treasury of Scripture Knowledge and readers’ votes."), style = ty.bodySmall, color = muted) }
                     }
                 }
                 else -> {
@@ -259,14 +259,14 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                                 Text(r.optString(0), style = ty.titleSmall, color = p.primary)
                                 Text(r.optString(1), style = ty.bodyMedium)
                                 (0 until qs.length()).map(qs::getJSONArray).filter { it.optString(0) == r.optString(0) }.forEach { q ->
-                                    Text("“" + q.optString(3) + "”", style = ty.bodyMedium, fontStyle = FontStyle.Italic)
+                                    Text(tr("“") + q.optString(3) + "”", style = ty.bodyMedium, fontStyle = FontStyle.Italic)
                                     Text(q.optString(2) + " →", style = ty.bodySmall, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { close(); open("ref-texts~" + q.optString(1)) })
                                 }
                             }
                             if (t.optString(6).isNotEmpty()) Text(t.optString(6), style = ty.bodySmall, color = muted)
                         }
                     } }
-                    if (fa.isNotEmpty()) item { Text("The Fathers on this verse", style = ty.titleMedium) }
+                    if (fa.isNotEmpty()) item { Text(tr("The Fathers on this verse"), style = ty.titleMedium) }
                     fa.forEach { e -> item {
                         var more by rememberSaveable(e.toString().hashCode()) { mutableStateOf(false) }
                         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -274,12 +274,12 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                             Text(e.optString(3).replace(Regex("^Catena Aurea by Aquinas$"), "quoted in Aquinas, Catena Aurea (1262–64)") + if (e.optInt(1) != e.optInt(0)) " · on vv. ${e.optInt(0)}–${e.optInt(1)}" else "", style = ty.bodySmall, color = muted)
                             val t = e.optString(4)
                             Text(if (more || t.length <= 420) t else t.take(400).substringBeforeLast(' ') + " …", style = ty.bodyMedium)
-                            Text("Add to study", style = ty.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = JSONObject().put("type", "father").put("author", e.optString(2)).put("work", e.optString(3)).put("date", e.optString(5)).put("quote", t).put("note", "") }.padding(vertical = 4.dp))
+                            Text(tr("Add to study"), style = ty.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = JSONObject().put("type", "father").put("author", e.optString(2)).put("work", e.optString(3)).put("date", e.optString(5)).put("quote", t).put("note", "") }.padding(vertical = 4.dp))
                             if (t.length > 420) Text(if (more) "Show less" else "Read more", style = ty.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { more = !more }.padding(vertical = 4.dp))
                         }
                     } }
-                    if (tr.isEmpty() && fa.isEmpty()) item { Text("No commentary is gathered for this verse yet. Try a neighbouring verse, or the Links tab.", style = ty.bodyMedium, color = muted) }
-                    if (fa.isNotEmpty()) item { Text("Excerpts from public-domain translations (Ante-Nicene and Nicene and Post-Nicene Fathers, Newman’s Catena Aurea, and others), via the HistoricalChristianFaith Commentaries Database.", style = ty.bodySmall, color = muted) }
+                    if (tr.isEmpty() && fa.isEmpty()) item { Text(tr("No commentary is gathered for this verse yet. Try a neighbouring verse, or the Links tab."), style = ty.bodyMedium, color = muted) }
+                    if (fa.isNotEmpty()) item { Text(tr("Excerpts from public-domain translations (Ante-Nicene and Nicene and Post-Nicene Fathers, Newman’s Catena Aurea, and others), via the HistoricalChristianFaith Commentaries Database."), style = ty.bodySmall, color = muted) }
                 }
             }
         }

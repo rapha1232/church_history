@@ -59,7 +59,8 @@ object Prayers {
     fun list(c: Context): List<Prayer> = data(c).optJSONArray("list")?.let { a ->
         (0 until a.length()).map { a.getJSONObject(it) }.map { o ->
             val th = o.optJSONArray("th") ?: JSONArray()
-            Prayer(o.getString("id"), o.optString("t"), o.optString("tr"), (0 until th.length()).map { th.getString(it) }, o.optString("src"), o.optString("n"), o.optString("x"), o.optString("r"))
+            val r = L10n.row(c, "prx", o.getString("id"))   // the prayer in the reader's language, where the page has it
+            Prayer(o.getString("id"), r?.optString(0) ?: o.optString("t"), o.optString("tr"), (0 until th.length()).map { th.getString(it) }, r?.optString(1) ?: o.optString("src"), r?.optString(2) ?: o.optString("n"), r?.optString(3) ?: o.optString("x"), o.optString("r"))
         }
     } ?: emptyList()
 
@@ -130,11 +131,11 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
 
     val shown = all.filter { theme.isEmpty() || theme in it.themes }.sortedByDescending { it.id in favs }   // the reader's favourites first
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
-        item { Text("Pray", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp, bottom = 16.dp)) }
+        item { Text(tr("Pray"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp, bottom = 16.dp)) }
         if (now != null) item {
             Box(Modifier.padding(horizontal = 20.dp)) {
                 Card(onClick = { reading = now.id }) {
-                    Text("FOR THIS HOUR", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                    Text(tr("FOR THIS HOUR"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                     Text(now.title, style = MaterialTheme.typography.titleLarge)
                     Text(prayerText(now.text.lineSequence().take(3).joinToString("\n"), p.onSurfaceVariant, p.primary), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
                 }
@@ -190,6 +191,6 @@ internal fun Chip(label: String, on: Boolean, onClick: () -> Unit) {
     val p = MaterialTheme.colorScheme
     Box(Modifier.heightIn(min = 40.dp).clip(RoundedCornerShape(999.dp)).background(if (on) p.onSurface else p.surfaceContainerHigh)
         .clickable(role = Role.Button, onClick = onClick).padding(horizontal = 16.dp, vertical = 9.dp), contentAlignment = Alignment.Center) {
-        Text(label, style = MaterialTheme.typography.bodyMedium, color = if (on) p.surface else p.onSurface)
+        Text(tr(label), style = MaterialTheme.typography.bodyMedium, color = if (on) p.surface else p.onSurface)
     }
 }

@@ -76,8 +76,8 @@ fun PlansScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Column {
                 BackLink(close = close)
-                Text("Reading plans", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
-                Text("Short guided paths through the series, one episode a day. A day is done when you have read its episode.",
+                Text(tr("Reading plans"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
+                Text(tr("Short guided paths through the series, one episode a day. A day is done when you have read its episode."),
                     style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
             }
         }

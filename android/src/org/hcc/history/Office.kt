@@ -497,7 +497,7 @@ fun OfficeScreen(close: () -> Unit, open: (String) -> Unit) {
             }
         }
         val d = doc
-        if (d == null) item { Text("…", color = p.onSurfaceVariant) } else items(d) { e -> Show(e, open) }
+        if (d == null) item { Text(tr("…"), color = p.onSurfaceVariant) } else items(d) { e -> Show(e, open) }
         item { androidx.compose.foundation.layout.Spacer(Modifier.padding(bottom = 32.dp)) }
     }
 }
@@ -554,8 +554,8 @@ private fun Show(e: El, open: (String) -> Unit) {
             val r by produceState<Office.Read?>(null, e.ref, e.book) { value = withContext(Dispatchers.IO) { Office.read(c, e.ref, e.book) } }
             val x = r
             when {
-                x == null -> Text("…", color = muted)
-                x.verses.isEmpty() -> Text("Open this reading in the Bible", style = ty.bodyMedium, color = p.primary, modifier = Modifier.clickable { open("bible~${x.ed}~${x.code}~${x.ch}~${x.v}") })
+                x == null -> Text(tr("…"), color = muted)
+                x.verses.isEmpty() -> Text(tr("Open this reading in the Bible"), style = ty.bodyMedium, color = p.primary, modifier = Modifier.clickable { open("bible~${x.ed}~${x.code}~${x.ch}~${x.v}") })
                 else -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     if (x.poetry) x.verses.forEach { v -> Row { Text("${v.n}", style = ty.labelSmall, color = muted, modifier = Modifier.width(28.dp).padding(top = 4.dp)); Text(v.text, style = ty.bodyLarge) } }
                     else Text(x.verses.joinToString(" ") { it.text }, style = ty.bodyLarge)

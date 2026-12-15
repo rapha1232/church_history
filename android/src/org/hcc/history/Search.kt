@@ -121,7 +121,7 @@ fun SearchScreen(open: (String) -> Unit, openBible: (Bible.Book, Int) -> Unit, o
     val hits by produceState(emptyList<Search.Hit>(), q) { value = if (q.trim().length < 2) emptyList() else withContext(Dispatchers.Default) { Search.find(c, q) } }
     Column(Modifier.fillMaxSize().background(p.background).statusBarsPadding()) {
         TextField(
-            q, { q = it }, placeholder = { Text("Search episodes, prayers, pages, or a verse such as John 3:16") }, singleLine = true,
+            q, { q = it }, placeholder = { Text(tr("Search episodes, prayers, pages, or a verse such as John 3:16")) }, singleLine = true,
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), shape = RoundedCornerShape(999.dp),
             colors = TextFieldDefaults.colors(focusedContainerColor = p.surfaceContainerHigh, unfocusedContainerColor = p.surfaceContainerHigh,
                 focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),

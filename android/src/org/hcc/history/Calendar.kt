@@ -51,7 +51,7 @@ fun CalendarScreen(open: (String) -> Unit, close: () -> Unit) {
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
                 BackLink(close = close)
-                Text("CHURCH CALENDAR", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp))
+                Text(tr("CHURCH CALENDAR"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp))
                 Text(DateFormat.getDateInstance(DateFormat.FULL).format(day.time), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 4.dp))
             }
             Row(Modifier.padding(horizontal = 20.dp, vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -61,7 +61,7 @@ fun CalendarScreen(open: (String) -> Unit, close: () -> Unit) {
             }
         }
         if (feasts.isEmpty()) item {
-            Text("No feast or memory in the calendar for this day.", style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant,
+            Text(tr("No feast or memory in the calendar for this day."), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant,
                 modifier = Modifier.padding(horizontal = 20.dp, vertical = 12.dp))
         }
         items(feasts) { f ->
@@ -70,11 +70,11 @@ fun CalendarScreen(open: (String) -> Unit, close: () -> Unit) {
                 Text(f.trads.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(f.name, style = MaterialTheme.typography.titleLarge)
                 if (f.note.isNotEmpty()) Text(f.note, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                if (go != null) Text("Read the episode →", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary, modifier = Modifier.padding(top = 4.dp))
+                if (go != null) Text(tr("Read the episode →"), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary, modifier = Modifier.padding(top = 4.dp))
             }
         }
         item {
-            Text("Fasting rules and the full year →", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
+            Text(tr("Fasting rules and the full year →"), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
                 modifier = Modifier.clickable(role = Role.Button) { open("ref-calendar") }.padding(horizontal = 20.dp, vertical = 16.dp))
         }
     }

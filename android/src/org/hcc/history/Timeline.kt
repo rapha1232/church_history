@@ -47,7 +47,7 @@ fun TimelineScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
                 BackLink(close = close)
-                Text("Master chronology", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
+                Text(tr("Master chronology"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
             }
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(tracks.entries.toList()) { (id, t) -> Chip(t.first, id !in off) { off = if (id in off) off - id else off + id } }

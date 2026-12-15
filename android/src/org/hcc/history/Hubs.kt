@@ -89,7 +89,7 @@ fun HubsScreen(close: () -> Unit, open: (String) -> Unit) {
                     }
                 }
             }
-            item { Text("From the Bible’s topics: " + rows("tp").joinToString(", "), style = MaterialTheme.typography.bodySmall, color = muted) }
+            item { Text(tr("From the Bible’s topics: ") + rows("tp").joinToString(", "), style = MaterialTheme.typography.bodySmall, color = muted) }
         }
         if (h.optString("dc").isNotEmpty()) {
             head("Witnesses through the centuries")

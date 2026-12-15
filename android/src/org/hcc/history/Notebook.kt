@@ -62,9 +62,9 @@ fun NotebookScreen(close: () -> Unit, open: (String) -> Unit) {
             Box(Modifier.width(4.dp).fillMaxHeight().background(NOTE_HL[e.colour] ?: p.outlineVariant))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text((e.sub.takeIf { it.isNotEmpty() }?.let { "$it · " } ?: "") + e.where, style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                if (e.text.isNotEmpty()) Text("“" + e.text + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
+                if (e.text.isNotEmpty()) Text(tr("“") + e.text + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
                 if (e.note.isNotEmpty()) Text(e.note, style = MaterialTheme.typography.bodyMedium)
-                if (!e.bible) Text("Delete", style = MaterialTheme.typography.labelLarge, color = p.primary,
+                if (!e.bible) Text(tr("Delete"), style = MaterialTheme.typography.labelLarge, color = p.primary,
                     modifier = Modifier.clickable(role = Role.Button) {
                         val a = try { JSONArray(Reader.data(c).optString("hcc.notes", "[]")) } catch (_: Exception) { JSONArray() }
                         Reader.put(c, "hcc.notes", JSONArray((0 until a.length()).map { a.get(it) }.filter { (it as? JSONObject)?.optString("id") != e.key }).toString()); rev++

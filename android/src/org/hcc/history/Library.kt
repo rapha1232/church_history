@@ -45,22 +45,28 @@ object Series {
 
     private var seasons: List<Season>? = null
     private var byId: Map<String, Episode> = emptyMap()
+    private var lang = ""
 
-    @Synchronized fun seasons(c: Context): List<Season> = seasons ?: run {
+    /** The series in the reader's language: titles, synopses and season intros from the page's translations. */
+    @Synchronized fun seasons(c: Context): List<Season> = seasons?.takeIf { lang == L10n.lang(c) } ?: run {
+        lang = L10n.lang(c)
         val ep = try { JSONObject(Widgets.asset(c, "native/EP.json")) } catch (_: Exception) { JSONObject() }
         val all = HashMap<String, Episode>()
-        for (id in ep.keys()) ep.getJSONObject(id).let { all[id] = Episode(id, it.optString("s"), it.optString("t"), it.optString("g"), it.optInt("m"), it.optString("i"), it.optString("y")) }
+        for (id in ep.keys()) ep.getJSONObject(id).let { all[id] = Episode(id, it.optString("s"), L10n.row(c, "ep", id)?.optString(0) ?: it.optString("t"), it.optString("g"), it.optInt("m"), it.optString("i"), L10n.row(c, "ep", id)?.optString(1) ?: it.optString("y")) }
         byId = all
         val se = try { JSONArray(Widgets.asset(c, "native/SEASONS.json")) } catch (_: Exception) { JSONArray() }
         (0 until se.length()).map { se.getJSONObject(it) }.filter { it.optString("id").startsWith("vol-") }.map { s ->
             val e = s.optJSONArray("e") ?: JSONArray()
-            Season(s.getString("id"), s.optString("l"), s.optString("t"), (0 until e.length()).mapNotNull { all[e.getString(it)] }, s.optString("k"), s.optString("y"), s.optString("i"))
+            val tr = L10n.row(c, "se", s.getString("id"))
+            Season(s.getString("id"), s.optString("l"), tr?.optString(0) ?: s.optString("t"), (0 until e.length()).mapNotNull { all[e.getString(it)] }, s.optString("k"), tr?.optString(1) ?: s.optString("y"), s.optString("i"))
         }.also { seasons = it }
     }
 
     fun episode(c: Context, id: String): Episode? { seasons(c); return byId[id] }
     fun season(c: Context, id: String): Season? = seasons(c).firstOrNull { it.id == id }
-    fun page(c: Context, id: String): JSONObject? = try { JSONObject(Widgets.asset(c, "native/pages/$id.json")) } catch (_: Exception) { null }
+    /** A page's blocks, translated whole where the page has a translation (native/pages/<lang>/), else in English. */
+    fun page(c: Context, id: String): JSONObject? = L10n.lang(c).let { l -> (if (l == "en") "" else Widgets.asset(c, "native/pages/$l/$id.json")).ifEmpty { Widgets.asset(c, "native/pages/$id.json") } }
+        .let { try { JSONObject(it) } catch (_: Exception) { null } }
 
     /** How far the reader got in each episode, 0..1, and when: the page's own record (hcc.watch) and the native one. */
     fun watched(c: Context): Map<String, Pair<Double, Long>> {
@@ -90,14 +96,14 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Row(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                Text("Library", style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
+                Text(tr("Library"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
                 SearchPill(search)
             }
         }
         if (cont != null) item {
             Box(Modifier.padding(horizontal = 20.dp, vertical = 4.dp)) {
                 Card(onClick = { openEpisode(cont.id) }) {
-                    Text("CONTINUE · " + cont.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                    Text(tr("CONTINUE · ") + cont.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                     Text(cont.title, style = MaterialTheme.typography.titleLarge)
                     Progress(watched[cont.id]?.first ?: 0.0)
                 }
@@ -124,7 +130,7 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
             }
         }
         item {
-            Text("The rest of the reference shelf and the studies open in the full app.", style = MaterialTheme.typography.bodyMedium,
+            Text(tr("The rest of the reference shelf and the studies open in the full app."), style = MaterialTheme.typography.bodyMedium,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp).clickable(role = Role.Button) { open("library") })
         }
     }
