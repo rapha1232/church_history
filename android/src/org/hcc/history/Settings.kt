@@ -33,6 +33,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -52,13 +53,14 @@ private fun setTrad(c: android.content.Context, t: JSONArray) {
     BiblePlace.get(c).let { (_, b, ch) -> BiblePlace.put(c, t.getString(3), b, ch) }
 }
 
-/** Settings drawn natively: theme, accent, text size and tradition. Language, backup, editions, packs and updates open in the page. */
+/** Settings drawn natively: theme, accent, text size, tradition, default Bible, study packs, widgets. Language, backup and editions from a file open in the page. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val tr = remember { trads(c) }
+    val packs = remember { Packs(c) }
     var trad by remember { mutableStateOf(Reader.str(c, "hcc.trad")) }
     @Composable fun H(t: String) = Text(t, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 20.dp, bottom = 8.dp))
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp)) {
@@ -93,8 +95,57 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
             }
         }
         item {
+            H("Default Bible")
+            Text("Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            var def by remember { mutableStateOf(Reader.str(c, "hcc.bible.def")) }
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+                Chip("The one I am reading", def.isEmpty()) { def = ""; Reader.put(c, "hcc.bible.def", JSONObject.quote("")) }
+                remember { Bible.editions(c) }.forEach { e -> Chip(e.short, def == e.id) { def = e.id; Reader.put(c, "hcc.bible.def", JSONObject.quote(e.id)) } }
+            }
+            H("Offline study packs")
+            Text("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        }
+        items(PACKS.filterKeys { it in packs.index }.toList()) { (k, l) -> PackRow(packs, k, l.first, l.second) }
+        item {
+            H("Widgets")
+            Pill("Customize widgets →", Modifier.fillMaxWidth()) { c.startActivity(android.content.Intent(c, WidgetConfig::class.java)) }
+            H("About")
+            Pill("Editorial charter and privacy →", Modifier.fillMaxWidth()) { open("ref-charter") }
+            Text("Version " + BuildConfig.VERSION_NAME, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 10.dp))
             H("More")
-            Pill("Language, backup, Bible editions, offline packs and updates →", Modifier.fillMaxWidth()) { open("page:ref-settings") }
+            Pill("Language, backup, editions from a file →", Modifier.fillMaxWidth()) { open("page:ref-settings") }
+        }
+    }
+}
+
+private val PACKS = linkedMapOf("study" to ("Greek and Hebrew word study" to "Word by word, lexicons and concordance"), "greek" to ("Greek Bible" to "Septuagint and New Testament in Greek"),
+    "latin" to ("Latin Vulgate" to "Clementine edition, 1592"), "arabic" to ("Arabic Bible" to "Smith–Van Dyck, 1865"), "spanish" to ("Spanish Bible" to "Reina-Valera, 1909"),
+    "french" to ("French Bible" to "Louis Segond, 1910"), "portuguese" to ("Portuguese Bible" to "Bíblia Portuguesa Mundial"))
+
+/** One study pack: its size, how much is here, Download (with progress) and Remove. */
+@Composable
+private fun PackRow(packs: Packs, k: String, name: String, sub: String) {
+    val p = MaterialTheme.colorScheme
+    val files = packs.index[k].orEmpty()
+    var have by remember { mutableStateOf(files.count { packs.have(it.first) }) }
+    var busy by remember { mutableStateOf(-1f) }
+    var failed by remember { mutableStateOf(0) }
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    val mb = Math.round(files.sumOf { it.second } / 1e5) / 10.0
+    Column(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(name, style = MaterialTheme.typography.bodyLarge)
+        Text("$sub · $mb MB · " + when { have >= files.size -> "Downloaded"; have > 0 -> "$have of ${files.size} files"; else -> "Not downloaded" } +
+            if (failed > 0) " · $failed could not download; try again when online" else "", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        if (busy >= 0f) androidx.compose.material3.LinearProgressIndicator(progress = { busy }, modifier = Modifier.fillMaxWidth())
+        else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            if (have < files.size) Pill("Download") {
+                busy = 0f; failed = 0
+                scope.launch(kotlinx.coroutines.Dispatchers.IO) {
+                    packs.downloadAll(k) { d, t, f -> busy = if (t > 0) d.toFloat() / t else 1f; failed = f }
+                    have = files.count { packs.have(it.first) }; busy = -1f
+                }
+            }
+            if (have > 0) Pill("Remove") { packs.remove(k); have = 0 }
         }
     }
 }
