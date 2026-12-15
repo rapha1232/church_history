@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.BitmapFactory
 import android.os.Bundle
+import android.os.Build
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
@@ -74,7 +75,7 @@ class NativeActivity : ComponentActivity() {
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
         incoming.value = MainActivity.hashOf(intent)
         setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer() } }
-        Updater.checkOnStart(this)
+        if (Build.FINGERPRINT != "robolectric") Updater.checkOnStart(this)   // not in the unit tests: a real release found online would open its offer over every screen
     }
 
     /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */
