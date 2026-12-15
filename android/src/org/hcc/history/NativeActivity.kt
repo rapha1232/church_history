@@ -114,7 +114,7 @@ private val TabIcons = listOf(
 /** Tools that belong to You, not the Library shelf. */
 internal val YOU_TOOLS = setOf("ref-notebook", "ref-plans", "ref-journal", "ref-memory", "studies", "ref-settings")
 /** Tools that belong to Pray, not the Library shelf. */
-internal val PRAY_TOOLS = setOf("ref-counter", "ref-examen", "ref-rule")
+internal val PRAY_TOOLS = setOf("ref-counter", "ref-examen", "ref-rule", "ref-office")
 
 internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -> Unit) -> Unit>> = linkedMapOf(
     "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
@@ -127,6 +127,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-settings" to ("Theme, accent, text size and your tradition." to { x, o -> SettingsScreen(x, o) }),
     "ref-counter" to ("The Rosary and a prayer rope." to { x, o -> BeadsScreen(x, o) }),
     "ref-rule" to ("Your own rule of prayer, prayed one item at a time." to { x, o -> RuleScreen(x, o) }),
+    "ref-office" to ("Morning and Evening Prayer, Compline and the hours of the Roman, Byzantine, Armenian and Coptic churches, for any day." to { x, o -> OfficeScreen(x, o) }),
     "ref-examen" to ("Examination of conscience in three forms." to { x, o -> ExamenScreen(x, o) }),
     "studies" to ("Questions with the evidence for and against." to { x, o -> StudiesScreen(x, o) }),
     "ref-memory" to ("Learn verses and prayers by heart, and recall the history." to { x, o -> MemoryScreen(x, o) }),

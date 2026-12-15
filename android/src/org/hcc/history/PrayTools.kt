@@ -256,7 +256,7 @@ fun RuleScreen(close: () -> Unit, open: (String) -> Unit) {
                 when (it.optString("k")) {
                     "p" -> Text(byId[it.optString("id")]?.text?.replace("[", "")?.replace("]", "") ?: "This prayer is no longer in the app. You can remove it from your rule.", style = MaterialTheme.typography.bodyLarge)
                     "psalm" -> Scripture("Psalm $psalm:1-200")
-                    "office" -> { Text("Tonight’s Evening Prayer, put together for the day.", style = MaterialTheme.typography.bodyLarge); Pill("Open Evening Prayer") { open("page:ref-office~ep") } }
+                    "office" -> { Text("Tonight’s Evening Prayer, put together for the day.", style = MaterialTheme.typography.bodyLarge); Pill("Open Evening Prayer") { open("ref-office~ep") } }
                     else -> { Text("%d:%02d".format(left / 60, left % 60), style = MaterialTheme.typography.displaySmall); Pill(if (running) "Pause" else if (left < it.optInt("m") * 60) "Resume" else "Start") { running = !running } }
                 }
                 Text(kind(it), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
