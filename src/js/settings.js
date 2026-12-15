@@ -182,7 +182,7 @@ function setLang(l){
 }
 
 /* ====================== backup of everything the reader has made ====================== */
-var SKIP = {"hcc.useds": 1};
+var SKIP = {"hcc.useds": 1, "hcc.nativeSeen": 1};
 function mine(k){ return (k.indexOf("hcc.") === 0 || k === "theme" || k === "marks" || k === "hcc-rscale") && k.indexOf("hcc.sync") !== 0 && !SKIP[k]; }
 function snapshot(){
   var o = {};
@@ -216,6 +216,7 @@ function loadBackup(f){
 var lastCopy = "";
 function mirror(force){
   if(!has("backupPut")) return;
+  adoptNative(true);   // never write over what the native screens changed meanwhile
   var s = snapshot(), key = JSON.stringify(s.data);
   if(!force && key === lastCopy) return; lastCopy = key;
   try{ APP.backupPut(JSON.stringify(s)); }catch(e){}
@@ -225,6 +226,18 @@ if(has("backupPut")){
   document.addEventListener("visibilitychange", function(){ if(document.hidden) mirror(); });
   addEventListener("pagehide", function(){ mirror(); });
 }
+/* the native screens write into the same copy (Reader.put): take over each key they changed since we last looked */
+function adoptNative(quiet){
+  if(!has("backupGet")) return;
+  var b; try{ b = JSON.parse(APP.backupGet() || "null"); }catch(e){ b = null; }
+  if(!b || !b.nativeKeys || !b.data) return;
+  var seen = +(localStorage.getItem("hcc.nativeSeen") || 0), top = seen, n = 0;
+  Object.keys(b.nativeKeys).forEach(function(k){ var t = b.nativeKeys[k]; if(t > seen && mine(k) && typeof b.data[k] === "string"){ localStorage.setItem(k, b.data[k]); n++; } if(t > top) top = t; });
+  localStorage.setItem("hcc.nativeSeen", String(top));
+  if(n && !quiet){ lastCopy = ""; try{ sessionStorage.setItem("hcc.restored", "1"); }catch(e){} location.reload(); }
+}
+document.addEventListener("visibilitychange", function(){ if(!document.hidden) adoptNative(); });
+
 /* new phone or reinstall: the page's storage is empty but the app's copy came back with Android's backup */
 (function(){
   if(!has("backupGet")) return;
@@ -234,8 +247,9 @@ if(has("backupPut")){
   try{ if(sessionStorage.getItem("hcc.restored")) return; }catch(e){}
   var b; try{ b = JSON.parse(APP.backupGet() || "null"); }catch(e){ b = null; }
   if(!b || !b.data || !KEY.some(function(k){ return b.data[k] != null; })) return;
-  try{ restore(b); sessionStorage.setItem("hcc.restored", "1"); location.reload(); }catch(e){}
+  try{ restore(b); localStorage.setItem("hcc.nativeSeen", String(b.native || 0)); sessionStorage.setItem("hcc.restored", "1"); location.reload(); }catch(e){}
 })();
+adoptNative();   // after the restore above, which already brings in what the app wrote
 
 /* ====================== Bible editions from a file ====================== */
 var BOOKALIAS = {"songofsongs":"SOL","songofsolomon":"SOL","canticles":"SOL","canticleofcanticles":"SOL","song":"SOL","psalm":"PSA","psalms":"PSA",

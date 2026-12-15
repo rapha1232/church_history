@@ -3,6 +3,9 @@ package org.hcc.history
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.border
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -45,6 +48,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
@@ -77,6 +81,10 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
         all
     }
     var term by remember { mutableStateOf<String?>(null) }
+    var rev by remember { mutableStateOf(0) }
+    var marking by remember { mutableStateOf<String?>(null) }
+    val noteList = remember(id, rev) { try { JSONArray(Reader.data(c).optString("hcc.notes", "[]")).let { a -> (0 until a.length()).mapNotNull { a.optJSONObject(it) }.filter { it.optString("art") == id } } } catch (_: Exception) { emptyList() } }
+    val marks = remember(noteList) { Marks(noteList) { marking = it } }
     var person by remember { mutableStateOf<String?>(null) }
     // a glossary term or a person opens over the page
     val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else if (People.get(c, h) != null) person = h else open(h) }
@@ -88,7 +96,7 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
             // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
-            if (ep == null) { BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp)); return@item }
+            if (ep == null) { Row(Modifier.statusBarsPadding().padding(horizontal = 24.dp)) { BackLink(close = close, modifier = Modifier.weight(1f)); Bookmark(id) }; return@item }
             // the two Part 3 tools (profiles, matrix) have no cover: back link alone, no empty picture box
             if (ep.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp))
             else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
@@ -98,15 +106,28 @@ fun EpisodeScreen(id: String, open: (String) -> Unit, close: () -> Unit) {
                     .background(p.background.copy(alpha = .85f), androidx.compose.foundation.shape.RoundedCornerShape(50)).padding(horizontal = 12.dp))
             }
             Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
+                    Bookmark(id)
+                }
                 Text(ep.title, style = MaterialTheme.typography.displaySmall)
                 // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
-        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id) { Block(b, openHere) } } }
+        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalEpisode provides id, LocalMarks provides marks) { Block(b, openHere) } } }
     }
     person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
+    marking?.let { t -> MarkSheet(id, t, noteList.firstOrNull { t.contains(it.optString("text")) }) { marking = null; rev++ } }
     term?.let { t -> Glossary.entry(c, t)?.let { g -> GlossaryCard(g, { term = null }) { term = null; open(it) } } ?: run { term = null } }
+}
+
+/** Keep this page in You, as the page's bookmark button does. */
+@Composable
+private fun Bookmark(id: String) {
+    val c = LocalContext.current
+    var on by remember(id) { mutableStateOf(id in Reader.marks(c)) }
+    Text(if (on) "★ Bookmarked" else "☆ Bookmark", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier.clip(RoundedCornerShape(50)).clickable(role = Role.Button) { on = Reader.toggleMark(c, id) }.padding(horizontal = 10.dp, vertical = 8.dp))
 }
 
 @Composable
@@ -121,7 +142,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             "eyebrow" -> Text(runs(b, p, open).text.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
             "lede" -> Text(runs(b, p, open), style = type.bodyLarge, color = p.onSurfaceVariant)
             "caption", "dnote" -> Text(runs(b, p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
-            else -> Text(runs(b, p, open), style = type.bodyLarge)
+            else -> Para(runs(b, p, open))
         }
         "list" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             val items = b.getJSONArray("items")
@@ -236,6 +257,59 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
 }
 
 private val LocalEpisode = staticCompositionLocalOf { "" }
+
+/** This page's highlights (hcc.notes, shared with the page) and the long-press that makes or edits one. */
+private class Marks(val list: List<JSONObject>, val edit: (String) -> Unit)
+private val LocalMarks = staticCompositionLocalOf { Marks(emptyList()) {} }
+
+/** A paragraph: highlights shown in their colour; a long press highlights it or adds a note. */
+@Composable
+private fun Para(t: androidx.compose.ui.text.AnnotatedString) {
+    val m = LocalMarks.current
+    val shown = remember(t, m.list) {
+        androidx.compose.ui.text.AnnotatedString.Builder(t).apply {
+            for (n in m.list) { val at = t.text.indexOf(n.optString("text")); if (at >= 0 && n.optString("text").isNotEmpty())
+                addStyle(SpanStyle(background = (NOTE_HL[n.optString("c")] ?: NOTE_HL.getValue("y")).copy(alpha = .45f)), at, at + n.optString("text").length) }
+        }.toAnnotatedString()
+    }
+    val noted = m.list.filter { t.text.contains(it.optString("text")) && it.optString("note").isNotEmpty() }
+    Column(Modifier.pointerInput(t) { detectTapGestures(onLongPress = { m.edit(t.text) }) }) {
+        Text(shown, style = MaterialTheme.typography.bodyLarge)
+        noted.forEach { n -> Text("✎ " + n.optString("note"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp)) }
+    }
+}
+
+internal val NOTE_HL = mapOf("y" to Color(0xFFF3D36B), "g" to Color(0xFF7FD18C), "b" to Color(0xFF86B6F2), "p" to Color(0xFFF29AC4))
+
+/** Highlight a paragraph in a colour, with an optional note; or remove it. Stored as the page stores a highlight. */
+@Composable
+private fun MarkSheet(art: String, text: String, old: JSONObject?, done: () -> Unit) {
+    val c = LocalContext.current
+    var note by remember { mutableStateOf(old?.optString("note") ?: "") }
+    var col by remember { mutableStateOf(old?.optString("c")?.takeIf { it.isNotEmpty() } ?: "y") }
+    fun save(keep: Boolean) {
+        val a = try { JSONArray(Reader.data(c).optString("hcc.notes", "[]")) } catch (_: Exception) { JSONArray() }
+        val rest = (0 until a.length()).mapNotNull { a.optJSONObject(it) }.filter { it.optString("id") != old?.optString("id") }
+        val now = System.currentTimeMillis()
+        val n = if (keep) listOf(JSONObject().put("id", old?.optString("id") ?: "n$now").put("art", art).put("text", text).put("at", 0).put("c", col).put("note", note.trim()).put("t", now)) else emptyList()
+        Reader.put(c, "hcc.notes", JSONArray(rest + n).toString()); done()
+    }
+    androidx.compose.material3.AlertDialog(onDismissRequest = done,
+        title = { Text(if (old == null) "Highlight" else "Your highlight") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(text, style = MaterialTheme.typography.bodyMedium, maxLines = 4, overflow = TextOverflow.Ellipsis)
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    NOTE_HL.forEach { (k, v) -> Box(Modifier.size(36.dp).clip(androidx.compose.foundation.shape.CircleShape).background(v)
+                        .then(if (k == col) Modifier.border(3.dp, MaterialTheme.colorScheme.onSurface, androidx.compose.foundation.shape.CircleShape) else Modifier)
+                        .clickable(role = Role.RadioButton, onClickLabel = mapOf("y" to "Yellow", "g" to "Green", "b" to "Blue", "p" to "Pink")[k]) { col = k }) }
+                }
+                androidx.compose.material3.OutlinedTextField(note, { note = it }, label = { Text("Note (optional)") }, modifier = Modifier.fillMaxWidth())
+            }
+        },
+        confirmButton = { androidx.compose.material3.TextButton({ save(true) }) { Text("Save") } },
+        dismissButton = { androidx.compose.material3.TextButton({ if (old != null) save(false) else done() }) { Text(if (old != null) "Remove" else "Cancel") } })
+}
 
 @Composable
 private fun children(a: JSONArray, open: (String) -> Unit) { for (i in 0 until a.length()) Block(a.getJSONObject(i), open) }

@@ -111,6 +111,9 @@ private val TabIcons = listOf(
 }
 
 /** The reference tools drawn natively, by page address: Library's line about each, and the screen (close, open). Any other address opens in the page. */
+/** Tools that belong to You, not the Library shelf. */
+internal val YOU_TOOLS = setOf("ref-notebook", "ref-plans")
+
 internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -> Unit) -> Unit>> = linkedMapOf(
     "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
     "ref-timeline" to ("Every dated event from Volumes I–XV, by track." to { x, o -> TimelineScreen(x, o) }),
@@ -118,6 +121,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-plans" to ("Short guided paths through the series, one episode a day." to { x, o -> PlansScreen(x, o) }),
     "ref-calendar" to ("The saints and feasts of every tradition, day by day." to { x, o -> CalendarScreen(o, x) }),
     "ref-tree" to ("How the churches branched, from the apostles to today." to { x, o -> TreeScreen(x, o) }),
+    "ref-notebook" to ("Your highlights and notes." to { x, o -> NotebookScreen(x, o) }),
     "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 
