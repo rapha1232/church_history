@@ -123,7 +123,7 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
             }
         }
         item {
-            Text("Seasons 16 and 17, the reference shelf and the studies open in the full app.", style = MaterialTheme.typography.bodyMedium,
+            Text("The rest of the reference shelf and the studies open in the full app.", style = MaterialTheme.typography.bodyMedium,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp).clickable(role = Role.Button) { open("library") })
         }
     }

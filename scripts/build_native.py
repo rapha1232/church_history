@@ -95,6 +95,8 @@ def runs(e, marks=None):
             out.append(dict(marks, text=' '))   # a label and its text side by side in a CSS grid (ref-otd): keep a space between
         if k.tag == 'svg' or k.tag in ('input', 'output') or set(k.cls) & SKIP_CLS:
             continue
+        if k.tag == 'div' and 'caption' in k.cls:   # a note under a table cell's text (p3-matrix): its own small line
+            out.append(dict(marks, text='\n')); out += runs(k, dict(marks, small=1)); continue
         if k.tag not in INLINE:
             raise ValueError('block <%s class="%s"> inside text' % (k.tag, ' '.join(k.cls)))
         m = dict(marks)
@@ -186,7 +188,7 @@ def block(e):
     if e.tag == 'table':
         rows = list(e.find(lambda x: x.tag == 'tr'))
         return [{'t': 'table', 'head': any(x.tag == 'th' for x in rows[0].kids if isinstance(x, El)) if rows else False,
-                 'rows': [[tidy(runs(td)) for td in tr.kids if isinstance(td, El)] for tr in rows]}]
+                 'rows': [[[{'text': '%s (%s)' % (td.a['title'], td.text().strip())}] if td.tag == 'th' and td.a.get('title') else tidy(runs(td)) for td in tr.kids if isinstance(td, El)] for tr in rows]}]   # an abbreviated header spells out its title
     if e.tag == 'dl':
         items = []
         for k in e.kids:
@@ -269,7 +271,7 @@ def check(pid, art, data):
 
 
 # reference and study pages that are plain text: the app draws these too; the rest stay in the web view
-TEXT_PAGES = ['parts/p3-profiles.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
+TEXT_PAGES = ['parts/p3-profiles.html', 'parts/p3-matrix.html'] + ['parts/p4-%s.html' % x for x in 'efghijk'] + ['reference/ref-%s.html' % x for x in (
     'bib', 'charter', 'churches', 'controversies', 'councils', 'debates', 'docs', 'easter', 'icons', 'images', 'maronite', 'myths', 'originals', 'otd',
     'register', 'report', 'succession')]
 
