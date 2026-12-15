@@ -150,3 +150,22 @@ def _hub(k, m):
                 councils=[[c['n'], str(c['s']) + ('–' + str(c['e']) if c.get('e') and c['e'] != c['s'] else ''), c.get('d', '')] for c in sorted(_CO.values(), key=lambda c: c['s']) if hit(c.get('n', '') + ' ' + c.get('d', ''))],
                 eps=[e for e in _D['order'] if e in _EP and hit(_EP[e].get('t', '') + ' ' + _EP[e].get('y', ''))])
 json.dump([_hub(k, m) for k, m in _map.items() if k in _mx], open(A + 'native/HUBS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# the language primers (js/primer.js): its alphabets and notes, and the 50 most frequent Greek and Hebrew words, counted
+# here from the concordance with the lexicon's form and gloss, as HCCBible.vocab does in the page
+_pj = open(R + 'src/js/primer.js', encoding='utf-8').read()
+_arr = lambda n: json.loads(re.search(r'var ' + n + r' = (\[.*?\n\]);', _pj, re.S).group(1))
+_unwrap = lambda f: json.loads(re.search(r'^\w+\("\w+",(.*)\)\s*;?\s*$', open(R + 'site/bible/' + f, encoding='utf-8').read(), re.S).group(1))
+def _vocab(k, n=50):
+    C, L = _unwrap('conc/' + k + '.js'), _unwrap('lex/' + k + '.js'); by = {}
+    for i, r in C.items():
+        cnt = len(str(r[1]).split('|')) if r and r[1] else 0; s = re.sub(r'[A-Z]$', '', i)
+        if s not in by or by[s][1] < cnt: by[s] = [i, cnt]
+    def lex(i):
+        b = re.sub(r'[A-Z]$', '', i); return next((L[x] for x in (i, b, b + 'A', b + 'G', b + 'H') if x in L), None)
+    out = [[s, e[0], e[1], e[3], c] for s, (i, c) in by.items() for e in [lex(i)] if e]
+    return sorted(out, key=lambda x: -x[4])[:n]
+_jskeys = lambda js: json.loads(re.sub(r'("(?:[^"\\]|\\.)*")|(\b\w+\b)(?=\s*:)', lambda m: m.group(1) or '"' + m.group(2) + '"', js))   # a JS object literal: quote its keys, never inside strings
+json.dump({'langs': _jskeys(re.search(r'var L = (\{.*?\n\});', _pj, re.S).group(1)),
+           'alpha': {'g': _arr('GREEK'), 'h': _arr('HEBREW'), 'l': _arr('LATIN'), 's': _arr('SYRIAC')}, 'vocab': {'g': _vocab('g'), 'h': _vocab('h')}},
+          open(A + 'native/PRIMER.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
