@@ -44,8 +44,7 @@ fun <T> ToolList(
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                Text("← Back", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
-                    modifier = Modifier.clickable(role = Role.Button, onClick = close).padding(vertical = 8.dp))
+                BackLink(close = close)
                 Text(title, style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp, bottom = 12.dp))
                 TextField(q, { q = it }, label = { Text(find) }, singleLine = true, shape = RoundedCornerShape(16.dp),
                     colors = TextFieldDefaults.colors(focusedContainerColor = p.surfaceContainerHigh, unfocusedContainerColor = p.surfaceContainerHigh,
@@ -61,3 +60,9 @@ fun <T> ToolList(
         items(list, key = key) { row(it) }
     }
 }
+
+/** The "← Back" link at the top of every native sub-screen. */
+@Composable
+fun BackLink(label: String = "Back", close: () -> Unit, modifier: Modifier = Modifier) =
+    Text("← $label", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = MaterialTheme.colorScheme.primary,
+        modifier = modifier.clickable(role = Role.Button, onClick = close).padding(vertical = 8.dp))

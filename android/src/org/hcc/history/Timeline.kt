@@ -46,8 +46,7 @@ fun TimelineScreen(close: () -> Unit, open: (String) -> Unit) {
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                Text("← Back", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
-                    modifier = Modifier.clickable(role = Role.Button, onClick = close).padding(vertical = 8.dp))
+                BackLink(close = close)
                 Text("Master chronology", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
             }
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
