@@ -67,7 +67,7 @@ css = dict(re.findall(r'--(lapis|porphyry|gold):\s*(#[0-9a-fA-F]+)', open(R + 's
 json.dump({'tracks': [[k, v, re.sub(r'var\(--(\w+)\)', lambda m: css[m.group(1)], D['trackColors'][k])] for k, v in D['tracks'].items()], 'items': D['timeline']},
           open(A + 'native/TIMELINE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native app's people cards: who someone was, where they appear, and who they learned from, taught, succeeded and opposed
-json.dump({k: {f: p[f] for f in ('name', 'd', 'sum', 'img', 'ep', 'link', 'rel', 'b', 'trad') if p.get(f)} for k, p in X.items()},
+json.dump({k: {f: p[f] for f in ('name', 'd', 'sum', 'img', 'ep', 'link', 'rel', 'b', 'dd', 'roles', 'trad') if p.get(f) is not None and p.get(f) != ''} for k, p in X.items()},
           open(A + 'native/PEOPLE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native reading plans: [id, title, blurb, [episode ids]] (the blurb from the plans page)
 _pl = open(R + 'src/pages/reference/ref-plans.html', encoding='utf-8').read()
