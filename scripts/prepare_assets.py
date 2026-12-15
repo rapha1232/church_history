@@ -87,7 +87,12 @@ json.dump({'splits': [[float(x), float(y), _h.unescape(l)] for x, y, l in re.fin
 _lp = open(R + 'src/partials/land-paths.html', encoding='utf-8').read()
 json.dump({'atlas': json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))['maps'],
            'landR': re.search(r'id="landR" d="([^"]+)"', _lp).group(1), 'landW': re.search(r'id="landW" d="([^"]+)"', _lp).group(1),
-           'spread': json.load(open(R + 'src/data/SPREAD.json', encoding='utf-8'))},
+           'spread': json.load(open(R + 'src/data/SPREAD.json', encoding='utf-8')),
+           'councils': (lambda v, x3: {'box': [float(n) for n in re.search(r'<svg viewBox="([\d. ]+)" role="img" aria-label="Map of church councils"', v).group(1).split()],
+                                       'kinds': [[k, _h.unescape(l)] for k, l in re.findall(r'data-ck="(\w+)" aria-pressed="false">([^<]+)', v)],
+                                       'pins': {i: [float(a), float(b)] for i, a, b in re.findall(r'data-c="(\w+)" data-y="\d+" transform="translate\(([\d.]+) ([\d.]+)\)', v)},
+                                       'list': x3['councils'], 'trads': x3['trads'], 'rec': x3['rec']})(
+               open(R + 'src/pages/reference/ref-councilmap.html', encoding='utf-8').read(), json.load(open(R + 'src/data/X3.json', encoding='utf-8')))},
           open(A + 'native/MAPS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native image atlas, read from the page's own tiles: groups [id, name] and images [img, group, title, caption]
 import html as _h
