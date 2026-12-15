@@ -97,6 +97,19 @@ class NativeActivity : ComponentActivity() {
     }
 }
 
+/** The tab icons, the page's own (js/tabbar.js): 24-unit line drawings, stroke 1.8, round caps. */
+private val TabIcons = listOf(
+    "M4 11l8-7 8 7 M6 10v9h4.5v-5h3v5H18v-9",
+    "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z M5 19.5A1.5 1.5 0 0 0 6.5 21H19 M12 6.5v7M9.5 9h5",
+    "M12 3.5c1.4 1.6 1.4 3 0 4.5-1.4-1.5-1.4-2.9 0-4.5z M9.5 10h5v10.5h-5z M7 20.5h10",
+    "M4 5h4v14H4zM10 5h4v14h-4z M14.2 6.3l3.6-1 3 12.6-3.6 1z",
+    "M8.5 8.5a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0 M5 20a7 7 0 0 1 14 0",
+).map { d ->
+    androidx.compose.ui.graphics.vector.ImageVector.Builder(defaultWidth = 24.dp, defaultHeight = 24.dp, viewportWidth = 24f, viewportHeight = 24f)
+        .addPath(androidx.compose.ui.graphics.vector.addPathNodes(d), stroke = androidx.compose.ui.graphics.SolidColor(Color.Black), strokeLineWidth = 1.8f,
+            strokeLineCap = androidx.compose.ui.graphics.StrokeCap.Round, strokeLineJoin = androidx.compose.ui.graphics.StrokeJoin.Round).build()
+}
+
 /** The reference tools drawn natively, by page address: Library's line about each, and the screen (close, open). Any other address opens in the page. */
 internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -> Unit) -> Unit>> = linkedMapOf(
     "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
@@ -126,7 +139,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                 tabs.forEachIndexed { i, (label, hash) ->
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
-                        icon = { Text(label.take(1), style = MaterialTheme.typography.titleLarge) },   // ponytail: letters until the page's SVG icons are ported
+                        icon = { androidx.compose.material3.Icon(TabIcons[i], contentDescription = null) },
                         onClick = { tab = i; episode = null; searching = false; prayer = null; tool = null },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
