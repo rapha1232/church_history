@@ -73,7 +73,8 @@ class NativeActivity : ComponentActivity() {
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
         incoming.value = MainActivity.hashOf(intent)
-        setContent { HccTheme { Tabs(start, ::openPage, incoming) } }
+        setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer() } }
+        Updater.checkOnStart(this)
     }
 
     /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */
@@ -95,6 +96,19 @@ class NativeActivity : ComponentActivity() {
 
         fun greeting(hour: Int) = when (hour) { in 4..11 -> "Good morning"; in 12..17 -> "Good afternoon"; else -> "Good evening" }
     }
+}
+
+/** A new version found on start (the APK from GitHub): offer it once; Settings → Updates has the rest. */
+@androidx.compose.runtime.Composable
+private fun UpdateOffer() {
+    val o = Updater.state.value.let { try { org.json.JSONObject(it) } catch (_: Exception) { null } } ?: return
+    if (o.optString("state") != "available" || !o.optBoolean("auto")) return
+    val a = androidx.compose.ui.platform.LocalContext.current as android.app.Activity
+    androidx.compose.material3.AlertDialog(onDismissRequest = { Updater.later() },
+        title = { androidx.compose.material3.Text(tr("A new version is ready: ") + o.optString("name")) },
+        text = { androidx.compose.material3.Text(o.optString("notes")) },
+        confirmButton = { androidx.compose.material3.TextButton(onClick = { Updater.start(a); Updater.state.value = Updater.state.value.replace("\"auto\":true", "\"auto\":false") }) { androidx.compose.material3.Text(tr("Install")) } },
+        dismissButton = { androidx.compose.material3.TextButton(onClick = { Updater.later() }) { androidx.compose.material3.Text(tr("Later")) } })
 }
 
 /** The tab icons, the page's own (js/tabbar.js): 24-unit line drawings, stroke 1.8, round caps. */

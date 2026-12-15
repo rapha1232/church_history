@@ -501,7 +501,7 @@ class Widgets {
     static final int RQ_OPEN = 0, RQ_NEXT = 1, RQ_RESET = 2, RQ_SHARE = 3, RQ_SEC = 4, RQ_LIST = 12, RQ_FATHERS = 15;
 
     /** Where taps on widgets and notifications land: the native app in the Play build (native first), the page otherwise. */
-    static final Class<?> HOME = BuildConfig.PLAY ? NativeActivity.class : MainActivity.class;
+    static final Class<?> HOME = NativeActivity.class;
 
     static PendingIntent open(Context c, String hash, int req) {
         Intent i = new Intent(c, HOME).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);

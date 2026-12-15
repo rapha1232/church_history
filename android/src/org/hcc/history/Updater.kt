@@ -38,6 +38,8 @@ object Updater {
     @Volatile private var busy = false                  // a download is running
     @Volatile private var cancelled = false
     private var act: WeakReference<MainActivity>? = null
+    /** The last state sent, for the native screens (Settings → Updates, the offer on start); JSON as the page gets it. */
+    val state = androidx.compose.runtime.mutableStateOf("")
 
     /** "v19", "19.1", "v19.1.0" -> 1900, 1901: the same rule as the release workflow. */
     fun codeOf(tag: String): Int {
@@ -79,6 +81,7 @@ object Updater {
     private fun post(state: String, extra: JSONObject.() -> Unit = {}) {
         val o = JSONObject().put("state", state).put("current", BuildConfig.VERSION_NAME).apply(extra)
         if (state == "available") offered = o.toString()
+        this.state.value = o.toString()
         act?.get()?.let { if (!it.isFinishing && !it.isDestroyed) it.js("HCCUpdate", o.toString()) }
     }
     private fun bind(a: Activity) { if (a is MainActivity) act = WeakReference(a) }
@@ -147,7 +150,7 @@ object Updater {
     }
 
     fun skip(a: Activity, tag: String) { a.getSharedPreferences(P, 0).edit().putString("skip", tag).apply(); offered = "" }
-    fun later() { offered = "" }
+    fun later() { offered = ""; state.value = "" }
     fun cancel() { cancelled = true }
 
     /** Allow installs from this app: Android's settings screen for it (the page waits and asks again on return). */

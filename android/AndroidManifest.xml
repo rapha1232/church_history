@@ -15,15 +15,16 @@
         android:allowBackup="true" android:fullBackupContent="@xml/backup_rules" android:dataExtractionRules="@xml/data_extraction_rules"
         android:localeConfig="@xml/locales_config" android:enableOnBackInvokedCallback="true"
         android:theme="@style/AppTheme" android:hardwareAccelerated="true">
-        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode|smallestScreenSize|locale|layoutDirection|density">
+        <!-- the page in a web view: pages the native app opens in it (NativeActivity.openInPage) -->
+        <activity android:name=".MainActivity" android:exported="false" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode|smallestScreenSize|locale|layoutDirection|density"/>
+        <!-- the app: native first in every build -->
+        <activity android:name=".NativeActivity" android:exported="true" android:launchMode="singleTask">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <!-- the native app (Compose): the launcher in the Play build (play/AndroidManifest.xml), Settings → Native app in the direct APK -->
-        <activity android:name=".NativeActivity" android:exported="false"/>
         <receiver android:name=".DailyReceiver" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>

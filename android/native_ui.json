@@ -1651,5 +1651,53 @@
 "Percursos breves e guiados pela série, um episódio por dia. O seu progresso fica guardado neste dispositivo e a aplicação pode lembrá-lo todos os dias.",
 "De courts parcours guidés à travers la série, un épisode par jour. Votre progression est enregistrée sur cet appareil, et l’application peut vous le rappeler chaque jour.",
 "مسارات قصيرة موجّهة عبر السلسلة، حلقة كل يوم. يُحفظ تقدّمك على هذا الجهاز، ويمكن للتطبيق أن يذكّرك كل يوم."
+],
+"A new version is ready: ": [
+"Hay una nueva versión: ",
+"Há uma nova versão: ",
+"Une nouvelle version est prête : ",
+"إصدار جديد جاهز: "
+],
+"Installing…": [
+"Instalando…",
+"A instalar…",
+"Installation…",
+"جارٍ التثبيت…"
+],
+"Allow this app to install updates, then tap Install again.": [
+"Permite que esta aplicación instale actualizaciones y vuelve a pulsar Instalar.",
+"Permita que esta aplicação instale atualizações e toque de novo em Instalar.",
+"Autorisez cette application à installer des mises à jour, puis touchez de nouveau Installer.",
+"اسمح لهذا التطبيق بتثبيت التحديثات، ثم انقر «تثبيت» مرة أخرى."
+],
+"You have the latest version.": [
+"Tienes la versión más reciente.",
+"Tem a versão mais recente.",
+"Vous avez la dernière version.",
+"لديك أحدث إصدار."
+],
+"Could not reach the update server. Try again later.": [
+"No se pudo contactar con el servidor de actualizaciones. Inténtalo más tarde.",
+"Não foi possível contactar o servidor de atualizações. Tente mais tarde.",
+"Impossible de joindre le serveur de mises à jour. Réessayez plus tard.",
+"تعذّر الوصول إلى خادم التحديثات. حاول لاحقًا."
+],
+"This update is signed differently. Uninstall the app, then install the new version from GitHub.": [
+"Esta actualización está firmada de otra forma. Desinstala la aplicación y luego instala la nueva versión desde GitHub.",
+"Esta atualização tem outra assinatura. Desinstale a aplicação e depois instale a nova versão a partir do GitHub.",
+"Cette mise à jour est signée différemment. Désinstallez l’application, puis installez la nouvelle version depuis GitHub.",
+"هذا التحديث موقّع بشكل مختلف. أزل التطبيق، ثم ثبّت الإصدار الجديد من GitHub."
+],
+"The update failed. Try again later.": [
+"La actualización falló. Inténtalo más tarde.",
+"A atualização falhou. Tente mais tarde.",
+"La mise à jour a échoué. Réessayez plus tard.",
+"فشل التحديث. حاول لاحقًا."
+],
+"Allow": [
+"Permitir",
+"Permitir",
+"Autoriser",
+"السماح"
 ]
 }

@@ -111,6 +111,7 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
             BackupRow()
             H("Bible editions from a file")
             EditionsRow()
+            if (Updater.selfManaged(c)) { H("Updates"); UpdateRow() }
             H("Widgets")
             Pill("Customize widgets →", Modifier.fillMaxWidth()) { c.startActivity(android.content.Intent(c, WidgetConfig::class.java)) }
             H("About")
@@ -178,6 +179,33 @@ private fun BackupRow() {
             text = { Text("Your notes, bookmarks, progress and settings on this device are replaced by the file’s (${d.length()} items).") },
             confirmButton = { androidx.compose.material3.TextButton(onClick = { Backup.restore(c, d); pending = null; msg = "Restored your reading progress." }) { Text(tr("Replace")) } },
             dismissButton = { androidx.compose.material3.TextButton(onClick = { pending = null }) { Text(tr("Keep mine")) } }, containerColor = p.surface)
+    }
+}
+
+/** Updates for the APK from GitHub (not the Play build): check, download with progress, install; as the page's settings. */
+@Composable
+internal fun UpdateRow() {
+    val c = LocalContext.current; val a = c as android.app.Activity; val p = MaterialTheme.colorScheme
+    val o = Updater.state.value.let { try { JSONObject(it) } catch (_: Exception) { JSONObject() } }
+    val msg = when (o.optString("state")) {
+        "available" -> tr("A new version is ready: ") + o.optString("name")
+        "progress" -> tr("Downloading…") + (o.optLong("len").takeIf { it > 0 }?.let { " " + (o.optLong("got") * 100 / it) + "%" } ?: "")
+        "installing" -> tr("Installing…")
+        "allow" -> tr("Allow this app to install updates, then tap Install again.")
+        "latest" -> tr("You have the latest version.")
+        "offline" -> tr("Could not reach the update server. Try again later.")
+        "key" -> tr("This update is signed differently. Uninstall the app, then install the new version from GitHub.")
+        "failed" -> tr("The update failed. Try again later.")
+        else -> ""
+    }
+    if (msg.isNotEmpty()) Text(msg, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+        when (o.optString("state")) {
+            "available", "failed" -> Pill("Install", Modifier.weight(1f)) { Updater.start(a) }
+            "allow" -> { Pill("Allow", Modifier.weight(1f)) { Updater.allow(a) }; Pill("Install", Modifier.weight(1f)) { Updater.start(a) } }
+            "progress", "installing" -> {}
+            else -> Pill("Check for updates", Modifier.weight(1f)) { Updater.checkNow(a) }
+        }
     }
 }
 
