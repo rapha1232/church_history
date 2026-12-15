@@ -122,6 +122,8 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-calendar" to ("The saints and feasts of every tradition, day by day." to { x, o -> CalendarScreen(o, x) }),
     "ref-tree" to ("How the churches branched, from the apostles to today." to { x, o -> TreeScreen(x, o) }),
     "ref-notebook" to ("Your highlights and notes." to { x, o -> NotebookScreen(x, o) }),
+    "ref-atlas" to ("Three maps of the early Church: sees, councils, monasteries and missions." to { x, o -> AtlasScreen(x, o) }),
+    "ref-spread" to ("Two thousand years of the faith's spread on one map." to { x, o -> SpreadScreen(x, o) }),
     "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 

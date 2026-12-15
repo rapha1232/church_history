@@ -83,6 +83,12 @@ for href, t, d in re.findall(r'<a href="#([\w-]+)" class="tb" data-t="(\w+)"[^>]
 json.dump({'splits': [[float(x), float(y), _h.unescape(l)] for x, y, l in re.findall(r'<text x="([\d.]+)" y="(\d+)" class="tsl">([^<]+)', _tv)],
            'axis': [[float(x), l] for x, l in re.findall(r'<text x="([\d.]+)" y="\d+" class="tax">([^<]+)', _tv)], 'branches': _br},
           open(A + 'native/TREE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# the native maps: the atlas's three maps (land, graticule, places) and the two shared outlines (landR: geoXY, landW: worldXY)
+_lp = open(R + 'src/partials/land-paths.html', encoding='utf-8').read()
+json.dump({'atlas': json.load(open(R + 'src/data/DATA.json', encoding='utf-8'))['maps'],
+           'landR': re.search(r'id="landR" d="([^"]+)"', _lp).group(1), 'landW': re.search(r'id="landW" d="([^"]+)"', _lp).group(1),
+           'spread': json.load(open(R + 'src/data/SPREAD.json', encoding='utf-8'))},
+          open(A + 'native/MAPS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native image atlas, read from the page's own tiles: groups [id, name] and images [img, group, title, caption]
 import html as _h
 g = open(R + 'src/pages/reference/ref-gallery.html', encoding='utf-8').read()
