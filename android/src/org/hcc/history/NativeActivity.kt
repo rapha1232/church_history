@@ -117,6 +117,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-glossary" to ("Every term the edition explains, with the episode that tells its story." to { x, o -> GlossaryScreen(x, o) }),
     "ref-plans" to ("Short guided paths through the series, one episode a day." to { x, o -> PlansScreen(x, o) }),
     "ref-calendar" to ("The saints and feasts of every tradition, day by day." to { x, o -> CalendarScreen(o, x) }),
+    "ref-tree" to ("How the churches branched, from the apostles to today." to { x, o -> TreeScreen(x, o) }),
     "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 

@@ -71,6 +71,18 @@ _pl = open(R + 'src/pages/reference/ref-plans.html', encoding='utf-8').read()
 _bl = dict(re.findall(r'data-plan="(\w+)"><div class="plan-hd"><p class="pk">[^<]*</p><h3>[^<]*</h3><p>([^<]*)</p>', _pl))
 json.dump([[p['id'], p['t'], _bl.get(p['id'], ''), p['eps']] for p in json.load(open(R + 'src/data/X2.json', encoding='utf-8'))['plans']],
           open(A + 'native/PLANS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# the native family tree: the page's own SVG (splits, axis, branches) with each branch's colour, story and run [x0, x1, y] for taps
+_tv = open(R + 'src/pages/reference/ref-tree.html', encoding='utf-8').read()
+_tc = dict(re.findall(r'\.tb\[data-t="(\w+)"\]\{--sc:(#[0-9a-f]+)\}', open(R + 'src/css/tree-otd-plans.css', encoding='utf-8').read()))
+_tl = {t: (float(x), float(y)) for x, y, t in re.findall(r'<text x="([\d.]+)" y="([\d.]+)" class="tl" data-t="(\w+)"', _tv)}
+_tx = json.load(open(R + 'src/data/X2.json', encoding='utf-8'))['tree']
+_br = []
+for href, t, d in re.findall(r'<a href="#([\w-]+)" class="tb" data-t="(\w+)"[^>]*><title>[^<]*</title><path class="hit" d="([^"]+)"', _tv):
+    n = [float(v) for v in re.findall(r'[\d.]+', d)]
+    _br.append([t, d, _tc.get(t, '#7a6a55'), [n[-4], n[-2], n[-1]], list(_tl.get(t, (0, 0))), _tx[t]['l'], _tx[t]['s'], _tx[t].get('e'), _tx[t]['n'], _tx[t].get('ep') or href, d.count('C') > 0 and t != 'apostolic'])
+json.dump({'splits': [[float(x), float(y), _h.unescape(l)] for x, y, l in re.findall(r'<text x="([\d.]+)" y="(\d+)" class="tsl">([^<]+)', _tv)],
+           'axis': [[float(x), l] for x, l in re.findall(r'<text x="([\d.]+)" y="\d+" class="tax">([^<]+)', _tv)], 'branches': _br},
+          open(A + 'native/TREE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the native image atlas, read from the page's own tiles: groups [id, name] and images [img, group, title, caption]
 import html as _h
 g = open(R + 'src/pages/reference/ref-gallery.html', encoding='utf-8').read()
