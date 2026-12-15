@@ -139,6 +139,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "bible-arcs" to ("Every strong cross-reference between chapters, as arcs." to { x, o -> ArcsScreen(x, o) }),
     "ref-compare" to ("The great creeds word by word: what was added and what was left out." to { x, o -> CompareScreen(x, o) }),
     "ref-doctrines" to ("How three disputed doctrines developed: Scripture, Fathers, councils and confessions, each in its own words." to { x, o -> DoctrinesScreen(x, o) }),
+    "ref-primer" to ("Greek, Hebrew, Latin and Syriac: the alphabets, the words that occur most often, and a first text to read." to { x, o -> PrimerScreen(x, o) }),
     "ref-hubs" to ("Each doctrine on one page: definitions, what the churches teach, key passages, councils and episodes." to { x, o -> HubsScreen(x, o) }),
     "ref-threads" to ("Follow a person or a place through every episode that names them." to { x, o -> ThreadsScreen(x, o) }),
     "ref-fathers" to ("Complete early Christian texts in public-domain translations, chapter by chapter." to { x, o -> FathersScreen(x, o) }),
