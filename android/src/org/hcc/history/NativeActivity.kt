@@ -135,6 +135,9 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-spread" to ("Two thousand years of the faith's spread on one map." to { x, o -> SpreadScreen(x, o) }),
     "ref-places" to ("Ninety cities, monasteries and sees: what happened there, who lived there, and its pictures." to { x, o -> PlacesScreen(x, o) }),
     "ref-councilmap" to ("Thirty councils through time: where they met, what they decided, who receives them." to { x, o -> CouncilMapScreen(x, o) }),
+    "bible-maps" to ("Abraham, the Exodus, the tribes, the ministry of Jesus and the journeys of Paul." to { x, o -> BibleMapsScreen(x, o) }),
+    "bible-arcs" to ("Every strong cross-reference between chapters, as arcs." to { x, o -> ArcsScreen(x, o) }),
+    "ref-compare" to ("The great creeds word by word: what was added and what was left out." to { x, o -> CompareScreen(x, o) }),
     "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 
@@ -150,7 +153,13 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     var person by rememberSaveable { mutableStateOf<String?>(null) }
     var season by rememberSaveable { mutableStateOf<String?>(null) }
     val hubs = mapOf("home" to 0, "bible" to 1, "prayers" to 2, "library" to 3, "series" to 3, "you" to 4)
-    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h == "search") searching = true else if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
+    var bibleRev by remember { mutableIntStateOf(0) }
+    // "bible~ed~BOOK~ch~v": the native Bible at that chapter (an edition this build lacks falls back in BibleScreen)
+    fun bibleAt(h: String): Boolean {
+        val r = h.split('~'); if (r.size < 4 || r[3].toIntOrNull() == null) return false
+        BiblePlace.put(c, r[1], r[2], r[3].toInt()); bibleRev++; tab = 1; episode = null; tool = null; season = null; return true
+    }
+    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
         incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; season = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
@@ -178,7 +187,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
             val search = { searching = true }
             when (tab) {
                 0 -> Today(open, search) { tab = 1 }
-                1 -> BibleScreen(open)
+                1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 2 -> key(prayer) { PrayScreen(open, prayer) }
                 3 -> LibraryScreen({ episode = it }, open, search)
                 else -> YouScreen(open)

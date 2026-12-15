@@ -42,7 +42,7 @@ private fun entries(c: android.content.Context): List<Entry> {
     try { JSONObject(d.optString("hcc.bnotes", "{}")) } catch (_: Exception) { JSONObject() }.let { b ->
         for (k in b.keys()) b.optJSONObject(k)?.let { n -> val p = k.split('.')
             if (n.optString("n").isNotEmpty() || n.optString("h").isNotEmpty())
-                out += Entry(k, true, p.getOrElse(0) { "" } + " " + p.getOrElse(1) { "" } + ":" + p.getOrElse(2) { "" }, "Bible", "", n.optString("n"), n.optString("h"), n.optLong("t"), "bible")
+                out += Entry(k, true, n.optString("ref").ifEmpty { p.getOrElse(0) { "" } + " " + p.getOrElse(1) { "" } + ":" + p.getOrElse(2) { "" } }, "Bible", n.optString("txt"), n.optString("n"), n.optString("h"), n.optLong("t"), "bible~" + (n.optString("ed").ifEmpty { "web" }) + "~" + k.replace('.', '~'))
         }
     }
     return out.sortedByDescending { it.t }
