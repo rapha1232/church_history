@@ -115,6 +115,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
     "ref-timeline" to ("Every dated event from Volumes I–XV, by track." to { x, o -> TimelineScreen(x, o) }),
     "ref-glossary" to ("Every term the edition explains, with the episode that tells its story." to { x, o -> GlossaryScreen(x, o) }),
+    "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 
 @Composable
