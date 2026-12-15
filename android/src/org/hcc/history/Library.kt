@@ -41,7 +41,7 @@ import org.json.JSONObject
  */
 object Series {
     data class Episode(val id: String, val season: String, val title: String, val label: String, val min: Int, val img: String, val synopsis: String)
-    data class Season(val id: String, val label: String, val title: String, val episodes: List<Episode>)
+    data class Season(val id: String, val label: String, val title: String, val episodes: List<Episode>, val period: String = "", val intro: String = "", val img: String = "")
 
     private var seasons: List<Season>? = null
     private var byId: Map<String, Episode> = emptyMap()
@@ -52,13 +52,14 @@ object Series {
         for (id in ep.keys()) ep.getJSONObject(id).let { all[id] = Episode(id, it.optString("s"), it.optString("t"), it.optString("g"), it.optInt("m"), it.optString("i"), it.optString("y")) }
         byId = all
         val se = try { JSONArray(Widgets.asset(c, "native/SEASONS.json")) } catch (_: Exception) { JSONArray() }
-        (0 until se.length()).map { se.getJSONObject(it) }.filter { Regex("vol-[ivx]+").matches(it.optString("id")) }.map { s ->
+        (0 until se.length()).map { se.getJSONObject(it) }.filter { it.optString("id").startsWith("vol-") }.map { s ->
             val e = s.optJSONArray("e") ?: JSONArray()
-            Season(s.getString("id"), s.optString("l"), s.optString("t"), (0 until e.length()).mapNotNull { all[e.getString(it)] })
+            Season(s.getString("id"), s.optString("l"), s.optString("t"), (0 until e.length()).mapNotNull { all[e.getString(it)] }, s.optString("k"), s.optString("y"), s.optString("i"))
         }.also { seasons = it }
     }
 
     fun episode(c: Context, id: String): Episode? { seasons(c); return byId[id] }
+    fun season(c: Context, id: String): Season? = seasons(c).firstOrNull { it.id == id }
     fun page(c: Context, id: String): JSONObject? = try { JSONObject(Widgets.asset(c, "native/pages/$id.json")) } catch (_: Exception) { null }
 
     /** How far the reader got in each episode, 0..1, and when: the page's own record (hcc.watch) and the native one. */
@@ -147,5 +148,47 @@ private fun Poster(e: Series.Episode, progress: Double, onClick: () -> Unit) {
 internal fun Progress(f: Double) {
     Box(Modifier.fillMaxWidth().height(4.dp).clip(RoundedCornerShape(2.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
         Box(Modifier.fillMaxHeight().fillMaxWidth(f.toFloat().coerceIn(0f, 1f)).background(MaterialTheme.colorScheme.primary))
+    }
+}
+
+/** A season's own page: cover, dates, introduction, a play button and its episodes with your progress. */
+@Composable
+fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val s = remember(id) { Series.season(c, id) } ?: return
+    val watched = remember { Series.watched(c) }
+    val next = s.episodes.firstOrNull { (watched[it.id]?.first ?: 0.0) < 0.9 } ?: s.episodes.firstOrNull()
+    LazyColumn(Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            if (s.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 20.dp))
+            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
+                assetImage("img/${s.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(12.dp)
+                    .background(p.background.copy(alpha = .85f), RoundedCornerShape(50)).padding(horizontal = 12.dp))
+            }
+            Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text((s.label + if (s.period.isNotEmpty()) " · " + s.period else "").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                Text(s.title, style = MaterialTheme.typography.displaySmall)
+                Text("${s.episodes.size} episodes · ${s.episodes.sumOf { it.min }} min", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                if (s.intro.isNotEmpty()) Text(s.intro, style = MaterialTheme.typography.bodyLarge)
+                next?.let { e -> Pill((if ((watched[e.id]?.first ?: 0.0) > 0) "Continue: " else "Play: ") + e.title, Modifier.fillMaxWidth().padding(top = 8.dp)) { openEpisode(e.id) } }
+            }
+        }
+        items(s.episodes, key = { it.id }) { e ->
+            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { openEpisode(e.id) }.padding(horizontal = 20.dp, vertical = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                Box(Modifier.width(112.dp).aspectRatio(4f / 3f).clip(RoundedCornerShape(12.dp)).background(p.surfaceContainerHigh)) {
+                    assetImage("img/${e.img}.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                    val w = watched[e.id]?.first ?: 0.0
+                    if (w > 0) Box(Modifier.align(androidx.compose.ui.Alignment.BottomStart).fillMaxWidth().padding(6.dp)) { Progress(w) }
+                }
+                Column(Modifier.weight(1f)) {
+                    Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                    Text(e.title, style = MaterialTheme.typography.titleMedium)
+                    Text(e.synopsis, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 3, overflow = TextOverflow.Ellipsis)
+                }
+            }
+        }
     }
 }
