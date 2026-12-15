@@ -174,3 +174,16 @@ _jskeys = lambda js: json.loads(re.sub(r'("(?:[^"\\]|\\.)*")|(\b\w+\b)(?=\s*:)',
 json.dump({'langs': _jskeys(re.search(r'var L = (\{.*?\n\});', _pj, re.S).group(1)),
            'alpha': {'g': _arr('GREEK'), 'h': _arr('HEBREW'), 'l': _arr('LATIN'), 's': _arr('SYRIAC')}, 'vocab': {'g': _vocab('g'), 'h': _vocab('h')}},
           open(A + 'native/PRIMER.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# the study editor's choices (js/navigation-studies.js KIND.doc, .council, .teach): documents, councils, and what each church teaches
+_tx = open(R + 'src/pages/reference/ref-texts.html', encoding='utf-8').read()
+_tr = open(R + 'src/pages/reference/ref-traditions.html', encoding='utf-8').read()
+def _at(tag, k): m = re.search(k + r'="([^"]*)"', tag); return _h.unescape(m.group(1)) if m else ''
+def _tx1(pat, h): m = re.search(pat, h, re.S); return plain(_h.unescape(m.group(1))) if m else ''
+json.dump({'docs': [[_at(t, 'data-doc-id'), _at(t, 'data-title'), _at(t, 'data-date'), _at(t, 'data-fam')] for t in re.findall(r'<details class="doctext"[^>]*>', _tx)],
+           'councils': sorted([[k, v['n'], v['s'], v['e'], v.get('pl', ''), v.get('d', ''), v.get('ep', '')] for k, v in _CO.items()], key=lambda r: r[2]),
+           'teach': [{'id': tid, 'title': _tx1(r'<h3>(.*?)</h3>', sec), 'rows': [[tr, _tx1(r'class="tr-t">(.*?)</h4>', row), _tx1(r'class="tr-s">(.*?)</p>', row),
+                      _tx1(r'class="tr-q"><p>(.*?)</p>', row).strip('“”"'), _tx1(r'class="tr-q">.*?<footer>(.*?)</footer>', row)]
+                      for tr, row in re.findall(r'<div class="tr-row" data-trad="(\w+)">(.*?)</div></div>', sec)]}
+                     for tid, sec in re.findall(r'<section class="tr-topic" id="tr-([\w-]+)">(.*?)</section>', _tr, re.S)]},
+          open(A + 'native/STUDYK.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

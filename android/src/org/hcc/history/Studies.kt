@@ -38,9 +38,9 @@ import org.json.JSONObject
 
 /**
  * Studies, shared with the page (js/navigation-studies.js): hcc.studies {v: 1, list: [{id, title, overview, folder, sides: [{label, items}]}], folders}.
- * Read natively, with notes added and items removed; the other kinds of evidence are added in the page's editor ("studies~id").
+ * Read and edited natively: every kind of evidence the page's editor adds (AddEvidence), moved, commented and removed.
  */
-private object StudyStore {
+internal object StudyStore {
     fun load(c: android.content.Context): JSONObject = (Reader.obj(c, "hcc.studies") ?: JSONObject()).apply {
         put("v", 1); if (optJSONArray("list") == null) put("list", JSONArray()); if (optJSONArray("folders") == null) put("folders", JSONArray())
     }
@@ -57,13 +57,21 @@ private object StudyStore {
         "ep" -> Triple(Series.episode(c, it.optString("ep"))?.title ?: Titles.of(c, it.optString("ep")), "Episode", "")
         "note" -> Triple(it.optString("title").ifEmpty { "Note" }, "", it.optString("text"))
         "link" -> Triple(it.optString("title").ifEmpty { it.optString("url") }, it.optString("url"), "")
+        "doc" -> Kinds.doc(c, it.optString("doc")).let { d -> Triple(d?.optString(1) ?: it.optString("title").ifEmpty { "Document" }, d?.optString(2).orEmpty(), it.optString("quote")) }
+        "council" -> Kinds.council(c, it.optString("council")).let { k -> Triple(k?.optString(1) ?: it.optString("title").ifEmpty { "Council" },
+            listOfNotNull(it.optString("title").takeIf { t -> t.isNotEmpty() && k != null }, k?.let { x -> (if (x.optInt(2) == x.optInt(3)) "${x.optInt(2)}" else "${x.optInt(2)}–${x.optInt(3)}") + x.optString(4).let { pl -> if (pl.isEmpty()) "" else ", $pl" } }).joinToString(" · "),
+            it.optString("quote").ifEmpty { if (it.optString("note").isEmpty()) k?.optString(5).orEmpty() else "" }) }
         else -> Triple(it.optString("title").ifEmpty { Titles.of(c, it.optString("doc").ifEmpty { it.optString("council") }) }, it.optString("type").replaceFirstChar(Char::uppercase), it.optString("quote"))
     }
     /** Where an item leads: its episode or Bible passage. */
-    fun target(it: JSONObject) = when (it.optString("type")) {
+    fun target(it: JSONObject): String = when (it.optString("type")) {
         "ep" -> it.optString("ep")
         "verse" -> "bible~web~${it.optString("b")}~${it.optInt("c")}~${it.optInt("v")}"
-        "father" -> it.optString("ft").let { f -> if (f.isEmpty()) "" else "ref-fathers~$f" }
+        "father", "text" -> it.optString("ft").let { f -> if (f.isEmpty()) "" else "ref-fathers~$f" }
+        "doc" -> "ref-texts~" + it.optString("doc")
+        "council" -> it.optString("council").let { k -> Kinds.council(null, k)?.optString(6)?.ifEmpty { null } ?: "ref-councils" }
+        "teach" -> "ref-traditions"
+        "link" -> it.optString("url").takeIf { u -> Regex("^https?://\\S+\\.\\S+").containsMatchIn(u) } ?: ""
         else -> ""
     }
 }
@@ -105,8 +113,8 @@ internal fun newId() = System.currentTimeMillis().toString(36) + (0..4).map { "a
 
 /** A one-field dialog: a name or a note. */
 @Composable
-private fun Ask(title: String, label: String, dismiss: () -> Unit, multi: Boolean = false, ok: (String) -> Unit) {
-    var v by remember { mutableStateOf("") }
+private fun Ask(title: String, label: String, dismiss: () -> Unit, multi: Boolean = false, init: String = "", ok: (String) -> Unit) {
+    var v by remember { mutableStateOf(init) }
     AlertDialog(onDismissRequest = dismiss, title = { Text(title) },
         text = { OutlinedTextField(v, { v = it }, label = { Text(label) }, singleLine = !multi, minLines = if (multi) 3 else 1, modifier = Modifier.fillMaxWidth()) },
         confirmButton = { TextButton(onClick = { if (v.isNotBlank()) ok(v.trim()) }) { Text("Save") } },
@@ -122,19 +130,27 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
     var rev by remember { mutableIntStateOf(0) }
     var adding by remember { mutableStateOf(-1) }
     var deleting by remember { mutableStateOf(false) }
+    var editing by remember { mutableStateOf("") }   // "title", "overview", "side<i>", "note<si>.<ii>"
     val sides = remember(rev) { StudyStore.arr(st.optJSONArray("sides")) }
     fun save() { st.put("updated", System.currentTimeMillis()); StudyStore.save(c, s); rev++ }
+    if (adding >= 0) { AddEvidence(sides[adding].optString("label"), { adding = -1 }, open) { item -> sides[adding].optJSONArray("items")?.put(item.put("id", newId())); adding = -1; save() }; return }
+    fun move(si: Int, ii: Int, toSide: Int, toIndex: Int) {
+        val from = sides[si].getJSONArray("items"); val it = from.getJSONObject(ii); from.remove(ii)
+        val to = sides[toSide].getJSONArray("items"); val l = StudyStore.arr(to).toMutableList(); l.add(toIndex.coerceIn(0, l.size), it)
+        sides[toSide].put("items", JSONArray(l)); save()
+    }
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             BackLink("Studies", close)
-            Text(st.optString("title"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
-            if (st.optString("overview").isNotEmpty()) Text(st.optString("overview"), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+            Text(st.optString("title"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp).clickable(role = Role.Button, onClickLabel = "Rename") { editing = "title" })
+            Text(st.optString("overview").ifEmpty { "+ Add an overview" }, style = MaterialTheme.typography.bodyLarge, color = if (st.optString("overview").isEmpty()) p.primary else p.onSurfaceVariant,
+                modifier = Modifier.padding(top = 8.dp).clickable(role = Role.Button, onClickLabel = "Edit the overview") { editing = "overview" })
             val counts = sides.map { it.optJSONArray("items")?.length() ?: 0 }
             Text(sides.zip(counts).joinToString(" · ") { (sd, n) -> "${sd.optString("label")}: $n" }, style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
         }
         sides.forEachIndexed { si, sd ->
-            item(key = "h$si") { Text(sd.optString("label"), style = MaterialTheme.typography.titleLarge, color = p.primary, modifier = Modifier.padding(top = 16.dp)) }
+            item(key = "h$si") { Text(sd.optString("label"), style = MaterialTheme.typography.titleLarge, color = p.primary, modifier = Modifier.padding(top = 16.dp).clickable(role = Role.Button, onClickLabel = "Rename the side") { editing = "side$si" }) }
             val items = StudyStore.arr(sd.optJSONArray("items"))
             if (items.isEmpty()) item(key = "e$si") { Text("No evidence yet.", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
             items.forEachIndexed { ii, it ->
@@ -154,26 +170,37 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
                             if (sub.isNotEmpty()) Text(sub, style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                             if (body.isNotEmpty()) Text(body, style = MaterialTheme.typography.bodyLarge.copy(fontStyle = if (it.optString("type") == "note") FontStyle.Normal else FontStyle.Italic))
                             if (it.optString("note").isNotEmpty()) Text(it.optString("note"), style = MaterialTheme.typography.bodyMedium)
-                            Text("Remove", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) {
-                                sd.optJSONArray("items")?.remove(ii); save()
-                            }.padding(vertical = 4.dp))
+                            val n = items.size; val other = if (si == 0) 1 else 0
+                            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                                @Composable fun A(l: String, desc: String = l, f: () -> Unit) = Text(l, style = MaterialTheme.typography.labelLarge, color = p.primary,
+                                    modifier = Modifier.clickable(role = Role.Button, onClickLabel = desc, onClick = f).padding(vertical = 6.dp))
+                                A(if (it.optString("type") == "note") "Edit" else if (it.optString("note").isEmpty()) "Add a comment" else "Edit comment") { editing = "note$si.$ii" }
+                                if (sides.size > 1) A("Move to ${sides[other].optString("label")}") { move(si, ii, other, Int.MAX_VALUE) }
+                                if (ii > 0) A("↑", "Move up") { move(si, ii, si, ii - 1) }
+                                if (ii < n - 1) A("↓", "Move down") { move(si, ii, si, ii + 1) }
+                                A("Remove") { sd.optJSONArray("items")?.remove(ii); save() }
+                            }
                         }
                     }
                 }
             }
-            item(key = "a$si") { Text("+ Add a note", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = si }.padding(vertical = 6.dp)) }
+            item(key = "a$si") { Text("+ Add evidence", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = si }.padding(vertical = 6.dp)) }
         }
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 16.dp)) {
-                Pill("Edit in full →", Modifier.weight(1f)) { open("page:studies~" + st.optString("id")) }
                 Pill("Delete study", Modifier.weight(1f)) { deleting = true }
             }
-            Text("Add verses and the Fathers from the Bible with “Add to study”; documents, councils and the churches' teaching are added in the full editor.", style = MaterialTheme.typography.bodySmall,
+            Text("Tap the title, the overview or a side’s name to change it. Verses and the Fathers can also be added from the Bible with “Add to study”.", style = MaterialTheme.typography.bodySmall,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
         }
     }
-    if (adding >= 0) Ask("Add a note to “${sides[adding].optString("label")}”", "Note", { adding = -1 }, multi = true) { t ->
-        sides[adding].optJSONArray("items")?.put(JSONObject().put("id", newId()).put("type", "note").put("title", "").put("text", t)); adding = -1; save()
+    when {
+        editing == "title" -> Ask("Rename the study", "Question or title", { editing = "" }, init = st.optString("title")) { st.put("title", it); editing = ""; save() }
+        editing == "overview" -> Ask("Overview", "What the study asks, and why", { editing = "" }, multi = true, init = st.optString("overview")) { st.put("overview", it); editing = ""; save() }
+        editing.startsWith("side") -> editing.removePrefix("side").toInt().let { i -> Ask("Rename the side", "Name", { editing = "" }, init = sides[i].optString("label")) { sides[i].put("label", it); editing = ""; save() } }
+        editing.startsWith("note") -> editing.removePrefix("note").split(".").map(String::toInt).let { (si, ii) ->
+            val it = sides[si].getJSONArray("items").getJSONObject(ii); val k = if (it.optString("type") == "note") "text" else "note"
+            Ask(if (k == "text") "Edit the note" else "Your comment", if (k == "text") "Note" else "Comment", { editing = "" }, multi = true, init = it.optString(k)) { v -> it.put(k, v); editing = ""; save() } }
     }
     if (deleting) AlertDialog(onDismissRequest = { deleting = false }, title = { Text("Delete “${st.optString("title")}”?") },
         text = { Text("The study and all its evidence go. This cannot be undone.") },
@@ -223,6 +250,95 @@ internal fun AddToStudy(item: JSONObject, close: () -> Unit) {
                     StudyStore.arr(st.optJSONArray("sides")).getOrNull(side)?.optJSONArray("items")?.put(JSONObject(item.toString()).put("id", newId()))
                     st.put("updated", System.currentTimeMillis()); StudyStore.save(c, s); done = st.optString("title")
                 }
+            }
+        }
+    }
+}
+
+/** The study editor's choices, from the page (scripts/prepare_assets.py): documents, councils, and what each church teaches. */
+internal object Kinds {
+    private var d: JSONObject? = null
+    @Synchronized fun all(c: android.content.Context?): JSONObject = d ?: (c?.let { try { JSONObject(Widgets.asset(it, "native/STUDYK.json")) } catch (_: Exception) { null } } ?: JSONObject()).also { if (c != null) d = it }
+    private fun rows(c: android.content.Context?, k: String) = all(c).optJSONArray(k)?.let { a -> (0 until a.length()).map(a::getJSONArray) }.orEmpty()
+    fun docs(c: android.content.Context) = rows(c, "docs")
+    fun councils(c: android.content.Context) = rows(c, "councils")
+    fun doc(c: android.content.Context?, id: String) = rows(c, "docs").firstOrNull { it.optString(0) == id }
+    fun council(c: android.content.Context?, id: String) = rows(c, "councils").firstOrNull { it.optString(0) == id }
+    fun teach(c: android.content.Context) = StudyStore.arr(all(c).optJSONArray("teach"))
+}
+
+private val KINDS = linkedMapOf("note" to "Note", "verse" to "Scripture", "doc" to "Document", "council" to "Council", "teach" to "Church teaching", "father" to "Church Father", "ep" to "Episode", "link" to "Link")
+
+/** Add one piece of evidence of any kind, as the page's add sheet: the kind, then its fields or a choice from a list. */
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+@Composable
+private fun AddEvidence(side: String, close: () -> Unit, open: (String) -> Unit, add: (JSONObject) -> Unit) {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    var kind by rememberSaveable { mutableStateOf("note") }
+    val f = remember(kind) { androidx.compose.runtime.mutableStateMapOf<String, String>() }
+    var err by remember(kind) { mutableStateOf("") }
+    var q by remember(kind) { mutableStateOf("") }
+    androidx.activity.compose.BackHandler(onBack = close)
+    @Composable fun F(k: String, label: String, multi: Boolean = false, hint: String = "") = OutlinedTextField(f[k].orEmpty(), { f[k] = it }, label = { Text(label) },
+        placeholder = if (hint.isEmpty()) null else ({ Text(hint) }), singleLine = !multi, minLines = if (multi) 3 else 1, modifier = Modifier.fillMaxWidth())
+    // the choices of the list kinds: id, line, subline
+    val choices: List<Triple<String, String, String>> = remember(kind) { when (kind) {
+        "doc" -> Kinds.docs(c).map { Triple(it.optString(0), it.optString(1) + it.optString(2).let { d -> if (d.isEmpty()) "" else " ($d)" }, it.optString(3)) }
+        "council" -> Kinds.councils(c).map { Triple(it.optString(0), it.optString(1) + " (${it.optInt(2)})", it.optString(4)) }
+        "teach" -> Kinds.teach(c).flatMap { t -> val r = t.getJSONArray("rows"); (0 until r.length()).map { i -> val x = r.getJSONArray(i); Triple(t.optString("id") + "~" + x.optString(0), x.optString(1) + ": " + t.optString("title"), x.optString(2)) } }
+        "ep" -> Series.seasons(c).flatMap { se -> se.episodes.map { e -> Triple(e.id, e.label + " · " + e.title, (if (se.label.isNotEmpty()) se.label + ": " else "") + se.title) } }
+        else -> emptyList() } }
+    fun item(): JSONObject? {
+        val o = JSONObject().put("type", kind); fun v(k: String) = f[k].orEmpty().trim()
+        listOf("title", "text", "quote", "author", "work", "date", "url").forEach { if (v(it).isNotEmpty()) o.put(it, v(it)) }
+        err = when (kind) {
+            "note" -> if (v("text").isEmpty() && v("title").isEmpty()) "Write the note first." else ""
+            "verse" -> Mem.parse(c, v("ref"))?.let { r -> o.put("b", r.optString("b")).put("c", r.optInt("c")).put("v", r.optInt("v")).put("v2", r.optInt("v2", r.optInt("v"))).put("ed", "").put("text", ""); "" } ?: "Enter a Bible reference, e.g. John 21:15-17."
+            "father" -> if (v("author").isEmpty() && v("quote").isEmpty()) "Add at least the author or the quotation." else ""
+            "link" -> if (Regex("^https?://\\S+\\.\\S+").containsMatchIn(v("url"))) "" else "Enter a full web address starting with https://"
+            "doc" -> if (v("pick").isEmpty()) "Choose a document." else { o.put("doc", v("pick")); "" }
+            "council" -> if (v("pick").isEmpty()) "Choose a council." else { o.put("council", v("pick")); "" }
+            "ep" -> if (v("pick").isEmpty()) "Choose an episode." else { o.put("ep", v("pick")); "" }
+            "teach" -> v("pick").split("~").let { (tp, tr) -> Kinds.teach(c).firstOrNull { it.optString("id") == tp }?.let { t -> val r = t.getJSONArray("rows").let { a -> (0 until a.length()).map(a::getJSONArray) }.first { it.optString(0) == tr }
+                o.put("topic", tp).put("trad", tr).put("tradName", r.optString(1)).put("title", t.optString("title")).put("text", r.optString(2)).put("quote", r.optString(3)).put("src", r.optString(4)); "" } ?: "Choose a topic and a church." }
+            else -> ""
+        }
+        return if (err.isEmpty()) o else null
+    }
+    val shown = choices.filter { q.isBlank() || (it.second + " " + it.third).contains(q.trim(), ignoreCase = true) }
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            BackLink("Study", close)
+            Text("Add evidence to “$side”", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.padding(top = 8.dp))
+            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 12.dp)) {
+                KINDS.forEach { (k, l) -> Chip(l, k == kind) { kind = k } }
+            }
+        }
+        item(key = "fields$kind") {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                when (kind) {
+                    "note" -> { F("title", "Title (optional)"); F("text", "Note", multi = true) }
+                    "verse" -> F("ref", "Bible reference", hint = "Matthew 16:18-19")
+                    "father" -> { F("author", "Author", hint = "Irenaeus of Lyons"); F("work", "Work and passage", hint = "Against Heresies 3.3.2"); F("date", "Date", hint = "c. 180"); F("quote", "Quotation", multi = true)
+                        Text("Or find a Father’s comment from a verse in the Bible: Original words, Fathers → Add to study.", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) }
+                    "link" -> { F("title", "Title", hint = "Article or book title"); F("url", "Web address", hint = "https://") }
+                    else -> OutlinedTextField(q, { q = it }, label = { Text("Find " + KINDS[kind]!!.lowercase()) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                }
+            }
+        }
+        if (choices.isNotEmpty()) items(shown.size, key = { "c" + shown[it].first }) { i -> val (id, l, sub) = shown[i]; val on = f["pick"] == id
+            Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { f["pick"] = id; err = "" }.padding(vertical = 6.dp)) {
+                Text((if (on) "✓ " else "") + l, style = MaterialTheme.typography.bodyLarge, color = if (on) p.primary else p.onSurface)
+                if (sub.isNotEmpty()) Text(sub, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 2)
+            }
+        }
+        item {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                if (kind == "doc") F("quote", "Excerpt (optional)", multi = true)
+                if (kind == "council") { F("title", "Canon or session (optional)", hint = "Canon 6"); F("quote", "Text (optional)", multi = true) }
+                if (choices.isNotEmpty() || kind == "verse" || kind == "link" || kind == "father") F("note", "Your comment (optional)", multi = true)
+                if (err.isNotEmpty()) Text(err, style = MaterialTheme.typography.bodyMedium, color = p.error)
+                Pill("Add to “$side”", Modifier.fillMaxWidth()) { item()?.let { o -> f["note"]?.trim()?.takeIf { it.isNotEmpty() }?.let { o.put("note", it) }; add(o) } }
             }
         }
     }
