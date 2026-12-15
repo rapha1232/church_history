@@ -130,11 +130,12 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     // an address opens natively when its screen is native, and in the page otherwise
     var tool by rememberSaveable { mutableStateOf<String?>(null) }   // a native reference tool open over the tabs, by its page address
     var person by rememberSaveable { mutableStateOf<String?>(null) }
+    var season by rememberSaveable { mutableStateOf<String?>(null) }
     val hubs = mapOf("home" to 0, "bible" to 1, "prayers" to 2, "library" to 3, "series" to 3, "you" to 4)
-    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null } else if (h == "search") searching = true else if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
+    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h == "search") searching = true else if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
-        incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
+        incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; season = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
     }
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -144,7 +145,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     NavigationBarItem(
                         selected = tab == i, label = { Text(label, style = MaterialTheme.typography.labelMedium) },
                         icon = { androidx.compose.material3.Icon(TabIcons[i], contentDescription = null) },
-                        onClick = { tab = i; episode = null; searching = false; prayer = null; tool = null },
+                        onClick = { tab = i; episode = null; searching = false; prayer = null; tool = null; season = null },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
                             indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -172,6 +173,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
                 )
             }
+            season?.let { id -> BackHandler { season = null }; SeasonScreen(id, { episode = it }) { season = null } }
             androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
             episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) { episode = null } }
             tool?.let { t ->

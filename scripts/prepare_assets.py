@@ -33,6 +33,20 @@ import subprocess
 subprocess.run([sys.executable, R + 'scripts/build_native.py', A + 'native'], check=True)
 for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
+# each season's own page gives the native season screen its dates, introduction and cover
+import html as _h
+_se = json.load(open(R + 'src/data/SEASONS.json', encoding='utf-8'))
+for _s in _se:
+    for _l in open(R + 'src/pages/order.txt', encoding='utf-8'):
+        if _l.strip().endswith('/' + _s['id'] + '.html'):
+            _v = open(R + 'src/pages/' + _l.strip(), encoding='utf-8').read()
+            _k = re.search(r'<p class="co-kick"><span>[^<]*</span><span>([^<]*)</span>', _v)
+            _y = re.search(r'<p class="co-syn">(.*?)</p>', _v, re.S)
+            _i = re.search(r'<img class="on" src="img/(\w+)\.webp"', _v)
+            if _k: _s['k'] = _h.unescape(_k.group(1))
+            if _y: _s['y'] = re.sub(r'\s+', ' ', _h.unescape(re.sub(r'<[^>]+>', '', _y.group(1)))).strip()
+            if _i: _s['i'] = _i.group(1)
+json.dump(_se, open(A + 'native/SEASONS.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for f in ('quotes.json', 'onthisday.json', 'verses.json'):
     shutil.copy(R + 'tools/' + f, A + f)
 # the Saint of the day and Word of the day widgets: the calendar and the glossary, from the page's own data
