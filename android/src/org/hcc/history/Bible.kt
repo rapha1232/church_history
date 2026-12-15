@@ -52,6 +52,14 @@ object Bible {
         return out
     }
 
+    /** A book's file group (law, hist, wis, proph, gosp, epis, dc), as the page's grpOf(). */
+    fun group(c: Context, code: String) = manifest(c).optJSONObject("grp")?.optString(code)?.ifEmpty { null } ?: "dc"
+
+    /** A data file from the APK, or from a study pack: downloaded once, then kept (Packs.kt). */
+    fun file(c: Context, path: String): String = Widgets.asset(c, path).ifEmpty {
+        try { Packs(c).let { p -> if (p.owns(path)) p.fetch(path)?.let(File::readText) else null } } catch (_: Exception) { null } ?: ""
+    }
+
     /** The verses of one chapter, or null when its file is missing (a study pack not downloaded and no network). */
     @Synchronized fun chapter(c: Context, book: Book, ch: Int): List<Verse>? {
         val m = manifest(c)
@@ -59,10 +67,7 @@ object Bible {
         val key = "${book.src}/$part"
         val books = parts.getOrPut(key) {
             val path = "bible/$key.js"
-            val js = Widgets.asset(c, path).ifEmpty {
-                // left out of the APK (Packs.kt): downloaded once, then kept
-                try { Packs(c).let { p -> if (p.owns(path)) p.fetch(path)?.let(File::readText) else null } } catch (_: Exception) { null } ?: ""
-            }
+            val js = file(c, path)
             if (js.isEmpty()) return null
             parse(js)
         }
