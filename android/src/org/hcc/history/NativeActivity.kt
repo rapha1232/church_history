@@ -138,6 +138,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "bible-maps" to ("Abraham, the Exodus, the tribes, the ministry of Jesus and the journeys of Paul." to { x, o -> BibleMapsScreen(x, o) }),
     "bible-arcs" to ("Every strong cross-reference between chapters, as arcs." to { x, o -> ArcsScreen(x, o) }),
     "ref-compare" to ("The great creeds word by word: what was added and what was left out." to { x, o -> CompareScreen(x, o) }),
+    "ref-sidebyside" to ("Two people, two councils or two traditions, side by side." to { x, o -> SideBySideScreen(x, o) }),
     "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 

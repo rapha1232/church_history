@@ -211,7 +211,7 @@ fun SpreadScreen(close: () -> Unit, open: (String) -> Unit) {
 }
 
 private val CKIND = mapOf("ecumenical" to 0xFFB3262E, "western" to 0xFF2C5B8C, "disputed" to 0xFF8A6D3B, "local" to 0xFF5B6E4A, "orthodox" to 0xFF6B3A7A, "protestant" to 0xFF2F7D4A)
-private val CREC = mapOf("E" to 0xFF2E8B57, "A" to 0xFF2C5B8C, "P" to 0xFFB8860B, "R" to 0xFFB0413E)
+internal val CREC = mapOf("E" to 0xFF2E8B57, "A" to 0xFF2C5B8C, "P" to 0xFFB8860B, "R" to 0xFFB0413E)
 
 /** The councils through time: where they met, who called them, what they decided and who receives them; drag the year or play them in order. */
 @Composable
