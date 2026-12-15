@@ -115,6 +115,8 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
     "ref-timeline" to ("Every dated event from Volumes I–XV, by track." to { x, o -> TimelineScreen(x, o) }),
     "ref-glossary" to ("Every term the edition explains, with the episode that tells its story." to { x, o -> GlossaryScreen(x, o) }),
+    "ref-plans" to ("Short guided paths through the series, one episode a day." to { x, o -> PlansScreen(x, o) }),
+    "ref-calendar" to ("The saints and feasts of every tradition, day by day." to { x, o -> CalendarScreen(o, x) }),
     "ref-gallery" to ("Every picture in the edition: portraits, icons, manuscripts, buildings and art." to { x, _ -> GalleryScreen(x) }),
 )
 
@@ -128,7 +130,8 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     // an address opens natively when its screen is native, and in the page otherwise
     var tool by rememberSaveable { mutableStateOf<String?>(null) }   // a native reference tool open over the tabs, by its page address
     var person by rememberSaveable { mutableStateOf<String?>(null) }
-    val open: (String) -> Unit = { h -> if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
+    val hubs = mapOf("home" to 0, "bible" to 1, "prayers" to 2, "library" to 3, "series" to 3, "you" to 4)
+    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null } else if (h == "search") searching = true else if (h in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.episode(c, h) != null || Series.page(c, h) != null) episode = h else openPage(h) }
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
         incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
@@ -169,6 +172,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
                 )
             }
+            androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
             episode?.let { id -> BackHandler { episode = null }; EpisodeScreen(id, open) { episode = null } }
             tool?.let { t ->
                 BackHandler { tool = null }
@@ -241,6 +245,16 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
                 }
             }
         }
+
+        // today's reading, while a plan is in progress (the page's mountToday)
+        val plan = remember { Plans.active(c)?.let { pl -> Plans.state(c, pl).takeIf { it.next != null }?.let { pl to it } } }
+        plan?.let { (pl, st) -> Series.episode(c, st.next!!)?.let { e ->
+            Card(onClick = { open(e.id) }) {
+                Text("TODAY’S READING · " + pl.title.uppercase() + " · DAY ${st.done + 1} OF ${pl.eps.size}", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                Text(e.title, style = MaterialTheme.typography.titleLarge)
+                Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+            }
+        } }
 
         if (verse != null) {
             val num = Widgets.vNum(verse, ed)
