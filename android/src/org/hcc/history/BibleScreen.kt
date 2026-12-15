@@ -141,6 +141,7 @@ fun BibleScreen(open: (String) -> Unit) {
     val notes = remember(notesRev) { VerseNotes.all(c) }
     val list = remember(verses, notes) { verses?.let { paras(it, book.code in Bible.POETRY, num) { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) } } }
     var verseSheet by remember { mutableStateOf(0) }
+    var studying by remember { mutableStateOf(0) }
     val scroll = rememberLazyListState()
     LaunchedEffect(place) { scroll.scrollToItem(0) }
     var sheet by remember { mutableStateOf("") }   // "", "book", "chapter", "edition"
@@ -178,9 +179,11 @@ fun BibleScreen(open: (String) -> Unit) {
         val v = verseSheet
         val txt = verses?.firstOrNull { it.n == v }?.text.orEmpty().replace("[", "").replace("]", "")
         VerseSheet(VerseNotes.key(book, ch, v), "${book.name} $ch:$v", txt, ed.id, { verseSheet = 0; notesRev++ }) {
-            verseSheet = 0; notesRev++; open("page:bible~${ed.id}~${book.code}~$ch~$v")
+            verseSheet = 0; notesRev++; studying = v
         }
     }
+
+    if (studying > 0) VerseStudy(ed, book, ch, studying, { studying = 0 }, open)
 
     if (sheet.isNotEmpty()) ModalBottomSheet(onDismissRequest = { sheet = "" }, containerColor = p.background) {
         when (sheet) {
