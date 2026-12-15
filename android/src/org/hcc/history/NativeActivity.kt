@@ -112,7 +112,7 @@ private val TabIcons = listOf(
 
 /** The reference tools drawn natively, by page address: Library's line about each, and the screen (close, open). Any other address opens in the page. */
 /** Tools that belong to You, not the Library shelf. */
-internal val YOU_TOOLS = setOf("ref-notebook", "ref-plans")
+internal val YOU_TOOLS = setOf("ref-notebook", "ref-plans", "ref-journal", "ref-memory")
 
 internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -> Unit) -> Unit>> = linkedMapOf(
     "ref-people" to ("Everyone in the edition: who they were, where they appear, and who they learned from and opposed." to { x, o -> PeopleScreen(x, o) }),
@@ -122,6 +122,8 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-calendar" to ("The saints and feasts of every tradition, day by day." to { x, o -> CalendarScreen(o, x) }),
     "ref-tree" to ("How the churches branched, from the apostles to today." to { x, o -> TreeScreen(x, o) }),
     "ref-notebook" to ("Your highlights and notes." to { x, o -> NotebookScreen(x, o) }),
+    "ref-memory" to ("Learn verses and prayers by heart, and recall the history." to { x, o -> MemoryScreen(x, o) }),
+    "ref-journal" to ("Intentions to pray for, and a dated journal." to { x, o -> JournalScreen(x, o) }),
     "ref-atlas" to ("Three maps of the early Church: sees, councils, monasteries and missions." to { x, o -> AtlasScreen(x, o) }),
     "ref-spread" to ("Two thousand years of the faith's spread on one map." to { x, o -> SpreadScreen(x, o) }),
     "ref-places" to ("Ninety cities, monasteries and sees: what happened there, who lived there, and its pictures." to { x, o -> PlacesScreen(x, o) }),
