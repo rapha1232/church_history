@@ -182,7 +182,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
 private data class Step(val key: String, val kind: String, val title: String, val sub: String, val img: String, val hash: String)
 
 @Composable
-private fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> Unit) {
+internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> Unit) {
     val c = LocalContext.current
     val ed = remember { Widgets.defEd(c) }
     val verse = remember { Widgets.verse(c) }
@@ -193,7 +193,7 @@ private fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> U
         listOf(
             Step("read", "Read", "Today’s readings", "The lectionary of your tradition", "i5fc7c1b9f", "bible"),
             Step("pray", "Pray", "A prayer for this hour", "Prayers from the whole Church", "ieb3fe8e66", "prayers"),
-            Step("hist", "Remember", otd?.optString(3)?.takeIf { it.isNotEmpty() } ?: "On this day", "On this day in the Church",
+            Step("hist", "Remember", otd?.optString(3)?.takeIf { it.isNotEmpty() }?.let { if (Widgets.isToday(otd)) it else Widgets.dayMonth(c, otd) + ": " + it } ?: "On this day", if (Widgets.isToday(otd)) "On this day in the Church" else "Coming up in the Church",
                 "i4ad462670", Widgets.otdHash(otd)),
         )
     }
