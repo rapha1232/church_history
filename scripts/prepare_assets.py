@@ -187,3 +187,12 @@ json.dump({'docs': [[_at(t, 'data-doc-id'), _at(t, 'data-title'), _at(t, 'data-d
                       for tr, row in re.findall(r'<div class="tr-row" data-trad="(\w+)">(.*?)</div></div>', sec)]}
                      for tid, sec in re.findall(r'<section class="tr-topic" id="tr-([\w-]+)">(.*?)</section>', _tr, re.S)]},
           open(A + 'native/STUDYK.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# the verification register's rows (reg-Q16…), opened as a card from an episode's quotation marks: [title, what and how checked, episode]
+_rg = open(R + 'src/pages/reference/ref-register.html', encoding='utf-8').read()
+_reg = {}
+for rid, row in re.findall(r'<tr class="regrow" id="(reg-[\w-]+)"[^>]*>(.*?)</tr>', _rg, re.S):
+    td = [plain(_h.unescape(x)) for x in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)]
+    ep = re.search(r'href="#([\w-]+)"', row)
+    if len(td) >= 6: _reg[rid] = [td[0] + ' · ' + td[1], '\n\n'.join(x for x in (td[2], 'Source: ' + td[4] if td[4] else '', td[5] + ('. ' + td[6] if len(td) > 6 and td[6] else '')) if x), ep.group(1) if ep else '']
+json.dump(_reg, open(A + 'native/REG.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

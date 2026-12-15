@@ -72,7 +72,7 @@ private val LocalInCard = androidx.compose.runtime.compositionLocalOf { false }
 
 /**
  * An episode, drawn natively from its JSON (scripts/build_native.py documents the blocks and runs).
- * Links to another episode stay native; anything else (people, glossary, the register, documents) opens in the page.
+ * Links to another episode stay native; a glossary term, a person or a register row opens over the page.
  */
 @Composable
 fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
@@ -95,7 +95,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     val marks = remember(noteList) { Marks(noteList) { marking = it } }
     var person by remember { mutableStateOf<String?>(null) }
     // a glossary term or a person opens over the page
-    val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else if (People.get(c, h) != null) person = h else open(h) }
+    val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else if (h.startsWith("reg-")) term = h else if (People.get(c, h) != null) person = h else open(h) }
     val state = rememberLazyListState()
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
@@ -127,7 +127,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     }
     person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
     marking?.let { t -> MarkSheet(id, t, noteList.firstOrNull { t.contains(it.optString("text")) }) { marking = null; rev++ } }
-    term?.let { t -> Glossary.entry(c, t)?.let { g -> GlossaryCard(g, { term = null }) { term = null; open(it) } } ?: run { term = null } }
+    term?.let { t -> (if (t.startsWith("reg-")) Glossary.register(c, t)?.also { if (it.optString(2) == id) it.put(2, "") } else Glossary.entry(c, t))?.let { g -> GlossaryCard(g, { term = null }) { term = null; open(it) } } ?: run { term = null } }
 }
 
 /** Keep this page in You, as the page's bookmark button does. */
@@ -362,6 +362,8 @@ private inline fun AnnotatedString.Builder.link(hash: String, p: ColorScheme, no
 /** The glossary: a term, its definition and the episode that tells its story (assets/glossary.json, in the app's language). */
 object Glossary {
     // ponytail: matches the English term ids, so a translated glossary finds only terms it spells the same; key glossary rows by id if that matters
+    /** A row of the verification register (native/REG.json), in the glossary card's shape: [title, text, episode]. */
+    fun register(c: android.content.Context, id: String): JSONArray? = try { JSONObject(Widgets.asset(c, "native/REG.json")).optJSONArray(id) } catch (_: Exception) { null }
     fun entry(c: android.content.Context, term: String): JSONArray? {
         val g = Widgets.glossary(c)
         return (0 until g.length()).map { g.getJSONArray(it) }.firstOrNull { it.optString(0).equals(term, true) || it.optString(0).replace(' ', '-').equals(term, true) }
