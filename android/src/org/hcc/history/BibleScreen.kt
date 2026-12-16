@@ -1,6 +1,7 @@
 package org.hcc.history
 
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.runtime.rememberCoroutineScope
 import kotlinx.coroutines.launch
 import org.json.JSONArray
@@ -151,17 +152,22 @@ fun BibleScreen(open: (String) -> Unit) {
     var notesRev by remember { mutableStateOf(0) }
     val notes = remember(notesRev) { VerseNotes.all(c) }
     var red by remember { mutableStateOf(c.getSharedPreferences("bible", 0).getBoolean("red", false)) }
-    val wj = remember(red, ed.id) { if (red) (BibleData.js(c, "bible/wj.js") as? JSONObject)?.let { it.optJSONObject(ed.id) ?: it.optJSONObject(Bible.editions(c).firstOrNull { e -> e.id == ed.id }?.books?.firstOrNull { b -> b.code == book.code }?.src ?: "") } else null }
+    // the words of Jesus: the edition's own ranges (bible/wj.js, by source text), or else the WEB's, borrowed verse by verse
+    val wjAll = remember(red) { if (red) BibleData.js(c, "bible/wj.js") as? JSONObject else null }
+    val wj = wjAll?.optJSONObject(book.src)
+    val webVs by produceState<Map<Int, String>?>(null, wjAll, wj, book.code, ch) { value = if (wjAll == null || wj != null) null else withContext(Dispatchers.IO) {
+        Bible.editions(c).firstOrNull { it.id == "web" }?.books?.firstOrNull { it.code == book.code }?.let { b -> Bible.chapter(c, b, ch)?.associate { it.n to it.text } } } }
     val reading = ReadAloud.at.intValue.let { i -> ReadAloud.where.getOrNull(i)?.takeIf { ReadAloud.on.value && ReadAloud.book == "${ed.id}~${book.code}" && it[0] == ch }?.get(1) ?: 0 }
-    val redCol = Color(0xFFB3261E); val readCol = p.primary.copy(alpha = .16f)
+    val redCol = if (p.background.luminance() < .5f) Color(0xFFF08F7C) else Color(0xFFA8261C);   // the page's --wj, day and night
+    val readCol = p.primary.copy(alpha = .16f)
     // how many of the Fathers' excerpts cover each verse (bible.js fcount), beside the verse numbers when asked for
     var fcOn by remember { mutableStateOf(c.getSharedPreferences("bible", 0).getBoolean("fc", false)) }
     val fcs by produceState<Map<Int, Int>>(emptyMap(), fcOn, book.code, ch) { value = if (!fcOn) emptyMap() else withContext(Dispatchers.IO) {
         val ob = Study.origBook(book.code) ?: book.code; val hch = Study.engCh(book.src, book.code, ch); val n = HashMap<Int, Int>()
         (Study.pick(Study.file(c, "bible/fath/${Bible.group(c, ob)}.js")[ob], hch) as? JSONArray)?.let { a -> for (i in 0 until a.length()) a.optJSONArray(i)?.let { e -> for (v in e.optInt(0)..minOf(e.optInt(1), e.optInt(0) + 199)) n[v] = (n[v] ?: 0) + 1 } }
         n } }
-    val list = remember(verses, notes, wj, reading, fcs) { verses?.let { paras(it, book.code in Bible.POETRY, num, { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) },
-        { v -> wj?.optJSONArray("${book.code}$ch:$v") }, reading, redCol, readCol, { v -> fcs[v] ?: 0 }) } }
+    val list = remember(verses, notes, wj, webVs, reading, fcs) { verses?.let { paras(it, book.code in Bible.POETRY, num, { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) },
+        { v -> val k = "${book.code}$ch:$v"; wj?.optJSONArray(k) ?: webVs?.get(v)?.let { w -> borrowedRed(wjAll?.optJSONObject("web")?.optJSONArray(k), w, it.firstOrNull { x -> x.n == v }?.text.orEmpty()) } }, reading, redCol, readCol, { v -> fcs[v] ?: 0 }) } }
     val more = remember(book.code, ch) { chapterExtras(c, book, ch) }
     // reading aloud goes on into the next chapters: the page follows it
     LaunchedEffect(ReadAloud.at.intValue) { ReadAloud.where.getOrNull(ReadAloud.at.intValue)?.let { w -> if (ReadAloud.on.value && ReadAloud.book == "${ed.id}~${book.code}" && w[0] != ch) go(ed, book, w[0]) } }
@@ -364,6 +370,33 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
             }
         }
     }
+}
+
+/** Quotations in a verse, as ranges: “…”, «…» or "…"; one still open at the end runs to it, one closed with no opening runs from the start. */
+internal fun quotes(t: String): List<IntRange> {
+    val out = ArrayList<IntRange>(); var open = -1
+    t.forEachIndexed { i, ch -> when {
+        ch == '“' || ch == '«' || (ch == '"' && open < 0) -> if (open < 0) open = i
+        ch == '”' || ch == '»' || ch == '"' -> { out += (if (open < 0) 0 else open)..i; open = -1 }
+    } }
+    if (open >= 0) out += open until t.length
+    return out
+}
+
+/**
+ * The words of Jesus in an edition that does not mark them (BSB, Douay-Rheims, Reina-Valera, Arabic, Latin, Greek, an
+ * edition the reader added), borrowed from the WEB's ranges for the same verse (red: the WEB's, w: the WEB verse, t: this
+ * edition's): a verse the WEB gives wholly to Jesus is red throughout; in one he speaks only in part, the same quotations
+ * are red when both editions quote the same number of times.
+ */
+// ponytail: verse-level transfer; a verse Jesus only partly speaks, in an edition without quotation marks, stays black
+internal fun borrowedRed(red: JSONArray?, w: String, t: String): JSONArray? {
+    if (red == null || t.isEmpty()) return null
+    val rs = (0 until red.length()).mapNotNull { red.optJSONArray(it) }.map { it.optInt(0) until it.optInt(1) }
+    if (w.indices.none { i -> w[i].isLetterOrDigit() && rs.none { i in it } }) return JSONArray().put(JSONArray().put(0).put(t.length))
+    val wq = quotes(w); val tq = quotes(t)
+    if (wq.size != tq.size) return null
+    return JSONArray().apply { wq.forEachIndexed { k, q -> if (rs.any { it.first <= q.last && q.first <= it.last }) put(JSONArray().put(tq[k].first).put(tq[k].last + 1)) } }.takeIf { it.length() > 0 }
 }
 
 /** A paragraph of verses; a tap names the verse under the finger. */
