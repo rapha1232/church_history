@@ -1,5 +1,10 @@
 package org.hcc.history
 
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.draw.blur
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -58,6 +63,9 @@ object Prayers {
     private fun pairs(c: Context, key: String): List<Pair<String, String>> =
         data(c).optJSONArray(key)?.let { a -> (0 until a.length()).map { a.getJSONArray(it).let { r -> r.getString(0) to L10n.tr(c, r.getString(1)) } } } ?: emptyList()
     fun themes(c: Context) = pairs(c, "themes")
+    /** The reader's saved prayers, shared with the page (hcc.prayers.fav). */
+    fun saved(c: Context): List<String> = try { JSONArray(Reader.data(c).optString("hcc.prayers.fav", "[]")).let { a -> (0 until a.length()).map { a.getString(it) } } } catch (_: Exception) { emptyList() }
+    fun toggleSaved(c: Context, id: String): Boolean { val l = saved(c).toMutableList(); val on = !l.remove(id); if (on) l.add(id); Reader.put(c, "hcc.prayers.fav", JSONArray(l).toString()); return on }
     fun trads(c: Context) = pairs(c, "trads").toMap()
 
     private var cached: Pair<String, List<Prayer>>? = null
@@ -128,9 +136,9 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     val themes = remember { Prayers.themes(c) }
     val trads = remember { Prayers.trads(c) }
     val now = remember { Prayers.forHour(c) }
-    val favs = remember { Reader.data(c).optString("hcc.prayers.fav").let { s -> try { JSONArray(s).let { a -> (0 until a.length()).map { a.getString(it) }.toSet() } } catch (_: Exception) { emptySet() } } }
     var theme by rememberSaveable { mutableStateOf("") }
     var reading by rememberSaveable { mutableStateOf(initial) }
+    val favs = remember(reading) { Prayers.saved(c).toSet() }
     var calendar by rememberSaveable { mutableStateOf(false) }
     if (calendar) { androidx.activity.compose.BackHandler { calendar = false }; CalendarScreen(open) { calendar = false }; return }
     reading?.let { id -> all.firstOrNull { it.id == id }?.let { pr -> androidx.activity.compose.BackHandler { reading = null }; PrayerView(pr, trads[pr.trad] ?: "") { reading = null }; return } }
@@ -204,7 +212,7 @@ private fun PrayHome(all: List<Prayers.Prayer>, themes: List<Pair<String, String
         if (now != null) item(key = "now") {
             // the prayer for now, as a large picture card
             val img = mapOf("morning" to "i1be427aa1", "midday" to "ic9bdfaaf4", "evening" to "i6b5c73800").getOrElse(hour) { "i4a3aaf7ef" }
-            Box(Modifier.padding(horizontal = 20.dp).fillMaxWidth().height(260.dp).clip(RoundedCornerShape(24.dp)).background(p.surfaceContainerHigh)
+            Box(Modifier.padding(horizontal = 20.dp).fillMaxWidth().height(260.dp).appear().clip(RoundedCornerShape(24.dp)).background(p.surfaceContainerHigh)
                 .tap(shape = RoundedCornerShape(24.dp)) { read(now.id) }) {
                 assetImage("img/$img.webp", 2)?.let { androidx.compose.foundation.Image(it, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
                 Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to androidx.compose.ui.graphics.Color.Black.copy(.05f), .4f to androidx.compose.ui.graphics.Color.Black.copy(.55f), 1f to androidx.compose.ui.graphics.Color.Black.copy(.9f))))
@@ -266,7 +274,7 @@ private fun Shelf(title: String, more: (() -> Unit)? = null, content: @Composabl
 @Composable
 private fun PrayerCard(pr: Prayers.Prayer, trads: Map<String, String>, read: (String) -> Unit) {
     val p = MaterialTheme.colorScheme
-    Column(Modifier.width(220.dp).height(150.dp).clip(RoundedCornerShape(18.dp)).background(p.surfaceContainer).tap(shape = RoundedCornerShape(18.dp)) { read(pr.id) }.padding(16.dp),
+    Column(Modifier.width(220.dp).height(150.dp).appear().clip(RoundedCornerShape(18.dp)).background(p.surfaceContainer).tap(shape = RoundedCornerShape(18.dp)) { read(pr.id) }.padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text((trads[pr.trad] ?: "").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.primary, maxLines = 1)
         Text(pr.title, style = MaterialTheme.typography.titleLarge, maxLines = 2, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
@@ -278,7 +286,7 @@ private fun PrayerCard(pr: Prayers.Prayer, trads: Map<String, String>, read: (St
 @Composable
 private fun ThemeCard(label: String, n: Int, now: Boolean, onClick: () -> Unit) {
     val p = MaterialTheme.colorScheme
-    Column(Modifier.width(132.dp).height(92.dp).clip(RoundedCornerShape(18.dp)).background(if (now) p.onSurface else p.surfaceContainer)
+    Column(Modifier.width(132.dp).height(92.dp).appear().clip(RoundedCornerShape(18.dp)).background(if (now) p.onSurface else p.surfaceContainer)
         .tap(shape = RoundedCornerShape(18.dp), onClick = onClick).padding(14.dp), verticalArrangement = Arrangement.SpaceBetween) {
         Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = if (now) p.surface else p.onSurface, maxLines = 2)
         Text("$n " + tr("prayers"), style = MaterialTheme.typography.labelMedium, color = if (now) p.surface.copy(.7f) else p.onSurfaceVariant)
@@ -288,7 +296,7 @@ private fun ThemeCard(label: String, n: Int, now: Boolean, onClick: () -> Unit) 
 /** A tool as a picture with its name over it (polish.css .pray-tiles). */
 @Composable
 private fun Tile(label: String, img: String, modifier: Modifier, onClick: () -> Unit) {
-    Box(modifier.height(124.dp).clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).tap(shape = RoundedCornerShape(16.dp), onClick = onClick)) {
+    Box(modifier.height(124.dp).appear().clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).tap(shape = RoundedCornerShape(16.dp), onClick = onClick)) {
         assetImage("img/$img.webp", 4)?.let { androidx.compose.foundation.Image(it, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
         Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(.35f to androidx.compose.ui.graphics.Color.Transparent, 1f to androidx.compose.ui.graphics.Color.Black.copy(.75f))))
         Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = androidx.compose.ui.graphics.Color.White,
@@ -296,22 +304,83 @@ private fun Tile(label: String, img: String, modifier: Modifier, onClick: () -> 
     }
 }
 
+/** A prayer as a session (in the manner of guided-prayer apps): full screen over a dim picture, read aloud on request with the
+ *  current part lit and followed, the others faded; save it, and the screen stays awake while it is open. */
 @Composable
 private fun PrayerView(pr: Prayers.Prayer, trad: String, close: () -> Unit) {
     val c = LocalContext.current
-    val p = MaterialTheme.colorScheme
+    val view = androidx.compose.ui.platform.LocalView.current
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     val verses by produceState<List<Bible.Verse>?>(null, pr.ref) { if (pr.ref.isNotEmpty()) value = withContext(Dispatchers.IO) { Prayers.scripture(c, pr.ref) } }
-    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(24.dp)) {
-        item {
-            BackLink("Pray", close)
-            Text(trad.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp))
-            Text(pr.title, style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 4.dp, bottom = 20.dp))
-            when {
-                pr.text.isNotEmpty() -> Text(prayerText(pr.text, p.onSurfaceVariant, p.primary), style = MaterialTheme.typography.bodyLarge)
-                verses != null -> Text(verses!!.joinToString(" ") { it.text.replace(Regex("[\\[\\]]"), "") }, style = MaterialTheme.typography.bodyLarge)
+    val parts = remember(pr, verses) { if (pr.text.isNotEmpty()) pr.text.split(Regex("\n+")).filter { it.isNotBlank() } else verses?.map { it.text.replace(Regex("[\\[\\]]"), "") } ?: emptyList() }
+    var at by remember { androidx.compose.runtime.mutableIntStateOf(-1) }   // the part being read aloud, -1 when silent
+    var saved by remember { mutableStateOf(Prayers.saved(c).contains(pr.id)) }
+    val tts = remember { arrayOfNulls<android.speech.tts.TextToSpeech>(1) }
+    val list = androidx.compose.foundation.lazy.rememberLazyListState()
+    androidx.compose.runtime.DisposableEffect(Unit) {
+        view.keepScreenOn = true
+        onDispose { view.keepScreenOn = false; tts[0]?.stop(); tts[0]?.shutdown() }
+    }
+    fun speak(i: Int) {
+        val t = tts[0] ?: return
+        if (i !in parts.indices) { at = -1; return }
+        at = i; t.speak(parts[i].replace(Regex("^[VR]\\. "), "").replace(Regex("[\\[\\]*_]"), ""), android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "$i")
+    }
+    fun play(from: Int) {
+        haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
+        if (tts[0] == null) tts[0] = android.speech.tts.TextToSpeech(c) { ok ->
+            if (ok == android.speech.tts.TextToSpeech.SUCCESS) {
+                tts[0]?.language = java.util.Locale(L10n.lang(c)); tts[0]?.setSpeechRate(.9f)
+                tts[0]?.setOnUtteranceProgressListener(object : android.speech.tts.UtteranceProgressListener() {
+                    override fun onStart(id: String?) {}
+                    override fun onDone(id: String?) { view.post { if (at == id?.toIntOrNull()) speak(at + 1) } }
+                    @Deprecated("Deprecated in Java") override fun onError(id: String?) { view.post { at = -1 } }
+                })
+                speak(from)
             }
-            Text((if (pr.ref.isNotEmpty()) pr.ref + " · WEB" else pr.src), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 20.dp))
-            if (pr.note.isNotEmpty()) Text(pr.note, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+        } else speak(from)
+    }
+    androidx.compose.runtime.LaunchedEffect(at) { if (at >= 0) list.animateScrollToItem(at + 1, -320) }
+    val dark = androidx.compose.ui.graphics.Color(0xFF14110E)
+    val ink = androidx.compose.ui.graphics.Color(0xFFF3ECE0)
+    val img = mapOf("morning" to "i1be427aa1", "midday" to "ic9bdfaaf4", "evening" to "i6b5c73800").getOrElse(pr.themes.firstOrNull { it in setOf("morning", "midday", "evening") } ?: "") { "i4a3aaf7ef" }
+    Box(Modifier.fillMaxSize().background(dark)) {
+        assetImage("img/$img.webp", 8)?.let { androidx.compose.foundation.Image(it, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+            modifier = Modifier.fillMaxSize().graphicsLayer { alpha = .35f }.blur(24.dp)) }
+        Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to dark.copy(.55f), .5f to dark.copy(.8f), 1f to dark)))
+        LazyColumn(state = list, modifier = Modifier.fillMaxSize().statusBarsPadding(), contentPadding = PaddingValues(start = 28.dp, end = 28.dp, top = 8.dp, bottom = 140.dp)) {
+            item {
+                androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("✕", color = ink, style = MaterialTheme.typography.titleLarge, modifier = Modifier.tap(onClick = close).padding(12.dp))
+                    Box(Modifier.weight(1f))
+                    Text(if (saved) "★" else "☆", color = if (saved) androidx.compose.ui.graphics.Color(0xFFE0B45A) else ink, style = MaterialTheme.typography.titleLarge,
+                        modifier = Modifier.tap { saved = Prayers.toggleSaved(c, pr.id); haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.SegmentTick) }.padding(12.dp))
+                }
+                Text(trad.uppercase(), style = MaterialTheme.typography.labelMedium, color = androidx.compose.ui.graphics.Color(0xFFE0B45A), modifier = Modifier.padding(top = 28.dp).appear())
+                Text(pr.title, style = MaterialTheme.typography.displaySmall, color = ink, modifier = Modifier.padding(top = 6.dp, bottom = 28.dp).appear())
+            }
+            items(parts.size) { i ->
+                val lit by androidx.compose.animation.core.animateFloatAsState(if (at < 0 || at == i) 1f else .38f, label = "lit")
+                Text(prayerText(parts[i], ink.copy(.6f), androidx.compose.ui.graphics.Color(0xFFE0B45A)), color = ink,
+                    style = MaterialTheme.typography.bodyLarge.copy(fontSize = MaterialTheme.typography.bodyLarge.fontSize * 1.15f, lineHeight = MaterialTheme.typography.bodyLarge.lineHeight * 1.15f),
+                    modifier = Modifier.fillMaxWidth().appear().graphicsLayer { alpha = lit }.clip(RoundedCornerShape(12.dp)).clickable(role = Role.Button) { if (at >= 0) speak(i) }.padding(vertical = 4.dp))
+            }
+            item {
+                Text((if (pr.ref.isNotEmpty()) pr.ref + " · WEB" else pr.src), style = MaterialTheme.typography.bodyMedium, color = ink.copy(.6f), modifier = Modifier.padding(top = 24.dp))
+                if (pr.note.isNotEmpty()) Text(pr.note, style = MaterialTheme.typography.bodyMedium, color = ink.copy(.6f), modifier = Modifier.padding(top = 8.dp))
+            }
+        }
+        // the player: play or pause, and how far through
+        Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to androidx.compose.ui.graphics.Color.Transparent, .35f to dark))
+            .navigationBarsPadding().padding(start = 28.dp, end = 28.dp, top = 28.dp, bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            val f by androidx.compose.animation.core.animateFloatAsState(if (parts.isEmpty() || at < 0) 0f else (at + 1f) / parts.size, label = "f")
+            Box(Modifier.fillMaxWidth().height(3.dp).clip(RoundedCornerShape(2.dp)).background(ink.copy(.18f))) { Box(Modifier.fillMaxWidth(f).fillMaxHeight().background(ink)) }
+            Box(Modifier.padding(top = 14.dp).size(64.dp).clip(androidx.compose.foundation.shape.CircleShape).background(ink).tap(shape = androidx.compose.foundation.shape.CircleShape) {
+                if (at >= 0) { tts[0]?.stop(); at = -1 } else play(0)
+            }, contentAlignment = Alignment.Center) {
+                Text(if (at >= 0) "❚❚" else "▶", color = dark, style = MaterialTheme.typography.titleLarge)
+            }
+            Text(tr(if (at >= 0) "Reading aloud" else "Read aloud"), style = MaterialTheme.typography.labelMedium, color = ink.copy(.7f), modifier = Modifier.padding(top = 8.dp))
         }
     }
 }

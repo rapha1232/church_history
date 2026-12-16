@@ -60,7 +60,7 @@ internal fun SeasonHero(open: (String) -> Unit) {
     Column(Modifier.fillMaxWidth()) {
         HorizontalPager(pager, pageSpacing = 12.dp, key = { seasons[it].id }) { i ->
             val s = seasons[i]
-            Box(Modifier.fillMaxWidth().height(420.dp).clip(RoundedCornerShape(24.dp)).background(Color(0xFF221D18))
+            Box(Modifier.fillMaxWidth().height(420.dp).appear().clip(RoundedCornerShape(24.dp)).background(Color(0xFF221D18))
                 .tap(shape = RoundedCornerShape(24.dp)) { open(s.id) }) {
                 assetImage("img/${s.img}.webp", 2)?.let {
                     Image(it, contentDescription = null, contentScale = ContentScale.Crop,

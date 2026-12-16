@@ -76,6 +76,7 @@ class NativeActivity : ComponentActivity() {
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
         incoming.value = MainActivity.hashOf(intent)
+        Motion.read(this)
         L10n.dropLang()   // the phone's language may have changed while the app was away
         warm(applicationContext)
         setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer() } }
@@ -226,13 +227,13 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                 val ease = androidx.compose.animation.core.spring<androidx.compose.ui.unit.IntOffset>(dampingRatio = .9f, stiffness = 500f)
                 (androidx.compose.animation.slideInHorizontally(ease) { dir * it / 6 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220, 60)))
                     .togetherWith(androidx.compose.animation.slideOutHorizontally(ease) { -dir * it / 6 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(120)))
-            }) { t -> kept.SaveableStateProvider(t) { when (t) {
+            }) { t -> kept.SaveableStateProvider(t) { Opens { when (t) {
                 0 -> Today(open, search) { tab = 1 }
                 1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 2 -> key(prayer) { PrayScreen(open, prayer) }
                 3 -> LibraryScreen({ episode = it }, open, search)
                 else -> YouScreen(open)
-            } } }
+            } } } }
             if (searching) {
                 BackHandler { searching = false }
                 SearchScreen(
@@ -274,7 +275,7 @@ private fun <T : Any> Overlay(v: T?, back: () -> Unit, content: @Composable (T) 
             val s = 1f - .1f * k; scaleX = s; scaleY = s
             translationX = (if (fromLeft) 1 else -1) * k * size.width * .08f
             shape = androidx.compose.foundation.shape.RoundedCornerShape((28 * k).dp); clip = k > 0f
-        }) { last?.let { key(it) { content(it) } } }
+        }) { last?.let { key(it) { Opens { content(it) } } } }
     }
 }
 
@@ -390,7 +391,7 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
 internal fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit) {
     val shape = RoundedCornerShape(Hcc.CARD_RADIUS.dp)
     Column(
-        Modifier.fillMaxWidth().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer)
+        Modifier.fillMaxWidth().appear().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer)
             .then(if (onClick != null) Modifier.tap(shape = shape, onClick = onClick) else Modifier).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) { content() }

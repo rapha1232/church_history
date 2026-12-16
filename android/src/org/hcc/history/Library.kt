@@ -181,7 +181,7 @@ internal fun Go(title: String, sub: String, onClick: () -> Unit) {
 /** A season's cover on the series shelf. */
 @Composable
 private fun Cover(s: Series.Season, onClick: () -> Unit) {
-    Column(Modifier.width(150.dp).tap(shape = RoundedCornerShape(16.dp), onClick = onClick)) {
+    Column(Modifier.width(150.dp).appear().tap(shape = RoundedCornerShape(16.dp), onClick = onClick)) {
         Box(Modifier.fillMaxWidth().aspectRatio(3f / 4f).clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
             assetImage("img/${s.img}.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
         }
