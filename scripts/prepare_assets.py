@@ -33,11 +33,11 @@ open(A + 'bible/manifest.js', 'w', encoding='utf-8').write('__BIBMAN(' + open(R 
 shutil.rmtree(A + 'native', ignore_errors=True)
 import subprocess
 subprocess.run([sys.executable, R + 'scripts/build_native.py', A + 'native'], check=True)
-for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json', 'BIBX2.json'):
+for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json', 'BIBX2.json', 'PARALLELS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 # "how the churches read this" for the verse study: BIBX.json's panels and their quotations (tools/passages.py)
 _bx = json.load(open(R + 'src/data/BIBX.json', encoding='utf-8'))
-json.dump({k: _bx[k] for k in ('trad', 'tq', 'intro')}, open(A + 'native/BIBX.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+json.dump({k: _bx[k] for k in ('trad', 'tq', 'intro', 'ty')}, open(A + 'native/BIBX.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # each season's own page gives the native season screen its dates, introduction and cover
 import html as _h
 _se = json.load(open(R + 'src/data/SEASONS.json', encoding='utf-8'))

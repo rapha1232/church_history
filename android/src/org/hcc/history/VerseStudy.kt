@@ -49,7 +49,7 @@ import org.json.JSONObject
 internal object Study {
     private val calls = HashMap<String, Map<String, Any>>()
     /** Every __X("BOOK", data) call of a file, by book (or by key, for the lexicon). */
-    @Synchronized private fun file(c: Context, path: String): Map<String, Any> = calls.getOrPut(path) {
+    @Synchronized internal fun file(c: Context, path: String): Map<String, Any> = calls.getOrPut(path) {
         val js = Bible.file(c, path); val out = HashMap<String, Any>()
         var i = js.indexOf("__"); while (i >= 0) {
             val open = js.indexOf('(', i); val next = js.indexOf("\n__", open).let { if (it < 0) js.length else it + 1 }
@@ -58,7 +58,7 @@ internal object Study {
         }
         if (out.isEmpty()) emptyMap<String, Any>().also { return it } else out   // a missing pack: try again next time
     }
-    private fun pick(a: Any?, k: Int): Any? { val x = a as? JSONArray ?: return null; for (i in 0 until x.length()) x.optJSONArray(i)?.let { if (it.optInt(0) == k) return it.opt(1) }; return null }
+    internal fun pick(a: Any?, k: Int): Any? { val x = a as? JSONArray ?: return null; for (i in 0 until x.length()) x.optJSONArray(i)?.let { if (it.optInt(0) == k) return it.opt(1) }; return null }
 
     private val HEB = "GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SOL ISA JER LAM EZE DAN HOS JOE AMO OBA JON MIC NAH HAB ZEP HAG ZEC MAL".split(" ").toSet()
     private val NT = "MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV".split(" ").toSet()

@@ -38,9 +38,10 @@ object Features {
     /** Where a feature opens in the native app; null for what only a browser has (installing the web app, keyboard shortcuts). */
     fun go(id: String): String? = when {
         id == "bible:today" -> "ref-readings"
-        id in setOf("bible:search", "bible:topics", "bible:names", "bible:harmony", "bible:psalter") -> "bible-" + id.removePrefix("bible:")
+        id in setOf("bible:search", "bible:topics", "bible:names", "bible:harmony", "bible:psalter", "bible:parallels", "bible:lexicon", "bible:fathers") -> "bible-" + id.removePrefix("bible:")
         id == "bible:plans" -> "ref-plans"
         id == "bible:notes" -> "ref-notebook"
+        id == "bible:places" -> "bible-names"
         id.startsWith("bible:") -> "bible"
         id == "do:sync" || id == "do:look" -> "ref-settings"
         id == "do:widgets" -> "widgets"
