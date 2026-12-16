@@ -1,6 +1,7 @@
 package org.hcc.history
 
 import android.content.Context
+import kotlinx.coroutines.launch
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -86,45 +87,78 @@ object Series {
     fun continueId(c: Context): String? = watched(c).filter { it.value.first in 0.02..0.95 && byId.containsKey(it.key) }.maxByOrNull { it.value.second }?.key
 }
 
+/** Library as on the page (js/navigation-studies.js LIB): the series, then the reference shelf grouped by the question you are asking. */
+private val LIB = listOf(
+    "Who?" to listOf("ref-people", "ref-writers", "ref-succession", "ref-tree", "ref-churches"),
+    "When?" to listOf("ref-zoom", "ref-timeline", "ref-otd", "ref-councils", "ref-easter"),
+    "Where?" to listOf("ref-atlas", "ref-spread", "ref-places", "ref-councilmap", "bible-maps"),
+    "What do the churches teach?" to listOf("ref-traditions", "ref-doctrines", "ref-compare", "ref-heresies", "ref-debates", "ref-controversies", "ref-myths", "ref-glossary"),
+    "Read the sources" to listOf("ref-fathers", "ref-texts", "ref-docs", "ref-originals", "ref-sidebyside", "ref-bib"),
+    "Worship and art" to listOf("ref-rites", "ref-maronite", "ref-buildings", "ref-icons", "ref-gallery", "ref-images"),
+    "Bible companions" to listOf("bible-dcnt", "bible-canon", "bible-arcs"),
+    "About this app" to listOf("method", "ref-charter", "ref-register", "ref-report", "ref-tools"),
+)
+/** Each group's cover (js/polish.js LIBART). */
+private val LIBART = mapOf("Who?" to "i1acc8a938", "When?" to "ib10328d5d", "Where?" to "m359608290", "What do the churches teach?" to "i1db3819e1",
+    "Read the sources" to "iea78a9984", "Worship and art" to "i5114db7cc", "Bible companions" to "id20767e6e")
+
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search: () -> Unit = {}) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val seasons = remember { Series.seasons(c) }
-    val watched = remember { Series.watched(c) }
     val cont = remember { Series.continueId(c)?.let { Series.episode(c, it) } }
-    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
-        item {
-            Row(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                Text(tr("Library"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
-                SearchPill(search)
+    // every native tool has a place: those the page's groups leave out go under "More tools"
+    val groups = remember { LIB.map { (g, ids) -> g to ids }.let { gs -> val placed = gs.flatMap { it.second }.toSet()
+        gs + ("More tools" to TOOLS.keys.filter { it !in placed && it !in YOU_TOOLS && it !in PRAY_TOOLS }) }.filter { it.second.isNotEmpty() } }
+    val state = androidx.compose.foundation.lazy.rememberLazyListState()
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    val sections = listOf("The Series") + groups.map { it.first }
+    // the list's items: 0 header, 1 the tabs, 2 the series, then one per group
+    val at = androidx.compose.runtime.remember { androidx.compose.runtime.derivedStateOf { (state.firstVisibleItemIndex - 2).coerceIn(0, sections.size - 1) } }
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), state = state, contentPadding = PaddingValues(bottom = 24.dp)) {
+        item(key = "head") {
+            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 8.dp)) {
+                Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                    Text(tr("Library"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
+                    SearchPill(search)
+                }
+                Text(tr("The series, and reference tools grouped by the question you are asking: who, when, where, what the churches teach, and the sources themselves."),
+                    style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
             }
         }
-        if (cont != null) item {
-            Box(Modifier.padding(horizontal = 20.dp, vertical = 4.dp)) {
-                Card(onClick = { openEpisode(cont.id) }) {
-                    Text(tr("CONTINUE · ") + cont.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                    Text(cont.title, style = MaterialTheme.typography.titleLarge)
-                    Progress(watched[cont.id]?.first ?: 0.0)
+        stickyHeader(key = "tabs") {
+            val row = androidx.compose.foundation.lazy.rememberLazyListState()
+            androidx.compose.runtime.LaunchedEffect(at.value) { row.animateScrollToItem((at.value - 1).coerceAtLeast(0)) }
+            LazyRow(Modifier.fillMaxWidth().background(p.background), state = row, contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(sections.size) { i -> Chip(sections[i], i == at.value) { scope.launch { state.animateScrollToItem(i + 2) } } }
+            }
+        }
+        item(key = "series") {
+            Column(Modifier.padding(top = 12.dp)) {
+                Text(tr("The Series"), style = MaterialTheme.typography.titleLarge.copy(fontSize = androidx.compose.ui.unit.TextUnit(26f, androidx.compose.ui.unit.TextUnitType.Sp)), modifier = Modifier.padding(horizontal = 20.dp))
+                LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    items(seasons, key = { it.id }) { s -> Cover(s) { open(s.id) } }
+                }
+                Box(Modifier.padding(horizontal = 20.dp)) {
+                    Card {
+                        val e = cont ?: seasons.firstOrNull()?.episodes?.firstOrNull()
+                        if (e != null) Go(if (cont != null) "Continue" else "Start the story", e.title) { openEpisode(e.id) }
+                    }
                 }
             }
         }
-        items(seasons, key = { it.id }) { s ->
-            Column(Modifier.padding(top = 20.dp)) {
-                Text(s.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp))
-                Text(s.title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 20.dp).clickable(role = Role.Button) { open(s.id) })
-                LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    items(s.episodes, key = { it.id }) { e -> Poster(e, watched[e.id]?.first ?: 0.0) { openEpisode(e.id) } }
-                }
-            }
-        }
-        item {
-            // the native reference tools
-            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                TOOLS.filterKeys { it !in YOU_TOOLS && it !in PRAY_TOOLS }.forEach { (id, t) -> val sub = t.first
-                    Card(onClick = { open(id) }) {
-                        Text(Titles.of(LocalContext.current, id), style = MaterialTheme.typography.titleLarge)
-                        Text(sub, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+        items(groups, key = { it.first }) { (g, ids) ->
+            Column(Modifier.padding(horizontal = 20.dp).padding(top = 28.dp)) {
+                LIBART[g]?.let { img -> Box(Modifier.fillMaxWidth().height(120.dp).clip(RoundedCornerShape(20.dp)).background(p.surfaceContainerHigh)) {
+                    assetImage("img/$img.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                } }
+                Text(tr(g), style = MaterialTheme.typography.titleLarge.copy(fontSize = androidx.compose.ui.unit.TextUnit(26f, androidx.compose.ui.unit.TextUnitType.Sp)), modifier = Modifier.padding(top = 12.dp, bottom = 10.dp))
+                Card {
+                    ids.forEachIndexed { i, id ->
+                        if (i > 0) androidx.compose.material3.HorizontalDivider(color = p.onSurface.copy(.08f))
+                        Go(Titles.of(c, id), (TOOLS[id]?.first?.let { tr(it) } ?: Titles.lede(c, id))) { open(id) }
                     }
                 }
             }
@@ -132,17 +166,27 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
     }
 }
 
+/** A row that opens something: title, a line about it, and a chevron. */
 @Composable
-private fun Poster(e: Series.Episode, progress: Double, onClick: () -> Unit) {
-    val p = MaterialTheme.colorScheme
-    Column(Modifier.width(168.dp).clip(RoundedCornerShape(16.dp)).clickable(role = Role.Button, onClick = onClick)) {
-        Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).clip(RoundedCornerShape(16.dp)).background(p.surfaceContainerHigh)) {
-            assetImage("img/${e.img}.webp", 2)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
-                ?: Text(e.label, style = MaterialTheme.typography.titleLarge, color = p.onSurfaceVariant, modifier = Modifier.align(androidx.compose.ui.Alignment.Center))
-            if (progress > 0) Box(Modifier.align(androidx.compose.ui.Alignment.BottomStart).fillMaxWidth().padding(8.dp)) { Progress(progress) }
+private fun Go(title: String, sub: String, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().tap(shape = RoundedCornerShape(12.dp), onClick = onClick).padding(vertical = 6.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(tr(title), style = MaterialTheme.typography.titleMedium)
+            if (sub.isNotEmpty()) Text(sub, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
         }
-        Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
-        Text(e.title, style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        Text("›", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(start = 12.dp))
+    }
+}
+
+/** A season's cover on the series shelf. */
+@Composable
+private fun Cover(s: Series.Season, onClick: () -> Unit) {
+    Column(Modifier.width(150.dp).tap(shape = RoundedCornerShape(16.dp), onClick = onClick)) {
+        Box(Modifier.fillMaxWidth().aspectRatio(3f / 4f).clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
+            assetImage("img/${s.img}.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+        }
+        Text(s.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, modifier = Modifier.padding(top = 8.dp))
+        Text(s.title, style = MaterialTheme.typography.titleMedium, maxLines = 3, overflow = TextOverflow.Ellipsis)
     }
 }
 
