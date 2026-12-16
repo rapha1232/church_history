@@ -64,7 +64,7 @@ android {
     }
 
     buildFeatures { buildConfig = true; compose = true }
-    androidResources { noCompress += listOf("webp", "woff2", "json") }
+    androidResources { noCompress += listOf("webp", "woff2", "json"); ignoreAssetsPattern = "!.svn:!.git:!.ds_store:!*.scc:.*:<dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!fonts.css:<dir>fonts" }   // the web fonts stay in the repo for the PWA only
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -82,7 +82,6 @@ android {
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 
 dependencies {
-    implementation("androidx.webkit:webkit:1.18.0")
     // the native screens (Jetpack Compose), replacing the web page one screen at a time
     implementation(platform("androidx.compose:compose-bom:2025.12.00"))
     implementation("androidx.compose.material3:material3")

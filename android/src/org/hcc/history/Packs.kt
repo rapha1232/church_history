@@ -1,7 +1,6 @@
 package org.hcc.history
 
 import android.content.Context
-import android.webkit.WebResourceResponse
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.ByteArrayInputStream
@@ -58,18 +57,6 @@ class Packs(private val c: Context) {
         }
     }
 
-    fun response(path: String): WebResourceResponse {
-        val f = if (have(path)) file(path) else fetch(path)
-        return if (f != null) WebResourceResponse(mime(path), "utf-8", FileInputStream(f))
-        else WebResourceResponse("text/plain", "utf-8", 404, "Not available offline", emptyMap(), ByteArrayInputStream(ByteArray(0)))
-    }
-
-    private fun mime(p: String) = when {
-        p.endsWith(".js") -> "application/javascript"
-        p.endsWith(".json") -> "application/json"
-        p.endsWith(".webp") -> "image/webp"
-        else -> "application/octet-stream"
-    }
 
     /** {"study":{"mb":38.5,"files":40,"have":3}, ...} */
     fun status(): String {
