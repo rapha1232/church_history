@@ -165,6 +165,10 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "bible-maps" to ("Abraham, the Exodus, the tribes, the ministry of Jesus and the journeys of Paul." to { x, o -> BibleMapsScreen(x, o) }),
     "bible-arcs" to ("Every strong cross-reference between chapters, as arcs." to { x, o -> ArcsScreen(x, o) }),
     "ref-compare" to ("The great creeds word by word: what was added and what was left out." to { x, o -> CompareScreen(x, o) }),
+    "ref-workspaces" to ("A passage and the pages you study with it, kept under one name and one tap apart." to { x, o -> WorkspacesScreen(x, o) }),
+    "ref-tools" to ("Every page and tool in one list, with the ones you have not opened yet marked." to { x, o -> EverythingScreen(x, o) }),
+    "bible-dcnt" to ("Where New Testament writers echo Wisdom, Sirach, Tobit and Maccabees, with the evidence from the Greek." to { x, o -> DcntScreen(x, o) }),
+    "ref-zoom" to ("Every episode, council, person and anniversary on one line you pinch to zoom." to { x, o -> ZoomScreen(x, o) }),
     "ref-readings" to ("The day’s readings for Catholics, Maronites, the Orthodox and Anglicans, with the coming Sundays." to { x, o -> ReadingsScreen(x, o) }),
     "ref-doctrines" to ("How three disputed doctrines developed: Scripture, Fathers, councils and confessions, each in its own words." to { x, o -> DoctrinesScreen(x, o) }),
     "ref-primer" to ("Greek, Hebrew, Latin and Syriac: the alphabets, the words that occur most often, and a first text to read." to { x, o -> PrimerScreen(x, o) }),
@@ -189,12 +193,13 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     var season by rememberSaveable { mutableStateOf<String?>(null) }
     val hubs = mapOf("home" to 0, "bible" to 1, "prayers" to 2, "library" to 3, "series" to 3, "you" to 4)
     var bibleRev by remember { mutableIntStateOf(0) }
+    var wsRev by remember { mutableIntStateOf(0) }
     // "bible~ed~BOOK~ch~v": the native Bible at that chapter (an edition this build lacks falls back in BibleScreen)
     fun bibleAt(h: String): Boolean {
         val r = h.split('~'); if (r.size < 4 || r[3].toIntOrNull() == null) return false
         BiblePlace.put(c, r[1], r[2], r[3].toInt()); bibleRev++; tab = 1; episode = null; tool = null; season = null; return true
     }
-    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.startsWith("prayer:")) { prayer = h.removePrefix("prayer:"); tab = 2; episode = null; tool = null; season = null } else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
+    val open: (String) -> Unit = { h -> Features.mark(c, h.substringBefore('~')); if (h == "widgets") c.startActivity(Intent(c, WidgetConfig::class.java)) else if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.startsWith("prayer:")) { prayer = h.removePrefix("prayer:"); tab = 2; episode = null; tool = null; season = null } else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
     val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
@@ -202,7 +207,8 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     }
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
-        bottomBar = {
+        bottomBar = { Column {
+            WorkspaceBar(wsRev, tool ?: episode ?: season ?: (if (tab == 1) Workspaces.bibleHere(c) else null), open) { wsRev++ }
             NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
                 tabs.forEachIndexed { i, (label, hash) ->
                     NavigationBarItem(
@@ -218,7 +224,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     )
                 }
             }
-        },
+        } },
     ) { pad ->
         @OptIn(androidx.compose.animation.ExperimentalSharedTransitionApi::class)
         androidx.compose.animation.SharedTransitionLayout(Modifier.padding(pad)) { CompositionLocalProvider(LocalShared provides this,

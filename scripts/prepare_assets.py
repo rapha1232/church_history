@@ -1,7 +1,7 @@
 """Copy the web app into android/assets for the APK.
 The study packs listed in PACKS are not bundled: the app downloads them from the web app the first time
 they are needed (or all at once from Settings) and keeps them. assets/packs.json lists their files."""
-import json, os, re, shutil, sys
+import glob, json, os, re, shutil, sys
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')) + '/'
 A = R + 'android/assets/'
 # word-by-word Greek and Hebrew, lexicons, concordance, the Greek Bible and the Latin Vulgate
@@ -133,6 +133,60 @@ for name, dirs in PACKS.items():
     packs[name] = sorted(files)
 json.dump(packs, open(A + 'packs.json', 'w'), separators=(',', ':'))
 print('assets ready; packs:', {k: round(sum(x[1] for x in v) / 1e6, 1) for k, v in packs.items()}, 'MB')
+
+# "Everything in the app" (js/discover.js FEATURES): [id, group, title, what it does, search words], and the group names
+_ds = open(R + 'src/js/discover.js', encoding='utf-8').read()
+_fa = _ds.index('var FEATURES = ['); _fb = _ds.index('];', _fa)
+_fe = json.loads(re.sub(r',\s*\]', ']', re.sub(r'/\*.*?\*/', '', _ds[_fa + len('var FEATURES = '):_fb + 1], flags=re.S)))
+_fg = json.loads(re.search(r'var G = (\[[^\]]*\]);', _ds).group(1))
+json.dump({'groups': _fg, 'list': _fe}, open(A + 'native/FEATURES.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# the interactive timeline (js/look.js collect): [lane, from, to, title, gloss, address, disputed] for episodes, New Testament
+# books (when written, from the book introductions), councils, people, the spread of the faith and dated events
+def _span(p):
+    n = re.findall(r'-?\d+', (p or '').replace('\u2013', '-'))
+    if not n: return None
+    a = int(n[0]); b = int(n[1]) if len(n) > 1 else a
+    if 'BC' in p and a > 0:
+        a = -a
+        if len(n) > 1 and 'AD' not in p: b = -b
+    if b < a and len(str(b)) < len(str(a)): b = int(str(a)[:len(str(a)) - len(str(b))] + str(b))
+    return [a, max(a, b)]
+def _ntspan(s):
+    y = []
+    for m in re.finditer(r'(early |late )?(\d{2,3})(s)?\b', s):
+        n = int(m.group(2))
+        if n < 30 or n > 200: continue
+        if m.group(3): y += [n + 5 if m.group(1) == 'late ' else n, n + 4 if m.group(1) == 'early ' else n + 9]
+        else: y.append(n)
+    return [min(y), max(y), bool(re.search(r'\bor\b|view|later', s, re.I))] if y else None
+_zi = []
+_ep = json.load(open(R + 'src/data/EP.json', encoding='utf-8'))
+for _f in sorted(glob.glob(R + 'src/pages/seasons/*/*.html')):
+    _m = re.search(r'<article id="([^"]+)"[^>]*data-period="([^"]*)"', open(_f, encoding='utf-8').read())
+    if _m and _m.group(1) in _ep and _span(_m.group(2)):
+        _sp = _span(_m.group(2)); _zi.append(['ep', _sp[0], _sp[1], _ep[_m.group(1)]['t'], _ep[_m.group(1)]['g'], _m.group(1), 0])
+for _k, _c in json.load(open(R + 'src/data/X3.json', encoding='utf-8')).get('councils', {}).items():
+    _zi.append(['co', _c['s'], _c['e'], _c['n'], _c.get('pl', ''), 'ref-councilmap', 0])
+for _k, _p in json.load(open(R + 'src/data/X.json', encoding='utf-8')).get('people', {}).items():
+    if _p.get('b') is not None: _zi.append(['pe', _p['b'], _p['dd'] if _p.get('dd') is not None else _p['b'] + 40, _p['name'], _p.get('d', ''), _k, 0])
+_intro = json.load(open(R + 'src/data/BIBX.json', encoding='utf-8'))['intro']
+_ntb = 'MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV'.split()
+_bn = {'MAT': 'Matthew', 'MAR': 'Mark', 'LUK': 'Luke', 'JOH': 'John', 'ACT': 'Acts', 'ROM': 'Romans', '1CO': '1 Corinthians', '2CO': '2 Corinthians', 'GAL': 'Galatians', 'EPH': 'Ephesians', 'PHI': 'Philippians', 'COL': 'Colossians', '1TH': '1 Thessalonians', '2TH': '2 Thessalonians', '1TI': '1 Timothy', '2TI': '2 Timothy', 'TIT': 'Titus', 'PHM': 'Philemon', 'HEB': 'Hebrews', 'JAM': 'James', '1PE': '1 Peter', '2PE': '2 Peter', '1JO': '1 John', '2JO': '2 John', '3JO': '3 John', 'JUD': 'Jude', 'REV': 'Revelation'}
+for _b in _ntb:
+    _t = _intro.get(_b)
+    if not _t: continue
+    _src = _t; _d = re.match(r'^As (.+?)\.?$', _t[2])
+    if _d: _src = next((_intro[o] for o in _ntb if _bn[o] == _d.group(1) and o in _intro), _t)
+    _sp = _ntspan(_src[2])
+    if _sp: _zi.append(['nt', _sp[0], _sp[1], _bn[_b], 'Written ' + _src[2].rstrip('.') + '. ' + _t[1], 'bible~~' + _b + '~1', 1 if _sp[2] else 0])
+for _o in json.load(open(R + 'src/data/SPREAD.json', encoding='utf-8')):
+    _zi.append(['sp', _o[0], _o[0], _o[1], _o[4], _o[5] or '', 0])
+for _o in json.load(open(R + 'src/data/X2.json', encoding='utf-8')).get('otd', []):
+    if _o[2] is not None: _zi.append(['ev', _o[2], _o[2], _o[3], '%d/%d' % (_o[0], _o[1]), _o[4], 0])
+_zs = [[_s['id'], _s.get('t', ''), min(_x[1] for _x in _zi if _x[0] == 'ep' and _x[5] in _s['e']), max(_x[2] for _x in _zi if _x[0] == 'ep' and _x[5] in _s['e'])]
+       for _s in json.load(open(R + 'src/data/SEASONS.json', encoding='utf-8')) if any(_x[0] == 'ep' and _x[5] in _s['e'] for _x in _zi)]
+json.dump({'items': _zi, 'seasons': _zs}, open(A + 'native/ZOOM.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 # the doctrine hubs (js/hubs.js), gathered here once: definitions, the matrix row, key passages, councils, episodes
 _hj = open(R + 'src/js/hubs.js', encoding='utf-8').read()
