@@ -152,6 +152,18 @@ fun BibleScreen(open: (String) -> Unit) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Pill("${book.name} $ch", Modifier.weight(1f)) { sheet = "book" }
             Pill(ed.short) { sheet = "edition" }
+            // the Bible's study tools, as the page's tools strip
+            Box {
+                var menu by remember { mutableStateOf(false) }
+                Pill("⋯") { menu = true }
+                androidx.compose.material3.DropdownMenu(menu, { menu = false }) {
+                    listOf("bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
+                        "bible-harmony" to "Gospel harmony", "bible-psalter" to "Psalter", "ref-plans" to "Bible reading plans", "ref-notebook" to "Your Bible highlights and notes",
+                        "bible-canon" to "Canon", "bible-maps" to "Bible maps", "bible-dcnt" to "The deuterocanon in the New Testament").forEach { (k, l) ->
+                        androidx.compose.material3.DropdownMenuItem(text = { Text(tr(l)) }, onClick = { menu = false; open(k) })
+                    }
+                }
+            }
         }
         LazyColumn(state = scroll, contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 24.dp), modifier = Modifier.weight(1f)) {
             item {
@@ -294,9 +306,9 @@ internal fun Pill(label: String, modifier: Modifier = Modifier, onClick: () -> U
     }
 }
 
-private val NT = setOf("MAT", "MAR", "LUK", "JOH", "ACT", "ROM", "1CO", "2CO", "GAL", "EPH", "PHI", "COL", "1TH", "2TH", "1TI", "2TI", "TIT", "PHM", "HEB", "JAM",
+internal val NT = setOf("MAT", "MAR", "LUK", "JOH", "ACT", "ROM", "1CO", "2CO", "GAL", "EPH", "PHI", "COL", "1TH", "2TH", "1TI", "2TI", "TIT", "PHM", "HEB", "JAM",
     "1PE", "2PE", "1JO", "2JO", "3JO", "JUD", "REV")
-private val DEUT = setOf("TOB", "JDT", "ESG", "WIS", "SIR", "BAR", "LJE", "DNG", "1MA", "2MA", "3MA", "4MA", "1ES", "2ES", "MAN", "PS2", "ODA", "PSS", "S3Y", "SUS", "BEL", "EZA", "5EZ", "6EZ", "DAG", "LAO")
+internal val DEUT = setOf("TOB", "JDT", "ESG", "WIS", "SIR", "BAR", "LJE", "DNG", "1MA", "2MA", "3MA", "4MA", "1ES", "2ES", "MAN", "PS2", "ODA", "PSS", "S3Y", "SUS", "BEL", "EZA", "5EZ", "6EZ", "DAG", "LAO")
 
 /** Choosing a passage in one place: find a book by typing or by testament, tap it to open its chapters right under it, tap a chapter to go. */
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
