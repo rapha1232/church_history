@@ -186,7 +186,7 @@ fun BibleScreen(open: (String) -> Unit) {
                     androidx.compose.material3.DropdownMenuItem(text = { Text((if (red) "✓  " else "") + tr("Words of Jesus in red")) }, onClick = { menu = false; red = !red; c.getSharedPreferences("bible", 0).edit().putBoolean("red", red).apply() })
                     androidx.compose.material3.HorizontalDivider()
                     listOf("bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
-                        "bible-harmony" to "Gospel harmony", "bible-psalter" to "Psalter", "ref-plans" to "Bible reading plans", "ref-notebook" to "Your Bible highlights and notes",
+                        "bible-harmony" to "Gospel harmony", "bible-parallels" to "Parallel passages", "bible-lexicon" to "Greek and Hebrew lexicon", "bible-fathers" to "The Fathers on a passage", "bible-psalter" to "Psalter", "ref-plans" to "Bible reading plans", "ref-notebook" to "Your Bible highlights and notes",
                         "bible-canon" to "Canon", "bible-maps" to "Bible maps", "bible-dcnt" to "The deuterocanon in the New Testament").forEach { (k, l) ->
                         androidx.compose.material3.DropdownMenuItem(text = { Text(tr(l)) }, onClick = { menu = false; open(k) })
                     }
@@ -302,8 +302,11 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
     val p = MaterialTheme.colorScheme
     var n by remember(key) { mutableStateOf(VerseNotes.all(c).optJSONObject(key) ?: JSONObject()) }
     var note by remember(key) { mutableStateOf(n.optString("n")) }
+    val tags0 = remember(key) { n.optJSONArray("g")?.let { a -> (0 until a.length()).joinToString(", ") { a.getString(it) } }.orEmpty() }
+    var tags by remember(key) { mutableStateOf(tags0) }
     fun set(patch: JSONObject.() -> Unit) { VerseNotes.set(c, key, ref, txt, ed, patch); n = VerseNotes.all(c).optJSONObject(key) ?: JSONObject() }
-    fun save() { if (note.trim() != n.optString("n")) set { put("n", note.trim()) } }
+    fun save() { if (note.trim() != n.optString("n")) set { put("n", note.trim()) }
+        if (tags != tags0) set { put("g", JSONArray(tags.split(',').map { it.trim().removePrefix("#") }.filter { it.isNotEmpty() }.distinct())) } }
     var adding by remember { mutableStateOf(false) }
     if (adding) key.split('.').let { k ->   // the note key: BOOK.chapter.verse, psalms in the Hebrew numbering, as studies keep them
         AddToStudy(JSONObject().put("type", "verse").put("b", k[0]).put("c", k[1].toInt()).put("v", k[2].toInt()).put("v2", k[2].toInt()).put("ed", ed).put("text", txt).put("note", "")) { adding = false }
@@ -323,6 +326,7 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
                 Pill(if (n.optBoolean("k")) "★ Bookmarked" else "☆ Bookmark") { set { put("k", !optBoolean("k")) } }
             }
             OutlinedTextField(note, { note = it }, Modifier.fillMaxWidth(), label = { Text(tr("Your note on this verse")) }, minLines = 2)
+            OutlinedTextField(tags, { tags = it }, Modifier.fillMaxWidth(), label = { Text(tr("Tags")) }, placeholder = { Text(tr("faith, prayer")) }, singleLine = true)
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Pill("Done", Modifier.weight(1f)) { save(); close() }
                 Pill("Original words, Fathers →", Modifier.weight(1.6f)) { save(); study() }

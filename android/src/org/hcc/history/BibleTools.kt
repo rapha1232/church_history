@@ -63,7 +63,7 @@ internal object BibleData {
 }
 
 /** A list of passages, each with its text in the reader's edition; a tap opens it in the Bible. */
-private fun LazyListScope.verses(c: Context, refs: List<String>, open: (String) -> Unit) {
+internal fun LazyListScope.verses(c: Context, refs: List<String>, open: (String) -> Unit) {
     items(refs, key = { it }) { r ->
         val x = remember(r) { BibleData.ref(r)?.let { Passage.get(c, it.b, it.c, it.v, it.v2) } }
         if (x != null) Card(onClick = { open(x.go) }) {
@@ -74,14 +74,14 @@ private fun LazyListScope.verses(c: Context, refs: List<String>, open: (String) 
 }
 
 @Composable
-private fun Head(title: String, note: String, close: () -> Unit) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+internal fun Head(title: String, note: String, close: () -> Unit) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
     BackLink(close = close)
     Text(title, style = MaterialTheme.typography.displaySmall)
     if (note.isNotEmpty()) Text(note, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
 
 @Composable
-private fun Screen(content: LazyListScope.() -> Unit) = LazyColumn(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).statusBarsPadding().padding(horizontal = 20.dp),
+internal fun Screen(content: LazyListScope.() -> Unit) = LazyColumn(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).statusBarsPadding().padding(horizontal = 20.dp),
     verticalArrangement = Arrangement.spacedBy(10.dp), content = content)
 
 // ---------------------------------------------------------------- search
@@ -249,8 +249,37 @@ fun NamesScreen(close: () -> Unit, open: (String) -> Unit) {
 
 private val HG = listOf("MAT", "MAR", "LUK", "JOH")
 /** "1:1-18", "3:1-4:11, 5:2": [chapter, from, to chapter, to verse] pieces, as hRefs */
-private fun hRefs(s: String): List<IntArray> { var c0 = 0; return s.split(Regex(",\\s*")).mapNotNull { part ->
+internal fun hRefs(s: String): List<IntArray> { var c0 = 0; return s.split(Regex(",\\s*")).mapNotNull { part ->
     Regex("^(?:(\\d+):)?(\\d+)(?:-(?:(\\d+):)?(\\d+))?$").matchEntire(part)?.groupValues?.let { m -> val ch = m[1].toIntOrNull() ?: c0; c0 = ch; val v1 = m[2].toInt(); intArrayOf(ch, v1, m[3].toIntOrNull() ?: ch, m[4].toIntOrNull() ?: v1) } } }
+
+/** Each passage ("1:1-2:3", "3:1-4:11, 5:2") of a book, in the reader's edition when it has the book. */
+internal fun accountTexts(c: Context, cols: List<Pair<String, String>>): List<Triple<Bible.Book, String, List<Pair<Int, Bible.Verse>>>> {
+    val eds = Bible.editions(c); val pref = BiblePlace.get(c).first
+    return cols.mapNotNull { (b, r) -> val e = (eds.filter { it.id == pref } + eds.filter { it.id == "web" } + eds).firstOrNull { e -> e.books.any { it.code == b } } ?: return@mapNotNull null
+        val bk = e.books.first { it.code == b }
+        Triple(bk, r, hRefs(r).flatMap { x -> (x[0]..x[2]).flatMap { ch -> Bible.chapter(c, bk, ch).orEmpty().filter { v -> (ch > x[0] || v.n >= x[1]) && (ch < x[2] || v.n <= x[3]) }.map { ch to it } } }) }
+}
+
+@Composable
+internal fun DiffToggle(on: Boolean, label: String, flip: () -> Unit) = Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.tap(shape = RoundedCornerShape(8.dp), onClick = flip)) {
+    androidx.compose.material3.Checkbox(on, null); Text(tr(label), style = MaterialTheme.typography.bodyMedium) }
+
+/** Passages side by side as cards, with the wording found in only one of them marked (bible.js harmony / parallels). */
+internal fun LazyListScope.accounts(c: Context, texts: List<Triple<Bible.Book, String, List<Pair<Int, Bible.Verse>>>>, diff: Boolean, open: (String) -> Unit) {
+    val bags = texts.map { t -> t.third.flatMap { Search.norm(it.second.text).split(Regex("[^\\p{L}\\p{N}]+")) }.toSet() }
+    texts.forEachIndexed { i, (bk, r, vs) -> item(key = "a$i") {
+        val p = MaterialTheme.colorScheme
+        val others = bags.filterIndexed { k, _ -> k != i }
+        Card(onClick = { vs.firstOrNull()?.let { open("bible~${BiblePlace.get(c).first}~${bk.code}~${it.first}~${it.second.n}") } }) {
+            Text(bk.name + " " + r.replace("-", "–"), style = MaterialTheme.typography.titleMedium, color = p.primary)
+            Text(if (vs.isEmpty()) buildAnnotatedString { append(tr("Text not available in this edition.")) } else buildAnnotatedString { vs.forEach { (ch, v) ->
+                withStyle(SpanStyle(color = p.onSurfaceVariant, fontWeight = FontWeight.SemiBold)) { append("$ch:${v.n} ") }
+                if (!diff || texts.size < 2) append(v.text) else Regex("[\\p{L}\\p{N}’']+|[^\\p{L}\\p{N}’']+").findAll(v.text).forEach { m -> val w = Search.norm(m.value).replace(Regex("[’']"), "")
+                    if (w.length > 3 && w[0].isLetterOrDigit() && others.none { w in it }) withStyle(SpanStyle(background = p.tertiaryContainer)) { append(m.value) } else append(m.value) }
+                append(" ") } }, style = MaterialTheme.typography.bodyLarge)
+        }
+    } }
+}
 
 @Composable
 fun HarmonyScreen(close: () -> Unit, open: (String) -> Unit) {
@@ -263,26 +292,12 @@ fun HarmonyScreen(close: () -> Unit, open: (String) -> Unit) {
         androidx.activity.compose.BackHandler { hi = -1 }
         val ev = H[hi]
         val cols = HG.mapIndexedNotNull { k, b -> ev.optString(2 + k).takeIf { !ev.isNull(2 + k) && it.isNotEmpty() }?.let { b to it } }
-        val eds = Bible.editions(c); val pref = BiblePlace.get(c).first
-        val texts = remember(hi) { cols.map { (b, r) -> val e = (eds.filter { it.id == pref } + eds.filter { it.id == "web" }).first { e -> e.books.any { it.code == b } }; val bk = e.books.first { it.code == b }
-            Triple(bk, r, hRefs(r).flatMap { x -> (x[0]..x[2]).flatMap { ch -> Bible.chapter(c, bk, ch).orEmpty().filter { v -> (ch > x[0] || v.n >= x[1]) && (ch < x[2] || v.n <= x[3]) }.map { ch to it } } }) } }
-        val bags = remember(hi) { texts.map { t -> t.third.flatMap { Search.norm(it.second.text).split(Regex("[^\\p{L}\\p{N}]+")) }.toSet() } }
+        val texts = remember(hi) { accountTexts(c, cols) }
         Screen {
             item { Column(verticalArrangement = Arrangement.spacedBy(6.dp)) { BackLink(tr("All events"), close = { hi = -1 })
                 Text(ev.getString(0).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant); Text(ev.getString(1), style = MaterialTheme.typography.displaySmall)
-                if (cols.size > 1) Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.tap(shape = RoundedCornerShape(8.dp)) { diff = !diff }) {
-                    androidx.compose.material3.Checkbox(diff, null); Text(tr("Highlight wording found in only one Gospel"), style = MaterialTheme.typography.bodyMedium) } } }
-            texts.forEachIndexed { i, (bk, r, vs) -> item(key = bk.code) {
-                val others = bags.filterIndexed { k, _ -> k != i }
-                Card(onClick = { vs.firstOrNull()?.let { open("bible~${BiblePlace.get(c).first}~${bk.code}~${it.first}~${it.second.n}") } }) {
-                    Text(bk.name + " " + r.replace("-", "–"), style = MaterialTheme.typography.titleMedium, color = p.primary)
-                    Text(buildAnnotatedString { vs.forEach { (ch, v) ->
-                        withStyle(SpanStyle(color = p.onSurfaceVariant, fontWeight = FontWeight.SemiBold)) { append("$ch:${v.n} ") }
-                        if (!diff || cols.size < 2) append(v.text) else Regex("[\\p{L}\\p{N}’']+|[^\\p{L}\\p{N}’']+").findAll(v.text).forEach { m -> val w = Search.norm(m.value).replace(Regex("[’']"), "")
-                            if (w.length > 3 && w[0].isLetterOrDigit() && others.none { w in it }) withStyle(SpanStyle(background = p.tertiaryContainer)) { append(m.value) } else append(m.value) }
-                        append(" ") } }.let { if (vs.isEmpty()) buildAnnotatedString { append(tr("Text not available in this edition.")) } else it }, style = MaterialTheme.typography.bodyLarge)
-                }
-            } }
+                if (cols.size > 1) DiffToggle(diff, "Highlight wording found in only one Gospel") { diff = !diff } } }
+            accounts(c, texts, diff, open)
             item { Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(bottom = 32.dp)) {
                 if (hi > 0) Pill("← " + H[hi - 1].getString(1), Modifier.weight(1f)) { hi-- }
                 if (hi < H.size - 1) Pill(H[hi + 1].getString(1) + " →", Modifier.weight(1f)) { hi++ } } }

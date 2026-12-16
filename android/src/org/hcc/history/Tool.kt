@@ -38,7 +38,7 @@ import androidx.compose.foundation.layout.widthIn
 @Composable
 fun <T> ToolList(
     title: String, find: String, empty: String, all: List<T>, key: (T) -> Any,
-    text: (T) -> String, group: (T) -> String, close: () -> Unit, row: @Composable (T) -> Unit,
+    text: (T) -> String, group: (T) -> String, close: () -> Unit, extra: @Composable () -> Unit = {}, row: @Composable (T) -> Unit,
 ) {
     val p = MaterialTheme.colorScheme
     val groups = remember(all) { all.map(group).filter { it.isNotEmpty() }.groupingBy { it }.eachCount().entries.sortedByDescending { it.value }.map { it.key } }
@@ -57,6 +57,7 @@ fun <T> ToolList(
                     modifier = Modifier.fillMaxWidth())
             }
             if (groups.size > 1) androidx.compose.foundation.layout.Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { Pick("Show", groups.map { it to it }, g) { g = it } } else Text("", Modifier.padding(6.dp))
+            extra()
         }
         if (list.isEmpty()) item { Text(empty, style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp)) }
         items(list, key = key) { row(it) }
