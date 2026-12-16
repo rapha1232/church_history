@@ -1,0 +1,7 @@
+/* Native feel (js/native-feel.js). A long press on the app's own controls neither selects their label nor opens the
+   system's link menu, as in a native app; text you read stays selectable. */
+.topbar,.tabbar,.chip,.bib-tools,.tp-chips,button,[role="tab"],.hn-back{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+/* while a page is pulled back from the edge it casts a shadow on the page underneath */
+body.nf-dragging main{box-shadow:-12px 0 32px rgba(0,0,0,.18);will-change:transform}
+[dir="rtl"] body.nf-dragging main{box-shadow:12px 0 32px rgba(0,0,0,.18)}
+body.nf-dragging{overflow-x:clip}

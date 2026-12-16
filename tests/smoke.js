@@ -1466,5 +1466,40 @@ async function finish(browser) {
     await p.close();
   }
 
+  // Native feel (js/native-feel.js): an edge swipe goes back in the iPhone home-screen app; the screen stays on at the
+  // prayer beads and is let go elsewhere; the bar colour follows the theme
+  {
+    const p = await page(browser, 'native-feel', PHONE);
+    await p.addInitScript(() => {
+      window.__nfEdge = true;
+      window.__wl = {req: 0, rel: 0};
+      Object.defineProperty(navigator, 'wakeLock', {configurable: true, value: {request: () => { __wl.req++; const t = new EventTarget(); t.release = () => { __wl.rel++; t.dispatchEvent(new Event('release')); return Promise.resolve(); }; return Promise.resolve(t); }}});
+    });
+    await p.goto(URL + '#home'); await p.waitForTimeout(1500);
+    await p.evaluate(() => { location.hash = 'iv-6'; }); await p.waitForTimeout(1200);
+    await p.evaluate(() => {
+      const m = document.querySelector('main'), T = (x) => new Touch({identifier: 1, target: m, clientX: x, clientY: 400});
+      const fire = (type, x) => m.dispatchEvent(new TouchEvent(type, {bubbles: true, cancelable: true, touches: type === 'touchend' ? [] : [T(x)], changedTouches: [T(x)]}));
+      fire('touchstart', 8); for (const x of [30, 90, 160, 240]) fire('touchmove', x); fire('touchend', 240);
+    });
+    await p.waitForTimeout(900);
+    const back = await p.evaluate(() => location.hash);
+    if (back !== '#home') fail('native-feel', 'an edge swipe on an episode went to ' + back + ' (want #home)');
+    await p.evaluate(() => { location.hash = 'ref-counter'; }); await p.waitForTimeout(800);
+    const on = await p.evaluate(() => HCCNativeFeel.awake());
+    await p.evaluate(() => { location.hash = 'library'; }); await p.waitForTimeout(800);
+    const wl = await p.evaluate(() => [HCCNativeFeel.awake(), __wl.req, __wl.rel]);
+    if (!on || wl[0] || wl[1] !== 1 || wl[2] !== 1) fail('native-feel', 'screen lock at the beads ' + on + ', after leaving ' + wl[0] + ', asked ' + wl[1] + ', let go ' + wl[2]);
+    const tint = await p.evaluate(async () => {
+      const r = document.documentElement, m = () => document.querySelector('meta[name="theme-color"]').content;
+      r.setAttribute('data-theme', 'dark'); await new Promise(f => setTimeout(f, 50)); const a = m();
+      r.setAttribute('data-theme', 'light'); await new Promise(f => setTimeout(f, 50)); const b = m();
+      return [a, b, getComputedStyle(r).getPropertyValue('--paper').trim()];
+    });
+    if (tint[0] === tint[1] || tint[1] !== tint[2]) fail('native-feel', 'bar colour ' + tint.join(' / '));
+    if (!failures.some(f => f.startsWith('native-feel'))) console.log('  ok   native-feel');
+    await p.close();
+  }
+
   await finish(browser);
 })().catch(e => { console.error(e); process.exit(1); });
