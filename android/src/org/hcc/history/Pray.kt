@@ -150,7 +150,7 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     val counts = remember { themes.associate { (id, _) -> id to all.count { id in it.themes } } }
     val state = androidx.compose.foundation.lazy.rememberLazyListState()
     val scope = androidx.compose.runtime.rememberCoroutineScope()
-    val toList: () -> Unit = { scope.launch { state.animateScrollToItem(3) } }
+    val toList: () -> Unit = { scope.launch { state.animateScrollToItem(2) } }
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), state = state, contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 4.dp)) {
@@ -162,34 +162,11 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
             Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 androidx.compose.material3.OutlinedTextField(query, { query = it }, Modifier.fillMaxWidth(), singleLine = true, shape = RoundedCornerShape(14.dp),
                     label = { Text(tr("Search prayers")) }, placeholder = { Text("peace, healing, Psalm 23, Luther…") })
-                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    item { Chip("All prayers", !saved) { saved = false } }
-                    item { Chip(tr("Saved") + " · " + favs.size, saved) { saved = true; toList() } }
-                }
-            }
-        }
-        item {
-            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(tr("Themes").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                themes.chunked(2).forEach { row ->
-                    androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        row.forEach { (id, label) ->
-                            val on = theme == id
-                            androidx.compose.foundation.layout.Row(Modifier.weight(1f).heightIn(min = 52.dp).clip(RoundedCornerShape(12.dp))
-                                .background(if (on) p.onSurface else p.surfaceContainer).tap(shape = RoundedCornerShape(12.dp)) { theme = if (on) "" else id; if (!on) toList() }
-                                .padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-                                Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = if (on) p.surface else p.onSurface, modifier = Modifier.weight(1f))
-                                Text("${counts[id] ?: 0}", style = MaterialTheme.typography.labelMedium, color = if (on) p.surface else p.onSurfaceVariant)
-                            }
-                        }
-                        if (row.size == 1) Box(Modifier.weight(1f))
-                    }
-                }
-                Text(tr("Traditions").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp))
                 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
                 androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Chip("All", trad.isEmpty()) { trad = "" }
-                    trads.forEach { (id, label) -> Chip(label, trad == id) { trad = if (trad == id) "" else id; if (trad.isNotEmpty()) toList() } }
+                    Pick("Theme", themes.map { (id, l) -> id to "$l · ${counts[id] ?: 0}" }, theme) { theme = it }
+                    Pick("Tradition", trads.toList(), trad) { trad = it }
+                    Pick("Show", listOf("saved" to tr("Saved") + " · " + favs.size), if (saved) "saved" else "", all = "All") { saved = it.isNotEmpty() }
                 }
             }
         }

@@ -486,7 +486,7 @@ fun OfficeScreen(close: () -> Unit, open: (String) -> Unit) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 BackLink(close = close)
                 Text(Titles.of(c, "ref-office"), style = MaterialTheme.typography.displaySmall)
-                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) { Office.KINDS.forEach { (k, n) -> Chip(n, k == kind) { kind = k; hour = "" } } }
+                Pick("Tradition", Office.KINDS.map { (k, n) -> k to tr(n) }, kind, all = null) { kind = it; hour = "" }
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Pill("←") { day-- }
                     Text(label, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
