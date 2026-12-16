@@ -1,4 +1,4 @@
-"""Copy the web app into android/assets for the APK.
+"""Copy the data the native app reads into android/assets for the APK.
 The study packs listed in PACKS are not bundled: the app downloads them from the web app the first time
 they are needed (or all at once from Settings) and keeps them. assets/packs.json lists their files."""
 import glob, json, os, re, shutil, sys
@@ -9,20 +9,9 @@ PACKS = {'study': ['bible/orig', 'bible/bsbr', 'bible/lex', 'bible/conc', 'bible
          'spanish': ['bible/rv1909'], 'french': ['bible/lsg1910'], 'portuguese': ['bible/bpm']}
 
 sys.path.insert(0, R + 'scripts')
-from build_site import build, with_csp, pages_js
-ext = {}
-s = build(ext=ext, ext_name='index.pages.js')  # the page, built from src/, and its lazy pages' text
-open(A + 'index.pages.js', 'w', encoding='utf-8').write(pages_js(ext))
-s = re.sub(r'<link rel="preconnect"[^>]*>', '', s)
-s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">', '<link href="fonts.css" rel="stylesheet">', s)
-s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
-assert 'fonts.googleapis' not in s
-# Draw nothing until the whole page is parsed (the app's launch screen covers the wait): without this the WebView lays out
-# and paints the half-built page several times on the way, which costs about a quarter of the start-up time
-# (DOMContentLoaded at 4x CPU slowdown, median of seven loads: about 2.6 s -> 1.95 s). WebViews before Chrome 124 ignore it.
-s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<link rel="expect" href="#hcc-parsed" blocking="render">', 1)
-i = s.rindex('</body>'); s = s[:i] + '<div id="hcc-parsed" hidden></div>\n' + s[i:]
-open(A + 'index.html', 'w', encoding='utf-8').write(with_csp(s))
+# the app is native only: no web page (index.html, its scripts) goes into the APK
+for f in ('index.html', 'index.pages.js'):
+    if os.path.exists(A + f): os.remove(A + f)
 skip = {d for ds in PACKS.values() for d in ds}
 for d in ('img', 'bible', 'l10n'):
     shutil.rmtree(A + d, ignore_errors=True)

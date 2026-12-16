@@ -76,7 +76,7 @@ class NativeActivity : ComponentActivity() {
         super.onCreate(state)
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
-        incoming.value = MainActivity.hashOf(intent)
+        incoming.value = hashOf(intent)
         Motion.read(this)
         L10n.dropLang()   // the phone's language may have changed while the app was away
         warm(applicationContext)
@@ -91,15 +91,18 @@ class NativeActivity : ComponentActivity() {
 
     /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */
     internal val incoming = androidx.compose.runtime.mutableStateOf<String?>(null)
-    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i); incoming.value = MainActivity.hashOf(i) }
+    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i); incoming.value = hashOf(i) }
 
-    /** Open an address (#iv-6, #bible~web~JOH~3~16) in the page: MainActivity reads the "hash" extra. */
+    /** An address no native screen knows (none are left in the pages and data): a web link opens in the browser, anything else says so. */
     private fun openPage(hash: String) {
-        startActivity(Intent(this, MainActivity::class.java).putExtra("hash", hash.takeIf { MainActivity.HASH.matches(it) } ?: "home").putExtra("native", true)
-            .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
+        if (hash.startsWith("http")) try { startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(hash))) } catch (_: Exception) { }
+        else android.widget.Toast.makeText(this, L10n.tr(this, "This page is not in the app"), android.widget.Toast.LENGTH_SHORT).show()
     }
 
     companion object {
+        private val HASH = Regex("[A-Za-z0-9~_%.:-]{1,200}")
+        /** The address a widget or notification asks for ("hash" extra). */
+        fun hashOf(i: Intent?): String? = i?.getStringExtra("hash")?.takeIf { HASH.matches(it) }
         /** Steps of Today's path done today, as js/today.js keeps them (hcc.path), here in the app's own prefs. */
         private fun prefs(c: Context) = c.getSharedPreferences("today", Context.MODE_PRIVATE)
         private fun day() = DateFormat.getDateInstance(DateFormat.SHORT).format(Date())

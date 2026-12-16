@@ -37,7 +37,7 @@ object Updater {
     @Volatile private var offered: String = ""          // its state for a page that loads after the offer
     @Volatile private var busy = false                  // a download is running
     @Volatile private var cancelled = false
-    private var act: WeakReference<MainActivity>? = null
+    private var act: WeakReference<Activity>? = null
     /** The last state sent, for the native screens (Settings → Updates, the offer on start); JSON as the page gets it. */
     val state = androidx.compose.runtime.mutableStateOf("")
 
@@ -82,9 +82,8 @@ object Updater {
         val o = JSONObject().put("state", state).put("current", BuildConfig.VERSION_NAME).apply(extra)
         if (state == "available") offered = o.toString()
         this.state.value = o.toString()
-        act?.get()?.let { if (!it.isFinishing && !it.isDestroyed) it.js("HCCUpdate", o.toString()) }
     }
-    private fun bind(a: Activity) { if (a is MainActivity) act = WeakReference(a) }
+    private fun bind(a: Activity) { act = WeakReference(a) }
 
     /** The offer made before the page had loaded (the page asks for it once it is ready), or "". */
     fun poll(a: Activity): String { bind(a); return if (busy) "" else offered }

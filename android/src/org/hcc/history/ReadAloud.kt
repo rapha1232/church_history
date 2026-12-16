@@ -40,7 +40,6 @@ class ReadAloud : Service(), TextToSpeech.OnInitListener {
         @Volatile var voice: String? = null
         @Volatile var lang = "en"
         @Volatile var labels = arrayOf("Pause", "Play", "Stop")
-        var page: WeakReference<MainActivity>? = null
         private var self: WeakReference<ReadAloud>? = null
 
         fun send(c: Context, action: String) {
@@ -65,7 +64,6 @@ class ReadAloud : Service(), TextToSpeech.OnInitListener {
         private val ui = Handler(Looper.getMainLooper())
         internal fun tell(ev: String, i: Int) {
             ui.post { when (ev) { "at" -> { at.intValue = i; on.value = true; isPlaying.value = true }; "play" -> isPlaying.value = true; "stop", "end", "error" -> { on.value = false; isPlaying.value = false; at.intValue = -1 } } }
-            page?.get()?.js("HCCListen&&HCCListen._nat", JSONObject().put("ev", ev).put("i", i).toString())
         }
     }
 

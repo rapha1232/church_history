@@ -15,9 +15,6 @@
         android:allowBackup="true" android:fullBackupContent="@xml/backup_rules" android:dataExtractionRules="@xml/data_extraction_rules"
         android:localeConfig="@xml/locales_config" android:enableOnBackInvokedCallback="true"
         android:theme="@style/AppTheme" android:hardwareAccelerated="true">
-        <!-- the page in a web view: pages the native app opens in it (NativeActivity.openInPage) -->
-        <activity android:name=".MainActivity" android:exported="false" android:launchMode="singleTask"
-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode|smallestScreenSize|locale|layoutDirection|density"/>
         <!-- files the app shares: a page as Word or PDF, a quote card (Export.kt), from cache/exports -->
         <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/files"/>
