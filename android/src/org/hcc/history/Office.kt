@@ -48,7 +48,7 @@ import org.json.JSONObject
  * texts are the page's own files (site/bible/office.js, lect.js, compline.js, ...). Each office is built as a list of
  * elements, as the page builds its HTML, and one composable draws them.
  */
-private sealed class El {
+internal sealed class El {
     class Part(val t: String) : El()
     class H(val t: String, val sub: String) : El()
     class Rub(val t: String) : El()
@@ -66,7 +66,7 @@ private sealed class El {
     class Cite(val t: String) : El()
 }
 
-private class Doc : ArrayList<El>() {
+internal class Doc : ArrayList<El>() {
     fun part(t: String) = add(El.Part(t))
     fun h(t: String, sub: String = "") = add(El.H(t, sub))
     fun rub(t: String) { if (t.isNotEmpty()) add(El.Rub(t)) }
@@ -116,7 +116,7 @@ private fun JSONObject?.at(k: String, i: Int): JSONObject = this?.opt(k).let { x
 private fun truthy(x: Any?) = x == true || (x is String && x.isNotEmpty())
 private fun on(z: Map<String, Any>): (String) -> Boolean = { k -> if (k in z || !k.startsWith("not")) truthy(z[k]) else !truthy(z[k.drop(3)]) }
 
-private object Office {
+internal object Office {
     val KINDS = listOf("mp" to "Morning Prayer", "ep" to "Evening Prayer", "cp" to "Compline", "rh" to "Roman Day Hours", "rc" to "Roman Compline",
         "bv" to "Byzantine Vespers", "ah" to "Armenian Hours", "ag" to "Agpeya")
     private val cache = HashMap<String, JSONObject>()

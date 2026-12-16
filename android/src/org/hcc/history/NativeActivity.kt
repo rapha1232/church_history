@@ -165,6 +165,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "bible-maps" to ("Abraham, the Exodus, the tribes, the ministry of Jesus and the journeys of Paul." to { x, o -> BibleMapsScreen(x, o) }),
     "bible-arcs" to ("Every strong cross-reference between chapters, as arcs." to { x, o -> ArcsScreen(x, o) }),
     "ref-compare" to ("The great creeds word by word: what was added and what was left out." to { x, o -> CompareScreen(x, o) }),
+    "ref-readings" to ("The day’s readings for Catholics, Maronites, the Orthodox and Anglicans, with the coming Sundays." to { x, o -> ReadingsScreen(x, o) }),
     "ref-doctrines" to ("How three disputed doctrines developed: Scripture, Fathers, councils and confessions, each in its own words." to { x, o -> DoctrinesScreen(x, o) }),
     "ref-primer" to ("Greek, Hebrew, Latin and Syriac: the alphabets, the words that occur most often, and a first text to read." to { x, o -> PrimerScreen(x, o) }),
     "ref-hubs" to ("Each doctrine on one page: definitions, what the churches teach, key passages, councils and episodes." to { x, o -> HubsScreen(x, o) }),
@@ -298,7 +299,7 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
     var done by remember { mutableStateOf(NativeActivity.done(c)) }
     val steps = remember(otd) {
         listOf(
-            Step("read", "Read", "Today’s readings", "The lectionary of your tradition", "i5fc7c1b9f", "bible"),
+            Step("read", "Read", "Today’s readings", "The lectionary of your tradition", "i5fc7c1b9f", "ref-readings"),
             Step("pray", "Pray", "A prayer for this hour", "Prayers from the whole Church", "ieb3fe8e66", "prayers"),
             Step("hist", "Remember", otd?.optString(3)?.takeIf { it.isNotEmpty() }?.let { if (Widgets.isToday(otd)) it else Widgets.dayMonth(c, otd) + ": " + it } ?: "On this day", if (Widgets.isToday(otd)) "On this day in the Church" else "Coming up in the Church",
                 "i4ad462670", Widgets.otdHash(otd)),
