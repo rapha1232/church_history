@@ -406,3 +406,49 @@ fun ArcsScreen(close: () -> Unit, open: (String) -> Unit) {
         item { Text(tr("Data: OpenBible.info cross-references (CC BY), aggregated by chapter."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 12.dp)) }
     }
 }
+
+/** "Map of this chapter" (js/bible-places.js): every place the chapter (or its whole book) names, numbered in the order the text first names them, on one map. */
+@Composable
+fun ChapterMapScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    val (b, ch0) = remember { toolArg.split('~').takeIf { it.size >= 2 }?.let { it[0] to (it[1].toIntOrNull() ?: 1) } ?: BiblePlace.get(c).let { it.second to it.third } }   // no address: the chapter being read
+    val ed = remember { BiblePlace.get(c).first }
+    val book = remember { (Bible.editions(c).firstOrNull { it.id == ed } ?: Bible.editions(c).first()).books.firstOrNull { it.code == b } }
+    val ob = remember { Study.origBook(b) ?: b }; val ch = remember { Study.engCh(book?.src ?: "", b, ch0) }
+    var whole by rememberSaveable { mutableStateOf(false) }
+    var sel by remember(whole) { mutableStateOf(-1) }
+    val names by androidx.compose.runtime.produceState<JSONObject?>(null) { value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { BibleData.js(c, "bible/names.js") as? JSONObject ?: JSONObject() } }
+    val n = names
+    // places with their references in this chapter (or book), in the order the text first names them
+    val list = remember(n, whole) { n?.optJSONObject("l")?.let { L -> L.keys().asSequence().mapNotNull { id -> val x = L.getJSONObject(id)
+        val rs = x.optJSONArray("r")?.let { a -> (0 until a.length()).mapNotNull { BibleData.ref(a.getString(it)) } }.orEmpty().filter { it.b == ob && (whole || it.c == ch) }.map { it.c to it.v }.sortedWith(compareBy({ it.first }, { it.second }))
+        if (rs.isEmpty()) null else Triple(id, x, rs) }.sortedWith(compareBy({ it.third[0].first }, { it.third[0].second })).toList() }.orEmpty() }
+    val on = list.filter { it.second.optJSONArray("g") != null }
+    val pts = on.map { val g = it.second.getJSONArray("g"); Maps.geoXY(g.getDouble(0), g.getDouble(1)) }
+    val box = remember(pts) { if (pts.isEmpty()) floatArrayOf(0f, 0f, 1f, 1f) else { val x0 = pts.minOf { it.x }; val x1 = pts.maxOf { it.x }; val y0 = pts.minOf { it.y }; val y1 = pts.maxOf { it.y }
+        var w = maxOf(70f, (x1 - x0) * 1.3f + 24); var h = maxOf(52f, (y1 - y0) * 1.3f + 24); if (w / h > 1.8f) h = w / 1.8f; if (h / w > 1.1f) w = h / 1.1f
+        floatArrayOf((x0 + x1) / 2 - w / 2, (y0 + y1) / 2 - h / 2, w, h) } }
+    val name = book?.name ?: b
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item { Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            BackLink(close = close); Text(tr("Map of this chapter"), style = MaterialTheme.typography.displaySmall)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { Chip("$name $ch0", !whole) { whole = false }; Chip(tr("The whole book"), whole) { whole = true } } } }
+        if (n == null) item { SkeletonLines() }
+        else if (list.isEmpty()) item { Text(tr("No place is named in") + " " + (if (whole) name else "$name $ch0") + ".", modifier = Modifier.padding(20.dp), color = p.onSurfaceVariant) }
+        else {
+            if (pts.isNotEmpty()) item { SvgMap(Maps.data(c).getString("landR"), box, on.mapIndexed { i, f -> Pin(pts[i], p.primary, "${list.indexOf(f) + 1}", big = list.indexOf(f) == sel) }, Modifier.padding(20.dp)) { sel = list.indexOf(on[it]) }
+                Text("${on.size} " + tr(if (on.size == 1) "place on the map" else "places on the map") + if (list.size > on.size) " · ${list.size - on.size} " + tr("without a known location") else "", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp)) }
+            items(list.size) { i -> val (id, x, rs) = list[i]
+                Column(Modifier.fillMaxWidth().background(if (i == sel) p.surfaceContainer else Color.Transparent).clickable(role = Role.Button) { sel = i }.padding(horizontal = 20.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) { Text("${i + 1}  ", style = MaterialTheme.typography.labelLarge, color = p.primary)
+                        Text(x.optString("n"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f).clickable(role = Role.Button) { open("bible-names~$id") })
+                        if (x.optString("area").isNotEmpty()) Text(x.optString("area"), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) }
+                    x.optString("b").ifEmpty { x.optString("s") }.takeIf { it.isNotEmpty() }?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
+                    androidx.compose.foundation.lazy.LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) { items(rs.take(24).size) { k -> val (cc, v) = rs[k]
+                        Chip(if (whole) "$cc:$v" else "v. $v", false) { open(StudyX.go(c, ob, cc, v)) } } }
+                }
+            }
+            item { Text(tr("Places: STEPBible.org TIPNR (Tyndale House, Cambridge), CC BY 4.0. Locations follow OpenBible.info and are often approximate or debated; some places cannot be located at all."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp)) }
+        }
+    }
+}

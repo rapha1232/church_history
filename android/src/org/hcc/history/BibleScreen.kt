@@ -194,7 +194,7 @@ fun BibleScreen(open: (String) -> Unit) {
                     androidx.compose.material3.DropdownMenuItem(text = { Text((if (red) "✓  " else "") + tr("Words of Jesus in red")) }, onClick = { menu = false; red = !red; c.getSharedPreferences("bible", 0).edit().putBoolean("red", red).apply() })
                     androidx.compose.material3.DropdownMenuItem(text = { Text((if (fcOn) "✓  " else "") + tr("Church Fathers counts beside verses")) }, onClick = { menu = false; fcOn = !fcOn; c.getSharedPreferences("bible", 0).edit().putBoolean("fc", fcOn).apply() })
                     androidx.compose.material3.HorizontalDivider()
-                    listOf("bible-words" to "Word by word", "bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
+                    listOf("bible-chmap~${book.code}~$ch" to "Map of this chapter", "bible-words" to "Word by word", "bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
                         "bible-harmony" to "Gospel harmony", "bible-parallels" to "Parallel passages", "bible-lexicon" to "Greek and Hebrew lexicon", "bible-fathers" to "The Fathers on a passage", "bible-psalter" to "Psalter", "ref-plans" to "Bible reading plans", "ref-notebook" to "Your Bible highlights and notes",
                         "bible-canon" to "Canon", "bible-maps" to "Bible maps", "bible-dcnt" to "The deuterocanon in the New Testament").forEach { (k, l) ->
                         androidx.compose.material3.DropdownMenuItem(text = { Text(tr(l)) }, onClick = { menu = false; open(k) })
