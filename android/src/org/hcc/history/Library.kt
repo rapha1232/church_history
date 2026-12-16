@@ -182,7 +182,7 @@ internal fun Go(title: String, sub: String, onClick: () -> Unit) {
 @Composable
 private fun Cover(s: Series.Season, onClick: () -> Unit) {
     Column(Modifier.width(150.dp).appear().tap(shape = RoundedCornerShape(16.dp), onClick = onClick)) {
-        Box(Modifier.fillMaxWidth().aspectRatio(3f / 4f).clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
+        Box(Modifier.fillMaxWidth().aspectRatio(3f / 4f).shared("season-${s.id}").clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
             assetImage("img/${s.img}.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
         }
         Text(s.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, modifier = Modifier.padding(top = 8.dp))
@@ -208,7 +208,7 @@ fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit) {
     LazyColumn(Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             if (s.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 20.dp))
-            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(p.surfaceContainerHigh)) {
+            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).shared("season-${s.id}").background(p.surfaceContainerHigh)) {
                 assetImage("img/${s.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
                 BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(12.dp)
                     .background(p.background.copy(alpha = .85f), RoundedCornerShape(50)).padding(horizontal = 12.dp))
@@ -224,7 +224,7 @@ fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit) {
         items(s.episodes, key = { it.id }) { e ->
             Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { openEpisode(e.id) }.padding(horizontal = 20.dp, vertical = 10.dp),
                 horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Box(Modifier.width(112.dp).aspectRatio(4f / 3f).clip(RoundedCornerShape(12.dp)).background(p.surfaceContainerHigh)) {
+                Box(Modifier.width(112.dp).aspectRatio(4f / 3f).shared("ep-${e.id}").clip(RoundedCornerShape(12.dp)).background(p.surfaceContainerHigh)) {
                     assetImage("img/${e.img}.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
                     val w = watched[e.id]?.first ?: 0.0
                     if (w > 0) Box(Modifier.align(androidx.compose.ui.Alignment.BottomStart).fillMaxWidth().padding(6.dp)) { Progress(w) }

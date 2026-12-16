@@ -202,7 +202,9 @@ private fun PrayHome(all: List<Prayers.Prayer>, themes: List<Pair<String, String
     val hour = Prayers.hourTheme(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
     val label = themes.toMap()
     fun of(t: String) = all.filter { t in it.themes && it.text.isNotEmpty() }
-    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 28.dp)) {
+    val top = androidx.compose.foundation.lazy.rememberLazyListState()
+    androidx.compose.foundation.layout.Box {
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), state = top, contentPadding = PaddingValues(bottom = 28.dp)) {
         item(key = "head") {
             androidx.compose.foundation.layout.Row(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 12.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text(tr("Pray"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
@@ -254,6 +256,8 @@ private fun PrayHome(all: List<Prayers.Prayer>, themes: List<Pair<String, String
                 }
             }
         }
+    }
+    TopTitle(tr("Pray"), remember { androidx.compose.runtime.derivedStateOf { top.firstVisibleItemIndex > 0 } }.value)
     }
 }
 

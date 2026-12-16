@@ -116,7 +116,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
             if (ep == null) { Row(Modifier.statusBarsPadding().padding(horizontal = 24.dp)) { BackLink(close = close, modifier = Modifier.weight(1f)); Bookmark(id) }; return@item }
             // the two Part 3 tools (profiles, matrix) have no cover: back link alone, no empty picture box
             if (ep.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp))
-            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).clipToBounds().background(p.surfaceContainerHigh)) {
+            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).shared("ep-${ep.id}").clipToBounds().background(p.surfaceContainerHigh)) {
                 // the picture drifts at half the speed of the page as you read on (parallax)
                 assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()
                     .graphicsLayer { if (state.firstVisibleItemIndex == 0) { translationY = state.firstVisibleItemScrollOffset * .5f } }) }

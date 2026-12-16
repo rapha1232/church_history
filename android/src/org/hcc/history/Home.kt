@@ -64,7 +64,7 @@ internal fun SeasonHero(open: (String) -> Unit) {
                 .tap(shape = RoundedCornerShape(24.dp)) { open(s.id) }) {
                 assetImage("img/${s.img}.webp", 2)?.let {
                     Image(it, contentDescription = null, contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize().graphicsLayer { translationX = (pager.currentPage - i + pager.currentPageOffsetFraction) * size.width / 3; scaleX = 1.12f; scaleY = 1.12f })
+                        modifier = Modifier.fillMaxSize().shared("season-${s.id}").graphicsLayer { translationX = (pager.currentPage - i + pager.currentPageOffsetFraction) * size.width / 3; scaleX = 1.12f; scaleY = 1.12f })
                 }
                 Box(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to Color.Black.copy(.15f), .45f to Color.Black.copy(.55f), 1f to Color.Black.copy(.92f))))
                 Column(Modifier.align(Alignment.BottomStart).padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {

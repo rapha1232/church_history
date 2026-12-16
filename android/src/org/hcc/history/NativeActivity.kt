@@ -1,5 +1,6 @@
 package org.hcc.history
 
+import androidx.compose.runtime.CompositionLocalProvider
 import android.content.Context
 import android.content.Intent
 import android.graphics.BitmapFactory
@@ -218,7 +219,9 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
             }
         },
     ) { pad ->
-        Box(Modifier.padding(pad)) {
+        @OptIn(androidx.compose.animation.ExperimentalSharedTransitionApi::class)
+        androidx.compose.animation.SharedTransitionLayout(Modifier.padding(pad)) { CompositionLocalProvider(LocalShared provides this,
+            LocalOpenKeys provides setOfNotNull(season?.let { "season-$it" }, episode?.let { "ep-" + it.substringBefore('~') })) {
             val search = { searching = true }
             // the tabs slide the way you move along the bar, with a short fade (Android shortens or drops it when animations are turned down)
             val kept = androidx.compose.runtime.saveable.rememberSaveableStateHolder()   // each tab keeps its scroll position when you come back to it
@@ -227,13 +230,13 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                 val ease = androidx.compose.animation.core.spring<androidx.compose.ui.unit.IntOffset>(dampingRatio = .9f, stiffness = 500f)
                 (androidx.compose.animation.slideInHorizontally(ease) { dir * it / 6 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220, 60)))
                     .togetherWith(androidx.compose.animation.slideOutHorizontally(ease) { -dir * it / 6 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(120)))
-            }) { t -> kept.SaveableStateProvider(t) { Opens { when (t) {
+            }) { t -> kept.SaveableStateProvider(t) { InVis(this) { Opens { when (t) {
                 0 -> Today(open, search) { tab = 1 }
                 1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 2 -> key(prayer) { PrayScreen(open, prayer) }
                 3 -> LibraryScreen({ episode = it }, open, search)
                 else -> YouScreen(open)
-            } } } }
+            } } } } }
             if (searching) {
                 BackHandler { searching = false }
                 SearchScreen(
@@ -242,21 +245,21 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
                 )
             }
-            Overlay(season, { season = null }) { id -> SeasonScreen(id, { episode = it }) { season = null } }
+            Overlay(season, { season = null }, { "season-$it" }) { id -> SeasonScreen(id, { episode = it }) { season = null } }
             androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
-            Overlay(episode, { episode = null }) { id -> EpisodeScreen(id, open) { episode = null } }
+            Overlay(episode, { episode = null }, { "ep-" + it.substringBefore('~') }) { id -> EpisodeScreen(id, open) { episode = null } }
             Overlay(tool, { tool = null }) { t ->
                 val go: (String) -> Unit = { h -> tool = null; open(h) }
                 toolArg = t.substringAfter('~', ""); TOOLS[t.substringBefore('~')]?.second?.invoke({ tool = null }, go)
             }
             person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
-        }
+        } }
     }
 }
 
 /** A screen over the tabs: it slides in, and the back gesture pulls it with the finger (shrinking a little, corners rounding) before it slides away. */
 @Composable
-private fun <T : Any> Overlay(v: T?, back: () -> Unit, content: @Composable (T) -> Unit) {
+private fun <T : Any> Overlay(v: T?, back: () -> Unit, owner: (T) -> String? = { null }, content: @Composable (T) -> Unit) {
     var last by remember { mutableStateOf(v) }
     if (v != null) last = v
     var pull by remember { androidx.compose.runtime.mutableFloatStateOf(0f) }   // 0..1, how far the back gesture has gone
@@ -267,15 +270,19 @@ private fun <T : Any> Overlay(v: T?, back: () -> Unit, content: @Composable (T) 
         finally { pull = 0f }
     }
     val spring = androidx.compose.animation.core.spring<androidx.compose.ui.unit.IntOffset>(dampingRatio = .88f, stiffness = 420f)
+    // a shared picture carries the motion, so the page itself only fades; otherwise it slides in
+    val grows = last?.let(owner) != null
     androidx.compose.animation.AnimatedVisibility(v != null,
-        enter = androidx.compose.animation.slideInHorizontally(spring) { it / 3 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(200)),
-        exit = androidx.compose.animation.slideOutHorizontally(spring) { it / 3 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(160))) {
+        enter = if (grows) androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220))
+            else androidx.compose.animation.slideInHorizontally(spring) { it / 3 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(200)),
+        exit = if (grows) androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(200))
+            else androidx.compose.animation.slideOutHorizontally(spring) { it / 3 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(160))) {
         val k by androidx.compose.animation.core.animateFloatAsState(pull, label = "pull")
         Box(Modifier.fillMaxSize().graphicsLayer {
             val s = 1f - .1f * k; scaleX = s; scaleY = s
             translationX = (if (fromLeft) 1 else -1) * k * size.width * .08f
             shape = androidx.compose.foundation.shape.RoundedCornerShape((28 * k).dp); clip = k > 0f
-        }) { last?.let { key(it) { Opens { content(it) } } } }
+        }) { last?.let { key(it) { InVis(this@AnimatedVisibility, owner(it)) { Opens { content(it) } } } } }
     }
 }
 
@@ -298,8 +305,10 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
         )
     }
     val p = MaterialTheme.colorScheme
+    val top = rememberScrollState()
+    androidx.compose.foundation.layout.Box {
     Column(
-        Modifier.fillMaxSize().background(p.background).statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
+        Modifier.fillMaxSize().background(p.background).statusBarsPadding().verticalScroll(top).padding(horizontal = 20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         Spacer(Modifier.height(12.dp))
@@ -383,6 +392,8 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
         }
 
         Spacer(Modifier.height(24.dp))
+    }
+    TopTitle(NativeActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), remember { androidx.compose.runtime.derivedStateOf { top.value > 220 } }.value)
     }
 }
 
