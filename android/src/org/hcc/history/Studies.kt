@@ -63,6 +63,29 @@ internal object StudyStore {
             it.optString("quote").ifEmpty { if (it.optString("note").isEmpty()) k?.optString(5).orEmpty() else "" }) }
         else -> Triple(it.optString("title").ifEmpty { Titles.of(c, it.optString("doc").ifEmpty { it.optString("council") }) }, it.optString("type").replaceFirstChar(Char::uppercase), it.optString("quote"))
     }
+    /** Slides for class mode, as js/navigation-studies.js present() builds them. */
+    fun slides(c: android.content.Context, st: JSONObject): List<Slide> = buildList {
+        add(Slide("Study", st.optString("title"), listOf(st.optString("overview"), st.optString("lead")).filter(String::isNotEmpty).joinToString("\n\n")))
+        for (sd in arr(st.optJSONArray("sides"))) { val items = arr(sd.optJSONArray("items")); val l = sd.optString("label")
+            add(Slide(l, l, "${items.size} " + if (items.size == 1) "piece of evidence" else "pieces of evidence"))
+            for (it in items) plain(c, it).let { (h, sub, body) -> add(Slide(l, h, listOf(body, it.optString("note")).filter(String::isNotEmpty).joinToString("\n\n"), sub)) } }
+        st.optJSONArray("qs")?.takeIf { it.length() > 0 }?.let { a -> add(Slide("Discussion", "Questions", list = (0 until a.length()).map(a::optString))) }
+    }
+    /** The study as Markdown (toMD) and as headed paragraphs for Word. */
+    fun md(c: android.content.Context, st: JSONObject) = buildString {
+        append("# ${st.optString("title")}\n\n"); if (st.optString("overview").isNotEmpty()) append(st.optString("overview") + "\n\n")
+        if (st.optString("lead").isNotEmpty()) append("## For the class\n\n${st.optString("lead")}\n\n")
+        st.optJSONArray("qs")?.takeIf { it.length() > 0 }?.let { a -> append("## Questions for discussion\n\n"); for (i in 0 until a.length()) append("${i + 1}. ${a.optString(i)}\n"); append("\n") }
+        for (sd in arr(st.optJSONArray("sides"))) { append("## ${sd.optString("label")}\n\n")
+            for (it in arr(sd.optJSONArray("items"))) plain(c, it).let { (h, sub, body) -> append("- **$h**" + (if (sub.isNotEmpty()) " ($sub)" else "") + "\n"); if (body.isNotEmpty()) append("  > $body\n"); if (it.optString("note").isNotEmpty()) append("  ${it.optString("note")}\n") }
+            append("\n") }
+    }
+    fun body(c: android.content.Context, st: JSONObject): Pair<String, List<Pair<Int, String>>> = st.optString("overview") to buildList {
+        if (st.optString("lead").isNotEmpty()) { add(2 to "For the class"); add(0 to st.optString("lead")) }
+        st.optJSONArray("qs")?.takeIf { it.length() > 0 }?.let { a -> add(2 to "Questions for discussion"); for (i in 0 until a.length()) add(0 to "${i + 1}. ${a.optString(i)}") }
+        for (sd in arr(st.optJSONArray("sides"))) { add(2 to sd.optString("label"))
+            for (it in arr(sd.optJSONArray("items"))) plain(c, it).let { (h, sub, b) -> add(3 to h + if (sub.isNotEmpty()) " ($sub)" else ""); if (b.isNotEmpty()) add(0 to b); if (it.optString("note").isNotEmpty()) add(0 to it.optString("note")) } }
+    }
     /** Where an item leads: its episode or Bible passage. */
     fun target(it: JSONObject): String = when (it.optString("type")) {
         "ep" -> it.optString("ep")
@@ -130,6 +153,8 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
     var rev by remember { mutableIntStateOf(0) }
     var adding by remember { mutableStateOf(-1) }
     var deleting by remember { mutableStateOf(false) }
+    var presenting by remember { mutableStateOf(false) }
+    if (presenting) Present(st.optString("title"), remember { StudyStore.slides(c, st) }) { presenting = false }
     var editing by remember { mutableStateOf("") }   // "title", "overview", "side<i>", "note<si>.<ii>"
     val sides = remember(rev) { StudyStore.arr(st.optJSONArray("sides")) }
     fun save() { st.put("updated", System.currentTimeMillis()); StudyStore.save(c, s); rev++ }
@@ -170,6 +195,7 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
                             if (sub.isNotEmpty()) Text(sub, style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                             if (body.isNotEmpty()) Text(body, style = MaterialTheme.typography.bodyLarge.copy(fontStyle = if (it.optString("type") == "note") FontStyle.Normal else FontStyle.Italic))
                             if (it.optString("note").isNotEmpty()) Text(it.optString("note"), style = MaterialTheme.typography.bodyMedium)
+                            if (it.optString("type") == "father") Auth.match(it.optString("author"), it.optString("work")).takeIf { k -> k.isNotEmpty() }?.let { k -> AuthBox(k) }
                             val n = items.size; val other = if (si == 0) 1 else 0
                             androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                                 @Composable fun A(l: String, desc: String = l, f: () -> Unit) = Text(l, style = MaterialTheme.typography.labelLarge, color = p.primary,
@@ -187,8 +213,18 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
             item(key = "a$si") { Text(tr("+ Add evidence"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { adding = si }.padding(vertical = 6.dp)) }
         }
         item {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 16.dp)) {
-                Pill("Delete study", Modifier.weight(1f)) { deleting = true }
+            // for a class (js/navigation-studies.js): notes and questions that go into Present and the files
+            Text(tr("FOR A CLASS"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 16.dp))
+            Text(st.optString("lead").ifEmpty { tr("+ Notes for the people you teach") }, style = MaterialTheme.typography.bodyMedium, color = if (st.optString("lead").isEmpty()) p.primary else p.onSurface,
+                modifier = Modifier.padding(top = 6.dp).clickable(role = Role.Button) { editing = "lead" })
+            val qs = st.optJSONArray("qs")?.let { a -> (0 until a.length()).map(a::optString) }.orEmpty()
+            Text(if (qs.isEmpty()) tr("+ Questions for discussion") else qs.mapIndexed { i, q -> "${i + 1}. $q" }.joinToString("\n"), style = MaterialTheme.typography.bodyMedium, color = if (qs.isEmpty()) p.primary else p.onSurface,
+                modifier = Modifier.padding(top = 6.dp).clickable(role = Role.Button) { editing = "qs" })
+            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 16.dp)) {
+                Pill("Present") { presenting = true }
+                Pill("Save as Word") { StudyStore.body(c, st).let { (sub, body) -> Export.share(c, Export.docx(c, st.optString("title"), sub, body), "application/vnd.openxmlformats-officedocument.wordprocessingml.document", st.optString("title")) } }
+                Pill("Share as Markdown") { c.startActivity(android.content.Intent.createChooser(android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/markdown").putExtra(android.content.Intent.EXTRA_SUBJECT, st.optString("title")).putExtra(android.content.Intent.EXTRA_TEXT, StudyStore.md(c, st)), null)) }
+                Pill("Delete study") { deleting = true }
             }
             Text(tr("Tap the title, the overview or a side’s name to change it. Verses and the Fathers can also be added from the Bible with “Add to study”."), style = MaterialTheme.typography.bodySmall,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
@@ -196,6 +232,9 @@ private fun Study(st: JSONObject, s: JSONObject, close: () -> Unit, open: (Strin
     }
     when {
         editing == "title" -> Ask("Rename the study", "Question or title", { editing = "" }, init = st.optString("title")) { st.put("title", it); editing = ""; save() }
+        editing == "lead" -> Ask("For a class", "Notes for the people you teach", { editing = "" }, multi = true, init = st.optString("lead")) { st.put("lead", it); editing = ""; save() }
+        editing == "qs" -> Ask("Questions for discussion", "One question a line", { editing = "" }, multi = true, init = st.optJSONArray("qs")?.let { a -> (0 until a.length()).joinToString("\n", transform = a::optString) }.orEmpty()) {
+            st.put("qs", JSONArray(it.lines().map(String::trim).filter(String::isNotEmpty))); editing = ""; save() }
         editing == "overview" -> Ask("Overview", "What the study asks, and why", { editing = "" }, multi = true, init = st.optString("overview")) { st.put("overview", it); editing = ""; save() }
         editing.startsWith("side") -> editing.removePrefix("side").toInt().let { i -> Ask("Rename the side", "Name", { editing = "" }, init = sides[i].optString("label")) { sides[i].put("label", it); editing = ""; save() } }
         editing.startsWith("note") -> editing.removePrefix("note").split(".").map(String::toInt).let { (si, ii) ->

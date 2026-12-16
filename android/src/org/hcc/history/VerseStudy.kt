@@ -297,6 +297,7 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                         var more by rememberSaveable(e.toString().hashCode()) { mutableStateOf(false) }
                         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Text(e.optString(2) + if (e.optString(5).isNotEmpty()) "  ·  " + (if (e.optString(6) == "w") "" else "lived ") + e.optString(5) else "", style = ty.titleSmall, fontWeight = FontWeight.SemiBold)
+                            AuthChip(e.optString(7))
                             Text(e.optString(3).replace(Regex("^Catena Aurea by Aquinas$"), "quoted in Aquinas, Catena Aurea (1262–64)") + if (e.optInt(1) != e.optInt(0)) " · on vv. ${e.optInt(0)}–${e.optInt(1)}" else "", style = ty.bodySmall, color = muted)
                             val t = e.optString(4)
                             Text(if (more || t.length <= 420) t else t.take(400).substringBeforeLast(' ') + " …", style = ty.bodyMedium)
