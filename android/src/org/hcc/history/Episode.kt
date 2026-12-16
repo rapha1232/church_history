@@ -47,6 +47,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
+import kotlinx.coroutines.launch
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -94,6 +96,15 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
                     .sortedWith(compareBy({ StudyX.BOOKORDER.indexOf(it[0]).let { i -> if (i < 0) 99 else i } }, { it[1].toInt() }, { it[2].toInt() })).toList()
                 if (ep != null && refs.size >= 2) all.indexOfFirst { it.optString("t") == "upnext" }.let { at -> (all as MutableList).add(if (at < 0) all.size else at,
                     JSONObject().put("t", "scrip").put("refs", JSONArray(refs.map { it.joinToString("~") }))) }
+                if (id == "ref-maronite") all.add(minOf(3, all.size), JSONObject().put("t", "widget").put("name", "maronite"))
+                // "Meanwhile in the world" (js/explore.js) and "Go further" (js/discover.js goFurther), before Up next
+                val at = all.indexOfFirst { it.optString("t") == "upnext" }.let { if (it < 0) all.size else it }
+                page.optJSONArray("yr")?.let { yr -> val lo = yr.optInt(0); val hi = yr.optInt(1)
+                    val w = try { JSONArray(Widgets.asset(c, "native/WORLD.json")) } catch (_: Exception) { JSONArray() }
+                    var ev = (0 until w.length()).map { w.getJSONArray(it) }.filter { it.optInt(0) in lo..hi }
+                    if (ev.size > 5) { val step = (ev.size - 1) / 4.0; ev = (0 until 5).map { ev[Math.round(it * step).toInt()] } }
+                    if (ev.isNotEmpty()) all.add(at, JSONObject().put("t", "world").put("lo", lo).put("hi", hi).put("ev", JSONArray(ev))) }
+                further(c, id, page, all)?.let { all.add(all.indexOfFirst { it.optString("t") == "upnext" }.let { if (it < 0) all.size else it }, it) }
                 all
             }
         }
@@ -124,10 +135,11 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     if (anchor.isNotEmpty()) LaunchedEffect(anchor) { blocks.indexOfFirst { it.optString("id") == anchor }.takeIf { it >= 0 }?.let { state.scrollToItem(it + 1) } }
     if (ep != null) LaunchedEffect(id) { snapshotFlow { (seen.coerceAtMost(1.0) * 20).toInt() }.collect { n -> kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { Series.setWatched(c, id, n / 20.0) } } }   // in steps of 5%, off the main thread
 
+    Box(Modifier.fillMaxSize()) {
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
             // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
-            if (ep == null) { Row(Modifier.statusBarsPadding().padding(horizontal = 24.dp)) { BackLink(close = close, modifier = Modifier.weight(1f)); Bookmark(id) }; return@item }
+            if (ep == null) { Row(Modifier.statusBarsPadding().padding(horizontal = 24.dp), verticalAlignment = Alignment.CenterVertically) { BackLink(close = close, modifier = Modifier.weight(1f)); Bookmark(id); PageMenu(id, null, blocks) }; return@item }
             // the two Part 3 tools (profiles, matrix) have no cover: back link alone, no empty picture box
             if (ep.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp))
             else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).shared("ep-${ep.id}").clipToBounds().background(p.surfaceContainerHigh)) {
@@ -141,13 +153,31 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
             Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
-                    Bookmark(id)
+                    Bookmark(id); PageMenu(id, ep, blocks)
                 }
                 Text(ep.title, style = MaterialTheme.typography.displaySmall)
                 // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
         items(blocks, contentType = { it.optString("t") }) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor) { Block(b, openHere) } } }
+    }
+    // the year being read, as a chip; a tap lists the dates in the episode to jump to (js/cast-maps-notebook.js trail)
+    val years = remember(blocks) { blocks.withIndex().filter { it.value.has("y") }.map { it.index to it.value.optInt("y") } }
+    if (ep != null && years.size >= 2) {
+        val cur by remember { derivedStateOf { if (state.firstVisibleItemIndex == 0) null else years.lastOrNull { it.first < state.firstVisibleItemIndex }?.second } }
+        var rail by remember { mutableStateOf(false) }
+        val scope = androidx.compose.runtime.rememberCoroutineScope()
+        fun fy(y: Int) = if (y < 0) "${-y} BC" else "$y"
+        androidx.compose.animation.AnimatedVisibility(cur != null, Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(12.dp), enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
+            Box {
+                Text(fy(cur ?: 0) + "  ▾", style = MaterialTheme.typography.labelLarge, modifier = Modifier.clip(RoundedCornerShape(50)).background(p.surfaceContainerHigh).clickable(role = Role.Button) { rail = true }.padding(horizontal = 14.dp, vertical = 8.dp))
+                androidx.compose.material3.DropdownMenu(rail, { rail = false }) {
+                    val uniq = years.distinctBy { it.second }.let { l -> if (l.size > 14) (0 until 14).map { l[it * l.size / 14] } else l }
+                    uniq.forEach { (i, y) -> androidx.compose.material3.DropdownMenuItem(text = { Text(fy(y), fontWeight = if (y == cur) FontWeight.SemiBold else null) }, onClick = { rail = false; scope.launch { state.animateScrollToItem(i + 1) } }) }
+                }
+            }
+        }
+    }
     }
     person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
     marking?.let { t -> MarkSheet(id, t, noteList.firstOrNull { t.contains(it.optString("text")) }) { marking = null; rev++ } }
@@ -268,7 +298,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
                 }
             }
         }
-        "widget" -> Widget(b.optString("name"))
+        "widget" -> Widget(b.optString("name"), open)
         "plan" -> FloorPlan(b)
         "defs" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val a = b.getJSONArray("items")
@@ -276,6 +306,22 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
                 Text(runs(o.getJSONArray("term"), p, open), style = type.titleLarge)
                 children(o.getJSONArray("blocks"), open)
             }
+        }
+        "world" -> Card {
+            val ev = b.getJSONArray("ev"); fun fy(y: Int) = if (y < 0) "${-y} BC" else "$y"
+            Text(tr("Meanwhile in the world") + " · " + fy(b.optInt("lo")) + "–" + fy(b.optInt("hi")), style = type.titleMedium)
+            for (i in 0 until ev.length()) ev.getJSONArray(i).let { w -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(fy(w.optInt(0)), style = type.labelLarge, color = p.primary, modifier = Modifier.width(64.dp))
+                Column(Modifier.weight(1f)) { Text(w.optString(1), style = type.bodyMedium); Text(w.optString(2), style = type.bodySmall, color = p.onSurfaceVariant) } } }
+        }
+        "further" -> Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(tr("Go further"), style = type.titleLarge)
+            b.optJSONArray("people")?.let { pp -> androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (i in 0 until pp.length()) pp.getJSONArray(i).let { x -> Pill(x.getString(1)) { open(x.getString(0)) } } } }
+            b.optJSONArray("go")?.let { g -> androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (i in 0 until g.length()) g.getJSONArray(i).let { x -> Pill(x.getString(1)) { open(x.getString(0)) } } } }
+            b.optJSONArray("links")?.let { l -> for (i in 0 until l.length()) l.getJSONArray(i).let { x -> Card(onClick = { open(x.getString(0)) }) {
+                Text(tr(x.getString(1)), style = type.titleSmall); Text(tr(x.getString(2)), style = type.bodySmall, color = p.onSurfaceVariant) } } }
         }
         "scrip" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val c = LocalContext.current; val refs = b.getJSONArray("refs")
@@ -344,6 +390,9 @@ private fun MarkSheet(art: String, text: String, old: JSONObject?, done: () -> U
                         .clickable(role = Role.RadioButton, onClickLabel = mapOf("y" to "Yellow", "g" to "Green", "b" to "Blue", "p" to "Pink")[k]) { col = k }) }
                 }
                 androidx.compose.material3.OutlinedTextField(note, { note = it }, label = { Text(tr("Note (optional)")) }, modifier = Modifier.fillMaxWidth())
+                // a quote card that names where the words come from (js/quote-cards.js)
+                Text(tr("Share as a quote card"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary, modifier = Modifier.clickable(role = Role.Button) {
+                    val e = Series.episode(c, art); Export.share(c, Export.card(c, text, "", e?.title ?: Titles.of(c, art), listOfNotNull(e?.label, Export.SITE).joinToString(" · ")), "image/png") }.padding(vertical = 6.dp))
             }
         },
         confirmButton = { androidx.compose.material3.TextButton({ save(true) }) { Text(tr("Save")) } },
@@ -416,8 +465,28 @@ private fun GlossaryCard(g: JSONArray, close: () -> Unit, open: (String) -> Unit
 
 /** A page script drawn natively (build_native.py's WIDGETS). */
 @Composable
-private fun Widget(name: String) {
+private fun Widget(name: String, open: (String) -> Unit) {
     when (name) {
+        // today's Maronite celebration and readings, the next Sunday's, and this year's seasons (js/maronite.js)
+        "maronite" -> {
+            val c = LocalContext.current; val p = MaterialTheme.colorScheme; val ty = MaterialTheme.typography
+            val today = remember { OfficeCal.today() }
+            val days = remember { listOfNotNull(Lect.day(c, "maro", today)?.let { "Today" to (today to it) },
+                (1..7).map { today + it }.firstOrNull { OfficeCal.dow(it) == 0 }?.let { d -> Lect.day(c, "maro", d)?.let { "Next Sunday" to (d to it) } }) }
+            val seasons = remember { Lect.maroSeasons(c, OfficeCal.ymd(today)[0]) }
+            val fmt = { d: Int -> OfficeCal.ymd(d).let { java.text.DateFormat.getDateInstance(java.text.DateFormat.MEDIUM).format(Feasts.date(it[0], it[1], it[2]).time) } }
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                if (days.isEmpty()) Text(tr("The Maronite calendar data covers 2023 to 2040."), style = ty.bodyMedium, color = p.onSurfaceVariant)
+                days.forEach { (l, x) -> val (d, day) = x; Card(onClick = { open("ref-readings~maro") }) {
+                    Text(tr(l).uppercase() + " · " + fmt(d), style = ty.labelMedium, color = p.onSurfaceVariant)
+                    Text(day.title.ifEmpty { "—" }, style = ty.titleMedium); day.meta.firstOrNull()?.let { Text(it, style = ty.bodySmall, color = p.primary) }
+                    day.rows.forEach { (k, r) -> Text("$k: $r", style = ty.bodyMedium) }
+                    if (day.also.isNotEmpty()) Text(day.alsoLabel + ": " + day.also, style = ty.bodySmall, color = p.onSurfaceVariant)
+                } }
+                if (seasons.isNotEmpty()) Card { Text(tr("This year's seasons"), style = ty.titleSmall)
+                    seasons.forEach { (n, ds) -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Text(n, style = ty.bodyMedium, modifier = Modifier.weight(1f)); Text(ds.joinToString(", ") { fmt(it) }, style = ty.bodySmall, color = p.onSurfaceVariant) } } }
+            }
+        }
         "easter" -> {
             val p = MaterialTheme.colorScheme
             var y by remember { mutableStateOf(java.util.Calendar.getInstance().get(java.util.Calendar.YEAR)) }
@@ -498,3 +567,59 @@ private fun FloorPlan(b: JSONObject) {
     }
 }
 
+
+/** "Go further" at the end of a page (js/discover.js goFurther): the people in it, where the Church was then, the period on the
+ *  timeline, and the tools that go with its topics (or, for a reference page, with the page). */
+private fun further(c: android.content.Context, id: String, page: JSONObject, all: List<JSONObject>): JSONObject? {
+    val isEp = Series.episode(c, id) != null
+    if (!isEp && !Regex("^ref-|^bible-").containsMatchIn(id)) return null
+    val F = try { JSONObject(Widgets.asset(c, "native/FEATURES.json")) } catch (_: Exception) { return null }
+    val list = F.optJSONArray("list") ?: JSONArray(); val byId = (0 until list.length()).associate { list.getJSONArray(it).let { r -> r.getString(0) to r } }
+    val ids = LinkedHashSet<String>()
+    if (isEp) page.optJSONArray("topics")?.let { t -> for (i in 0 until t.length()) F.optJSONObject("topic")?.optJSONArray(t.getString(i))?.let { a -> for (j in 0 until a.length()) ids += a.getString(j) } }
+    else F.optJSONObject("related")?.optJSONArray(id)?.let { a -> for (j in 0 until a.length()) ids += a.getString(j) }
+    val links = ids.filter { it != id }.mapNotNull { k -> byId[k]?.let { r -> JSONArray().put(Features.go(k) ?: k).put(r.getString(2)).put(r.getString(3)) } }.take(5)
+    val out = JSONObject().put("t", "further")
+    if (isEp) {
+        all.firstOrNull { it.optString("t") == "cast" }?.optJSONArray("people")?.let { pp -> out.put("people", JSONArray((0 until minOf(10, pp.length())).map { pp.getJSONObject(it).let { x -> JSONArray().put(x.optString("id")).put(x.optString("name")) } })) }
+        val yr = Regex("-?\\d+").find(page.optString("period").replace("BC", "-"))?.value?.toIntOrNull()
+        out.put("go", JSONArray(listOfNotNull(yr?.takeIf { it >= 30 }?.let { JSONArray().put("ref-spread~${minOf(2000, it)}").put(L10n.tr(c, "Where the Church was in") + " $it") }, JSONArray().put("ref-zoom").put(L10n.tr(c, "This period on the timeline")))))
+    }
+    if (links.isNotEmpty()) out.put("links", JSONArray(links))
+    return if (out.length() > 1) out else null
+}
+
+/** The page's ⋯: cite it, share it, save it as Word or PDF (js/cite.js, print.js, docx.js). */
+@Composable
+private fun PageMenu(id: String, ep: Series.Episode?, blocks: List<JSONObject>) {
+    val c = LocalContext.current
+    var menu by remember { mutableStateOf(false) }
+    var citing by remember { mutableStateOf(false) }
+    val title = ep?.title ?: blocks.firstOrNull { it.optString("t") == "h" }?.optJSONArray("runs")?.let { a -> (0 until a.length()).joinToString("") { a.getJSONObject(it).optString("text") } } ?: Titles.of(c, id)
+    val part = ep?.let { e -> Series.season(c, e.season)?.let { "${it.label}: ${it.title}" } }.orEmpty()
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    fun save(kind: String) = scope.launch { val f = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { val body = Export.text(blocks)
+        if (kind == "docx") Export.docx(c, title, part, body) else Export.pdf(c, title, part, body) }
+        Export.share(c, f, if (kind == "docx") "application/vnd.openxmlformats-officedocument.wordprocessingml.document" else "application/pdf", title) }
+    Box {
+        Text("⋯", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary, modifier = Modifier.clip(RoundedCornerShape(50)).clickable(role = Role.Button) { menu = true }.padding(horizontal = 12.dp, vertical = 4.dp))
+        androidx.compose.material3.DropdownMenu(menu, { menu = false }) {
+            listOf("Cite this page" to { citing = true },
+                "Share" to { c.startActivity(android.content.Intent.createChooser(android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain").putExtra(android.content.Intent.EXTRA_SUBJECT, title)
+                    .putExtra(android.content.Intent.EXTRA_TEXT, "$title — ${Export.SITE}\n${Export.WEB}#$id"), null)) },
+                "Save as Word" to { save("docx"); Unit }, "Save as PDF or print" to { save("pdf"); Unit }).forEach { (l, f) ->
+                androidx.compose.material3.DropdownMenuItem(text = { Text(tr(l)) }, onClick = { menu = false; f() }) }
+        }
+    }
+    if (citing) {
+        val cm = androidx.compose.ui.platform.LocalClipboardManager.current
+        androidx.compose.material3.AlertDialog(onDismissRequest = { citing = false }, confirmButton = { androidx.compose.material3.TextButton({ citing = false }) { Text(tr("Done")) } },
+            title = { Text(tr("Cite this page")) }, text = { Column(Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Export.cite(title, part, id).forEach { (k, v) -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) { Text(k, style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+                        Text(tr("Copy"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary, modifier = Modifier.clickable(role = Role.Button) {
+                            cm.setText(androidx.compose.ui.text.AnnotatedString(v)); android.widget.Toast.makeText(c, L10n.tr(c, "Copied"), android.widget.Toast.LENGTH_SHORT).show() }.padding(6.dp)) }
+                    Text(v, style = MaterialTheme.typography.bodySmall.copy(fontFamily = if (k == "BibTeX") androidx.compose.ui.text.font.FontFamily.Monospace else null)) } }
+            } })
+    }
+}

@@ -75,6 +75,48 @@ for _pf in sorted(glob.glob(A + 'native/pages/*.json')) + sorted(glob.glob(A + '
             for _x in range(_v, min(_v2, _v + 200) + 1):
                 if _x not in _vs: _vs.append(_x)
 json.dump(_refidx, open(A + 'native/REFIDX.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# the dates in an episode (js/cast-maps-notebook.js firstYear): each top-level block's first year, as "y", for the dates
+# rail and the year chip; and the span it covers ("yr"), for "Meanwhile in the world" (js/explore.js, data/WORLD.json)
+_YR = re.compile(r'(?:\b(?:in|by|from|until|till|after|before|since|c\.|ca\.|AD|around|circa|of)\s+(?:the\s+(?:year\s+)?)?|\(|–|-|,\s)(\d{2,4})(?:\s*(BC|BCE|AD|CE))?(?=[\s.,;:)\]–-]|$)')
+_Y_NOUN = re.compile(r'^(?:\s+(?:[A-Z]?[a-z]+\s+)?(?:bishops|books|years|people|km|members|percent|million|thousand|men|monks|copies|words|chapters|canons|signatories|delegates|churches|martyrs|servants|names|lines|letters|pages|soldiers|days|times|cities|dioceses|manuscripts|clergy|priests)\b|%|,\d|\.\d)', re.I)
+_Y_PRE = re.compile(r'(?:chapter|ch\.|canons?|vol\.|pp?\.|no\.|Psalm|Genesis|Exodus|Matthew|Mark|Luke|John|Acts|Romans|Corinthians|Galatians|Hebrews|Isaiah|article|art\.|session|book|letter|epistle|homily|sermon|§|number|figure|about|some|over|nearly|perhaps|roughly|approximately|least|than|DH|Novel|Gaius|Antiquities|Tanner)\W{0,3}$', re.I)
+_Y_BIB = re.compile(r'(ANF|NPNF|Trans\.|Press|Oxford|Cambridge|Chicago|Princeton|Leiden|Turnhout|Wiesbaden|Brunswick|Harvard|Clarendon|Brepols|Zeitschrift|ed\.|eds\.|edition)', re.I)
+_Y_SCHOLAR = re.compile(r'(?:[A-Z][a-z]+,\s*$|["”\'’]\s*,?\s*\(?$|(?:thesis|research|category|model|construct|study|book|term)\W*\($|\s,\s*$)')
+def _first_year(t):
+    for m in _YR.finditer(t):
+        y, era = int(m.group(1)), m.group(2); ns = t.find(m.group(1), m.start())
+        pre, post = t[max(0, ns - 30):ns], t[m.end():m.end() + 26]
+        if _Y_PRE.search(re.sub(r'[( –-]+$', '', t[max(0, ns - 18):ns])): continue
+        if _Y_BIB.search(t[max(0, ns - 40):ns]): continue
+        if re.search(r'\d[,.:]\s*\d*\s*[–-]?\s*$', pre): continue
+        if y >= 1800 and (re.search(r"[A-Z][a-zA-Zé'’]+\s*\($|[A-Z][a-z]+'s [A-Z][^()]{0,30}\($", pre) or _Y_SCHOLAR.search(pre)): continue
+        if _Y_NOUN.search(post): continue
+        if era and era.startswith('B'): y = -y
+        if y > 2026 or y == 0 or (0 < y < 30 and not era): continue
+        if 0 < y < 100 and not era and not re.match(r'^\s*[–-]\s*\d', post) and not re.search(r'(c\.|AD)\s*$', pre): continue
+        return y
+    return None
+def _plain(o):
+    if isinstance(o, dict):
+        if 'text' in o and not o.get('t'): return '' if any(k in o for k in ('fn', 'ev', 'gl', 'person', 'doc')) else o['text']
+        return ' '.join(_plain(v) for k, v in o.items() if k in ('runs', 'blocks', 'items', 'rows'))
+    if isinstance(o, list): return ''.join(_plain(x) if isinstance(x, dict) and 'text' in x and not x.get('t') else ' ' + _plain(x) for x in o)
+    return ''
+for _pf in sorted(glob.glob(A + 'native/pages/*.json')):
+    _pg = json.load(open(_pf, encoding='utf-8'))
+    if not _pg.get('ep'): continue
+    _ys = []
+    for _bl in _pg['blocks']:
+        if _bl.get('t') in ('p', 'list', 'quote', 'table') or (_bl.get('t') == 'h' and _bl.get('level') == 3) or (_bl.get('t') == 'box' and _bl.get('kind') == 'deeper'):
+            _y = _first_year(re.sub(r'\s+', ' ', _plain(_bl)))
+            if _y is not None: _bl['y'] = _y; _ys.append(_y)
+    if len(_ys) >= 2:
+        _ys.sort(); _lo, _hi = _ys[int(len(_ys) * .15)], _ys[min(len(_ys) - 1, int(len(_ys) * .85))]
+        if _hi - _lo < 40: _mid = (_lo + _hi) / 2; _lo, _hi = round(_mid - 40), round(_mid + 40)
+        _pg['yr'] = [_lo, _hi]
+    json.dump(_pg, open(_pf, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+shutil.copy(R + 'src/data/WORLD.json', A + 'native/WORLD.json')
 for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json', 'BIBX2.json', 'PARALLELS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 # "how the churches read this" for the verse study: BIBX.json's panels and their quotations (tools/passages.py)
@@ -181,7 +223,11 @@ _ds = open(R + 'src/js/discover.js', encoding='utf-8').read()
 _fa = _ds.index('var FEATURES = ['); _fb = _ds.index('];', _fa)
 _fe = json.loads(re.sub(r',\s*\]', ']', re.sub(r'/\*.*?\*/', '', _ds[_fa + len('var FEATURES = '):_fb + 1], flags=re.S)))
 _fg = json.loads(re.search(r'var G = (\[[^\]]*\]);', _ds).group(1))
-json.dump({'groups': _fg, 'list': _fe}, open(A + 'native/FEATURES.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+def _jsobj(name):
+    a = _ds.index('var ' + name + ' = {'); b = _ds.index('};', a)
+    src = _ds[a + len('var ' + name + ' = '):b + 1]
+    return json.loads(re.sub(r'([{,]\s*)([A-Za-z][\w]*)\s*:', r'\1"\2":', src))
+json.dump({'groups': _fg, 'list': _fe, 'topic': _jsobj('BY_TOPIC'), 'related': _jsobj('RELATED')}, open(A + 'native/FEATURES.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 # the interactive timeline (js/look.js collect): [lane, from, to, title, gloss, address, disputed] for episodes, New Testament
 # books (when written, from the book introductions), councils, people, the spread of the faith and dated events

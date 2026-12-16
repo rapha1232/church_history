@@ -167,6 +167,10 @@ fun FathersScreen(close: () -> Unit, open: (String) -> Unit) {
                         if (shown) fn.forEachIndexed { i, f -> Text(buildAnnotatedString { append("${i + 1}. "); append(Texts.para(f, link, open) {}) }, style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) }
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Pill("Share card") {
+                            val text = paras.joinToString(" ") { Texts.para(it, link, {}, {}).text.replace(Regex("\\s+"), " ") }
+                            Export.share(c, Export.card(c, text, m.optString("author"), Texts.cite(m, n), "trans. ${m.optString("tr")}; ${m.optString("ed")}"), "image/png")
+                        }
                         Pill("Share") {
                             val text = paras.joinToString(" ") { Texts.para(it, link, {}, {}).text.replace(Regex("\\s+"), " ") }.let { if (it.length > 1200) it.take(1200).substringBeforeLast(' ') + " …" else it }
                             c.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain")
