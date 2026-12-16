@@ -1,6 +1,9 @@
 package org.hcc.history
 
 import androidx.compose.ui.graphics.Color
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
+import org.json.JSONArray
 import androidx.compose.animation.animateContentSize
 import android.content.Context
 import androidx.compose.foundation.background
@@ -82,7 +85,7 @@ object BiblePlace {
 /** One paragraph (or one line of poetry) with each verse's place in the text, to find the verse that was tapped. */
 private class Para(val text: AnnotatedString, val starts: List<Pair<Int, Int>>)
 
-private fun paras(verses: List<Bible.Verse>, poetry: Boolean, num: SpanStyle, mark: (Int) -> JSONObject? = { null }): List<Para> {
+private fun paras(verses: List<Bible.Verse>, poetry: Boolean, num: SpanStyle, mark: (Int) -> JSONObject? = { null }, red: (Int) -> JSONArray? = { null }, reading: Int = 0, redCol: Color = Color.Unspecified, readCol: Color = Color.Unspecified): List<Para> {
     val out = ArrayList<Para>()
     var cur = ArrayList<Bible.Verse>()
     fun flush() {
@@ -97,11 +100,16 @@ private fun paras(verses: List<Bible.Verse>, poetry: Boolean, num: SpanStyle, ma
                 val at = length
                 // [words] are words the translators supplied, printed in italics (as on the page, js/bible.js fmt)
                 var i = 0
+                val gone = Regex("\\[([^\\]]{1,80})]").findAll(v.text).flatMap { sequenceOf(it.range.first, it.range.last) }.toList()
+                fun out(raw: Int) = at + raw.coerceIn(0, v.text.length) - gone.count { it < raw }
                 Regex("\\[([^\\]]{1,80})]").findAll(v.text).forEach { m ->
                     append(v.text.substring(i, m.range.first)); withStyle(SpanStyle(fontStyle = FontStyle.Italic)) { append(m.groupValues[1]) }; i = m.range.last + 1
                 }
                 append(v.text.substring(i))
                 NOTE_HL[mk?.optString("h")]?.let { addStyle(SpanStyle(background = it.copy(alpha = .45f)), at, length) }
+                // the words of Jesus in red (bible/wj.js: character ranges in the verse), and the verse being read aloud
+                red(v.n)?.let { r -> for (k in 0 until r.length()) r.optJSONArray(k)?.let { x -> val a0 = out(x.optInt(0)); val a1 = out(x.optInt(1)); if (a1 > a0) addStyle(SpanStyle(color = redCol), a0, minOf(a1, length)) } }
+                if (v.n == reading) addStyle(SpanStyle(background = readCol), at, length)
                 if (mk?.optString("n").orEmpty().isNotEmpty()) withStyle(num) { append(" ✎") }
                 append(" ")
             }
@@ -141,7 +149,24 @@ fun BibleScreen(open: (String) -> Unit) {
     val num = SpanStyle(fontSize = 0.62.em, fontWeight = FontWeight.SemiBold, color = p.primary, baselineShift = BaselineShift.Superscript)
     var notesRev by remember { mutableStateOf(0) }
     val notes = remember(notesRev) { VerseNotes.all(c) }
-    val list = remember(verses, notes) { verses?.let { paras(it, book.code in Bible.POETRY, num) { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) } } }
+    var red by remember { mutableStateOf(c.getSharedPreferences("bible", 0).getBoolean("red", false)) }
+    val wj = remember(red, ed.id) { if (red) (BibleData.js(c, "bible/wj.js") as? JSONObject)?.let { it.optJSONObject(ed.id) ?: it.optJSONObject(Bible.editions(c).firstOrNull { e -> e.id == ed.id }?.books?.firstOrNull { b -> b.code == book.code }?.src ?: "") } else null }
+    val reading = ReadAloud.at.intValue.let { i -> ReadAloud.where.getOrNull(i)?.takeIf { ReadAloud.on.value && ReadAloud.book == "${ed.id}~${book.code}" && it[0] == ch }?.get(1) ?: 0 }
+    val redCol = Color(0xFFB3261E); val readCol = p.primary.copy(alpha = .16f)
+    val list = remember(verses, notes, wj, reading) { verses?.let { paras(it, book.code in Bible.POETRY, num, { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) },
+        { v -> wj?.optJSONArray("${book.code}$ch:$v") }, reading, redCol, readCol) } }
+    // reading aloud goes on into the next chapters: the page follows it
+    LaunchedEffect(ReadAloud.at.intValue) { ReadAloud.where.getOrNull(ReadAloud.at.intValue)?.let { w -> if (ReadAloud.on.value && ReadAloud.book == "${ed.id}~${book.code}" && w[0] != ch) go(ed, book, w[0]) } }
+    val scope = rememberCoroutineScope()
+    fun listen() = scope.launch {
+        val items = withContext(Dispatchers.IO) { (ch..book.chapters).flatMap { n -> Bible.chapter(c, book, n).orEmpty().map { v -> Triple(n, v.n, v.text.replace("[", "").replace("]", "")) } } }
+        if (items.isEmpty()) return@launch
+        ReadAloud.where = items.map { intArrayOf(it.first, it.second) }; ReadAloud.book = "${ed.id}~${book.code}"
+        ReadAloud.queue = ReadAloud.Queue(items.map { arrayOf("${book.name} ${it.first}:${it.second}", it.third) })
+        ReadAloud.lang = mapOf("arb" to "ar", "rv1909" to "es", "lsg1910" to "fr", "bpm" to "pt", "lxxg" to "el", "lxx" to "el", "vul" to "la")[ed.id] ?: "en"
+        ReadAloud.labels = arrayOf(L10n.tr(c, "Pause"), L10n.tr(c, "Play"), L10n.tr(c, "Stop"), L10n.tr(c, "Listening"))
+        ReadAloud.on.value = true; ReadAloud.send(c, "play")
+    }
     var verseSheet by remember { mutableStateOf(0) }
     var studying by remember { mutableStateOf(0) }
     val scroll = rememberLazyListState()
@@ -157,6 +182,9 @@ fun BibleScreen(open: (String) -> Unit) {
                 var menu by remember { mutableStateOf(false) }
                 Pill("⋯") { menu = true }
                 androidx.compose.material3.DropdownMenu(menu, { menu = false }) {
+                    androidx.compose.material3.DropdownMenuItem(text = { Text("🔊  " + tr("Listen")) }, onClick = { menu = false; listen() })
+                    androidx.compose.material3.DropdownMenuItem(text = { Text((if (red) "✓  " else "") + tr("Words of Jesus in red")) }, onClick = { menu = false; red = !red; c.getSharedPreferences("bible", 0).edit().putBoolean("red", red).apply() })
+                    androidx.compose.material3.HorizontalDivider()
                     listOf("bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
                         "bible-harmony" to "Gospel harmony", "bible-psalter" to "Psalter", "ref-plans" to "Bible reading plans", "ref-notebook" to "Your Bible highlights and notes",
                         "bible-canon" to "Canon", "bible-maps" to "Bible maps", "bible-dcnt" to "The deuterocanon in the New Testament").forEach { (k, l) ->
@@ -165,11 +193,31 @@ fun BibleScreen(open: (String) -> Unit) {
                 }
             }
         }
+        if (ReadAloud.on.value) Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp).background(p.surfaceContainerHigh, RoundedCornerShape(50)).padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(if (ReadAloud.isPlaying.value) "❚❚" else "▶", style = MaterialTheme.typography.titleMedium, color = p.primary, modifier = Modifier.tap { ReadAloud.send(c, if (ReadAloud.isPlaying.value) "pause" else "resume"); ReadAloud.isPlaying.value = !ReadAloud.isPlaying.value }.padding(10.dp))
+            Text(ReadAloud.queue.label(ReadAloud.at.intValue.coerceAtLeast(0)), style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+            Text("${ReadAloud.rate}×".replace(".0×", "×"), style = MaterialTheme.typography.labelLarge, modifier = Modifier.tap {
+                ReadAloud.rate = listOf(.75f, 1f, 1.25f, 1.5f).let { r -> r[(r.indexOf(ReadAloud.rate) + 1) % r.size] }; if (ReadAloud.isPlaying.value) ReadAloud.send(c, "play") }.padding(10.dp))
+            Text("✕", style = MaterialTheme.typography.titleMedium, color = p.onSurfaceVariant, modifier = Modifier.tap { ReadAloud.send(c, "stop") }.padding(10.dp))
+        }
         LazyColumn(state = scroll, contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 24.dp), modifier = Modifier.weight(1f)) {
             item {
                 Text(ch.toString(), style = MaterialTheme.typography.displaySmall.copy(fontSize = 64.sp, lineHeight = 72.sp), color = p.primary,
                     textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 8.dp, bottom = 4.dp))
             }
+            // the book's introduction, folded, at its first chapter (js/bible.js introCard)
+            if (ch == 1) BibleData.json(c, "native/BIBX.json").optJSONObject("intro")?.let { it.optJSONArray(book.code) ?: it.optJSONArray(mapOf("ESG" to "EST", "DNG" to "DAN")[book.code] ?: "") }?.let { x -> item {
+                var openI by remember { mutableStateOf(false) }
+                Column(Modifier.fillMaxWidth().padding(vertical = 8.dp).background(p.surfaceContainer, RoundedCornerShape(16.dp)).tap(shape = RoundedCornerShape(16.dp)) { openI = !openI }.padding(16.dp).animateContentSize()) {
+                    Text((if (openI) "− " else "+ ") + tr("About") + " " + book.name, style = MaterialTheme.typography.titleSmall, color = p.primary)
+                    if (openI) {
+                        listOf("Tradition" to 0, "Scholarship" to 1, "Date" to 2).forEach { (l, k) -> Text(tr(l).uppercase(), style = MaterialTheme.typography.labelSmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp)); Text(x.optString(k), style = MaterialTheme.typography.bodyMedium) }
+                        Text(x.optString(3), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 8.dp))
+                        Text(tr("In") + " " + eds.filter { e -> e.books.any { it.code == book.code } }.joinToString(" · ") { it.short }, style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+                    }
+                }
+            } }
             when {
                 verses == null && list == null -> item { Spacer(Modifier.height(200.dp)) }
                 list.isNullOrEmpty() -> item {

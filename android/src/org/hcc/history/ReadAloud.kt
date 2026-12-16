@@ -56,7 +56,17 @@ class ReadAloud : Service(), TextToSpeech.OnInitListener {
             return a.toString()
         }
         fun state(): String = JSONObject().put("on", self?.get() != null).put("playing", playing).put("i", queue.i).toString()
-        internal fun tell(ev: String, i: Int) { page?.get()?.js("HCCListen&&HCCListen._nat", JSONObject().put("ev", ev).put("i", i).toString()) }
+        /** for the native Bible: the place of each item ([chapter, verse]), the item being read, and whether reading is on */
+        @Volatile var where: List<IntArray> = emptyList()
+        @Volatile var book = ""
+        val at = androidx.compose.runtime.mutableIntStateOf(-1)
+        val on = androidx.compose.runtime.mutableStateOf(false)
+        val isPlaying = androidx.compose.runtime.mutableStateOf(false)
+        private val ui = Handler(Looper.getMainLooper())
+        internal fun tell(ev: String, i: Int) {
+            ui.post { when (ev) { "at" -> { at.intValue = i; on.value = true; isPlaying.value = true }; "play" -> isPlaying.value = true; "stop", "end", "error" -> { on.value = false; isPlaying.value = false; at.intValue = -1 } } }
+            page?.get()?.js("HCCListen&&HCCListen._nat", JSONObject().put("ev", ev).put("i", i).toString())
+        }
     }
 
     /** the verses to read and where we are; pure, so it can be unit-tested */
@@ -127,6 +137,7 @@ class ReadAloud : Service(), TextToSpeech.OnInitListener {
     private fun next() { queue.i++; speak() }
 
     private fun pause() {
+        ui.post { isPlaying.value = false }
         playing = false; tts?.stop(); dropFocus(); unlock()
         tell("pause", queue.i); notifyNow()
         if (Build.VERSION.SDK_INT >= 24) stopForeground(STOP_FOREGROUND_DETACH)
@@ -181,7 +192,7 @@ class ReadAloud : Service(), TextToSpeech.OnInitListener {
             nm.createNotificationChannel(NotificationChannel(CH, labels.getOrElse(3) { "Listening" }, NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) })
         val b = if (Build.VERSION.SDK_INT >= 26) Notification.Builder(this, CH) else @Suppress("DEPRECATION") Notification.Builder(this)
         fun pi(a: String, n: Int) = PendingIntent.getService(this, n, Intent(this, ReadAloud::class.java).setAction(a), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+        val open = PendingIntent.getActivity(this, 0, Intent(this, NativeActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         @Suppress("DEPRECATION")
         return b.setSmallIcon(R.drawable.ic_stat).setContentTitle(queue.label(queue.i)).setContentIntent(open).setOngoing(playing).setOnlyAlertOnce(true)
             .setShowWhen(false).setCategory(Notification.CATEGORY_TRANSPORT).setVisibility(Notification.VISIBILITY_PUBLIC)

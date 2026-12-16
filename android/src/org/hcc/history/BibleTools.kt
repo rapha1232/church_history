@@ -47,6 +47,19 @@ internal object BibleData {
     /** "MAT28:19", "MAT3:16-17", "1JO4:8" -> code, chapter, verse, last verse */
     fun ref(r: String): IntArrayRef? = Regex("^([1-4]?[A-Z]{2,3}|[1-4][A-Z]{2})(\\d+):(\\d+)(?:-(\\d+))?").find(r)?.groupValues?.let { IntArrayRef(it[1], it[2].toInt(), it[3].toInt(), it[4].ifEmpty { it[3] }.toInt()) }
     data class IntArrayRef(val b: String, val c: Int, val v: Int, val v2: Int)
+    val GREEK_PS = setOf("dra", "lxx", "lxxg", "vul")
+    fun hebToGreek(n: Int) = when { n <= 8 || n >= 148 -> n; n == 9 || n == 10 -> 9; n <= 113 -> n - 1; n == 114 || n == 115 -> 113; n == 116 -> 114; n <= 146 -> n - 1; else -> 146 }
+    fun greekToHeb(n: Int) = when { n <= 8 || n >= 148 -> n; n == 9 -> 9; n <= 112 -> n + 1; n == 113 -> 114; n <= 115 -> 116; n <= 145 -> n + 1; else -> 147 }
+    /** Which words of b are also in a, in order (longest common subsequence), as lcsMark; null when too long to compare. */
+    fun lcs(a: List<String>, b: List<String>): BooleanArray? {
+        val n = a.size; val m = b.size; if (n * m > 40000) return null
+        val A = a.map { Search.norm(it).replace(Regex("[^\\p{L}\\p{N}]"), "") }; val B = b.map { Search.norm(it).replace(Regex("[^\\p{L}\\p{N}]"), "") }
+        val T = Array(n + 1) { IntArray(m + 1) }
+        for (i in n - 1 downTo 0) for (j in m - 1 downTo 0) T[i][j] = if (A[i] == B[j]) T[i + 1][j + 1] + 1 else maxOf(T[i + 1][j], T[i][j + 1])
+        val keep = BooleanArray(m); var i = 0; var j = 0
+        while (i < n && j < m) { if (A[i] == B[j]) { keep[j] = true; i++; j++ } else if (T[i + 1][j] >= T[i][j + 1]) i++ else j++ }
+        return keep
+    }
 }
 
 /** A list of passages, each with its text in the reader's edition; a tap opens it in the Bible. */
