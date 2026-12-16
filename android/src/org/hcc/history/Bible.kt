@@ -145,11 +145,32 @@ object UserEds {
         val idx = try { JSONArray(File(dir(c), "index.json").readText()) } catch (_: Exception) { JSONArray() }
         idx.put(JSONObject().put("id", id).put("name", name).put("short", short).put("books", JSONArray(list)))
         File(dir(c), "index.json").writeText(idx.toString()); cache = null
-        return list(c).first { it.id == id }
+        return list(c).first { it.id == id }.also { widgets(c) }
     }
     @Synchronized fun remove(c: Context, id: String) {
         val idx = try { JSONArray(File(dir(c), "index.json").readText()) } catch (_: Exception) { JSONArray() }
         File(dir(c), "index.json").writeText(JSONArray((0 until idx.length()).map(idx::getJSONObject).filter { it.optString("id") != id }).toString())
         File(dir(c), "$id.json").delete(); text.remove(id); cache = null
+        widgets(c)
     }
+
+    /** The widgets show the verse of the day in these editions too: they get its text in each (as the page's settings.js widgetEds did). */
+    @Synchronized fun widgets(c: Context) {
+        val vs = Widgets.verses(c)
+        val out = JSONArray(list(c).map { e ->
+            val x = JSONObject(); val xb = JSONObject(); val have = e.books.map { it.code }.toSet()
+            for (i in 0 until vs.length()) { val v = vs.optJSONObject(i) ?: continue
+                val code = listOf(v.optString("b")).plus(mapOf("DAN" to "DNG", "EST" to "ESG")[v.optString("b")] ?: "").firstOrNull { it in have } ?: continue
+                val m = Regex(":(\\d+)(?:-(\\d+))?$").find(v.optString("r")) ?: continue
+                val ch = chapter(c, e.id, code, v.optInt("c")) ?: continue
+                val a = m.groupValues[1].toInt(); val z = m.groupValues[2].toIntOrNull() ?: a
+                val parts = (a..z).map { n -> ch.firstOrNull { it.n == n }?.text ?: "" }; if (parts.any { it.isEmpty() }) continue
+                x.put("$i", parts.joinToString(" ").replace(Regex("\\s+"), " ").trim()); if (code != v.optString("b")) xb.put("$i", code)
+            }
+            JSONObject().put("id", e.id).put("short", e.short).put("name", e.name).put("x", x).put("xb", xb)
+        })
+        Widgets.setUserEds(c, out.toString())
+    }
+    /** Whether the widgets know a different list of added editions than the Bible has (editions added before they were told). */
+    fun widgetsStale(c: Context) = list(c).map { it.id }.sorted() != Widgets.editions(c).map { it[0] }.filter { it.startsWith("u") }.sorted()
 }

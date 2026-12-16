@@ -13,6 +13,7 @@ object Lang {
 
     fun set(c: Context, tag: String) {
         val t = tag.takeIf { it in SUPPORTED } ?: ""
+        L10n.dropLang()
         c.getSharedPreferences(Daily.PREFS, Context.MODE_PRIVATE).edit().putString("lang", t).apply()
         if (Build.VERSION.SDK_INT >= 33) {
             val lm = c.getSystemService(LocaleManager::class.java)

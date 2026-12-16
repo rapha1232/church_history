@@ -11,7 +11,10 @@ import org.json.JSONObject
  * The native screens write here too (put), and the page adopts what they wrote, so both keep one set of data.
  */
 object Reader {
-    fun data(c: Context): JSONObject = try { JSONObject(Backup.get(c)).optJSONObject("data") ?: JSONObject() } catch (_: Exception) { JSONObject() }
+    /** Parsed once and kept: every translated label asks for the language here, so reading the file each time made every new row stutter. Backup.put drops it. */
+    @Volatile private var cached: JSONObject? = null
+    fun data(c: Context): JSONObject = cached ?: (try { JSONObject(Backup.get(c)).optJSONObject("data") ?: JSONObject() } catch (_: Exception) { JSONObject() }).also { cached = it }
+    fun drop() { cached = null; L10n.dropLang() }
 
     /**
      * Change one key (its value as the page stores it: a JSON string) in the shared copy. "native" marks when the app last

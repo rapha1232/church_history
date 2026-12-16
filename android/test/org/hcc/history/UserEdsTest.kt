@@ -21,6 +21,10 @@ class UserEdsTest {
         val e = UserEds.add(c, "Mine", "MN", a + d)
         assertEquals(e.id, Bible.editions(c).last().id)
         assertEquals(listOf("A", "B"), UserEds.chapter(c, e.id, "GEN", 1)!!.map { it.text })
+        // the widgets offer it, with the verse of the day in its words where it has the verse
+        assertEquals(true, Widgets.editions(c).any { it[0] == e.id })
+        assertEquals("A", (0 until Widgets.verses(c).length()).map { Widgets.verses(c).getJSONObject(it) }.first { it.optString("r") == "Genesis 1:1" }.optJSONObject("x")?.optString(e.id))
         UserEds.remove(c, e.id); assertEquals(0, UserEds.list(c).size)
+        assertEquals(false, Widgets.editions(c).any { it[0] == e.id })
     }
 }

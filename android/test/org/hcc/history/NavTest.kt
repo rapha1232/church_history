@@ -4,6 +4,7 @@ import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
@@ -28,7 +29,7 @@ class NavTest {
     private fun tap(label: String) {
         val node = hasText(label) and hasClickAction()
         if (rule.onAllNodes(node).fetchSemanticsNodes().isEmpty()) rule.onAllNodes(vertical).onFirst().performScrollToNode(node)   // below the fold
-        rule.onAllNodes(node).onFirst().performClick(); rule.waitForIdle()
+        rule.onAllNodes(node).onFirst().apply { try { performScrollTo() } catch (_: AssertionError) {} }.performClick(); rule.waitForIdle()   // into view in a sideways shelf
     }
     private fun back() { rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle() }
 

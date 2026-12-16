@@ -17,6 +17,7 @@ object Backup {
         try {
             tmp.writeText(json)
             if (tmp.renameTo(f)) BackupManager(c).dataChanged()
+            Reader.drop()
         } catch (_: Exception) { tmp.delete() }
     }
 

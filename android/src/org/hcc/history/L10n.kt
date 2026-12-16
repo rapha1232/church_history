@@ -11,7 +11,11 @@ import org.json.JSONObject
 object L10n {
     private var cur = "" ; private var d = JSONObject()
     /** As the page's LANG: hcc.lang, else Android's per-app language, else the phone's, if it is one we have. */
-    fun lang(c: Context): String = Reader.str(c, "hcc.lang").ifEmpty { Lang.get(c) }.ifEmpty { java.util.Locale.getDefault().language }.takeIf { it in Lang.SUPPORTED } ?: "en"
+    /** Kept until the reader's data or the app's language changes: tr() asks for it on every label. */
+    @Volatile private var lc: String? = null
+    fun dropLang() { lc = null }
+    fun lang(c: Context): String = lc ?: findLang(c).also { lc = it }
+    private fun findLang(c: Context): String = Reader.str(c, "hcc.lang").ifEmpty { Lang.get(c) }.ifEmpty { java.util.Locale.getDefault().language }.takeIf { it in Lang.SUPPORTED } ?: "en"
     @Synchronized fun data(c: Context): JSONObject {
         val l = lang(c)
         if (l != cur) { cur = l; d = if (l == "en") JSONObject() else try { JSONObject(Bible.unwrap(Widgets.asset(c, "l10n/$l.js"))) } catch (_: Exception) { JSONObject() } }
