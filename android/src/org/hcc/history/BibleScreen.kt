@@ -260,13 +260,17 @@ fun BibleScreen(open: (String) -> Unit) {
         }
     }
 
+    var presenting by remember { mutableStateOf(0) }
     if (verseSheet > 0) {
         val v = verseSheet
         val txt = verses?.firstOrNull { it.n == v }?.text.orEmpty().replace("[", "").replace("]", "")
-        VerseSheet(VerseNotes.key(book, ch, v), "${book.name} $ch:$v", txt, ed.id, { verseSheet = 0; notesRev++ }) {
+        VerseSheet(VerseNotes.key(book, ch, v), "${book.name} $ch:$v", txt, ed.id, { verseSheet = 0; notesRev++ }, { verseSheet = 0; presenting = v }) {
             verseSheet = 0; notesRev++; studying = v
         }
     }
+    // class mode (js/bible.js present): from this verse to the end of the chapter, three verses a slide
+    if (presenting > 0) Present("${book.name} $ch", remember(presenting) { verses.orEmpty().filter { it.n >= presenting }.distinctBy { it.n }.chunked(3).map { g ->
+        Slide(ed.short, "${book.name} $ch:${g.first().n}" + (if (g.size > 1) "–${g.last().n}" else ""), g.joinToString("\n\n") { "${it.n} " + it.text.replace("[", "").replace("]", "") }, ed.name) } }) { presenting = 0 }
 
     if (studying > 0) VerseStudy(ed, book, ch, studying, { studying = 0 }, open)
 
@@ -320,7 +324,7 @@ object VerseNotes {
 /** A verse's sheet: highlight colours, bookmark and a note (as the page's verse sheet), and a way on to the study tools. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close: () -> Unit, study: () -> Unit) {
+private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close: () -> Unit, present: () -> Unit, study: () -> Unit) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     var n by remember(key) { mutableStateOf(VerseNotes.all(c).optJSONObject(key) ?: JSONObject()) }
@@ -354,7 +358,10 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
                 Pill("Done", Modifier.weight(1f)) { save(); close() }
                 Pill("Original words, Fathers →", Modifier.weight(1.6f)) { save(); study() }
             }
-            Pill("Add to study", Modifier.fillMaxWidth()) { save(); adding = true }
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Pill("Add to study", Modifier.weight(1f)) { save(); adding = true }
+                Pill("Present", Modifier.weight(1f)) { save(); present() }
+            }
         }
     }
 }

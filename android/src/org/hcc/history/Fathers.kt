@@ -107,6 +107,7 @@ fun FathersScreen(close: () -> Unit, open: (String) -> Unit) {
             val words = books.sumOf { it.optInt("words") }
             Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { id = w.optString("id") }.padding(horizontal = 20.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(set.ifEmpty { w.optString("title") }, style = MaterialTheme.typography.titleMedium)
+                Auth.work(c, w.optString("id")).takeIf { it.isNotEmpty() }?.let { k -> Auth.get(c, k)?.let { Text(it.optString("label"), style = MaterialTheme.typography.labelMedium, color = Auth.colour(it.optString("kind"))) } }
                 val n = w.optJSONArray("chapters")?.let { a -> (0 until a.length()).count { a.getJSONArray(it).let { r -> r.optString(0) != "0" && !r.optBoolean(2) } } } ?: 0
                 Text(listOf(w.optString("author"), w.optString("date"),
                     if (set.isEmpty()) "$n ${if (w.optString("unit") == "section") "sections" else "chapters"} · about ${maxOf(1, words / 230)} min" else "${books.size} books · about ${"%.1f".format(words / 230.0 / 60)} hours",
@@ -139,6 +140,7 @@ fun FathersScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(m.optString("title"), style = MaterialTheme.typography.headlineMedium)
                 Text(m.optString("date"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant)
                 Text("Translated by ${m.optString("tr")}. From ${m.optString("ed")}. ${m.optString("brackets")}", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                Auth.work(c, id).takeIf { it.isNotEmpty() }?.let { AuthBox(it) }
                 if (books.size > 1) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     books.getOrNull(bi - 1)?.let { b -> Pill("← " + b.optString("title").substringAfterLast(", ")) { id = b.optString("id") } }
                     books.getOrNull(bi + 1)?.let { b -> Pill(b.optString("title").substringAfterLast(", ") + " →") { id = b.optString("id") } }
@@ -159,6 +161,7 @@ fun FathersScreen(close: () -> Unit, open: (String) -> Unit) {
                 Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(Texts.chName(m, n), style = MaterialTheme.typography.titleLarge)
                     ch.optString("t").takeIf { it.isNotEmpty() && it != Texts.chName(m, n) }?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
+                    Auth.chapter(c, id, n).takeIf { it.isNotEmpty() }?.let { AuthBox(it) }
                     paras.forEach { Text(Texts.para(it, link, open) { notes.value = notes.value + n }, style = MaterialTheme.typography.bodyLarge) }
                     if (fn.isNotEmpty()) {
                         val shown = n in notes.value

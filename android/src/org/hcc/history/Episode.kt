@@ -13,6 +13,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.border
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Arrangement
@@ -82,7 +83,8 @@ private val LocalInCard = androidx.compose.runtime.compositionLocalOf { false }
 fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     val c = LocalContext.current
     // "ref-texts~nicaea325": the page, scrolled to that text and open
-    val id = at.substringBefore('~'); val anchor = at.substringAfter('~', "").let { if (it.isEmpty()) "" else "text-$it" }
+    // and the reference pages' sub-routes: "ref-succession~rome" opens at #sc-rome (js/explore.js sub)
+    val id = at.substringBefore('~'); val anchor = at.substringAfter('~', "").let { if (it.isEmpty()) "" else (mapOf("ref-succession" to "sc", "ref-buildings" to "gd", "ref-icons" to "ic")[id] ?: "text") + "-$it" }
     val p = MaterialTheme.colorScheme
     val ep = remember(id) { Series.episode(c, id) }
     // the page is read and parsed off the main thread, so the screen slides in without a hitch; until then, the paper
@@ -97,6 +99,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
                 if (ep != null && refs.size >= 2) all.indexOfFirst { it.optString("t") == "upnext" }.let { at -> (all as MutableList).add(if (at < 0) all.size else at,
                     JSONObject().put("t", "scrip").put("refs", JSONArray(refs.map { it.joinToString("~") }))) }
                 if (id == "ref-maronite") all.add(minOf(3, all.size), JSONObject().put("t", "widget").put("name", "maronite"))
+                if (id == "ref-heresies") all.indexOfFirst { it.optString("kind") == "hx-list" }.takeIf { it >= 0 }?.let { all.add(it, JSONObject().put("t", "widget").put("name", "hxfilter")) }
                 // "Meanwhile in the world" (js/explore.js) and "Go further" (js/discover.js goFurther), before Up next
                 val at = all.indexOfFirst { it.optString("t") == "upnext" }.let { if (it < 0) all.size else it }
                 page.optJSONArray("yr")?.let { yr -> val lo = yr.optInt(0); val hi = yr.optInt(1)
@@ -130,12 +133,19 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     // a glossary term or a person opens over the page
     val openHere: (String) -> Unit = { h -> if (h.startsWith("gl:")) term = h.removePrefix("gl:") else if (h.startsWith("reg-")) term = h else if (People.get(c, h) != null) person = h else open(h) }
     val state = rememberLazyListState()
+    val hx = remember(id) { mutableStateOf(Triple("", "", false)) }
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
-    if (anchor.isNotEmpty()) LaunchedEffect(anchor) { blocks.indexOfFirst { it.optString("id") == anchor }.takeIf { it >= 0 }?.let { state.scrollToItem(it + 1) } }
+    if (anchor.isNotEmpty()) LaunchedEffect(anchor) { blocks.indexOfFirst { it.optString("id") == anchor || "\"id\":\"$anchor\"" in it.toString() }.takeIf { it >= 0 }?.let { state.scrollToItem(it + 1) } }
     if (ep != null) LaunchedEffect(id) { snapshotFlow { (seen.coerceAtMost(1.0) * 20).toInt() }.collect { n -> kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { Series.setWatched(c, id, n / 20.0) } } }   // in steps of 5%, off the main thread
 
-    Box(Modifier.fillMaxSize()) {
+    // swipe between episodes, in series order (js/cast-maps-notebook.js): a long, mostly sideways drag
+    val order = remember { Series.seasons(c).flatMap { it.episodes }.map { it.id } }
+    val swipe = Modifier.pointerInput(id) { if (ep == null) return@pointerInput; var dx = 0f
+        detectHorizontalDragGestures(onDragStart = { dx = 0f }, onDragEnd = {
+            val i = order.indexOf(id) + if (dx < 0) 1 else -1
+            if (kotlin.math.abs(dx) > size.width / 3 && i in order.indices) open(order[i]) }) { _, d -> dx += d } }
+    Box(Modifier.fillMaxSize().then(swipe)) {
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
             // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
@@ -159,7 +169,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
                 // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
-        items(blocks, contentType = { it.optString("t") }) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor) { Block(b, openHere) } } }
+        items(blocks, contentType = { it.optString("t") }) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor, LocalHx provides hx) { Block(b, openHere) } } }
     }
     // the year being read, as a chip; a tap lists the dates in the episode to jump to (js/cast-maps-notebook.js trail)
     val years = remember(blocks) { blocks.withIndex().filter { it.value.has("y") }.map { it.index to it.value.optInt("y") } }
@@ -219,7 +229,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             Box(Modifier.width(3.dp).height(24.dp).background(p.primary))
             Column(Modifier.padding(start = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) { children(b.getJSONArray("blocks"), open) }
         }
-        "box" -> when {
+        "box" -> if (b.optJSONObject("data")?.let { d -> LocalHx.current.value.let { (th, era, live) -> (th.isNotEmpty() && d.optString("th") != th) || (era.isNotEmpty() && d.optString("era") != era) || (live && d.optString("live") != "1") } } == true) Unit else when {
             b.optString("kind") == "diagram" || b.getJSONArray("blocks").length() == 0 -> Unit   // drawn by the page's script: nothing to show here
             b.optString("kind").startsWith("details:") -> {
                 // a <details>, as on the page: the summary line, the rest on a tap
@@ -237,16 +247,21 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             else -> Card { CompositionLocalProvider(LocalInCard provides true) { children(b.getJSONArray("blocks"), open) } }
         }
         "image" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            var big by remember { mutableStateOf(false) }
             assetImage("img/${b.optString("img")}.webp", 2)?.let {
-                Image(it, contentDescription = null, contentScale = ContentScale.FillWidth, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
+                Image(it, contentDescription = null, contentScale = ContentScale.FillWidth, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).clickable(onClickLabel = "Enlarge") { big = true })
             }
+            if (big) Lightbox(b.optString("img"), (b.optJSONArray("caption") ?: JSONArray()).let { a -> (0 until a.length()).joinToString("") { a.optJSONObject(it)?.optString("text").orEmpty() } }) { big = false }
             Text(runs(b.optJSONArray("caption") ?: JSONArray(), p, open), style = type.bodyMedium, color = p.onSurfaceVariant)
         }
-        "gallery" -> LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        "gallery" -> { var big by remember { mutableStateOf<String?>(null) }
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             val a = b.getJSONArray("images")
             items((0 until a.length()).map { a.getString(it) }) { img ->
-                assetImage("img/$img.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(140.dp, 105.dp).clip(RoundedCornerShape(12.dp))) }
+                assetImage("img/$img.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(140.dp, 105.dp).clip(RoundedCornerShape(12.dp)).clickable(onClickLabel = "Enlarge") { big = img }) }
             }
+            }
+            big?.let { Lightbox(it) { big = null } }
         }
         "cast" -> {
             val a = b.getJSONArray("people")
@@ -331,8 +346,14 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
         }
         "upnext" -> {
             val next = Series.episode(LocalContext.current, b.optString("id")) ?: return
+            // a 10-second countdown once you reach it (js/series.js), with Cancel; not with animations off
+            var left by remember(next.id) { mutableStateOf(if (Motion.on) 10 else -1) }
+            if (left >= 0) LaunchedEffect(next.id) { while (left > 0) { kotlinx.coroutines.delay(1000); if (left > 0) left-- }; if (left == 0) open(next.id) }
             Card(onClick = { open(next.id) }) {
-                Text(tr("UP NEXT · ") + next.label.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(tr("UP NEXT · ") + next.label.uppercase(), style = type.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
+                    if (left > 0) Text(tr("Starts in") + " $left · " + tr("Cancel"), style = type.labelLarge, color = p.primary, modifier = Modifier.clip(RoundedCornerShape(50)).clickable(role = Role.Button) { left = -1 }.padding(horizontal = 8.dp, vertical = 6.dp))
+                }
                 Text(next.title, style = type.titleLarge)
                 Text(next.synopsis, style = type.bodyMedium, color = p.onSurfaceVariant)
             }
@@ -342,6 +363,8 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
 }
 
 private val LocalAnchor = staticCompositionLocalOf { "" }
+/** The heresy filters (js/explore.js): subject, period, and "something like it today". */
+private val LocalHx = androidx.compose.runtime.compositionLocalOf { mutableStateOf(Triple("", "", false)) }
 
 /** This page's highlights (hcc.notes, shared with the page) and the long-press that makes or edits one. */
 private class Marks(val list: List<JSONObject>, val edit: (String) -> Unit)
@@ -467,6 +490,15 @@ private fun GlossaryCard(g: JSONArray, close: () -> Unit, open: (String) -> Unit
 @Composable
 private fun Widget(name: String, open: (String) -> Unit) {
     when (name) {
+        "hxfilter" -> {
+            val f = LocalHx.current; val (th, era, live) = f.value
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Pick("Subject", listOf("god" to "God and the Trinity", "christ" to "Christ", "grace" to "Sin and grace", "church" to "Church and sacraments", "scripture" to "Scripture and revelation",
+                    "dualism" to "Matter and dualism", "images" to "Images").map { it.first to tr(it.second) }, th, "All subjects") { f.value = Triple(it, era, live) }
+                Pick("Period", listOf("1" to "To 300", "2" to "300–800", "3" to "800–1500", "4" to "After 1500").map { it.first to tr(it.second) }, era, "All periods") { f.value = Triple(th, it, live) }
+                Chip(tr("Something like it today"), live) { f.value = Triple(th, era, !live) }
+            }
+        }
         // today's Maronite celebration and readings, the next Sunday's, and this year's seasons (js/maronite.js)
         "maronite" -> {
             val c = LocalContext.current; val p = MaterialTheme.colorScheme; val ty = MaterialTheme.typography

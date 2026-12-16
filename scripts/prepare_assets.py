@@ -117,6 +117,11 @@ for _pf in sorted(glob.glob(A + 'native/pages/*.json')):
         _pg['yr'] = [_lo, _hi]
     json.dump(_pg, open(_pf, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 shutil.copy(R + 'src/data/WORLD.json', A + 'native/WORLD.json')
+# authenticity labels (js/authenticity.js): its entries, the works and chapters they belong to, read by running the file in node
+_au = "const fs=require('fs');let s=fs.readFileSync(process.argv[1],'utf8').replace('window.HCCAuth = {','window.__AU={A:A,WORKS:WORKS,CHAPTERS:CHAPTERS,KIND:KIND};window.HCCAuth = {');global.window={};global.HCCUtil={esc:x=>x};eval(s);process.stdout.write(JSON.stringify(window.__AU))"
+try: _auj = subprocess.run(['node', '-e', _au, R + 'src/js/authenticity.js'], check=True, capture_output=True, text=True).stdout
+except (OSError, subprocess.CalledProcessError) as _ex: sys.exit('FAIL: node is needed to read js/authenticity.js: %s' % _ex)
+open(A + 'native/AUTH.json', 'w', encoding='utf-8').write(_auj)
 for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json', 'BIBX2.json', 'PARALLELS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 # "how the churches read this" for the verse study: BIBX.json's panels and their quotations (tools/passages.py)

@@ -307,6 +307,7 @@ private fun FatherItem(x: FItem, open: (String) -> Unit) {
             Text(d.optString(2) + " →", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.tap { open("ref-texts~" + d.optString(1)) })
         } else if (e != null) {
             Text(e.optString(2) + if (e.optString(5).isNotEmpty()) "  ·  " + (if (e.optString(6) == "w") "" else tr("lived") + " ") + e.optString(5) else "", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+            AuthChip(e.optString(7))
             Text(e.optString(3).replace(Regex("^Catena Aurea by Aquinas$"), "quoted in Aquinas, Catena Aurea (1262–64)"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
             Text(StudyX.name(c, x.b) + " ${x.ch}:${e.optInt(0)}" + if (e.optInt(1) != e.optInt(0)) "–${e.optInt(1)}" else "", style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.tap { open(StudyX.go(c, x.b, x.ch, e.optInt(0))) })
             val long = e.optString(4).length > 520
