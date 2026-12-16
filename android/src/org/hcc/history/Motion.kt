@@ -10,6 +10,8 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.foundation.layout.height
 import androidx.compose.runtime.getValue
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -81,5 +83,20 @@ internal fun TopTitle(title: String, shown: Boolean) {
         androidx.compose.material3.Text(title, style = androidx.compose.material3.MaterialTheme.typography.titleMedium, maxLines = 1,
             modifier = Modifier.align(androidx.compose.ui.Alignment.CenterHorizontally).padding(vertical = 14.dp, horizontal = 56.dp))
         androidx.compose.material3.HorizontalDivider(color = p.outlineVariant.copy(alpha = .5f))
+    }
+}
+
+/** Grey lines shown while a page is read off the main thread (a skeleton), so it never opens on an empty sheet. */
+@Composable
+internal fun SkeletonLines(n: Int = 9) {
+    val p = androidx.compose.material3.MaterialTheme.colorScheme
+    // fades in only after a short wait, so a page that reads quickly never flashes it
+    val a = remember { Animatable(0f) }
+    LaunchedEffect(Unit) { a.animateTo(.7f, tween(if (Motion.on) 500 else 0, delayMillis = 150)) }
+    androidx.compose.foundation.layout.Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp).graphicsLayer { alpha = a.value }) {
+        repeat(n) { i ->
+            androidx.compose.foundation.layout.Box(Modifier.padding(vertical = 7.dp).fillMaxWidth(if (i % 4 == 3) .6f else 1f).height(14.dp)
+                .background(p.surfaceContainerHigh, androidx.compose.foundation.shape.RoundedCornerShape(7.dp)))
+        }
     }
 }

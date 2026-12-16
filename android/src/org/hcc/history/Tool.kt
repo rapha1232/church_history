@@ -75,10 +75,11 @@ fun BackLink(label: String = "Back", close: () -> Unit, modifier: Modifier = Mod
 fun Modifier.tap(role: Role = Role.Button, shape: androidx.compose.ui.graphics.Shape = RoundedCornerShape(999.dp), onClick: () -> Unit): Modifier {
     val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current   // a light tick under the finger, as native buttons give
     val k by androidx.compose.animation.core.animateFloatAsState(if (pressed) .95f else 1f,
         androidx.compose.animation.core.spring(dampingRatio = .55f, stiffness = 700f), label = "press")
     return this.graphicsLayer { scaleX = k; scaleY = k }.clip(shape)
-        .clickable(interactionSource = src, indication = androidx.compose.material3.ripple(), role = role, onClick = onClick)
+        .clickable(interactionSource = src, indication = androidx.compose.material3.ripple(), role = role, onClick = { haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.ContextClick); onClick() })
 }
 
 /** A compact filter: one pill showing the choice ("Theme: Morning ▾") that opens a menu, instead of a long row of chips.
