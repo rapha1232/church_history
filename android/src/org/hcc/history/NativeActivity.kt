@@ -76,9 +76,15 @@ class NativeActivity : ComponentActivity() {
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
         incoming.value = MainActivity.hashOf(intent)
+        warm(applicationContext)
         setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer() } }
         if (Build.FINGERPRINT != "robolectric") Updater.checkOnStart(this)   // not in the unit tests: a real release found online would open its offer over every screen
     }
+
+    /** Read the data the tabs draw from once, off the main thread, so the first look at each tab doesn't wait on parsing. */
+    private fun warm(c: Context) = Thread {
+        runCatching { L10n.tr(c, "Today"); Series.seasons(c); Plans.all(c); Prayers.list(c); Widgets.verse(c); Widgets.otdAt(c, 0); Widgets.saints(c); Daily.today(c); People.all(c) }
+    }.apply { priority = Thread.MIN_PRIORITY }.start()
 
     /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */
     internal val incoming = androidx.compose.runtime.mutableStateOf<String?>(null)
@@ -184,7 +190,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
         val r = h.split('~'); if (r.size < 4 || r[3].toIntOrNull() == null) return false
         BiblePlace.put(c, r[1], r[2], r[3].toInt()); bibleRev++; tab = 1; episode = null; tool = null; season = null; return true
     }
-    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
+    val open: (String) -> Unit = { h -> if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.startsWith("prayer:")) { prayer = h.removePrefix("prayer:"); tab = 2; episode = null; tool = null; season = null } else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
     val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
@@ -213,18 +219,19 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
         Box(Modifier.padding(pad)) {
             val search = { searching = true }
             // the tabs slide the way you move along the bar, with a short fade (Android shortens or drops it when animations are turned down)
+            val kept = androidx.compose.runtime.saveable.rememberSaveableStateHolder()   // each tab keeps its scroll position when you come back to it
             androidx.compose.animation.AnimatedContent(tab, label = "tab", transitionSpec = {
                 val dir = if (targetState > initialState) 1 else -1
                 val ease = androidx.compose.animation.core.spring<androidx.compose.ui.unit.IntOffset>(dampingRatio = .9f, stiffness = 500f)
                 (androidx.compose.animation.slideInHorizontally(ease) { dir * it / 6 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220, 60)))
                     .togetherWith(androidx.compose.animation.slideOutHorizontally(ease) { -dir * it / 6 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(120)))
-            }) { t -> when (t) {
+            }) { t -> kept.SaveableStateProvider(t) { when (t) {
                 0 -> Today(open, search) { tab = 1 }
                 1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 2 -> key(prayer) { PrayScreen(open, prayer) }
                 3 -> LibraryScreen({ episode = it }, open, search)
                 else -> YouScreen(open)
-            } }
+            } } }
             if (searching) {
                 BackHandler { searching = false }
                 SearchScreen(
@@ -302,6 +309,8 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
             Text(NativeActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), style = MaterialTheme.typography.displaySmall)
         }
 
+        SeasonHero(open)
+
         Card {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(tr("Today’s path"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
@@ -342,6 +351,10 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
             }
         } }
 
+        ChurchDayCard(open)
+        YearCard(open)
+        PrayerCard(open)
+
         if (verse != null) {
             val num = Widgets.vNum(verse, ed)
             Card(onClick = { BiblePlace.put(c, Widgets.vEd(verse, ed), verse.optString("b"), num[0]); openBible() }) {
@@ -367,10 +380,6 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
             }
         }
 
-        Button(
-            onClick = { open("home") }, modifier = Modifier.fillMaxWidth().height(52.dp),
-            colors = ButtonDefaults.buttonColors(containerColor = p.onSurface, contentColor = p.surface),
-        ) { Text(tr("Open the full app"), style = MaterialTheme.typography.bodyMedium) }
         Spacer(Modifier.height(24.dp))
     }
 }
@@ -381,23 +390,34 @@ internal fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit
     val shape = RoundedCornerShape(Hcc.CARD_RADIUS.dp)
     Column(
         Modifier.fillMaxWidth().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer)
-            .then(if (onClick != null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier).padding(20.dp),
+            .then(if (onClick != null) Modifier.tap(shape = shape, onClick = onClick) else Modifier).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) { content() }
 }
 
-/** A picture from the app's own library (assets/img), or null when the build left it out. */
+/** A picture from the app's own library (assets/img), or null while it decodes or when the build left it out.
+ *  Decoded off the main thread and kept in a memory cache, so lists scroll without stopping to decode each picture. */
 @Composable
 internal fun assetImage(path: String, sample: Int = 4): ImageBitmap? {
     val c = LocalContext.current
-    return remember(path) {
-        try { c.assets.open(path).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap() } } catch (_: Exception) { null }
+    val key = "$path@$sample"
+    return androidx.compose.runtime.produceState(Pictures.cache.get(key), key) {
+        if (value == null) value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+            try { c.assets.open(path).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap() } } catch (_: Exception) { null }
+        }?.also { Pictures.cache.put(key, it) }
+    }.value
+}
+
+internal object Pictures {
+    /** Up to a sixth of the app's memory in decoded pictures (by bytes), least recently used out first. */
+    val cache = object : android.util.LruCache<String, ImageBitmap>((Runtime.getRuntime().maxMemory() / 6).toInt()) {
+        override fun sizeOf(key: String, v: ImageBitmap) = v.width * v.height * 4
     }
 }
 
 /** The search button in a tab's header. */
 @Composable
 internal fun SearchPill(onClick: () -> Unit) {
-    Box(Modifier.clip(RoundedCornerShape(999.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).clickable(role = Role.Button, onClick = onClick)
+    Box(Modifier.tap(onClick = onClick).background(MaterialTheme.colorScheme.surfaceContainerHigh, RoundedCornerShape(999.dp))
         .padding(horizontal = 16.dp, vertical = 8.dp)) { Text(tr("Search"), style = MaterialTheme.typography.bodyMedium) }
 }

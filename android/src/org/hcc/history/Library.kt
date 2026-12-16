@@ -109,12 +109,12 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
                 }
             }
         }
-        items(seasons) { s ->
+        items(seasons, key = { it.id }) { s ->
             Column(Modifier.padding(top = 20.dp)) {
                 Text(s.label.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp))
                 Text(s.title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 20.dp).clickable(role = Role.Button) { open(s.id) })
                 LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    items(s.episodes) { e -> Poster(e, watched[e.id]?.first ?: 0.0) { openEpisode(e.id) } }
+                    items(s.episodes, key = { it.id }) { e -> Poster(e, watched[e.id]?.first ?: 0.0) { openEpisode(e.id) } }
                 }
             }
         }
@@ -128,10 +128,6 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
                     }
                 }
             }
-        }
-        item {
-            Text(tr("The rest of the reference shelf and the studies open in the full app."), style = MaterialTheme.typography.bodyMedium,
-                color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp).clickable(role = Role.Button) { open("library") })
         }
     }
 }
