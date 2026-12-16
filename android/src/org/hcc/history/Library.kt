@@ -168,7 +168,7 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
 
 /** A row that opens something: title, a line about it, and a chevron. */
 @Composable
-private fun Go(title: String, sub: String, onClick: () -> Unit) {
+internal fun Go(title: String, sub: String, onClick: () -> Unit) {
     Row(Modifier.fillMaxWidth().tap(shape = RoundedCornerShape(12.dp), onClick = onClick).padding(vertical = 6.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(tr(title), style = MaterialTheme.typography.titleMedium)

@@ -3,6 +3,7 @@ package org.hcc.history
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -53,27 +54,31 @@ fun YouScreen(open: (String) -> Unit) {
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Text(tr("You"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp))
-            Text(tr("Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings."), style = MaterialTheme.typography.bodyMedium,
+            Text(tr("Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings."), style = MaterialTheme.typography.bodyLarge,
                 color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
         }
         item { Heading("Your work") }
-        items(work) { (id, title, sub) -> Row(title, sub) { open(id) } }
+        item { Group(work.map { (id, t, sub) -> Triple(t, sub) { open(id) } }) }
         item { Heading("Bookmarks") }
-        if (marks.isEmpty()) item { Text(tr("Tap the bookmark on any page to keep it here."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp)) }
-        items(marks) { id -> val ep = Series.episode(c, id); Row(ep?.title ?: Titles.of(c, id), ep?.label ?: "") { open(id) } }
+        item {
+            if (marks.isEmpty()) Box(Modifier.padding(horizontal = 20.dp)) { Card { Text(tr("Tap the bookmark on any page to keep it here."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } }
+            else Group(marks.map { id -> val ep = Series.episode(c, id); Triple(ep?.title ?: Titles.of(c, id), ep?.label ?: "") { open(id) } })
+        }
         item { Heading("Settings") }
-        items(settings) { (id, title, sub) -> Row(title, sub) { open(id) } }
+        item { Group(settings.map { (id, t, sub) -> Triple(t, sub) { open(id) } }) }
+    }
+}
+
+/** Rows in one card with thin rules between them, as on the page (.ed21-rows). */
+@Composable
+private fun Group(rows: List<Triple<String, String, () -> Unit>>) = Box(Modifier.padding(horizontal = 20.dp)) {
+    Card {
+        rows.forEachIndexed { i, (t, sub, go) ->
+            if (i > 0) androidx.compose.material3.HorizontalDivider(color = MaterialTheme.colorScheme.onSurface.copy(.08f))
+            Go(t, tr(sub), go)
+        }
     }
 }
 
 @Composable
-private fun Heading(t: String) = Text(tr(t), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 20.dp, top = 24.dp, bottom = 4.dp))
-
-@Composable
-private fun Row(title: String, sub: String, onClick: () -> Unit) {
-    Column(Modifier.padding(horizontal = 8.dp).fillMaxWidth().tap(shape = androidx.compose.foundation.shape.RoundedCornerShape(16.dp), onClick = onClick).padding(horizontal = 12.dp, vertical = 10.dp)) {
-        Text(tr(title), style = MaterialTheme.typography.bodyLarge)
-        if (sub.isNotEmpty()) Text(tr(sub), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2,
-            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
-    }
-}
+private fun Heading(t: String) = Text(tr(t), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 20.dp, top = 28.dp, bottom = 10.dp))

@@ -51,7 +51,7 @@ class NavTest {
         }
     }
 
-    @Test fun calendar() { tap("Pray"); tap("Church calendar"); tap("Day after →"); back() }
+    @Test fun calendar() { tap("Pray"); tap("Church calendar and fasts"); tap("Day after →"); back() }
 
     /** Addresses from widgets and notifications: an episode, a reference page, a tool and a person open natively. */
     @Test fun addresses() {
