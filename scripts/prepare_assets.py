@@ -33,7 +33,7 @@ open(A + 'bible/manifest.js', 'w', encoding='utf-8').write('__BIBMAN(' + open(R 
 shutil.rmtree(A + 'native', ignore_errors=True)
 import subprocess
 subprocess.run([sys.executable, R + 'scripts/build_native.py', A + 'native'], check=True)
-for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json'):
+for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json', 'BIBX2.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 # "how the churches read this" for the verse study: BIBX.json's panels and their quotations (tools/passages.py)
 _bx = json.load(open(R + 'src/data/BIBX.json', encoding='utf-8'))
