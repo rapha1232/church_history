@@ -34,6 +34,7 @@ public class WidgetConfig extends Activity {
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        if (UserEds.INSTANCE.widgetsStale(this)) UserEds.INSTANCE.widgets(this);   // Bible editions added in the app, offered here too
         id = getIntent().getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID);
         if (id != AppWidgetManager.INVALID_APPWIDGET_ID) {
             kind = Widgets.kindOf(this, id);

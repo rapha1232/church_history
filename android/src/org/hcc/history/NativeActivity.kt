@@ -76,6 +76,7 @@ class NativeActivity : ComponentActivity() {
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
         incoming.value = MainActivity.hashOf(intent)
+        L10n.dropLang()   // the phone's language may have changed while the app was away
         warm(applicationContext)
         setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer() } }
         if (Build.FINGERPRINT != "robolectric") Updater.checkOnStart(this)   // not in the unit tests: a real release found online would open its offer over every screen
@@ -83,7 +84,7 @@ class NativeActivity : ComponentActivity() {
 
     /** Read the data the tabs draw from once, off the main thread, so the first look at each tab doesn't wait on parsing. */
     private fun warm(c: Context) = Thread {
-        runCatching { L10n.tr(c, "Today"); Series.seasons(c); Plans.all(c); Prayers.list(c); Widgets.verse(c); Widgets.otdAt(c, 0); Widgets.saints(c); Daily.today(c); People.all(c) }
+        runCatching { L10n.tr(c, "Today"); Series.seasons(c); Plans.all(c); Prayers.list(c); Widgets.verse(c); Widgets.otdAt(c, 0); Widgets.saints(c); Daily.today(c); People.all(c); if (UserEds.widgetsStale(c)) UserEds.widgets(c) }
     }.apply { priority = Thread.MIN_PRIORITY }.start()
 
     /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */

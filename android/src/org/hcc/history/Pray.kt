@@ -41,6 +41,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.launch
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.horizontalScroll
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.Calendar
@@ -132,6 +134,9 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     var calendar by rememberSaveable { mutableStateOf(false) }
     if (calendar) { androidx.activity.compose.BackHandler { calendar = false }; CalendarScreen(open) { calendar = false }; return }
     reading?.let { id -> all.firstOrNull { it.id == id }?.let { pr -> androidx.activity.compose.BackHandler { reading = null }; PrayerView(pr, trads[pr.trad] ?: "") { reading = null }; return } }
+    var browse by rememberSaveable { mutableStateOf(false) }
+    if (!browse) { PrayHome(all, themes, trads, now, favs, open, read = { reading = it }, calendar = { calendar = true }) { t -> theme = t; browse = true }; return }
+    androidx.activity.compose.BackHandler { browse = false; theme = "" }
 
     var query by rememberSaveable { mutableStateOf("") }
     var trad by rememberSaveable { mutableStateOf("") }
@@ -145,37 +150,12 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     val counts = remember { themes.associate { (id, _) -> id to all.count { id in it.themes } } }
     val state = androidx.compose.foundation.lazy.rememberLazyListState()
     val scope = androidx.compose.runtime.rememberCoroutineScope()
-    val toList: () -> Unit = { scope.launch { state.animateScrollToItem(if (now != null) 5 else 4) } }
+    val toList: () -> Unit = { scope.launch { state.animateScrollToItem(3) } }
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), state = state, contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
-            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 16.dp)) {
-                Text(tr("Pray"), style = MaterialTheme.typography.displaySmall)
-                Text(tr("Prayers for every hour and need, from the whole Church, sorted by theme."), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
-            }
-        }
-        item {
-            // the prayer tools, as pictures (js/polish.js PRAYART)
-            val tiles = listOf("ref-office" to "i1be427aa1", "ref-rule" to "ic9bdfaaf4", "ref-counter" to "i4a3aaf7ef", "ref-examen" to "i9f7647333", "ref-calendar" to "i6b5c73800", "ref-otd" to "i4ad462670")
-            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                tiles.chunked(2).forEach { row ->
-                    androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        row.forEach { (id, img) ->
-                            val label = when (id) { "ref-calendar" -> tr("Church calendar and fasts"); "ref-otd" -> tr("On this day"); else -> Titles.of(c, id) }
-                            Tile(label, img, Modifier.weight(1f)) { if (id == "ref-calendar") calendar = true else open(id) }
-                        }
-                    }
-                }
-            }
-        }
-        if (now != null) item {
-            Box(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp)) {
-                Card(onClick = { reading = now.id }) {
-                    Text(tr(when (Prayers.hourTheme(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))) { "morning" -> "A prayer for this morning"; "evening" -> "A prayer for this evening"; else -> "A prayer for this hour" }), style = MaterialTheme.typography.titleLarge)
-                    Text((trads[now.trad] ?: "").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.primary)
-                    Text(now.title, style = MaterialTheme.typography.titleLarge)
-                    Text(prayerText(now.text.lineSequence().take(6).joinToString("\n"), p.onSurfaceVariant, p.primary), style = MaterialTheme.typography.bodyLarge, maxLines = 8)
-                    if (now.src.isNotEmpty()) Text(now.src, style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
-                }
+            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 4.dp)) {
+                BackLink(close = { browse = false; theme = "" })
+                Text(tr("All prayers"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
             }
         }
         item {
@@ -224,6 +204,107 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
                     maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
             }
         }
+    }
+}
+
+/** Pray's front page, short and swipeable (in the manner of prayer apps such as Hallow): the prayer for now, your practices,
+ *  shelves of prayers and needs, and everything else one tap away in All prayers. */
+@Composable
+private fun PrayHome(all: List<Prayers.Prayer>, themes: List<Pair<String, String>>, trads: Map<String, String>, now: Prayers.Prayer?, favs: Set<String>,
+                     open: (String) -> Unit, read: (String) -> Unit, calendar: () -> Unit, browse: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val hour = Prayers.hourTheme(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
+    val label = themes.toMap()
+    fun of(t: String) = all.filter { t in it.themes && it.text.isNotEmpty() }
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 28.dp)) {
+        item(key = "head") {
+            androidx.compose.foundation.layout.Row(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(tr("Pray"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
+                SearchPill { browse("") }
+            }
+        }
+        if (now != null) item(key = "now") {
+            // the prayer for now, as a large picture card
+            val img = mapOf("morning" to "i1be427aa1", "midday" to "ic9bdfaaf4", "evening" to "i6b5c73800").getOrElse(hour) { "i4a3aaf7ef" }
+            Box(Modifier.padding(horizontal = 20.dp).fillMaxWidth().height(260.dp).clip(RoundedCornerShape(24.dp)).background(p.surfaceContainerHigh)
+                .tap(shape = RoundedCornerShape(24.dp)) { read(now.id) }) {
+                assetImage("img/$img.webp", 2)?.let { androidx.compose.foundation.Image(it, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to androidx.compose.ui.graphics.Color.Black.copy(.05f), .4f to androidx.compose.ui.graphics.Color.Black.copy(.55f), 1f to androidx.compose.ui.graphics.Color.Black.copy(.9f))))
+                Column(Modifier.align(Alignment.BottomStart).padding(20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text(tr(when (hour) { "morning" -> "A prayer for this morning"; "evening" -> "A prayer for this evening"; else -> "A prayer for this hour" }).uppercase(),
+                        style = MaterialTheme.typography.labelMedium, color = androidx.compose.ui.graphics.Color(0xFFE0B45A))
+                    Text(now.title, style = MaterialTheme.typography.displaySmall, color = androidx.compose.ui.graphics.Color.White, maxLines = 2)
+                    Text((trads[now.trad] ?: "") + " · " + now.text.length.let { maxOf(1, it / 700) } + " min", style = MaterialTheme.typography.bodyMedium,
+                        color = androidx.compose.ui.graphics.Color.White.copy(.8f))
+                    Box(Modifier.padding(top = 6.dp).height(44.dp).background(androidx.compose.ui.graphics.Color(0xFFF3ECE0), RoundedCornerShape(14.dp)).padding(horizontal = 18.dp),
+                        contentAlignment = Alignment.Center) { Text("▶  " + tr("Pray"), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = androidx.compose.ui.graphics.Color(0xFF1B1714)) }
+                }
+            }
+        }
+        item(key = "practices") {
+            Shelf("Your practices") {
+                listOf("ref-office" to "i1be427aa1", "ref-rule" to "ic9bdfaaf4", "ref-counter" to "i4a3aaf7ef", "ref-examen" to "i9f7647333", "ref-calendar" to "i6b5c73800", "ref-otd" to "i4ad462670")
+                    .forEach { (id, img) ->
+                        val name = when (id) { "ref-calendar" -> tr("Church calendar and fasts"); "ref-otd" -> tr("On this day"); else -> Titles.of(c, id) }
+                        Tile(name, img, Modifier.width(150.dp)) { if (id == "ref-calendar") calendar() else open(id) }
+                    }
+            }
+        }
+        if (favs.isNotEmpty()) item(key = "saved") { Shelf("Saved") { all.filter { it.id in favs }.forEach { PrayerCard(it, trads, read) } } }
+        item(key = "times") {
+            Shelf("Through the day") { listOf("morning", "midday", "evening", "night", "meals").forEach { t -> ThemeCard(label[t] ?: t, of(t).size, t == hour) { browse(t) } } }
+        }
+        item(key = "needs") {
+            Shelf("When you need it") { listOf("trouble", "sick", "peace", "guidance", "protection", "family", "mourning", "work", "travel").forEach { t -> ThemeCard(label[t] ?: t, of(t).size, false) { browse(t) } } }
+        }
+        item(key = "short") { Shelf("Short prayers", { browse("short") }) { of("short").take(12).forEach { PrayerCard(it, trads, read) } } }
+        item(key = "praise") { Shelf("Praise", { browse("praise") }) { of("praise").take(12).forEach { PrayerCard(it, trads, read) } } }
+        item(key = "faith") { Shelf("Creeds and faith", { browse("faith") }) { of("faith").take(12).forEach { PrayerCard(it, trads, read) } } }
+        item(key = "all") {
+            Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) {
+                Card(onClick = { browse("") }) {
+                    Text(tr("All prayers") + " · ${all.size}", style = MaterialTheme.typography.titleLarge)
+                    Text(tr("Search prayers") + " · " + tr("Themes") + " · " + tr("Traditions"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                }
+            }
+        }
+    }
+}
+
+/** A titled row that scrolls sideways. All its cards are drawn, so a tap or the tests can reach any of them. */
+@Composable
+private fun Shelf(title: String, more: (() -> Unit)? = null, content: @Composable () -> Unit) {
+    Column(Modifier.padding(top = 22.dp)) {
+        androidx.compose.foundation.layout.Row(Modifier.padding(horizontal = 20.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(tr(title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+            if (more != null) Text(tr("See all") + " ›", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.tap(onClick = more).padding(horizontal = 8.dp, vertical = 6.dp))
+        }
+        androidx.compose.foundation.layout.Row(Modifier.fillMaxWidth().horizontalScroll(androidx.compose.foundation.rememberScrollState()).padding(horizontal = 20.dp, vertical = 10.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)) { content() }
+    }
+}
+
+@Composable
+private fun PrayerCard(pr: Prayers.Prayer, trads: Map<String, String>, read: (String) -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Column(Modifier.width(220.dp).height(150.dp).clip(RoundedCornerShape(18.dp)).background(p.surfaceContainer).tap(shape = RoundedCornerShape(18.dp)) { read(pr.id) }.padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text((trads[pr.trad] ?: "").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.primary, maxLines = 1)
+        Text(pr.title, style = MaterialTheme.typography.titleLarge, maxLines = 2, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+        Text(pr.text.replace(Regex("[*_]"), "").replace('\n', ' '), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 2,
+            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+    }
+}
+
+@Composable
+private fun ThemeCard(label: String, n: Int, now: Boolean, onClick: () -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Column(Modifier.width(132.dp).height(92.dp).clip(RoundedCornerShape(18.dp)).background(if (now) p.onSurface else p.surfaceContainer)
+        .tap(shape = RoundedCornerShape(18.dp), onClick = onClick).padding(14.dp), verticalArrangement = Arrangement.SpaceBetween) {
+        Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = if (now) p.surface else p.onSurface, maxLines = 2)
+        Text("$n " + tr("prayers"), style = MaterialTheme.typography.labelMedium, color = if (now) p.surface.copy(.7f) else p.onSurfaceVariant)
     }
 }
 

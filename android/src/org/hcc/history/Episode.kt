@@ -106,7 +106,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     // progress through the episode, kept as the page keeps it (hcc.watch): the share of blocks scrolled past
     val seen by remember { derivedStateOf { (state.firstVisibleItemIndex + state.layoutInfo.visibleItemsInfo.size).toDouble() / (blocks.size + 1) } }
     if (anchor.isNotEmpty()) LaunchedEffect(anchor) { blocks.indexOfFirst { it.optString("id") == anchor }.takeIf { it >= 0 }?.let { state.scrollToItem(it + 1) } }
-    if (ep != null) LaunchedEffect(id) { snapshotFlow { seen }.collect { Series.setWatched(c, id, it.coerceAtMost(1.0)) } }
+    if (ep != null) LaunchedEffect(id) { snapshotFlow { (seen.coerceAtMost(1.0) * 20).toInt() }.collect { n -> kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { Series.setWatched(c, id, n / 20.0) } } }   // in steps of 5%, off the main thread
 
     LazyColumn(state = state, modifier = Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
