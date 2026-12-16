@@ -73,6 +73,14 @@ object Lect {
             if (row.optInt(i + 3) == 0) "Worked out from the rules of the Maronite year: the eparchy has not printed a calendar for this date yet, and local transfers of feasts may differ." else "")
     }
 
+    /** This year's Maronite seasons and the days each begins (maronite.js): a season can begin twice (the Church's season). */
+    fun maroSeasons(c: Context, y: Int): List<Pair<String, List<Int>>> {
+        val M = data(c, "bible/maro.js"); val row = M.optJSONObject("y")?.optJSONArray(y.toString()) ?: return emptyList()
+        val names = M.optJSONArray("seasons") ?: return emptyList(); val d0 = OfficeCal.day(y, 1, 1); val out = LinkedHashMap<String, MutableList<Int>>()
+        var last = -1; for (i in 0 until row.length() / 4) { val s = row.optInt(i * 4 + 1); if (s != last) out.getOrPut(lx(c, names.optString(s))) { ArrayList() } += d0 + i; last = s }
+        return out.toList()
+    }
+
     private fun bcp(c: Context, d: Int): Day {
         val L = OfficeCal.lookup(d, Office.data(c, "lect")); val x = L.holy ?: L.hit
         val ps = x?.optJSONObject("psalms")

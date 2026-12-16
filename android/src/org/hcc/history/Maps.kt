@@ -174,7 +174,7 @@ fun SpreadScreen(close: () -> Unit, open: (String) -> Unit) {
     val p = MaterialTheme.colorScheme
     val all = remember { Maps.data(c).getJSONArray("spread").let { a -> (0 until a.length()).map { a.getJSONArray(it) } } }
     val land = remember { Maps.data(c).let { it.getString("landR") to it.getString("landW") } }
-    var year by rememberSaveable { mutableFloatStateOf(100f) }
+    var year by rememberSaveable { mutableFloatStateOf(toolArg.toFloatOrNull()?.coerceIn(30f, 2025f) ?: 100f) }
     var playing by remember { mutableStateOf(false) }
     var picked by remember { mutableStateOf<JSONArray?>(null) }
     LaunchedEffect(playing) { while (playing && year < 2025) { delay(120); year = (year + 15).coerceAtMost(2025f) }; playing = false }
