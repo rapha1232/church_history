@@ -147,9 +147,7 @@ fun AtlasScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(tr("Atlas"), style = MaterialTheme.typography.displaySmall)
                 Text(tr("Pinch to zoom; tap a place for its history. Coastlines are modern: ancient borders were fluid and are not drawn."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
-            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(listOf("med" to "Mediterranean & Near East", "levant" to "Holy Land & Syria", "asia" to "Asia (Church of the East)")) { (k, l) -> Chip(l, which == k) { which = k } }
-            }
+            Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { Pick("Map", listOf("med" to "Mediterranean & Near East", "levant" to "Holy Land & Syria", "asia" to "Asia (Church of the East)").map { (k, l) -> k to tr(l) }, which, all = null) { which = it } }
             Box(Modifier.padding(horizontal = 12.dp)) { SvgMap(m.getString("land"), floatArrayOf(0f, 0f, m.getDouble("W").toFloat(), m.getDouble("H").toFloat()), pins, grat = m.optString("grat")) { picked = places[it] } }
             picked?.let { pl -> Box(Modifier.padding(20.dp)) { Card(onClick = pl.optString("s").takeIf { it.isNotEmpty() }?.let { s -> { open(s) } }) {
                 Text(pl.getString("n"), style = MaterialTheme.typography.titleLarge)
@@ -241,10 +239,7 @@ fun CouncilMapScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(tr("Thirty councils from Jerusalem to Vatican II and Crete: where they met, who called them, what they decided, and which churches receive them today."),
                     style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
-            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                item { Chip("All", kind.isEmpty()) { kind = "" } }
-                items(kinds) { (k, l) -> Chip(l, kind == k) { kind = if (kind == k) "" else k } }
-            }
+            Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { Pick("Show", kinds.map { (k, l) -> k to tr(l) }, kind) { kind = it } }
             Box(Modifier.padding(horizontal = 12.dp)) { SvgMap(land, box, pins) { sel = visible[it].first } }
             Column(Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) {
                 Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
@@ -315,9 +310,7 @@ fun BibleMapsScreen(close: () -> Unit, open: (String) -> Unit) {
                 BackLink(close = close)
                 Text(Titles.of(c, "bible-maps"), style = MaterialTheme.typography.displaySmall)
             }
-            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(maps.size) { i -> Chip(maps[i].getString("t"), i == mi) { mi = i } }
-            }
+            Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { Pick("Map", (0 until maps.size).map { "$it" to tr(maps[it].getString("t")) }, "$mi", all = null) { mi = it.toInt() } }
             SvgMap(land, box, pins, Modifier.padding(horizontal = 20.dp), route = m.optBoolean("route")) { playing = false; sel = it }
             Column(Modifier.padding(horizontal = 20.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {

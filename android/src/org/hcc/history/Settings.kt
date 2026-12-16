@@ -110,10 +110,7 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
                 }
                 Field("Default Bible", "Used for verses quoted in Studies, Bible references, the verse of the day and links that open the Bible.") {
                     var def by remember { mutableStateOf(Reader.str(c, "hcc.bible.def")) }
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Chip("The one I am reading", def.isEmpty()) { def = ""; Reader.put(c, "hcc.bible.def", JSONObject.quote("")) }
-                        remember { Bible.editions(c) }.forEach { e -> Chip(e.short, def == e.id) { def = e.id; Reader.put(c, "hcc.bible.def", JSONObject.quote(e.id)) } }
-                    }
+                    Pick("Bible", remember { Bible.editions(c) }.map { e -> e.id to e.short + " · " + e.name }, def, all = "The one I am reading") { def = it; Reader.put(c, "hcc.bible.def", JSONObject.quote(it)) }
                 }
                 Field("Language", last = true) { LangRow() }
             }

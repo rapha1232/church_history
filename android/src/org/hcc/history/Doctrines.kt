@@ -49,7 +49,7 @@ fun DoctrinesScreen(close: () -> Unit, open: (String) -> Unit) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 BackLink(close = close)
                 Text(Titles.of(c, "ref-doctrines"), style = MaterialTheme.typography.displaySmall)
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { all.forEach { Chip(it.optString("title"), it.optString("id") == id) { id = it.optString("id") } } }
+                Pick("Doctrine", all.map { it.optString("id") to it.optString("title") }, id, all = null) { id = it }
                 Text(tr("The statement each witness is placed against"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant)
                 Text(d.optString("statement"), style = MaterialTheme.typography.titleLarge)
             }

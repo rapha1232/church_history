@@ -64,7 +64,7 @@ fun CompareScreen(close: () -> Unit, open: (String) -> Unit) {
         BackLink(close = close)
         Text(Titles.of(c, "ref-compare"), style = MaterialTheme.typography.displaySmall)
         Text(tr("Additions are underlined, omissions struck through, and identical wording stays plain."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { tabs.forEach { (k, l) -> Chip(l, k == key) { key = k } } }
+        Pick("Compare", tabs.map { (k, l) -> k to tr(l) }, key, all = null) { key = it }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { Chip("Side by side", !merged) { merged = false }; Chip("Merged", merged) { merged = true } }
         if (cr.optString("note").isNotEmpty()) Text(cr.optString("note"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         if (merged) {

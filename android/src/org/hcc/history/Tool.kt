@@ -31,6 +31,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.widthIn
 
 /** The shape every native reference list shares: back, title, a labelled find field, group chips, the rows. */
 @Composable
@@ -54,10 +56,7 @@ fun <T> ToolList(
                         focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),
                     modifier = Modifier.fillMaxWidth())
             }
-            if (groups.size > 1) LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                item { Chip("All", g.isEmpty()) { g = "" } }
-                items(groups) { t -> Chip(t, g == t) { g = if (g == t) "" else t } }
-            } else Text("", Modifier.padding(6.dp))
+            if (groups.size > 1) androidx.compose.foundation.layout.Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { Pick("Show", groups.map { it to it }, g) { g = it } } else Text("", Modifier.padding(6.dp))
         }
         if (list.isEmpty()) item { Text(empty, style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(20.dp)) }
         items(list, key = key) { row(it) }
@@ -80,4 +79,32 @@ fun Modifier.tap(role: Role = Role.Button, shape: androidx.compose.ui.graphics.S
         androidx.compose.animation.core.spring(dampingRatio = .55f, stiffness = 700f), label = "press")
     return this.graphicsLayer { scaleX = k; scaleY = k }.clip(shape)
         .clickable(interactionSource = src, indication = androidx.compose.material3.ripple(), role = role, onClick = onClick)
+}
+
+/** A compact filter: one pill showing the choice ("Theme: Morning ▾") that opens a menu, instead of a long row of chips.
+ *  all: the "no filter" entry, shown first (null when one option must be chosen). */
+@Composable
+internal fun Pick(label: String, options: List<Pair<String, String>>, value: String, all: String? = "All", onPick: (String) -> Unit) {
+    val p = MaterialTheme.colorScheme
+    var open by remember { mutableStateOf(false) }
+    val set = value.isNotEmpty() && options.any { it.first == value }
+    val cur = options.firstOrNull { it.first == value }?.second ?: tr(all ?: options.firstOrNull()?.second ?: "")
+    androidx.compose.foundation.layout.Box {
+        androidx.compose.foundation.layout.Row(Modifier.heightIn(min = 40.dp).tap { open = true }
+            .background(if (set && all != null) p.onSurface else p.surfaceContainerHigh, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
+            verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+            val fg = if (set && all != null) p.surface else p.onSurface
+            Text(tr(label) + "  ", style = MaterialTheme.typography.labelMedium, color = fg.copy(.7f))
+            Text(cur, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = fg, maxLines = 1,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 200.dp))
+            Text("  ▾", style = MaterialTheme.typography.bodyMedium, color = fg)
+        }
+        androidx.compose.material3.DropdownMenu(open, { open = false }, Modifier.heightIn(max = 440.dp), shape = RoundedCornerShape(16.dp), containerColor = p.surfaceContainer) {
+            (listOfNotNull(all?.let { "" to tr(it) }) + options).forEach { (k, l) ->
+                androidx.compose.material3.DropdownMenuItem(text = { Text(l, fontWeight = if (k == value || (k.isEmpty() && !set)) FontWeight.SemiBold else null) },
+                    trailingIcon = if (k == value || (k.isEmpty() && !set)) ({ Text("✓", color = p.primary) }) else null,
+                    onClick = { open = false; onPick(k) })
+            }
+        }
+    }
 }

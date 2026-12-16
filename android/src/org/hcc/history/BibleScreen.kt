@@ -1,5 +1,7 @@
 package org.hcc.history
 
+import androidx.compose.ui.graphics.Color
+import androidx.compose.animation.animateContentSize
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -198,14 +200,7 @@ fun BibleScreen(open: (String) -> Unit) {
                     }
                 }
             }
-            "book" -> LazyColumn(Modifier.heightIn(max = 560.dp)) {
-                items(ed.books) { b ->
-                    Text(b.name, style = MaterialTheme.typography.titleLarge, color = if (b == book) p.primary else p.onSurface,
-                        modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) {
-                            if (b.chapters == 1) { go(ed, b, 1); sheet = "" } else { go(ed, b, 1); sheet = "chapter" }
-                        }.padding(horizontal = 24.dp, vertical = 10.dp))
-                }
-            }
+            "book" -> BookPicker(ed, book, ch) { b, n -> go(ed, b, n); sheet = "" }
             else -> LazyVerticalGrid(GridCells.Adaptive(56.dp), contentPadding = PaddingValues(16.dp), modifier = Modifier.heightIn(max = 560.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 items((1..book.chapters).toList()) { n ->
@@ -296,5 +291,57 @@ internal fun Pill(label: String, modifier: Modifier = Modifier, onClick: () -> U
     Box(modifier.heightIn(min = 44.dp).tap(onClick = onClick).background(MaterialTheme.colorScheme.surfaceContainerHigh)
         .padding(horizontal = 18.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
         Text(tr(label), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold))
+    }
+}
+
+private val NT = setOf("MAT", "MAR", "LUK", "JOH", "ACT", "ROM", "1CO", "2CO", "GAL", "EPH", "PHI", "COL", "1TH", "2TH", "1TI", "2TI", "TIT", "PHM", "HEB", "JAM",
+    "1PE", "2PE", "1JO", "2JO", "3JO", "JUD", "REV")
+private val DEUT = setOf("TOB", "JDT", "ESG", "WIS", "SIR", "BAR", "LJE", "DNG", "1MA", "2MA", "3MA", "4MA", "1ES", "2ES", "MAN", "PS2", "ODA", "PSS", "S3Y", "SUS", "BEL", "EZA", "5EZ", "6EZ", "DAG", "LAO")
+
+/** Choosing a passage in one place: find a book by typing or by testament, tap it to open its chapters right under it, tap a chapter to go. */
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+@Composable
+internal fun BookPicker(ed: Bible.Edition, book: Bible.Book, ch: Int, pick: (Bible.Book, Int) -> Unit) {
+    val p = MaterialTheme.colorScheme
+    var q by remember { mutableStateOf("") }
+    var part by remember { mutableStateOf(if (book.code in NT) "nt" else "ot") }
+    var openBook by remember { mutableStateOf(book.code) }
+    val parts = listOf("ot" to tr("Old Testament"), "nt" to tr("New Testament")) + if (ed.books.any { it.code in DEUT }) listOf("dc" to tr("Deuterocanon")) else emptyList()
+    fun partOf(b: Bible.Book) = if (b.code in NT) "nt" else if (b.code in DEUT) "dc" else "ot"
+    val shown = remember(q, part) { ed.books.filter { if (q.isBlank()) partOf(it) == part else it.name.contains(q.trim(), ignoreCase = true) || it.code.contains(q.trim(), ignoreCase = true) } }
+    val list = androidx.compose.foundation.lazy.rememberLazyListState()
+    LaunchedEffect(Unit) { shown.indexOfFirst { it.code == book.code }.takeIf { it > 2 }?.let { list.scrollToItem(it - 1) } }
+    Column(Modifier.heightIn(max = 620.dp).padding(horizontal = 20.dp)) {
+        androidx.compose.material3.OutlinedTextField(q, { q = it }, Modifier.fillMaxWidth(), singleLine = true, shape = RoundedCornerShape(14.dp),
+            placeholder = { Text(tr("Find a book")) })
+        if (q.isBlank()) Row(Modifier.fillMaxWidth().padding(vertical = 10.dp).clip(RoundedCornerShape(999.dp)).background(p.surfaceContainerHigh).padding(4.dp)) {
+            parts.forEach { (k, l) ->
+                val on = k == part
+                Box(Modifier.weight(1f).clip(RoundedCornerShape(999.dp)).background(if (on) p.background else Color.Transparent).clickable(role = Role.Tab) { part = k }
+                    .padding(vertical = 9.dp), contentAlignment = Alignment.Center) {
+                    Text(l, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = if (on) FontWeight.SemiBold else null), color = if (on) p.onSurface else p.onSurfaceVariant, maxLines = 1)
+                }
+            }
+        } else Spacer(Modifier.height(10.dp))
+        LazyColumn(state = list, contentPadding = PaddingValues(bottom = 24.dp)) {
+            items(shown, key = { it.code }) { b ->
+                val open = b.code == openBook
+                Column(Modifier.fillMaxWidth().animateContentSize()) {
+                    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable(role = Role.Button) { if (b.chapters == 1) pick(b, 1) else openBook = if (open) "" else b.code }
+                        .padding(horizontal = 8.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Text(b.name, style = MaterialTheme.typography.titleLarge, color = if (b.code == book.code) p.primary else p.onSurface, modifier = Modifier.weight(1f))
+                        Text(if (b.chapters == 1) "1" else "${b.chapters}  " + if (open) "▴" else "▾", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                    }
+                    if (open && b.chapters > 1) androidx.compose.foundation.layout.FlowRow(Modifier.fillMaxWidth().padding(start = 4.dp, end = 4.dp, bottom = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        for (n in 1..b.chapters) {
+                            val here = b.code == book.code && n == ch
+                            Box(Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(if (here) p.onSurface else p.surfaceContainerHigh).clickable(role = Role.Button) { pick(b, n) },
+                                contentAlignment = Alignment.Center) { Text("$n", style = MaterialTheme.typography.bodyMedium, color = if (here) p.surface else p.onSurface) }
+                        }
+                    }
+                }
+            }
+        }
     }
 }
