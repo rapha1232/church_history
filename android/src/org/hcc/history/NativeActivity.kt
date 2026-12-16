@@ -76,7 +76,7 @@ class NativeActivity : ComponentActivity() {
         super.onCreate(state)
         enableEdgeToEdge()
         val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
-        incoming.value = hashOf(intent)
+        incoming.value = route(this, intent)
         Motion.read(this)
         L10n.dropLang()   // the phone's language may have changed while the app was away
         warm(applicationContext)
@@ -87,11 +87,11 @@ class NativeActivity : ComponentActivity() {
     /** Read the data the tabs draw from once, off the main thread, so the first look at each tab doesn't wait on parsing. */
     private fun warm(c: Context) = Thread {
         runCatching { L10n.tr(c, "Today"); Series.seasons(c); Plans.all(c); Prayers.list(c); Widgets.verse(c); Widgets.otdAt(c, 0); Widgets.saints(c); Daily.today(c); People.all(c); if (UserEds.widgetsStale(c)) UserEds.widgets(c) }
-    }.apply { priority = Thread.MIN_PRIORITY }.start()
+    }.apply { priority = Thread.NORM_PRIORITY }.start()   // not MIN: the first screen waits on the same locks (People.all, Series.seasons…), and a starved thread holding one stalls start-up on slow phones
 
     /** An address from a widget or a notification (Widgets.HOME), opened natively when its screen is native. */
     internal val incoming = androidx.compose.runtime.mutableStateOf<String?>(null)
-    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i); incoming.value = hashOf(i) }
+    override fun onNewIntent(i: Intent) { super.onNewIntent(i); setIntent(i); incoming.value = route(this, i) }
 
     /** An address no native screen knows (none are left in the pages and data): a web link opens in the browser, anything else says so. */
     private fun openPage(hash: String) {
@@ -103,6 +103,17 @@ class NativeActivity : ComponentActivity() {
         private val HASH = Regex("[A-Za-z0-9~_%.:-]{1,200}")
         /** The address a widget or notification asks for ("hash" extra). */
         fun hashOf(i: Intent?): String? = i?.getStringExtra("hash")?.takeIf { HASH.matches(it) }
+        /** Where an intent asks to go: words chosen in another app ("Look up in Church History" in the text menu), a study file another app
+         *  opened with this one, or an address from a widget, a notification or a launcher shortcut ("continue": the episode being read). */
+        fun route(c: Context, i: Intent?): String? {
+            i?.getCharSequenceExtra(Intent.EXTRA_PROCESS_TEXT)?.toString()?.trim()?.take(120)?.takeIf { it.length >= 2 }?.let { return lookup(c, it) }
+            if (i?.action == Intent.ACTION_VIEW) i.data?.let { u -> val n = StudyStore.importUri(c, u)
+                android.widget.Toast.makeText(c, StudyStore.added(c, n), android.widget.Toast.LENGTH_SHORT).show()
+                return if (n > 0) "studies" else null }
+            return hashOf(i)?.let { if (it == "continue") Series.continueId(c) ?: "library" else it }
+        }
+        /** A Bible reference opens at that chapter; anything else is searched for everywhere. */
+        fun lookup(c: Context, q: String): String = Search.reference(c, q)?.let { (b, ch, v) -> "bible~${BiblePlace.get(c).first}~${b.code}~$ch~$v" } ?: ("search~" + android.net.Uri.encode(q))
         /** Steps of Today's path done today, as js/today.js keeps them (hcc.path), here in the app's own prefs. */
         private fun prefs(c: Context) = c.getSharedPreferences("today", Context.MODE_PRIVATE)
         private fun day() = DateFormat.getDateInstance(DateFormat.SHORT).format(Date())
@@ -220,9 +231,16 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
         incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; season = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
     }
+    // reading with nothing else on screen (a tap on the page, as in Apple Books and Kindle): the bars come back on any move away
+    androidx.compose.runtime.LaunchedEffect(tab, episode, tool, season, searching) { Focus.on.value = false }
+    val view = androidx.compose.ui.platform.LocalView.current
+    androidx.compose.runtime.LaunchedEffect(Focus.on.value) { (c as? android.app.Activity)?.window?.let { w -> androidx.core.view.WindowCompat.getInsetsController(w, view).run {
+        systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+        if (Focus.on.value) hide(androidx.core.view.WindowInsetsCompat.Type.systemBars()) else show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) } } }
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
-        bottomBar = { Column {
+        bottomBar = { androidx.compose.animation.AnimatedVisibility(!Focus.on.value, enter = androidx.compose.animation.expandVertically() + androidx.compose.animation.fadeIn(),
+            exit = androidx.compose.animation.shrinkVertically() + androidx.compose.animation.fadeOut()) { Column {
             WorkspaceBar(wsRev, tool ?: episode ?: season ?: (if (tab == 1) Workspaces.bibleHere(c) else null), open) { wsRev++ }
             NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
                 tabs.forEachIndexed { i, (label, hash) ->
@@ -239,7 +257,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     )
                 }
             }
-        } },
+        } } },
     ) { pad ->
         @OptIn(androidx.compose.animation.ExperimentalSharedTransitionApi::class)
         androidx.compose.animation.SharedTransitionLayout(Modifier.padding(pad)) { CompositionLocalProvider(LocalShared provides this,
@@ -460,3 +478,6 @@ internal fun SearchPill(onClick: () -> Unit) {
     Box(Modifier.tap(onClick = onClick).background(MaterialTheme.colorScheme.surfaceContainerHigh, RoundedCornerShape(999.dp))
         .padding(horizontal = 16.dp, vertical = 8.dp)) { Text(tr("Search"), style = MaterialTheme.typography.bodyMedium) }
 }
+
+/** Focus reading: the tab bar and the phone's bars hidden while a page is read; a tap on the page shows or hides them. */
+internal object Focus { val on = androidx.compose.runtime.mutableStateOf(false); fun toggle() { on.value = !on.value } }

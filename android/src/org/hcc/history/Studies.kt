@@ -48,6 +48,54 @@ internal object StudyStore {
     fun save(c: android.content.Context, s: JSONObject) = Reader.put(c, "hcc.studies", s.toString())
     fun arr(a: JSONArray?) = a?.let { (0 until it.length()).mapNotNull(it::optJSONObject) } ?: emptyList()
 
+    /** Studies in a file: a .study.json ({app, kind: "study", study} or a bare study), or a .zip of them, each then put in a folder named after the zip (js/navigation-studies.js readStudyFile). */
+    fun fromFile(b: ByteArray, name: String): List<Pair<JSONObject, String?>> {
+        fun one(t: String) = try { JSONObject(t).let { o -> (o.optJSONObject("study") ?: o).takeIf { it.optString("title").isNotBlank() && (it.optJSONArray("sides")?.length() ?: 0) > 0 } } } catch (_: Exception) { null }
+        if (b.size < 4 || b[0] != 'P'.code.toByte() || b[1] != 'K'.code.toByte()) return listOfNotNull(one(String(b, Charsets.UTF_8))?.let { it to null })
+        val folder = name.substringAfterLast('/').replace(Regex("\\.zip$", RegexOption.IGNORE_CASE), "").ifBlank { "Imported studies" }
+        val out = mutableListOf<Pair<JSONObject, String?>>(); var total = 0L
+        try { java.util.zip.ZipInputStream(b.inputStream()).use { z ->
+            while (true) { val e = z.nextEntry ?: break
+                if (e.isDirectory || !e.name.endsWith(".json", true) || Regex("(^|/)(__MACOSX|\\.)").containsMatchIn(e.name)) continue
+                // the inflated size is counted as it is read (a zip's own sizes can lie): 5 MB a study, 20 MB in all, 200 studies
+                val buf = java.io.ByteArrayOutputStream(); val chunk = ByteArray(8192)
+                while (true) { val n = z.read(chunk); if (n < 0) break; buf.write(chunk, 0, n); total += n; if (buf.size() > 5_000_000 || total > 20_000_000) return out }
+                one(buf.toString("UTF-8"))?.let { out += it to folder }; if (out.size >= 200) break
+            } } } catch (_: Exception) { }
+        return out
+    }
+
+    /** Add a study from a file or the ready-made set (js/navigation-studies.js addStudy): new item ids with the links between items kept.
+     *  One with the same title in the same folder is replaced (its id kept), so opening the same file again does not make a copy. Returns its id. */
+    fun add(c: android.content.Context, st0: JSONObject, folder: String?): String {
+        val s = load(c); val st = JSONObject(st0.toString()); val now = System.currentTimeMillis(); val remap = HashMap<String, String>()
+        val sides = arr(st.optJSONArray("sides")).onEach { if (it.optJSONArray("items") == null) it.put("items", JSONArray()) }
+        sides.flatMap { arr(it.optJSONArray("items")) }.let { items ->
+            items.forEach { it.optString("id").let { old -> val n = newId(); if (old.isNotEmpty()) remap[old] = n; it.put("id", n) } }
+            items.forEach { it.remove("answers")?.let { a -> remap[a.toString()]?.let { n -> it.put("answers", n) } } }
+        }
+        st.remove("folder")
+        if (!folder.isNullOrBlank()) { val fs = s.getJSONArray("folders")
+            st.put("folder", arr(fs).firstOrNull { it.optString("name") == folder }?.optString("id") ?: newId().also { fs.put(JSONObject().put("id", it).put("name", folder)) }) }
+        val list = list(s).toMutableList(); val at = list.indexOfFirst { it.optString("title") == st.optString("title") && it.optString("folder") == st.optString("folder") }
+        if (at >= 0) { st.put("id", list[at].optString("id")).put("created", list[at].optLong("created", now)); list[at] = st }
+        else { st.put("id", newId()).put("created", now); list.add(0, st) }
+        st.put("updated", now); s.put("list", JSONArray(list)); save(c, s); return st.getString("id")
+    }
+
+    /** A file another app opened with this one, or one picked in Studies: how many studies it added. */
+    fun importUri(c: android.content.Context, u: android.net.Uri): Int = try {
+        val name = c.contentResolver.query(u, arrayOf(android.provider.OpenableColumns.DISPLAY_NAME), null, null, null)?.use { if (it.moveToFirst()) it.getString(0) else null } ?: u.lastPathSegment.orEmpty()
+        val b = c.contentResolver.openInputStream(u)!!.use { i -> val o = java.io.ByteArrayOutputStream(); val k = ByteArray(8192)
+            while (true) { val n = i.read(k); if (n < 0) break; o.write(k, 0, n); if (o.size() > 20_000_000) break }; o.toByteArray() }
+        fromFile(b, name).onEach { (st, f) -> add(c, st, f) }.size
+    } catch (_: Exception) { 0 }
+
+    fun added(c: android.content.Context, n: Int) = if (n == 0) L10n.tr(c, "No study was found in this file.") else if (n == 1) L10n.tr(c, "Study added") else "$n " + L10n.tr(c, "studies added")
+
+    /** The ready-made studies (bible/studies.js, built and checked by tools/studies.py): [{id, title, blurb, study}]. */
+    fun ready(c: android.content.Context): List<JSONObject> = try { Widgets.asset(c, "bible/studies.js").let { t -> arr(JSONArray(t.substring(t.indexOf('(') + 1, t.lastIndexOf(')')))) } } catch (_: Exception) { emptyList() }
+
     /** Heading, subline and body of one item, as each kind's plain() on the page. */
     fun plain(c: android.content.Context, it: JSONObject): Triple<String, String, String> = when (it.optString("type")) {
         "verse" -> Triple(Mem.title(c, JSONObject().put("k", "v").put("b", it.optString("b")).put("c", it.optInt("c")).put("v", it.optInt("v")).put("v2", it.optInt("v2"))), it.optString("ed"), it.optString("text"))
@@ -99,17 +147,22 @@ internal object StudyStore {
     }
 }
 
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
 fun StudiesScreen(close: () -> Unit, open: (String) -> Unit) {
     val c = LocalContext.current
     var rev by remember { mutableIntStateOf(0) }
     var cur by rememberSaveable { mutableStateOf("") }
     var naming by remember { mutableStateOf(false) }
+    var readyOpen by remember { mutableStateOf(false) }
+    val pick = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { u ->
+        if (u != null) { val n = StudyStore.importUri(c, u); rev++
+            android.widget.Toast.makeText(c, StudyStore.added(c, n), android.widget.Toast.LENGTH_SHORT).show() } }
     val s = remember(rev) { StudyStore.load(c) }
     val all = StudyStore.list(s)
     all.firstOrNull { it.optString("id") == cur }?.let { st -> Study(st, s, { cur = ""; rev++ }, open); return }
     val folders = StudyStore.arr(s.optJSONArray("folders")).associate { it.optString("id") to it.optString("name") }
-    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         Box(Modifier.weight(1f)) {
             ToolList("Studies", "Find a study", "Gather the evidence on a question, for and against, without a verdict. Start one below.",
                 all, { it.optString("id") }, { it.optString("title") + " " + it.optString("overview") }, { folders[it.optString("folder")].orEmpty() }, close) { st ->
@@ -121,7 +174,25 @@ fun StudiesScreen(close: () -> Unit, open: (String) -> Unit) {
                 }
             }
         }
-        Pill("+ New study", Modifier.fillMaxWidth().padding(16.dp)) { naming = true }
+        Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Pill("+ New study", Modifier.weight(1f)) { naming = true }
+            Pill("Ready-made", Modifier.weight(1f)) { readyOpen = true }
+            Pill("Import", Modifier.weight(1f)) { pick.launch(arrayOf("application/json", "application/zip", "text/plain", "application/octet-stream")) }
+        }
+    }
+    if (readyOpen) androidx.compose.material3.ModalBottomSheet(onDismissRequest = { readyOpen = false }, containerColor = MaterialTheme.colorScheme.background) {
+        val have = all.map { it.optString("title") }.toSet(); val ready = remember { StudyStore.ready(c) }
+        LazyColumn(Modifier.padding(bottom = 24.dp)) {
+            item { Text(tr("Each gathers the main texts cited on both sides, from the Bible, the early Christian texts and each church’s own confessions and catechisms. Every quotation is checked against its source. Adding one makes your own copy to edit."),
+                style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) }
+            items(ready.size) { i -> val r = ready[i]; val st = r.optJSONObject("study") ?: return@items
+                val n = StudyStore.arr(st.optJSONArray("sides")).sumOf { it.optJSONArray("items")?.length() ?: 0 }
+                Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { cur = StudyStore.add(c, st, null); readyOpen = false; rev++ }.padding(horizontal = 20.dp, vertical = 10.dp)) {
+                    Text(r.optString("title"), style = MaterialTheme.typography.bodyLarge)
+                    Text(r.optString("blurb") + " · $n items" + (if (r.optString("title") in have) " · " + tr("you already have a copy") else ""), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
     }
     if (naming) Ask("New study", "Question or title", { naming = false }) { t ->
         val id = newId()

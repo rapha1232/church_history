@@ -194,6 +194,29 @@ STUDIES = [
      D('art39', 'Those fyue, commonly called Sacramentes, that is to say, Confirmation, Penaunce, Orders, Matrimonie, and extreme Vnction, are not to be compted, for Sacramentes of the gospel', 'Anglican, Article XXV.', a='seven')]]]},
 ]
 
+# each church in its own words: the confessions and catechisms in this app (content/docs.json), added to the side whose
+# church professes them, so that no side is argued only from Scripture and the Fathers while the other has its confession
+EXTRA = {
+ ('scripture', 1): [
+     D('tridentine', 'I most steadfastly admit and embrace apostolic and ecclesiastic traditions, and all other observances and constitutions of the same Church.', 'The Catholic profession of faith of 1564.'),
+     D('tridentine', 'I also admit the holy Scriptures, according to that sense which our holy mother Church has held and does hold, to which it belongs to judge of the true sense and interpretation of the Scriptures', 'Scripture is received; its interpretation belongs to the Church.'),
+     D('philaret', 'How is divine revelation spread among men and preserved in the true Church? By two channels—holy tradition and holy Scripture.', 'The Orthodox catechism sets tradition beside Scripture, with the Church as their keeper.')],
+ ('eucharist', 0): [
+     D('tridentine', 'in the most holy sacrament of the eucharist there is truly, really, and substantially, the body and blood, together with the soul and divinity of our Lord Jesus Christ'),
+     D('philaret', 'the bread truly, really, and substantially becomes the very true Body of the Lord, and the wine the very Blood of the Lord', 'The same answer says the word transubstantiation does not define how the change happens.'),
+     D('luthersmall', 'It is the true body and blood of our Lord Jesus Christ, under the bread and wine, given unto us Christians to eat and to drink', 'Lutherans confess a real presence but reject transubstantiation.')],
+ ('justification', 1): [
+     D('philaret', 'Why must a life according to faith, and good works, be inseparable from this faith? Because, as the Word of God testifies, Faith without works is dead.', 'The Orthodox catechism: faith and works together. Lutherans and the Reformed also say true faith bears works, but deny that works justify.')],
+ ('canon', 1): [
+     D('philaret', 'Why is there no notice taken in this enumeration of the books of the Old Testament of the book of the Wisdom of the son of Sirach, and of certain others? Because they do not exist in the Hebrew.', 'The catechism follows Athanasius: the books are read in church but left out of this list. Orthodox churches read them in worship and their status is not settled one way.')],
+ ('confession', 0): [
+     D('luthersmall', 'But to the confessor we should confess those sins only which we know and feel in our hearts.', 'Lutherans keep private confession and absolution, without requiring every sin to be named.')],
+ ('confession', 1): [
+     D('westminster', 'As every man is bound to make private confession of his sins to God, praying for the pardon thereof, upon which, and the forsaking of them, he shall find mercy')],
+}
+for s_ in STUDIES:
+    for si, (lab, items) in enumerate(s_['sides']): items.extend(EXTRA.pop((s_['id'], si), []))
+if EXTRA: sys.exit('studies: EXTRA names an unknown study or side: %r' % list(EXTRA))
 for s_ in STUDIES:
     for lab, items in s_['sides']:
         for it in items:

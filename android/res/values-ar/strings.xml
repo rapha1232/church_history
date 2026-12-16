@@ -15,6 +15,10 @@
     <string name="w_vbig_desc">آية اليوم مع الأصل اليوناني أو العبري</string>
     <string name="w_plan">قراءة اليوم</string>
     <string name="w_plan_desc">الخطوة التالية في خطة قراءتك</string>
+    <string name="sc_readings">قراءات اليوم</string>
+    <string name="sc_pray">صلِّ الآن</string>
+    <string name="sc_search">بحث</string>
+    <string name="sc_lookup">ابحث في تاريخ الكنيسة</string>
     <string name="w_today">اليوم</string>
     <string name="w_today_desc">التاريخ والآية وقول من الآباء وتقويم الكنيسة في بطاقة واحدة</string>
     <string name="w_config">نمط الأداة</string>

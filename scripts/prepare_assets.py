@@ -364,5 +364,6 @@ for _id, (_ti, _le) in json.load(open(A + 'native/titles.json', encoding='utf-8'
         if not _d: continue
         if _d.get('t'): _uil[_l].setdefault(_ti, plain(_h.unescape(_d['t'])))
         if _le and _le in _pairs(_l, _id): _uil[_l].setdefault(_le, _pairs(_l, _id)[_le])
-json.dump(_uil,
-          open(A + 'native/UI.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# one file per language, so the app parses only the reader's own (a quarter of the text) at start-up
+for _l in LANGS:
+    json.dump(_uil[_l], open(A + 'native/UI-%s.json' % _l, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

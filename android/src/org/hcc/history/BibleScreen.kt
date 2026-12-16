@@ -51,6 +51,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.AnnotatedString
@@ -188,6 +189,10 @@ fun BibleScreen(open: (String) -> Unit) {
     var sheet by remember { mutableStateOf("") }   // "", "book", "chapter", "edition"
 
     Column(Modifier.fillMaxSize().background(p.background).statusBarsPadding()) {
+        // the screen stays on while a chapter is read aloud here (with the screen off, reading goes on in the notification)
+        val view = androidx.compose.ui.platform.LocalView.current
+        androidx.compose.runtime.DisposableEffect(ReadAloud.isPlaying.value) { if (ReadAloud.isPlaying.value) view.keepScreenOn = true; onDispose { view.keepScreenOn = false } }
+        androidx.compose.animation.AnimatedVisibility(!Focus.on.value) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Pill("${book.name} $ch", Modifier.weight(1f)) { sheet = "book" }
             Pill(ed.short) { sheet = "edition" }
@@ -208,6 +213,7 @@ fun BibleScreen(open: (String) -> Unit) {
                 }
             }
         }
+        }
         if (ReadAloud.on.value) Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp).background(p.surfaceContainerHigh, RoundedCornerShape(50)).padding(horizontal = 8.dp, vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(if (ReadAloud.isPlaying.value) "❚❚" else "▶", style = MaterialTheme.typography.titleMedium, color = p.primary, modifier = Modifier.tap { ReadAloud.send(c, if (ReadAloud.isPlaying.value) "pause" else "resume"); ReadAloud.isPlaying.value = !ReadAloud.isPlaying.value }.padding(10.dp))
@@ -216,7 +222,7 @@ fun BibleScreen(open: (String) -> Unit) {
                 ReadAloud.rate = listOf(.75f, 1f, 1.25f, 1.5f).let { r -> r[(r.indexOf(ReadAloud.rate) + 1) % r.size] }; if (ReadAloud.isPlaying.value) ReadAloud.send(c, "play") }.padding(10.dp))
             Text("✕", style = MaterialTheme.typography.titleMedium, color = p.onSurfaceVariant, modifier = Modifier.tap { ReadAloud.send(c, "stop") }.padding(10.dp))
         }
-        LazyColumn(state = scroll, contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 24.dp), modifier = Modifier.weight(1f)) {
+        LazyColumn(state = scroll, contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 24.dp), modifier = Modifier.weight(1f).pointerInput(Unit) { detectTapGestures { Focus.toggle() } }) {
             item {
                 Text(ch.toString(), style = MaterialTheme.typography.displaySmall.copy(fontSize = 64.sp, lineHeight = 72.sp), color = p.primary,
                     textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 8.dp, bottom = 4.dp))
@@ -264,6 +270,11 @@ fun BibleScreen(open: (String) -> Unit) {
                     color = p.onSurfaceVariant, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 16.dp))
             }
         }
+        // where you are, by scope (Apple Books, Kindle): the chapter in its book and the minutes left in it, at about 1,000 letters a minute read
+        val left by remember(verses) { derivedStateOf { val n = scroll.layoutInfo.totalItemsCount.coerceAtLeast(1)
+            kotlin.math.ceil((verses?.sumOf { it.text.length } ?: 0) / 1000.0 * (1 - (scroll.firstVisibleItemIndex + scroll.layoutInfo.visibleItemsInfo.size).toDouble() / n).coerceIn(0.0, 1.0)).toInt() } }
+        Text(tr("Chapter") + " $ch " + tr("of") + " ${book.chapters}" + (if (left > 0) " · $left " + tr("min left") else ""), style = MaterialTheme.typography.labelSmall, color = p.onSurfaceVariant,
+            textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
     }
 
     var presenting by remember { mutableStateOf(0) }
