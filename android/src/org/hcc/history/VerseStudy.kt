@@ -26,6 +26,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.withStyle
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.lazy.items
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.Role
@@ -177,7 +180,7 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
         Column(Modifier.padding(horizontal = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(ed.name, style = ty.labelMedium, color = muted)
             Text(title, style = ty.headlineSmall)
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { listOf("orig" to "Original", "links" to "Links", "comm" to "Commentary").forEach { (k, n) -> Chip(n, k == tab) { tab = k } } }
+            Row(Modifier.horizontalScroll(androidx.compose.foundation.rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) { listOf("orig" to "Original", "eds" to "Editions", "links" to "Links", "comm" to "Commentary").forEach { (k, n) -> Chip(n, k == tab) { tab = k } } }
         }
         val words by produceState<List<JSONArray>?>(null, book.code, ch, v) { value = withContext(Dispatchers.IO) { Study.words(c, book.code, hch, v) ?: emptyList() } }
         val links by produceState<List<Pair<Study.X, Triple<String, String, String>?>>?>(null, tab == "links", book.code, ch, v) {
@@ -186,8 +189,15 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
         val comm by produceState<Pair<List<Pair<JSONArray, JSONArray>>, List<JSONArray>>?>(null, tab == "comm", book.code, ch, v) {
             if (tab == "comm") value = withContext(Dispatchers.IO) { Study.trads(c, book.code, hch, v) to Study.fathers(c, book.code, hch, v) }
         }
+        // the verse in every edition that has the book, with the wording that differs from this one marked (js/bible.js diffMark)
+        val others by produceState<List<Pair<Bible.Edition, String>>?>(null, tab == "eds", book.code, ch, v) {
+            if (tab == "eds") value = withContext(Dispatchers.IO) { Bible.editions(c).mapNotNull { e -> e.books.firstOrNull { it.code == book.code }?.let { bk ->
+                val g0 = book.code == "PSA" && book.src in BibleData.GREEK_PS; val g1 = book.code == "PSA" && bk.src in BibleData.GREEK_PS
+                val n = if (g0 == g1) ch else if (g0) BibleData.greekToHeb(ch) else BibleData.hebToGreek(ch)
+                Bible.chapter(c, bk, n)?.firstOrNull { it.n == v }?.text?.replace("[", "")?.replace("]", "")?.let { e to it } } } }
+        }
         // the list's builder runs later and reads state then: take the tab and its data together, now
-        val shown = tab; val data: Any? = when (shown) { "orig" -> words; "links" -> links; else -> comm }
+        val shown = tab; val data: Any? = when (shown) { "orig" -> words; "links" -> links; "eds" -> others; else -> comm }
         var word by rememberSaveable(tab, v) { mutableStateOf(-1) }
         LazyColumn(Modifier.fillMaxWidth(), contentPadding = androidx.compose.foundation.layout.PaddingValues(start = 24.dp, end = 24.dp, top = 12.dp, bottom = 40.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             val d = data
@@ -233,6 +243,20 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                             }
                         }
                         item { Text(tr("Word data and lexicon: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0, from the Greek of Abbott-Smith and the Hebrew of Brown–Driver–Briggs."), style = ty.bodySmall, color = muted) }
+                    }
+                }
+                "eds" -> {
+                    @Suppress("UNCHECKED_CAST") val xs = d as List<Pair<Bible.Edition, String>>
+                    val base = xs.firstOrNull { it.first.id == ed.id }?.second?.split(Regex("\\s+")).orEmpty()
+                    val english = setOf("kjv", "bsb", "web", "kjva", "dra", "webc", "webo")
+                    item { Text(tr("Wording that differs from the") + " " + ed.short + " " + tr("is marked."), style = ty.labelMedium, color = muted) }
+                    items(xs, key = { it.first.id }) { (e, t) ->
+                        val w = t.split(Regex("\\s+"))
+                        val keep = if (e.id != ed.id && e.id in english && ed.id in english) BibleData.lcs(base, w) else null
+                        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable(role = Role.Button) { open("bible~${e.id}~${book.code}~$ch~$v") }.padding(vertical = 6.dp)) {
+                            Text(e.short + " · " + e.name, style = ty.labelLarge, color = if (e.id == ed.id) p.primary else muted)
+                            Text(androidx.compose.ui.text.buildAnnotatedString { w.forEachIndexed { i, x -> if (keep != null && !keep[i]) withStyle(androidx.compose.ui.text.SpanStyle(background = p.tertiaryContainer)) { append(x) } else append(x); append(" ") } }, style = ty.bodyLarge)
+                        }
                     }
                 }
                 "links" -> {
