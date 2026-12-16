@@ -51,7 +51,9 @@ fun YouScreen(open: (String) -> Unit) {
         Triple("ref-settings", "Settings", "Look, tradition, language, backup, Bible editions, offline packs and updates"),
         Triple("ref-charter", Titles.of(c, "ref-charter"), "How texts are chosen and corrected; the app collects nothing."),
     )
-    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+    val top = androidx.compose.foundation.lazy.rememberLazyListState()
+    androidx.compose.foundation.layout.Box {
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), state = top, contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Text(tr("You"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 20.dp, top = 12.dp))
             Text(tr("Your notes, studies, plans and bookmarks, kept on this device. Back them up to a file in Settings."), style = MaterialTheme.typography.bodyLarge,
@@ -66,6 +68,8 @@ fun YouScreen(open: (String) -> Unit) {
         }
         item { Heading("Settings") }
         item { Group(settings.map { (id, t, sub) -> Triple(t, sub) { open(id) } }) }
+    }
+    TopTitle(tr("You"), remember { androidx.compose.runtime.derivedStateOf { top.firstVisibleItemIndex > 0 } }.value)
     }
 }
 
