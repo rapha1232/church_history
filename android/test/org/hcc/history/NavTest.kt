@@ -22,9 +22,12 @@ import org.robolectric.annotation.Config
 class NavTest {
     @get:Rule val rule = createAndroidComposeRule<NativeActivity>()
 
+    /** A list that scrolls down (not Today's season carousel, which scrolls sideways). */
+    private val vertical = hasScrollToNodeAction() and androidx.compose.ui.test.SemanticsMatcher.keyNotDefined(androidx.compose.ui.semantics.SemanticsProperties.HorizontalScrollAxisRange)
+
     private fun tap(label: String) {
         val node = hasText(label) and hasClickAction()
-        if (rule.onAllNodes(node).fetchSemanticsNodes().isEmpty()) rule.onAllNodes(hasScrollToNodeAction()).onFirst().performScrollToNode(node)   // below the fold
+        if (rule.onAllNodes(node).fetchSemanticsNodes().isEmpty()) rule.onAllNodes(vertical).onFirst().performScrollToNode(node)   // below the fold
         rule.onAllNodes(node).onFirst().performClick(); rule.waitForIdle()
     }
     private fun back() { rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle() }
@@ -64,7 +67,8 @@ class NavTest {
         for (id in ids) {
             val n = org.json.JSONObject(rule.activity.assets.open("$dir/$id.json").bufferedReader().readText()).getJSONArray("blocks").length()
             rule.runOnUiThread { rule.activity.incoming.value = id }; rule.waitForIdle()
-            val list = rule.onAllNodes(hasScrollToNodeAction()).onFirst()
+            rule.waitUntil(10_000) { rule.onAllNodes(vertical).fetchSemanticsNodes().isNotEmpty() }   // the page is read off the main thread
+            val list = rule.onAllNodes(vertical).onFirst()
             for (i in 0..n step 4) list.performScrollToIndex(i)
             back()
         }

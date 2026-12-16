@@ -56,7 +56,9 @@ object Prayers {
     fun themes(c: Context) = pairs(c, "themes")
     fun trads(c: Context) = pairs(c, "trads").toMap()
 
-    fun list(c: Context): List<Prayer> = data(c).optJSONArray("list")?.let { a ->
+    private var cached: Pair<String, List<Prayer>>? = null
+    @Synchronized fun list(c: Context): List<Prayer> = L10n.lang(c).let { l -> cached?.takeIf { it.first == l }?.second ?: load(c).also { cached = l to it } }
+    private fun load(c: Context): List<Prayer> = data(c).optJSONArray("list")?.let { a ->
         (0 until a.length()).map { a.getJSONObject(it) }.map { o ->
             val th = o.optJSONArray("th") ?: JSONArray()
             val r = L10n.row(c, "prx", o.getString("id"))   // the prayer in the reader's language, where the page has it

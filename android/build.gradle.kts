@@ -27,6 +27,7 @@ android {
         java.srcDirs("src")
         res.srcDirs("res")
         assets.srcDirs("assets")
+        baselineProfiles.srcDirs("profile")
     }
     sourceSets["test"].java.srcDirs("test")
     testOptions.unitTests {

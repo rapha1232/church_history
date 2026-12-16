@@ -80,14 +80,20 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     // "ref-texts~nicaea325": the page, scrolled to that text and open
     val id = at.substringBefore('~'); val anchor = at.substringAfter('~', "").let { if (it.isEmpty()) "" else "text-$it" }
     val p = MaterialTheme.colorScheme
-    val page = remember(id) { Series.page(c, id) }
     val ep = remember(id) { Series.episode(c, id) }
-    if (page == null) { Box(Modifier.fillMaxSize().background(p.background)); LaunchedEffect(id) { open(id) }; return }
-    val blocks = remember(id) {
-        val all = page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } } ?: emptyList()
-        if (ep == null) all.firstOrNull { it.optString("t") == "h" }?.put("title", true)   // a reference page's own heading is its title
-        all
+    // the page is read and parsed off the main thread, so the screen slides in without a hitch; until then, the paper
+    val loaded by androidx.compose.runtime.produceState<Pair<Boolean, List<JSONObject>?>>(false to null, id) {
+        value = true to kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+            Series.page(c, id)?.let { page ->
+                val all = page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } } ?: emptyList()
+                if (ep == null) all.firstOrNull { it.optString("t") == "h" }?.put("title", true)   // a reference page's own heading is its title
+                all
+            }
+        }
     }
+    if (!loaded.first) { Box(Modifier.fillMaxSize().background(p.background)); return }
+    val blocks = loaded.second
+    if (blocks == null) { Box(Modifier.fillMaxSize().background(p.background)); LaunchedEffect(id) { open(id) }; return }
     var term by remember { mutableStateOf<String?>(null) }
     var rev by remember { mutableStateOf(0) }
     var marking by remember { mutableStateOf<String?>(null) }
@@ -123,7 +129,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
                 // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
-        items(blocks) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor) { Block(b, openHere) } } }
+        items(blocks, contentType = { it.optString("t") }) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor) { Block(b, openHere) } } }
     }
     person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
     marking?.let { t -> MarkSheet(id, t, noteList.firstOrNull { t.contains(it.optString("text")) }) { marking = null; rev++ } }

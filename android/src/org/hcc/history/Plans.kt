@@ -33,9 +33,10 @@ object Plans {
     class Plan(val id: String, val title: String, val blurb: String, val eps: List<String>)
     class State(val done: Int, val next: String?)
 
-    fun all(c: Context): List<Plan> = JSONArray(Widgets.asset(c, "native/PLANS.json")).let { a ->
+    private var all: List<Plan>? = null
+    @Synchronized fun all(c: Context): List<Plan> = all ?: JSONArray(Widgets.asset(c, "native/PLANS.json")).let { a ->
         (0 until a.length()).map { a.getJSONArray(it).let { r -> Plan(r.getString(0), r.getString(1), r.getString(2), r.getJSONArray(3).let { e -> (0 until e.length()).map(e::getString) }) } }
-    }
+    }.also { all = it }
 
     /** The plan in progress: whichever of the page's (hcc.plan) and the app's was started last. */
     fun active(c: Context): Plan? {
