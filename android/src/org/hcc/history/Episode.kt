@@ -87,8 +87,13 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     val loaded by androidx.compose.runtime.produceState<Pair<Boolean, List<JSONObject>?>>(false to null, id) {
         value = true to kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
             Series.page(c, id)?.let { page ->
-                val all = page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } } ?: emptyList()
+                val all = page.optJSONArray("blocks")?.let { a -> (0 until a.length()).map { a.getJSONObject(it) } }.orEmpty().toMutableList()
                 if (ep == null) all.firstOrNull { it.optString("t") == "h" }?.put("title", true)   // a reference page's own heading is its title
+                // "Scripture in this episode" (bible-extras scriptureList): every passage it cites, in Bible order, before Up next
+                val refs = Regex("\"sref\":\"([1-4A-Z]{3})~(\\d+)~(\\d+)\"").findAll(page.optJSONArray("blocks").toString()).map { it.groupValues.drop(1) }.distinct()
+                    .sortedWith(compareBy({ StudyX.BOOKORDER.indexOf(it[0]).let { i -> if (i < 0) 99 else i } }, { it[1].toInt() }, { it[2].toInt() })).toList()
+                if (ep != null && refs.size >= 2) all.indexOfFirst { it.optString("t") == "upnext" }.let { at -> (all as MutableList).add(if (at < 0) all.size else at,
+                    JSONObject().put("t", "scrip").put("refs", JSONArray(refs.map { it.joinToString("~") }))) }
                 all
             }
         }
@@ -272,6 +277,12 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
                 children(o.getJSONArray("blocks"), open)
             }
         }
+        "scrip" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            val c = LocalContext.current; val refs = b.getJSONArray("refs")
+            Text(tr("Scripture in this episode"), style = type.titleLarge)
+            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (i in 0 until refs.length()) refs.getString(i).split('~').let { r -> Pill(StudyX.name(c, r[0]) + " " + r[1] + ":" + r[2]) { open("sref~" + refs.getString(i)) } } }
+        }
         "upnext" -> {
             val next = Series.episode(LocalContext.current, b.optString("id")) ?: return
             Card(onClick = { open(next.id) }) {
@@ -358,6 +369,7 @@ private fun runs(a: JSONArray, p: ColorScheme, open: (String) -> Unit): Annotate
             // an evidence label: small capitals in the label's colour (DESIGN.md evidence badges)
             r.has("ev") -> withStyle(SpanStyle(fontSize = 0.72.em, fontWeight = FontWeight.SemiBold, letterSpacing = 0.04.em, color = evColor(r.optString("ev"), p))) { append(t.uppercase()) }
             r.has("doc") -> link("ref-texts~" + r.optString("doc"), p, open) { withStyle(st) { append(t) } }
+            r.has("sref") -> link("sref~" + r.optString("sref"), p, open) { withStyle(st) { append(t) } }
             r.has("href") -> link(r.optString("href").removePrefix("#"), p, open) { withStyle(st) { append(t) } }
             r.has("bib") -> link("bib-" + r.optString("bib"), p, open) { withStyle(st) { append(t) } }
             r.has("person") -> link(r.optString("person"), p, open) { withStyle(st) { append(t) } }

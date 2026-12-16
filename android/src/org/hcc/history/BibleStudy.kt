@@ -315,3 +315,113 @@ private fun FatherItem(x: FItem, open: (String) -> Unit) {
         }
     }
 }
+
+// ---------------------------------------------------------------- textual variants and the Septuagint's words
+
+/** Where the printed Greek texts differ in a verse (bible.js varSection): {b: bracketed, k: only TR, n: only NA28, s: different words}. */
+internal fun variant(c: Context, ob: String, ch: Int, v: Int): JSONObject? = (Study.file(c, "bible/var/nt.js")[""] as? JSONObject)?.optJSONObject("$ob.$ch.$v")
+internal fun varBig(x: JSONObject?) = x != null && (x.optBoolean("b") || (x.optJSONArray("k")?.length() ?: 0) + (x.optJSONArray("n")?.length() ?: 0) >= 3 || (x.optJSONArray("s")?.length() ?: 0) > 0)
+
+/** Below a verse's original words: how the Greek texts differ (New Testament), or the Septuagint's Greek words (Old Testament). */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun OrigExtras(code: String, ob: String, hch: Int, v: Int, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val ty = MaterialTheme.typography
+    val nt = Study.nt(ob)
+    val d by produceState<Pair<JSONObject?, List<Pair<String, String>>>?>(null, ob, hch, v) { value = withContext(Dispatchers.IO) {
+        if (nt) variant(c, ob, hch, v) to emptyList() else {
+            val gch = if (code == "PSA") BibleData.hebToGreek(hch) else hch
+            val txt = Bible.editions(c).firstOrNull { it.id == "lxxg" }?.books?.firstOrNull { it.code == code }?.let { Bible.chapter(c, it, gch) }?.firstOrNull { it.n == v }?.text
+            val G = Study.file(c, "bible/lex/gform.js")[""] as? JSONObject
+            null to (txt?.split(Regex("\\s+"))?.filter { it.isNotBlank() }?.map { w -> w to (G?.optString(Search.norm(w).replace('ς', 'σ').replace(Regex("[^α-ω]"), "")).orEmpty()) }.orEmpty())
+        } } }
+    val x = d ?: return
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+        if (nt) {
+            Text(tr("How the Greek texts differ here"), style = ty.titleMedium)
+            val vr = x.first
+            fun words(a: JSONArray?) = (0 until (a?.length() ?: 0)).map { a!!.getJSONArray(it) }.let { w -> w.joinToString(" ") { it.optString(0) } + " (" + w.joinToString(" ") { it.optString(2) } + ")" }
+            if (vr == null) Text(tr("The Textus Receptus (behind the KJV) and Nestle–Aland (behind most modern Bibles) agree here in every word that would change a translation."), style = ty.bodyMedium, color = p.onSurfaceVariant)
+            else {
+                if (vr.optBoolean("b")) Text(tr("In double brackets in Nestle–Aland. Its editors print this verse, or part of it, but judge that it was not part of the original text. Many Bibles set such passages apart or add a note."), style = ty.bodyMedium)
+                vr.optJSONArray("k")?.let { Text(tr("Only in the Textus Receptus (and so in the KJV):") + " " + words(it), style = ty.bodyMedium) }
+                vr.optJSONArray("n")?.let { Text(tr("Only in Nestle–Aland:") + " " + words(it), style = ty.bodyMedium) }
+                vr.optJSONArray("s")?.let { s -> for (i in 0 until s.length()) s.getJSONArray(i).let { w -> Text(tr("A different word.") + " Nestle–Aland: ${w.optString(0)} (${w.optString(2)}); Textus Receptus: ${w.optString(3)} (${w.optString(5)})", style = ty.bodyMedium) } }
+                Text(tr("Both are printed editions made from many handwritten copies. Where they differ, translators choose; the difference is usually noted at the foot of the page."), style = ty.bodySmall, color = p.onSurfaceVariant)
+            }
+            Text(tr("Variant data: STEPBible TAGNT (Tyndale House, Cambridge), CC BY 4.0. Only differences that change a translation are listed."), style = ty.bodySmall, color = p.onSurfaceVariant)
+        } else if (x.second.isNotEmpty()) {
+            Text(tr("Septuagint (Greek Old Testament) · tap a word; matched by form where possible"), style = ty.titleMedium)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                x.second.forEach { (w, id) -> Column(Modifier.background(p.surfaceContainer, androidx.compose.foundation.shape.RoundedCornerShape(10.dp)).then(if (id.isEmpty()) Modifier else Modifier.tap { open("bible-word~$id") }).padding(horizontal = 10.dp, vertical = 6.dp)) {
+                    Text(w.trimEnd('.', ',', ';', '·', ':'), style = ty.titleMedium)
+                    if (id.isEmpty()) Text(tr("not matched"), style = ty.bodySmall, fontStyle = FontStyle.Italic, color = p.onSurfaceVariant)
+                } }
+            }
+        }
+    }
+}
+
+// ---------------------------------------------------------------- Words: the chapter word by word
+
+/** The chapter word by word (bible.js interlinear): each verse as blocks of the original word, its transliteration and a gloss,
+ *  with the verse in the edition being read beneath; with the BSB, also its English word order (reverseIl). A word opens its study. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun WordsScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current
+    val p = MaterialTheme.colorScheme
+    val ty = MaterialTheme.typography
+    val (edId, code, ch) = remember { BiblePlace.get(c) }
+    val ed = remember { Bible.editions(c).firstOrNull { it.id == edId } }
+    val book = ed?.books?.firstOrNull { it.code == code }
+    val ob = Study.origBook(code) ?: code
+    val hch = book?.let { Study.engCh(it.src, code, ch) } ?: ch
+    var eng by rememberSaveable { mutableStateOf(false) }
+    val d by produceState<Triple<JSONArray?, List<Bible.Verse>, JSONArray?>?>(null, eng) { value = withContext(Dispatchers.IO) {
+        Triple(Study.pick(Study.file(c, "bible/orig/${Bible.group(c, ob)}.js")[ob], hch) as? JSONArray, book?.let { Bible.chapter(c, it, ch) }.orEmpty(),
+            if (eng && edId == "bsb") Study.pick(Study.file(c, "bible/bsbr/${Bible.group(c, ob)}.js")[ob], ch) as? JSONArray else null) } }
+    val nt = Study.nt(ob)
+    val x = d
+    Screen {
+        item { Head(tr("Word by word") + " · " + (book?.name ?: code) + " $ch", "", close) }
+        if (edId == "bsb") item { Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Chip(tr(if (nt) "Greek order" else "Hebrew order"), !eng) { eng = false }; Chip(tr("English order"), eng) { eng = true } } }
+        if (hch != ch) item { Text(tr("Psalm") + " $ch " + tr("here is Psalm") + " $hch " + tr("in the Hebrew numbering; the verses follow the Hebrew."), style = ty.bodySmall, color = p.onSurfaceVariant) }
+        if (x == null) { item { SkeletonLines() }; return@Screen }
+        val rows = x.third ?: x.first
+        if (rows == null) {
+            item { Text(tr("There is no word-by-word Hebrew or Greek for this book here, or the study pack has not downloaded yet. The text is shown as usual."), style = ty.bodyMedium, color = p.onSurfaceVariant) }
+            items(x.second, key = { it.n }) { v -> Text("${v.n}  ${v.text}", style = ty.bodyLarge) }
+            return@Screen
+        }
+        val en = x.second.associateBy { it.n }
+        val rev = x.third != null
+        items((0 until rows.length()).mapNotNull { rows.optJSONArray(it) }, key = { it.optInt(0) }) { row ->
+            val v = row.optInt(0); val ws = row.optJSONArray(1) ?: JSONArray()
+            val dag = remember(v) { nt && varBig(variant(c, ob, hch, v)) }
+            Column(Modifier.padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text("$v" + if (dag) " †" else "", style = ty.titleMedium, color = p.primary)
+                androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalLayoutDirection provides if (nt || rev) androidx.compose.ui.unit.LayoutDirection.Ltr else androidx.compose.ui.unit.LayoutDirection.Rtl) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        for (i in 0 until ws.length()) { val w = ws.getJSONArray(i)
+                            // original order: [form, translit, gloss, strong, morph]; English order: [english, form, translit, strong, …]
+                            val id = w.optString(3)
+                            Column(Modifier.background(p.surfaceContainer, androidx.compose.foundation.shape.RoundedCornerShape(10.dp)).then(if (id.isNotEmpty()) Modifier.tap { open("bible-word~$id") } else Modifier).padding(horizontal = 8.dp, vertical = 5.dp)) {
+                                androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalLayoutDirection provides androidx.compose.ui.unit.LayoutDirection.Ltr) {
+                                    if (rev) { Text(w.optString(0).ifEmpty { "–" }, style = ty.titleSmall); if (w.optString(1).isNotEmpty()) { Text(w.optString(1), style = ty.bodyLarge); Text(w.optString(2), style = ty.bodySmall, fontStyle = FontStyle.Italic, color = p.primary) } }
+                                    else { Text(w.optString(0).trimEnd('.', ',', ';', '·', ':'), style = ty.titleLarge); Text(w.optString(1), style = ty.bodySmall, fontStyle = FontStyle.Italic, color = p.primary); Text(w.optString(2), style = ty.bodySmall, color = p.onSurfaceVariant) }
+                                }
+                            }
+                        }
+                    }
+                }
+                if (!rev) en[v]?.let { Text(it.text.replace("[", "").replace("]", ""), style = ty.bodyMedium, color = p.onSurfaceVariant) }
+            }
+        }
+        item { Text(tr("Word data: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0.") + " " + (if (nt) "Greek New Testament (NA28 text)." else "Hebrew Bible (Leningrad Codex).") + if (nt) " " + tr("† marks a verse where the printed Greek texts differ.") else "",
+            style = ty.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(vertical = 24.dp)) }
+    }
+}
