@@ -83,7 +83,7 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(tr("Since ") + date(x.optLong("at")), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                 Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
                     Act("Answered") { edit("int") { l -> l.find { it.optString("id") == x.optString("id") }?.put("ans", System.currentTimeMillis()) } }
-                    Act("Remove") { edit("int") { l -> l.removeAll { it.optString("id") == x.optString("id") } } }
+                    Act("Remove") { Undo.keep(c, "hcc.journal", "Removed") { rev++ }; edit("int") { l -> l.removeAll { it.optString("id") == x.optString("id") } } }
                 }
             }
         }
@@ -107,7 +107,7 @@ fun JournalScreen(close: () -> Unit, open: (String) -> Unit) {
                 Text(date(x.optLong("at")), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
                 Text(x.optString("t"), style = MaterialTheme.typography.bodyLarge)
                 x.optJSONObject("ln")?.let { ln -> Act("On " + ln.optString("l") + " →") { open(ln.optString("h").removePrefix("#")) } }
-                Act("Delete") { edit("ent") { l -> l.removeAll { it.optString("id") == x.optString("id") } } }
+                Act("Delete") { Undo.keep(c, "hcc.journal", "Entry deleted") { rev++ }; edit("ent") { l -> l.removeAll { it.optString("id") == x.optString("id") } } }
             }
         }
         item { Text(tr("Kept on this device only and in your own backups. Nothing is sent anywhere."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 16.dp)) }

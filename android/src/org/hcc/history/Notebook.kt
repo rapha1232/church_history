@@ -91,6 +91,7 @@ fun NotebookScreen(close: () -> Unit, open: (String) -> Unit) {
                 if (e.mark || e.tags.isNotEmpty()) Text((if (e.mark) "★ " else "") + e.tags.joinToString(" ") { "#$it" }, style = MaterialTheme.typography.labelMedium, color = p.primary)
                 if (!e.bible) Text(tr("Delete"), style = MaterialTheme.typography.labelLarge, color = p.primary,
                     modifier = Modifier.clickable(role = Role.Button) {
+                        Undo.keep(c, "hcc.notes", "Highlight deleted") { rev++ }
                         val a = try { JSONArray(Reader.data(c).optString("hcc.notes", "[]")) } catch (_: Exception) { JSONArray() }
                         Reader.put(c, "hcc.notes", JSONArray((0 until a.length()).map { a.get(it) }.filter { (it as? JSONObject)?.optString("id") != e.key }).toString()); rev++
                     }.padding(vertical = 4.dp))

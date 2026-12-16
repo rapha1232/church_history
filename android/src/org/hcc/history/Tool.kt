@@ -1,5 +1,8 @@
 package org.hcc.history
 
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.Row
+import androidx.compose.ui.Alignment
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
@@ -106,6 +109,32 @@ internal fun Pick(label: String, options: List<Pair<String, String>>, value: Str
                 androidx.compose.material3.DropdownMenuItem(text = { Text(l, fontWeight = if (k == value || (k.isEmpty() && !set)) FontWeight.SemiBold else null) },
                     trailingIcon = if (k == value || (k.isEmpty() && !set)) ({ Text("✓", color = p.primary) }) else null,
                     onClick = { open = false; onPick(k) })
+            }
+        }
+    }
+}
+
+/** "Deleted · Undo" for a few seconds after a delete (js/ux.js HCCToast with an action): keep() snapshots the stored key first. */
+object Undo {
+    var msg by androidx.compose.runtime.mutableStateOf<String?>(null); private set
+    private var restore: (() -> Unit)? = null
+    fun keep(c: android.content.Context, key: String, msg: String, refresh: () -> Unit) {
+        val old = Reader.data(c).optString(key, "")
+        restore = { if (old.isNotEmpty()) Reader.put(c, key, old); refresh() }; this.msg = msg
+    }
+    fun run() { restore?.invoke(); restore = null; msg = null }
+    fun drop() { restore = null; msg = null }
+}
+
+@Composable
+fun UndoHost() {
+    val m = Undo.msg
+    androidx.compose.runtime.LaunchedEffect(m) { if (m != null) { kotlinx.coroutines.delay(6000); Undo.drop() } }
+    androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().navigationBarsPadding().padding(bottom = 88.dp, start = 16.dp, end = 16.dp), contentAlignment = Alignment.BottomCenter) {
+        androidx.compose.animation.AnimatedVisibility(m != null, enter = androidx.compose.animation.slideInVertically { it } + androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
+            Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(MaterialTheme.colorScheme.onSurface).padding(start = 16.dp, end = 4.dp, top = 4.dp, bottom = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(tr(m ?: ""), color = MaterialTheme.colorScheme.background, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                Text(tr("Undo"), color = MaterialTheme.colorScheme.inversePrimary, style = MaterialTheme.typography.labelLarge, modifier = Modifier.clickable(role = Role.Button) { Undo.run() }.padding(12.dp))
             }
         }
     }

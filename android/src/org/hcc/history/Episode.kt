@@ -229,7 +229,7 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             Box(Modifier.width(3.dp).height(24.dp).background(p.primary))
             Column(Modifier.padding(start = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) { children(b.getJSONArray("blocks"), open) }
         }
-        "box" -> if (b.optJSONObject("data")?.let { d -> LocalHx.current.value.let { (th, era, live) -> (th.isNotEmpty() && d.optString("th") != th) || (era.isNotEmpty() && d.optString("era") != era) || (live && d.optString("live") != "1") } } == true) Unit else when {
+        "box" -> if (b.optJSONObject("data")?.let { d -> d.optString("trad").let { it.isNotEmpty() && it in Trf.off(LocalContext.current) } || LocalHx.current.value.let { (th, era, live) -> (th.isNotEmpty() && d.optString("th") != th) || (era.isNotEmpty() && d.optString("era") != era) || (live && d.optString("live") != "1") } } == true) Unit else when {
             b.optString("kind") == "diagram" || b.getJSONArray("blocks").length() == 0 -> Unit   // drawn by the page's script: nothing to show here
             b.optString("kind").startsWith("details:") -> {
                 // a <details>, as on the page: the summary line, the rest on a tap
@@ -314,6 +314,12 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
             }
         }
         "widget" -> Widget(b.optString("name"), open)
+        // a study path's "Session done" box and its "n of m sessions done" (js/paths.js, hcc.paths {done: {"path~episode": 1}})
+        "pthdone" -> { val c = LocalContext.current; val k = b.optString("id"); val on = k in Paths.done(c)
+            Row(Modifier.clip(RoundedCornerShape(12.dp)).clickable(role = Role.Checkbox) { Paths.set(c, k, !on) }.padding(end = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                androidx.compose.material3.Checkbox(on, null, Modifier.padding(12.dp)); Text(tr("Session done"), style = type.bodyLarge) } }
+        "pthprog" -> { val ids = b.optJSONArray("ids")?.let { a -> (0 until a.length()).map(a::optString) }.orEmpty(); val n = ids.count { it in Paths.done(LocalContext.current) }
+            Text(if (n > 0) "$n " + tr("of") + " ${ids.size} " + tr("sessions done") else "${ids.size} " + tr("sessions"), style = type.labelLarge, color = if (n > 0) p.primary else p.onSurfaceVariant) }
         "plan" -> FloorPlan(b)
         "defs" -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val a = b.getJSONArray("items")
@@ -363,6 +369,21 @@ private fun Block(b: JSONObject, open: (String) -> Unit) {
 }
 
 private val LocalAnchor = staticCompositionLocalOf { "" }
+
+private object Trf {
+    private var set by mutableStateOf<Set<String>?>(null)
+    private val ALL = setOf("catholic", "orthodox", "lutheran", "reformed", "anglican", "baptist", "methodist")
+    fun off(c: android.content.Context): Set<String> = set ?: (Reader.obj(c, "hcc.trf")?.let { o -> o.keys().asSequence().filter { o.optBoolean(it) }.toSet() } ?: emptySet()).also { set = it }
+    fun toggle(c: android.content.Context, k: String) { val o = off(c); set = if (k !in o && (ALL - o).size == 1) emptySet() else if (k in o) o - k else o + k
+        Reader.put(c, "hcc.trf", JSONObject(set!!.associateWith { true }).toString()) }
+}
+
+internal object Paths {
+    private var set by mutableStateOf<Set<String>?>(null)
+    fun done(c: android.content.Context): Set<String> = set ?: (Reader.obj(c, "hcc.paths")?.optJSONObject("done")?.let { o -> o.keys().asSequence().toSet() } ?: emptySet()).also { set = it }
+    fun set(c: android.content.Context, k: String, on: Boolean) { set = if (on) done(c) + k else done(c) - k
+        Reader.put(c, "hcc.paths", JSONObject().put("done", JSONObject(set!!.associateWith { 1 })).toString()) }
+}
 /** The heresy filters (js/explore.js): subject, period, and "something like it today". */
 private val LocalHx = androidx.compose.runtime.compositionLocalOf { mutableStateOf(Triple("", "", false)) }
 
@@ -490,6 +511,11 @@ private fun GlossaryCard(g: JSONArray, close: () -> Unit, open: (String) -> Unit
 @Composable
 private fun Widget(name: String, open: (String) -> Unit) {
     when (name) {
+        // which traditions are shown, so two or three can be compared (js/traditions.js, hcc.trf {trad: true} for those hidden)
+        "trfilter" -> { val c = LocalContext.current; val off = Trf.off(c)
+            androidx.compose.foundation.lazy.LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("catholic" to "Catholic", "orthodox" to "Orthodox", "lutheran" to "Lutheran", "reformed" to "Reformed", "anglican" to "Anglican", "baptist" to "Baptist", "methodist" to "Methodist")
+                    .forEach { (k, l) -> item { Chip(tr(l), k !in off) { Trf.toggle(c, k) } } } } }
         "hxfilter" -> {
             val f = LocalHx.current; val (th, era, live) = f.value
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
