@@ -85,7 +85,7 @@ object BiblePlace {
 /** One paragraph (or one line of poetry) with each verse's place in the text, to find the verse that was tapped. */
 private class Para(val text: AnnotatedString, val starts: List<Pair<Int, Int>>)
 
-private fun paras(verses: List<Bible.Verse>, poetry: Boolean, num: SpanStyle, mark: (Int) -> JSONObject? = { null }, red: (Int) -> JSONArray? = { null }, reading: Int = 0, redCol: Color = Color.Unspecified, readCol: Color = Color.Unspecified): List<Para> {
+private fun paras(verses: List<Bible.Verse>, poetry: Boolean, num: SpanStyle, mark: (Int) -> JSONObject? = { null }, red: (Int) -> JSONArray? = { null }, reading: Int = 0, redCol: Color = Color.Unspecified, readCol: Color = Color.Unspecified, fc: (Int) -> Int = { 0 }): List<Para> {
     val out = ArrayList<Para>()
     var cur = ArrayList<Bible.Verse>()
     fun flush() {
@@ -96,6 +96,7 @@ private fun paras(verses: List<Bible.Verse>, poetry: Boolean, num: SpanStyle, ma
                 starts += length to v.n
                 val mk = mark(v.n)
                 withStyle(num) { append(v.n.toString() + if (mk?.optBoolean("k") == true) "★" else "") }
+                fc(v.n).takeIf { it > 0 }?.let { n -> withStyle(num.copy(color = num.color.copy(alpha = .5f))) { append(" ✠$n") } }
                 append(" ")
                 val at = length
                 // [words] are words the translators supplied, printed in italics (as on the page, js/bible.js fmt)
@@ -153,8 +154,15 @@ fun BibleScreen(open: (String) -> Unit) {
     val wj = remember(red, ed.id) { if (red) (BibleData.js(c, "bible/wj.js") as? JSONObject)?.let { it.optJSONObject(ed.id) ?: it.optJSONObject(Bible.editions(c).firstOrNull { e -> e.id == ed.id }?.books?.firstOrNull { b -> b.code == book.code }?.src ?: "") } else null }
     val reading = ReadAloud.at.intValue.let { i -> ReadAloud.where.getOrNull(i)?.takeIf { ReadAloud.on.value && ReadAloud.book == "${ed.id}~${book.code}" && it[0] == ch }?.get(1) ?: 0 }
     val redCol = Color(0xFFB3261E); val readCol = p.primary.copy(alpha = .16f)
-    val list = remember(verses, notes, wj, reading) { verses?.let { paras(it, book.code in Bible.POETRY, num, { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) },
-        { v -> wj?.optJSONArray("${book.code}$ch:$v") }, reading, redCol, readCol) } }
+    // how many of the Fathers' excerpts cover each verse (bible.js fcount), beside the verse numbers when asked for
+    var fcOn by remember { mutableStateOf(c.getSharedPreferences("bible", 0).getBoolean("fc", false)) }
+    val fcs by produceState<Map<Int, Int>>(emptyMap(), fcOn, book.code, ch) { value = if (!fcOn) emptyMap() else withContext(Dispatchers.IO) {
+        val ob = Study.origBook(book.code) ?: book.code; val hch = Study.engCh(book.src, book.code, ch); val n = HashMap<Int, Int>()
+        (Study.pick(Study.file(c, "bible/fath/${Bible.group(c, ob)}.js")[ob], hch) as? JSONArray)?.let { a -> for (i in 0 until a.length()) a.optJSONArray(i)?.let { e -> for (v in e.optInt(0)..minOf(e.optInt(1), e.optInt(0) + 199)) n[v] = (n[v] ?: 0) + 1 } }
+        n } }
+    val list = remember(verses, notes, wj, reading, fcs) { verses?.let { paras(it, book.code in Bible.POETRY, num, { v -> notes.optJSONObject(VerseNotes.key(book, ch, v)) },
+        { v -> wj?.optJSONArray("${book.code}$ch:$v") }, reading, redCol, readCol, { v -> fcs[v] ?: 0 }) } }
+    val more = remember(book.code, ch) { chapterExtras(c, book, ch) }
     // reading aloud goes on into the next chapters: the page follows it
     LaunchedEffect(ReadAloud.at.intValue) { ReadAloud.where.getOrNull(ReadAloud.at.intValue)?.let { w -> if (ReadAloud.on.value && ReadAloud.book == "${ed.id}~${book.code}" && w[0] != ch) go(ed, book, w[0]) } }
     val scope = rememberCoroutineScope()
@@ -184,8 +192,9 @@ fun BibleScreen(open: (String) -> Unit) {
                 androidx.compose.material3.DropdownMenu(menu, { menu = false }) {
                     androidx.compose.material3.DropdownMenuItem(text = { Text("🔊  " + tr("Listen")) }, onClick = { menu = false; listen() })
                     androidx.compose.material3.DropdownMenuItem(text = { Text((if (red) "✓  " else "") + tr("Words of Jesus in red")) }, onClick = { menu = false; red = !red; c.getSharedPreferences("bible", 0).edit().putBoolean("red", red).apply() })
+                    androidx.compose.material3.DropdownMenuItem(text = { Text((if (fcOn) "✓  " else "") + tr("Church Fathers counts beside verses")) }, onClick = { menu = false; fcOn = !fcOn; c.getSharedPreferences("bible", 0).edit().putBoolean("fc", fcOn).apply() })
                     androidx.compose.material3.HorizontalDivider()
-                    listOf("bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
+                    listOf("bible-words" to "Word by word", "bible-search" to "Search the Bible", "ref-readings" to "Today’s readings", "bible-topics" to "Topics", "bible-names" to "People and places of the Bible",
                         "bible-harmony" to "Gospel harmony", "bible-parallels" to "Parallel passages", "bible-lexicon" to "Greek and Hebrew lexicon", "bible-fathers" to "The Fathers on a passage", "bible-psalter" to "Psalter", "ref-plans" to "Bible reading plans", "ref-notebook" to "Your Bible highlights and notes",
                         "bible-canon" to "Canon", "bible-maps" to "Bible maps", "bible-dcnt" to "The deuterocanon in the New Testament").forEach { (k, l) ->
                         androidx.compose.material3.DropdownMenuItem(text = { Text(tr(l)) }, onClick = { menu = false; open(k) })
@@ -226,6 +235,20 @@ fun BibleScreen(open: (String) -> Unit) {
                 }
                 else -> items(list) { para -> Verses(para) { v -> verseSheet = v } }
             }
+            // under the chapter: the same events told elsewhere, and the episodes that cite it (bible-extras chapterExtras)
+            if (more.first.isNotEmpty()) item { Column(Modifier.padding(top = 24.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(tr("Parallel accounts"), style = MaterialTheme.typography.titleMedium)
+                Text(tr("The same events or words elsewhere in the Bible. Open one to read them side by side."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                more.first.take(12).forEach { (t, sub, go) -> Column(Modifier.fillMaxWidth().background(p.surfaceContainer, RoundedCornerShape(14.dp)).tap(shape = RoundedCornerShape(14.dp)) { open(go) }.padding(14.dp)) {
+                    Text(t, style = MaterialTheme.typography.titleSmall); Text(sub, style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) } }
+            } }
+            if (more.second.isNotEmpty()) item { Column(Modifier.padding(top = 24.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(tr("In the history"), style = MaterialTheme.typography.titleMedium)
+                Text(tr("Episodes and reference pages that cite %s.").replace("%s", book.name + " " + ch), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                more.second.forEach { (id, vs) -> Column(Modifier.fillMaxWidth().background(p.surfaceContainer, RoundedCornerShape(14.dp)).tap(shape = RoundedCornerShape(14.dp)) { open(id) }.padding(14.dp)) {
+                    Text(Series.episode(c, id)?.title ?: Titles.of(c, id), style = MaterialTheme.typography.titleSmall)
+                    Text((Series.episode(c, id)?.label?.let { "$it · " } ?: "") + tr(if (vs.size > 1) "verses" else "verse") + " " + vs.joinToString(", "), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant) } }
+            } }
             item {
                 Row(Modifier.fillMaxWidth().padding(top = 24.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Pill("← Previous", Modifier.weight(1f)) { step(-1) }
@@ -408,4 +431,23 @@ internal fun BookPicker(ed: Bible.Edition, book: Bible.Book, ch: Int, pick: (Bib
             }
         }
     }
+}
+
+/** Under a chapter: the harmony's events and the parallel passages that include it (title, the other passages, where it opens),
+ *  and the episodes and pages citing it, in series order (REFIDX.json from scripts/prepare_assets.py). */
+private fun chapterExtras(c: Context, book: Bible.Book, ch0: Int): Pair<List<Triple<String, String, String>>, List<Pair<String, List<Int>>>> {
+    val b = Study.origBook(book.code) ?: book.code; val ch = Study.engCh(book.src, book.code, ch0)
+    fun covers(cb: String, spec: String) = cb == b && hRefs(spec).any { ch in it[0]..it[2] }
+    val par = ArrayList<Triple<String, String, String>>()
+    val HG = listOf("MAT", "MAR", "LUK", "JOH")
+    BibleData.json(c, "native/BIBX2.json").optJSONArray("harmony")?.let { H -> for (i in 0 until H.length()) { val ev = H.getJSONArray(i); val k = HG.indexOf(b)
+        if (k >= 0 && !ev.isNull(2 + k) && covers(b, ev.optString(2 + k))) HG.indices.filter { it != k && !ev.isNull(2 + it) }.takeIf { it.isNotEmpty() }?.let { o ->
+            par += Triple(ev.getString(1), o.joinToString(" · ") { StudyX.name(c, HG[it]) + " " + ev.getString(2 + it).replace("-", "–") }, "bible-harmony~$i") } } }
+    StudyX.parallels(c).forEachIndexed { i, x -> val others = x.c.filter { !covers(it.first, it.second) }
+        if (others.size < x.c.size) par += Triple(x.t, others.ifEmpty { x.c }.joinToString(" · ") { StudyX.name(c, it.first) + " " + it.second.replace("-", "–") }, "bible-parallels~$i") }
+    val idx = BibleData.json(c, "native/REFIDX.json").optJSONObject("$b.$ch")
+    val order = Series.seasons(c).flatMap { s -> s.episodes.map { it.id } }
+    val hist = idx?.keys()?.asSequence()?.map { id -> id to idx.getJSONArray(id).let { a -> (0 until a.length()).map(a::getInt).sorted() } }?.toList().orEmpty()
+        .sortedBy { order.indexOf(it.first).let { i -> if (i < 0) 9999 else i } }
+    return par to hist
 }

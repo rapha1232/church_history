@@ -53,7 +53,7 @@ internal object Study {
         val js = Bible.file(c, path); val out = HashMap<String, Any>()
         var i = js.indexOf("__"); while (i >= 0) {
             val open = js.indexOf('(', i); val next = js.indexOf("\n__", open).let { if (it < 0) js.length else it + 1 }
-            try { val a = JSONArray("[" + js.substring(open + 1, js.lastIndexOf(')', next - 1)) + "]"); out[a.getString(a.length() - 2)] = a.get(a.length() - 1) } catch (_: Exception) { }
+            try { val a = JSONArray("[" + js.substring(open + 1, js.lastIndexOf(')', next - 1)) + "]"); out[if (a.length() > 1) a.getString(a.length() - 2) else ""] = a.get(a.length() - 1) } catch (_: Exception) { }
             i = if (next >= js.length) -1 else js.indexOf("__", next)
         }
         if (out.isEmpty()) emptyMap<String, Any>().also { return it } else out   // a missing pack: try again next time
@@ -238,12 +238,14 @@ internal fun VerseStudy(ed: Bible.Edition, book: Bible.Book, ch: Int, v: Int, cl
                                         val mo = w.optString(4).let { m -> if (m.isEmpty()) "" else if (id.startsWith("G")) Study.gmorph(m) else Study.hmorph(m) }
                                         if (mo.isNotEmpty()) Text(tr("Here: ") + w.optString(0) + " · " + mo, style = ty.bodyMedium, color = p.primary)
                                         Text(Study.plain(x.optString(4)), style = ty.bodyMedium)
+                                        Text(tr("How it is translated, and every place it is used") + " →", style = ty.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { close(); open("bible-word~$id") }.padding(vertical = 4.dp))
                                     }
                                 }
                             }
                         }
                         item { Text(tr("Word data and lexicon: STEPBible.org (Tyndale House, Cambridge), CC BY 4.0, from the Greek of Abbott-Smith and the Hebrew of Brown–Driver–Briggs."), style = ty.bodySmall, color = muted) }
                     }
+                    item { OrigExtras(book.code, ob, hch, v) { close(); open(it) } }
                 }
                 "eds" -> {
                     @Suppress("UNCHECKED_CAST") val xs = d as List<Pair<Bible.Edition, String>>

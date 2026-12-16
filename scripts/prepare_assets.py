@@ -33,6 +33,48 @@ open(A + 'bible/manifest.js', 'w', encoding='utf-8').write('__BIBMAN(' + open(R 
 shutil.rmtree(A + 'native', ignore_errors=True)
 import subprocess
 subprocess.run([sys.executable, R + 'scripts/build_native.py', A + 'native'], check=True)
+# scripture references in the episodes (js/bible.js bookRx, findRefs): each becomes a link (a run's "sref": "JOH~3~16"),
+# and REFIDX.json lists, by chapter, the episodes that cite it and which verses ("In the history" under a chapter)
+_bm = open(R + 'site/bible/manifest.js', encoding='utf-8').read(); _bm = json.loads(_bm[_bm.index('(') + 1:_bm.rindex(')')])
+_names = {}
+for _e in _bm['eds']:
+    for _b in _e['books']:
+        if re.match(r'^(Esther|Daniel) \(', _b[2]) or re.search('additions', _b[2], re.I): continue
+        _names.setdefault(re.sub(r'\s*\(.*\)$', '', _b[2]), _b[0])
+_names.update({"Psalm": "PSA", "Song of Solomon": "SOL", "Ecclesiasticus": "SIR", "Apocalypse": "REV"})
+_names.update({"Gen":"GEN","Exod":"EXO","Ex":"EXO","Lev":"LEV","Num":"NUM","Deut":"DEU","Josh":"JOS","Judg":"JDG","1 Sam":"1SA","2 Sam":"2SA","1 Kgs":"1KI","2 Kgs":"2KI","1 Chron":"1CH","2 Chron":"2CH","Neh":"NEH","Ps":"PSA","Pss":"PSA","Prov":"PRO","Eccl":"ECC","Isa":"ISA","Jer":"JER","Lam":"LAM","Ezek":"EZE","Dan":"DAN","Hos":"HOS","Mic":"MIC","Zech":"ZEC","Mal":"MAL","Matt":"MAT","Mt":"MAT","Mk":"MAR","Lk":"LUK","Jn":"JOH","Rom":"ROM","1 Cor":"1CO","2 Cor":"2CO","Gal":"GAL","Eph":"EPH","Phil":"PHI","Col":"COL","1 Thess":"1TH","2 Thess":"2TH","1 Tim":"1TI","2 Tim":"2TI","Tit":"TIT","Heb":"HEB","Jas":"JAM","1 Pet":"1PE","2 Pet":"2PE","1 Jn":"1JO","Rev":"REV","Sir":"SIR","Wis":"WIS","Tob":"TOB","1 Macc":"1MA","2 Macc":"2MA","Esth":"EST","Obad":"OBA","Hab":"HAB","Zeph":"ZEP","Hag":"HAG","Phlm":"PHM","Philem":"PHM","2 Jn":"2JO","3 Jn":"3JO","1 Thes":"1TH","2 Thes":"2TH","1 Kings":"1KI","2 Kings":"2KI","1 Chr":"1CH","2 Chr":"2CH","Song":"SOL","Bar":"BAR","Jdt":"JDT","Apoc":"REV"})
+_bkmap = {k.lower(): v for k, v in _names.items()}
+_bkrx = re.compile(r'\b(' + '|'.join(re.escape(k).replace(r'\ ', r'\s') for k in sorted(_names, key=len, reverse=True)) + r')\.?\s(\d{1,3}):(\d{1,3})(?:\s?[–-]\s?(\d{1,3})(?!:))?')
+_LINKED = ('href', 'bib', 'doc', 'person', 'gl', 'fn', 'ev', 'sref')
+def _srefs(o, hits):
+    if isinstance(o, list):
+        if o and all(isinstance(r, dict) and 'text' in r for r in o):
+            out = []
+            for r in o:
+                if any(k in r for k in _LINKED) or ':' not in r['text']: out.append(r); continue
+                t, pos = r['text'], 0
+                for m in _bkrx.finditer(t):
+                    b = _bkmap.get(re.sub(r'\s+', ' ', m.group(1)).lower())
+                    if not b: continue
+                    if m.start() > pos: out.append(dict(r, text=t[pos:m.start()]))
+                    out.append(dict(r, text=m.group(0), sref='%s~%s~%s' % (b, m.group(2), m.group(3)))); pos = m.end()
+                    hits.append((b, int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3))))
+                if pos < len(t): out.append(dict(r, text=t[pos:]) if pos else r)
+            return out
+        return [_srefs(x, hits) for x in o]
+    if isinstance(o, dict): return {k: (_srefs(v, hits) if k != 'credit' else v) for k, v in o.items()}
+    return o
+_refidx = {}
+for _pf in sorted(glob.glob(A + 'native/pages/*.json')) + sorted(glob.glob(A + 'native/pages/*/*.json')):
+    _pg = json.load(open(_pf, encoding='utf-8')); _hits = []
+    _pg['blocks'] = _srefs(_pg.get('blocks', []), _hits)
+    json.dump(_pg, open(_pf, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    if os.path.dirname(_pf).endswith('pages'):
+        for _b, _c, _v, _v2 in _hits:
+            _vs = _refidx.setdefault('%s.%d' % (_b, _c), {}).setdefault(_pg['id'], [])
+            for _x in range(_v, min(_v2, _v + 200) + 1):
+                if _x not in _vs: _vs.append(_x)
+json.dump(_refidx, open(A + 'native/REFIDX.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for f in ('EP.json', 'SEASONS.json', 'PRAYERS.json', 'PLACES.json', 'FATHERS.json', 'BIBX2.json', 'PARALLELS.json'):
     shutil.copy(R + 'src/data/' + f, A + 'native/' + f)
 # "how the churches read this" for the verse study: BIBX.json's panels and their quotations (tools/passages.py)
