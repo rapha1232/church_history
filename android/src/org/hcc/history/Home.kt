@@ -210,7 +210,7 @@ internal fun ChurchDayCard(open: (String) -> Unit) {
             }
         }
         Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Pill("Today’s readings") { open("bible") }
+            Pill("Today’s readings") { open("ref-readings") }
             Pill("Saints and feasts") { open("ref-calendar") }
         }
     }
