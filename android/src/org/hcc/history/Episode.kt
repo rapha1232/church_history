@@ -35,6 +35,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -186,6 +187,14 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
                     uniq.forEach { (i, y) -> androidx.compose.material3.DropdownMenuItem(text = { Text(fy(y), fontWeight = if (y == cur) FontWeight.SemiBold else null) }, onClick = { rail = false; scope.launch { state.animateScrollToItem(i + 1) } }) }
                 }
             }
+        }
+    }
+    // time left in this episode, quietly at the foot of the page, as Kindle shows time left in a chapter
+    if (ep != null) {
+        val left by remember { derivedStateOf { if (state.firstVisibleItemIndex == 0) -1 else kotlin.math.ceil(ep.min * (1 - seen.coerceIn(0.0, 1.0))).toInt() } }
+        androidx.compose.animation.AnimatedVisibility(left > 0, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 10.dp), enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
+            Text(if (left <= 1) tr("Less than a minute left") else "$left " + tr("min left in this episode"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant,
+                modifier = Modifier.clip(RoundedCornerShape(50)).background(p.background.copy(alpha = .9f)).padding(horizontal = 12.dp, vertical = 4.dp))
         }
     }
     }
@@ -402,7 +411,7 @@ private fun Para(t: androidx.compose.ui.text.AnnotatedString) {
         }.toAnnotatedString()
     }
     val noted = m.list.filter { t.text.contains(it.optString("text")) && it.optString("note").isNotEmpty() }
-    Column(Modifier.pointerInput(t) { detectTapGestures(onLongPress = { m.edit(t.text) }) }) {
+    Column(Modifier.pointerInput(t) { detectTapGestures(onTap = { Focus.toggle() }, onLongPress = { m.edit(t.text) }) }) {
         Text(shown, style = MaterialTheme.typography.bodyLarge)
         noted.forEach { n -> Text(tr("✎ ") + n.optString("note"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp)) }
     }

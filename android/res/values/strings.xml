@@ -15,6 +15,10 @@
     <string name="w_vbig_desc">Today’s verse in English with the original Greek or Hebrew</string>
     <string name="w_plan">Today’s reading</string>
     <string name="w_plan_desc">The next step in your reading plan</string>
+    <string name="sc_readings">Today’s readings</string>
+    <string name="sc_pray">Pray now</string>
+    <string name="sc_search">Search</string>
+    <string name="sc_lookup">Look up in Church History</string>
     <string name="w_today">Today</string>
     <string name="w_today_desc">The date, the verse, a saying of the Fathers and the church calendar in one card</string>
     <string name="w_config">Widget style</string>

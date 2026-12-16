@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- long-press the app icon: each opens an address in NativeActivity ("hash" extra, as widgets do); "continue" is the last episode read -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="continue" android:enabled="true" android:icon="@drawable/sc_continue" android:shortcutShortLabel="@string/w_continue">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="org.hcc.history" android:targetClass="org.hcc.history.NativeActivity">
+            <extra android:name="hash" android:value="continue"/>
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="readings" android:enabled="true" android:icon="@drawable/sc_readings" android:shortcutShortLabel="@string/sc_readings">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="org.hcc.history" android:targetClass="org.hcc.history.NativeActivity">
+            <extra android:name="hash" android:value="ref-readings"/>
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="pray" android:enabled="true" android:icon="@drawable/sc_pray" android:shortcutShortLabel="@string/sc_pray">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="org.hcc.history" android:targetClass="org.hcc.history.NativeActivity">
+            <extra android:name="hash" android:value="prayers"/>
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="search" android:enabled="true" android:icon="@drawable/sc_search" android:shortcutShortLabel="@string/sc_search">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="org.hcc.history" android:targetClass="org.hcc.history.NativeActivity">
+            <extra android:name="hash" android:value="search"/>
+        </intent>
+    </shortcut>
+</shortcuts>

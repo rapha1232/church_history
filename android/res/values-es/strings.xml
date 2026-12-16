@@ -15,6 +15,10 @@
     <string name="w_vbig_desc">El versículo de hoy con el original griego o hebreo</string>
     <string name="w_plan">Lectura de hoy</string>
     <string name="w_plan_desc">El siguiente paso de tu plan de lectura</string>
+    <string name="sc_readings">Lecturas de hoy</string>
+    <string name="sc_pray">Orar ahora</string>
+    <string name="sc_search">Buscar</string>
+    <string name="sc_lookup">Buscar en Historia de la Iglesia</string>
     <string name="w_today">Hoy</string>
     <string name="w_today_desc">La fecha, el versículo, una frase de los Padres y el calendario de la Iglesia en una tarjeta</string>
     <string name="w_config">Estilo del widget</string>

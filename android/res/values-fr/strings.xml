@@ -15,6 +15,10 @@
     <string name="w_vbig_desc">Le verset du jour avec l’original grec ou hébreu</string>
     <string name="w_plan">Lecture du jour</string>
     <string name="w_plan_desc">La prochaine étape de votre plan de lecture</string>
+    <string name="sc_readings">Lectures du jour</string>
+    <string name="sc_pray">Prier maintenant</string>
+    <string name="sc_search">Rechercher</string>
+    <string name="sc_lookup">Chercher dans Histoire de l’Église</string>
     <string name="w_today">Aujourd’hui</string>
     <string name="w_today_desc">La date, le verset, une parole des Pères et le calendrier de l’Église sur une seule carte</string>
     <string name="w_config">Style du widget</string>

@@ -1765,5 +1765,77 @@
 "Permitir",
 "Autoriser",
 "السماح"
+],
+"Ready-made": [
+"Preparados",
+"Prontos",
+"Toutes prêtes",
+"جاهزة"
+],
+"Import": [
+"Importar",
+"Importar",
+"Importer",
+"استيراد"
+],
+"No study was found in this file.": [
+"No se encontró ningún estudio en este archivo.",
+"Nenhum estudo foi encontrado neste arquivo.",
+"Aucune étude n’a été trouvée dans ce fichier.",
+"لم يُعثر على أي دراسة في هذا الملف."
+],
+"Study added": [
+"Estudio añadido",
+"Estudo adicionado",
+"Étude ajoutée",
+"أُضيفت الدراسة"
+],
+"studies added": [
+"estudios añadidos",
+"estudos adicionados",
+"études ajoutées",
+"دراسات أُضيفت"
+],
+"you already have a copy": [
+"ya tienes una copia",
+"você já tem uma cópia",
+"vous en avez déjà une copie",
+"لديك نسخة منها"
+],
+"Each gathers the main texts cited on both sides, from the Bible, the early Christian texts and each church’s own confessions and catechisms. Every quotation is checked against its source. Adding one makes your own copy to edit.": [
+"Cada uno reúne los principales textos citados por ambas partes: la Biblia, los primeros textos cristianos y las confesiones y catecismos de cada Iglesia. Cada cita se ha cotejado con su fuente. Al añadir uno obtienes tu propia copia para editar.",
+"Cada um reúne os principais textos citados pelos dois lados: a Bíblia, os primeiros textos cristãos e as confissões e catecismos de cada Igreja. Cada citação foi conferida com a sua fonte. Ao adicionar um, você recebe a sua própria cópia para editar.",
+"Chacune rassemble les principaux textes cités de part et d’autre : la Bible, les premiers textes chrétiens, et les confessions et catéchismes de chaque Église. Chaque citation est vérifiée sur sa source. En ajouter une crée votre propre copie à modifier.",
+"تجمع كل دراسة أهم النصوص التي يستشهد بها كل طرف: الكتاب المقدس والنصوص المسيحية الأولى واعترافات كل كنيسة وتعاليمها. كل اقتباس مُدقَّق على مصدره. إضافة دراسة تمنحك نسختك الخاصة لتعديلها."
+],
+"Less than a minute left": [
+"Queda menos de un minuto",
+"Falta menos de um minuto",
+"Moins d’une minute restante",
+"بقيت أقل من دقيقة"
+],
+"min left in this episode": [
+"min para terminar este episodio",
+"min para terminar este episódio",
+"min restantes dans cet épisode",
+"دقيقة متبقية في هذه الحلقة"
+],
+"min left": [
+"min restantes",
+"min restantes",
+"min restantes",
+"دقيقة متبقية"
+],
+"Chapter": [
+"Capítulo",
+"Capítulo",
+"Chapitre",
+"الأصحاح"
+],
+"of": [
+"de",
+"de",
+"sur",
+"من"
 ]
 }
