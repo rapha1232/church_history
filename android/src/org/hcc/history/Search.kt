@@ -1,5 +1,8 @@
 package org.hcc.history
 
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.ui.Alignment
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -92,13 +95,16 @@ object Search {
         return Triple(b, ch, m.groupValues[3].toIntOrNull() ?: 0)
     }
 
-    fun find(c: Context, q: String): List<Hit> {
+    /** The search box's recent searches (hcc.recent, js/ux.js): six, newest first. */
+    fun recent(c: Context): List<String> = try { JSONArray(Reader.data(c).optString("hcc.recent", "[]")).let { a -> (0 until a.length()).mapNotNull { a.opt(it) as? String } } } catch (_: Exception) { emptyList() }
+    fun addRecent(c: Context, q: String) { val v = q.trim(); if (v.length < 2) return; Reader.put(c, "hcc.recent", JSONArray((listOf(v) + recent(c).filter { !it.equals(v, true) }).take(6)).toString()) }
+    fun find(c: Context, q: String, max: Int = 60): List<Hit> {
         val words = norm(q).split(Regex("\\W+")).filter { it.length > 1 }
         if (words.isEmpty()) return emptyList()
         val all = index(c)
         val inTitle = all.filter { e -> words.all { it in e.title } }
         val inBody = all.filter { e -> e !in inTitle && words.all { it in e.title || it in e.body } }
-        return (inTitle + inBody).take(60).map { e -> e.hit.copy(text = snippet(e.hit.text, words.first())) }
+        return (inTitle + inBody).take(max).map { e -> e.hit.copy(text = snippet(e.hit.text, words.first())) }
     }
 
     /** About 140 characters of the text around the first match. */
@@ -117,20 +123,28 @@ fun SearchScreen(open: (String) -> Unit, openBible: (Bible.Book, Int) -> Unit, o
     var q by rememberSaveable { mutableStateOf("") }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { focus.requestFocus() }
+    var recent by remember { mutableStateOf(Search.recent(c)) }
+    val go: (() -> Unit) -> Unit = { f -> Search.addRecent(c, q); f() }
     val ref = remember(q) { Search.reference(c, q) }
     val hits by produceState(emptyList<Search.Hit>(), q) { value = if (q.trim().length < 2) emptyList() else withContext(Dispatchers.Default) { Search.find(c, q) } }
     Column(Modifier.fillMaxSize().background(p.background).statusBarsPadding()) {
         TextField(
             q, { q = it }, placeholder = { Text(tr("Search episodes, prayers, pages, or a verse such as John 3:16")) }, singleLine = true,
-            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), shape = RoundedCornerShape(999.dp),
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), keyboardActions = androidx.compose.foundation.text.KeyboardActions(onSearch = { if (q.trim().length >= 2) go { open("search~" + android.net.Uri.encode(q.trim())) } }), shape = RoundedCornerShape(999.dp),
             colors = TextFieldDefaults.colors(focusedContainerColor = p.surfaceContainerHigh, unfocusedContainerColor = p.surfaceContainerHigh,
                 focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),
             modifier = Modifier.fillMaxWidth().padding(16.dp).focusRequester(focus),
         )
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-            if (ref != null) item { Result("Bible", "${ref.first.name} ${ref.second}" + if (ref.third > 0) ":${ref.third}" else "", "Open in the Bible") { openBible(ref.first, ref.second) } }
+            if (q.isBlank() && recent.isNotEmpty()) {
+                item { Row(Modifier.padding(horizontal = 20.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(tr("RECENT SEARCHES"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
+                    Text(tr("Clear"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { Reader.put(c, "hcc.recent", "[]"); recent = emptyList() }.padding(8.dp)) } }
+                items(recent) { r -> Text("↺  $r", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { q = r }.padding(horizontal = 20.dp, vertical = 12.dp)) }
+            }
+            if (ref != null) item { Result("Bible", "${ref.first.name} ${ref.second}" + if (ref.third > 0) ":${ref.third}" else "", "Open in the Bible") { go { openBible(ref.first, ref.second) } } }
             items(hits) { h ->
-                Result(h.kind, h.title, h.text) {
+                Result(h.kind, h.title, h.text) { Search.addRecent(c, q)
                     when {
                         h.target.startsWith("prayer:") -> openPrayer(h.target.removePrefix("prayer:"))
                         else -> open(h.target)
@@ -138,7 +152,7 @@ fun SearchScreen(open: (String) -> Unit, openBible: (Bible.Book, Int) -> Unit, o
                 }
             }
             if (q.trim().length >= 2) item {
-                Result("", "Search everything for “${q.trim()}”", "The Bible's text, the Fathers, people, places and the reference pages") { open("search~" + android.net.Uri.encode(q.trim())) }
+                Result("", "Search everything for “${q.trim()}”", "The Bible's text, the Fathers, people, places and the reference pages") { Search.addRecent(c, q); open("search~" + android.net.Uri.encode(q.trim())) }
             }
         }
     }
@@ -151,5 +165,29 @@ private fun Result(kind: String, title: String, text: String, onClick: () -> Uni
         if (kind.isNotEmpty()) Text(kind.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
         Text(title, style = MaterialTheme.typography.titleLarge)
         if (text.isNotEmpty()) Text(text, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+    }
+}
+
+/** Every result for the words, grouped, with a chip to show one group (js/search-page.js, #search~words), and the Bible's text and the Fathers one tap further. */
+@Composable
+fun SearchAllScreen(close: () -> Unit, open: (String) -> Unit) {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    val q = remember { android.net.Uri.decode(toolArg) }
+    var f by rememberSaveable { mutableStateOf("") }
+    val all by produceState<List<Search.Hit>?>(null, q) { value = withContext(Dispatchers.Default) { Search.find(c, q, 500) } }
+    val hits = all
+    val kinds = remember(hits) { hits.orEmpty().groupingBy { it.kind.substringBefore(" ·") }.eachCount() }
+    val shown = remember(hits, f) { hits.orEmpty().filter { f.isEmpty() || it.kind.substringBefore(" ·") == f } }
+    LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item { Column(Modifier.padding(horizontal = 20.dp)) { BackLink(close = close); Text("“$q”", style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
+            Text(if (hits == null) tr("Searching…") else "${hits.size} " + tr("results"), style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp)) } }
+        item { androidx.compose.foundation.lazy.LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            item { Chip(tr("All"), f.isEmpty()) { f = "" } }
+            kinds.forEach { (k, n) -> item { Chip("${tr(k)} · $n", f == k) { f = if (f == k) "" else k } } } } }
+        item { Row(Modifier.padding(horizontal = 20.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Pill("In the Bible's text →", Modifier.weight(1f)) { open("bible-search~$q") }
+            Pill("In the Fathers →", Modifier.weight(1f)) { open("bible-fathers~$q") } } }
+        if (hits == null) item { SkeletonLines() }
+        items(shown) { h -> Result(h.kind, h.title, h.text) { open(h.target) } }
     }
 }

@@ -167,6 +167,7 @@ fun MemoryScreen(close: () -> Unit, open: (String) -> Unit) {
                     Text(if (n <= 0) "Due today" else if (n == 1) "Due tomorrow" else "Due in $n days", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                 }
                 Text(tr("Remove"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) {
+                    Undo.keep(c, "hcc.memory", "Removed") { rev++ }
                     val a = m.getJSONArray("items"); (0 until a.length()).firstOrNull { i -> Mem.id(a.getJSONObject(i)) == Mem.id(it) }?.let(a::remove); Mem.save(c, m); rev++
                 }.padding(8.dp))
             }

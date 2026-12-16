@@ -1,5 +1,7 @@
 package org.hcc.history
 
+import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -71,6 +73,15 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
         }
         item {
             Section("Look") {
+                Field("Look") {
+                    listOf(Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) ->
+                        val on = Look.look == k
+                        Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable(role = Role.RadioButton) { Look.setLook(c, k) }.padding(vertical = 8.dp, horizontal = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            androidx.compose.material3.RadioButton(on, null, Modifier.size(24.dp), colors = androidx.compose.material3.RadioButtonDefaults.colors(selectedColor = p.primary))
+                            Column(Modifier.weight(1f)) { Text(tr(l), style = MaterialTheme.typography.bodyLarge, color = if (on) p.primary else p.onSurface); Text(tr(d), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
+                        }
+                    }
+                }
                 Field("Theme") {
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } }
@@ -112,9 +123,15 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
                     var def by remember { mutableStateOf(Reader.str(c, "hcc.bible.def")) }
                     Pick("Bible", remember { Bible.editions(c) }.map { e -> e.id to e.short + " · " + e.name }, def, all = "The one I am reading") { def = it; Reader.put(c, "hcc.bible.def", JSONObject.quote(it)) }
                 }
+                Field("Church Fathers in the Bible", "Show how many excerpts from the Church Fathers comment on each verse. Tap the number to read them.") {
+                    var fc by remember { mutableStateOf(c.getSharedPreferences("bible", 0).getBoolean("fc", false)) }
+                    Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) { Text(tr("Show the counts"), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                        androidx.compose.material3.Switch(fc, { fc = it; c.getSharedPreferences("bible", 0).edit().putBoolean("fc", it).apply() }) }
+                }
                 Field("Language", last = true) { LangRow() }
             }
         }
+        item { Section("Each day") { DailyRows() } }
         item {
             Section("Offline study packs") {
                 Text(tr("Kept out of the app to make it smaller. Each part downloads the first time you open it; download a whole pack to use it offline."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
@@ -298,3 +315,71 @@ private fun LangRow() {
 }
 
 private val LANGED = mapOf("es" to "rv1909", "fr" to "lsg1910", "pt" to "bpm", "ar" to "arb")
+
+/** The daily notifications (Daily.java, as js/settings.js set them): the verse of the day, a quote from the Fathers, on this day. */
+@Composable
+internal fun DailyRows() {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    val pr = remember { c.getSharedPreferences(Daily.PREFS, android.content.Context.MODE_PRIVATE) }
+    var rev by remember { mutableStateOf(0) }
+    val ask = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) {}
+    fun set(k: String, on: Boolean) { pr.edit().putBoolean(k, on).apply(); if (on && android.os.Build.VERSION.SDK_INT >= 33) ask.launch("android.permission.POST_NOTIFICATIONS"); Daily.schedule(c); rev++ }
+    @Composable fun row(title: String, on: String, hk: String, mk: String, h0: Int) { rev
+        val h = pr.getInt(hk, h0); val m = pr.getInt(mk, 0); val isOn = pr.getBoolean(on, false)
+        Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) { Text(tr(title), style = MaterialTheme.typography.bodyLarge)
+                Text("%d:%02d".format(h, m) + "  ·  " + tr("Change time"), style = MaterialTheme.typography.bodyMedium, color = p.primary, modifier = Modifier.clickable(role = Role.Button) {
+                    android.app.TimePickerDialog(c, { _, hh, mm -> pr.edit().putInt(hk, hh).putInt(mk, mm).apply(); Daily.schedule(c); rev++ }, h, m, android.text.format.DateFormat.is24HourFormat(c)).show() }.padding(vertical = 4.dp)) }
+            androidx.compose.material3.Switch(isOn, { set(on, it) })
+        }
+    }
+    row("Verse of the day", "von", "vh", "vm", 7)
+    row("Quote from the Fathers", "on", "h", "m", 8)
+    Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) { rev
+        Text(tr("With what happened on this day"), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        androidx.compose.material3.Switch(pr.getBoolean("otd", true), { pr.edit().putBoolean("otd", it).apply(); rev++ }) }
+}
+
+/** First launch (js/look.js onboard): welcome, your tradition, your look, each day. Once only (hcc.onb, shared with the page's backup). */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun Onboarding() {
+    val c = LocalContext.current; val p = MaterialTheme.colorScheme
+    var show by remember { mutableStateOf(Reader.str(c, "hcc.onb").isEmpty() && Reader.str(c, "hcc.trad").isEmpty()) }
+    if (!show) return
+    var step by remember { mutableStateOf(0) }
+    var trad by remember { mutableStateOf(Reader.str(c, "hcc.trad")) }
+    val trs = remember { trads(c).filter { it.getString(0) in listOf("catholic", "maronite", "orthodox", "protestant", "anglican", "exploring") } }
+    fun finish() { Reader.put(c, "hcc.onb", "1"); show = false }
+    androidx.compose.ui.window.Dialog(::finish, androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
+        Column(Modifier.fillMaxSize().background(p.background).systemBarsPadding().padding(24.dp)) {
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { repeat(4) { Box(Modifier.size(if (it == step) 22.dp else 8.dp, 8.dp).clip(CircleShape).background(if (it == step) p.primary else p.outline.copy(.3f))) } }
+            Column(Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(top = 32.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                when (step) {
+                    0 -> { Text(tr("Welcome"), style = MaterialTheme.typography.displaySmall)
+                        Text(tr("Two thousand years of the Church told in fifteen seasons, with the whole Bible in fourteen editions, Spanish, French, Portuguese and Arabic among them, the Fathers, maps and daily readings."), style = MaterialTheme.typography.bodyLarge)
+                        Text(tr("Three quick questions so the app fits you. You can change everything later in Settings."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) }
+                    1 -> { Text(tr("Your tradition"), style = MaterialTheme.typography.displaySmall)
+                        Text(tr("This sets your default Bible, calendar and daily readings. Every edition and lectionary stays available. Coptic, Ethiopian, Armenian and Syriac are in Settings → Your tradition."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                        trs.forEach { t -> val on = trad == t.getString(0)
+                            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(if (on) p.primary.copy(.12f) else p.surfaceContainer).clickable(role = Role.RadioButton) { setTrad(c, t); trad = t.getString(0) }.padding(16.dp)) {
+                                Text(tr(t.getString(1)), style = MaterialTheme.typography.titleLarge, color = if (on) p.primary else p.onSurface)
+                                Text(tr(t.getString(2)), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } } }
+                    2 -> { Text(tr("Your look"), style = MaterialTheme.typography.displaySmall)
+                        listOf(Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) -> val on = Look.look == k
+                            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(if (on) p.primary.copy(.12f) else p.surfaceContainer).clickable(role = Role.RadioButton) { Look.setLook(c, k) }.padding(16.dp)) {
+                                Text(tr(l), style = MaterialTheme.typography.titleLarge, color = if (on) p.primary else p.onSurface); Text(tr(d), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } }
+                        Text(tr("Day or night"), style = MaterialTheme.typography.labelLarge, modifier = Modifier.padding(top = 8.dp))
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } } } }
+                    else -> { Text(tr("Each day"), style = MaterialTheme.typography.displaySmall)
+                        Text(tr("A gentle notification once a day. You can also add home-screen widgets."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                        DailyRows() }
+                }
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Pill(if (step == 0) "Skip" else "Back", Modifier.weight(1f)) { if (step == 0) finish() else step-- }
+                Pill(if (step == 3) "Start reading" else "Continue", Modifier.weight(1f)) { if (step == 3) finish() else step++ }
+            }
+        }
+    }
+}

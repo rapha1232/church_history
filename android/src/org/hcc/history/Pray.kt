@@ -10,6 +10,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
@@ -66,7 +68,17 @@ object Prayers {
     /** The reader's saved prayers, shared with the page (hcc.prayers.fav). */
     fun saved(c: Context): List<String> = try { JSONArray(Reader.data(c).optString("hcc.prayers.fav", "[]")).let { a -> (0 until a.length()).map { a.getString(it) } } } catch (_: Exception) { emptyList() }
     fun toggleSaved(c: Context, id: String): Boolean { val l = saved(c).toMutableList(); val on = !l.remove(id); if (on) l.add(id); Reader.put(c, "hcc.prayers.fav", JSONArray(l).toString()); return on }
-    fun trads(c: Context) = pairs(c, "trads").toMap()
+    fun trads(c: Context) = pairs(c, "trads").toMap() + ("own" to "My prayers")
+    /** Prayers of your own (js/prayers.js OWN): hcc.prayers.own [{id: "own-…", t, x, src, th, c, u}], newest first, in the backup. */
+    fun own(c: Context): List<Prayer> = try { JSONArray(Reader.data(c).optString("hcc.prayers.own", "[]")).let { a -> (0 until a.length()).mapNotNull { a.optJSONObject(it) }.filter { it.optString("t").isNotEmpty() && it.optString("x").isNotEmpty() }
+        .map { o -> Prayer(o.getString("id"), o.optString("t"), "own", o.optJSONArray("th")?.let { t -> (0 until t.length()).map(t::optString) }.orEmpty(), o.optString("src"), "", o.optString("x"), "") } } } catch (_: Exception) { emptyList() }
+    private fun ownRaw(c: Context) = try { JSONArray(Reader.data(c).optString("hcc.prayers.own", "[]")) } catch (_: Exception) { JSONArray() }
+    /** Add or replace one; null text deletes it. Returns the old list so a delete can be undone. */
+    fun putOwn(c: Context, id: String, o: JSONObject?): String { val a = ownRaw(c); val old = a.toString(); val l = (0 until a.length()).mapNotNull { a.optJSONObject(it) }.toMutableList()
+        val i = l.indexOfFirst { it.optString("id") == id }
+        if (o == null) { if (i >= 0) l.removeAt(i) } else if (i >= 0) l[i] = o.put("c", l[i].optLong("c")).put("u", System.currentTimeMillis()) else l.add(0, o.put("c", System.currentTimeMillis()))
+        Reader.put(c, "hcc.prayers.own", JSONArray(l).toString()); return old }
+    fun restoreOwn(c: Context, raw: String) = Reader.put(c, "hcc.prayers.own", raw)
 
     private var cached: Pair<String, List<Prayer>>? = null
     @Synchronized fun list(c: Context): List<Prayer> = L10n.lang(c).let { l -> cached?.takeIf { it.first == l }?.second ?: load(c).also { cached = l to it } }
@@ -132,16 +144,20 @@ private fun prayerText(x: String, muted: androidx.compose.ui.graphics.Color, acc
 fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
-    val all = remember { Prayers.list(c) }
+    var rev by remember { androidx.compose.runtime.mutableIntStateOf(0) }
+    val all = remember(rev) { Prayers.own(c) + Prayers.list(c) }
     val themes = remember { Prayers.themes(c) }
+    var writing by remember { mutableStateOf<Prayers.Prayer?>(null) }   // a blank prayer for a new one
     val trads = remember { Prayers.trads(c) }
     val now = remember { Prayers.forHour(c) }
     var theme by rememberSaveable { mutableStateOf("") }
     var reading by rememberSaveable { mutableStateOf(initial) }
+    var undo by remember { mutableStateOf<String?>(null) }
+    writing?.let { w -> WritePrayer(w, themes, { writing = null }) { id -> writing = null; rev++; reading = id }; return }
     val favs = remember(reading) { Prayers.saved(c).toSet() }
     var calendar by rememberSaveable { mutableStateOf(false) }
     if (calendar) { androidx.activity.compose.BackHandler { calendar = false }; CalendarScreen(open) { calendar = false }; return }
-    reading?.let { id -> all.firstOrNull { it.id == id }?.let { pr -> androidx.activity.compose.BackHandler { reading = null }; PrayerView(pr, trads[pr.trad] ?: "") { reading = null }; return } }
+    reading?.let { id -> all.firstOrNull { it.id == id }?.let { pr -> androidx.activity.compose.BackHandler { reading = null }; PrayerView(pr, trads[pr.trad] ?: "", if (pr.trad == "own") { -> writing = pr } else null, if (pr.trad == "own") { -> val old = Prayers.putOwn(c, pr.id, null); undo = old; reading = null; rev++ } else null) { reading = null }; return } }
     var browse by rememberSaveable { mutableStateOf(false) }
     if (!browse) { PrayHome(all, themes, trads, now, favs, open, read = { reading = it }, calendar = { calendar = true }) { t -> theme = t; browse = true }; return }
     androidx.activity.compose.BackHandler { browse = false; theme = "" }
@@ -175,7 +191,9 @@ fun PrayScreen(open: (String) -> Unit, initial: String? = null) {
                     Pick("Theme", themes.map { (id, l) -> id to "$l · ${counts[id] ?: 0}" }, theme) { theme = it }
                     Pick("Tradition", trads.toList(), trad) { trad = it }
                     Pick("Show", listOf("saved" to tr("Saved") + " · " + favs.size), if (saved) "saved" else "", all = "All") { saved = it.isNotEmpty() }
+                    Pill("+ " + tr("Write a prayer")) { writing = Prayers.Prayer("", "", "own", emptyList(), "", "", "", "") }
                 }
+                undo?.let { raw -> Row(verticalAlignment = Alignment.CenterVertically) { Text(tr("Prayer deleted"), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f)); Pill(tr("Undo")) { Prayers.restoreOwn(c, raw); undo = null; rev++ } } }
             }
         }
         item {
@@ -311,7 +329,7 @@ private fun Tile(label: String, img: String, modifier: Modifier, onClick: () -> 
 /** A prayer as a session (in the manner of guided-prayer apps): full screen over a dim picture, read aloud on request with the
  *  current part lit and followed, the others faded; save it, and the screen stays awake while it is open. */
 @Composable
-private fun PrayerView(pr: Prayers.Prayer, trad: String, close: () -> Unit) {
+private fun PrayerView(pr: Prayers.Prayer, trad: String, edit: (() -> Unit)? = null, delete: (() -> Unit)? = null, close: () -> Unit) {
     val c = LocalContext.current
     val view = androidx.compose.ui.platform.LocalView.current
     val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
@@ -357,6 +375,8 @@ private fun PrayerView(pr: Prayers.Prayer, trad: String, close: () -> Unit) {
                 androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
                     Text("✕", color = ink, style = MaterialTheme.typography.titleLarge, modifier = Modifier.tap(onClick = close).padding(12.dp))
                     Box(Modifier.weight(1f))
+                    if (edit != null) Text(tr("Edit"), color = ink, style = MaterialTheme.typography.labelLarge, modifier = Modifier.tap(onClick = edit).padding(12.dp))
+                    if (delete != null) Text(tr("Delete"), color = ink, style = MaterialTheme.typography.labelLarge, modifier = Modifier.tap(onClick = delete).padding(12.dp))
                     Text(if (saved) "★" else "☆", color = if (saved) androidx.compose.ui.graphics.Color(0xFFE0B45A) else ink, style = MaterialTheme.typography.titleLarge,
                         modifier = Modifier.tap { saved = Prayers.toggleSaved(c, pr.id); haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.SegmentTick) }.padding(12.dp))
                 }
@@ -397,5 +417,34 @@ internal fun Chip(label: String, on: Boolean, onClick: () -> Unit) {
     val fg by androidx.compose.animation.animateColorAsState(if (on) p.surface else p.onSurface, label = "chipText")
     Box(Modifier.heightIn(min = 40.dp).tap(onClick = onClick).background(bg).padding(horizontal = 16.dp, vertical = 9.dp), contentAlignment = Alignment.Center) {
         Text(tr(label), style = MaterialTheme.typography.bodyMedium, color = fg)
+    }
+}
+
+/** Write or edit a prayer of your own (js/prayers.js openWrite): title, words, source, themes. */
+@Composable
+private fun WritePrayer(pr: Prayers.Prayer, themes: List<Pair<String, String>>, close: () -> Unit, done: (String) -> Unit) {
+    val c = LocalContext.current
+    androidx.activity.compose.BackHandler(onBack = close)
+    var t by remember { mutableStateOf(pr.title) }; var x by remember { mutableStateOf(pr.text) }; var src by remember { mutableStateOf(pr.src) }
+    var th by remember { mutableStateOf(pr.themes.toSet()) }; var tried by remember { mutableStateOf(false) }
+    androidx.compose.foundation.lazy.LazyColumn(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).statusBarsPadding().imePadding(), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item { BackLink(close = close) }
+        item { Text(tr(if (pr.id.isEmpty()) "Write a prayer" else "Edit your prayer"), style = MaterialTheme.typography.displaySmall) }
+        item { Text(tr("Your own words, or a prayer you love that is not here. It stays on this device, is included in the backup, and can be searched, saved and prayed like the others."), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        item { androidx.compose.material3.OutlinedTextField(t, { t = it.take(120) }, Modifier.fillMaxWidth(), label = { Text(tr("Title")) }, singleLine = true, isError = tried && t.isBlank(),
+            supportingText = if (tried && t.isBlank()) { { Text(tr("Give the prayer a title.")) } } else null) }
+        item { androidx.compose.material3.OutlinedTextField(x, { x = it.take(6000) }, Modifier.fillMaxWidth(), label = { Text(tr("Prayer")) }, minLines = 6, isError = tried && x.isBlank(),
+            supportingText = { Text(tr(if (tried && x.isBlank()) "Write the words of the prayer." else "Leave an empty line between paragraphs. Start a line with V. or R. for a versicle and response.")) }) }
+        item { androidx.compose.material3.OutlinedTextField(src, { src = it.take(160) }, Modifier.fillMaxWidth(), label = { Text(tr("Written by or source (optional)")) }, singleLine = true) }
+        item { Text(tr("Themes (optional)"), style = MaterialTheme.typography.labelLarge) }
+        item { @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class) androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            themes.forEach { (id, l) -> Chip(l, id in th) { th = if (id in th) th - id else th + id } } } }
+        item { Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Pill(if (pr.id.isEmpty()) "Add prayer" else "Save changes", Modifier.weight(1f)) {
+                tried = true; if (t.isBlank() || x.isBlank()) return@Pill
+                val id = pr.id.ifEmpty { "own-" + newId() }
+                Prayers.putOwn(c, id, JSONObject().put("id", id).put("t", t.trim()).put("x", x.replace(Regex("[ \\t]+$", RegexOption.MULTILINE), "").trim()).put("src", src.trim()).put("th", JSONArray(th.toList())))
+                done(id) }
+            Pill("Cancel", Modifier.weight(1f), onClick = close) } }
     }
 }

@@ -160,6 +160,10 @@ def blocks(e):
         if r: out.append({'t': 'p', 'runs': r})
         loose.kids.clear()
     for k in e.kids:
+        if isinstance(k, El) and 'pth-done' in k.cls:             # a study path's "Session done" box (js/paths.js)
+            flush(); out.append({'t': 'pthdone', 'id': next(k.find(lambda x: x.a.get('data-pth'))).a['data-pth']}); continue
+        if isinstance(k, El) and 'tr-chips' in k.cls:             # which traditions are shown (js/traditions.js)
+            flush(); out.append({'t': 'widget', 'name': 'trfilter'}); continue
         if isinstance(k, El) and k.tag in BLOCK:
             flush(); out.extend(block(k))
         else:
@@ -251,7 +255,10 @@ def block(e):
         if e.a.get('aria-label'): b['label'] = e.a['aria-label']
         if e.tag == 'details': b['kind'] = 'details:' + b['kind']
         if e.a.get('id'): b['id'] = e.a['id']    # a text in ref-texts or a section of a reference page, opened from elsewhere (ref-texts~doc, ref-succession~rome)
-        d = {k[5:]: v for k, v in e.a.items() if k in ('data-th', 'data-era', 'data-live')}
+        d = {k[5:]: v for k, v in e.a.items() if k in ('data-th', 'data-era', 'data-live', 'data-trad')}
+        if 'pth' in c:                                       # "n of m sessions done": the path's sessions, counted in the app
+            ids = [x.a['data-pth'] for x in e.find(lambda x: x.a.get('data-pth'))]
+            inner = [dict(x, t='pthprog', ids=ids) if x.get('kind') == 'pth-prog' else x for x in inner]; b['blocks'] = inner
         if d: b['data'] = d                                  # the heresy filters (js/explore.js)
         return [b]
     raise ValueError('unknown <%s class="%s">' % (e.tag, ' '.join(c)))

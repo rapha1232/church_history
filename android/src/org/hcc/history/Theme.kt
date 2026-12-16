@@ -26,13 +26,18 @@ import androidx.compose.ui.unit.sp
  * Keep these in step with design.css when its colours change.
  */
 object Hcc {
-    data class Palette(val paper: Color, val ink: Color, val muted: Color, val accent: Color, val accentInk: Color, val gold: Color) {
-        val card get() = lerp(paper, ink, .045f)
+    data class Palette(val paper: Color, val ink: Color, val muted: Color, val accent: Color, val accentInk: Color, val gold: Color, val panel: Color? = null) {
+        val card get() = panel ?: lerp(paper, ink, .045f)
         val card2 get() = lerp(paper, ink, .09f)
     }
     val Day = Palette(Color(0xFFF5F1E8), Color(0xFF1E1B16), Color(0xFF655D52), Color(0xFFB3361D), Color.White, Color(0xFF835E10))
     val Sepia = Palette(Color(0xFFF3EAD6), Color(0xFF33281D), Color(0xFF6A5A45), Color(0xFF9C3519), Color.White, Color(0xFF7D5711))
     val Night = Palette(Color(0xFF15130F), Color(0xFFEDE6D8), Color(0xFFA99F90), Color(0xFFEA7D5F), Color(0xFF1D0D07), Color(0xFFD8B068))
+    // the looks (css/looks.css): Lumen clean and modern, white cards and a gold accent; Stillness quiet, one paper and an umber accent
+    val LumenDay = Palette(Color(0xFFF5F4F0), Color(0xFF141414), Color(0xFF5F5B53), Color(0xFF7D5F18), Color.White, Color(0xFF7D5F18), Color.White)
+    val LumenNight = Palette(Color(0xFF141312), Color(0xFFF2F0EA), Color(0xFFA8A49B), Color(0xFFD9B866), Color(0xFF1C1503), Color(0xFFD9B866), Color(0xFF1B1A19))
+    val StillDay = Palette(Color(0xFFF6F3EE), Color(0xFF2A2723), Color(0xFF675F55), Color(0xFF7A5A3A), Color.White, Color(0xFF7A5A3A), Color(0xFFEFEBE4))
+    val StillNight = Palette(Color(0xFF12110F), Color(0xFFE6E0D4), Color(0xFFA0988A), Color(0xFFC9A77C), Color(0xFF1A1309), Color(0xFFC9A77C), Color(0xFF1C1A17))
     const val CARD_RADIUS = 20
 }
 
@@ -50,6 +55,7 @@ object Look {
         "gold" to (0xFF835E10 to 0xFFD8B068), "rose" to (0xFFA02F4E to 0xFFE79AAE), "purple" to (0xFF6C2F72 to 0xFFCFA3D4))
     val SIZES = listOf(.9f, 1f, 1.12f, 1.25f)
     var theme by mutableStateOf("auto")
+    var look by mutableStateOf("codex")   // codex, lumen, stillness (hcc.look, shared with the page)
     var accent by mutableStateOf("orange")
     var scale by mutableFloatStateOf(1f)
     private var loaded = false
@@ -57,9 +63,10 @@ object Look {
     fun load(c: Context) {
         if (loaded) return; loaded = true
         val p = prefs(c)
-        theme = p.getString("theme", "auto")!!; scale = p.getFloat("scale", 1f)
+        theme = p.getString("theme", "auto")!!; look = Reader.str(c, "hcc.look").ifEmpty { "codex" }; scale = p.getFloat("scale", 1f)
         accent = p.getString("accent", null) ?: Reader.str(c, "hcc.accent").ifEmpty { "orange" }
     }
+    fun setLook(c: Context, l: String) { look = l; Reader.put(c, "hcc.look", org.json.JSONObject.quote(l)) }
     fun set(c: Context, theme: String = this.theme, accent: String = this.accent, scale: Float = this.scale) {
         if (accent != this.accent) Reader.put(c, "hcc.accent", org.json.JSONObject.quote(accent))
         this.theme = theme; this.accent = accent; this.scale = scale
@@ -72,7 +79,11 @@ fun HccTheme(content: @Composable () -> Unit) {
     val c = LocalContext.current
     remember { Look.load(c) }
     val night = when (Look.theme) { "night" -> true; "light", "sepia" -> false; else -> isSystemInDarkTheme() }
-    val base = if (night) Hcc.Night else if (Look.theme == "sepia") Hcc.Sepia else Hcc.Day
+    val base = when (Look.look) {
+        "lumen" -> if (night) Hcc.LumenNight else if (Look.theme == "sepia") Hcc.Sepia.copy(accent = Color(0xFF7A5512), panel = Color(0xFFFBF5E6)) else Hcc.LumenDay
+        "stillness" -> if (night) Hcc.StillNight else if (Look.theme == "sepia") Hcc.Sepia.copy(accent = Color(0xFF7A5A3A)) else Hcc.StillDay
+        else -> if (night) Hcc.Night else if (Look.theme == "sepia") Hcc.Sepia else Hcc.Day
+    }
     val acc = Look.ACCENTS.firstOrNull { it.first == Look.accent }?.second
     val p = if (acc == null || Look.accent == "orange") base else base.copy(accent = Color(if (night) acc.second else acc.first), accentInk = if (night) Color(0xFF14110C) else Color.White)
     val colors = (if (night) darkColorScheme() else lightColorScheme()).copy(

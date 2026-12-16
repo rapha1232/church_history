@@ -80,7 +80,7 @@ class NativeActivity : ComponentActivity() {
         Motion.read(this)
         L10n.dropLang()   // the phone's language may have changed while the app was away
         warm(applicationContext)
-        setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer() } }
+        setContent { HccTheme { Tabs(start, ::openPage, incoming); UpdateOffer(); UndoHost(); if (Build.FINGERPRINT != "robolectric") Onboarding() } }
         if (Build.FINGERPRINT != "robolectric") Updater.checkOnStart(this)   // not in the unit tests: a real release found online would open its offer over every screen
     }
 
@@ -169,6 +169,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "ref-tools" to ("Every page and tool in one list, with the ones you have not opened yet marked." to { x, o -> EverythingScreen(x, o) }),
     "bible-dcnt" to ("Where New Testament writers echo Wisdom, Sirach, Tobit and Maccabees, with the evidence from the Greek." to { x, o -> DcntScreen(x, o) }),
     "ref-zoom" to ("Every episode, council, person and anniversary on one line you pinch to zoom." to { x, o -> ZoomScreen(x, o) }),
+    "search" to ("Every result for your words." to { x, o -> SearchAllScreen(x, o) }),
     "bible-search" to ("Every verse with your words, in the edition you are reading." to { x, o -> BibleSearchScreen(x, o) }),
     "bible-topics" to ("Verses gathered by subject: grace, prayer, forgiveness and hundreds more." to { x, o -> TopicsScreen(x, o) }),
     "bible-names" to ("Three thousand people and a thousand places, with families, stories and every mention." to { x, o -> NamesScreen(x, o) }),
@@ -389,6 +390,8 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
                 Text(tr("Verse of the day"), style = MaterialTheme.typography.titleLarge)
                 Text(tr("“") + Widgets.vText(verse, ed) + "”", style = MaterialTheme.typography.bodyLarge)
                 Text(Widgets.vBy(verse, ed), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text("↗ " + tr("Share card"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
+                    Export.share(c, Export.card(c, Widgets.vText(verse, ed), "", Widgets.vBy(verse, ed), ""), "image/png") }.padding(vertical = 6.dp))
             }
         }
 
@@ -397,6 +400,8 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
                 Text(tr("From the Fathers"), style = MaterialTheme.typography.titleLarge)
                 Text(tr("“") + quote.optString("q") + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
                 Text(Daily.cite(quote), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                Text("↗ " + tr("Share card"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
+                    Export.share(c, Export.card(c, quote.optString("q"), "", Daily.cite(quote), ""), "image/png") }.padding(vertical = 6.dp))
             }
         }
 
