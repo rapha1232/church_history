@@ -173,6 +173,7 @@ internal val TOOLS: Map<String, Pair<String, @Composable (() -> Unit, (String) -
     "bible-dcnt" to ("Where New Testament writers echo Wisdom, Sirach, Tobit and Maccabees, with the evidence from the Greek." to { x, o -> DcntScreen(x, o) }),
     "ref-zoom" to ("Every episode, council, person and anniversary on one line you pinch to zoom." to { x, o -> ZoomScreen(x, o) }),
     "search" to ("Every result for your words." to { x, o -> SearchAllScreen(x, o) }),
+    "bible-chmap" to ("Every place named in the chapter you are reading, on a map." to { x, o -> ChapterMapScreen(x, o) }),
     "bible-search" to ("Every verse with your words, in the edition you are reading." to { x, o -> BibleSearchScreen(x, o) }),
     "bible-topics" to ("Verses gathered by subject: grace, prayer, forgiveness and hundreds more." to { x, o -> TopicsScreen(x, o) }),
     "bible-names" to ("Three thousand people and a thousand places, with families, stories and every mention." to { x, o -> NamesScreen(x, o) }),

@@ -41,7 +41,7 @@ object Features {
         id in setOf("bible:search", "bible:topics", "bible:names", "bible:harmony", "bible:psalter", "bible:parallels", "bible:lexicon", "bible:fathers") -> "bible-" + id.removePrefix("bible:")
         id == "bible:plans" -> "ref-plans"
         id == "bible:notes" -> "ref-notebook"
-        id == "bible:places" -> "bible-names"
+        id == "bible:places" -> "bible-chmap"
         id.startsWith("bible:") -> "bible"
         id == "do:sync" || id == "do:look" -> "ref-settings"
         id == "do:widgets" -> "widgets"
