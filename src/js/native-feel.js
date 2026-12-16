@@ -12,7 +12,7 @@ var reduce = matchMedia("(prefers-reduced-motion: reduce)");
 
 /* ---------- 1. swipe back from the edge (iPhone home-screen app) ---------- */
 var EDGE = 24, drag = null, main = document.querySelector("main");
-function standalone(){ return navigator.standalone === true || root.classList.contains("nf-edge"); } /* nf-edge: tests */
+function standalone(){ return navigator.standalone === true || window.__nfEdge === true; } /* __nfEdge: tests */
 function rtl(){ return root.dir === "rtl"; }
 document.addEventListener("touchstart", function(e){
   drag = null;

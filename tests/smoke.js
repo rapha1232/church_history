@@ -1471,7 +1471,7 @@ async function finish(browser) {
   {
     const p = await page(browser, 'native-feel', PHONE);
     await p.addInitScript(() => {
-      document.documentElement.classList.add('nf-edge');
+      window.__nfEdge = true;
       window.__wl = {req: 0, rel: 0};
       Object.defineProperty(navigator, 'wakeLock', {configurable: true, value: {request: () => { __wl.req++; const t = new EventTarget(); t.release = () => { __wl.rel++; t.dispatchEvent(new Event('release')); return Promise.resolve(); }; return Promise.resolve(t); }}});
     });
