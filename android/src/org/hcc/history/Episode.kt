@@ -93,7 +93,16 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
             }
         }
     }
-    if (!loaded.first) { Box(Modifier.fillMaxSize().background(p.background)); return }
+    if (!loaded.first) {   // the cover and title are known already: show them, with the text still to come as a skeleton
+        Column(Modifier.fillMaxSize().background(p.background)) {
+            if (ep != null && ep.img.isNotEmpty()) Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).shared("ep-${ep.id}").clipToBounds().background(p.surfaceContainerHigh)) {
+                assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+            } else Spacer(Modifier.statusBarsPadding().height(56.dp))
+            if (ep != null) Text(ep.title, style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = 44.dp))
+            SkeletonLines()
+        }
+        return
+    }
     val blocks = loaded.second
     if (blocks == null) { Box(Modifier.fillMaxSize().background(p.background)); LaunchedEffect(id) { open(id) }; return }
     var term by remember { mutableStateOf<String?>(null) }
