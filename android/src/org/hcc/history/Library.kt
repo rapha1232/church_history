@@ -4,6 +4,9 @@ import android.content.Context
 import kotlinx.coroutines.launch
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -253,12 +256,20 @@ internal fun Progress(f: Double) {
 
 /** A season's own page: cover, dates, introduction, a play button and its episodes with your progress. */
 @Composable
-fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit) {
+fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit, open: (String) -> Unit = {}) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     val s = remember(id) { Series.season(c, id) } ?: return
     val watched = remember { Series.watched(c) }
     val next = s.episodes.firstOrNull { (watched[it.id]?.first ?: 0.0) < 0.9 } ?: s.episodes.firstOrNull()
+    var tab by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableIntStateOf(0) }
+    val eids = remember(id) { s.episodes.map { it.id }.toSet() }
+    // who, where and from which books: everyone and everywhere the season's episodes name, and the works its episodes cite
+    val people = remember(id) { People.all(c).let { o -> o.keys().asSequence().map { it to o.getJSONObject(it) }.filter { (_, v) -> v.optJSONArray("ep")?.let { a -> (0 until a.length()).any { a.getString(it) in eids } } == true }.sortedBy { it.second.optInt("b", 9999) }.toList() } }
+    val places = remember(id) { try { JSONObject(Widgets.asset(c, "native/PLACES.json")).getJSONObject("places") } catch (_: Exception) { JSONObject() }.let { o -> o.keys().asSequence().map { it to o.getJSONObject(it) }
+        .filter { (_, v) -> v.optJSONArray("ep")?.let { a -> (0 until a.length()).any { a.optJSONArray(it)?.optString(0) in eids } } == true }.sortedBy { it.second.optString("n") }.toList() } }
+    val sources = remember(id) { s.episodes.flatMap { e -> Series.page(c, e.id)?.optJSONArray("blocks")?.let { bl -> (0 until bl.length()).mapNotNull { bl.optJSONObject(it) }.filter { it.optString("t") == "sources" }
+        .flatMap { b -> b.optJSONArray("bib")?.let { a -> (0 until a.length()).mapNotNull { a.optJSONObject(it)?.optString("text")?.takeIf { t -> t.isNotEmpty() }?.let { t -> t to e.id } } }.orEmpty() } }.orEmpty() }.distinctBy { it.first }.sortedBy { it.first } }
     // Figma 13: full-bleed picture with the title over it, Continue, the introduction, then the episodes
     LazyColumn(Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
@@ -275,10 +286,21 @@ fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 next?.let { e -> Btn(tr(if ((watched[e.id]?.first ?: 0.0) > 0) "Continue" else "Play") + " · " + e.title, icon = Icons.play, modifier = Modifier.fillMaxWidth()) { openEpisode(e.id) } }
                 if (s.intro.isNotEmpty()) Text(s.intro, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                SectionHeader(tr("Episodes"))
+                // Figma 13: Episodes, People, Places, Sources as a segmented control
+                Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(999.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(999.dp)).padding(4.dp)) {
+                    listOf("Episodes", "People", "Places", "Sources").forEachIndexed { i, l ->
+                        Text(tr(l), style = MaterialTheme.typography.labelLarge.copy(fontSize = 13.sp), color = if (tab == i) p.onSurface else p.onSurfaceVariant, textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                            modifier = Modifier.weight(1f).clip(RoundedCornerShape(999.dp)).background(if (tab == i) p.surfaceContainerHigh else androidx.compose.ui.graphics.Color.Transparent).tap(shape = RoundedCornerShape(999.dp)) { tab = i }.padding(vertical = 10.dp))
+                    }
+                }
             }
         }
-        items(s.episodes, key = { it.id }) { e ->
+        when (tab) {
+            1 -> items(people, key = { it.first }) { (id, o) -> Box(Modifier.padding(horizontal = 16.dp)) { ListRow(o.optString("name"), o.optString("d"), Icons.people, o.optString("img").ifEmpty { null }) { open(id) } } }
+            2 -> items(places, key = { it.first }) { (id, o) -> Box(Modifier.padding(horizontal = 16.dp)) { ListRow(o.optString("n"), o.optJSONArray("t")?.optJSONArray(0)?.optString(0).orEmpty(), Icons.map) { open("ref-places~$id") } } }
+            3 -> items(sources) { (t, ep) -> Box(Modifier.padding(horizontal = 16.dp)) { ListRow(t, Series.episode(c, ep)?.let { it.label + " · " + it.title }.orEmpty(), Icons.book) { openEpisode(ep) } } }
+        }
+        if (tab == 0) items(s.episodes, key = { it.id }) { e ->
             val w = watched[e.id]?.first ?: 0.0
             Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { openEpisode(e.id) }.padding(horizontal = 16.dp, vertical = 8.dp),
                 verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {

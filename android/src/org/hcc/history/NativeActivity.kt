@@ -256,7 +256,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     close = { searching = false },
                 )
             }
-            Overlay(season, { season = null }, { "season-$it" }) { id -> SeasonScreen(id, { episode = it }) { season = null } }
+            Overlay(season, { season = null }, { "season-$it" }) { id -> SeasonScreen(id, { episode = it }, { season = null }) { h -> season = null; open(h) } }
             androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
             Overlay(episode, { episode = null }, { "ep-" + it.substringBefore('~') }) { id -> EpisodeScreen(id, open) { episode = null } }
             Overlay(tool, { tool = null }) { t ->
