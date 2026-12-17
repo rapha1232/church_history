@@ -5,6 +5,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.ui.Alignment
 import android.content.Context
 import androidx.compose.foundation.background
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -117,7 +119,7 @@ object Search {
 }
 
 @Composable
-fun SearchScreen(open: (String) -> Unit, openBible: (Bible.Book, Int) -> Unit, openPrayer: (String) -> Unit) {
+fun SearchScreen(open: (String) -> Unit, openBible: (Bible.Book, Int) -> Unit, openPrayer: (String) -> Unit, close: () -> Unit = {}) {
     val c = LocalContext.current
     val p = MaterialTheme.colorScheme
     var q by rememberSaveable { mutableStateOf("") }
@@ -128,29 +130,43 @@ fun SearchScreen(open: (String) -> Unit, openBible: (Bible.Book, Int) -> Unit, o
     val ref = remember(q) { Search.reference(c, q) }
     val hits by produceState(emptyList<Search.Hit>(), q) { value = if (q.trim().length < 2) emptyList() else withContext(Dispatchers.Default) { Search.find(c, q) } }
     Column(Modifier.fillMaxSize().background(p.background).statusBarsPadding()) {
+        // Figma 16: the field with a gold rule, and Cancel beside it
+        Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 8.dp, top = 12.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
         TextField(
-            q, { q = it }, placeholder = { Text(tr("Search episodes, prayers, pages, or a verse such as John 3:16")) }, singleLine = true,
+            q, { q = it }, placeholder = { Text(tr("Search episodes, prayers, pages, or a verse such as John 3:16"), maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.bodyMedium) }, textStyle = MaterialTheme.typography.bodyMedium, singleLine = true,
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), keyboardActions = androidx.compose.foundation.text.KeyboardActions(onSearch = { if (q.trim().length >= 2) go { open("search~" + android.net.Uri.encode(q.trim())) } }), shape = RoundedCornerShape(999.dp),
             colors = TextFieldDefaults.colors(focusedContainerColor = p.surfaceContainerHigh, unfocusedContainerColor = p.surfaceContainerHigh,
                 focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),
-            modifier = Modifier.fillMaxWidth().padding(16.dp).focusRequester(focus),
+            leadingIcon = { androidx.compose.material3.Icon(Icons.search, null, tint = p.onSurfaceVariant) },
+            trailingIcon = { if (q.isNotEmpty()) androidx.compose.material3.IconButton({ q = "" }) { androidx.compose.material3.Icon(Icons.close, tr("Clear"), tint = p.onSurfaceVariant) } },
+            modifier = Modifier.weight(1f).border(1.5.dp, p.primary, RoundedCornerShape(999.dp)).focusRequester(focus),
         )
+        Text(tr("Cancel"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button, onClick = close).padding(12.dp))
+        }
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             if (q.isBlank() && recent.isNotEmpty()) {
                 item { Row(Modifier.padding(horizontal = 20.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Text(tr("RECENT SEARCHES"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
+                    Text(tr("RECENT SEARCHES"), style = MaterialTheme.typography.labelMedium.copy(letterSpacing = androidx.compose.ui.unit.TextUnit(1.2f, androidx.compose.ui.unit.TextUnitType.Sp)), color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
                     Text(tr("Clear"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = Role.Button) { Reader.put(c, "hcc.recent", "[]"); recent = emptyList() }.padding(8.dp)) } }
                 items(recent) { r -> Text("↺  $r", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { q = r }.padding(horizontal = 20.dp, vertical = 12.dp)) }
             }
             if (ref != null) item { Result("Bible", "${ref.first.name} ${ref.second}" + if (ref.third > 0) ":${ref.third}" else "", "Open in the Bible") { go { openBible(ref.first, ref.second) } } }
-            items(hits) { h ->
-                Result(h.kind, h.title, h.text) { Search.addRecent(c, q)
-                    when {
-                        h.target.startsWith("prayer:") -> openPrayer(h.target.removePrefix("prayer:"))
-                        else -> open(h.target)
-                    }
+            val pick: (Search.Hit) -> Unit = { h -> Search.addRecent(c, q); if (h.target.startsWith("prayer:")) openPrayer(h.target.removePrefix("prayer:")) else open(h.target) }
+            // the best hit as a card, then the rest by kind, each kind in one card (Figma 16)
+            hits.firstOrNull()?.let { h -> item {
+                Eyebrow(tr("Top result"), Modifier.padding(start = 16.dp, top = 12.dp, bottom = 8.dp), p.onSurfaceVariant)
+                Column(Modifier.padding(horizontal = 16.dp).fillMaxWidth().clip(RoundedCornerShape(28.dp)).background(p.primaryContainer).clickable(role = Role.Button) { pick(h) }.padding(20.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Eyebrow(h.kind, color = p.primary)
+                    Text(h.title, style = MaterialTheme.typography.headlineMedium, color = p.onPrimaryContainer)
+                    if (h.text.isNotEmpty()) Text(h.text, style = MaterialTheme.typography.bodySmall, color = p.onPrimaryContainer.copy(.8f), maxLines = 2, overflow = TextOverflow.Ellipsis)
                 }
-            }
+            } }
+            hits.drop(1).groupBy { it.kind.substringBefore(" ·") }.forEach { (k, hs) -> item(key = "k-$k") {
+                Eyebrow(k, Modifier.padding(start = 16.dp, top = 24.dp, bottom = 8.dp), p.onSurfaceVariant)
+                Column(Modifier.padding(horizontal = 16.dp).fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(24.dp)).padding(vertical = 4.dp)) {
+                    hs.forEach { h -> Result("", h.title, h.text) { pick(h) } }
+                }
+            } }
             if (q.trim().length >= 2) item {
                 Result("", "Search everything for “${q.trim()}”", "The Bible's text, the Fathers, people, places and the reference pages") { Search.addRecent(c, q); open("search~" + android.net.Uri.encode(q.trim())) }
             }
@@ -163,8 +179,8 @@ private fun Result(kind: String, title: String, text: String, onClick: () -> Uni
     val p = MaterialTheme.colorScheme
     Column(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp)) {
         if (kind.isNotEmpty()) Text(kind.uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-        Text(title, style = MaterialTheme.typography.titleLarge)
-        if (text.isNotEmpty()) Text(text, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        Text(title, style = MaterialTheme.typography.titleMedium)
+        if (text.isNotEmpty()) Text(text, style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
     }
 }
 

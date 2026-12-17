@@ -253,6 +253,7 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                     open = { h -> searching = false; open(h) },
                     openBible = { b, n -> BiblePlace.put(c, BiblePlace.get(c).first, b.code, n); searching = false; episode = null; tab = 2 },
                     openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 1 },
+                    close = { searching = false },
                 )
             }
             Overlay(season, { season = null }, { "season-$it" }) { id -> SeasonScreen(id, { episode = it }) { season = null } }

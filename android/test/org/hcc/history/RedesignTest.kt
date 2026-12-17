@@ -50,6 +50,14 @@ class RedesignTest {
         shot("night-miniplayer")
         rule.onAllNodes(hasText("John 1:1") and hasClickAction()).onFirst().performClick()
         shot("night-player")
-        rule.runOnUiThread { ReadAloud.on.value = false; Look.set(rule.activity, theme = "auto") }
+        rule.runOnUiThread { ReadAloud.on.value = false }
+        rule.activity.onBackPressedDispatcher.let { b -> rule.runOnUiThread { b.onBackPressed() } }
+        // the pages opened from the tabs: calendar, settings, a season and search
+        for (h in listOf("ref-calendar", "ref-settings", "vol-vi", "search")) {
+            rule.runOnUiThread { rule.activity.incoming.value = h }; rule.waitForIdle()
+            shot("night-" + h.removePrefix("ref-"))
+            rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle()
+        }
+        rule.runOnUiThread { Look.set(rule.activity, theme = "auto") }
     }
 }

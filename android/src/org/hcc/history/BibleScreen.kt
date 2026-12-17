@@ -321,6 +321,17 @@ fun BibleScreen(open: (String) -> Unit) {
     }
 }
 
+/** An action on the verse sheet: an icon over its name, on a raised tile; gold-soft when on. */
+@Composable
+private fun androidx.compose.foundation.layout.RowScope.SheetTile(icon: androidx.compose.ui.graphics.vector.ImageVector, label: String, on: Boolean = false, onClick: () -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Column(Modifier.weight(1f).height(72.dp).clip(RoundedCornerShape(18.dp)).background(if (on) p.primaryContainer else p.surfaceContainerHigh).clickable(role = Role.Button, onClick = onClick),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+        Icon(icon, null, Modifier.size(22.dp), tint = if (on) p.primary else p.onSurface)
+        Text(tr(label), style = MaterialTheme.typography.labelLarge.copy(fontSize = 13.sp), modifier = Modifier.padding(top = 6.dp), maxLines = 1)
+    }
+}
+
 /**
  * The reader's verse highlights, bookmarks and notes, shared with the page's Bible (hcc.bnotes, js/bible.js setNote):
  * "JOH.3.16" -> {h: colour, k: bookmarked, n: note, g: tags, t, ed, txt, ref}. Keys use English psalm numbers.
@@ -359,29 +370,32 @@ private fun VerseSheet(key: String, ref: String, txt: String, ed: String, close:
         AddToStudy(JSONObject().put("type", "verse").put("b", k[0]).put("c", k[1].toInt()).put("v", k[2].toInt()).put("v2", k[2].toInt()).put("ed", ed).put("text", txt).put("note", "")) { adding = false }
         return   // one sheet at a time
     }
-    ModalBottomSheet(onDismissRequest = { save(); close() }, containerColor = p.background) {
-        Column(Modifier.padding(start = 24.dp, end = 24.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Text(ref, style = MaterialTheme.typography.titleLarge, color = p.primary)
-            Text(txt, style = MaterialTheme.typography.bodyLarge, maxLines = 6)
+    // Figma 08: the reference, highlight pigments, four action tiles, your note, then further rows
+    ModalBottomSheet(onDismissRequest = { save(); close() }, containerColor = p.surfaceContainer) {
+        Column(Modifier.padding(start = 20.dp, end = 20.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            Column {
+                Text(ref, style = MaterialTheme.typography.headlineMedium)
+                Text(txt, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 4, modifier = Modifier.padding(top = 6.dp))
+            }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
                 NOTE_HL.forEach { (k, col) ->
                     val on = n.optString("h") == k
                     Box(Modifier.size(36.dp).clip(CircleShape).background(col).then(if (on) Modifier.border(3.dp, p.onSurface, CircleShape) else Modifier)
                         .clickable(role = Role.Button) { set { put("h", if (on) "" else k) } })
                 }
-                Spacer(Modifier.weight(1f))
-                Pill(if (n.optBoolean("k")) "★ Bookmarked" else "☆ Bookmark") { set { put("k", !optBoolean("k")) } }
+                Text(tr("Highlight"), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
             }
-            OutlinedTextField(note, { note = it }, Modifier.fillMaxWidth(), label = { Text(tr("Your note on this verse")) }, minLines = 2)
-            OutlinedTextField(tags, { tags = it }, Modifier.fillMaxWidth(), label = { Text(tr("Tags")) }, placeholder = { Text(tr("faith, prayer")) }, singleLine = true)
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Pill("Done", Modifier.weight(1f)) { save(); close() }
-                Pill("Original words, Fathers →", Modifier.weight(1.6f)) { save(); study() }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                val marked = n.optBoolean("k")
+                SheetTile(Icons.bookmark, if (marked) "Bookmarked" else "Bookmark", marked) { set { put("k", !optBoolean("k")) } }
+                SheetTile(Icons.book, "Study") { save(); study() }
+                SheetTile(Icons.share, "Share") { c.startActivity(android.content.Intent.createChooser(android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain").putExtra(android.content.Intent.EXTRA_TEXT, "“$txt” — $ref"), null)) }
+                SheetTile(Icons.layers, "Present") { save(); present() }
             }
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Pill("Add to study", Modifier.weight(1f)) { save(); adding = true }
-                Pill("Present", Modifier.weight(1f)) { save(); present() }
-            }
+            OutlinedTextField(note, { note = it }, Modifier.fillMaxWidth(), label = { Text(tr("Your note on this verse")) }, minLines = 2, shape = RoundedCornerShape(20.dp))
+            OutlinedTextField(tags, { tags = it }, Modifier.fillMaxWidth(), label = { Text(tr("Tags")) }, placeholder = { Text(tr("faith, prayer")) }, singleLine = true, shape = RoundedCornerShape(20.dp))
+            ListRow(tr("Add to study"), tr("Original words, Fathers →").removeSuffix(" →"), Icons.layers) { save(); adding = true }
+            Btn("Done", modifier = Modifier.fillMaxWidth()) { save(); close() }
         }
     }
 }
