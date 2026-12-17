@@ -108,6 +108,11 @@ object Prayers {
         return if (l.isEmpty()) all.firstOrNull() else l[(dayNo() % l.size).toInt()]
     }
 
+    /** The day of the Christmas novena, 1 to 9 from 16 to 24 December, or null outside it. */
+    fun novenaDay(k: Calendar = Calendar.getInstance()) = k.get(Calendar.DAY_OF_MONTH).takeIf { k.get(Calendar.MONTH) == Calendar.DECEMBER && it in 16..24 }?.minus(15)
+    /** That day's prayer: the novena's text is one paragraph a day, each under its heading line. */
+    fun novena(c: Context, day: Int) = list(c).firstOrNull { it.id == "christmas-novena" }?.text?.split(Regex("\n\n+"))?.getOrNull(day - 1)?.substringAfter('\n')
+
     /** A prayer from the Bible ("Psalm 23:1-6"), in the WEB, whose numbering the references use. */
     fun scripture(c: Context, ref: String): List<Bible.Verse>? {
         val m = Regex("^(.+) (\\d+):(\\d+)(?:-(\\d+))?$").matchEntire(ref.trim()) ?: return null
@@ -259,6 +264,18 @@ private fun PrayHome(all: List<Prayers.Prayer>, themes: List<Pair<String, String
                 }
             }
         }
+        Prayers.novenaDay()?.let { d -> Prayers.novena(c, d)?.let { x -> item(key = "novena") {
+            // 16–24 December: the day's prayer of the Christmas novena, in Advent's violet
+            Row(Modifier.padding(horizontal = 16.dp).padding(top = 20.dp).fillMaxWidth().height(androidx.compose.foundation.layout.IntrinsicSize.Min).clip(RoundedCornerShape(28.dp)).background(p.surfaceContainer)
+                .border(1.dp, p.outlineVariant, RoundedCornerShape(28.dp)).tap(shape = RoundedCornerShape(28.dp)) { read("christmas-novena") }.padding(18.dp)) {
+                Box(Modifier.width(3.dp).fillMaxHeight().clip(RoundedCornerShape(2.dp)).background(Liturgy.VIOLET))
+                Column(Modifier.weight(1f).padding(start = 14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Eyebrow(tr("Christmas novena") + " · " + tr("Day") + " $d " + tr("of") + " 9", color = p.onSurfaceVariant)
+                    Text(x, style = MaterialTheme.typography.bodyMedium, maxLines = 4, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+                    Btn("Pray", icon = Icons.play, modifier = Modifier.padding(top = 6.dp)) { read("christmas-novena") }
+                }
+            }
+        } } }
         item(key = "trads") {
             // pray with a tradition: its prayers
             androidx.compose.foundation.layout.Row(Modifier.fillMaxWidth().horizontalScroll(androidx.compose.foundation.rememberScrollState()).padding(horizontal = 16.dp).padding(top = 20.dp),

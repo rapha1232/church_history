@@ -101,9 +101,15 @@ fun CalendarScreen(open: (String) -> Unit, close: () -> Unit) {
                         }
                     }
                 } }
-                Row(Modifier.padding(8.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    listOf("Violet" to Liturgy.VIOLET, "Rose" to Liturgy.ROSE, "White" to Liturgy.WHITE, "Red" to Liturgy.RED, "Green" to Liturgy.GREEN).forEach { (l, col) ->
-                        Row(verticalAlignment = Alignment.CenterVertically) { Box(Modifier.size(7.dp).clip(CircleShape).background(col)); Text(tr(l), style = caption, color = p.onSurfaceVariant, modifier = Modifier.padding(start = 5.dp)) }
+                // the legend: what each colour of the dots marks
+                Column(Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    listOf(Triple("Violet", Liturgy.VIOLET, "Advent and Lent"), Triple("Rose", Liturgy.ROSE, "Gaudete and Laetare Sundays"),
+                        Triple("White", Liturgy.WHITE, "Christmas, Easter, feasts of the Lord, of Mary and of saints who were not martyrs"),
+                        Triple("Red", Liturgy.RED, "Pentecost, the Passion and the martyrs"), Triple("Green", Liturgy.GREEN, "Ordinary Time")).forEach { (l, col, what) ->
+                        Row(verticalAlignment = Alignment.Top) {
+                            Box(Modifier.padding(top = 5.dp).size(7.dp).clip(CircleShape).background(col))
+                            Text(tr(l) + " · " + tr(what), style = caption, color = p.onSurfaceVariant, modifier = Modifier.padding(start = 8.dp))
+                        }
                     }
                 }
             }

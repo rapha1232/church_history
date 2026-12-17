@@ -687,6 +687,8 @@ HCCSettings.add({
 "This passage could not be loaded.": ["No se pudo cargar este pasaje.", "Não foi possível carregar esta passagem.", "Ce passage n’a pas pu être chargé.", "تعذّر تحميل هذا المقطع."],
 "Title": ["Título", "Título", "Titre", "العنوان"],
 "To say over others": ["Para decir sobre otros", "Para dizer sobre outros", "À dire sur les autres", "تُتلى على الآخرين"],
+"Novenas": ["Novenas", "Novenas", "Neuvaines", "التساعيات"],
+"Nine days of prayer before a feast": ["Nueve días de oración antes de una fiesta", "Nove dias de oração antes de uma festa", "Neuf jours de prière avant une fête", "تسعة أيام من الصلاة قبل عيد"],
 "Traditions": ["Tradiciones", "Tradições", "Traditions", "التقاليد"],
 "Travel": ["Viajes", "Viagens", "Voyage", "السفر"],
 "Versicle": ["Versículo", "Versículo", "Verset", "الطلبة"],
