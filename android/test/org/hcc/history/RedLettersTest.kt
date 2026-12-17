@@ -36,7 +36,7 @@ class RedLettersTest {
 
     @Test fun toggleFromTheMenu() {
         assertEquals("", open("web", red = false))
-        rule.onNode(hasText("⋯")).performClick(); rule.waitForIdle()
+        rule.onNode(androidx.compose.ui.test.hasContentDescription("More") and androidx.compose.ui.test.hasClickAction()).performClick(); rule.waitForIdle()   // the tools menu in the reader's header
         rule.onNode(hasText("Words of Jesus in red", substring = true)).performClick(); rule.waitForIdle()
         assertTrue(redWords(), redWords().contains("Blessed are the poor in spirit"))
     }

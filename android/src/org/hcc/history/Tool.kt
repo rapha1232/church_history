@@ -70,8 +70,8 @@ fun <T> ToolList(
 /** The "← Back" link at the top of every native sub-screen. */
 @Composable
 fun BackLink(label: String = "Back", close: () -> Unit, modifier: Modifier = Modifier) =
-    Text("← " + tr(label), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = MaterialTheme.colorScheme.primary,
-        modifier = modifier.clickable(role = Role.Button, onClick = close).padding(vertical = 8.dp))
+    // the round back (or close) button of the 2027 design, in every tool's header
+    androidx.compose.foundation.layout.Box(modifier.padding(vertical = 4.dp)) { IconBtn(if (label == "Close") Icons.close else Icons.back, label, onClick = close) }
 
 
 /** Clickable with a little give: the control sinks a touch while pressed and springs back (the app's one press feedback). */
@@ -96,9 +96,9 @@ internal fun Pick(label: String, options: List<Pair<String, String>>, value: Str
     val cur = options.firstOrNull { it.first == value }?.second ?: tr(all ?: options.firstOrNull()?.second ?: "")
     androidx.compose.foundation.layout.Box {
         androidx.compose.foundation.layout.Row(Modifier.heightIn(min = 40.dp).tap { open = true }
-            .background(if (set && all != null) p.onSurface else p.surfaceContainerHigh, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
+            .background(if (set && all != null) p.primary else p.surfaceContainerHigh, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
             verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-            val fg = if (set && all != null) p.surface else p.onSurface
+            val fg = if (set && all != null) p.onPrimary else p.onSurface
             Text(tr(label) + "  ", style = MaterialTheme.typography.labelMedium, color = fg.copy(.7f))
             Text(cur, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = fg, maxLines = 1,
                 overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 200.dp))

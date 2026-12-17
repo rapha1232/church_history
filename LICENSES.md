@@ -79,7 +79,7 @@ episodes, reference pages, study notes) is part of this repository under the sam
 | Files | Content | Source | Licence |
 |---|---|---|---|
 | `site/img/` | 344 pictures | Wikimedia Commons | Public domain or Creative Commons, per image; author, licence and source shown in the app (`src/data/IMG.json`) |
-| `android/assets/fonts/` | Literata, Source Sans 3, Atkinson Hyperlegible | Google Fonts | SIL Open Font License 1.1 |
+| `android/assets/fonts/`, `android/res/font/` | Literata, Source Sans 3, Atkinson Hyperlegible | Google Fonts | SIL Open Font License 1.1 |
 | `src/js/qrcode.js` | QR code generator | Kazuhiko Arase, qrcode-generator | MIT |
 
 ## Not included, on purpose

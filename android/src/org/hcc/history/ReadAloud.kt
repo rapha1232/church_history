@@ -58,6 +58,8 @@ class ReadAloud : Service(), TextToSpeech.OnInitListener {
         /** for the native Bible: the place of each item ([chapter, verse]), the item being read, and whether reading is on */
         @Volatile var where: List<IntArray> = emptyList()
         @Volatile var book = ""
+        /** the picture shown with what is read (mini-player, player): an image id from assets/img */
+        @Volatile var art = "id20767e6e"
         val at = androidx.compose.runtime.mutableIntStateOf(-1)
         val on = androidx.compose.runtime.mutableStateOf(false)
         val isPlaying = androidx.compose.runtime.mutableStateOf(false)

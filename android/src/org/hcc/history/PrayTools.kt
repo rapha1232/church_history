@@ -1,6 +1,11 @@
 package org.hcc.history
 
 import androidx.compose.foundation.background
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -127,11 +132,9 @@ private fun Praying(mode: String, S: Mysteries, knots: Int, rope: Prayers.Prayer
         val n = (at + d).coerceIn(0, end); if (n == at) return
         at = n; if (d > 0 && vib) hap.performHapticFeedback(if (mode == "rope" && at == knots) HapticFeedbackType.LongPress else HapticFeedbackType.TextHandleMove)
     }
-    Column(Modifier.fillMaxSize().background(p.background).statusBarsPadding().padding(20.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(if (mode == "rope") "Prayer rope · $knots knots" else "${S.title} · ${at + 1} of ${steps.size}", style = MaterialTheme.typography.labelLarge, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
-            BackLink("Close", done)
-        }
+    // Figma 05b: a ring of beads round the count, on a candle glow, and the prayer on a card; a tap anywhere moves on
+    Column(Modifier.fillMaxSize().background(p.background).background(androidx.compose.ui.graphics.Brush.radialGradient(listOf(p.primary.copy(.16f), Color.Transparent), radius = 900f, center = androidx.compose.ui.geometry.Offset(540f, 700f)))
+        .statusBarsPadding().clickable(role = Role.Button, indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }) { step(1) }.padding(20.dp)) {
         val (head, body, meta) = if (mode == "rope") Triple(rope?.title ?: "Prayer rope", rope?.text.orEmpty(), "") else steps[at].let { s ->
             when (s.k) {
                 "cross" -> Triple("The Sign of the Cross", CROSS, "")
@@ -139,28 +142,46 @@ private fun Praying(mode: String, S: Mysteries, knots: Int, rope: Prayers.Prayer
                 else -> Triple(prayers[s.id]?.title ?: s.id, prayers[s.id]?.text.orEmpty(), "")
             }
         }
-        Text(head, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(top = 12.dp))
         val s = if (mode == "rosary") steps[at] else null
-        if ((s?.dec ?: 0) > 0 && s?.k != "myst") Text("Decade ${s!!.dec} of 5 · ${S.m[s.dec - 1].first}", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-        if (mode == "rope" || (s?.of ?: 0) > 0) {
-            val (cur, of) = if (mode == "rope") at to knots else s!!.i to s.of
-            if (of <= 10) Row(Modifier.padding(vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                for (i in 1..of) Box(Modifier.size(14.dp).clip(CircleShape).background(if (i <= cur) p.primary else p.surfaceContainerHigh))
-            } else LinearProgressIndicator({ cur / of.toFloat() }, Modifier.fillMaxWidth().padding(vertical = 12.dp).height(6.dp))
-            Text("$cur / $of", style = MaterialTheme.typography.titleLarge)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            IconBtn(Icons.close, tr("Close"), onClick = done)
+            Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(if (mode == "rope") tr("Prayer rope") else tr("The Rosary"), style = MaterialTheme.typography.titleMedium)
+                Text(if (mode == "rope") "$knots knots" else "${S.title} · ${at + 1} / ${steps.size}", style = caption, color = p.onSurfaceVariant)
+            }
+            Box(Modifier.size(44.dp))
         }
-        Column(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp).clip(RoundedCornerShape(20.dp)).background(p.surfaceContainer)
-            .clickable(role = Role.Button) { step(1) }.verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (meta.isNotEmpty()) { Text(meta.replace("-", "–"), style = MaterialTheme.typography.labelLarge, color = p.primary); Scripture(meta) }
+        val (cur, of) = if (mode == "rope") at to knots else (s?.i ?: 0) to (s?.of ?: 0)
+        Box(Modifier.fillMaxWidth().height(280.dp), contentAlignment = Alignment.Center) {
+            if (of in 1..10) for (i in 1..of) {
+                val ang = Math.toRadians(-90.0 + (i - 1) * 360.0 / of); val r = 115f
+                val now = i == cur
+                Box(Modifier.offset((r * kotlin.math.cos(ang)).dp, (r * kotlin.math.sin(ang)).dp).size(if (now) 30.dp else 20.dp).clip(CircleShape)
+                    .background(if (i <= cur) p.primary else Color.Transparent).border(if (i <= cur) 0.dp else 2.dp, p.outline, CircleShape))
+            } else if (of > 10) androidx.compose.material3.CircularProgressIndicator({ cur / of.toFloat() }, Modifier.size(240.dp), color = p.primary, trackColor = p.outlineVariant, strokeWidth = 6.dp)
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                if (of > 0) Text("$cur", style = MaterialTheme.typography.displayLarge.copy(fontSize = 72.sp, lineHeight = 76.sp), color = p.primary)
+                Text(if (of > 0) "/ $of · " + head else head, style = caption, color = p.onSurfaceVariant, textAlign = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.widthIn(max = 180.dp))
+            }
+        }
+        if (mode == "rosary") Row(Modifier.align(Alignment.CenterHorizontally).padding(bottom = 12.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            for (d in 1..5) Box(Modifier.size(if (d == s?.dec) 26.dp else 7.dp, 7.dp).clip(CircleShape).background(if (d <= (s?.dec ?: 0)) p.primary else p.outline))
+        }
+        Column(Modifier.weight(1f).fillMaxWidth().clip(RoundedCornerShape(28.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(28.dp))
+            .verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            if ((s?.dec ?: 0) > 0) Eyebrow("Decade ${s!!.dec} of 5" + if (meta.isNotEmpty()) " · " + meta.replace("-", "–") else "", color = p.primary)
+            Text(head, style = MaterialTheme.typography.headlineMedium)
+            if (meta.isNotEmpty()) Scripture(meta)
             else if (s?.k == "myst") Text(tr("Tradition, not narrated in Scripture"), color = p.onSurfaceVariant)
-            if (body.isNotEmpty()) Text(body.replace("[", "").replace("]", ""), style = MaterialTheme.typography.bodyLarge)
+            if (body.isNotEmpty()) Text(body.replace("[", "").replace("]", ""), style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant)
             if (mode == "rope" && at >= knots) Text(tr("Amen. The rope is finished."), style = MaterialTheme.typography.titleMedium, color = p.primary)
         }
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Pill(if (mode == "rope") "−1" else "←", Modifier.weight(1f)) { step(-1) }
-            if (mode == "rope" && at >= knots) Pill("Again", Modifier.weight(2f)) { at = 0 }
-            else Pill(if (mode == "rope") "+1" else if (at == end) "Amen" else "Next bead", Modifier.weight(2f)) { step(1) }
+        Row(Modifier.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Btn(if (mode == "rope") "−1" else "←", "secondary", modifier = Modifier.weight(1f)) { step(-1) }
+            if (mode == "rope" && at >= knots) Btn("Again", modifier = Modifier.weight(2f)) { at = 0 }
+            else Btn(if (mode == "rope") "+1" else if (at == end) "Amen" else "Next bead", modifier = Modifier.weight(2f)) { step(1) }
         }
+        Text(tr("Tap anywhere for the next bead"), style = caption, color = p.onSurfaceVariant, modifier = Modifier.align(Alignment.CenterHorizontally).padding(top = 10.dp))
     }
 }
 

@@ -35,10 +35,10 @@ class NavTest {
 
     private fun tr(en: String) = L10n.tr(rule.activity, en)
 
-    @Test fun tabs() { for (t in listOf("Bible", "Pray", "Library", "You", "Today")) tap(tr(t)) }
+    @Test fun tabs() { for (t in listOf("Pray", "Bible", "Explore", "You", "Today")) tap(tr(t)) }
 
     @Test fun tools() {
-        tap(tr("Library"))
+        tap(tr("Explore"))
         for (id in TOOLS.keys - YOU_TOOLS - PRAY_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
         tap(tr("You")); for (id in YOU_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
         tap(tr("Pray")); for (id in PRAY_TOOLS) { tap(Titles.of(rule.activity, id)); back() }
@@ -52,7 +52,7 @@ class NavTest {
         }
     }
 
-    @Test fun calendar() { tap("Pray"); tap("Church calendar and fasts"); tap("Day after →"); back() }
+    @Test fun calendar() { tap("Pray"); tap("Church calendar and fasts"); rule.onAllNodes(androidx.compose.ui.test.hasContentDescription("Next month") and hasClickAction()).onFirst().performClick(); rule.waitForIdle(); back() }
 
     /** Addresses from widgets and notifications: an episode, a reference page, a tool and a person open natively. */
     @Test fun addresses() {

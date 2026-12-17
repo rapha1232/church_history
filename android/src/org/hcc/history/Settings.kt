@@ -3,6 +3,8 @@ package org.hcc.history
 import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -68,13 +70,23 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 32.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
-            BackLink(close = close, modifier = Modifier.padding(start = 4.dp))
-            Text(tr("Settings"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(start = 4.dp, top = 8.dp, bottom = 4.dp))
+            IconBtn(Icons.back, tr("Back"), modifier = Modifier.padding(top = 12.dp), onClick = close)
+            Text(tr("Settings"), style = MaterialTheme.typography.displayMedium, modifier = Modifier.padding(start = 4.dp, top = 8.dp, bottom = 4.dp))
+        }
+        // a preview of the reading text in the look chosen (Figma 17)
+        item {
+            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(24.dp)).padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Eyebrow(tr("Preview"), color = p.onSurfaceVariant)
+                Text(androidx.compose.ui.text.buildAnnotatedString {
+                    pushStyle(androidx.compose.ui.text.SpanStyle(fontSize = MaterialTheme.typography.labelMedium.fontSize, color = p.tertiary)); append("1 "); pop()
+                    append(tr("In the beginning was the Word, and the Word was with God, and the Word was God."))
+                }, style = MaterialTheme.typography.bodyLarge)
+            }
         }
         item {
             Section("Look") {
                 Field("Look") {
-                    listOf(Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) ->
+                    listOf(Triple("vigil", "Vigil", "Candlelit dark and gold, the 2027 look"), Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) ->
                         val on = Look.look == k
                         Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable(role = Role.RadioButton) { Look.setLook(c, k) }.padding(vertical = 8.dp, horizontal = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             androidx.compose.material3.RadioButton(on, null, Modifier.size(24.dp), colors = androidx.compose.material3.RadioButtonDefaults.colors(selectedColor = p.primary))
@@ -83,8 +95,17 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
                     }
                 }
                 Field("Theme") {
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } }
+                    // Figma 17: a swatch per theme, "Aa" in its own paper and ink
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        listOf(Triple("light", "Light", 0xFFF6F1E7 to 0xFF14120F), Triple("sepia", "Sepia", 0xFFEBDDC3 to 0xFF3A2A0A), Triple("night", "Night", 0xFF14120F to 0xFFEDE6D9), Triple("auto", "Auto", 0xFF6B6256 to 0xFFFFFDF8)).forEach { (k, l, col) ->
+                            val on = Look.theme == k
+                            Column(Modifier.weight(1f).semantics { contentDescription = l }.clickable(role = Role.RadioButton) { Look.set(c, theme = k) }, horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                Box(Modifier.fillMaxWidth().height(60.dp).clip(RoundedCornerShape(14.dp)).background(Color(col.first)).border(if (on) 2.5.dp else 1.dp, if (on) p.primary else p.outlineVariant, RoundedCornerShape(14.dp)), contentAlignment = androidx.compose.ui.Alignment.Center) {
+                                    Text("Aa", style = MaterialTheme.typography.titleLarge, color = Color(col.second))
+                                }
+                                Text(tr(l), style = MaterialTheme.typography.bodySmall, color = if (on) p.primary else p.onSurfaceVariant)
+                            }
+                        }
                     }
                 }
                 Field("Accent") {
@@ -162,8 +183,8 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
 private fun Section(title: String, content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit) {
     val p = MaterialTheme.colorScheme
     Column {
-        Text(tr(title).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.primary, modifier = Modifier.padding(start = 8.dp, top = 12.dp, bottom = 8.dp))
-        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(p.surfaceContainer).padding(horizontal = 16.dp, vertical = 14.dp),
+        Eyebrow(tr(title), Modifier.padding(start = 4.dp, top = 12.dp, bottom = 8.dp), p.onSurfaceVariant)
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(24.dp)).padding(horizontal = 18.dp, vertical = 14.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp), content = content)
     }
 }
@@ -173,7 +194,7 @@ private fun Section(title: String, content: @Composable androidx.compose.foundat
 private fun Field(title: String, note: String = "", last: Boolean = false, content: @Composable () -> Unit) {
     val p = MaterialTheme.colorScheme
     Column(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text(tr(title), style = MaterialTheme.typography.titleLarge)
+        Text(tr(title), style = MaterialTheme.typography.titleMedium)
         if (note.isNotEmpty()) Text(tr(note), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
         content()
     }
@@ -352,9 +373,16 @@ internal fun Onboarding() {
     val trs = remember { trads(c).filter { it.getString(0) in listOf("catholic", "maronite", "orthodox", "protestant", "anglican", "exploring") } }
     fun finish() { Reader.put(c, "hcc.onb", "1"); show = false }
     androidx.compose.ui.window.Dialog(::finish, androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
-        Column(Modifier.fillMaxSize().background(p.background).systemBarsPadding().padding(24.dp)) {
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { repeat(4) { Box(Modifier.size(if (it == step) 22.dp else 8.dp, 8.dp).clip(CircleShape).background(if (it == step) p.primary else p.outline.copy(.3f))) } }
-            Column(Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(top = 32.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        // Figma 09: a picture with the step dots, the step, the question, choices as radio cards, Continue
+        Column(Modifier.fillMaxSize().background(p.background).navigationBarsPadding()) {
+            Box(Modifier.fillMaxWidth().height(260.dp)) {
+                assetImage("img/i5114db7cc.webp", 2)?.let { androidx.compose.foundation.Image(it, null, contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(.4f to Color.Transparent, 1f to p.background)))
+                Row(Modifier.statusBarsPadding().padding(24.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) { repeat(4) { Box(Modifier.size(if (it == step) 22.dp else 8.dp, 8.dp).clip(CircleShape).background(if (it == step) p.primary else Color.White.copy(.5f))) } }
+            }
+            Column(Modifier.weight(1f).padding(horizontal = 24.dp)) {
+            Eyebrow(tr("Step") + " ${step + 1} " + tr("of") + " 4", color = p.primary)
+            Column(Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 when (step) {
                     0 -> { Text(tr("Welcome"), style = MaterialTheme.typography.displaySmall)
                         Text(tr("Two thousand years of the Church told in fifteen seasons, with the whole Bible in fourteen editions, Spanish, French, Portuguese and Arabic among them, the Fathers, maps and daily readings."), style = MaterialTheme.typography.bodyLarge)
@@ -362,13 +390,10 @@ internal fun Onboarding() {
                     1 -> { Text(tr("Your tradition"), style = MaterialTheme.typography.displaySmall)
                         Text(tr("This sets your default Bible, calendar and daily readings. Every edition and lectionary stays available. Coptic, Ethiopian, Armenian and Syriac are in Settings → Your tradition."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
                         trs.forEach { t -> val on = trad == t.getString(0)
-                            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(if (on) p.primary.copy(.12f) else p.surfaceContainer).clickable(role = Role.RadioButton) { setTrad(c, t); trad = t.getString(0) }.padding(16.dp)) {
-                                Text(tr(t.getString(1)), style = MaterialTheme.typography.titleLarge, color = if (on) p.primary else p.onSurface)
-                                Text(tr(t.getString(2)), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } } }
+                            RadioCard(tr(t.getString(1)), tr(t.getString(2)), on) { setTrad(c, t); trad = t.getString(0) } } }
                     2 -> { Text(tr("Your look"), style = MaterialTheme.typography.displaySmall)
-                        listOf(Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) -> val on = Look.look == k
-                            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(if (on) p.primary.copy(.12f) else p.surfaceContainer).clickable(role = Role.RadioButton) { Look.setLook(c, k) }.padding(16.dp)) {
-                                Text(tr(l), style = MaterialTheme.typography.titleLarge, color = if (on) p.primary else p.onSurface); Text(tr(d), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } }
+                        listOf(Triple("vigil", "Vigil", "Candlelit dark and gold, the 2027 look"), Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) -> val on = Look.look == k
+                            RadioCard(tr(l), tr(d), on) { Look.setLook(c, k) } }
                         Text(tr("Day or night"), style = MaterialTheme.typography.labelLarge, modifier = Modifier.padding(top = 8.dp))
                         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { listOf("auto" to "Auto", "light" to "Light", "sepia" to "Sepia", "night" to "Night").forEach { (k, l) -> Chip(l, Look.theme == k) { Look.set(c, theme = k) } } } }
                     else -> { Text(tr("Each day"), style = MaterialTheme.typography.displaySmall)
@@ -376,10 +401,28 @@ internal fun Onboarding() {
                         DailyRows() }
                 }
             }
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Pill(if (step == 0) "Skip" else "Back", Modifier.weight(1f)) { if (step == 0) finish() else step-- }
-                Pill(if (step == 3) "Start reading" else "Continue", Modifier.weight(1f)) { if (step == 3) finish() else step++ }
+            Column(Modifier.padding(vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally) {
+                Btn(if (step == 3) "Start reading" else "Continue", icon = Icons.play, modifier = Modifier.fillMaxWidth()) { if (step == 3) finish() else step++ }
+                Btn(if (step == 0) "Skip" else "Back", "ghost") { if (step == 0) finish() else step-- }
+                Text(tr("No account. Nothing leaves your phone."), style = caption, color = p.onSurfaceVariant)
             }
+            }
+        }
+    }
+}
+
+/** A choice as a card: gold rule and a check when chosen (Figma 09). */
+@Composable
+private fun RadioCard(title: String, sub: String, on: Boolean, onClick: () -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(if (on) p.primaryContainer else p.surfaceContainer).border(if (on) 2.dp else 1.dp, if (on) p.primary else p.outlineVariant, RoundedCornerShape(20.dp))
+        .clickable(role = Role.RadioButton, onClick = onClick).padding(horizontal = 18.dp, vertical = 14.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.labelLarge, color = if (on) p.onPrimaryContainer else p.onSurface)
+            Text(sub, style = caption, color = p.onSurfaceVariant)
+        }
+        Box(Modifier.size(26.dp).clip(CircleShape).background(if (on) p.primary else Color.Transparent).border(if (on) 0.dp else 1.5.dp, p.outline, CircleShape), contentAlignment = androidx.compose.ui.Alignment.Center) {
+            if (on) androidx.compose.material3.Icon(Icons.check, null, Modifier.size(16.dp), tint = p.onPrimary)
         }
     }
 }

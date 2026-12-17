@@ -3,6 +3,11 @@ package org.hcc.history
 import android.content.Context
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -71,29 +76,38 @@ fun PersonSheet(id: String, show: (String) -> Unit, close: () -> Unit, open: (St
         Text(label, style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold), color = p.primary,
             modifier = Modifier.clickable(role = Role.Button, onClick = go).padding(vertical = 6.dp))
     }
-    ModalBottomSheet(onDismissRequest = close, containerColor = p.background) {
-        Column(Modifier.verticalScroll(rememberScrollState()).padding(start = 24.dp, end = 24.dp, bottom = 32.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                Box(Modifier.size(72.dp).clip(CircleShape).background(p.surfaceContainerHigh)) {
-                    assetImage("img/${who.optString("img")}.webp")?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize()) }
+    // Figma 14: the portrait in a gold ring, name and dates centred, then the life, the episodes and the connections
+    ModalBottomSheet(onDismissRequest = close, containerColor = p.surfaceContainer) {
+        Column(Modifier.verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, bottom = 32.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Box(Modifier.size(128.dp).clip(CircleShape).border(3.dp, p.primary, CircleShape).padding(5.dp).clip(CircleShape).background(p.surfaceContainerHigh)) {
+                    assetImage("img/${who.optString("img")}.webp", 2)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize()) }
                 }
-                Column(Modifier.weight(1f)) {
-                    Text(who.optString("name"), style = MaterialTheme.typography.titleLarge)
-                    Text(who.optString("d"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                }
+                Text(who.optString("name"), style = MaterialTheme.typography.headlineLarge, textAlign = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.padding(top = 6.dp))
+                Text(who.optString("d"), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+                who.optString("trad").takeIf { it.isNotEmpty() }?.let { t -> Text(tr(t), style = MaterialTheme.typography.labelLarge.copy(fontSize = 13.sp), modifier = Modifier.padding(top = 6.dp).border(1.dp, p.outline, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 7.dp)) }
             }
             if (who.optString("sum").isNotEmpty()) Text(who.optString("sum"), style = MaterialTheme.typography.bodyLarge)
-            if (eps.isNotEmpty()) Column {
-                Text(if (eps.size > 1) "APPEARS IN ${eps.size} EPISODES" else "APPEARS IN 1 EPISODE", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                eps.forEach { e -> link(Titles.of(c, e)) { close(); open(e) } }
+            if (eps.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Eyebrow(if (eps.size > 1) "APPEARS IN ${eps.size} EPISODES" else "APPEARS IN 1 EPISODE", color = p.onSurfaceVariant)
+                eps.forEach { e -> ListRow(Titles.of(c, e), Series.episode(c, e)?.label ?: "", Icons.book, Series.episode(c, e)?.img) { close(); open(e) } }
             }
             rel.forEach { (label, ks) ->
-                Column {
-                    Text(label, style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic), color = p.onSurfaceVariant)
-                    ks.forEach { k -> link(People.get(c, k)!!.optString("name")) { show(k) } }
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Eyebrow(label, color = p.onSurfaceVariant)
+                    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                        ks.forEach { k -> val o = People.get(c, k)!!
+                            Column(Modifier.width(76.dp).clickable(role = Role.Button) { show(k) }, horizontalAlignment = Alignment.CenterHorizontally) {
+                                Box(Modifier.size(60.dp).clip(CircleShape).background(p.surfaceContainerHigh)) {
+                                    assetImage("img/${o.optString("img")}.webp", 8)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize()) }
+                                }
+                                Text(o.optString("name"), style = caption, textAlign = androidx.compose.ui.text.style.TextAlign.Center, maxLines = 2, modifier = Modifier.padding(top = 6.dp))
+                            }
+                        }
+                    }
                 }
             }
-            link("All people →") { close(); open("ref-people") }
+            Btn("All people →", "secondary", modifier = Modifier.fillMaxWidth()) { close(); open("ref-people") }
         }
     }
 }

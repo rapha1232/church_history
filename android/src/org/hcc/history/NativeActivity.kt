@@ -12,6 +12,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.animation.togetherWith
@@ -33,10 +34,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.NavigationBarItemDefaults
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -53,6 +50,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontStyle
@@ -75,7 +74,7 @@ class NativeActivity : ComponentActivity() {
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         enableEdgeToEdge()
-        val start = if (intent.getStringExtra("tab") == "bible") 1 else 0
+        val start = if (intent.getStringExtra("tab") == "bible") 2 else 0
         incoming.value = route(this, intent)
         Motion.read(this)
         L10n.dropLang()   // the phone's language may have changed while the app was away
@@ -135,19 +134,6 @@ private fun UpdateOffer() {
         text = { androidx.compose.material3.Text(o.optString("notes")) },
         confirmButton = { androidx.compose.material3.TextButton(onClick = { Updater.start(a); Updater.state.value = Updater.state.value.replace("\"auto\":true", "\"auto\":false") }) { androidx.compose.material3.Text(tr("Install")) } },
         dismissButton = { androidx.compose.material3.TextButton(onClick = { Updater.later() }) { androidx.compose.material3.Text(tr("Later")) } })
-}
-
-/** The tab icons, the page's own (js/tabbar.js): 24-unit line drawings, stroke 1.8, round caps. */
-private val TabIcons = listOf(
-    "M4 11l8-7 8 7 M6 10v9h4.5v-5h3v5H18v-9",
-    "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z M5 19.5A1.5 1.5 0 0 0 6.5 21H19 M12 6.5v7M9.5 9h5",
-    "M12 3.5c1.4 1.6 1.4 3 0 4.5-1.4-1.5-1.4-2.9 0-4.5z M9.5 10h5v10.5h-5z M7 20.5h10",
-    "M4 5h4v14H4zM10 5h4v14h-4z M14.2 6.3l3.6-1 3 12.6-3.6 1z",
-    "M8.5 8.5a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0 M5 20a7 7 0 0 1 14 0",
-).map { d ->
-    androidx.compose.ui.graphics.vector.ImageVector.Builder(defaultWidth = 24.dp, defaultHeight = 24.dp, viewportWidth = 24f, viewportHeight = 24f)
-        .addPath(androidx.compose.ui.graphics.vector.addPathNodes(d), stroke = androidx.compose.ui.graphics.SolidColor(Color.Black), strokeLineWidth = 1.8f,
-            strokeLineCap = androidx.compose.ui.graphics.StrokeCap.Round, strokeLineJoin = androidx.compose.ui.graphics.StrokeJoin.Round).build()
 }
 
 /** The reference tools drawn natively, by page address: Library's line about each, and the screen (close, open). Any other address opens in the page. */
@@ -217,48 +203,32 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
     var tool by rememberSaveable { mutableStateOf<String?>(null) }   // a native reference tool open over the tabs, by its page address
     var person by rememberSaveable { mutableStateOf<String?>(null) }
     var season by rememberSaveable { mutableStateOf<String?>(null) }
-    val hubs = mapOf("home" to 0, "bible" to 1, "prayers" to 2, "library" to 3, "series" to 3, "you" to 4)
+    val hubs = mapOf("home" to 0, "prayers" to 1, "bible" to 2, "library" to 3, "series" to 3, "explore" to 3, "you" to 4)
     var bibleRev by remember { mutableIntStateOf(0) }
     var wsRev by remember { mutableIntStateOf(0) }
     // "bible~ed~BOOK~ch~v": the native Bible at that chapter (an edition this build lacks falls back in BibleScreen)
     fun bibleAt(h: String): Boolean {
         val r = h.split('~'); if (r.size < 4 || r[3].toIntOrNull() == null) return false
-        BiblePlace.put(c, r[1], r[2], r[3].toInt()); bibleRev++; tab = 1; episode = null; tool = null; season = null; return true
+        BiblePlace.put(c, r[1], r[2], r[3].toInt()); bibleRev++; tab = 2; episode = null; tool = null; season = null; return true
     }
-    val open: (String) -> Unit = { h0 -> val h = if (h0.startsWith("sref~")) h0.split('~').let { StudyX.go(c, it[1], it.getOrNull(2)?.toIntOrNull() ?: 1, it.getOrNull(3)?.toIntOrNull() ?: 1) } else h0; Features.mark(c, h.substringBefore('~')); if (h == "widgets") c.startActivity(Intent(c, WidgetConfig::class.java)) else if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.startsWith("prayer:")) { prayer = h.removePrefix("prayer:"); tab = 2; episode = null; tool = null; season = null } else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
+    val open: (String) -> Unit = { h0 -> val h = if (h0.startsWith("sref~")) h0.split('~').let { StudyX.go(c, it[1], it.getOrNull(2)?.toIntOrNull() ?: 1, it.getOrNull(3)?.toIntOrNull() ?: 1) } else h0; Features.mark(c, h.substringBefore('~')); if (h == "widgets") c.startActivity(Intent(c, WidgetConfig::class.java)) else if (h in hubs) { tab = hubs.getValue(h); episode = null; tool = null; season = null } else if (h.startsWith("bible~") && bibleAt(h)) Unit else if (h == "search") searching = true else if (h.startsWith("prayer:")) { prayer = h.removePrefix("prayer:"); tab = 1; episode = null; tool = null; season = null } else if (h.substringBefore('~') in TOOLS) tool = h else if (People.get(c, h) != null) person = h else if (h.startsWith("page:")) openPage(h.removePrefix("page:")) else if (Series.season(c, h) != null) season = h else if (Series.episode(c, h) != null || Series.page(c, h.substringBefore('~')) != null) episode = h else openPage(h) }
     val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
-    val tabs = listOf("Today" to "home", "Bible" to "bible", "Pray" to "prayers", "Library" to "library", "You" to "you")
+    val tabs = listOf("Today" to "home", "Pray" to "prayers", "Bible" to "bible", "Explore" to "library", "You" to "you")
+    var player by rememberSaveable { mutableStateOf(false) }
     androidx.compose.runtime.LaunchedEffect(incoming.value) {
         incoming.value?.let { h -> incoming.value = null; episode = null; tool = null; season = null; tabs.indexOfFirst { it.second == h }.takeIf { it >= 0 }?.let { tab = it } ?: open(h) }
     }
     // reading with nothing else on screen (a tap on the page, as in Apple Books and Kindle): the bars come back on any move away
     androidx.compose.runtime.LaunchedEffect(tab, episode, tool, season, searching) { Focus.on.value = false }
+    var chrome by remember { mutableIntStateOf(0) }   // the floating chrome's height in px: the page ends above it
     val view = androidx.compose.ui.platform.LocalView.current
     androidx.compose.runtime.LaunchedEffect(Focus.on.value) { (c as? android.app.Activity)?.window?.let { w -> androidx.core.view.WindowCompat.getInsetsController(w, view).run {
         systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
         if (Focus.on.value) hide(androidx.core.view.WindowInsetsCompat.Type.systemBars()) else show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) } } }
-    Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
-        bottomBar = { androidx.compose.animation.AnimatedVisibility(!Focus.on.value, enter = androidx.compose.animation.expandVertically() + androidx.compose.animation.fadeIn(),
-            exit = androidx.compose.animation.shrinkVertically() + androidx.compose.animation.fadeOut()) { Column {
-            WorkspaceBar(wsRev, tool ?: episode ?: season ?: (if (tab == 1) Workspaces.bibleHere(c) else null), open) { wsRev++ }
-            NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
-                tabs.forEachIndexed { i, (label, hash) ->
-                    NavigationBarItem(
-                        selected = tab == i, label = { Text(tr(label), style = MaterialTheme.typography.labelMedium) },
-                        icon = { androidx.compose.material3.Icon(TabIcons[i], contentDescription = null) },
-                        onClick = { if (tab != i) haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.SegmentTick)
-                            tab = i; episode = null; searching = false; prayer = null; tool = null; season = null },
-                        colors = NavigationBarItemDefaults.colors(
-                            selectedIconColor = MaterialTheme.colorScheme.onSurface, selectedTextColor = MaterialTheme.colorScheme.onSurface,
-                            indicatorColor = MaterialTheme.colorScheme.surfaceContainerHigh,
-                            unselectedIconColor = MaterialTheme.colorScheme.onSurfaceVariant, unselectedTextColor = MaterialTheme.colorScheme.onSurfaceVariant,
-                        ),
-                    )
-                }
-            }
-        } } },
-    ) { pad ->
+    val density = androidx.compose.ui.platform.LocalDensity.current
+    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+        val pad = androidx.compose.foundation.layout.PaddingValues(bottom = if (Focus.on.value) 0.dp else with(density) { chrome.toDp() })
+
         @OptIn(androidx.compose.animation.ExperimentalSharedTransitionApi::class)
         androidx.compose.animation.SharedTransitionLayout(Modifier.padding(pad)) { CompositionLocalProvider(LocalShared provides this,
             LocalOpenKeys provides setOfNotNull(season?.let { "season-$it" }, episode?.let { "ep-" + it.substringBefore('~') })) {
@@ -271,9 +241,9 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                 (androidx.compose.animation.slideInHorizontally(ease) { dir * it / 6 } + androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220, 60)))
                     .togetherWith(androidx.compose.animation.slideOutHorizontally(ease) { -dir * it / 6 } + androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(120)))
             }) { t -> kept.SaveableStateProvider(t) { InVis(this) { Opens { when (t) {
-                0 -> Today(open, search) { tab = 1 }
-                1 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
-                2 -> key(prayer) { PrayScreen(open, prayer) }
+                0 -> Today(open, search) { tab = 2 }
+                1 -> key(prayer) { PrayScreen(open, prayer) }
+                2 -> androidx.compose.runtime.key(bibleRev) { BibleScreen(open) }
                 3 -> LibraryScreen({ episode = it }, open, search)
                 else -> YouScreen(open)
             } } } } }
@@ -281,11 +251,12 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
                 BackHandler { searching = false }
                 SearchScreen(
                     open = { h -> searching = false; open(h) },
-                    openBible = { b, n -> BiblePlace.put(c, BiblePlace.get(c).first, b.code, n); searching = false; episode = null; tab = 1 },
-                    openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 2 },
+                    openBible = { b, n -> BiblePlace.put(c, BiblePlace.get(c).first, b.code, n); searching = false; episode = null; tab = 2 },
+                    openPrayer = { id -> prayer = id; searching = false; episode = null; tab = 1 },
+                    close = { searching = false },
                 )
             }
-            Overlay(season, { season = null }, { "season-$it" }) { id -> SeasonScreen(id, { episode = it }) { season = null } }
+            Overlay(season, { season = null }, { "season-$it" }) { id -> SeasonScreen(id, { episode = it }, { season = null }) { h -> season = null; open(h) } }
             androidx.compose.runtime.LaunchedEffect(episode) { if (episode == null) Plans.note(c) }   // a day read: the plan's next day on the widgets
             Overlay(episode, { episode = null }, { "ep-" + it.substringBefore('~') }) { id -> EpisodeScreen(id, open) { episode = null } }
             Overlay(tool, { tool = null }) { t ->
@@ -294,6 +265,23 @@ private fun Tabs(start: Int, openPage: (String) -> Unit, incoming: androidx.comp
             }
             person?.let { PersonSheet(it, { k -> person = k }, { person = null }, open) }
         } }
+        // the floating chrome (Figma: tab bar, mini-player): the workspace strip, what is read aloud, the glass pill and search
+        androidx.compose.animation.AnimatedVisibility(!Focus.on.value && !player, Modifier.align(Alignment.BottomCenter),
+            enter = androidx.compose.animation.slideInVertically { it } + androidx.compose.animation.fadeIn(),
+            exit = androidx.compose.animation.slideOutVertically { it } + androidx.compose.animation.fadeOut()) {
+            Column(Modifier.fillMaxWidth().onSizeChanged { chrome = it.height }.navigationBarsPadding().padding(bottom = 10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                WorkspaceBar(wsRev, tool ?: episode ?: season ?: (if (tab == 2) Workspaces.bibleHere(c) else null), open) { wsRev++ }
+                MiniPlayer { player = true }
+                GlassTabBar(tabs.map { it.first }, tab, { i ->
+                    if (tab != i) haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.SegmentTick)
+                    tab = i; episode = null; searching = false; prayer = null; tool = null; season = null
+                })
+            }
+        }
+        androidx.compose.animation.AnimatedVisibility(player, enter = androidx.compose.animation.slideInVertically { it / 2 } + androidx.compose.animation.fadeIn(),
+            exit = androidx.compose.animation.slideOutVertically { it / 2 } + androidx.compose.animation.fadeOut()) {
+            PlayerScreen({ player = false }) { tab = 2; episode = null; tool = null; season = null; searching = false }
+        }
     }
 }
 
@@ -326,127 +314,12 @@ private fun <T : Any> Overlay(v: T?, back: () -> Unit, owner: (T) -> String? = {
     }
 }
 
-private data class Step(val key: String, val kind: String, val title: String, val sub: String, val img: String, val hash: String)
-
-@Composable
-internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> Unit) {
-    val c = LocalContext.current
-    val ed = remember { Widgets.defEd(c) }
-    val verse = remember { Widgets.verse(c) }
-    val quote = remember { Daily.today(c) }
-    val otd = remember { Widgets.otdAt(c, 0) }
-    var done by remember { mutableStateOf(NativeActivity.done(c)) }
-    val steps = remember(otd) {
-        listOf(
-            Step("read", "Read", "Today’s readings", "The lectionary of your tradition", "i5fc7c1b9f", "ref-readings"),
-            Step("pray", "Pray", "A prayer for this hour", "Prayers from the whole Church", "ieb3fe8e66", "prayers"),
-            Step("hist", "Remember", otd?.optString(3)?.takeIf { it.isNotEmpty() }?.let { if (Widgets.isToday(otd)) it else Widgets.dayMonth(c, otd) + ": " + it } ?: "On this day", if (Widgets.isToday(otd)) "On this day in the Church" else "Coming up in the Church",
-                "i4ad462670", Widgets.otdHash(otd)),
-        )
-    }
-    val p = MaterialTheme.colorScheme
-    val top = rememberScrollState()
-    androidx.compose.foundation.layout.Box {
-    Column(
-        Modifier.fillMaxSize().background(p.background).statusBarsPadding().verticalScroll(top).padding(horizontal = 20.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
-    ) {
-        Spacer(Modifier.height(12.dp))
-        Column {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(DateFormat.getDateInstance(DateFormat.FULL).format(Date()).uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
-                SearchPill(search)
-            }
-            Text(NativeActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), style = MaterialTheme.typography.displaySmall)
-        }
-
-        SeasonHero(open)
-
-        Card {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(tr("Today’s path"), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
-                val n = steps.count { it.key in done }
-                Text(if (n == steps.size) "Done for today ✓" else "$n / ${steps.size}", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-            }
-            steps.forEachIndexed { i, s ->
-                val ok = s.key in done
-                Row(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                        .clickable(role = Role.Button) { NativeActivity.tick(c, s.key); done = NativeActivity.done(c); open(s.hash) }.padding(vertical = 8.dp),
-                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
-                ) {
-                    Box(Modifier.size(52.dp).clip(CircleShape).background(p.surfaceContainerHigh), contentAlignment = Alignment.Center) {
-                        val pic = assetImage("img/${s.img}.webp")
-                        if (pic != null) {
-                            Image(pic, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
-                            Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = .4f)))
-                        }
-                        Text(if (ok) "✓" else "${i + 1}", style = MaterialTheme.typography.titleLarge, color = if (pic != null) Color.White else if (ok) p.primary else p.onSurface)
-                    }
-                    Column(Modifier.weight(1f)) {
-                        Text(s.kind.uppercase() + if (ok) " · DONE" else "", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                        Text(s.title, style = MaterialTheme.typography.titleLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                        Text(s.sub, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                    }
-                }
-            }
-        }
-
-        // today's reading, while a plan is in progress (the page's mountToday)
-        val plan = remember { Plans.active(c)?.let { pl -> Plans.state(c, pl).takeIf { it.next != null }?.let { pl to it } } }
-        plan?.let { (pl, st) -> Series.episode(c, st.next!!)?.let { e ->
-            Card(onClick = { open(e.id) }) {
-                Text(tr("TODAY’S READING · ") + pl.title.uppercase() + " · DAY ${st.done + 1} OF ${pl.eps.size}", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                Text(e.title, style = MaterialTheme.typography.titleLarge)
-                Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-            }
-        } }
-
-        ChurchDayCard(open)
-        YearCard(open)
-        PrayerCard(open)
-
-        if (verse != null) {
-            val num = Widgets.vNum(verse, ed)
-            Card(onClick = { BiblePlace.put(c, Widgets.vEd(verse, ed), verse.optString("b"), num[0]); openBible() }) {
-                Text(tr("Verse of the day"), style = MaterialTheme.typography.titleLarge)
-                Text(tr("“") + Widgets.vText(verse, ed) + "”", style = MaterialTheme.typography.bodyLarge)
-                Text(Widgets.vBy(verse, ed), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                Text("↗ " + tr("Share card"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
-                    Export.share(c, Export.card(c, Widgets.vText(verse, ed), "", Widgets.vBy(verse, ed), ""), "image/png") }.padding(vertical = 6.dp))
-            }
-        }
-
-        if (quote != null) {
-            Card {
-                Text(tr("From the Fathers"), style = MaterialTheme.typography.titleLarge)
-                Text(tr("“") + quote.optString("q") + "”", style = MaterialTheme.typography.bodyLarge.copy(fontStyle = FontStyle.Italic))
-                Text(Daily.cite(quote), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                Text("↗ " + tr("Share card"), style = MaterialTheme.typography.labelLarge, color = p.primary, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) {
-                    Export.share(c, Export.card(c, quote.optString("q"), "", Daily.cite(quote), ""), "image/png") }.padding(vertical = 6.dp))
-            }
-        }
-
-        if (otd != null) {
-            Card(onClick = { open(Widgets.otdHash(otd)) }) {
-                Text(tr("On this day"), style = MaterialTheme.typography.titleLarge)
-                Text(Widgets.dayMonth(c, otd) + " · " + Widgets.otdBy(c, otd), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                Text(otd.optString(3), style = MaterialTheme.typography.bodyLarge)
-            }
-        }
-
-        Spacer(Modifier.height(24.dp))
-    }
-    TopTitle(NativeActivity.greeting(Calendar.getInstance().get(Calendar.HOUR_OF_DAY)), remember { androidx.compose.runtime.derivedStateOf { top.value > 220 } }.value)
-    }
-}
-
-/** A soft card, as in polish.css: ink 4.5% over paper, 20dp corners, no border or shadow. */
+/** A card of the design system: the surface colour, a hairline border (border/subtle) and 28dp corners. */
 @Composable
 internal fun Card(onClick: (() -> Unit)? = null, content: @Composable () -> Unit) {
     val shape = RoundedCornerShape(Hcc.CARD_RADIUS.dp)
     Column(
-        Modifier.fillMaxWidth().appear().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer)
+        Modifier.fillMaxWidth().appear().clip(shape).background(MaterialTheme.colorScheme.surfaceContainer).border(1.dp, MaterialTheme.colorScheme.outlineVariant, shape)
             .then(if (onClick != null) Modifier.tap(shape = shape, onClick = onClick) else Modifier).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) { content() }
