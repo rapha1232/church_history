@@ -157,7 +157,7 @@ for r in S['fixed']:
 json.dump({k: dict({f: p[f] for f in ('name', 'd', 'sum', 'img', 'ep', 'link', 'rel', 'b', 'dd', 'roles', 'trad', 'wk') if p.get(f) is not None and p.get(f) != ''}, **({'fd': _fd[k]} if k in _fd else {})) for k, p in X.items()},
           open(A + 'native/PEOPLE.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 # the fasting rules of each tradition (the Fasting page; Fasting.kt marks the days)
-shutil.copy(R + 'src/data/FASTING.json', A + 'native/FASTING.json')
+shutil.copy(R + 'content/fasting.json', A + 'native/FASTING.json')
 # the native reading plans: [id, title, blurb, [episode ids]] (the blurb from the plans page)
 _pl = open(R + 'src/pages/reference/ref-plans.html', encoding='utf-8').read()
 _bl = dict(re.findall(r'data-plan="(\w+)"><div class="plan-hd"><p class="pk">[^<]*</p><h3>[^<]*</h3><p>([^<]*)</p>', _pl))

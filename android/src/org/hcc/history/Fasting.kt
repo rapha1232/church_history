@@ -28,7 +28,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 /**
- * The fast of a day in each tradition, by the rules in src/data/FASTING.json (the Fasting page shows them in full).
+ * The fast of a day in each tradition, by the rules in content/fasting.json (the Fasting page shows them in full).
  * Codes as the calendar's: R Catholic, B Orthodox (new calendar), J Orthodox (old calendar), M Maronite, A Anglican,
  * C Coptic and Ethiopian, H Armenian. P (Protestant) has no fast days. Days are OfficeCal day numbers.
  */
