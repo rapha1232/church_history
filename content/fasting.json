@@ -1,0 +1,68 @@
+{
+ "note": "The fasting and abstinence rules of each tradition, as its own law and books give them. The calendar marks each day by them. Local bishops, confessors and spiritual fathers may dispense; the sick, the elderly, pregnant and nursing mothers and those doing heavy work are excused in every tradition.",
+ "trads": [
+  {"id": "R", "name": "Catholic (Latin Church)", "rules": [
+   ["Fast and abstinence", "Ash Wednesday and Good Friday. Fasting binds from 18 to 59: one full meal and two smaller meals that together are less than it, nothing between. Abstinence from meat binds from age 14 (canons 1251–1252)."],
+   ["Fridays of Lent", "Abstinence from meat, from age 14 (canon 1251)."],
+   ["Every Friday of the year", "A day of penance (canon 1250). The law is abstinence from meat, but bishops' conferences may allow another penance in its place outside Lent: the Catholic bishops of England and Wales restored Friday abstinence in 2011; the United States allows another penance. No Friday penance when a solemnity falls on it (canon 1251), for example Christmas, the Friday in the Easter octave or the Sacred Heart."],
+   ["Lent", "Forty days of prayer, fasting and almsgiving from Ash Wednesday to the Mass of the Lord's Supper on Holy Thursday; Sundays are not days of fast."],
+   ["The Paschal fast", "The fast of Good Friday is recommended through Holy Saturday until the Easter Vigil (Sacrosanctum Concilium 110)."],
+   ["Eucharistic fast", "No food or drink, except water and medicine, for one hour before Holy Communion (canon 919). The elderly, the sick and those who care for them are excused."],
+   ["Ember and Rogation days", "Wednesday, Friday and Saturday after the first Sunday of Lent, Pentecost, Holy Cross (14 September) and St Lucy (13 December); Rogation days before the Ascension. No longer binding since 1966 (Paenitemini); bishops' conferences may set them, and many keep them by devotion."],
+   ["Eastern Catholic Churches", "Each keeps its own law (Code of Canons of the Eastern Churches, canon 882): Byzantine Catholics as the Orthodox, with lighter minimums set by each Church; Maronites as below."]
+  ], "src": [["Code of Canon Law, canons 919 and 1249–1253", "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html"], ["Paul VI, Paenitemini (1966)", "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19660217_paenitemini.html"]]},
+  {"id": "B", "name": "Orthodox and Byzantine (New calendar)", "rules": [
+   ["The fasting food", "A fast day sets aside meat, dairy, eggs and fish. On a strict day oil and wine are also set aside; on a day of wine and oil they are allowed; on a fish day fish too. Shellfish and other bloodless sea creatures are allowed on most fast days."],
+   ["Wednesdays and Fridays", "Fast days through the year: Wednesday for the betrayal of Christ, Friday for the cross. Many keep them strictly; most allow wine and oil."],
+   ["Great Lent and Holy Week", "From Clean Monday to Holy Saturday. Weekdays strict; wine and oil on Saturdays and Sundays; fish on the Annunciation (25 March) and Palm Sunday, fish roe on Lazarus Saturday. Holy Friday is kept without food as strength allows."],
+   ["Cheesefare week", "The week before Lent: no meat, but dairy, eggs and fish every day, Wednesday and Friday included."],
+   ["The Apostles' Fast", "From the Monday after All Saints (eight days after Pentecost) to 28 June: fish, wine and oil except on Wednesdays and Fridays. Its length depends on the date of Pascha; in some years it is only a few days."],
+   ["The Dormition Fast", "1 to 14 August, as strict as Lent: wine and oil on Saturdays and Sundays, fish on the Transfiguration (6 August)."],
+   ["The Nativity Fast", "15 November to 24 December. Fish, wine and oil on most days until 19 December, except Wednesdays and Fridays; from 20 December stricter, with wine and oil only at weekends. Fish on the Entry of the Theotokos (21 November)."],
+   ["Single fast days", "The eve of Theophany (5 January), the Beheading of John the Baptist (29 August) and the Exaltation of the Cross (14 September), even on a Saturday or Sunday."],
+   ["Fast-free weeks", "No fast, even on Wednesday or Friday: from Christmas to the eve of Theophany (25 December to 4 January), the week after the Publican and the Pharisee, Bright Week after Pascha and the week after Pentecost."],
+   ["Eucharistic fast", "Nothing to eat or drink from the night before (traditionally from midnight) until Communion, after preparing with prayer and, as the priest directs, the fast of the preceding days."]
+  ], "src": [["The Typikon, as in the Lenten Triodion, trans. Mother Mary and Kallistos Ware (1978), 'The Rules of Fasting'", ""], ["Orthodox Church in America, 'Fasting and Fast-free Seasons'", ""]]},
+  {"id": "J", "name": "Orthodox (Old calendar)", "rules": [
+   ["The same rules, thirteen days later", "The churches of Russia, Serbia, Georgia, Jerusalem and Mount Athos keep the fixed feasts and fasts by the Julian calendar, thirteen days behind the civil calendar from 1901 to 2099: the Nativity Fast runs from 28 November to 6 January, the Dormition Fast from 14 to 27 August, and the Apostles' Fast ends on 11 July. Pascha and the fasts that depend on it are the same for both calendars."]
+  ], "src": [["Orthodox Church in America, 'Fasting and Fast-free Seasons'", ""]]},
+  {"id": "M", "name": "Maronite", "rules": [
+   ["Ash Monday and Good Friday", "Days of fast and abstinence: nothing from midnight until noon (water and medicine allowed), and no meat that day."],
+   ["Fridays of Lent", "Abstinence from meat."],
+   ["The traditional Lenten fast", "The Synod of Mount Lebanon (1736) made every weekday of Lent a day of fasting until noon and of abstinence from meat and dairy; Saturdays and Sundays are exempt, as are the feasts of St Maron (9 February), the Forty Martyrs (9 March), St Joseph (19 March) and the Annunciation (25 March). The bishops commend it to all who are able."],
+   ["Fridays of the year", "Abstinence from meat, except on the Fridays between Easter and Pentecost and when a great feast falls on a Friday."],
+   ["Other fasts", "Older Maronite practice also kept short fasts before Christmas, Saints Peter and Paul and the Assumption. They are now kept by devotion, as each eparchy directs."]
+  ], "src": [["The Maronite Voice, 'Lenten Observances' (Maronite bishops of the United States)", "https://www.maronitevoice.org/archived-articles/2019/2/25/lenten-observances-2019"], ["Lebanese Council of 1736", "https://en.wikipedia.org/wiki/Lebanese_Council_of_1736"]]},
+  {"id": "A", "name": "Anglican", "rules": [
+   ["Ash Wednesday and Good Friday", "Days of fasting and abstinence (Common Worship)."],
+   ["Days of discipline and self-denial", "The other weekdays of Lent and every Friday of the year, except Principal Feasts, Fridays from Christmas to the Epiphany and Fridays in Eastertide. Common Worship leaves the form of the discipline to each Christian."],
+   ["The Book of Common Prayer (1662)", "Its Table of Vigils, Fasts and Days of Abstinence names the forty days of Lent, the Ember days, the three Rogation days before Ascension Day, and all the Fridays of the year except Christmas Day, with vigils before the great feasts."],
+   ["Ember days", "Wednesday, Friday and Saturday after the first Sunday of Lent, Pentecost, Holy Cross Day and St Lucy's Day: days of prayer for those to be ordained."],
+   ["Eucharistic fast", "Not required by the Church of England; many keep a fast before Communion by custom."]
+  ], "src": [["Common Worship: Times and Seasons, 'Rules to Order the Christian Year'", ""], ["The Book of Common Prayer (1662), 'A Table of the Vigils, Fasts, and Days of Abstinence'", ""], ["The Episcopal Church, 'Days of Special Devotion'", ""]]},
+  {"id": "P", "name": "Protestant", "rules": [
+   ["No binding fast days", "Lutheran, Reformed, Methodist, Baptist and Pentecostal churches teach fasting as a voluntary discipline (Matthew 6:16–18), not a law of the Church. The Augsburg Confession (article 26) and Calvin (Institutes IV.12) commend it while rejecting fasts imposed as merit."],
+   ["Lent and Holy Week", "Many Lutheran, Methodist and other churches keep Ash Wednesday and Lent, and invite their members to a fast or a 'Lenten discipline' of their own choosing; many fast on Good Friday."],
+   ["Wesley's Friday fast", "John Wesley urged Methodists to fast every Friday, and early Methodists kept the fast until three in the afternoon."],
+   ["Days of prayer and fasting", "Churches and nations have called days of fasting and prayer in time of need, a practice that runs from the Reformation to the present."]
+  ], "src": [["The Augsburg Confession (1530), article 26", "https://bookofconcord.org/augsburg-confession/"], ["John Calvin, Institutes of the Christian Religion IV.12", ""]]},
+  {"id": "C", "name": "Coptic and Ethiopian Orthodox", "rules": [
+   ["The fasting food", "Fasts are vegan: no meat, fish, eggs or dairy (by Coptic custom fish is allowed on many days of the Nativity and Apostles' fasts). On many fast days nothing is eaten until a set hour, traditionally midday or three in the afternoon."],
+   ["Wednesdays and Fridays", "Fast days through the year, except the fifty days after Easter and when the Nativity or Theophany falls on them."],
+   ["The Fast of Nineveh", "Three days (Monday to Wednesday), two weeks before Great Lent."],
+   ["Great Lent", "Fifty-five days: a week of preparation, the forty days of Christ's fast, and Holy Week (Pascha Week)."],
+   ["The Apostles' Fast", "From the day after Pentecost to the feast of Saints Peter and Paul on 5 Abib (12 July)."],
+   ["The Fast of the Virgin", "1 to 15 Mesori (7 to 21 August), before her Assumption."],
+   ["The Nativity Fast", "Forty-three days, from 16 Hatour (25 November) to Christmas Eve (6 January)."],
+   ["The Paramoun", "The eves of the Nativity and of Theophany are strict fasts."],
+   ["Ethiopian and Eritrean practice", "The same fasts (Tsome Nebiyat, Tsome Hawaryat, Tsome Filseta, Tsome Nenewe, Hudadi or Abiy Tsom), with Wednesday and Friday (Tsome Dihnet); most fast until three in the afternoon, and the faithful keep more than 180 fast days a year."]
+  ], "src": [["Coptic Orthodox Church, 'The Fasts of the Coptic Orthodox Church'", ""], ["Ethiopian Orthodox Tewahedo Church, 'Fasting'", ""]]},
+  {"id": "H", "name": "Armenian Apostolic", "rules": [
+   ["The fasting food", "A fast day sets aside meat, dairy, eggs and, in the strict fasts, fish."],
+   ["Wednesdays and Fridays", "Fast days except in the fifty days after Easter and the octaves of the great feasts."],
+   ["Great Lent", "Forty-eight days, from the Monday after Poon Paregentan to Holy Saturday."],
+   ["Weekly fasts", "Most of the great feasts are prepared by a fast of the week before (Monday to Friday), and the Fast of Catechumens (Aratchavoratz) three weeks before Lent; with the Wednesdays and Fridays they make about 160 fast days a year."],
+   ["Before the Nativity and Theophany", "A week's fast before 6 January, with the eve kept strictly."]
+  ], "src": [["Armenian Church, Diocese of the Armenian Church of America (Eastern), 'Fasting'", "https://armenianchurch.us/"]]}
+ ]
+}

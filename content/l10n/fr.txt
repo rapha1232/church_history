@@ -527,6 +527,80 @@ p-william-of-ockham | Guillaume d’Ockham | v. 1287–1347 · Philosophe franci
 p-william-tyndale | William Tyndale | v. 1494–1536 · Traducteur | Traduisit le Nouveau Testament du grec en anglais ; brûlé près de Bruxelles.
 p-william-wilberforce | William Wilberforce | 1759–1833 · Abolitionniste | Loi sur la traite des esclaves (1807).
 p-yahballaha-iii | Yahballaha III | 1245–1317 · Catholicos 1281–1317 | Moine ouïghour/öngüt venu de Chine, devenu patriarche.
+p-hermas | Hermas | fl. v. 140 · Auteur du Pasteur | Chrétien de Rome dont les visions sur la pénitence après le baptême étaient lues dans certaines Églises presque comme l’Écriture ; le fragment de Muratori en fait le frère du pape Pie Ier.
+p-quadratus | Quadratus d’Athènes | fl. v. 125 · Apologiste | Écrivit la première défense connue de la foi, présentée à Hadrien ; une phrase en survit chez Eusèbe.
+p-aristides | Aristide d’Athènes | fl. v. 125–140 · Philosophe et apologiste | Son Apologie oppose les croyances des barbares, des Grecs et des Juifs à la vie des chrétiens ; elle fut retrouvée en syriaque en 1889.
+p-athenagoras-of-athens | Athénagore d’Athènes | fl. v. 177 · Philosophe et apologiste | Répondit aux accusations d’athéisme, de cannibalisme et d’inceste dans une supplique adressée à Marc Aurèle et Commode.
+p-theophilus-of-antioch | Théophile d’Antioche | m. v. 185 · Évêque d’Antioche | Le premier auteur connu à appeler Dieu Trinité (trias), dans ses trois livres à un ami païen.
+p-hegesippus | Hégésippe | v. 110 – v. 180 · Chroniqueur | Se rendit à Rome et dressa la liste de ses évêques pour montrer l’enseignement apostolique transmis ; ses mémoires survivent chez Eusèbe.
+p-minucius-felix | Minucius Félix | fl. v. 200 · Avocat romain et apologiste | Son Octavius, dialogue à Ostie entre un chrétien et un païen, est la plus ancienne œuvre chrétienne en prose latine d’un Romain.
+p-julius-africanus | Jules l’Africain | v. 160 – v. 240 · Chronographe chrétien | Écrivit la première chronique chrétienne du monde et une lettre à Origène doutant de l’histoire de Suzanne.
+p-dionysius-of-alexandria | Denys d’Alexandrie | v. 200–265 · Évêque d’Alexandrie dès 248 | Disciple d’Origène, « le Grand » : il survécut aux persécutions de Dèce et de Valérien, et soutint d’après le style que Jean n’avait pas écrit l’Apocalypse.
+p-gregory-thaumaturgus | Grégoire le Thaumaturge | v. 213 – v. 270 · Évêque de Néocésarée | Disciple d’Origène et apôtre du Pont ; les Cappadociens apprirent la foi de ses disciples.
+p-methodius-of-olympus | Méthode d’Olympe | m. v. 311 · Évêque et martyr | Répondit à Origène sur la résurrection du corps ; son Banquet imite Platon à la louange de la virginité.
+p-victorinus-of-pettau | Victorin de Pettau | m. 304 · Évêque de Poetovio et martyr | Le plus ancien commentateur latin de l’Écriture dont l’œuvre subsiste ; tué dans la Grande Persécution.
+p-peter-of-alexandria | Pierre d’Alexandrie | m. 311 · Évêque d’Alexandrie dès 300 | Fixa les conditions de réintégration des lapsi et fut décapité à la fin de la Grande Persécution : « le sceau des martyrs ».
+p-arnobius-of-sicca | Arnobe de Sicca | m. v. 330 · Rhéteur et apologiste | Maître nord-africain de Lactance, qui écrivit sept livres contre les païens peu après sa conversion.
+p-cyril-of-jerusalem | Cyrille de Jérusalem | v. 313–386 · Évêque de Jérusalem dès v. 350 | Ses catéchèses aux candidats au baptême décrivent la foi et les rites de la Ville sainte ; exilé trois fois, il était à Constantinople en 381. Docteur de l’Église.
+p-jacob-of-nisibis | Jacques de Nisibe | m. 338 · Évêque de Nisibe | Évêque à Nicée en 325, maître d’Éphrem, dont on se souvient pour la défense de Nisibe contre les Perses.
+p-eustathius-of-antioch | Eustathe d’Antioche | m. avant 337 · Évêque d’Antioche | Un chef du parti anti-arien à Nicée, déposé vers 327 ; ses fidèles maintinrent une Église séparée à Antioche pendant des décennies.
+p-didymus-the-blind | Didyme l’Aveugle | v. 313–398 · Maître à Alexandrie | Aveugle depuis l’enfance, il enseigna l’Écriture à Alexandrie pendant un demi-siècle ; Jérôme et Rufin l’entendirent. Condamné avec Origène en 553.
+p-serapion-of-thmuis | Sérapion de Thmuis | m. après 362 · Évêque de Thmuis | Moine et ami d’Antoine et d’Athanase ; un livre de prières de l’Église d’Égypte porte son nom.
+p-epiphanius-of-salamis | Épiphane de Salamine | v. 315–403 · Évêque de Salamine à Chypre | Moine palestinien dont la « boîte à remèdes » recense quatre-vingts hérésies ; adversaire acharné des disciples d’Origène.
+p-amphilochius-of-iconium | Amphiloque d’Iconium | v. 340 – après 394 · Évêque d’Iconium | Cousin de Grégoire de Nazianze et ami de Basile, qui écrivit pour lui Sur le Saint-Esprit.
+p-diodore-of-tarsus | Diodore de Tarse | m. v. 390 · Évêque de Tarse | Chef de l’école antiochienne d’exégèse littérale et maître de Chrysostome et de Théodore de Mopsueste.
+p-isidore-of-pelusium | Isidore de Péluse | m. v. 450 · Moine | Ascète égyptien dont les deux mille lettres conseillent évêques, empereurs et moines, dont Cyrille d’Alexandrie.
+p-proclus-of-constantinople | Proclus de Constantinople | m. 446 · Archevêque de Constantinople 434–446 | Son sermon sur la Théotokos, prêché devant Nestorius en 428 ou 429, ouvrit la controverse qui mena à Éphèse.
+p-diadochus-of-photice | Diadoque de Photicé | v. 400 – v. 486 · Évêque de Photicé en Épire | Ses cent chapitres sur la connaissance spirituelle enseignent la prière du nom de Jésus ; ils ouvrent les auteurs du Ve siècle de la Philocalie.
+p-pseudo-dionysius | Denys l’Aréopagite (pseudo-) | v. 500 · Théologien mystique syrien | Un auteur inconnu sous le nom du converti athénien de Paul (Actes 17:34), dont les hiérarchies et la « théologie négative » ont marqué l’Orient comme l’Occident.
+p-romanos-the-melodist | Romanos le Mélode | v. 490 – v. 556 · Hymnographe | Diacre d’Émèse à Constantinople, maître du kontakion, le sermon chanté en vers ; son hymne de Noël est encore chanté.
+p-leontius-of-byzantium | Léonce de Byzance | v. 485 – v. 543 · Moine et théologien | Défendit Chalcédoine avec la philosophie de son temps : la nature humaine du Christ existe « dans » le Verbe (enhypostatos).
+p-john-climacus | Jean Climaque | v. 579 – v. 649 · Higoumène du Sinaï | Son Échelle de trente degrés vers Dieu est lue dans les monastères orthodoxes à chaque Carême ; le quatrième dimanche du Carême lui est consacré.
+p-sophronius-of-jerusalem | Sophrone de Jérusalem | v. 560–638 · Patriarche de Jérusalem dès 634 | Moine opposé au compromis monothélite, qui remit Jérusalem au calife Omar en 637 ou 638.
+p-andrew-of-crete | André de Crète | v. 660–740 · Archevêque de Gortyne en Crète | Auteur du Grand Canon de pénitence, chanté la première semaine du Grand Carême et le jeudi de la cinquième semaine.
+p-germanus-of-constantinople | Germain Ier de Constantinople | v. 650 – v. 733 · Patriarche 715–730 | Démissionna plutôt que d’accepter l’interdiction des icônes par Léon III ; son commentaire expliqua la Divine Liturgie à des siècles de Byzantins.
+p-symeon-the-new-theologian | Syméon le Nouveau Théologien | 949–1022 · Higoumène de Saint-Mamas, Constantinople | Enseigna que la vision de la lumière incréée de Dieu est pour tout chrétien, et non pour les seuls saints d’autrefois.
+p-theophylact-of-ohrid | Théophylacte d’Ohrid | v. 1050 – après 1107 · Archevêque d’Ohrid | Savant byzantin envoyé chez les Bulgares, dont les clairs commentaires du Nouveau Testament sont toujours lus ; il conseilla la modération sur le Filioque.
+p-nicholas-cabasilas | Nicolas Cabasilas | v. 1322 – v. 1392 · Théologien laïc | Laïc byzantin qui écrivit que les sacrements sont la vie du Christ en nous ; saint de l’Église orthodoxe depuis 1983.
+p-paul-of-thebes | Paul de Thèbes | m. v. 341 · Ermite | Le « premier ermite » de Jérôme, qui aurait vécu quatre-vingt-dix ans dans le désert égyptien ; Antoine l’ensevelit.
+p-macarius-of-egypt | Macaire d’Égypte | v. 300–391 · Père du désert de Scété | Macaire le Grand, un des fondateurs des moines de Scété (Ouadi Natroun) ; cinquante homélies spirituelles furent longtemps lues sous son nom.
+p-syncletica | Syncléthique d’Alexandrie | v. 270 – v. 350 · Mère du désert | Donna ses biens et vécut dans un tombeau hors d’Alexandrie ; ses paroles figurent à côté de celles des pères dans les Apophtegmes.
+p-hilarion | Hilarion | v. 291–371 · Ermite | Disciple d’Antoine qui porta la vie monastique en Palestine, près de Gaza ; Jérôme écrivit sa vie.
+p-moses-the-black | Moïse l’Éthiopien | v. 330–405 · Moine de Scété | Ancien brigand devenu prêtre de Scété, tué par des pillards sans vouloir se défendre.
+p-arsenius-the-great | Arsène le Grand | v. 354 – v. 449 · Moine de Scété | Sénateur romain et précepteur à la cour impériale qui s’enfuit au désert : « Fuis, tais-toi, prie. »
+p-poemen | Pœmen | v. 340 – v. 450 · Père du désert | Abba Pœmen, « le pasteur » : aucun autre père n’a laissé autant de paroles du désert.
+p-mary-of-egypt | Marie l’Égyptienne | v. 344 – v. 421 (trad.) · Ermite pénitente | Femme d’Alexandrie qui, selon sa Vie, quitta son ancienne vie devant le Saint-Sépulcre et vécut seule au-delà du Jourdain ; les orthodoxes lui consacrent le cinquième dimanche du Carême.
+p-simeon-stylites | Syméon le Stylite | v. 390–459 · Saint de la colonne | Vécut trente-sept ans sur une colonne près d’Alep, prêchant et arbitrant les conflits ; des pèlerins venaient de Bretagne jusqu’en Perse.
+p-dorotheus-of-gaza | Dorothée de Gaza | v. 505 – v. 565 · Higoumène près de Gaza | Ses instructions à ses moines sur l’humilité et l’obéissance comptent parmi les livres les plus lus de la spiritualité orthodoxe.
+p-john-moschus | Jean Moschus | v. 550–619 · Moine et voyageur | Recueillit les récits des moines de Palestine, d’Égypte et du Sinaï avant les conquêtes perse et arabe.
+p-narsai | Narsaï | v. 399 – v. 502 · Directeur de l’École de Nisibe | Le grand docteur de l’Église de l’Orient, « la Harpe de l’Esprit », dont les homélies en vers ont façonné la théologie et la liturgie.
+p-isaac-of-nineveh | Isaac de Ninive (Isaac le Syrien) | v. 613 – v. 700 · Évêque et ermite | Évêque de l’Église de l’Orient retourné à la solitude ; ses homélies sur la prière et la miséricorde de Dieu, traduites en grec, sont lues dans toutes les Églises orientales.
+p-jacob-of-serugh | Jacques de Saroug | v. 451–521 · Évêque de Batnan | « La flûte de l’Esprit Saint » : plus de sept cents homélies en vers syriaques, chantées dans les Églises syriaque orthodoxe et maronite.
+p-philoxenus-of-mabbug | Philoxène de Mabboug | v. 440–523 · Évêque de Mabboug (Hiérapolis) | Grand adversaire syriaque de Chalcédoine ; il fit retraduire le Nouveau Testament à partir du grec en 508.
+p-john-of-ephesus | Jean d’Éphèse | v. 507 – v. 588 · Évêque et historien | Évêque syriaque orthodoxe qui convertit des milliers de païens en Asie Mineure pour Justinien et écrivit l’histoire de son Église persécutée.
+p-shenoute-of-atripe | Chénouté d’Atripé | v. 348 – v. 465 · Abbé du Monastère blanc | Gouverna des milliers de moines et de moniales près de Sohag ; le plus grand écrivain de langue copte. Il accompagna Cyrille à Éphèse en 431.
+p-gregory-of-narek | Grégoire de Narek | v. 951–1003 · Moine et poète | Le grand poète mystique de l’Église arménienne ; son Livre des Lamentations est un livre de prière dans chaque foyer arménien. Docteur de l’Église depuis 2015.
+p-yared | Yared | 505–571 · Hymnographe éthiopien | Donna à l’Église d’Éthiopie son chant et son hymnaire, le Deggwa, dans les trois modes qu’elle chante encore.
+p-marius-victorinus | Marius Victorinus | v. 290 – après 363 · Rhéteur et théologien | Célèbre maître païen à Rome dont la conversion publique (Augustin, Confessions VIII) fit sensation ; il écrivit contre les ariens en termes néoplatoniciens.
+p-optatus-of-milevis | Optat de Milève | fl. v. 370 · Évêque de Milève | La première réponse catholique aux donatistes, argumentant à partir de la communion avec le siège de Pierre.
+p-rufinus-of-aquileia | Rufin d’Aquilée | v. 345–411 · Moine et traducteur | Ami puis ennemi de Jérôme, il traduisit Origène et Eusèbe en latin et continua l’histoire d’Eusèbe.
+p-prudentius | Prudence | 348 – après 405 · Poète chrétien latin | Haut fonctionnaire hispanique qui quitta sa charge pour écrire des vers chrétiens ; ses hymnes sont encore chantées, dont « Corde natus ex parentis ».
+p-paulinus-of-nola | Paulin de Nole | v. 354–431 · Évêque de Nole | Riche sénateur qui donna sa fortune avec son épouse Therasia pour servir le sanctuaire de saint Félix ; ami d’Augustin et de Martin.
+p-vincent-of-lerins | Vincent de Lérins | m. avant 450 · Moine de Lérins | Donna le critère classique de la tradition : ce qui a été cru partout, toujours et par tous.
+p-prosper-of-aquitaine | Prosper d’Aquitaine | v. 390 – v. 455 · Théologien laïc | Défenseur d’Augustin sur la grâce et source de la règle selon laquelle la loi de la prière fixe la loi de la foi.
+p-peter-chrysologus | Pierre Chrysologue | v. 380–450 · Archevêque de Ravenne | Prédicateur « au verbe d’or » de la capitale impériale ; il exhorta Eutychès à obéir à l’évêque de Rome. Docteur de l’Église.
+p-patrick | Patrick | Ve siècle · Apôtre de l’Irlande | Breton emmené comme esclave en Irlande, qui y revint comme évêque ; sa propre Confession est la seule source sûre sur sa vie.
+p-fulgentius-of-ruspe | Fulgence de Ruspe | v. 467–533 · Évêque de Ruspe | Moine-évêque africain, deux fois exilé par les Vandales ariens, qui reformula Augustin sur la grâce et la Trinité.
+p-caesarius-of-arles | Césaire d’Arles | v. 470–542 · Évêque d’Arles | Prêcha en latin simple au peuple de Gaule, présida le concile d’Orange (529) et écrivit la première règle occidentale pour moniales.
+p-boethius | Boèce | v. 477–524 · Homme d’État et philosophe romain | Traduisit Aristote en latin et écrivit la Consolation de Philosophie en prison avant d’être exécuté par Théodoric.
+p-cassiodorus | Cassiodore | v. 485 – v. 585 · Homme d’État et moine | Ministre des rois goths, fondateur de Vivarium, monastère de savants et de copistes qui sauva des livres pour le Moyen Âge.
+p-gregory-of-tours | Grégoire de Tours | 538–594 · Évêque de Tours | L’historien des Francs, du baptême de Clovis jusqu’à son propre temps.
+p-columbanus | Colomban | v. 543–615 · Abbé missionnaire irlandais | Fonda Luxeuil et Bobbio et porta la pénitence irlandaise et le comput irlandais de Pâques à travers la Gaule jusqu’en Italie.
+p-isidore-of-seville | Isidore de Séville | v. 560–636 · Archevêque de Séville | Le dernier des Pères latins ; ses Étymologies rassemblèrent le savoir antique en une encyclopédie pour le Moyen Âge. Docteur de l’Église.
+p-bede | Bède | 673–735 · Moine de Jarrow | « Le Vénérable » : historien de l’Église d’Angleterre et maître du comput pascal, qui répandit la datation à partir de la naissance du Christ (apr. J.-C.). Docteur de l’Église.
+p-alcuin-of-york | Alcuin d’York | v. 735–804 · Savant et abbé de Tours | Chef de l’école palatine de Charlemagne, réviseur de la Bible latine et de la liturgie occidentale.
+p-rabanus-maurus | Raban Maur | v. 780–856 · Archevêque de Mayence | Disciple d’Alcuin, « le précepteur de la Germanie », qui commenta presque tous les livres de la Bible.
+
 ## days
 256a163e | Mort de Basile de Césarée (date traditionnelle).
 4986af69 | Le pape Léon X excommunie Martin Luther (Decet Romanum Pontificem).

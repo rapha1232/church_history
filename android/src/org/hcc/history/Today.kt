@@ -168,6 +168,16 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
                                 Text(tr(lit.second) + " · " + java.text.DateFormat.getDateInstance(java.text.DateFormat.LONG).format(Date()), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                             }
                         }
+                        // the reader's fast today, when their tradition keeps one
+                        remember { Fasting.mine(c)?.let { Fasting.on(it, OfficeCal.today()) } }?.let { f ->
+                            Row(Modifier.fillMaxWidth().tap(shape = RoundedCornerShape(12.dp)) { open("ref-fasting") }, verticalAlignment = Alignment.CenterVertically) {
+                                Column(Modifier.weight(1f)) {
+                                    Text(tr(f.first), style = MaterialTheme.typography.titleSmall)
+                                    Text(tr(f.second), style = caption, color = p.onSurfaceVariant)
+                                }
+                                Icon(Icons.chevron, contentDescription = null, tint = p.onSurfaceVariant, modifier = Modifier.size(20.dp))
+                            }
+                        }
                         if (feasts.isEmpty()) Text(tr("No feast or memory in the calendar for this day."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                         feasts.forEach { f ->
                             androidx.compose.material3.HorizontalDivider(color = p.outlineVariant)

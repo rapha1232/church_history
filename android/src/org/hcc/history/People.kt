@@ -88,6 +88,20 @@ fun PersonSheet(id: String, show: (String) -> Unit, close: () -> Unit, open: (St
                 who.optString("trad").takeIf { it.isNotEmpty() }?.let { t -> Text(tr(t), style = MaterialTheme.typography.labelLarge.copy(fontSize = 13.sp), modifier = Modifier.padding(top = 6.dp).border(1.dp, p.outline, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 7.dp)) }
             }
             if (who.optString("sum").isNotEmpty()) Text(who.optString("sum"), style = MaterialTheme.typography.bodyLarge)
+            // the works, and the days the calendar keeps for them
+            who.optJSONArray("wk")?.let { w -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Eyebrow(tr("Works"), color = p.onSurfaceVariant)
+                for (i in 0 until w.length()) Text("· " + w.getString(i), style = MaterialTheme.typography.bodyMedium)
+            } }
+            who.optJSONArray("fd")?.let { f -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Eyebrow(tr("Feast days"), color = p.onSurfaceVariant)
+                val fmt = java.text.SimpleDateFormat("d MMMM", java.util.Locale.forLanguageTag(L10n.lang(c)))
+                for (i in 0 until f.length()) { val r = f.getJSONArray(i)
+                    val date = java.util.Calendar.getInstance().apply { set(2001, r.getInt(0) - 1, r.getInt(1)) }
+                    val oldCal = if ('B' in r.getString(2)) " · " + tr("Old calendar") + " " + fmt.format(java.util.Calendar.getInstance().apply { set(2001, r.getInt(0) - 1, r.getInt(1)); add(java.util.Calendar.DAY_OF_MONTH, 13) }.time) else ""
+                    Text(fmt.format(date.time) + " · " + Saints.trads(c, r.getString(2)) + oldCal, style = MaterialTheme.typography.bodyMedium)
+                }
+            } }
             if (eps.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Eyebrow(if (eps.size > 1) "APPEARS IN ${eps.size} EPISODES" else "APPEARS IN 1 EPISODE", color = p.onSurfaceVariant)
                 eps.forEach { e -> ListRow(Titles.of(c, e), Series.episode(c, e)?.label ?: "", Icons.book, Series.episode(c, e)?.img) { close(); open(e) } }

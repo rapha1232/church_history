@@ -278,11 +278,17 @@
    ],
    "pe": [
     "p-mark-the-evangelist",
+    "p-dionysius-of-alexandria",
     "p-arius",
+    "p-syncletica",
     "p-athanasius",
+    "p-peter-of-alexandria",
     "p-alexander-of-alexandria",
+    "p-didymus-the-blind",
+    "p-mary-of-egypt",
     "p-cyril-of-alexandria",
-    "p-dioscorus"
+    "p-dioscorus",
+    "p-isidore-of-pelusium"
    ],
    "tl": [
     [
@@ -525,7 +531,9 @@
    "pe": [
     "p-barnabas",
     "p-ignatius-of-antioch",
+    "p-theophilus-of-antioch",
     "p-paul-of-samosata",
+    "p-eustathius-of-antioch",
     "p-john-of-antioch",
     "p-severus-of-antioch",
     "p-peter-iii-of-antioch"
@@ -590,6 +598,9 @@
    ],
    "co": [
     "arles314"
+   ],
+   "pe": [
+    "p-caesarius-of-arles"
    ],
    "tl": [
     [
@@ -1311,8 +1322,10 @@
     "p-theodoret-of-cyrrhus",
     "p-pulcheria",
     "p-leo-i-the-great",
+    "p-philoxenus-of-mabbug",
     "p-dioscorus",
-    "p-marcian"
+    "p-marcian",
+    "p-leontius-of-byzantium"
    ],
    "tl": [
     [
@@ -1797,18 +1810,22 @@
     "con879"
    ],
    "pe": [
+    "p-cyril-of-jerusalem",
     "p-gregory-of-nazianzus",
     "p-eusebius-of-nicomedia",
     "p-theodosius-i",
     "p-john-chrysostom",
     "p-eutyches",
     "p-nestorius",
+    "p-proclus-of-constantinople",
     "p-flavian",
     "p-justinian-i",
+    "p-romanos-the-melodist",
     "p-hormisdas",
     "p-tarasius",
     "p-boris-i-of-bulgaria",
     "p-olga-of-kiev",
+    "p-symeon-the-new-theologian",
     "p-michael-cerularius",
     "p-michael-viii-palaiologos",
     "p-gennadios-scholarios",
@@ -2464,9 +2481,11 @@
    ],
    "pe": [
     "p-mary-mother-of-jesus",
+    "p-shenoute-of-atripe",
     "p-nestorius",
     "p-theodosius-ii",
     "p-dioscorus",
+    "p-proclus-of-constantinople",
     "p-flavian"
    ],
    "tl": [
@@ -2812,7 +2831,8 @@
     369.9
    ],
    "pe": [
-    "p-papias"
+    "p-papias",
+    "p-philoxenus-of-mabbug"
    ]
   },
   "iona": {
@@ -3014,7 +3034,9 @@
     "p-stephen-protomartyr",
     "p-titus-emperor",
     "p-james-the-brother-of-jesus",
-    "p-simon-bar-kokhba"
+    "p-simon-bar-kokhba",
+    "p-cyril-of-jerusalem",
+    "p-sophronius-of-jerusalem"
    ],
    "tl": [
     [
@@ -3520,6 +3542,9 @@
      "iv-11",
      1
     ]
+   ],
+   "pe": [
+    "p-diodore-of-tarsus"
    ]
   },
   "moscow": {
@@ -3703,6 +3728,10 @@
      "ii-2",
      1
     ]
+   ],
+   "pe": [
+    "p-john-moschus",
+    "p-john-climacus"
    ],
    "im": [
     "i4a3aaf7ef",
@@ -4115,6 +4144,8 @@
     "p-constantine-i",
     "p-athanasius",
     "p-alexander-of-alexandria",
+    "p-eustathius-of-antioch",
+    "p-jacob-of-nisibis",
     "p-irene",
     "p-tarasius",
     "p-bessarion",
@@ -4211,7 +4242,9 @@
     ]
    ],
    "pe": [
-    "p-ephrem-the-syrian"
+    "p-ephrem-the-syrian",
+    "p-jacob-of-nisibis",
+    "p-narsai"
    ],
    "tl": [
     [
@@ -4257,6 +4290,9 @@
      "ix-2",
      3
     ]
+   ],
+   "pe": [
+    "p-theophylact-of-ohrid"
    ],
    "tl": [
     [
@@ -4607,6 +4643,9 @@
      "vii-5",
      1
     ]
+   ],
+   "pe": [
+    "p-peter-chrysologus"
    ],
    "tl": [
     [
@@ -5015,11 +5054,14 @@
     "p-nero",
     "p-peter-simon-cephas",
     "p-clement-of-rome",
+    "p-hegesippus",
     "p-valentinus",
     "p-praxeas",
     "p-sabellius",
     "p-callistus-i",
+    "p-marius-victorinus",
     "p-damasus-i",
+    "p-peter-chrysologus",
     "p-celestine-i",
     "p-leo-i-the-great",
     "p-gelasius-i",
@@ -5226,6 +5268,11 @@
      "iv-10",
      3
     ]
+   ],
+   "pe": [
+    "p-macarius-of-egypt",
+    "p-moses-the-black",
+    "p-arsenius-the-great"
    ],
    "aka": [
     "Wadi al-Natrun",
@@ -5566,6 +5613,9 @@
      "p4-h",
      1
     ]
+   ],
+   "pe": [
+    "p-diodore-of-tarsus"
    ]
   },
   "thessalonica": {

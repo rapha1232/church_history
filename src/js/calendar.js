@@ -16,9 +16,9 @@ function mon(i, long){ var l = loc(); if(!l) return long ? MON[i] : MON[i].slice
 function trn(k){ return [tr(TR[k][0]), tr(TR[k][1])]; }
 var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 var TR = {R:["Roman","Roman Catholic"], B:["Byzantine","Orthodox and Byzantine Catholic"], M:["Maronite","Maronite"], A:["Anglican","Church of England"],
-  C:["Coptic","Coptic Orthodox"], T:["Ethiopian","Ethiopian and Eritrean Orthodox Tewahedo"], H:["Armenian","Armenian Apostolic"]};
-var HASH = {roman: "R", byzantine: "B", maronite: "M", anglican: "A", coptic: "C", ethiopian: "T", armenian: "H"};
-var DEF = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H"}[get("hcc.trad","")] || "";
+  C:["Coptic","Coptic Orthodox"], T:["Ethiopian","Ethiopian and Eritrean Orthodox Tewahedo"], H:["Armenian","Armenian Apostolic"], P:["Protestant","Lutheran and other Protestant"]};
+var HASH = {roman: "R", byzantine: "B", maronite: "M", anglican: "A", coptic: "C", ethiopian: "T", armenian: "H", protestant: "P"};
+var DEF = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H", protestant:"P"}[get("hcc.trad","")] || "";
 var st = get("hcc.cal", {t: DEF, y: 0});
 
 /* ---------- dates ---------- */
@@ -145,7 +145,7 @@ function route(){
 }
 addEventListener("hashchange", function(){ setTimeout(route, 30); }); setTimeout(route, 60);
 /* Settings → Your tradition: the calendar follows at once */
-addEventListener("hcc:trad", function(){ st.t = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H"}[get("hcc.trad","")] || ""; put("hcc.cal", st); try{ render(); }catch(e){} });
+addEventListener("hcc:trad", function(){ st.t = {catholic:"R", orthodox:"B", anglican:"A", maronite:"M", coptic:"C", ethiopian:"T", armenian:"H", protestant:"P"}[get("hcc.trad","")] || ""; put("hcc.cal", st); try{ render(); }catch(e){} });
 
 /* ---------- home: today in the Church's year ----------
    Each commemoration links to the episode or person it belongs to, and to the passage of Scripture read for it

@@ -527,6 +527,80 @@ p-william-of-ockham | Guilherme de Ockham | c. 1287–1347 · Filósofo francisc
 p-william-tyndale | William Tyndale | c. 1494–1536 · Tradutor | Traduziu o Novo Testamento do grego para o inglês; queimado perto de Bruxelas.
 p-william-wilberforce | William Wilberforce | 1759–1833 · Abolicionista | Lei contra o tráfico de escravos (1807).
 p-yahballaha-iii | Yahballaha III | 1245–1317 · Católico 1281–1317 | Monge uigur/öngüt da China que se tornou patriarca.
+p-hermas | Hermas | fl. c. 140 · Autor de O Pastor | Cristão romano cujas visões sobre a penitência depois do batismo eram lidas em algumas igrejas quase como Escritura; o fragmento Muratoriano chama-lhe irmão do papa Pio I.
+p-quadratus | Quadrato de Atenas | fl. c. 125 · Apologista | Escreveu a primeira defesa conhecida da fé, apresentada a Adriano; uma frase sobrevive em Eusébio.
+p-aristides | Aristides de Atenas | fl. c. 125–140 · Filósofo e apologista | A sua Apologia contrasta as crenças de bárbaros, gregos e judeus com a vida dos cristãos; foi redescoberta em siríaco em 1889.
+p-athenagoras-of-athens | Atenágoras de Atenas | fl. c. 177 · Filósofo e apologista | Respondeu às acusações de ateísmo, canibalismo e incesto numa súplica dirigida a Marco Aurélio e Cómodo.
+p-theophilus-of-antioch | Teófilo de Antioquia | m. c. 185 · Bispo de Antioquia | O primeiro escritor conhecido a chamar a Deus Trindade (trias), nos seus três livros a um amigo pagão.
+p-hegesippus | Hegesipo | c. 110 – c. 180 · Cronista | Viajou até Roma e elaborou uma lista dos seus bispos para mostrar o ensino apostólico transmitido; as suas memórias sobrevivem em Eusébio.
+p-minucius-felix | Minúcio Félix | fl. c. 200 · Advogado romano e apologista | O seu Octávio, um diálogo em Óstia entre um cristão e um pagão, é a mais antiga obra cristã em prosa latina de um romano.
+p-julius-africanus | Júlio Africano | c. 160 – c. 240 · Cronógrafo cristão | Escreveu a primeira crónica cristã do mundo e uma carta a Orígenes duvidando da história de Susana.
+p-dionysius-of-alexandria | Dionísio de Alexandria | c. 200–265 · Bispo de Alexandria desde 248 | Discípulo de Orígenes, «o Grande»: sobreviveu às perseguições de Décio e Valeriano, e argumentou pelo estilo que João não escreveu o Apocalipse.
+p-gregory-thaumaturgus | Gregório Taumaturgo | c. 213 – c. 270 · Bispo de Neocesareia | Discípulo de Orígenes e apóstolo do Ponto, «o Taumaturgo»; os capadócios aprenderam a fé com os seus discípulos.
+p-methodius-of-olympus | Metódio de Olimpo | m. c. 311 · Bispo e mártir | Respondeu a Orígenes sobre a ressurreição do corpo; o seu Banquete imita Platão em louvor da virgindade.
+p-victorinus-of-pettau | Vitorino de Pettau | m. 304 · Bispo de Poetovio e mártir | O mais antigo comentador latino da Escritura cuja obra sobrevive; morto na Grande Perseguição.
+p-peter-of-alexandria | Pedro de Alexandria | m. 311 · Bispo de Alexandria desde 300 | Fixou as condições para readmitir os caídos e foi decapitado no fim da Grande Perseguição: «o selo dos mártires».
+p-arnobius-of-sicca | Arnóbio de Sica | m. c. 330 · Retórico e apologista | Professor norte-africano de Lactâncio que escreveu sete livros contra os pagãos pouco depois da sua conversão.
+p-cyril-of-jerusalem | Cirilo de Jerusalém | c. 313–386 · Bispo de Jerusalém desde c. 350 | As suas catequeses aos que se preparavam para o batismo descrevem a fé e os ritos da Cidade Santa; exilado três vezes, esteve em Constantinopla em 381. Doutor da Igreja.
+p-jacob-of-nisibis | Tiago de Nísibis | m. 338 · Bispo de Nísibis | Bispo em Niceia em 325, mestre de Efrém, lembrado pela defesa de Nísibis contra os persas.
+p-eustathius-of-antioch | Eustácio de Antioquia | m. antes de 337 · Bispo de Antioquia | Um dos líderes antiarianos em Niceia, deposto cerca de 327; os seus fiéis mantiveram uma igreja à parte em Antioquia durante décadas.
+p-didymus-the-blind | Dídimo, o Cego | c. 313–398 · Mestre em Alexandria | Cego desde criança, ensinou a Escritura em Alexandria durante meio século; Jerónimo e Rufino ouviram-no. Condenado com Orígenes em 553.
+p-serapion-of-thmuis | Serapião de Thmuis | m. depois de 362 · Bispo de Thmuis | Monge e amigo de Antão e de Atanásio; um livro de orações da Igreja egípcia tem o seu nome.
+p-epiphanius-of-salamis | Epifânio de Salamina | c. 315–403 · Bispo de Salamina em Chipre | Monge palestiniano cuja «caixa de remédios» cataloga oitenta heresias; feroz adversário dos seguidores de Orígenes.
+p-amphilochius-of-iconium | Anfilóquio de Icónio | c. 340 – depois de 394 · Bispo de Icónio | Primo de Gregório de Nazianzo e amigo de Basílio, que escreveu para ele Sobre o Espírito Santo.
+p-diodore-of-tarsus | Diodoro de Tarso | m. c. 390 · Bispo de Tarso | Chefe da escola antioquena de exegese literal e mestre de Crisóstomo e de Teodoro de Mopsuéstia.
+p-isidore-of-pelusium | Isidoro de Pelúsio | m. c. 450 · Monge | Asceta egípcio cujas duas mil cartas aconselham bispos, imperadores e monges, entre eles Cirilo de Alexandria.
+p-proclus-of-constantinople | Proclo de Constantinopla | m. 446 · Arcebispo de Constantinopla 434–446 | O seu sermão sobre a Theotokos, pregado diante de Nestório em 428 ou 429, abriu a controvérsia que levou a Éfeso.
+p-diadochus-of-photice | Diádoco de Foticeia | c. 400 – c. 486 · Bispo de Foticeia no Epiro | Os seus cem capítulos sobre o conhecimento espiritual ensinam a oração do nome de Jesus; abrem os escritores do século V da Filocalia.
+p-pseudo-dionysius | Dionísio, o Areopagita (Pseudo-) | c. 500 · Teólogo místico sírio | Um escritor desconhecido sob o nome do convertido ateniense de Paulo (Atos 17:34), cujas hierarquias e «teologia negativa» marcaram o Oriente e o Ocidente.
+p-romanos-the-melodist | Romano, o Melodista | c. 490 – c. 556 · Hinógrafo | Diácono de Emesa em Constantinopla, mestre do kontakion, o sermão cantado em verso; o seu hino de Natal ainda se canta.
+p-leontius-of-byzantium | Leôncio de Bizâncio | c. 485 – c. 543 · Monge e teólogo | Defendeu Calcedónia com a filosofia do seu tempo: a natureza humana de Cristo existe «no» Verbo (enhypostatos).
+p-john-climacus | João Clímaco | c. 579 – c. 649 · Abade do Sinai | A sua Escada de trinta degraus para Deus é lida nos mosteiros ortodoxos em cada Quaresma; o quarto domingo da Quaresma é seu.
+p-sophronius-of-jerusalem | Sofrónio de Jerusalém | c. 560–638 · Patriarca de Jerusalém desde 634 | Monge que se opôs ao compromisso monotelita e entregou Jerusalém ao califa Omar em 637 ou 638.
+p-andrew-of-crete | André de Creta | c. 660–740 · Arcebispo de Gortina em Creta | Escreveu o Grande Cânone de penitência, cantado na primeira semana da Grande Quaresma e na quinta-feira da quinta semana.
+p-germanus-of-constantinople | Germano I de Constantinopla | c. 650 – c. 733 · Patriarca 715–730 | Renunciou em vez de aceitar a proibição dos ícones de Leão III; o seu comentário explicou a Divina Liturgia a séculos de bizantinos.
+p-symeon-the-new-theologian | Simeão, o Novo Teólogo | 949–1022 · Abade de São Mamas, Constantinopla | Ensinou que a visão da luz incriada de Deus é para todo o cristão, não só para os santos de outrora.
+p-theophylact-of-ohrid | Teofilacto de Ohrid | c. 1050 – depois de 1107 · Arcebispo de Ohrid | Erudito bizantino enviado aos búlgaros, cujos claros comentários ao Novo Testamento ainda são lidos; aconselhou moderação sobre o Filioque.
+p-nicholas-cabasilas | Nicolau Cabásilas | c. 1322 – c. 1392 · Teólogo leigo | Leigo bizantino que escreveu que os sacramentos são a vida de Cristo em nós; santo da Igreja Ortodoxa desde 1983.
+p-paul-of-thebes | Paulo de Tebas | m. c. 341 · Eremita | O «primeiro eremita» de Jerónimo, que se diz ter vivido noventa anos no deserto egípcio; Antão sepultou-o.
+p-macarius-of-egypt | Macário do Egito | c. 300–391 · Padre do deserto de Escete | Macário, o Grande, um dos fundadores dos monges de Escete (Uádi el-Natrun); cinquenta homilias espirituais foram longamente lidas sob o seu nome.
+p-syncletica | Sinclética de Alexandria | c. 270 – c. 350 · Mãe do deserto | Deu a sua riqueza e viveu num túmulo fora de Alexandria; os seus ditos estão ao lado dos dos padres nos Apotegmas.
+p-hilarion | Hilarião | c. 291–371 · Eremita | Discípulo de Antão que levou a vida monástica à Palestina, perto de Gaza; Jerónimo escreveu a sua vida.
+p-moses-the-black | Moisés, o Negro | c. 330–405 · Monge de Escete | Antigo salteador que se tornou sacerdote de Escete e foi morto por assaltantes, recusando defender-se.
+p-arsenius-the-great | Arsénio, o Grande | c. 354 – c. 449 · Monge de Escete | Senador romano e preceptor na corte imperial que fugiu para o deserto: «Foge, cala-te, reza.»
+p-poemen | Pémen | c. 340 – c. 450 · Padre do deserto | Abba Pémen, «o pastor»: são seus mais ditos do deserto do que de qualquer outro padre.
+p-mary-of-egypt | Maria Egipcíaca | c. 344 – c. 421 (trad.) · Eremita penitente | Mulher de Alexandria que, segundo a sua Vida, deixou a vida antiga diante do Santo Sepulcro e viveu sozinha para lá do Jordão; os ortodoxos dedicam-lhe o quinto domingo da Quaresma.
+p-simeon-stylites | Simeão Estilita | c. 390–459 · Santo da coluna | Viveu trinta e sete anos sobre uma coluna perto de Alepo, pregando e resolvendo disputas; vinham peregrinos da Britânia à Pérsia.
+p-dorotheus-of-gaza | Doroteu de Gaza | c. 505 – c. 565 · Abade perto de Gaza | As suas palestras aos monges sobre a humildade e a obediência estão entre os livros mais lidos da espiritualidade ortodoxa.
+p-john-moschus | João Mosco | c. 550–619 · Monge e viajante | Recolheu as histórias dos monges da Palestina, do Egito e do Sinai antes das conquistas persa e árabe.
+p-narsai | Narsai | c. 399 – c. 502 · Diretor da Escola de Nísibis | O grande mestre da Igreja do Oriente, «a Harpa do Espírito», cujas homilias em verso moldaram a sua teologia e liturgia.
+p-isaac-of-nineveh | Isaac de Nínive (Isaac, o Sírio) | c. 613 – c. 700 · Bispo e eremita | Bispo da Igreja do Oriente que voltou à solidão; as suas homilias sobre a oração e a misericórdia de Deus, traduzidas para grego, são lidas em todas as Igrejas orientais.
+p-jacob-of-serugh | Tiago de Sarug | c. 451–521 · Bispo de Batnan | «A flauta do Espírito Santo»: mais de setecentas homilias em verso siríaco, cantadas nas Igrejas siro-ortodoxa e maronita.
+p-philoxenus-of-mabbug | Filoxeno de Mabug | c. 440–523 · Bispo de Mabug (Hierápolis) | Destacado opositor siríaco de Calcedónia; mandou traduzir de novo o Novo Testamento a partir do grego em 508.
+p-john-of-ephesus | João de Éfeso | c. 507 – c. 588 · Bispo e historiador | Bispo siro-ortodoxo que converteu milhares de pagãos na Ásia Menor para Justiniano e escreveu a história da sua Igreja perseguida.
+p-shenoute-of-atripe | Shenute de Atripe | c. 348 – c. 465 · Abade do Mosteiro Branco | Governou milhares de monges e monjas perto de Sohag; o maior escritor em copta. Foi com Cirilo a Éfeso em 431.
+p-gregory-of-narek | Gregório de Narek | c. 951–1003 · Monge e poeta | O grande poeta místico da Igreja arménia; o seu Livro das Lamentações é livro de oração em todos os lares arménios. Doutor da Igreja desde 2015.
+p-yared | Yared | 505–571 · Hinógrafo etíope | Deu à Igreja etíope o seu canto e o seu hinário, o Deggwa, nos três modos que ainda canta.
+p-marius-victorinus | Mário Vitorino | c. 290 – depois de 363 · Retórico e teólogo | Famoso professor pagão em Roma cuja conversão pública (Agostinho, Confissões VIII) causou sensação; escreveu contra os arianos em termos neoplatónicos.
+p-optatus-of-milevis | Optato de Milevo | fl. c. 370 · Bispo de Milevo | A primeira resposta católica aos donatistas, argumentando a partir da comunhão com a sé de Pedro.
+p-rufinus-of-aquileia | Rufino de Aquileia | c. 345–411 · Monge e tradutor | Amigo e depois inimigo de Jerónimo, traduziu Orígenes e Eusébio para latim e continuou a história de Eusébio.
+p-prudentius | Prudêncio | 348 – depois de 405 · Poeta cristão latino | Funcionário hispânico que deixou o cargo para escrever versos cristãos; os seus hinos ainda se cantam, entre eles «Corde natus ex parentis».
+p-paulinus-of-nola | Paulino de Nola | c. 354–431 · Bispo de Nola | Senador rico que deu a sua fortuna com a mulher Terásia para servir o santuário de São Félix; amigo de Agostinho e de Martinho.
+p-vincent-of-lerins | Vicente de Lérins | m. antes de 450 · Monge de Lérins | Deu o teste clássico da tradição: o que foi crido em toda a parte, sempre e por todos.
+p-prosper-of-aquitaine | Próspero da Aquitânia | c. 390 – c. 455 · Teólogo leigo | Defensor de Agostinho sobre a graça e fonte da regra segundo a qual a lei da oração estabelece a lei da fé.
+p-peter-chrysologus | Pedro Crisólogo | c. 380–450 · Arcebispo de Ravena | Pregador «de palavra de ouro» da capital imperial; exortou Eutiques a obedecer ao bispo de Roma. Doutor da Igreja.
+p-patrick | Patrício | século V · Apóstolo da Irlanda | Bretão levado como escravo para a Irlanda, que regressou como seu bispo; a sua própria Confissão é a única fonte segura da sua vida.
+p-fulgentius-of-ruspe | Fulgêncio de Ruspe | c. 467–533 · Bispo de Ruspe | Monge e bispo africano, duas vezes exilado pelos vândalos arianos, que reformulou Agostinho sobre a graça e a Trindade.
+p-caesarius-of-arles | Cesário de Arles | c. 470–542 · Bispo de Arles | Pregou em latim simples ao povo da Gália, presidiu ao Concílio de Orange (529) e escreveu a primeira regra ocidental para monjas.
+p-boethius | Boécio | c. 477–524 · Estadista e filósofo romano | Traduziu Aristóteles para latim e escreveu A Consolação da Filosofia na prisão antes de Teodorico o mandar executar.
+p-cassiodorus | Cassiodoro | c. 485 – c. 585 · Estadista e monge | Ministro dos reis godos que fundou Vivarium, um mosteiro de eruditos e copistas que salvou livros para a Idade Média.
+p-gregory-of-tours | Gregório de Tours | 538–594 · Bispo de Tours | O historiador dos francos, do batismo de Clóvis até ao seu próprio tempo.
+p-columbanus | Columbano | c. 543–615 · Abade missionário irlandês | Fundou Luxeuil e Bobbio e levou a penitência irlandesa e o cômputo irlandês da Páscoa pela Gália até Itália.
+p-isidore-of-seville | Isidoro de Sevilha | c. 560–636 · Arcebispo de Sevilha | O último dos Padres latinos; as suas Etimologias reuniram o saber antigo numa enciclopédia para a Idade Média. Doutor da Igreja.
+p-bede | Beda | 673–735 · Monge de Jarrow | «O Venerável»: historiador da Igreja inglesa e mestre do cômputo da Páscoa, que generalizou a datação a partir do nascimento de Cristo (d.C.). Doutor da Igreja.
+p-alcuin-of-york | Alcuíno de Iorque | c. 735–804 · Erudito e abade de Tours | Diretor da escola palatina de Carlos Magno, revisor da Bíblia latina e da liturgia ocidental.
+p-rabanus-maurus | Rabano Mauro | c. 780–856 · Arcebispo de Mogúncia | Discípulo de Alcuíno, «o mestre da Germânia», que comentou quase todos os livros da Bíblia.
+
 ## days
 256a163e | Morte de Basílio de Cesareia (data tradicional).
 4986af69 | O papa Leão X excomunga Martinho Lutero (Decet Romanum Pontificem).
