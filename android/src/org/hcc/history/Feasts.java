@@ -92,4 +92,19 @@ final class Feasts {
         }
         return out;
     }
+
+    /** The Byzantine fixed feasts as the Old-calendar churches keep them: the Julian date, 13 days behind from 1901 to 2099. */
+    static List<String[]> oldStyle(JSONObject s, Calendar day) {
+        List<String[]> out = new ArrayList<>();
+        JSONArray f = s == null ? null : s.optJSONArray("fixed");
+        if (f == null) return out;
+        int y = day.get(Calendar.YEAR);
+        Calendar j = (Calendar) day.clone(); j.add(Calendar.DAY_OF_MONTH, -(y / 100 - y / 400 - 2));
+        int m = j.get(Calendar.MONTH) + 1, d = j.get(Calendar.DAY_OF_MONTH);
+        for (int i = 0; i < f.length(); i++) {
+            JSONArray r = f.optJSONArray(i);
+            if (r != null && r.optInt(0) == m && r.optInt(1) == d && r.optString(3).contains("B")) out.add(new String[]{r.optString(2), "J", r.optString(4), r.optString(5)});
+        }
+        return out;
+    }
 }

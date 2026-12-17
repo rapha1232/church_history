@@ -47,9 +47,10 @@ data class Feast(val name: String, val trads: String, val note: String, val link
 
 object Saints {
     // Widgets.trads names the four traditions it knows; the Alexandrian rows add Coptic and Ethiopian
-    private val extra = mapOf('C' to "Coptic", 'T' to "Ethiopian")
-    fun trads(c: Context, t: String) = (listOf(Widgets.trads(c, t)) + t.mapNotNull { extra[it] }).filter { it.isNotEmpty() }.joinToString(" · ")
-    fun on(c: Context, day: Cal) = Feasts.on(Widgets.saints(c), day).map { Feast(it[0], trads(c, it[1]), it[2], it[3]) }
+    private val extra = mapOf('C' to "Coptic", 'T' to "Ethiopian", 'H' to "Armenian", 'P' to "Protestant", 'J' to "Orthodox (Old calendar)")
+    fun trads(c: Context, t: String) = (listOf(Widgets.trads(c, t)) + t.mapNotNull { extra[it]?.let { x -> L10n.tr(c, x) } }).filter { it.isNotEmpty() }.joinToString(" · ")
+    /** The day's feasts, then the Byzantine feasts the Old-calendar churches keep that day. */
+    fun on(c: Context, day: Cal) = Widgets.saints(c).let { s -> (Feasts.on(s, day) + Feasts.oldStyle(s, day)).map { Feast(it[0], trads(c, it[1]), it[2], it[3]) } }
 }
 
 /** The church calendar: the feasts and saints of a day, in every tradition, a day at a time. */
@@ -110,6 +111,22 @@ fun CalendarScreen(open: (String) -> Unit, close: () -> Unit) {
         item {
             Text(DateFormat.getDateInstance(DateFormat.FULL).format(day.time), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(top = 16.dp))
             Text(tr(lit.first), style = caption, color = p.onSurfaceVariant)
+        }
+        // the day's fast in each tradition, the reader's own first, and the rules behind it
+        item {
+            val fasts = remember(offset) { Fasting.all(c, chosen) }
+            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(20.dp))
+                .clickable(role = Role.Button) { open("ref-fasting") }.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Eyebrow(tr("Fasting"), color = p.onSurfaceVariant)
+                if (fasts.isEmpty()) Text(tr("No fast day in any tradition."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                fasts.forEach { (_, who, f) ->
+                    Column {
+                        Text(tr(who) + " · " + tr(f.first), style = MaterialTheme.typography.titleSmall)
+                        Text(tr(f.second), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                    }
+                }
+                Text(tr("The rules of every tradition →"), style = MaterialTheme.typography.labelLarge, color = p.primary)
+            }
         }
         if (feasts.isEmpty()) item {
             Text(tr("No feast or memory in the calendar for this day."), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
