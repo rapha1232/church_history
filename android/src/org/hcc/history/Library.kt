@@ -4,6 +4,7 @@ import android.content.Context
 import kotlinx.coroutines.launch
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
@@ -118,16 +120,47 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
     // the list's items: 0 header, 1 the tabs, 2 the series, then one per group
     val at = androidx.compose.runtime.remember { androidx.compose.runtime.derivedStateOf { (state.firstVisibleItemIndex - 2).coerceIn(0, sections.size - 1) } }
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), state = state, contentPadding = PaddingValues(bottom = 24.dp)) {
-        item(key = "head") {
-            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 8.dp)) {
-                Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                    Text(tr("Library"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.weight(1f))
-                    SearchPill(search)
+        item(key = "head") { Column {
+            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Text(tr("Explore"), style = MaterialTheme.typography.displayMedium)
+                // a search field that opens search everywhere (Figma: Explore)
+                Row(Modifier.fillMaxWidth().height(48.dp).clip(RoundedCornerShape(24.dp)).background(p.surfaceContainer).tap(shape = RoundedCornerShape(24.dp), onClick = search)
+                    .padding(horizontal = 16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    androidx.compose.material3.Icon(Icons.search, contentDescription = null, tint = p.onSurfaceVariant, modifier = Modifier.size(20.dp))
+                    Text(tr("Search people, councils, verses…"), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
                 }
-                Text(tr("The series, and reference tools grouped by the question you are asking: who, when, where, what the churches teach, and the sources themselves."),
-                    style = MaterialTheme.typography.bodyLarge, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
             }
-        }
+            // Figma 12: the season you are in, as a hero card
+            val hs = cont?.let { e -> seasons.firstOrNull { s -> s.episodes.any { it.id == e.id } } } ?: seasons.firstOrNull()
+            if (hs != null) {
+                val w = remember { Series.watched(c) }
+                val done = hs.episodes.count { (w[it.id]?.first ?: 0.0) >= 0.9 }
+                Box(Modifier.padding(horizontal = 16.dp).padding(top = 8.dp).fillMaxWidth().height(260.dp).appear().clip(RoundedCornerShape(28.dp)).background(p.surfaceContainerHigh)
+                    .tap(shape = RoundedCornerShape(28.dp)) { open(hs.id) }) {
+                    assetImage("img/${hs.img}.webp", 2)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                    Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(.35f to androidx.compose.ui.graphics.Color.Transparent, 1f to androidx.compose.ui.graphics.Color.Black.copy(.85f))))
+                    Column(Modifier.align(androidx.compose.ui.Alignment.BottomStart).padding(20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Eyebrow(tr("The Series") + " · " + hs.label, color = androidx.compose.ui.graphics.Color(0xFFEBD3A0))
+                        Text(hs.title, style = MaterialTheme.typography.headlineLarge, color = androidx.compose.ui.graphics.Color.White, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Box(Modifier.width(120.dp)) { Progress(done.toDouble() / hs.episodes.size.coerceAtLeast(1)) }
+                            Text("$done / ${hs.episodes.size} " + tr("episodes"), style = caption, color = androidx.compose.ui.graphics.Color.White.copy(.8f))
+                        }
+                    }
+                }
+            }
+            SectionHeader(tr("The Series"), tr("All"), Modifier.padding(start = 16.dp, end = 16.dp, top = 28.dp)) { scope.launch { state.animateScrollToItem(2) } }
+            LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                items(seasons, key = { it.id }) { s -> Cover(s) { open(s.id) } }
+            }
+            // Figma 12 "Ways in": the eight ways into the history, as icon cards
+            SectionHeader(tr("Ways in"), modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp))
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                listOf("ref-timeline" to Icons.timeline, "ref-people" to Icons.people, "ref-places" to Icons.map, "ref-doctrines" to Icons.church,
+                    "ref-fathers" to Icons.book, "ref-calendar" to Icons.calendar, "ref-spread" to Icons.globe, "ref-glossary" to Icons.quote)
+                    .chunked(2).forEach { row -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { row.forEach { (id, ic) -> WayIn(Titles.of(c, id), TOOLS[id]?.first?.let { tr(it) } ?: Titles.lede(c, id), ic, Modifier.weight(1f)) { open(id) } } } }
+            }
+        } }
         stickyHeader(key = "tabs") {
             val row = androidx.compose.foundation.lazy.rememberLazyListState()
             androidx.compose.runtime.LaunchedEffect(at.value) { row.animateScrollToItem((at.value - 1).coerceAtLeast(0)) }
@@ -137,10 +170,6 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
         }
         item(key = "series") {
             Column(Modifier.padding(top = 12.dp)) {
-                Text(tr("The Series"), style = MaterialTheme.typography.titleLarge.copy(fontSize = androidx.compose.ui.unit.TextUnit(26f, androidx.compose.ui.unit.TextUnitType.Sp)), modifier = Modifier.padding(horizontal = 20.dp))
-                LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    items(seasons, key = { it.id }) { s -> Cover(s) { open(s.id) } }
-                }
                 Box(Modifier.padding(horizontal = 20.dp)) {
                     Card {
                         val e = cont ?: seasons.firstOrNull()?.episodes?.firstOrNull()
@@ -163,6 +192,31 @@ fun LibraryScreen(openEpisode: (String) -> Unit, open: (String) -> Unit, search:
                 }
             }
         }
+    }
+}
+
+/** A tool as a picture with its name over a dark fade (Figma: Pray and Explore tiles). */
+@Composable
+internal fun Tile(title: String, img: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Box(modifier.height(112.dp).appear().clip(RoundedCornerShape(18.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).tap(shape = RoundedCornerShape(18.dp), onClick = onClick)) {
+        assetImage("img/$img.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+        Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to androidx.compose.ui.graphics.Color.Black.copy(.05f), 1f to androidx.compose.ui.graphics.Color.Black.copy(.78f))))
+        Text(tr(title), style = MaterialTheme.typography.titleMedium, color = androidx.compose.ui.graphics.Color.White, maxLines = 2, overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.align(androidx.compose.ui.Alignment.BottomStart).padding(12.dp))
+    }
+}
+
+/** A way into the history: an icon tile, its name and a line about it (Figma 12). */
+@Composable
+private fun WayIn(title: String, sub: String, icon: androidx.compose.ui.graphics.vector.ImageVector, modifier: Modifier, onClick: () -> Unit) {
+    val p = MaterialTheme.colorScheme
+    Column(modifier.height(148.dp).clip(RoundedCornerShape(20.dp)).background(p.surfaceContainer).border(1.dp, p.outlineVariant, RoundedCornerShape(20.dp)).tap(shape = RoundedCornerShape(20.dp), onClick = onClick).padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Box(Modifier.size(40.dp).clip(RoundedCornerShape(12.dp)).background(p.primaryContainer), contentAlignment = androidx.compose.ui.Alignment.Center) {
+            androidx.compose.material3.Icon(icon, null, Modifier.size(22.dp), tint = p.primary)
+        }
+        Text(tr(title), style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(sub, style = caption, color = p.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -205,35 +259,39 @@ fun SeasonScreen(id: String, openEpisode: (String) -> Unit, close: () -> Unit) {
     val s = remember(id) { Series.season(c, id) } ?: return
     val watched = remember { Series.watched(c) }
     val next = s.episodes.firstOrNull { (watched[it.id]?.first ?: 0.0) < 0.9 } ?: s.episodes.firstOrNull()
+    // Figma 13: full-bleed picture with the title over it, Continue, the introduction, then the episodes
     LazyColumn(Modifier.fillMaxSize().background(p.background), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
-            if (s.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 20.dp))
-            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).shared("season-${s.id}").background(p.surfaceContainerHigh)) {
-                assetImage("img/${s.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
-                BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(12.dp)
-                    .background(p.background.copy(alpha = .85f), RoundedCornerShape(50)).padding(horizontal = 12.dp))
+            Box(Modifier.fillMaxWidth().height(440.dp).shared("season-${s.id}").background(p.surfaceContainerHigh)) {
+                if (s.img.isNotEmpty()) assetImage("img/${s.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+                Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to androidx.compose.ui.graphics.Color.Black.copy(.35f), .3f to androidx.compose.ui.graphics.Color.Transparent, .6f to androidx.compose.ui.graphics.Color.Transparent, 1f to p.background)))
+                IconBtn(Icons.back, tr("Back"), glass = true, modifier = Modifier.statusBarsPadding().padding(16.dp), onClick = close)
+                Column(Modifier.align(androidx.compose.ui.Alignment.BottomStart).padding(horizontal = 24.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Eyebrow((s.label + if (s.period.isNotEmpty()) " · " + s.period else ""), color = p.primary)
+                    Text(s.title, style = MaterialTheme.typography.displaySmall)
+                    Text("${s.episodes.size} " + tr("episodes") + " · ${s.episodes.sumOf { it.min }} min", style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                }
             }
-            Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text((s.label + if (s.period.isNotEmpty()) " · " + s.period else "").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                Text(s.title, style = MaterialTheme.typography.displaySmall)
-                Text("${s.episodes.size} episodes · ${s.episodes.sumOf { it.min }} min", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
-                if (s.intro.isNotEmpty()) Text(s.intro, style = MaterialTheme.typography.bodyLarge)
-                next?.let { e -> Pill((if ((watched[e.id]?.first ?: 0.0) > 0) "Continue: " else "Play: ") + e.title, Modifier.fillMaxWidth().padding(top = 8.dp)) { openEpisode(e.id) } }
+            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                next?.let { e -> Btn(tr(if ((watched[e.id]?.first ?: 0.0) > 0) "Continue" else "Play") + " · " + e.title, icon = Icons.play, modifier = Modifier.fillMaxWidth()) { openEpisode(e.id) } }
+                if (s.intro.isNotEmpty()) Text(s.intro, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                SectionHeader(tr("Episodes"))
             }
         }
         items(s.episodes, key = { it.id }) { e ->
-            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { openEpisode(e.id) }.padding(horizontal = 20.dp, vertical = 10.dp),
-                horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Box(Modifier.width(112.dp).aspectRatio(4f / 3f).shared("ep-${e.id}").clip(RoundedCornerShape(12.dp)).background(p.surfaceContainerHigh)) {
+            val w = watched[e.id]?.first ?: 0.0
+            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { openEpisode(e.id) }.padding(horizontal = 16.dp, vertical = 8.dp),
+                verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                Box(Modifier.size(64.dp).shared("ep-${e.id}").clip(RoundedCornerShape(14.dp)).background(p.surfaceContainerHigh), contentAlignment = androidx.compose.ui.Alignment.Center) {
                     assetImage("img/${e.img}.webp", 4)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
-                    val w = watched[e.id]?.first ?: 0.0
-                    if (w > 0) Box(Modifier.align(androidx.compose.ui.Alignment.BottomStart).fillMaxWidth().padding(6.dp)) { Progress(w) }
+                    if (w >= .9) { Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color.Black.copy(.45f))); androidx.compose.material3.Icon(Icons.check, tr("Read"), tint = androidx.compose.ui.graphics.Color.White) }
                 }
                 Column(Modifier.weight(1f)) {
-                    Text(e.label + " · " + e.min + " min", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                    Text(e.label + " · " + e.min + " min", style = caption, color = p.onSurfaceVariant)
                     Text(e.title, style = MaterialTheme.typography.titleMedium)
-                    Text(e.synopsis, style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant, maxLines = 3, overflow = TextOverflow.Ellipsis)
+                    if (w in .02..0.9) Box(Modifier.padding(top = 6.dp)) { Progress(w) }
                 }
+                androidx.compose.material3.Icon(Icons.chevron, null, Modifier.size(18.dp), tint = p.onSurfaceVariant)
             }
         }
     }

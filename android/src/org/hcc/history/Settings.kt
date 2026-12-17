@@ -74,7 +74,7 @@ fun SettingsScreen(close: () -> Unit, open: (String) -> Unit) {
         item {
             Section("Look") {
                 Field("Look") {
-                    listOf(Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) ->
+                    listOf(Triple("vigil", "Vigil", "Candlelit dark and gold, the 2027 look"), Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) ->
                         val on = Look.look == k
                         Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable(role = Role.RadioButton) { Look.setLook(c, k) }.padding(vertical = 8.dp, horizontal = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             androidx.compose.material3.RadioButton(on, null, Modifier.size(24.dp), colors = androidx.compose.material3.RadioButtonDefaults.colors(selectedColor = p.primary))
@@ -366,7 +366,7 @@ internal fun Onboarding() {
                                 Text(tr(t.getString(1)), style = MaterialTheme.typography.titleLarge, color = if (on) p.primary else p.onSurface)
                                 Text(tr(t.getString(2)), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } } }
                     2 -> { Text(tr("Your look"), style = MaterialTheme.typography.displaySmall)
-                        listOf(Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) -> val on = Look.look == k
+                        listOf(Triple("vigil", "Vigil", "Candlelit dark and gold, the 2027 look"), Triple("codex", "Codex", "Manuscript: vellum, rubrics, serif"), Triple("lumen", "Lumen", "Clean and modern"), Triple("stillness", "Stillness", "Quiet, for prayer and reading")).forEach { (k, l, d) -> val on = Look.look == k
                             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(if (on) p.primary.copy(.12f) else p.surfaceContainer).clickable(role = Role.RadioButton) { Look.setLook(c, k) }.padding(16.dp)) {
                                 Text(tr(l), style = MaterialTheme.typography.titleLarge, color = if (on) p.primary else p.onSurface); Text(tr(d), style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant) } }
                         Text(tr("Day or night"), style = MaterialTheme.typography.labelLarge, modifier = Modifier.padding(top = 8.dp))

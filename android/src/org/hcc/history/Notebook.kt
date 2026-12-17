@@ -29,10 +29,10 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 /** One highlight or note: from an episode (hcc.notes) or a Bible verse (hcc.bnotes), as the page's notebook lists them. */
-private class Entry(val key: String, val bible: Boolean, val where: String, val sub: String, val text: String, val note: String, val colour: String, val t: Long, val open: String,
+internal class Entry(val key: String, val bible: Boolean, val where: String, val sub: String, val text: String, val note: String, val colour: String, val t: Long, val open: String,
     val mark: Boolean = false, val tags: List<String> = emptyList(), val ed: String = "")
 
-private fun entries(c: android.content.Context): List<Entry> {
+internal fun entries(c: android.content.Context): List<Entry> {
     val out = ArrayList<Entry>()
     val d = Reader.data(c)
     try { JSONArray(d.optString("hcc.notes", "[]")) } catch (_: Exception) { JSONArray() }.let { a ->

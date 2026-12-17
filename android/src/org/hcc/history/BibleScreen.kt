@@ -48,6 +48,7 @@ import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.material3.Icon
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.input.pointer.pointerInput
@@ -193,13 +194,19 @@ fun BibleScreen(open: (String) -> Unit) {
         val view = androidx.compose.ui.platform.LocalView.current
         androidx.compose.runtime.DisposableEffect(ReadAloud.isPlaying.value) { if (ReadAloud.isPlaying.value) view.keepScreenOn = true; onDispose { view.keepScreenOn = false } }
         androidx.compose.animation.AnimatedVisibility(!Focus.on.value) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Pill("${book.name} $ch", Modifier.weight(1f)) { sheet = "book" }
-            Pill(ed.short) { sheet = "edition" }
-            // the Bible's study tools, as the page's tools strip
+        // Figma 07: one glass pill: place, edition, listen, search, tools
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp).glass(RoundedCornerShape(999.dp), 0.dp).padding(6.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.clip(RoundedCornerShape(999.dp)).tap(shape = RoundedCornerShape(999.dp)) { sheet = "book" }.padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text("${book.name} $ch", style = MaterialTheme.typography.labelLarge, maxLines = 1)
+                Icon(Icons.down, null, Modifier.padding(start = 4.dp).size(16.dp), tint = p.onSurfaceVariant)
+            }
+            Text(ed.short, style = MaterialTheme.typography.labelLarge.copy(fontSize = 13.sp), modifier = Modifier.clip(RoundedCornerShape(10.dp)).border(1.dp, p.outline, RoundedCornerShape(10.dp)).tap(shape = RoundedCornerShape(10.dp)) { sheet = "edition" }.padding(horizontal = 10.dp, vertical = 6.dp))
+            Spacer(Modifier.weight(1f))
+            IconBtn(Icons.headphones, tr("Listen")) { listen() }
+            IconBtn(Icons.search, tr("Search the Bible")) { open("bible-search") }
             Box {
                 var menu by remember { mutableStateOf(false) }
-                Pill("⋯") { menu = true }
+                IconBtn(Icons.more, tr("More")) { menu = true }
                 androidx.compose.material3.DropdownMenu(menu, { menu = false }) {
                     androidx.compose.material3.DropdownMenuItem(text = { Text("🔊  " + tr("Listen")) }, onClick = { menu = false; listen() })
                     androidx.compose.material3.DropdownMenuItem(text = { Text((if (red) "✓  " else "") + tr("Words of Jesus in red")) }, onClick = { menu = false; red = !red; c.getSharedPreferences("bible", 0).edit().putBoolean("red", red).apply() })
@@ -214,18 +221,14 @@ fun BibleScreen(open: (String) -> Unit) {
             }
         }
         }
-        if (ReadAloud.on.value) Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp).background(p.surfaceContainerHigh, RoundedCornerShape(50)).padding(horizontal = 8.dp, vertical = 4.dp),
-            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(if (ReadAloud.isPlaying.value) "❚❚" else "▶", style = MaterialTheme.typography.titleMedium, color = p.primary, modifier = Modifier.tap { ReadAloud.send(c, if (ReadAloud.isPlaying.value) "pause" else "resume"); ReadAloud.isPlaying.value = !ReadAloud.isPlaying.value }.padding(10.dp))
-            Text(ReadAloud.queue.label(ReadAloud.at.intValue.coerceAtLeast(0)), style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
-            Text("${ReadAloud.rate}×".replace(".0×", "×"), style = MaterialTheme.typography.labelLarge, modifier = Modifier.tap {
-                ReadAloud.rate = listOf(.75f, 1f, 1.25f, 1.5f).let { r -> r[(r.indexOf(ReadAloud.rate) + 1) % r.size] }; if (ReadAloud.isPlaying.value) ReadAloud.send(c, "play") }.padding(10.dp))
-            Text("✕", style = MaterialTheme.typography.titleMedium, color = p.onSurfaceVariant, modifier = Modifier.tap { ReadAloud.send(c, "stop") }.padding(10.dp))
-        }
+        // what is read aloud plays in the mini-player above the tab bar (Shell.kt)
         LazyColumn(state = scroll, contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 24.dp), modifier = Modifier.weight(1f).pointerInput(Unit) { detectTapGestures { Focus.toggle() } }) {
             item {
-                Text(ch.toString(), style = MaterialTheme.typography.displaySmall.copy(fontSize = 64.sp, lineHeight = 72.sp), color = p.primary,
-                    textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 8.dp, bottom = 4.dp))
+                Column(Modifier.padding(top = 12.dp, bottom = 12.dp)) {
+                    Eyebrow(book.name)
+                    Text(ch.toString(), style = MaterialTheme.typography.displayLarge.copy(fontSize = 80.sp, lineHeight = 84.sp), color = p.onSurface)
+                    Text(ed.name, style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
+                }
             }
             // the book's introduction, folded, at its first chapter (js/bible.js introCard)
             if (ch == 1) BibleData.json(c, "native/BIBX.json").optJSONObject("intro")?.let { it.optJSONArray(book.code) ?: it.optJSONArray(mapOf("ESG" to "EST", "DNG" to "DAN")[book.code] ?: "") }?.let { x -> item {
@@ -308,9 +311,9 @@ fun BibleScreen(open: (String) -> Unit) {
             else -> LazyVerticalGrid(GridCells.Adaptive(56.dp), contentPadding = PaddingValues(16.dp), modifier = Modifier.heightIn(max = 560.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 items((1..book.chapters).toList()) { n ->
-                    Box(Modifier.aspectRatio(1f).clip(RoundedCornerShape(14.dp)).background(if (n == ch) p.onSurface else p.surfaceContainerHigh)
+                    Box(Modifier.aspectRatio(1f).clip(RoundedCornerShape(14.dp)).background(if (n == ch) p.primary else p.surfaceContainerHigh)
                         .clickable(role = Role.Button) { go(ed, book, n); sheet = "" }, contentAlignment = Alignment.Center) {
-                        Text(n.toString(), style = MaterialTheme.typography.bodyMedium, color = if (n == ch) p.surface else p.onSurface)
+                        Text(n.toString(), style = MaterialTheme.typography.bodyMedium, color = if (n == ch) p.onPrimary else p.onSurface)
                     }
                 }
             }
@@ -474,8 +477,8 @@ internal fun BookPicker(ed: Bible.Edition, book: Bible.Book, ch: Int, pick: (Bib
                         verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         for (n in 1..b.chapters) {
                             val here = b.code == book.code && n == ch
-                            Box(Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(if (here) p.onSurface else p.surfaceContainerHigh).clickable(role = Role.Button) { pick(b, n) },
-                                contentAlignment = Alignment.Center) { Text("$n", style = MaterialTheme.typography.bodyMedium, color = if (here) p.surface else p.onSurface) }
+                            Box(Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(if (here) p.primary else p.surfaceContainerHigh).clickable(role = Role.Button) { pick(b, n) },
+                                contentAlignment = Alignment.Center) { Text("$n", style = MaterialTheme.typography.bodyMedium, color = if (here) p.onPrimary else p.onSurface) }
                         }
                     }
                 }

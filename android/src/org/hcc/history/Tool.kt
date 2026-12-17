@@ -96,9 +96,9 @@ internal fun Pick(label: String, options: List<Pair<String, String>>, value: Str
     val cur = options.firstOrNull { it.first == value }?.second ?: tr(all ?: options.firstOrNull()?.second ?: "")
     androidx.compose.foundation.layout.Box {
         androidx.compose.foundation.layout.Row(Modifier.heightIn(min = 40.dp).tap { open = true }
-            .background(if (set && all != null) p.onSurface else p.surfaceContainerHigh, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
+            .background(if (set && all != null) p.primary else p.surfaceContainerHigh, RoundedCornerShape(999.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
             verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-            val fg = if (set && all != null) p.surface else p.onSurface
+            val fg = if (set && all != null) p.onPrimary else p.onSurface
             Text(tr(label) + "  ", style = MaterialTheme.typography.labelMedium, color = fg.copy(.7f))
             Text(cur, style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = fg, maxLines = 1,
                 overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 200.dp))
