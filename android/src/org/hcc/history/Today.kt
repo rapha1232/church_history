@@ -178,6 +178,16 @@ internal fun Today(open: (String) -> Unit, search: () -> Unit, openBible: () -> 
                                 Icon(Icons.chevron, contentDescription = null, tint = p.onSurfaceVariant, modifier = Modifier.size(20.dp))
                             }
                         }
+                        // 16–24 December: the day of the Christmas novena and its prayer
+                        remember { Prayers.novenaDay()?.let { d -> Prayers.novena(c, d)?.let { d to it } } }?.let { (d, x) ->
+                            Row(Modifier.fillMaxWidth().tap(shape = RoundedCornerShape(12.dp)) { open("prayer:christmas-novena") }, verticalAlignment = Alignment.CenterVertically) {
+                                Column(Modifier.weight(1f)) {
+                                    Text(tr("Christmas novena") + " · " + tr("Day") + " $d " + tr("of") + " 9", style = MaterialTheme.typography.titleSmall)
+                                    Text(x, style = caption, color = p.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                                }
+                                Icon(Icons.chevron, contentDescription = null, tint = p.onSurfaceVariant, modifier = Modifier.size(20.dp))
+                            }
+                        }
                         if (feasts.isEmpty()) Text(tr("No feast or memory in the calendar for this day."), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant)
                         feasts.forEach { f ->
                             androidx.compose.material3.HorizontalDivider(color = p.outlineVariant)
