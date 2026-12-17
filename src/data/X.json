@@ -88,7 +88,10 @@
    "roles": [
     "monk"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Letters (seven)"
+   ]
   },
   "p-apollinarius-of-laodicea": {
    "name": "Apollinarius of Laodicea",
@@ -166,6 +169,12 @@
     "bishop"
    ],
    "trad": "Early Church",
+   "wk": [
+    "On the Incarnation",
+    "Against the Arians",
+    "Life of Antony",
+    "Festal Letter 39 (the canon, 367)"
+   ],
    "rel": {
     "t": [
      "p-alexander-of-alexandria"
@@ -223,6 +232,14 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Confessions",
+    "The City of God",
+    "On the Trinity",
+    "On Christian Doctrine",
+    "Enchiridion",
+    "Expositions of the Psalms"
+   ],
    "rel": {
     "t": [
      "p-ambrose-of-milan"
@@ -304,6 +321,13 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "On the Holy Spirit",
+    "Hexaemeron",
+    "The Longer and Shorter Rules",
+    "Against Eunomius",
+    "Divine Liturgy of St Basil"
+   ],
    "rel": {
     "t": [
      "p-macrina-the-younger"
@@ -465,7 +489,13 @@
    "roles": [
     "other"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Exhortation to the Greeks",
+    "The Instructor (Paedagogus)",
+    "Miscellanies (Stromata)",
+    "Who Is the Rich Man That Shall Be Saved?"
+   ]
   },
   "p-clement-of-rome": {
    "name": "Clement of Rome",
@@ -485,7 +515,10 @@
    "roles": [
     "other"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "First Letter to the Corinthians"
+   ]
   },
   "p-constantine-i": {
    "name": "Constantine I",
@@ -551,6 +584,12 @@
     "martyr"
    ],
    "trad": "Early Church",
+   "wk": [
+    "On the Unity of the Catholic Church",
+    "On the Lapsed",
+    "On the Lord’s Prayer",
+    "Letters"
+   ],
    "rel": {
     "t": [
      "p-tertullian"
@@ -596,6 +635,12 @@
     "bishop"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Twelve Anathemas",
+    "Second and Third Letters to Nestorius",
+    "That Christ Is One",
+    "Commentary on John"
+   ],
    "rel": {
     "o": [
      "p-nestorius",
@@ -790,7 +835,13 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Ecclesiastical History",
+    "Life of Constantine",
+    "Preparation for the Gospel",
+    "Chronicle"
+   ]
   },
   "p-eusebius-of-nicomedia": {
    "name": "Eusebius of Nicomedia",
@@ -985,7 +1036,13 @@
     "bishop",
     "missionary"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Pastoral Rule",
+    "Moralia on Job",
+    "Dialogues",
+    "Homilies on the Gospels"
+   ]
   },
   "p-gregory-palamas": {
    "name": "Gregory Palamas",
@@ -1004,7 +1061,12 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Orthodox"
+   "trad": "Orthodox",
+   "wk": [
+    "Triads in Defence of the Holy Hesychasts",
+    "One Hundred and Fifty Chapters",
+    "Homilies"
+   ]
   },
   "p-gregory-vii": {
    "name": "Gregory VII",
@@ -1049,7 +1111,13 @@
     "bishop",
     "theologian"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Five Theological Orations",
+    "Orations",
+    "Poems",
+    "Letters to Cledonius"
+   ]
   },
   "p-gregory-of-nyssa": {
    "name": "Gregory of Nyssa",
@@ -1068,6 +1136,13 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Great Catechism",
+    "Life of Moses",
+    "Against Eunomius",
+    "On the Making of Man",
+    "Homilies on the Song of Songs"
+   ],
    "rel": {
     "t": [
      "p-basil-of-caesarea",
@@ -1154,6 +1229,11 @@
     "bishop"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Refutation of All Heresies",
+    "Commentary on Daniel",
+    "Apostolic Tradition (attribution debated)"
+   ],
    "rel": {
     "o": [
      "p-callistus-i",
@@ -1254,7 +1334,10 @@
     "bishop",
     "martyr"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Seven letters (Ephesians, Magnesians, Trallians, Romans, Philadelphians, Smyrnaeans, Polycarp)"
+   ]
   },
   "p-ignatius-of-loyola": {
    "name": "Ignatius of Loyola",
@@ -1311,6 +1394,10 @@
     "bishop"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Against Heresies",
+    "Demonstration of the Apostolic Preaching"
+   ],
    "rel": {
     "t": [
      "p-polycarp-of-smyrna"
@@ -1620,6 +1707,11 @@
     "monk"
    ],
    "trad": "Early Church",
+   "wk": [
+    "The Fount of Knowledge (An Exact Exposition of the Orthodox Faith)",
+    "Three Treatises on the Divine Images",
+    "Canon of Pascha"
+   ],
    "rel": {
     "o": [
      "p-constantine-v"
@@ -1726,6 +1818,10 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "First and Second Apology",
+    "Dialogue with Trypho"
+   ],
    "rel": {
     "o": [
      "p-marcion"
@@ -1787,7 +1883,11 @@
    "roles": [
     "other"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Divine Institutes",
+    "On the Deaths of the Persecutors"
+   ]
   },
   "p-leo-i-the-great": {
    "name": "Leo I “the Great”",
@@ -1808,6 +1908,11 @@
     "bishop"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Tome to Flavian (449)",
+    "Sermons",
+    "Letters"
+   ],
    "rel": {
     "o": [
      "p-eutyches",
@@ -2118,6 +2223,13 @@
     "monk"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Ambigua",
+    "Questions to Thalassius",
+    "Four Hundred Chapters on Love",
+    "Mystagogy",
+    "Dispute with Pyrrhus"
+   ],
    "rel": {
     "o": [
      "p-sergius-i-of-constantinople"
@@ -2276,7 +2388,10 @@
    "roles": [
     "bishop"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "On the Trinity"
+   ]
   },
   "p-origen": {
    "name": "Origen",
@@ -2299,6 +2414,13 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "On First Principles",
+    "Against Celsus",
+    "Hexapla",
+    "Commentary on John",
+    "Homilies"
+   ],
    "rel": {
     "t": [
      "p-clement-of-alexandria"
@@ -2341,7 +2463,10 @@
    "roles": [
     "monk"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Rule"
+   ]
   },
   "p-paul-vi": {
    "name": "Paul VI",
@@ -2643,7 +2768,10 @@
     "bishop",
     "martyr"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Letter to the Philippians"
+   ]
   },
   "p-pontius-pilate": {
    "name": "Pontius Pilate",
@@ -2751,6 +2879,11 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Cathedral Homilies",
+    "Against the Impious Grammarian",
+    "Letters"
+   ],
    "rel": {
     "t": [
      "p-cyril-of-alexandria"
@@ -2772,7 +2905,7 @@
    "roles": [
     "pope"
    ],
-   "trad": "Catholic"
+   "trad": "Oriental Orthodox"
   },
   "p-stephen-douaihy": {
    "name": "Stephen Douaihy",
@@ -2828,6 +2961,13 @@
     "theologian"
    ],
    "trad": "Early Church",
+   "wk": [
+    "Apology",
+    "Prescription against Heretics",
+    "Against Marcion",
+    "Against Praxeas",
+    "On Baptism"
+   ],
    "rel": {
     "o": [
      "p-praxeas",
@@ -2869,7 +3009,12 @@
     "theologian",
     "heretic"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Catechetical Homilies",
+    "Commentary on the Minor Prophets",
+    "Commentary on John"
+   ]
   },
   "p-theodoret-of-cyrrhus": {
    "name": "Theodoret of Cyrrhus",
@@ -2891,7 +3036,13 @@
     "theologian",
     "heretic"
    ],
-   "trad": "Early Church"
+   "trad": "Early Church",
+   "wk": [
+    "Ecclesiastical History",
+    "Eranistes",
+    "Religious History",
+    "Cure of the Greek Maladies"
+   ]
   },
   "p-theodosius-i": {
    "name": "Theodosius I",
@@ -3429,6 +3580,9 @@
     "ii-1",
     "ii-6",
     "iii-1"
+   ],
+   "wk": [
+    "Expositions of the Sayings of the Lord (fragments)"
    ]
   },
   "p-melito-of-sardis": {
@@ -3447,6 +3601,9 @@
    "ep": [
     "ii-7",
     "p4-h"
+   ],
+   "wk": [
+    "On the Pascha"
    ]
   },
   "p-thomas-the-apostle": {
@@ -3484,6 +3641,10 @@
     "iii-3",
     "iii-9",
     "iii-10"
+   ],
+   "wk": [
+    "Diatessaron",
+    "Address to the Greeks"
    ],
    "rel": {
     "t": [
@@ -3539,6 +3700,12 @@
     "iii-10",
     "iv-10",
     "p4-e"
+   ],
+   "wk": [
+    "Hymns on Faith",
+    "Hymns on Paradise",
+    "Hymns on the Nativity",
+    "Commentary on the Diatessaron"
    ]
   },
   "p-aphrahat": {
@@ -3556,6 +3723,9 @@
    "trad": "Early Church",
    "ep": [
     "iii-9"
+   ],
+   "wk": [
+    "Demonstrations"
    ]
   },
   "p-sabellius": {
@@ -3752,6 +3922,12 @@
     "iv-9",
     "viii-5"
    ],
+   "wk": [
+    "On the Duties of the Clergy",
+    "On the Mysteries",
+    "On the Sacraments",
+    "Hymns (Aeterne rerum conditor)"
+   ],
    "rel": {
     "o": [
      "p-theodosius-i"
@@ -3778,6 +3954,12 @@
     "p4-f",
     "p4-k"
    ],
+   "wk": [
+    "The Vulgate",
+    "On Illustrious Men",
+    "Letters",
+    "Commentaries on the Prophets"
+   ],
    "rel": {
     "t": [
      "p-gregory-of-nazianzus"
@@ -3803,6 +3985,12 @@
     "vii-6",
     "p4-e",
     "p4-h"
+   ],
+   "wk": [
+    "On the Priesthood",
+    "Homilies on Matthew, John and Paul",
+    "Homilies on the Statues",
+    "Divine Liturgy of St John Chrysostom"
    ]
   },
   "p-hilary-of-poitiers": {
@@ -3822,6 +4010,11 @@
     "iv-6",
     "iv-7",
     "viii-5"
+   ],
+   "wk": [
+    "On the Trinity",
+    "On the Synods",
+    "Commentary on Matthew"
    ],
    "rel": {
     "o": [
@@ -3876,6 +4069,9 @@
    "trad": "Early Church",
    "ep": [
     "iv-8"
+   ],
+   "wk": [
+    "(her teaching in Gregory of Nyssa’s On the Soul and the Resurrection)"
    ]
   },
   "p-theodosius-ii": {
@@ -3913,6 +4109,10 @@
    "ep": [
     "iv-10"
    ],
+   "wk": [
+    "Institutes",
+    "Conferences"
+   ],
    "rel": {
     "t": [
      "p-evagrius-ponticus"
@@ -3935,6 +4135,12 @@
    "ep": [
     "iv-10",
     "v-2"
+   ],
+   "wk": [
+    "Praktikos",
+    "Chapters on Prayer",
+    "Gnostikos",
+    "Antirrhetikos"
    ]
   },
   "p-gregory-the-illuminator": {
@@ -4009,6 +4215,9 @@
    "trad": "Early Church",
    "ep": [
     "xiii-4"
+   ],
+   "wk": [
+    "The Armenian alphabet (c. 405) and the Armenian Bible"
    ]
   },
   "p-nino-of-georgia": {
@@ -4213,6 +4422,11 @@
     "vii-5",
     "viii-3"
    ],
+   "wk": [
+    "Refutations of the Iconoclasts",
+    "Catecheses",
+    "Letters"
+   ],
    "rel": {
     "o": [
      "p-constantine-v"
@@ -4343,6 +4557,9 @@
    "ep": [
     "iv-10",
     "x-2"
+   ],
+   "wk": [
+    "The Rule of St Benedict"
    ]
   },
   "p-peter-abelard": {
@@ -5212,6 +5429,1484 @@
    "ep": [
     "xv-2",
     "xv-6"
+   ]
+  },
+  "p-hermas": {
+   "name": "Hermas",
+   "d": "fl. c. 140 · Author of The Shepherd",
+   "sum": "A Roman Christian whose visions on repentance after baptism were read in some churches almost as Scripture; the Muratorian fragment calls him a brother of Pope Pius I.",
+   "img": "",
+   "link": "iii-1",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "The Shepherd: Visions, Mandates and Similitudes"
+   ],
+   "ep": [
+    "ii-9",
+    "iii-1",
+    "vii-1"
+   ]
+  },
+  "p-quadratus": {
+   "name": "Quadratus of Athens",
+   "d": "fl. c. 125 · Apologist",
+   "sum": "Wrote the first known defence of the faith, presented to Hadrian; one sentence survives in Eusebius.",
+   "img": "",
+   "link": "iii-3",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Apology to Hadrian (a fragment in Eusebius)"
+   ],
+   "ep": [
+    "iii-3"
+   ]
+  },
+  "p-aristides": {
+   "name": "Aristides of Athens",
+   "d": "fl. c. 125–140 · Philosopher and apologist",
+   "sum": "His Apology contrasts the beliefs of barbarians, Greeks and Jews with the life of the Christians; it was rediscovered in Syriac in 1889.",
+   "img": "",
+   "link": "iii-3",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Apology"
+   ],
+   "ep": [
+    "iii-3"
+   ]
+  },
+  "p-athenagoras-of-athens": {
+   "name": "Athenagoras of Athens",
+   "d": "fl. c. 177 · Philosopher and apologist",
+   "sum": "Answered the charges of atheism, cannibalism and incest in a plea addressed to Marcus Aurelius and Commodus.",
+   "img": "",
+   "link": "iii-3",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "A Plea for the Christians",
+    "On the Resurrection of the Dead"
+   ],
+   "ep": [
+    "iii-3"
+   ]
+  },
+  "p-theophilus-of-antioch": {
+   "name": "Theophilus of Antioch",
+   "d": "d. c. 185 · Bishop of Antioch",
+   "sum": "The first writer known to call God a Trinity (trias), in his three books to a pagan friend.",
+   "img": "",
+   "link": "iii-3",
+   "b": null,
+   "dd": 185,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "To Autolycus"
+   ],
+   "ep": [
+    "iii-3"
+   ]
+  },
+  "p-hegesippus": {
+   "name": "Hegesippus",
+   "d": "c. 110 – c. 180 · Chronicler",
+   "sum": "Travelled to Rome and drew up a list of its bishops to show the apostolic teaching handed on; his memoirs survive in Eusebius.",
+   "img": "",
+   "link": "iii-5",
+   "b": 110,
+   "dd": 180,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Memoirs (fragments in Eusebius)"
+   ],
+   "ep": [
+    "ii-6",
+    "iii-5",
+    "vii-1"
+   ]
+  },
+  "p-minucius-felix": {
+   "name": "Minucius Felix",
+   "d": "fl. c. 200 · Roman lawyer and apologist",
+   "sum": "His Octavius, a dialogue at Ostia between a Christian and a pagan, is the earliest Christian work in Latin prose by a Roman.",
+   "img": "",
+   "link": "iii-3",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Octavius"
+   ],
+   "ep": [
+    "iii-3"
+   ]
+  },
+  "p-julius-africanus": {
+   "name": "Julius Africanus",
+   "d": "c. 160 – c. 240 · Christian chronographer",
+   "sum": "Wrote the first Christian world chronicle and a letter to Origen doubting the story of Susanna.",
+   "img": "",
+   "link": "iii-6",
+   "b": 160,
+   "dd": 240,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Chronographiai",
+    "Letter to Origen",
+    "Letter to Aristides"
+   ],
+   "ep": [
+    "iii-6"
+   ]
+  },
+  "p-dionysius-of-alexandria": {
+   "name": "Dionysius of Alexandria",
+   "d": "c. 200–265 · Bishop of Alexandria from 248",
+   "sum": "Origen’s pupil, “the Great”: he survived the persecutions of Decius and Valerian, and argued on style that John did not write Revelation.",
+   "img": "",
+   "link": "iii-6",
+   "b": 200,
+   "dd": 265,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On Promises",
+    "Letters (in Eusebius)"
+   ],
+   "ep": [
+    "iii-6"
+   ]
+  },
+  "p-gregory-thaumaturgus": {
+   "name": "Gregory Thaumaturgus",
+   "d": "c. 213 – c. 270 · Bishop of Neocaesarea",
+   "sum": "Origen’s pupil and the apostle of Pontus, “the Wonderworker”; the Cappadocians learned the faith from his disciples.",
+   "img": "",
+   "link": "iii-6",
+   "b": 213,
+   "dd": 270,
+   "roles": [
+    "bishop",
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Address of Thanksgiving to Origen",
+    "Exposition of the Faith",
+    "Canonical Letter",
+    "Metaphrase of Ecclesiastes"
+   ],
+   "ep": [
+    "iii-6"
+   ]
+  },
+  "p-methodius-of-olympus": {
+   "name": "Methodius of Olympus",
+   "d": "d. c. 311 · Bishop and martyr",
+   "sum": "Answered Origen on the resurrection of the body; his Symposium imitates Plato in praise of virginity.",
+   "img": "",
+   "link": "iii-6",
+   "b": null,
+   "dd": 311,
+   "roles": [
+    "bishop",
+    "martyr",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Symposium (The Banquet of the Ten Virgins)",
+    "On the Resurrection",
+    "On Free Will"
+   ],
+   "ep": [
+    "iii-6"
+   ]
+  },
+  "p-victorinus-of-pettau": {
+   "name": "Victorinus of Pettau",
+   "d": "d. 304 · Bishop of Poetovio and martyr",
+   "sum": "The earliest Latin commentator on Scripture whose work survives; killed in the Great Persecution.",
+   "img": "",
+   "link": "iv-1",
+   "b": null,
+   "dd": 304,
+   "roles": [
+    "bishop",
+    "martyr"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Commentary on the Apocalypse",
+    "On the Making of the World"
+   ],
+   "ep": [
+    "iv-1"
+   ]
+  },
+  "p-peter-of-alexandria": {
+   "name": "Peter of Alexandria",
+   "d": "d. 311 · Bishop of Alexandria from 300",
+   "sum": "Set the terms for readmitting the lapsed, and was beheaded at the end of the Great Persecution: “the seal of the martyrs”.",
+   "img": "",
+   "link": "iv-1",
+   "b": null,
+   "dd": 311,
+   "roles": [
+    "bishop",
+    "martyr"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Canonical Letter (on the lapsed)"
+   ],
+   "ep": [
+    "iv-1",
+    "iv-9"
+   ]
+  },
+  "p-arnobius-of-sicca": {
+   "name": "Arnobius of Sicca",
+   "d": "d. c. 330 · Rhetor and apologist",
+   "sum": "A North African teacher of Lactantius who wrote seven books against the pagans soon after his conversion.",
+   "img": "",
+   "link": "iv-1",
+   "b": null,
+   "dd": 330,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Against the Pagans"
+   ],
+   "ep": [
+    "iv-1"
+   ]
+  },
+  "p-cyril-of-jerusalem": {
+   "name": "Cyril of Jerusalem",
+   "d": "c. 313–386 · Bishop of Jerusalem from c. 350",
+   "sum": "His lectures to those preparing for baptism describe the faith and rites of the Holy City; exiled three times, he was at Constantinople in 381. A Doctor of the Church.",
+   "img": "",
+   "link": "iv-7",
+   "b": 313,
+   "dd": 386,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Catechetical Lectures",
+    "Mystagogical Catecheses (attribution debated)",
+    "Letter to Constantius"
+   ],
+   "ep": [
+    "iv-7"
+   ]
+  },
+  "p-jacob-of-nisibis": {
+   "name": "Jacob of Nisibis",
+   "d": "d. 338 · Bishop of Nisibis",
+   "sum": "Bishop at Nicaea in 325, teacher of Ephrem, and remembered for the defence of Nisibis against the Persians.",
+   "img": "",
+   "link": "iii-10",
+   "b": null,
+   "dd": 338,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iii-10"
+   ]
+  },
+  "p-eustathius-of-antioch": {
+   "name": "Eustathius of Antioch",
+   "d": "d. before 337 · Bishop of Antioch",
+   "sum": "A leader of the anti-Arian side at Nicaea, deposed about 327; his loyal followers kept a separate church in Antioch for decades.",
+   "img": "",
+   "link": "iv-7",
+   "b": null,
+   "dd": 337,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On the Witch of Endor, against Origen"
+   ],
+   "ep": [
+    "iv-6",
+    "iv-7",
+    "vi-1"
+   ]
+  },
+  "p-didymus-the-blind": {
+   "name": "Didymus the Blind",
+   "d": "c. 313–398 · Teacher at Alexandria",
+   "sum": "Blind from childhood, he taught Scripture in Alexandria for half a century; Jerome and Rufinus heard him. Condemned with Origen in 553.",
+   "img": "",
+   "link": "iv-8",
+   "b": 313,
+   "dd": 398,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On the Holy Spirit",
+    "Commentaries on Zechariah and Genesis (found at Tura, 1941)"
+   ],
+   "ep": [
+    "iv-8"
+   ]
+  },
+  "p-serapion-of-thmuis": {
+   "name": "Serapion of Thmuis",
+   "d": "d. after 362 · Bishop of Thmuis",
+   "sum": "Monk and friend of Antony and Athanasius; a prayer book of the Egyptian church bears his name.",
+   "img": "",
+   "link": "iv-7",
+   "b": null,
+   "dd": 362,
+   "roles": [
+    "bishop",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Euchologion (Sacramentary)",
+    "Against the Manichees"
+   ],
+   "ep": [
+    "iv-7"
+   ]
+  },
+  "p-epiphanius-of-salamis": {
+   "name": "Epiphanius of Salamis",
+   "d": "c. 315–403 · Bishop of Salamis in Cyprus",
+   "sum": "A Palestinian monk whose “medicine chest” catalogues eighty heresies; a fierce opponent of Origen’s followers.",
+   "img": "",
+   "link": "iv-9",
+   "b": 315,
+   "dd": 403,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Panarion",
+    "Ancoratus",
+    "On Weights and Measures"
+   ],
+   "ep": [
+    "ii-7",
+    "iv-9"
+   ]
+  },
+  "p-amphilochius-of-iconium": {
+   "name": "Amphilochius of Iconium",
+   "d": "c. 340 – after 394 · Bishop of Iconium",
+   "sum": "Cousin of Gregory of Nazianzus and friend of Basil, who wrote On the Holy Spirit for him.",
+   "img": "",
+   "link": "iv-8",
+   "b": 340,
+   "dd": 394,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Iambics to Seleucus (with a list of the canon)",
+    "Synodical Letter on the Holy Spirit"
+   ],
+   "ep": [
+    "iv-8"
+   ]
+  },
+  "p-diodore-of-tarsus": {
+   "name": "Diodore of Tarsus",
+   "d": "d. c. 390 · Bishop of Tarsus",
+   "sum": "Head of the Antiochene school of plain-sense exegesis and teacher of Chrysostom and Theodore of Mopsuestia.",
+   "img": "",
+   "link": "iv-9",
+   "b": null,
+   "dd": 390,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Commentary on the Psalms (in part)"
+   ],
+   "ep": [
+    "iv-9",
+    "iv-11"
+   ]
+  },
+  "p-isidore-of-pelusium": {
+   "name": "Isidore of Pelusium",
+   "d": "d. c. 450 · Monk",
+   "sum": "An Egyptian ascetic whose two thousand letters advise bishops, emperors and monks, Cyril of Alexandria among them.",
+   "img": "",
+   "link": "iv-11",
+   "b": null,
+   "dd": 450,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Letters"
+   ],
+   "ep": [
+    "iv-11"
+   ]
+  },
+  "p-proclus-of-constantinople": {
+   "name": "Proclus of Constantinople",
+   "d": "d. 446 · Archbishop of Constantinople 434–446",
+   "sum": "His sermon on the Theotokos, preached before Nestorius in 428 or 429, opened the controversy that led to Ephesus.",
+   "img": "",
+   "link": "iv-11",
+   "b": null,
+   "dd": 446,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Homily on the Theotokos",
+    "Tome to the Armenians"
+   ],
+   "ep": [
+    "iv-11"
+   ]
+  },
+  "p-diadochus-of-photice": {
+   "name": "Diadochus of Photice",
+   "d": "c. 400 – c. 486 · Bishop of Photice in Epirus",
+   "sum": "His hundred chapters on spiritual knowledge teach the prayer of the name of Jesus; they open the Philokalia’s fifth-century writers.",
+   "img": "",
+   "link": "iv-12",
+   "b": 400,
+   "dd": 486,
+   "roles": [
+    "bishop",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On Spiritual Knowledge and Discrimination (One Hundred Chapters)",
+    "Sermon on the Ascension"
+   ],
+   "ep": [
+    "iv-12"
+   ]
+  },
+  "p-pseudo-dionysius": {
+   "name": "Dionysius the Areopagite (Pseudo-)",
+   "d": "c. 500 · Syrian mystical theologian",
+   "sum": "An unknown writer under the name of Paul’s Athenian convert (Acts 17:34), whose hierarchies and “negative theology” shaped East and West alike.",
+   "img": "",
+   "link": "v-2",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "The Divine Names",
+    "The Mystical Theology",
+    "The Celestial Hierarchy",
+    "The Ecclesiastical Hierarchy",
+    "Letters"
+   ],
+   "ep": [
+    "v-2"
+   ]
+  },
+  "p-romanos-the-melodist": {
+   "name": "Romanos the Melodist",
+   "d": "c. 490 – c. 556 · Hymnographer",
+   "sum": "A deacon from Emesa at Constantinople, the master of the kontakion, the sung verse sermon; his Christmas hymn is still sung.",
+   "img": "",
+   "link": "vi-5",
+   "b": 490,
+   "dd": 556,
+   "roles": [
+    "other"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Kontakia (On the Nativity, On Judas, On the Second Coming)"
+   ],
+   "ep": [
+    "vi-5"
+   ]
+  },
+  "p-leontius-of-byzantium": {
+   "name": "Leontius of Byzantium",
+   "d": "c. 485 – c. 543 · Monk and theologian",
+   "sum": "Defended Chalcedon with the philosophy of his day: Christ’s human nature exists “in” the Word (enhypostatos).",
+   "img": "",
+   "link": "vi-5",
+   "b": 485,
+   "dd": 543,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Against the Nestorians and Eutychians"
+   ],
+   "ep": [
+    "vi-5"
+   ]
+  },
+  "p-john-climacus": {
+   "name": "John Climacus",
+   "d": "c. 579 – c. 649 · Abbot of Sinai",
+   "sum": "His Ladder of thirty steps to God is read in Orthodox monasteries every Lent; the fourth Sunday of Lent is his.",
+   "img": "",
+   "link": "iv-10",
+   "b": 579,
+   "dd": 649,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "The Ladder of Divine Ascent",
+    "To the Shepherd"
+   ],
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-sophronius-of-jerusalem": {
+   "name": "Sophronius of Jerusalem",
+   "d": "c. 560–638 · Patriarch of Jerusalem from 634",
+   "sum": "A monk who opposed the Monothelete compromise and handed Jerusalem to the Caliph Umar in 637 or 638.",
+   "img": "",
+   "link": "vi-6",
+   "b": 560,
+   "dd": 638,
+   "roles": [
+    "bishop",
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Synodical Letter",
+    "Life of Mary of Egypt",
+    "Christmas sermon (634)"
+   ],
+   "ep": [
+    "vi-6"
+   ]
+  },
+  "p-andrew-of-crete": {
+   "name": "Andrew of Crete",
+   "d": "c. 660–740 · Archbishop of Gortyna in Crete",
+   "sum": "Wrote the Great Canon of repentance, sung in the first week of Great Lent and on Thursday of the fifth week.",
+   "img": "",
+   "link": "viii-3",
+   "b": 660,
+   "dd": 740,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "The Great Canon",
+    "Homilies on the feasts of the Theotokos"
+   ],
+   "ep": [
+    "viii-3"
+   ]
+  },
+  "p-germanus-of-constantinople": {
+   "name": "Germanus I of Constantinople",
+   "d": "c. 650 – c. 733 · Patriarch 715–730",
+   "sum": "Resigned rather than accept Leo III’s ban on icons; his commentary explains the Divine Liturgy for centuries of Byzantines.",
+   "img": "",
+   "link": "viii-3",
+   "b": 650,
+   "dd": 733,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Ecclesiastical History and Mystical Contemplation (on the Liturgy)",
+    "Homilies on the Theotokos"
+   ],
+   "ep": [
+    "viii-3"
+   ]
+  },
+  "p-symeon-the-new-theologian": {
+   "name": "Symeon the New Theologian",
+   "d": "949–1022 · Abbot of St Mamas, Constantinople",
+   "sum": "Taught that the vision of God’s uncreated light is for every Christian, not only the saints of old.",
+   "img": "",
+   "link": "ix-1",
+   "b": 949,
+   "dd": 1022,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Orthodox",
+   "wk": [
+    "Hymns of Divine Love",
+    "Catecheses",
+    "Theological and Ethical Discourses"
+   ],
+   "ep": [
+    "ix-1"
+   ]
+  },
+  "p-theophylact-of-ohrid": {
+   "name": "Theophylact of Ohrid",
+   "d": "c. 1050 – after 1107 · Archbishop of Ohrid",
+   "sum": "A Byzantine scholar sent to the Bulgarians, whose clear commentaries on the New Testament are still read; he counselled moderation over the Filioque.",
+   "img": "",
+   "link": "ix-3",
+   "b": 1050,
+   "dd": 1107,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Orthodox",
+   "wk": [
+    "Commentaries on the Gospels, Acts and Epistles",
+    "On the Errors of the Latins"
+   ],
+   "ep": [
+    "ix-3"
+   ]
+  },
+  "p-nicholas-cabasilas": {
+   "name": "Nicholas Cabasilas",
+   "d": "c. 1322 – c. 1392 · Lay theologian",
+   "sum": "A Byzantine layman who wrote that the sacraments are the life of Christ in us; a saint of the Orthodox Church since 1983.",
+   "img": "",
+   "link": "ix-4",
+   "b": 1322,
+   "dd": 1392,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Orthodox",
+   "wk": [
+    "The Life in Christ",
+    "Commentary on the Divine Liturgy"
+   ],
+   "ep": [
+    "ix-4"
+   ]
+  },
+  "p-paul-of-thebes": {
+   "name": "Paul of Thebes",
+   "d": "d. c. 341 · Hermit",
+   "sum": "Jerome’s “first hermit”, said to have lived ninety years in the Egyptian desert; Antony buried him.",
+   "img": "",
+   "link": "iv-10",
+   "b": null,
+   "dd": 341,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-macarius-of-egypt": {
+   "name": "Macarius of Egypt",
+   "d": "c. 300–391 · Desert father of Scetis",
+   "sum": "Macarius the Great, a founder of the monks of Scetis (Wadi el-Natrun); fifty spiritual homilies were long read under his name.",
+   "img": "",
+   "link": "iv-10",
+   "b": 300,
+   "dd": 391,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-syncletica": {
+   "name": "Syncletica of Alexandria",
+   "d": "c. 270 – c. 350 · Desert mother",
+   "sum": "Gave her wealth away and lived in a tomb outside Alexandria; her sayings stand beside the fathers’ in the Apophthegmata.",
+   "img": "",
+   "link": "iv-10",
+   "b": 270,
+   "dd": 350,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-hilarion": {
+   "name": "Hilarion",
+   "d": "c. 291–371 · Hermit",
+   "sum": "Antony’s disciple who brought the monastic life to Palestine, near Gaza; Jerome wrote his life.",
+   "img": "",
+   "link": "iv-10",
+   "b": 291,
+   "dd": 371,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-moses-the-black": {
+   "name": "Moses the Black",
+   "d": "c. 330–405 · Monk of Scetis",
+   "sum": "A former robber who became a priest of Scetis, and was killed by raiders, refusing to defend himself.",
+   "img": "",
+   "link": "iv-10",
+   "b": 330,
+   "dd": 405,
+   "roles": [
+    "monk",
+    "martyr"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-arsenius-the-great": {
+   "name": "Arsenius the Great",
+   "d": "c. 354 – c. 449 · Monk of Scetis",
+   "sum": "A Roman senator and tutor at the imperial court who fled to the desert: “Flee, be silent, pray.”",
+   "img": "",
+   "link": "iv-10",
+   "b": 354,
+   "dd": 449,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-poemen": {
+   "name": "Poemen",
+   "d": "c. 340 – c. 450 · Desert father",
+   "sum": "Abba Poemen, “the shepherd”: more sayings of the desert are his than any other father’s.",
+   "img": "",
+   "link": "iv-10",
+   "b": 340,
+   "dd": 450,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-mary-of-egypt": {
+   "name": "Mary of Egypt",
+   "d": "c. 344 – c. 421 (trad.) · Penitent hermit",
+   "sum": "A woman of Alexandria who, by her Life, turned from her old life at the Holy Sepulchre and lived alone across the Jordan; Orthodox Christians keep the fifth Sunday of Lent for her.",
+   "img": "",
+   "link": "iv-10",
+   "b": 344,
+   "dd": 421,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-simeon-stylites": {
+   "name": "Simeon Stylites",
+   "d": "c. 390–459 · Pillar saint",
+   "sum": "Lived thirty-seven years on a pillar near Aleppo, preaching and judging disputes; pilgrims came from Britain to Persia.",
+   "img": "",
+   "link": "iv-10",
+   "b": 390,
+   "dd": 459,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-dorotheus-of-gaza": {
+   "name": "Dorotheus of Gaza",
+   "d": "c. 505 – c. 565 · Abbot near Gaza",
+   "sum": "His talks to his monks on humility and obedience are among the most read books of Orthodox spirituality.",
+   "img": "",
+   "link": "iv-10",
+   "b": 505,
+   "dd": 565,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Discourses and Sayings (Instructions)"
+   ],
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-john-moschus": {
+   "name": "John Moschus",
+   "d": "c. 550–619 · Monk and traveller",
+   "sum": "Collected the stories of the monks of Palestine, Egypt and Sinai before the Persian and Arab conquests.",
+   "img": "",
+   "link": "iv-10",
+   "b": 550,
+   "dd": 619,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "The Spiritual Meadow"
+   ],
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-narsai": {
+   "name": "Narsai",
+   "d": "c. 399 – c. 502 · Head of the School of Nisibis",
+   "sum": "The great teacher of the Church of the East, “the Harp of the Spirit”, whose verse homilies shaped its theology and liturgy.",
+   "img": "",
+   "link": "v-1",
+   "b": 399,
+   "dd": 502,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Church of the East",
+   "wk": [
+    "Metrical homilies (memre)",
+    "Liturgical homilies"
+   ],
+   "ep": [
+    "v-1"
+   ]
+  },
+  "p-isaac-of-nineveh": {
+   "name": "Isaac of Nineveh (Isaac the Syrian)",
+   "d": "c. 613 – c. 700 · Bishop and hermit",
+   "sum": "A bishop of the Church of the East who returned to solitude; his homilies on prayer and God’s mercy, translated into Greek, are read in every Eastern church.",
+   "img": "",
+   "link": "v-1",
+   "b": 613,
+   "dd": 700,
+   "roles": [
+    "bishop",
+    "monk"
+   ],
+   "trad": "Church of the East",
+   "wk": [
+    "Ascetical Homilies (First and Second Parts)"
+   ],
+   "ep": [
+    "v-1"
+   ]
+  },
+  "p-jacob-of-serugh": {
+   "name": "Jacob of Serugh",
+   "d": "c. 451–521 · Bishop of Batnan",
+   "sum": "“The flute of the Holy Spirit”: more than seven hundred verse homilies in Syriac, sung in the Syriac Orthodox and Maronite churches.",
+   "img": "",
+   "link": "xiii-5",
+   "b": 451,
+   "dd": 521,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Metrical homilies (memre)",
+    "Letters"
+   ],
+   "ep": [
+    "xiii-5"
+   ]
+  },
+  "p-philoxenus-of-mabbug": {
+   "name": "Philoxenus of Mabbug",
+   "d": "c. 440–523 · Bishop of Mabbug (Hierapolis)",
+   "sum": "A leading Syriac opponent of Chalcedon; he had the New Testament translated afresh from the Greek in 508.",
+   "img": "",
+   "link": "v-2",
+   "b": 440,
+   "dd": 523,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Discourses on the Christian Life",
+    "The Philoxenian version of the New Testament"
+   ],
+   "ep": [
+    "v-2"
+   ]
+  },
+  "p-john-of-ephesus": {
+   "name": "John of Ephesus",
+   "d": "c. 507 – c. 588 · Bishop and historian",
+   "sum": "A Syriac Orthodox bishop who converted thousands of pagans in Asia Minor for Justinian and wrote the history of his persecuted church.",
+   "img": "",
+   "link": "v-2",
+   "b": 507,
+   "dd": 588,
+   "roles": [
+    "bishop",
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Ecclesiastical History",
+    "Lives of the Eastern Saints"
+   ],
+   "ep": [
+    "v-2"
+   ]
+  },
+  "p-shenoute-of-atripe": {
+   "name": "Shenoute of Atripe",
+   "d": "c. 348 – c. 465 · Abbot of the White Monastery",
+   "sum": "Ruled thousands of monks and nuns near Sohag; the greatest writer in Coptic. He went with Cyril to Ephesus in 431.",
+   "img": "",
+   "link": "iv-11",
+   "b": 348,
+   "dd": 465,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Canons",
+    "Discourses"
+   ],
+   "ep": [
+    "iv-10",
+    "iv-11"
+   ]
+  },
+  "p-gregory-of-narek": {
+   "name": "Gregory of Narek",
+   "d": "c. 951–1003 · Monk and poet",
+   "sum": "The Armenian Church’s great mystical poet; his Book of Lamentations is a prayer book in every Armenian home. A Doctor of the Church since 2015.",
+   "img": "",
+   "link": "xiii-4",
+   "b": 951,
+   "dd": 1003,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Oriental Orthodox",
+   "wk": [
+    "Book of Lamentations (Narek)",
+    "Commentary on the Song of Songs",
+    "Odes (tagher)"
+   ],
+   "ep": [
+    "xiii-4"
+   ]
+  },
+  "p-yared": {
+   "name": "Yared",
+   "d": "505–571 · Ethiopian hymnographer",
+   "sum": "Gave the Ethiopian church its chant and its hymnal, the Deggwa, in the three modes it still sings.",
+   "img": "",
+   "link": "xiii-4",
+   "b": 505,
+   "dd": 571,
+   "roles": [
+    "other"
+   ],
+   "trad": "Oriental Orthodox",
+   "wk": [
+    "Deggwa (the hymnary)",
+    "Me’eraf, Zimmare and Mewaset"
+   ],
+   "ep": [
+    "xiii-4"
+   ]
+  },
+  "p-marius-victorinus": {
+   "name": "Marius Victorinus",
+   "d": "c. 290 – after 363 · Rhetor and theologian",
+   "sum": "A famous pagan teacher at Rome whose public conversion (Augustine, Confessions VIII) was a sensation; he wrote against the Arians in Neoplatonic terms.",
+   "img": "",
+   "link": "iv-7",
+   "b": 290,
+   "dd": 363,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Against Arius",
+    "Hymns on the Trinity",
+    "Commentaries on Paul"
+   ],
+   "ep": [
+    "iv-7"
+   ]
+  },
+  "p-optatus-of-milevis": {
+   "name": "Optatus of Milevis",
+   "d": "fl. c. 370 · Bishop of Milevis",
+   "sum": "The first Catholic answer to the Donatists, arguing from communion with the see of Peter.",
+   "img": "",
+   "link": "iv-4",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Against Parmenian the Donatist"
+   ],
+   "ep": [
+    "iv-4"
+   ]
+  },
+  "p-rufinus-of-aquileia": {
+   "name": "Rufinus of Aquileia",
+   "d": "c. 345–411 · Monk and translator",
+   "sum": "Jerome’s friend turned enemy, who translated Origen and Eusebius into Latin and continued Eusebius’ history.",
+   "img": "",
+   "link": "iv-9",
+   "b": 345,
+   "dd": 411,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Ecclesiastical History (books 10–11)",
+    "Commentary on the Apostles’ Creed",
+    "Latin translations of Origen"
+   ],
+   "ep": [
+    "iv-9"
+   ]
+  },
+  "p-prudentius": {
+   "name": "Prudentius",
+   "d": "348 – after 405 · Latin Christian poet",
+   "sum": "A Spanish official who gave up office to write Christian verse; his hymns are still sung, among them “Of the Father’s love begotten”.",
+   "img": "",
+   "link": "iv-9",
+   "b": 348,
+   "dd": 405,
+   "roles": [
+    "other"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Cathemerinon",
+    "Psychomachia",
+    "Peristephanon"
+   ],
+   "ep": [
+    "iv-9"
+   ]
+  },
+  "p-paulinus-of-nola": {
+   "name": "Paulinus of Nola",
+   "d": "c. 354–431 · Bishop of Nola",
+   "sum": "A rich senator who gave away his fortune with his wife Therasia to serve the shrine of St Felix; friend of Augustine and Martin.",
+   "img": "",
+   "link": "iv-10",
+   "b": 354,
+   "dd": 431,
+   "roles": [
+    "bishop",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Poems (Natalicia for St Felix)",
+    "Letters"
+   ],
+   "ep": [
+    "iv-10"
+   ]
+  },
+  "p-vincent-of-lerins": {
+   "name": "Vincent of Lérins",
+   "d": "d. before 450 · Monk of Lérins",
+   "sum": "Gave the classic test of tradition: what has been believed everywhere, always and by all.",
+   "img": "",
+   "link": "iv-12",
+   "b": null,
+   "dd": 450,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Commonitorium (434)"
+   ],
+   "ep": [
+    "iv-12"
+   ]
+  },
+  "p-prosper-of-aquitaine": {
+   "name": "Prosper of Aquitaine",
+   "d": "c. 390 – c. 455 · Lay theologian",
+   "sum": "Augustine’s champion on grace, and the source of the rule that the law of prayer sets the law of belief.",
+   "img": "",
+   "link": "iv-12",
+   "b": 390,
+   "dd": 455,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On the Call of All Nations",
+    "Chronicle",
+    "Sentences from Augustine"
+   ],
+   "ep": [
+    "iv-12"
+   ]
+  },
+  "p-peter-chrysologus": {
+   "name": "Peter Chrysologus",
+   "d": "c. 380–450 · Archbishop of Ravenna",
+   "sum": "“Golden-worded” preacher of the imperial capital; he urged Eutyches to obey the Bishop of Rome. A Doctor of the Church.",
+   "img": "",
+   "link": "iv-12",
+   "b": 380,
+   "dd": 450,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Sermons (some 180)",
+    "Letter to Eutyches (449)"
+   ],
+   "ep": [
+    "iv-12"
+   ]
+  },
+  "p-patrick": {
+   "name": "Patrick",
+   "d": "5th century · Apostle of Ireland",
+   "sum": "A Briton carried off as a slave to Ireland, who returned as its bishop; his own Confession is the only sure source for his life.",
+   "img": "",
+   "link": "iii-10",
+   "b": null,
+   "dd": null,
+   "roles": [
+    "bishop",
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Confession",
+    "Letter to the Soldiers of Coroticus"
+   ],
+   "ep": [
+    "iii-10"
+   ]
+  },
+  "p-fulgentius-of-ruspe": {
+   "name": "Fulgentius of Ruspe",
+   "d": "c. 467–533 · Bishop of Ruspe",
+   "sum": "An African monk-bishop, twice exiled by the Arian Vandals, who restated Augustine on grace and the Trinity.",
+   "img": "",
+   "link": "viii-1",
+   "b": 467,
+   "dd": 533,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On the Faith, to Peter",
+    "To Monimus"
+   ],
+   "ep": [
+    "viii-1"
+   ]
+  },
+  "p-caesarius-of-arles": {
+   "name": "Caesarius of Arles",
+   "d": "c. 470–542 · Bishop of Arles",
+   "sum": "Preached in plain Latin to the people of Gaul, presided over the Council of Orange (529), and wrote the first Western rule for nuns.",
+   "img": "",
+   "link": "viii-1",
+   "b": 470,
+   "dd": 542,
+   "roles": [
+    "bishop",
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Sermons",
+    "Rule for Nuns",
+    "Rule for Monks"
+   ],
+   "ep": [
+    "viii-1"
+   ]
+  },
+  "p-boethius": {
+   "name": "Boethius",
+   "d": "c. 477–524 · Roman statesman and philosopher",
+   "sum": "Translated Aristotle into Latin and wrote the Consolation of Philosophy in prison before Theodoric had him executed.",
+   "img": "",
+   "link": "viii-1",
+   "b": 477,
+   "dd": 524,
+   "roles": [
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "The Consolation of Philosophy",
+    "Theological Tractates (On the Trinity)"
+   ],
+   "ep": [
+    "viii-1"
+   ]
+  },
+  "p-cassiodorus": {
+   "name": "Cassiodorus",
+   "d": "c. 485 – c. 585 · Statesman and monk",
+   "sum": "Minister of the Gothic kings who founded Vivarium, a monastery of scholars and copyists that saved books for the Middle Ages.",
+   "img": "",
+   "link": "viii-1",
+   "b": 485,
+   "dd": 585,
+   "roles": [
+    "monk"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Institutions of Divine and Secular Learning",
+    "Exposition of the Psalms",
+    "Variae"
+   ],
+   "ep": [
+    "viii-1",
+    "p4-k"
+   ]
+  },
+  "p-gregory-of-tours": {
+   "name": "Gregory of Tours",
+   "d": "538–594 · Bishop of Tours",
+   "sum": "The historian of the Franks, from Clovis’ baptism to his own day.",
+   "img": "",
+   "link": "viii-2",
+   "b": 538,
+   "dd": 594,
+   "roles": [
+    "bishop"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Ten Books of Histories (History of the Franks)",
+    "Books of Miracles"
+   ],
+   "ep": [
+    "viii-2"
+   ]
+  },
+  "p-columbanus": {
+   "name": "Columbanus",
+   "d": "c. 543–615 · Irish missionary abbot",
+   "sum": "Founded Luxeuil and Bobbio and carried Irish penance and the Irish Easter reckoning across Gaul to Italy.",
+   "img": "",
+   "link": "viii-4",
+   "b": 543,
+   "dd": 615,
+   "roles": [
+    "monk",
+    "missionary"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Monastic Rule",
+    "Penitential",
+    "Letters"
+   ],
+   "ep": [
+    "viii-4"
+   ]
+  },
+  "p-isidore-of-seville": {
+   "name": "Isidore of Seville",
+   "d": "c. 560–636 · Archbishop of Seville",
+   "sum": "The last of the Latin Fathers; his Etymologies gathered ancient learning into one encyclopaedia for the Middle Ages. A Doctor of the Church.",
+   "img": "",
+   "link": "viii-1",
+   "b": 560,
+   "dd": 636,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Etymologies",
+    "On Ecclesiastical Offices",
+    "Sentences",
+    "History of the Goths"
+   ],
+   "ep": [
+    "viii-1"
+   ]
+  },
+  "p-bede": {
+   "name": "Bede",
+   "d": "673–735 · Monk of Jarrow",
+   "sum": "“The Venerable”: historian of the English church and master of the reckoning of Easter, who made dating from the birth of Christ (AD) common. A Doctor of the Church.",
+   "img": "",
+   "link": "viii-4",
+   "b": 673,
+   "dd": 735,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Ecclesiastical History of the English People (731)",
+    "The Reckoning of Time",
+    "Commentaries on Scripture"
+   ],
+   "ep": [
+    "viii-4"
+   ]
+  },
+  "p-alcuin-of-york": {
+   "name": "Alcuin of York",
+   "d": "c. 735–804 · Scholar and abbot of Tours",
+   "sum": "Head of Charlemagne’s palace school, reviser of the Latin Bible and of the Western liturgy.",
+   "img": "",
+   "link": "viii-2",
+   "b": 735,
+   "dd": 804,
+   "roles": [
+    "monk",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "Revision of the Vulgate",
+    "On the Faith of the Holy Trinity",
+    "Letters"
+   ],
+   "ep": [
+    "viii-2"
+   ]
+  },
+  "p-rabanus-maurus": {
+   "name": "Rabanus Maurus",
+   "d": "c. 780–856 · Archbishop of Mainz",
+   "sum": "Alcuin’s pupil, “the teacher of Germany”, who commented on nearly every book of the Bible.",
+   "img": "",
+   "link": "viii-2",
+   "b": 780,
+   "dd": 856,
+   "roles": [
+    "bishop",
+    "theologian"
+   ],
+   "trad": "Early Church",
+   "wk": [
+    "On the Education of Clergy",
+    "On the Nature of Things",
+    "In Praise of the Holy Cross",
+    "Veni Creator Spiritus (attributed)"
+   ],
+   "ep": [
+    "viii-2"
    ]
   }
  },

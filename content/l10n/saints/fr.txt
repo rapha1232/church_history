@@ -1149,3 +1149,699 @@ ff4ef33b | Filseta : l’Assomption de Marie
 
 # R = Roman (General Roman Calendar, 1969 revision); B = Byzantine (Eastern Orthodox and Byzantine Catholic, fixed feasts by the Church calendar); A = Anglican (Church of England, Common Worship); M = Maronite (Syro-Antiochene, propers of the Maronite Church). Many Orthodox churches (Russia, Serbia, Georgia, Jerusalem, Mount Athos) keep the older Julian reckoning, so their feasts fall 13 days later on the civil calendar between 1901 and 2099. C = Coptic and T = Ethiopian (the Alexandrian calendar of thirteen months, whose year begins on 11 September, or 12 September before a Gregorian leap year; Easter by the Julian reckoning). H = Armenian Apostolic (Gregorian calendar; Nativity and Theophany together on 6 January; many feasts fall on a Sunday or another weekday and move from year to year).
 4e6953f7 | R = romain (Calendrier romain général, révision de 1969) ; B = byzantin (orthodoxes orientaux et catholiques byzantins, fêtes fixes selon le calendrier de l’Église) ; A = anglican (Église d’Angleterre, Common Worship) ; M = maronite (syro-antiochien, propre de l’Église maronite). De nombreuses Églises orthodoxes (Russie, Serbie, Géorgie, Jérusalem, Mont Athos) gardent l’ancien comput julien, de sorte que leurs fêtes tombent 13 jours plus tard dans le calendrier civil entre 1901 et 2099. C = copte et T = éthiopien (le calendrier alexandrin de treize mois, dont l’année commence le 11 septembre, ou le 12 septembre avant une année bissextile grégorienne ; Pâques selon le comput julien). H = arménien apostolique (calendrier grégorien ; Nativité et Théophanie ensemble le 6 janvier ; beaucoup de fêtes tombent un dimanche ou un autre jour de la semaine et changent d’une année à l’autre).
+
+# The Most Holy Name of Jesus
+a1a19750 | Le Très Saint Nom de Jésus
+
+# Syncletica of Alexandria; Eve of Theophany
+58b907cd | Syncléthique d’Alexandrie ; veille de la Théophanie
+
+# Raymond of Penyafort
+f5ea796c | Raymond de Peñafort
+
+# Synaxis of John the Baptist
+c6085438 | Synaxe de Jean le Baptiste
+
+# William Laud
+be4baa22 | William Laud
+
+# Jacob of Nisibis
+3f6746b6 | Jacques de Nisibe
+
+# Paul of Thebes, the first hermit
+523b1292 | Paul de Thèbes, le premier ermite
+
+# The Veneration of the Chains of Peter
+fd5bcefe | La vénération des chaînes de Pierre
+
+# Macarius of Egypt; Mark of Ephesus
+034a92b3 | Macaire d’Égypte ; Marc d’Éphèse
+
+# Fabian; Sebastian
+4f8162d4 | Fabien ; Sébastien
+
+# Euthymius the Great
+bf1f7c97 | Euthyme le Grand
+
+# Vincent, deacon and martyr
+dde0e4ee | Vincent, diacre et martyr
+
+# Angela Merici
+dbc74090 | Angèle Merici
+
+# Ephrem the Syrian and Isaac the Syrian
+9d159441 | Éphrem le Syrien et Isaac le Syrien
+
+# Charles, King and Martyr
+d299308c | Charles, roi et martyr
+
+# Simeon the God-receiver and Anna the Prophetess
+9902a31d | Syméon qui reçut Dieu et Anne la prophétesse
+
+# Isidore of Pelusium
+a19b3268 | Isidore de Péluse
+
+# Jerome Emiliani; Josephine Bakhita
+e227ca57 | Jérôme Émilien ; Joséphine Bakhita
+
+# Charalampus
+caf70bf0 | Charalampe
+
+# The Seven Holy Founders of the Servite Order
+d385bf63 | Les sept saints fondateurs des Servites
+
+# Theodore the Recruit
+7774e171 | Théodore le Conscrit
+
+# Martin Luther
+7ff73799 | Martin Luther
+
+# Peter Damian
+84eeac05 | Pierre Damien
+
+# The First and Second Finding of the Head of John the Baptist
+8f2331d6 | La première et la deuxième invention du chef de Jean le Baptiste
+
+# Gregory of Narek
+0445cc96 | Grégoire de Narek
+
+# George Herbert
+841cbe75 | George Herbert
+
+# David of Wales
+43d1596b | David de Galles
+
+# Chad
+6c6b1b2b | Chad
+
+# Casimir
+8a7b9ead | Casimir
+
+# John of God
+4bd04eba | Jean de Dieu
+
+# Frances of Rome
+728a2b5f | Françoise Romaine
+
+# Sophronius of Jerusalem
+a42b01c7 | Sophrone de Jérusalem
+
+# Gregory the Dialogist; Symeon the New Theologian
+f5ab1ac3 | Grégoire le Dialogue ; Syméon le Nouveau Théologien
+
+# Alexius, the Man of God
+0c164d0a | Alexis, l’homme de Dieu
+
+# Turibius of Mogrovejo
+b075c9ce | Turibio de Mogrovejo
+
+# Synaxis of the Archangel Gabriel
+d0a70725 | Synaxe de l’archange Gabriel
+
+# John Climacus
+1d38af7d | Jean Climaque
+
+# Mary of Egypt
+b8e398cc | Marie l’Égyptienne
+
+# Francis of Paola
+fb455e2e | François de Paule
+
+# Isidore of Seville
+7d502ea6 | Isidore de Séville
+
+# Vincent Ferrer
+9a619c03 | Vincent Ferrier
+
+# John Baptist de la Salle
+e3d60b6f | Jean-Baptiste de La Salle
+
+# Dietrich Bonhoeffer
+29325d7f | Dietrich Bonhoeffer
+
+# Stanislaus
+c4d35bea | Stanislas
+
+# Martin I
+a1b497d6 | Martin Ier
+
+# Fidelis of Sigmaringen
+0fd8f9e1 | Fidèle de Sigmaringen
+
+# Peter Chanel; Louis Grignion de Montfort
+f7d51119 | Pierre Chanel ; Louis-Marie Grignion de Montfort
+
+# Pius V
+a7ca4840 | Pie V
+
+# James, son of Zebedee
+c6853111 | Jacques, fils de Zébédée
+
+# Joseph the Worker
+7cfef0b5 | Joseph travailleur
+
+# Arsenius the Great
+89eb3ab2 | Arsène le Grand
+
+# Translation of the relics of Nicholas
+da882a20 | Translation des reliques de Nicolas
+
+# John of Ávila
+9fefb736 | Jean d’Avila
+
+# Nereus and Achilleus; Pancras
+3b7432c2 | Nérée et Achille ; Pancrace
+
+# Epiphanius of Salamis and Germanus of Constantinople
+4e3133c8 | Épiphane de Salamine et Germain de Constantinople
+
+# Our Lady of Fatima
+f4a58ac0 | Notre-Dame de Fátima
+
+# Pachomius the Great
+6ce77b43 | Pacôme le Grand
+
+# John I
+efe176ba | Jean Ier
+
+# Dunstan
+93a3423a | Dunstan
+
+# Bernardine of Siena
+36d16c86 | Bernardin de Sienne
+
+# Alcuin of York
+3951cb3e | Alcuin d’York
+
+# Christopher Magallanes and companions
+080a7531 | Christophe Magallanes et ses compagnons
+
+# Rita of Cascia
+fe3795fd | Rita de Cascia
+
+# Aldersgate Day: John Wesley’s heart “strangely warmed”
+d95eb8c9 | Jour d’Aldersgate : le cœur de John Wesley « étrangement réchauffé »
+
+# Gregory VII; Mary Magdalene de’ Pazzi
+7bfd2dfd | Grégoire VII ; Marie-Madeleine de Pazzi
+
+# John Calvin
+dadd4193 | Jean Calvin
+
+# Marcellinus and Peter
+08201ca4 | Marcellin et Pierre
+
+# Norbert
+bb4a004f | Norbert
+
+# Columba
+11f09565 | Columba
+
+# Romuald
+7cd886d1 | Romuald
+
+# Methodius of Olympus
+2e707fba | Méthode d’Olympe
+
+# Aloysius Gonzaga
+9df9345d | Louis de Gonzague
+
+# Paulinus of Nola
+5d2afbad | Paulin de Nole
+
+# Presentation of the Augsburg Confession
+9fe44aa2 | Présentation de la Confession d’Augsbourg
+
+# Elizabeth of Portugal
+d8cbc50d | Élisabeth de Portugal
+
+# Andrew of Crete
+ca195c0f | André de Crète
+
+# Anthony Zaccaria
+35fd7530 | Antoine-Marie Zaccaria
+
+# Athanasius of Athos
+708f44f7 | Athanase l’Athonite
+
+# Maria Goretti
+be79cc7b | Maria Goretti
+
+# Thomas More and John Fisher
+a0b4d4c1 | Thomas More et John Fisher
+
+# Jan Hus
+6f1278b9 | Jan Hus
+
+# Augustine Zhao Rong and companions
+e27297b5 | Augustin Zhao Rong et ses compagnons
+
+# Henry
+226a7752 | Henri
+
+# Camillus de Lellis
+36a0b579 | Camille de Lellis
+
+# Swithun
+19d6addc | Swithun
+
+# Our Lady of Mount Carmel
+8b4c1509 | Notre-Dame du Mont-Carmel
+
+# Apollinaris
+0f8f7e6a | Apollinaire
+
+# Lawrence of Brindisi
+9aa0df14 | Laurent de Brindisi
+
+# Bridget of Sweden
+4ae9101b | Brigitte de Suède
+
+# Panteleimon
+e15f5a70 | Pantéléimon
+
+# Johann Sebastian Bach, George Frideric Handel and Henry Purcell
+ac897eeb | Jean-Sébastien Bach, Georg Friedrich Haendel et Henry Purcell
+
+# Martha, Mary and Lazarus
+0cdfac7f | Marthe, Marie et Lazare
+
+# Peter Chrysologus
+6e2a0f81 | Pierre Chrysologue
+
+# Alphonsus Liguori
+c653f27c | Alphonse de Liguori
+
+# Procession of the Cross; the Dormition Fast begins
+e5c188b5 | Procession de la Croix ; début du jeûne de la Dormition
+
+# Eusebius of Vercelli; Peter Julian Eymard
+684c8db8 | Eusèbe de Verceil ; Pierre-Julien Eymard
+
+# John Vianney
+dfb3dd50 | Jean-Marie Vianney
+
+# Dedication of the Basilica of St Mary Major
+c25cecb9 | Dédicace de la basilique Sainte-Marie-Majeure
+
+# Sixtus II and companions; Cajetan
+03da2105 | Sixte II et ses compagnons ; Gaëtan
+
+# Teresa Benedicta of the Cross (Edith Stein)
+5137bcbd | Thérèse-Bénédicte de la Croix (Edith Stein)
+
+# Matthias the Apostle
+dc33fc66 | Matthias, apôtre
+
+# Jane Frances de Chantal
+1c5dcce9 | Jeanne-Françoise de Chantal
+
+# Pontian and Hippolytus
+acafd622 | Pontien et Hippolyte
+
+# Moravian renewal at Herrnhut (1727)
+db0d4cd2 | Renouveau morave à Herrnhut (1727)
+
+# Maximilian Kolbe
+540adef8 | Maximilien Kolbe
+
+# Stephen of Hungary
+4bd05fb8 | Étienne de Hongrie
+
+# The Image of Christ not made by hands
+be9ff986 | L’image du Christ non faite de main d’homme
+
+# John Eudes
+7db4eccd | Jean Eudes
+
+# Pius X
+68f42b05 | Pie X
+
+# The Queenship of Mary
+27df94dd | La Vierge Marie Reine
+
+# Rose of Lima
+dd921bee | Rose de Lima
+
+# Louis; Joseph Calasanz
+cc9d8b78 | Louis ; Joseph Calasanz
+
+# Poemen the Great
+d083efc4 | Pœmen le Grand
+
+# Moses the Black
+03e16b3f | Moïse l’Éthiopien
+
+# Simeon Stylites
+9bdda27b | Syméon le Stylite
+
+# Zechariah and Elizabeth
+cd504b2d | Zacharie et Élisabeth
+
+# Peter Claver
+3b53ddae | Pierre Claver
+
+# Joachim and Anna
+22957a0d | Joachim et Anne
+
+# The Most Holy Name of Mary
+e24a5eec | Le Saint Nom de Marie
+
+# Our Lady of Sorrows
+f93ee499 | Notre-Dame des Douleurs
+
+# Robert Bellarmine; Hildegard of Bingen
+ea56c45f | Robert Bellarmin ; Hildegarde de Bingen
+
+# Januarius
+6f399d0f | Janvier
+
+# Andrew Kim Taegon, Paul Chong Hasang and companions
+f2f10778 | André Kim Taegon, Paul Chong Hasang et leurs compagnons
+
+# Pius of Pietrelcina (Padre Pio)
+bbe3c7d8 | Pio de Pietrelcina (Padre Pio)
+
+# Thecla, protomartyr among women
+7ef94417 | Thècle, protomartyre
+
+# Lancelot Andrewes
+3fabb869 | Lancelot Andrewes
+
+# Sergius of Radonezh
+6836d289 | Serge de Radonège
+
+# Cosmas and Damian
+affdad39 | Côme et Damien
+
+# Wenceslaus; Lawrence Ruiz and companions
+9b209a09 | Venceslas ; Laurent Ruiz et ses compagnons
+
+# Romanos the Melodist
+5f38c804 | Romanos le Mélode
+
+# The Holy Guardian Angels
+3dc61294 | Les saints anges gardiens
+
+# Dionysius the Areopagite
+a71d6d62 | Denys l’Aréopagite
+
+# Faustina Kowalska
+d4f890e9 | Faustine Kowalska
+
+# Bruno
+8ed1a4fb | Bruno
+
+# Our Lady of the Rosary
+76f03ca7 | Notre-Dame du Rosaire
+
+# Denis and companions; John Leonardi
+57c7cd7e | Denis et ses compagnons ; Jean Léonardi
+
+# James, son of Alphaeus
+d57674b8 | Jacques, fils d’Alphée
+
+# John XXIII
+3ada1db3 | Jean XXIII
+
+# Wilfrid
+0774465c | Wilfrid
+
+# Edward the Confessor
+741bd325 | Édouard le Confesseur
+
+# Callistus I
+60dff6c3 | Calixte Ier
+
+# Hedwig; Margaret Mary Alacoque
+37df52b9 | Hedwige ; Marguerite-Marie Alacoque
+
+# John de Brébeuf, Isaac Jogues and companions; Paul of the Cross
+dd7a3218 | Jean de Brébeuf, Isaac Jogues et leurs compagnons ; Paul de la Croix
+
+# Hilarion the Great
+0f5aafc1 | Hilarion le Grand
+
+# John Paul II
+0168720d | Jean-Paul II
+
+# John of Capistrano
+eb3e8e98 | Jean de Capistran
+
+# Anthony Mary Claret
+f565bde9 | Antoine-Marie Claret
+
+# Demetrius of Thessalonica
+bb7ea4f5 | Démétrios de Thessalonique
+
+# Alfred the Great
+84965a04 | Alfred le Grand
+
+# Reformation Day
+35820d19 | Fête de la Réformation
+
+# Cosmas and Damian, the Unmercenaries
+2daee49d | Côme et Damien, les anargyres
+
+# Martin de Porres
+c87a4556 | Martin de Porres
+
+# Dedication of the Lateran Basilica
+5aa1f826 | Dédicace de la basilique du Latran
+
+# Nectarios of Aegina
+579071d8 | Nectaire d’Égine
+
+# Josaphat
+2bc58527 | Josaphat
+
+# John the Merciful
+26f9def3 | Jean l’Aumônier
+
+# Albert the Great
+bd97c15a | Albert le Grand
+
+# The Nativity Fast begins
+08400745 | Début du jeûne de la Nativité
+
+# Margaret of Scotland
+9571f0a6 | Marguerite d’Écosse
+
+# Elizabeth of Hungary
+86a11c37 | Élisabeth de Hongrie
+
+# Gregory the Wonderworker
+4d38c6b3 | Grégoire le Thaumaturge
+
+# Hugh of Lincoln
+88ce6f9c | Hugues de Lincoln
+
+# Dedication of the Basilicas of Peter and Paul
+c028d44e | Dédicace des basiliques de Pierre et de Paul
+
+# Proclus of Constantinople
+239239ef | Proclus de Constantinople
+
+# Columbanus
+3fe39ba5 | Colomban
+
+# Amphilochius of Iconium; Alexander Nevsky
+508c1f8d | Amphiloque d’Iconium ; Alexandre Nevski
+
+# Andrew Dung-Lac and companions
+9a7d294d | André Dung-Lac et ses compagnons
+
+# Barbara
+e4b60378 | Barbe
+
+# Sabbas the Sanctified
+e8f47a02 | Sabbas le Sanctifié
+
+# Juan Diego
+5a4b8cda | Juan Diego
+
+# Our Lady of Loreto
+0bae1a79 | Notre-Dame de Lorette
+
+# Damasus I
+daadb12c | Damase Ier
+
+# Daniel the Prophet and the Three Holy Youths
+6c4d2a2c | Le prophète Daniel et les trois jeunes gens
+
+# Peter Canisius
+f9ccbbe9 | Pierre Canisius
+
+# John of Kanty
+bfae3061 | Jean de Kenty
+
+# Eve of the Nativity (Paramony)
+a6144318 | Veille de la Nativité (paramonie)
+
+# Synaxis of the Theotokos
+8e0362f0 | Synaxe de la Mère de Dieu
+
+# Sylvester I
+001c1b58 | Sylvestre Ier
+
+# John Wyclif
+f1f0ddc4 | John Wyclif
+
+# Shrove Tuesday
+b4bc7492 | Mardi gras
+
+# Sunday of the Wedding at Cana
+a79b6106 | Dimanche des noces de Cana
+
+# Sunday of the Faithful Departed
+e2e092a3 | Dimanche des fidèles défunts
+
+# Sunday of the Healing of the Leper
+928eb77f | Dimanche de la guérison du lépreux
+
+# Sunday of the Healing of the Haemorrhaging Woman
+d9bf9674 | Dimanche de la guérison de l’hémorroïsse
+
+# Sunday of the Prodigal Son
+f16be10f | Dimanche du fils prodigue
+
+# Sunday of the Healing of the Paralytic
+b29ef2e0 | Dimanche de la guérison du paralytique
+
+# Sunday of the Healing of the Blind Man
+9ede569d | Dimanche de la guérison de l’aveugle
+
+# Laetare Sunday (Fourth Sunday of Lent)
+eaf8f5a9 | Dimanche de Laetare (quatrième dimanche de Carême)
+
+# Mothering Sunday (Fourth Sunday of Lent)
+aeecba07 | Dimanche des mères (quatrième dimanche de Carême)
+
+# Holy Saturday
+73c40ac7 | Samedi saint
+
+# Divine Mercy Sunday
+4741cbd2 | Dimanche de la Divine Miséricorde
+
+# Rogation Sunday
+271d46ff | Dimanche des Rogations
+
+# Rogation Days (Monday to Wednesday before Ascension)
+8fc648bd | Rogations (du lundi au mercredi avant l’Ascension)
+
+# Mary, Mother of the Church
+b01e84b9 | Marie, Mère de l’Église
+
+# The Most Sacred Heart of Jesus
+d8669d96 | Le Sacré-Cœur de Jésus
+
+# The Immaculate Heart of Mary
+fda7c3ed | Le Cœur immaculé de Marie
+
+# Day of Thanksgiving for Holy Communion (Corpus Christi)
+3dce2929 | Action de grâce pour la sainte communion (Fête-Dieu)
+
+# Gaudete Sunday (Third Sunday of Advent)
+95a47d0f | Dimanche de Gaudete (troisième dimanche de l’Avent)
+
+# Sunday of the Publican and the Pharisee
+a9c616d2 | Dimanche du publicain et du pharisien
+
+# Saturday of Souls (Meatfare)
+47a5a4ff | Samedi des âmes (de carnaval)
+
+# Meatfare Sunday: the Last Judgement
+36364056 | Dimanche de carnaval : le Jugement dernier
+
+# Cheesefare Sunday: Forgiveness Sunday
+040fd075 | Dimanche de la tyrophagie : dimanche du pardon
+
+# Second Sunday of Lent: Gregory Palamas
+0c9c124e | Deuxième dimanche du Carême : Grégoire Palamas
+
+# Sunday of the Veneration of the Cross
+e5db39d7 | Dimanche de la vénération de la Croix
+
+# Fourth Sunday of Lent: John Climacus
+fd2b5625 | Quatrième dimanche du Carême : Jean Climaque
+
+# Fifth Sunday of Lent: Mary of Egypt
+56c2c4b0 | Cinquième dimanche du Carême : Marie l’Égyptienne
+
+# Lazarus Saturday
+6fb1d5c7 | Samedi de Lazare
+
+# Great and Holy Thursday
+b44affe1 | Grand et saint jeudi
+
+# Great and Holy Saturday
+b31b418f | Grand et saint samedi
+
+# Thomas Sunday
+c307e4af | Dimanche de Thomas
+
+# Sunday of the Myrrh-bearing Women
+243ba429 | Dimanche des myrophores
+
+# Sunday of the Paralytic
+7ed61db3 | Dimanche du paralytique
+
+# Mid-Pentecost
+9a25598e | Mi-Pentecôte
+
+# Sunday of the Samaritan Woman
+7b1b3429 | Dimanche de la Samaritaine
+
+# Sunday of the Blind Man
+4a9bd4f9 | Dimanche de l’aveugle-né
+
+# Sunday of the Fathers of the First Council of Nicaea
+0a28043a | Dimanche des Pères du Premier Concile de Nicée
+
+# Saturday of Souls (before Pentecost)
+81b53f02 | Samedi des âmes (avant la Pentecôte)
+
+# Monday of the Holy Spirit
+f35cd4a8 | Lundi du Saint-Esprit
+
+# The Apostles’ Fast begins
+bb0e92c0 | Début du jeûne des Apôtres
+
+# Covenant Thursday (Holy Thursday)
+3b15dd8e | Jeudi de l’Alliance (jeudi saint)
+
+# Sunday of the Consecration of the Church: the Maronite year begins
+a4bd83f2 | Dimanche de la Consécration de l’Église : début de l’année maronite
+
+# Sunday of the Renewal of the Church
+296db184 | Dimanche du Renouvellement de l’Église
+
+# Sunday of the Annunciation to Zechariah
+a6b81330 | Dimanche de l’Annonce à Zacharie
+
+# Sunday of the Annunciation to Mary
+120cdc28 | Dimanche de l’Annonciation à Marie
+
+# Sunday of the Visitation
+5d600470 | Dimanche de la Visitation
+
+# Sunday of the Birth of John the Baptist
+706b7230 | Dimanche de la naissance de Jean le Baptiste
+
+# Sunday of the Revelation to Joseph
+28968d77 | Dimanche de la révélation à Joseph
+
+# Sunday of the Genealogy of Jesus
+ff9926e1 | Dimanche de la généalogie de Jésus
+
+# Macarius the Great
+e3d326a6 | Macaire le Grand
+
+# Yared, the hymnographer
+54231cf7 | Yared, l’hymnographe
+
+# Shenoute the Archimandrite
+3ff5881b | Chenouté l’Archimandrite
+
+# The Fast of the Virgin begins
+cab29039 | Début du jeûne de la Vierge

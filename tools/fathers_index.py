@@ -23,7 +23,7 @@ GROUPS = ['law', 'hist', 'wis', 'proph', 'gosp', 'epis', 'dc']
 # the commentary's names → the people directory's ids, where the names differ
 PERSON = {'Gregory the Dialogist': 'p-gregory-i-the-great', 'Cyprian': 'p-cyprian-of-carthage', 'Irenaeus': 'p-irenaeus-of-lyons', 'Hippolytus of Rome': 'p-hippolytus',
           'Origen of Alexandria': 'p-origen', 'Athanasius of Alexandria': 'p-athanasius', 'Leo the Great': 'p-leo-i-the-great', 'John Damascene': 'p-john-of-damascus',
-          'Aphrahat the Persian Sage': 'p-aphrahat'}
+          'Aphrahat the Persian Sage': 'p-aphrahat', 'Theophylact of Ohrid': 'p-theophylact-of-ohrid'}
 # the texts library's author names → the commentary's
 TEXT_AUTHOR = {'Cyprian of Carthage': 'Cyprian', 'Irenaeus of Lyons': 'Irenaeus', 'Aphrahat, “the Persian Sage”': 'Aphrahat the Persian Sage', 'Athanasius of Alexandria': 'Athanasius of Alexandria'}
 NOT_PEOPLE = {'Apostolic Constitutions', 'Glossa Ordinaria', 'Pseudo-Chrysostom', 'Pseudo-Jerome', 'Ancient Greek Expositor', 'Shepherd of Hermas'}

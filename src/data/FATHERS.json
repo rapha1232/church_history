@@ -3061,7 +3061,8 @@
      22,
      1
     ]
-   ]
+   ],
+   "p": "p-dionysius-of-alexandria"
   },
   {
    "id": "victorinus-of-pettau",
@@ -3235,7 +3236,8 @@
      13,
      5
     ]
-   ]
+   ],
+   "p": "p-victorinus-of-pettau"
   },
   {
    "id": "methodius-of-olympus",
@@ -3477,7 +3479,8 @@
      60,
      2
     ]
-   ]
+   ],
+   "p": "p-methodius-of-olympus"
   },
   {
    "id": "peter-of-alexandria",
@@ -3623,7 +3626,8 @@
      17,
      1
     ]
-   ]
+   ],
+   "p": "p-peter-of-alexandria"
   },
   {
    "id": "eusebius-of-caesarea",
@@ -4180,292 +4184,6 @@
    "p": "p-aphrahat",
    "tx": [
     "aphrahat"
-   ]
-  },
-  {
-   "id": "cyril-of-jerusalem",
-   "n": "Cyril of Jerusalem",
-   "c": 261,
-   "d": [
-    "c. 350",
-    "w"
-   ],
-   "y": 350,
-   "bk": [
-    [
-     "GEN",
-     8
-    ],
-    [
-     "EXO",
-     5
-    ],
-    [
-     "LEV",
-     4
-    ],
-    [
-     "NUM",
-     3
-    ],
-    [
-     "DEU",
-     5
-    ],
-    [
-     "JOS",
-     2
-    ],
-    [
-     "1SA",
-     1
-    ],
-    [
-     "2SA",
-     3
-    ],
-    [
-     "1KI",
-     2
-    ],
-    [
-     "2KI",
-     2
-    ],
-    [
-     "JOB",
-     2
-    ],
-    [
-     "PSA",
-     29
-    ],
-    [
-     "PRO",
-     6
-    ],
-    [
-     "ECC",
-     4
-    ],
-    [
-     "SOL",
-     10
-    ],
-    [
-     "ISA",
-     26
-    ],
-    [
-     "JER",
-     5
-    ],
-    [
-     "EZE",
-     6
-    ],
-    [
-     "DAN",
-     14
-    ],
-    [
-     "HOS",
-     3
-    ],
-    [
-     "JOE",
-     1
-    ],
-    [
-     "AMO",
-     2
-    ],
-    [
-     "JON",
-     2
-    ],
-    [
-     "MIC",
-     4
-    ],
-    [
-     "NAH",
-     1
-    ],
-    [
-     "ZEP",
-     1
-    ],
-    [
-     "HAG",
-     2
-    ],
-    [
-     "ZEC",
-     6
-    ],
-    [
-     "MAL",
-     1
-    ],
-    [
-     "WIS",
-     2
-    ],
-    [
-     "SIR",
-     4
-    ],
-    [
-     "2MA",
-     1
-    ],
-    [
-     "MAR",
-     10
-    ],
-    [
-     "LUK",
-     8
-    ],
-    [
-     "JOH",
-     12
-    ],
-    [
-     "ACT",
-     15
-    ],
-    [
-     "ROM",
-     6
-    ],
-    [
-     "1CO",
-     13
-    ],
-    [
-     "2CO",
-     4
-    ],
-    [
-     "COL",
-     3
-    ],
-    [
-     "1TH",
-     1
-    ],
-    [
-     "2TH",
-     4
-    ],
-    [
-     "1TI",
-     5
-    ],
-    [
-     "TIT",
-     1
-    ],
-    [
-     "HEB",
-     7
-    ],
-    [
-     "JAM",
-     4
-    ],
-    [
-     "1JO",
-     1
-    ]
-   ],
-   "wk": [
-    [
-     "Catechetical Lecture",
-     219
-    ],
-    [
-     "Mystagogical Lectures",
-     13
-    ],
-    [
-     "Sermon on the Paralytic",
-     5
-    ],
-    [
-     "Catechetical Lectures, Prologue",
-     3
-    ],
-    [
-     "Catechetical Lectures, Lecture",
-     3
-    ],
-    [
-     "''Catechetical Lectures, Lecture 3''",
-     2
-    ],
-    [
-     "Mystagogical Lecture",
-     2
-    ],
-    [
-     "Catechesis",
-     2
-    ]
-   ],
-   "ch": [
-    [
-     "ACT",
-     2,
-     8
-    ],
-    [
-     "1CO",
-     15,
-     6
-    ],
-    [
-     "DAN",
-     7,
-     5
-    ],
-    [
-     "JOH",
-     19,
-     5
-    ],
-    [
-     "SOL",
-     4,
-     4
-    ],
-    [
-     "MAR",
-     15,
-     4
-    ],
-    [
-     "LUK",
-     23,
-     4
-    ],
-    [
-     "2TH",
-     2,
-     4
-    ],
-    [
-     "GEN",
-     1,
-     3
-    ],
-    [
-     "PSA",
-     104,
-     3
-    ]
    ]
   },
   {
@@ -6003,6 +5721,293 @@
      3
     ]
    ]
+  },
+  {
+   "id": "cyril-of-jerusalem",
+   "n": "Cyril of Jerusalem",
+   "c": 261,
+   "d": [
+    "c. 350",
+    "w"
+   ],
+   "y": 386,
+   "bk": [
+    [
+     "GEN",
+     8
+    ],
+    [
+     "EXO",
+     5
+    ],
+    [
+     "LEV",
+     4
+    ],
+    [
+     "NUM",
+     3
+    ],
+    [
+     "DEU",
+     5
+    ],
+    [
+     "JOS",
+     2
+    ],
+    [
+     "1SA",
+     1
+    ],
+    [
+     "2SA",
+     3
+    ],
+    [
+     "1KI",
+     2
+    ],
+    [
+     "2KI",
+     2
+    ],
+    [
+     "JOB",
+     2
+    ],
+    [
+     "PSA",
+     29
+    ],
+    [
+     "PRO",
+     6
+    ],
+    [
+     "ECC",
+     4
+    ],
+    [
+     "SOL",
+     10
+    ],
+    [
+     "ISA",
+     26
+    ],
+    [
+     "JER",
+     5
+    ],
+    [
+     "EZE",
+     6
+    ],
+    [
+     "DAN",
+     14
+    ],
+    [
+     "HOS",
+     3
+    ],
+    [
+     "JOE",
+     1
+    ],
+    [
+     "AMO",
+     2
+    ],
+    [
+     "JON",
+     2
+    ],
+    [
+     "MIC",
+     4
+    ],
+    [
+     "NAH",
+     1
+    ],
+    [
+     "ZEP",
+     1
+    ],
+    [
+     "HAG",
+     2
+    ],
+    [
+     "ZEC",
+     6
+    ],
+    [
+     "MAL",
+     1
+    ],
+    [
+     "WIS",
+     2
+    ],
+    [
+     "SIR",
+     4
+    ],
+    [
+     "2MA",
+     1
+    ],
+    [
+     "MAR",
+     10
+    ],
+    [
+     "LUK",
+     8
+    ],
+    [
+     "JOH",
+     12
+    ],
+    [
+     "ACT",
+     15
+    ],
+    [
+     "ROM",
+     6
+    ],
+    [
+     "1CO",
+     13
+    ],
+    [
+     "2CO",
+     4
+    ],
+    [
+     "COL",
+     3
+    ],
+    [
+     "1TH",
+     1
+    ],
+    [
+     "2TH",
+     4
+    ],
+    [
+     "1TI",
+     5
+    ],
+    [
+     "TIT",
+     1
+    ],
+    [
+     "HEB",
+     7
+    ],
+    [
+     "JAM",
+     4
+    ],
+    [
+     "1JO",
+     1
+    ]
+   ],
+   "wk": [
+    [
+     "Catechetical Lecture",
+     219
+    ],
+    [
+     "Mystagogical Lectures",
+     13
+    ],
+    [
+     "Sermon on the Paralytic",
+     5
+    ],
+    [
+     "Catechetical Lectures, Prologue",
+     3
+    ],
+    [
+     "Catechetical Lectures, Lecture",
+     3
+    ],
+    [
+     "''Catechetical Lectures, Lecture 3''",
+     2
+    ],
+    [
+     "Mystagogical Lecture",
+     2
+    ],
+    [
+     "Catechesis",
+     2
+    ]
+   ],
+   "ch": [
+    [
+     "ACT",
+     2,
+     8
+    ],
+    [
+     "1CO",
+     15,
+     6
+    ],
+    [
+     "DAN",
+     7,
+     5
+    ],
+    [
+     "JOH",
+     19,
+     5
+    ],
+    [
+     "SOL",
+     4,
+     4
+    ],
+    [
+     "MAR",
+     15,
+     4
+    ],
+    [
+     "LUK",
+     23,
+     4
+    ],
+    [
+     "2TH",
+     2,
+     4
+    ],
+    [
+     "GEN",
+     1,
+     3
+    ],
+    [
+     "PSA",
+     104,
+     3
+    ]
+   ],
+   "p": "p-cyril-of-jerusalem"
   },
   {
    "id": "gregory-of-nazianzus",
@@ -8910,7 +8915,7 @@
     "673–735",
     "l"
    ],
-   "y": 673,
+   "y": 735,
    "bk": [
     [
      "MAT",
@@ -8986,81 +8991,8 @@
      11,
      23
     ]
-   ]
-  },
-  {
-   "id": "alcuin-of-york",
-   "n": "Alcuin of York",
-   "c": 79,
-   "d": [
-    "c. 735–804",
-    "l"
    ],
-   "y": 735,
-   "bk": [
-    [
-     "JOH",
-     79
-    ]
-   ],
-   "wk": [
-    [
-     "Quoted in Aquinas, Catena Aurea",
-     79
-    ]
-   ],
-   "ch": [
-    [
-     "JOH",
-     6,
-     11
-    ],
-    [
-     "JOH",
-     8,
-     11
-    ],
-    [
-     "JOH",
-     7,
-     7
-    ],
-    [
-     "JOH",
-     11,
-     6
-    ],
-    [
-     "JOH",
-     1,
-     5
-    ],
-    [
-     "JOH",
-     2,
-     5
-    ],
-    [
-     "JOH",
-     10,
-     5
-    ],
-    [
-     "JOH",
-     18,
-     5
-    ],
-    [
-     "JOH",
-     4,
-     4
-    ],
-    [
-     "JOH",
-     12,
-     4
-    ]
-   ]
+   "p": "p-bede"
   },
   {
    "id": "john-damascene",
@@ -9318,6 +9250,81 @@
    "p": "p-john-of-damascus"
   },
   {
+   "id": "alcuin-of-york",
+   "n": "Alcuin of York",
+   "c": 79,
+   "d": [
+    "c. 735–804",
+    "l"
+   ],
+   "y": 804,
+   "bk": [
+    [
+     "JOH",
+     79
+    ]
+   ],
+   "wk": [
+    [
+     "Quoted in Aquinas, Catena Aurea",
+     79
+    ]
+   ],
+   "ch": [
+    [
+     "JOH",
+     6,
+     11
+    ],
+    [
+     "JOH",
+     8,
+     11
+    ],
+    [
+     "JOH",
+     7,
+     7
+    ],
+    [
+     "JOH",
+     11,
+     6
+    ],
+    [
+     "JOH",
+     1,
+     5
+    ],
+    [
+     "JOH",
+     2,
+     5
+    ],
+    [
+     "JOH",
+     10,
+     5
+    ],
+    [
+     "JOH",
+     18,
+     5
+    ],
+    [
+     "JOH",
+     4,
+     4
+    ],
+    [
+     "JOH",
+     12,
+     4
+    ]
+   ],
+   "p": "p-alcuin-of-york"
+  },
+  {
    "id": "rabanus-maurus",
    "n": "Rabanus Maurus",
    "c": 108,
@@ -9325,7 +9332,7 @@
     "c. 780–856",
     "l"
    ],
-   "y": 780,
+   "y": 856,
    "bk": [
     [
      "MAT",
@@ -9389,7 +9396,8 @@
      1,
      5
     ]
-   ]
+   ],
+   "p": "p-rabanus-maurus"
   },
   {
    "id": "theophylact-of-ohrid",
@@ -9399,7 +9407,7 @@
     "c. 1055–1107",
     "l"
    ],
-   "y": 1055,
+   "y": 1107,
    "bk": [
     [
      "MAR",
@@ -9471,7 +9479,8 @@
      8,
      18
     ]
-   ]
+   ],
+   "p": "p-theophylact-of-ohrid"
   },
   {
    "id": "glossa-ordinaria",

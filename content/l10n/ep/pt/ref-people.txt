@@ -3,12 +3,14 @@
 Diretório de pessoas
 @ db1c7845
 Referência
-@ 30f61d79
-262 figuras das quinze temporadas, com datas, quem ensinou, sucedeu e se opôs a quem, e uma ligação ao capítulo em que mais importam. As datas de nascimento são muitas vezes aproximadas.
+@ c7550023
+335 figuras das quinze temporadas, com datas, quem ensinou, sucedeu e se opôs a quem, e uma ligação ao capítulo em que mais importam. As datas de nascimento são muitas vezes aproximadas.
 @ 8a9d0077
 Abgar V de Edessa
 @ f55a27b1
 Agatão
+@ 3951cb3e
+Alcuíno de Iorque
 @ 00dde067
 Alexandre de Alexandria
 @ 0dedad8c
@@ -19,6 +21,10 @@ Aleixo I Comneno
 Alopen (Aluoben)
 @ ab6f616e
 Ambrósio de Milão
+@ 59d5aa1d
+Anfilóquio de Icónio
+@ ca195c0f
+André de Creta
 @ 80865116
 Anselmo de Cantuária
 @ 934a1d64
@@ -29,12 +35,20 @@ Antão do Egito
 Afraates
 @ 7be249ee
 Apolinário de Laodiceia
+@ 60b1278f
+Aristides de Atenas
 @ 7ac08076
 Ário
+@ 29a06d96
+Arnóbio de Sica
+@ 89eb3ab2
+Arsénio, o Grande
 @ 0f220d50
 Atanásio
 @ e44eac0a
 Atenágoras I
+@ 5eb8447b
+Atenágoras de Atenas
 @ 26bcc6f5
 August Hermann Francke
 @ 584bb769
@@ -55,6 +69,8 @@ Bartolomé de las Casas
 Baruch Espinosa
 @ 346b4967
 Basílio de Cesareia
+@ ff9e52d4
+Beda
 @ 40065f9c
 Bento de Núrsia
 @ c07ed648
@@ -67,16 +83,22 @@ Bernardo de Claraval
 Bessarião
 @ f43b30e5
 Billy Graham
+@ 5830aedb
+Boécio
 @ c24a2683
 Boaventura
 @ 083d895f
 Bonifácio VIII
 @ 5959fc59
 Bóris I da Bulgária
+@ 173cab7b
+Cesário de Arles
 @ 5ba5bdf1
 Caifás
 @ 60dff6c3
 Calisto I
+@ d4b9d81f
+Cassiodoro
 @ da3ccd79
 Catarina de Sena
 @ 86a6583a
@@ -99,6 +121,8 @@ Clara de Assis
 Clemente de Alexandria
 @ 9a580dce
 Clemente de Roma
+@ 3fe39ba5
+Columbano
 @ 0bbef6b1
 Conrad Grebel
 @ 0994676e
@@ -115,6 +139,8 @@ Cirilo (Constantino) e Metódio
 Cirilo Lucaris
 @ eba47303
 Cirilo de Alexandria
+@ 4c1104a2
+Cirilo de Jerusalém
 @ 107bf686
 Ciro, o Grande
 @ daadb12c
@@ -125,28 +151,44 @@ David
 David Livingstone
 @ 6d4cf90e
 Décio
+@ d05ccd47
+Diádoco de Foticeia
+@ 64fee6a8
+Dídimo, o Cego
 @ 29325d7f
 Dietrich Bonhoeffer
 @ cb1dfe10
 Diocleciano
+@ 4a4ced25
+Diodoro de Tarso
+@ f9c90e15
+Dionísio de Alexandria
+@ 8e98e05b
+Dionísio, o Areopagita (Pseudo-)
 @ 597dc0a2
 Dióscoro
 @ f9c6f90a
 Domingos
 @ a47401c3
 Donato
+@ 7b3e59f5
+Doroteu de Gaza
 @ e6553995
 Isabel I
 @ 8223e6db
 Ellen G. White
 @ 49534527
 Efrém, o Sírio
+@ a105f97f
+Epifânio de Salamina
 @ 051d30a3
 Erasmo de Roterdão
 @ c2574eed
 Eusébio de Cesareia
 @ 263aded2
 Eusébio de Nicomédia
+@ b9ddacd8
+Eustácio de Antioquia
 @ 5c30911e
 Êutiques
 @ 348cba4b
@@ -169,6 +211,8 @@ Francisco Xavier
 Friedrich Schleiermacher
 @ 8a9ec116
 Frumêncio
+@ 34cc2b97
+Fulgêncio de Ruspe
 @ 279da277
 Galério
 @ 3d71c43c
@@ -179,36 +223,50 @@ Gelásio I
 Genádio Escolário
 @ d4f3e366
 George Whitefield
+@ aba8e758
+Germano I de Constantinopla
 @ 52d7ee3c
 Graciano
 @ 52d7ee3c
 Graciano
 @ 9ffad01b
 Gregório I, «o Grande»
+@ 0445cc96
+Gregório de Narek
 @ a1eceead
 Gregório de Nazianzo
 @ 67d3f7a3
 Gregório de Nissa
+@ afeb77fb
+Gregório de Tours
 @ 172ec843
 Gregório Palamas
+@ 63952d2a
+Gregório Taumaturgo
 @ fe6015c5
 Gregório, o Iluminador
 @ 089e7c08
 Gregório VII
 @ e0001218
 Gustavo Gutiérrez
+@ 6a3dfcfd
+Hegesipo
 @ 8eed60a9
 Heinrich Bullinger
 @ 743f32f1
 Henrique IV
 @ 051cc2c0
 Henrique VIII
+@ 10f119f1
+Hermas
 @ 8b888f3d
 Herodes Agripa I
 @ 3e762fae
 Herodes Antipas
 @ 694b22b3
 Herodes, o Grande
+@ 9387a1a6
+Hilarião
 @ 81687049
 Hilário de Poitiers
 @ 5f3dde45
@@ -235,8 +293,18 @@ Inocêncio III
 Ireneu de Lião
 @ 0925a173
 Irene
+@ e40bf580
+Isaac de Nínive (Isaac, o Sírio)
+@ a19b3268
+Isidoro de Pelúsio
+@ 7d502ea6
+Isidoro de Sevilha
 @ 4ec4889a
 Jacó Baradeu
+@ 3f6746b6
+Tiago de Nísibis
+@ 659bfeda
+Tiago de Sarug
 @ 384c642c
 Jacó Armínio
 @ acdc07e9
@@ -255,16 +323,22 @@ João Calvino
 João Cassiano
 @ 517307e3
 João Crisóstomo
+@ 1d38af7d
+João Clímaco
 @ a0522795
 John Henry Newman
 @ 520f365a
 John Knox
 @ 5f4c07ad
 João Maron
+@ fa976a3e
+João Mosco
 @ a0c072a9
 João de Antioquia
 @ 4d224214
 João Damasceno
+@ 76413895
+João de Éfeso
 @ 32026d47
 João da Cruz
 @ 0168720d
@@ -287,6 +361,8 @@ Judas Macabeu
 Juliana de Norwich
 @ b18c3b12
 Juliano, «o Apóstata»
+@ 680fcf09
+Júlio Africano
 @ 1da34c3b
 Justino Mártir
 @ 9f4f638e
@@ -309,10 +385,14 @@ Leão X
 Leão XIII
 @ 6432f387
 Leão XIV
+@ f17e2953
+Leôncio de Bizâncio
 @ 17c14cbe
 Licínio
 @ a988365f
 Lucas, o Evangelista
+@ 3a806c50
+Macário do Egito
 @ 4147b489
 Macrina, a Jovem
 @ 26ecf2c6
@@ -325,6 +405,8 @@ Marcelo de Ancira
 Marciano
 @ c1448c98
 Marcião
+@ 350cf24e
+Mário Vitorino
 @ 23a3a92f
 Marcos de Éfeso
 @ 8c247785
@@ -337,6 +419,8 @@ Martinho I
 Martinho Lutero
 @ 24e43af1
 Martinho de Tours
+@ b8e398cc
+Maria Egipcíaca
 @ b5e4027f
 Maria, mãe de Jesus
 @ af88192a
@@ -351,16 +435,26 @@ Melitão de Sardes
 Menno Simons
 @ 6d83dc64
 Mesrop Mashtots
+@ 2e707fba
+Metódio de Olimpo
 @ 3275e392
 Miguel Cerulário
 @ cc059a70
 Miguel VIII Paleólogo
+@ b6861761
+Minúcio Félix
 @ cc5543fa
 Montano
+@ 03e16b3f
+Moisés, o Negro
+@ d34cdcf4
+Narsai
 @ 0352447e
 Nero
 @ d048c1ba
 Nestório
+@ bef2c288
+Nicolau Cabásilas
 @ 40c44047
 Nicolau I
 @ 703a9844
@@ -373,6 +467,8 @@ Nino da Geórgia
 Novaciano
 @ 5fe49183
 Olga de Kiev
+@ 6300bee0
+Optato de Milevo
 @ 0285f6d3
 Orígenes
 @ fc94995c
@@ -383,14 +479,20 @@ Orígenes
 Pacómio
 @ 20ea81b5
 Pápias de Hierápolis
+@ 57ad7964
+Patrício
 @ 0057c32c
 Paulo III
 @ 5fb13d48
 Paulo de Samósata
 @ ad235032
 Paulo de Tarso
+@ a6363ed4
+Paulo de Tebas
 @ 6bfa05ac
 Paulo VI
+@ 5d2afbad
+Paulino de Nola
 @ 14bbf27e
 Pepino, o Breve
 @ 4350c63d
@@ -399,10 +501,14 @@ Perpétua
 Pedro (Simão Cefas)
 @ 1d4402f6
 Pedro Abelardo
+@ 6e2a0f81
+Pedro Crisólogo
 @ a0914ae8
 Pedro III de Antioquia
 @ e456c167
 Pedro Lombardo
+@ 4722c96c
+Pedro de Alexandria
 @ b6aa6c0b
 Filipe Melanchthon
 @ 94146706
@@ -411,6 +517,8 @@ Filipe Néri
 Philipp Jakob Spener
 @ 9afd7e7f
 Fílon de Alexandria
+@ 93bd4849
+Filoxeno de Mabug
 @ c7461ee8
 Fócio
 @ b2f32716
@@ -423,6 +531,8 @@ Pio X
 Pio XII
 @ b460ffab
 Plínio, o Jovem
+@ 477ece6b
+Pémen
 @ ceaf8e01
 Policarpo de Esmirna
 @ 595b7f2d
@@ -431,20 +541,36 @@ Pompeu
 Pôncio Pilatos
 @ 13f5e1cb
 Práxeas
+@ 239239ef
+Proclo de Constantinopla
+@ 29ae86bd
+Próspero da Aquitânia
+@ 5d548c4f
+Prudêncio
 @ 439a097d
 Pulquéria
+@ e69c3d6b
+Quadrato de Atenas
 @ aa6fc003
 Quirino
+@ 4c54c541
+Rabano Mauro
 @ bce33b80
 Rabban Sauma
 @ f288acba
 Rafqa (Rebeca) al-Rayes
 @ 60a6e7e8
 Roberto Belarmino
+@ 5f38c804
+Romano, o Melodista
+@ bd729f66
+Rufino de Aquileia
 @ a504c280
 Sabélio
 @ a6f5feb2
 Samuel Ajayi Crowther
+@ 13332568
+Serapião de Thmuis
 @ afa97097
 Sérgio I de Constantinopla
 @ 6836d289
@@ -455,14 +581,24 @@ Severo de Antioquia
 Charbel Makhlouf
 @ 0aedcc76
 Shenouda III
+@ 41a21d47
+Shenute de Atripe
+@ 9bdda27b
+Simeão Estilita
 @ a3555854
 Simão bar Kokhba
 @ 92556992
 Salomão
+@ a42b01c7
+Sofrónio de Jerusalém
 @ 010f6a31
 Estêvão
 @ edc26987
 Estêvão Douaihy
+@ e9d41111
+Simeão, o Novo Teólogo
+@ 0c02761f
+Sinclética de Alexandria
 @ 19f00ec5
 Tácito
 @ 9d79d625
@@ -485,6 +621,10 @@ Teodoreto de Ciro
 Teodósio I
 @ 9f86f0e9
 Teodósio II
+@ cec3aba4
+Teófilo de Antioquia
+@ 407fe4c9
+Teofilacto de Ohrid
 @ a11aabf0
 Tomás de Aquino
 @ 9844f6de
@@ -511,8 +651,12 @@ Urbano VI
 Valente
 @ 370f10b1
 Valentim
+@ 10085763
+Vitorino de Pettau
 @ e575c4d8
 Vigílio
+@ 2a440f98
+Vicente de Lérins
 @ c9d6cdfa
 Vladimir de Kiev
 @ b0eb289e
@@ -529,3 +673,5 @@ William Tyndale
 William Wilberforce
 @ 03be0270
 Yahballaha III
+@ be13637f
+Yared

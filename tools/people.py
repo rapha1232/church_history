@@ -19,8 +19,8 @@ XP = os.path.join(ROOT, 'src', 'data', 'X.json')
 IMGP = os.path.join(ROOT, 'src', 'data', 'IMG.json')
 PAGE = os.path.join(ROOT, 'src', 'pages', 'reference', 'ref-people.html')
 
-def P(name, d, summ, link, b, dd, roles, trad, find, img='', only=None, ep=None):
-    return dict(name=name, d=d, sum=summ, img=img, link=link, b=b, dd=dd, roles=roles.split(), trad=trad, _find=find, _only=only, _ep=ep)
+def P(name, d, summ, link, b, dd, roles, trad, find, img='', only=None, ep=None, wk=None):
+    return dict(name=name, d=d, sum=summ, img=img, link=link, b=b, dd=dd, roles=roles.split(), trad=trad, _find=find, _only=only, _ep=ep, **({'wk': wk} if wk else {}))
 
 JR, EC, CA, OR, PR = 'Jewish & Roman world', 'Early Church', 'Catholic', 'Orthodox', 'Protestant'
 ADD = {
@@ -152,10 +152,144 @@ ADD = {
  'p-kirill-of-moscow': P('Kirill of Moscow', 'b. 1946 · Patriarch of Moscow from 2009', 'His support for the war against Ukraine divided world Orthodoxy.', 'xv-2', 1946, None, 'bishop', OR, ['Kirill']),
 }
 
+# The Fathers of the Church: Apostolic, Greek, Latin, Syriac, Coptic, Armenian, Ethiopian and the desert. Dates and works as
+# in the Oxford Dictionary of the Christian Church and Quasten's Patrology; feast days are in src/data/SAINTS.json.
+OO = 'Oriental Orthodox'
+ADD.update({
+ # the Apostolic Fathers and the apologists
+ 'p-hermas': P('Hermas', 'fl. c. 140 · Author of The Shepherd', 'A Roman Christian whose visions on repentance after baptism were read in some churches almost as Scripture; the Muratorian fragment calls him a brother of Pope Pius I.', 'iii-1', None, None, 'theologian', EC, ['Hermas'], wk=['The Shepherd: Visions, Mandates and Similitudes']),
+ 'p-quadratus': P('Quadratus of Athens', 'fl. c. 125 · Apologist', 'Wrote the first known defence of the faith, presented to Hadrian; one sentence survives in Eusebius.', 'iii-3', None, None, 'theologian', EC, ['Quadratus'], wk=['Apology to Hadrian (a fragment in Eusebius)']),
+ 'p-aristides': P('Aristides of Athens', 'fl. c. 125–140 · Philosopher and apologist', 'His Apology contrasts the beliefs of barbarians, Greeks and Jews with the life of the Christians; it was rediscovered in Syriac in 1889.', 'iii-3', None, None, 'theologian', EC, ['Aristides'], wk=['Apology']),
+ 'p-athenagoras-of-athens': P('Athenagoras of Athens', 'fl. c. 177 · Philosopher and apologist', 'Answered the charges of atheism, cannibalism and incest in a plea addressed to Marcus Aurelius and Commodus.', 'iii-3', None, None, 'theologian', EC, ['Athenagoras of Athens'], wk=['A Plea for the Christians', 'On the Resurrection of the Dead']),
+ 'p-theophilus-of-antioch': P('Theophilus of Antioch', 'd. c. 185 · Bishop of Antioch', 'The first writer known to call God a Trinity (trias), in his three books to a pagan friend.', 'iii-3', None, 185, 'bishop theologian', EC, ['Theophilus of Antioch'], wk=['To Autolycus']),
+ 'p-hegesippus': P('Hegesippus', 'c. 110 – c. 180 · Chronicler', 'Travelled to Rome and drew up a list of its bishops to show the apostolic teaching handed on; his memoirs survive in Eusebius.', 'iii-5', 110, 180, 'theologian', EC, ['Hegesippus'], wk=['Memoirs (fragments in Eusebius)']),
+ 'p-minucius-felix': P('Minucius Felix', 'fl. c. 200 · Roman lawyer and apologist', 'His Octavius, a dialogue at Ostia between a Christian and a pagan, is the earliest Christian work in Latin prose by a Roman.', 'iii-3', None, None, 'theologian', EC, ['Minucius Felix'], wk=['Octavius']),
+ 'p-julius-africanus': P('Julius Africanus', 'c. 160 – c. 240 · Christian chronographer', 'Wrote the first Christian world chronicle and a letter to Origen doubting the story of Susanna.', 'iii-6', 160, 240, 'theologian', EC, ['Julius Africanus'], wk=['Chronographiai', 'Letter to Origen', 'Letter to Aristides']),
+ # the third century
+ 'p-dionysius-of-alexandria': P('Dionysius of Alexandria', 'c. 200–265 · Bishop of Alexandria from 248', 'Origen’s pupil, “the Great”: he survived the persecutions of Decius and Valerian, and argued on style that John did not write Revelation.', 'iii-6', 200, 265, 'bishop theologian', EC, ['Dionysius of Alexandria'], wk=['On Promises', 'Letters (in Eusebius)']),
+ 'p-gregory-thaumaturgus': P('Gregory Thaumaturgus', 'c. 213 – c. 270 · Bishop of Neocaesarea', 'Origen’s pupil and the apostle of Pontus, “the Wonderworker”; the Cappadocians learned the faith from his disciples.', 'iii-6', 213, 270, 'bishop missionary', EC, ['Gregory Thaumaturgus', 'Gregory the Wonderworker'], wk=['Address of Thanksgiving to Origen', 'Exposition of the Faith', 'Canonical Letter', 'Metaphrase of Ecclesiastes']),
+ 'p-methodius-of-olympus': P('Methodius of Olympus', 'd. c. 311 · Bishop and martyr', 'Answered Origen on the resurrection of the body; his Symposium imitates Plato in praise of virginity.', 'iii-6', None, 311, 'bishop martyr theologian', EC, ['Methodius of Olympus'], wk=['Symposium (The Banquet of the Ten Virgins)', 'On the Resurrection', 'On Free Will']),
+ 'p-victorinus-of-pettau': P('Victorinus of Pettau', 'd. 304 · Bishop of Poetovio and martyr', 'The earliest Latin commentator on Scripture whose work survives; killed in the Great Persecution.', 'iv-1', None, 304, 'bishop martyr', EC, ['Victorinus of Pettau', 'Victorinus of Poetovio'], wk=['Commentary on the Apocalypse', 'On the Making of the World']),
+ 'p-peter-of-alexandria': P('Peter of Alexandria', 'd. 311 · Bishop of Alexandria from 300', 'Set the terms for readmitting the lapsed, and was beheaded at the end of the Great Persecution: “the seal of the martyrs”.', 'iv-1', None, 311, 'bishop martyr', EC, ['Peter of Alexandria'], wk=['Canonical Letter (on the lapsed)']),
+ 'p-arnobius-of-sicca': P('Arnobius of Sicca', 'd. c. 330 · Rhetor and apologist', 'A North African teacher of Lactantius who wrote seven books against the pagans soon after his conversion.', 'iv-1', None, 330, 'theologian', EC, ['Arnobius'], wk=['Against the Pagans']),
+ # the fourth and fifth centuries: the Greek East
+ 'p-cyril-of-jerusalem': P('Cyril of Jerusalem', 'c. 313–386 · Bishop of Jerusalem from c. 350', 'His lectures to those preparing for baptism describe the faith and rites of the Holy City; exiled three times, he was at Constantinople in 381. A Doctor of the Church.', 'iv-7', 313, 386, 'bishop theologian', EC, ['Cyril of Jerusalem'], wk=['Catechetical Lectures', 'Mystagogical Catecheses (attribution debated)', 'Letter to Constantius']),
+ 'p-jacob-of-nisibis': P('Jacob of Nisibis', 'd. 338 · Bishop of Nisibis', 'Bishop at Nicaea in 325, teacher of Ephrem, and remembered for the defence of Nisibis against the Persians.', 'iii-10', None, 338, 'bishop', EC, ['Jacob of Nisibis']),
+ 'p-eustathius-of-antioch': P('Eustathius of Antioch', 'd. before 337 · Bishop of Antioch', 'A leader of the anti-Arian side at Nicaea, deposed about 327; his loyal followers kept a separate church in Antioch for decades.', 'iv-7', None, 337, 'bishop theologian', EC, ['Eustathius of Antioch'], wk=['On the Witch of Endor, against Origen']),
+ 'p-didymus-the-blind': P('Didymus the Blind', 'c. 313–398 · Teacher at Alexandria', 'Blind from childhood, he taught Scripture in Alexandria for half a century; Jerome and Rufinus heard him. Condemned with Origen in 553.', 'iv-8', 313, 398, 'theologian', EC, ['Didymus'], wk=['On the Holy Spirit', 'Commentaries on Zechariah and Genesis (found at Tura, 1941)']),
+ 'p-serapion-of-thmuis': P('Serapion of Thmuis', 'd. after 362 · Bishop of Thmuis', 'Monk and friend of Antony and Athanasius; a prayer book of the Egyptian church bears his name.', 'iv-7', None, 362, 'bishop monk', EC, ['Serapion of Thmuis'], wk=['Euchologion (Sacramentary)', 'Against the Manichees']),
+ 'p-epiphanius-of-salamis': P('Epiphanius of Salamis', 'c. 315–403 · Bishop of Salamis in Cyprus', 'A Palestinian monk whose “medicine chest” catalogues eighty heresies; a fierce opponent of Origen’s followers.', 'iv-9', 315, 403, 'bishop theologian', EC, ['Epiphanius of Salamis', 'Epiphanius'], wk=['Panarion', 'Ancoratus', 'On Weights and Measures']),
+ 'p-amphilochius-of-iconium': P('Amphilochius of Iconium', 'c. 340 – after 394 · Bishop of Iconium', 'Cousin of Gregory of Nazianzus and friend of Basil, who wrote On the Holy Spirit for him.', 'iv-8', 340, 394, 'bishop theologian', EC, ['Amphilochius'], wk=['Iambics to Seleucus (with a list of the canon)', 'Synodical Letter on the Holy Spirit']),
+ 'p-diodore-of-tarsus': P('Diodore of Tarsus', 'd. c. 390 · Bishop of Tarsus', 'Head of the Antiochene school of plain-sense exegesis and teacher of Chrysostom and Theodore of Mopsuestia.', 'iv-9', None, 390, 'bishop theologian', EC, ['Diodore'], wk=['Commentary on the Psalms (in part)']),
+ 'p-isidore-of-pelusium': P('Isidore of Pelusium', 'd. c. 450 · Monk', 'An Egyptian ascetic whose two thousand letters advise bishops, emperors and monks, Cyril of Alexandria among them.', 'iv-11', None, 450, 'monk', EC, ['Isidore of Pelusium'], wk=['Letters']),
+ 'p-proclus-of-constantinople': P('Proclus of Constantinople', 'd. 446 · Archbishop of Constantinople 434–446', 'His sermon on the Theotokos, preached before Nestorius in 428 or 429, opened the controversy that led to Ephesus.', 'iv-11', None, 446, 'bishop theologian', EC, ['Proclus of Constantinople'], wk=['Homily on the Theotokos', 'Tome to the Armenians']),
+ 'p-diadochus-of-photice': P('Diadochus of Photice', 'c. 400 – c. 486 · Bishop of Photice in Epirus', 'His hundred chapters on spiritual knowledge teach the prayer of the name of Jesus; they open the Philokalia’s fifth-century writers.', 'iv-12', 400, 486, 'bishop monk', EC, ['Diadochus'], wk=['On Spiritual Knowledge and Discrimination (One Hundred Chapters)', 'Sermon on the Ascension']),
+ 'p-pseudo-dionysius': P('Dionysius the Areopagite (Pseudo-)', 'c. 500 · Syrian mystical theologian', 'An unknown writer under the name of Paul’s Athenian convert (Acts 17:34), whose hierarchies and “negative theology” shaped East and West alike.', 'v-2', None, None, 'theologian', EC, ['Pseudo-Dionysius', 'Dionysius the Areopagite'], wk=['The Divine Names', 'The Mystical Theology', 'The Celestial Hierarchy', 'The Ecclesiastical Hierarchy', 'Letters']),
+ 'p-romanos-the-melodist': P('Romanos the Melodist', 'c. 490 – c. 556 · Hymnographer', 'A deacon from Emesa at Constantinople, the master of the kontakion, the sung verse sermon; his Christmas hymn is still sung.', 'vi-5', 490, 556, 'other', EC, ['Romanos'], wk=['Kontakia (On the Nativity, On Judas, On the Second Coming)']),
+ 'p-leontius-of-byzantium': P('Leontius of Byzantium', 'c. 485 – c. 543 · Monk and theologian', 'Defended Chalcedon with the philosophy of his day: Christ’s human nature exists “in” the Word (enhypostatos).', 'vi-5', 485, 543, 'monk theologian', EC, ['Leontius of Byzantium'], wk=['Against the Nestorians and Eutychians']),
+ 'p-john-climacus': P('John Climacus', 'c. 579 – c. 649 · Abbot of Sinai', 'His Ladder of thirty steps to God is read in Orthodox monasteries every Lent; the fourth Sunday of Lent is his.', 'iv-10', 579, 649, 'monk', EC, ['Climacus', 'Ladder of Divine Ascent'], wk=['The Ladder of Divine Ascent', 'To the Shepherd']),
+ 'p-sophronius-of-jerusalem': P('Sophronius of Jerusalem', 'c. 560–638 · Patriarch of Jerusalem from 634', 'A monk who opposed the Monothelete compromise and handed Jerusalem to the Caliph Umar in 637 or 638.', 'vi-6', 560, 638, 'bishop monk theologian', EC, ['Sophronius'], wk=['Synodical Letter', 'Life of Mary of Egypt', 'Christmas sermon (634)']),
+ 'p-andrew-of-crete': P('Andrew of Crete', 'c. 660–740 · Archbishop of Gortyna in Crete', 'Wrote the Great Canon of repentance, sung in the first week of Great Lent and on Thursday of the fifth week.', 'viii-3', 660, 740, 'bishop', EC, ['Andrew of Crete'], wk=['The Great Canon', 'Homilies on the feasts of the Theotokos']),
+ 'p-germanus-of-constantinople': P('Germanus I of Constantinople', 'c. 650 – c. 733 · Patriarch 715–730', 'Resigned rather than accept Leo III’s ban on icons; his commentary explains the Divine Liturgy for centuries of Byzantines.', 'viii-3', 650, 733, 'bishop theologian', EC, ['Germanus'], wk=['Ecclesiastical History and Mystical Contemplation (on the Liturgy)', 'Homilies on the Theotokos']),
+ 'p-symeon-the-new-theologian': P('Symeon the New Theologian', '949–1022 · Abbot of St Mamas, Constantinople', 'Taught that the vision of God’s uncreated light is for every Christian, not only the saints of old.', 'ix-1', 949, 1022, 'monk theologian', OR, ['Symeon the New Theologian'], wk=['Hymns of Divine Love', 'Catecheses', 'Theological and Ethical Discourses']),
+ 'p-theophylact-of-ohrid': P('Theophylact of Ohrid', 'c. 1050 – after 1107 · Archbishop of Ohrid', 'A Byzantine scholar sent to the Bulgarians, whose clear commentaries on the New Testament are still read; he counselled moderation over the Filioque.', 'ix-3', 1050, 1107, 'bishop theologian', OR, ['Theophylact'], wk=['Commentaries on the Gospels, Acts and Epistles', 'On the Errors of the Latins']),
+ 'p-nicholas-cabasilas': P('Nicholas Cabasilas', 'c. 1322 – c. 1392 · Lay theologian', 'A Byzantine layman who wrote that the sacraments are the life of Christ in us; a saint of the Orthodox Church since 1983.', 'ix-4', 1322, 1392, 'theologian', OR, ['Cabasilas'], wk=['The Life in Christ', 'Commentary on the Divine Liturgy']),
+ # the desert
+ 'p-paul-of-thebes': P('Paul of Thebes', 'd. c. 341 · Hermit', 'Jerome’s “first hermit”, said to have lived ninety years in the Egyptian desert; Antony buried him.', 'iv-10', None, 341, 'monk', EC, ['Paul of Thebes', 'Paul the First Hermit']),
+ 'p-macarius-of-egypt': P('Macarius of Egypt', 'c. 300–391 · Desert father of Scetis', 'Macarius the Great, a founder of the monks of Scetis (Wadi el-Natrun); fifty spiritual homilies were long read under his name.', 'iv-10', 300, 391, 'monk', EC, ['Macarius the Great', 'Macarius of Egypt']),
+ 'p-syncletica': P('Syncletica of Alexandria', 'c. 270 – c. 350 · Desert mother', 'Gave her wealth away and lived in a tomb outside Alexandria; her sayings stand beside the fathers’ in the Apophthegmata.', 'iv-10', 270, 350, 'monk', EC, ['Syncletica']),
+ 'p-hilarion': P('Hilarion', 'c. 291–371 · Hermit', 'Antony’s disciple who brought the monastic life to Palestine, near Gaza; Jerome wrote his life.', 'iv-10', 291, 371, 'monk', EC, ['Hilarion']),
+ 'p-moses-the-black': P('Moses the Black', 'c. 330–405 · Monk of Scetis', 'A former robber who became a priest of Scetis, and was killed by raiders, refusing to defend himself.', 'iv-10', 330, 405, 'monk martyr', EC, ['Moses the Black', 'Moses the Ethiopian']),
+ 'p-arsenius-the-great': P('Arsenius the Great', 'c. 354 – c. 449 · Monk of Scetis', 'A Roman senator and tutor at the imperial court who fled to the desert: “Flee, be silent, pray.”', 'iv-10', 354, 449, 'monk', EC, ['Arsenius']),
+ 'p-poemen': P('Poemen', 'c. 340 – c. 450 · Desert father', 'Abba Poemen, “the shepherd”: more sayings of the desert are his than any other father’s.', 'iv-10', 340, 450, 'monk', EC, ['Poemen']),
+ 'p-mary-of-egypt': P('Mary of Egypt', 'c. 344 – c. 421 (trad.) · Penitent hermit', 'A woman of Alexandria who, by her Life, turned from her old life at the Holy Sepulchre and lived alone across the Jordan; Orthodox Christians keep the fifth Sunday of Lent for her.', 'iv-10', 344, 421, 'monk', EC, ['Mary of Egypt']),
+ 'p-simeon-stylites': P('Simeon Stylites', 'c. 390–459 · Pillar saint', 'Lived thirty-seven years on a pillar near Aleppo, preaching and judging disputes; pilgrims came from Britain to Persia.', 'iv-10', 390, 459, 'monk', EC, ['Simeon Stylites', 'Symeon the Stylite', 'Simeon the Stylite']),
+ 'p-dorotheus-of-gaza': P('Dorotheus of Gaza', 'c. 505 – c. 565 · Abbot near Gaza', 'His talks to his monks on humility and obedience are among the most read books of Orthodox spirituality.', 'iv-10', 505, 565, 'monk', EC, ['Dorotheus of Gaza'], wk=['Discourses and Sayings (Instructions)']),
+ 'p-john-moschus': P('John Moschus', 'c. 550–619 · Monk and traveller', 'Collected the stories of the monks of Palestine, Egypt and Sinai before the Persian and Arab conquests.', 'iv-10', 550, 619, 'monk', EC, ['Moschus'], wk=['The Spiritual Meadow']),
+ # the Syriac, Coptic, Armenian and Ethiopian Fathers
+ 'p-narsai': P('Narsai', 'c. 399 – c. 502 · Head of the School of Nisibis', 'The great teacher of the Church of the East, “the Harp of the Spirit”, whose verse homilies shaped its theology and liturgy.', 'v-1', 399, 502, 'theologian', 'Church of the East', ['Narsai'], wk=['Metrical homilies (memre)', 'Liturgical homilies']),
+ 'p-isaac-of-nineveh': P('Isaac of Nineveh (Isaac the Syrian)', 'c. 613 – c. 700 · Bishop and hermit', 'A bishop of the Church of the East who returned to solitude; his homilies on prayer and God’s mercy, translated into Greek, are read in every Eastern church.', 'v-1', 613, 700, 'bishop monk', 'Church of the East', ['Isaac the Syrian', 'Isaac of Nineveh'], wk=['Ascetical Homilies (First and Second Parts)']),
+ 'p-jacob-of-serugh': P('Jacob of Serugh', 'c. 451–521 · Bishop of Batnan', '“The flute of the Holy Spirit”: more than seven hundred verse homilies in Syriac, sung in the Syriac Orthodox and Maronite churches.', 'xiii-5', 451, 521, 'bishop theologian', EC, ['Jacob of Serugh'], wk=['Metrical homilies (memre)', 'Letters']),
+ 'p-philoxenus-of-mabbug': P('Philoxenus of Mabbug', 'c. 440–523 · Bishop of Mabbug (Hierapolis)', 'A leading Syriac opponent of Chalcedon; he had the New Testament translated afresh from the Greek in 508.', 'v-2', 440, 523, 'bishop theologian', EC, ['Philoxenus'], wk=['Discourses on the Christian Life', 'The Philoxenian version of the New Testament']),
+ 'p-john-of-ephesus': P('John of Ephesus', 'c. 507 – c. 588 · Bishop and historian', 'A Syriac Orthodox bishop who converted thousands of pagans in Asia Minor for Justinian and wrote the history of his persecuted church.', 'v-2', 507, 588, 'bishop missionary', EC, ['John of Ephesus'], wk=['Ecclesiastical History', 'Lives of the Eastern Saints']),
+ 'p-shenoute-of-atripe': P('Shenoute of Atripe', 'c. 348 – c. 465 · Abbot of the White Monastery', 'Ruled thousands of monks and nuns near Sohag; the greatest writer in Coptic. He went with Cyril to Ephesus in 431.', 'iv-11', 348, 465, 'monk', EC, ['Shenoute'], wk=['Canons', 'Discourses']),
+ 'p-gregory-of-narek': P('Gregory of Narek', 'c. 951–1003 · Monk and poet', 'The Armenian Church’s great mystical poet; his Book of Lamentations is a prayer book in every Armenian home. A Doctor of the Church since 2015.', 'xiii-4', 951, 1003, 'monk theologian', OO, ['Narek'], wk=['Book of Lamentations (Narek)', 'Commentary on the Song of Songs', 'Odes (tagher)']),
+ 'p-yared': P('Yared', '505–571 · Ethiopian hymnographer', 'Gave the Ethiopian church its chant and its hymnal, the Deggwa, in the three modes it still sings.', 'xiii-4', 505, 571, 'other', OO, ['Yared'], wk=['Deggwa (the hymnary)', 'Me’eraf, Zimmare and Mewaset']),
+ # the Latin West
+ 'p-marius-victorinus': P('Marius Victorinus', 'c. 290 – after 363 · Rhetor and theologian', 'A famous pagan teacher at Rome whose public conversion (Augustine, Confessions VIII) was a sensation; he wrote against the Arians in Neoplatonic terms.', 'iv-7', 290, 363, 'theologian', EC, ['Marius Victorinus'], wk=['Against Arius', 'Hymns on the Trinity', 'Commentaries on Paul']),
+ 'p-optatus-of-milevis': P('Optatus of Milevis', 'fl. c. 370 · Bishop of Milevis', 'The first Catholic answer to the Donatists, arguing from communion with the see of Peter.', 'iv-4', None, None, 'bishop theologian', EC, ['Optatus'], wk=['Against Parmenian the Donatist']),
+ 'p-rufinus-of-aquileia': P('Rufinus of Aquileia', 'c. 345–411 · Monk and translator', 'Jerome’s friend turned enemy, who translated Origen and Eusebius into Latin and continued Eusebius’ history.', 'iv-9', 345, 411, 'monk theologian', EC, ['Rufinus'], wk=['Ecclesiastical History (books 10–11)', 'Commentary on the Apostles’ Creed', 'Latin translations of Origen']),
+ 'p-prudentius': P('Prudentius', '348 – after 405 · Latin Christian poet', 'A Spanish official who gave up office to write Christian verse; his hymns are still sung, among them “Of the Father’s love begotten”.', 'iv-9', 348, 405, 'other', EC, ['Prudentius'], wk=['Cathemerinon', 'Psychomachia', 'Peristephanon']),
+ 'p-paulinus-of-nola': P('Paulinus of Nola', 'c. 354–431 · Bishop of Nola', 'A rich senator who gave away his fortune with his wife Therasia to serve the shrine of St Felix; friend of Augustine and Martin.', 'iv-10', 354, 431, 'bishop monk', EC, ['Paulinus of Nola'], wk=['Poems (Natalicia for St Felix)', 'Letters']),
+ 'p-vincent-of-lerins': P('Vincent of Lérins', 'd. before 450 · Monk of Lérins', 'Gave the classic test of tradition: what has been believed everywhere, always and by all.', 'iv-12', None, 450, 'monk theologian', EC, ['Vincent of Lérins', 'Vincent of Lerins'], wk=['Commonitorium (434)']),
+ 'p-prosper-of-aquitaine': P('Prosper of Aquitaine', 'c. 390 – c. 455 · Lay theologian', 'Augustine’s champion on grace, and the source of the rule that the law of prayer sets the law of belief.', 'iv-12', 390, 455, 'theologian', EC, ['Prosper of Aquitaine'], wk=['On the Call of All Nations', 'Chronicle', 'Sentences from Augustine']),
+ 'p-peter-chrysologus': P('Peter Chrysologus', 'c. 380–450 · Archbishop of Ravenna', '“Golden-worded” preacher of the imperial capital; he urged Eutyches to obey the Bishop of Rome. A Doctor of the Church.', 'iv-12', 380, 450, 'bishop theologian', EC, ['Chrysologus'], wk=['Sermons (some 180)', 'Letter to Eutyches (449)']),
+ 'p-patrick': P('Patrick', '5th century · Apostle of Ireland', 'A Briton carried off as a slave to Ireland, who returned as its bishop; his own Confession is the only sure source for his life.', 'iii-10', None, None, 'bishop missionary', EC, ['Patrick'], wk=['Confession', 'Letter to the Soldiers of Coroticus']),
+ 'p-fulgentius-of-ruspe': P('Fulgentius of Ruspe', 'c. 467–533 · Bishop of Ruspe', 'An African monk-bishop, twice exiled by the Arian Vandals, who restated Augustine on grace and the Trinity.', 'viii-1', 467, 533, 'bishop theologian', EC, ['Fulgentius'], wk=['On the Faith, to Peter', 'To Monimus']),
+ 'p-caesarius-of-arles': P('Caesarius of Arles', 'c. 470–542 · Bishop of Arles', 'Preached in plain Latin to the people of Gaul, presided over the Council of Orange (529), and wrote the first Western rule for nuns.', 'viii-1', 470, 542, 'bishop monk', EC, ['Caesarius of Arles'], wk=['Sermons', 'Rule for Nuns', 'Rule for Monks']),
+ 'p-boethius': P('Boethius', 'c. 477–524 · Roman statesman and philosopher', 'Translated Aristotle into Latin and wrote the Consolation of Philosophy in prison before Theodoric had him executed.', 'viii-1', 477, 524, 'theologian', EC, ['Boethius'], wk=['The Consolation of Philosophy', 'Theological Tractates (On the Trinity)']),
+ 'p-cassiodorus': P('Cassiodorus', 'c. 485 – c. 585 · Statesman and monk', 'Minister of the Gothic kings who founded Vivarium, a monastery of scholars and copyists that saved books for the Middle Ages.', 'viii-1', 485, 585, 'monk', EC, ['Cassiodorus'], wk=['Institutions of Divine and Secular Learning', 'Exposition of the Psalms', 'Variae']),
+ 'p-gregory-of-tours': P('Gregory of Tours', '538–594 · Bishop of Tours', 'The historian of the Franks, from Clovis’ baptism to his own day.', 'viii-2', 538, 594, 'bishop', EC, ['Gregory of Tours'], wk=['Ten Books of Histories (History of the Franks)', 'Books of Miracles']),
+ 'p-columbanus': P('Columbanus', 'c. 543–615 · Irish missionary abbot', 'Founded Luxeuil and Bobbio and carried Irish penance and the Irish Easter reckoning across Gaul to Italy.', 'viii-4', 543, 615, 'monk missionary', EC, ['Columbanus'], wk=['Monastic Rule', 'Penitential', 'Letters']),
+ 'p-isidore-of-seville': P('Isidore of Seville', 'c. 560–636 · Archbishop of Seville', 'The last of the Latin Fathers; his Etymologies gathered ancient learning into one encyclopaedia for the Middle Ages. A Doctor of the Church.', 'viii-1', 560, 636, 'bishop theologian', EC, ['Isidore of Seville'], wk=['Etymologies', 'On Ecclesiastical Offices', 'Sentences', 'History of the Goths']),
+ 'p-bede': P('Bede', '673–735 · Monk of Jarrow', '“The Venerable”: historian of the English church and master of the reckoning of Easter, who made dating from the birth of Christ (AD) common. A Doctor of the Church.', 'viii-4', 673, 735, 'monk theologian', EC, ['Bede'], wk=['Ecclesiastical History of the English People (731)', 'The Reckoning of Time', 'Commentaries on Scripture']),
+ 'p-alcuin-of-york': P('Alcuin of York', 'c. 735–804 · Scholar and abbot of Tours', 'Head of Charlemagne’s palace school, reviser of the Latin Bible and of the Western liturgy.', 'viii-2', 735, 804, 'monk theologian', EC, ['Alcuin'], wk=['Revision of the Vulgate', 'On the Faith of the Holy Trinity', 'Letters']),
+ 'p-rabanus-maurus': P('Rabanus Maurus', 'c. 780–856 · Archbishop of Mainz', 'Alcuin’s pupil, “the teacher of Germany”, who commented on nearly every book of the Bible.', 'viii-2', 780, 856, 'bishop theologian', EC, ['Rabanus', 'Hrabanus'], wk=['On the Education of Clergy', 'On the Nature of Things', 'In Praise of the Holy Cross', 'Veni Creator Spiritus (attributed)']),
+})
+
+# the works of the Fathers already in the directory (shown on their cards and in the app)
+WORKS = {
+ 'p-clement-of-rome': ['First Letter to the Corinthians'],
+ 'p-ignatius-of-antioch': ['Seven letters (Ephesians, Magnesians, Trallians, Romans, Philadelphians, Smyrnaeans, Polycarp)'],
+ 'p-polycarp-of-smyrna': ['Letter to the Philippians'],
+ 'p-papias': ['Expositions of the Sayings of the Lord (fragments)'],
+ 'p-justin-martyr': ['First and Second Apology', 'Dialogue with Trypho'],
+ 'p-melito-of-sardis': ['On the Pascha'],
+ 'p-tatian': ['Diatessaron', 'Address to the Greeks'],
+ 'p-irenaeus-of-lyons': ['Against Heresies', 'Demonstration of the Apostolic Preaching'],
+ 'p-clement-of-alexandria': ['Exhortation to the Greeks', 'The Instructor (Paedagogus)', 'Miscellanies (Stromata)', 'Who Is the Rich Man That Shall Be Saved?'],
+ 'p-tertullian': ['Apology', 'Prescription against Heretics', 'Against Marcion', 'Against Praxeas', 'On Baptism'],
+ 'p-hippolytus': ['Refutation of All Heresies', 'Commentary on Daniel', 'Apostolic Tradition (attribution debated)'],
+ 'p-origen': ['On First Principles', 'Against Celsus', 'Hexapla', 'Commentary on John', 'Homilies'],
+ 'p-cyprian-of-carthage': ['On the Unity of the Catholic Church', 'On the Lapsed', 'On the Lord’s Prayer', 'Letters'],
+ 'p-novatian': ['On the Trinity'],
+ 'p-lactantius': ['Divine Institutes', 'On the Deaths of the Persecutors'],
+ 'p-eusebius-of-caesarea': ['Ecclesiastical History', 'Life of Constantine', 'Preparation for the Gospel', 'Chronicle'],
+ 'p-athanasius': ['On the Incarnation', 'Against the Arians', 'Life of Antony', 'Festal Letter 39 (the canon, 367)'],
+ 'p-antony-of-egypt': ['Letters (seven)'],
+ 'p-pachomius': ['Rule'],
+ 'p-aphrahat': ['Demonstrations'],
+ 'p-ephrem-the-syrian': ['Hymns on Faith', 'Hymns on Paradise', 'Hymns on the Nativity', 'Commentary on the Diatessaron'],
+ 'p-hilary-of-poitiers': ['On the Trinity', 'On the Synods', 'Commentary on Matthew'],
+ 'p-basil-of-caesarea': ['On the Holy Spirit', 'Hexaemeron', 'The Longer and Shorter Rules', 'Against Eunomius', 'Divine Liturgy of St Basil'],
+ 'p-gregory-of-nazianzus': ['Five Theological Orations', 'Orations', 'Poems', 'Letters to Cledonius'],
+ 'p-gregory-of-nyssa': ['Great Catechism', 'Life of Moses', 'Against Eunomius', 'On the Making of Man', 'Homilies on the Song of Songs'],
+ 'p-macrina-the-younger': ['(her teaching in Gregory of Nyssa’s On the Soul and the Resurrection)'],
+ 'p-evagrius-ponticus': ['Praktikos', 'Chapters on Prayer', 'Gnostikos', 'Antirrhetikos'],
+ 'p-ambrose-of-milan': ['On the Duties of the Clergy', 'On the Mysteries', 'On the Sacraments', 'Hymns (Aeterne rerum conditor)'],
+ 'p-jerome': ['The Vulgate', 'On Illustrious Men', 'Letters', 'Commentaries on the Prophets'],
+ 'p-augustine-of-hippo': ['Confessions', 'The City of God', 'On the Trinity', 'On Christian Doctrine', 'Enchiridion', 'Expositions of the Psalms'],
+ 'p-john-chrysostom': ['On the Priesthood', 'Homilies on Matthew, John and Paul', 'Homilies on the Statues', 'Divine Liturgy of St John Chrysostom'],
+ 'p-john-cassian': ['Institutes', 'Conferences'],
+ 'p-cyril-of-alexandria': ['Twelve Anathemas', 'Second and Third Letters to Nestorius', 'That Christ Is One', 'Commentary on John'],
+ 'p-theodore-of-mopsuestia': ['Catechetical Homilies', 'Commentary on the Minor Prophets', 'Commentary on John'],
+ 'p-theodoret-of-cyrrhus': ['Ecclesiastical History', 'Eranistes', 'Religious History', 'Cure of the Greek Maladies'],
+ 'p-leo-i-the-great': ['Tome to Flavian (449)', 'Sermons', 'Letters'],
+ 'p-gregory-i-the-great': ['Pastoral Rule', 'Moralia on Job', 'Dialogues', 'Homilies on the Gospels'],
+ 'p-benedict-of-nursia': ['The Rule of St Benedict'],
+ 'p-maximus-the-confessor': ['Ambigua', 'Questions to Thalassius', 'Four Hundred Chapters on Love', 'Mystagogy', 'Dispute with Pyrrhus'],
+ 'p-john-of-damascus': ['The Fount of Knowledge (An Exact Exposition of the Orthodox Faith)', 'Three Treatises on the Divine Images', 'Canon of Pascha'],
+ 'p-theodore-the-studite': ['Refutations of the Iconoclasts', 'Catecheses', 'Letters'],
+ 'p-severus-of-antioch': ['Cathedral Homilies', 'Against the Impious Grammarian', 'Letters'],
+ 'p-gregory-palamas': ['Triads in Defence of the Holy Hesychasts', 'One Hundred and Fifty Chapters', 'Homilies'],
+ 'p-mesrop-mashtots': ['The Armenian alphabet (c. 405) and the Armenian Bible'],
+}
+
 # corrections to people already in the data
 FIX = {
  'p-valentinus': {'roles': ['theologian', 'heretic']},
  'p-babai-the-great': {'ep': ['v-1']},
+ 'p-shenouda-iii': {'trad': 'Oriental Orthodox'},
 }
 
 # relations: t = learned from, s = succeeded (in an office), o = in conflict with
@@ -271,6 +405,7 @@ def build_data():
         if old.get('rel'): p['rel'] = old['rel']
         P0[pid] = p
     for pid, f in FIX.items(): P0[pid].update(f)
+    for pid, w in WORKS.items(): P0[pid]['wk'] = w
     for pid in P0: P0[pid].pop('rel', None)
     for pid, r in REL.items():
         r = {k: v for k, v in r.items() if v}
@@ -302,6 +437,7 @@ def card(pid, p, P, IMG, rev):
                        ('In conflict with', sorted(set(rel.get('o', []) + rev['o'].get(pid, [])), key=lambda i: norm(P[i]['name'])))):
         if ids: rows.append('<span><i>%s</i> %s</span>' % (label, names(ids)))
     rl = '<div class="prels">%s</div>' % ''.join(rows) if rows else ''
+    if p.get('wk'): rl = '<div class="prels"><span><i>Works</i> %s</span></div>' % esc('; '.join(p['wk'])) + rl
     return ('<div class="person" id="%s" data-era="%s" data-roles="%s" data-trad="%s">%s<div class="pbody"><h4>%s</h4><div class="d">%s</div><div>%s <a class="go" href="#%s" aria-label="Read more">→</a></div>%s</div></div>'
             % (pid, era(p.get('b'), p.get('dd')), ' '.join(p['roles']), esc(p['trad']), ph, esc(p['name']), esc(p['d']), esc(p['sum']), p['link'], rl))
 
