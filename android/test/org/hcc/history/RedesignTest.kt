@@ -53,7 +53,7 @@ class RedesignTest {
         rule.runOnUiThread { ReadAloud.on.value = false }
         rule.activity.onBackPressedDispatcher.let { b -> rule.runOnUiThread { b.onBackPressed() } }
         // the pages opened from the tabs: calendar, settings, a season and search
-        for (h in listOf("ref-calendar", "ref-settings", "vol-vi", "search")) {
+        for (h in listOf("ref-calendar", "ref-settings", "vol-vi", "search", "ref-timeline", "iv-2", "p-john-wesley", "ref-counter")) {
             rule.runOnUiThread { rule.activity.incoming.value = h }; rule.waitForIdle()
             shot("night-" + h.removePrefix("ref-"))
             rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle()

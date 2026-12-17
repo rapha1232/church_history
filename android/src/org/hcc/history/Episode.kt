@@ -4,6 +4,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.clickable
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.text.TextStyle
@@ -151,26 +152,27 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
         item {
             // a reference page has no episode entry and carries its own eyebrow, title and lede in its blocks
             if (ep == null) { Row(Modifier.statusBarsPadding().padding(horizontal = 24.dp), verticalAlignment = Alignment.CenterVertically) { BackLink(close = close, modifier = Modifier.weight(1f)); Bookmark(id); PageMenu(id, null, blocks) }; return@item }
-            // the two Part 3 tools (profiles, matrix) have no cover: back link alone, no empty picture box
-            if (ep.img.isEmpty()) BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(horizontal = 24.dp))
-            else Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).shared("ep-${ep.id}").clipToBounds().background(p.surfaceContainerHigh)) {
-                // the picture drifts at half the speed of the page as you read on (parallax)
-                assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()
-                    .graphicsLayer { if (state.firstVisibleItemIndex == 0) { translationY = state.firstVisibleItemScrollOffset * .5f } }) }
-                // over the picture: on a pill so it reads on any image
-                BackLink(close = close, modifier = Modifier.statusBarsPadding().padding(12.dp)
-                    .background(p.background.copy(alpha = .85f), androidx.compose.foundation.shape.RoundedCornerShape(50)).padding(horizontal = 12.dp))
-            }
-            Column(Modifier.padding(horizontal = 24.dp, vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(ep.label.uppercase() + " · " + ep.min + " MIN", style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant, modifier = Modifier.weight(1f))
-                    Bookmark(id); PageMenu(id, ep, blocks)
+            // Figma 11: rubric eyebrow, the title, time left, then the picture as a rounded plate under it
+            Column(Modifier.statusBarsPadding().padding(start = 24.dp, end = 24.dp, top = 76.dp, bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Eyebrow(ep.label)
+                Text(ep.title, style = MaterialTheme.typography.displayMedium)
+                Text("${ep.min} min", style = caption, color = p.onSurfaceVariant)
+                if (ep.img.isNotEmpty()) Box(Modifier.padding(top = 8.dp).fillMaxWidth().aspectRatio(4f / 3f).shared("ep-${ep.id}").clip(RoundedCornerShape(24.dp)).background(p.surfaceContainerHigh)) {
+                    assetImage("img/${ep.img}.webp", 1)?.let { Image(it, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
                 }
-                Text(ep.title, style = MaterialTheme.typography.displaySmall)
                 // no synopsis line: every episode's synopsis is a sentence from its own text, so it only ever read twice
             }
         }
         items(blocks, contentType = { it.optString("t") }) { b -> Box(Modifier.padding(horizontal = 24.dp, vertical = 6.dp)) { CompositionLocalProvider(LocalMarks provides marks, LocalAnchor provides anchor, LocalHx provides hx) { Block(b, openHere) } } }
+    }
+    // a glass bar over the page: back, how far you have read, bookmark and the page's menu (Figma 11)
+    if (ep != null) Row(Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(horizontal = 16.dp, vertical = 8.dp).fillMaxWidth().glass(RoundedCornerShape(999.dp), 0.dp).padding(4.dp),
+        verticalAlignment = Alignment.CenterVertically) {
+        IconBtn(Icons.back, tr("Back"), onClick = close)
+        Box(Modifier.weight(1f).padding(horizontal = 8.dp).height(4.dp).clip(RoundedCornerShape(2.dp)).background(p.outlineVariant)) {
+            Box(Modifier.fillMaxHeight().fillMaxWidth(seen.toFloat().coerceIn(0f, 1f)).background(p.primary))
+        }
+        Bookmark(id); PageMenu(id, ep, blocks)
     }
     // the year being read, as a chip; a tap lists the dates in the episode to jump to (js/cast-maps-notebook.js trail)
     val years = remember(blocks) { blocks.withIndex().filter { it.value.has("y") }.map { it.index to it.value.optInt("y") } }
@@ -179,7 +181,7 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
         var rail by remember { mutableStateOf(false) }
         val scope = androidx.compose.runtime.rememberCoroutineScope()
         fun fy(y: Int) = if (y < 0) "${-y} BC" else "$y"
-        androidx.compose.animation.AnimatedVisibility(cur != null, Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(12.dp), enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
+        androidx.compose.animation.AnimatedVisibility(cur != null, Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(top = 72.dp, end = 16.dp), enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
             Box {
                 Text(fy(cur ?: 0) + "  ▾", style = MaterialTheme.typography.labelLarge, modifier = Modifier.clip(RoundedCornerShape(50)).background(p.surfaceContainerHigh).clickable(role = Role.Button) { rail = true }.padding(horizontal = 14.dp, vertical = 8.dp))
                 androidx.compose.material3.DropdownMenu(rail, { rail = false }) {
@@ -192,7 +194,17 @@ fun EpisodeScreen(at: String, open: (String) -> Unit, close: () -> Unit) {
     // time left in this episode, quietly at the foot of the page, as Kindle shows time left in a chapter
     if (ep != null) {
         val left by remember { derivedStateOf { if (state.firstVisibleItemIndex == 0) -1 else kotlin.math.ceil(ep.min * (1 - seen.coerceIn(0.0, 1.0))).toInt() } }
-        androidx.compose.animation.AnimatedVisibility(left > 0, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 10.dp), enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
+        // near the end: the next episode as a glass bar (Figma 11 "Up next")
+        val nxt = remember(id) { order.getOrNull(order.indexOf(id) + 1)?.let { Series.episode(c, it) } }
+        val end by remember { derivedStateOf { seen >= .9 } }
+        if (nxt != null) androidx.compose.animation.AnimatedVisibility(end, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(16.dp), enter = androidx.compose.animation.slideInVertically { it } + androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
+            Row(Modifier.fillMaxWidth().glass(RoundedCornerShape(20.dp)).clickable(role = Role.Button) { open(nxt.id) }.padding(10.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Box(Modifier.size(44.dp).clip(RoundedCornerShape(10.dp)).background(p.surfaceContainerHigh)) { assetImage("img/${nxt.img}.webp", 4)?.let { Image(it, null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) } }
+                Column(Modifier.weight(1f)) { Text(tr("Up next") + " · " + nxt.label, style = caption, color = p.onSurfaceVariant); Text(nxt.title, style = MaterialTheme.typography.labelLarge, maxLines = 1) }
+                androidx.compose.material3.Icon(Icons.chevron, null, Modifier.size(18.dp), tint = p.onSurfaceVariant)
+            }
+        }
+        androidx.compose.animation.AnimatedVisibility(left > 0 && !(nxt != null && end), Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 10.dp), enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut()) {
             Text(if (left <= 1) tr("Less than a minute left") else "$left " + tr("min left in this episode"), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant,
                 modifier = Modifier.clip(RoundedCornerShape(50)).background(p.background.copy(alpha = .9f)).padding(horizontal = 12.dp, vertical = 4.dp))
         }

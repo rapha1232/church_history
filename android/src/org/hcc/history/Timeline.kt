@@ -1,6 +1,13 @@
 package org.hcc.history
 
 import androidx.compose.foundation.background
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -45,9 +52,10 @@ fun TimelineScreen(close: () -> Unit, open: (String) -> Unit) {
     val shown = items.filter { it.optString(3) !in off }
     LazyColumn(Modifier.fillMaxSize().background(p.background).statusBarsPadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
-            Column(Modifier.padding(horizontal = 20.dp)) {
-                BackLink(close = close)
-                Text(tr("Master chronology"), style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 8.dp))
+            // Figma 12b: back, the title, the tracks as chips, then each event as a pill in its track's pigment on a spine of years
+            Row(Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                IconBtn(Icons.back, tr("Back"), onClick = close)
+                Text(tr("Master chronology"), style = MaterialTheme.typography.headlineLarge)
             }
             LazyRow(contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(tracks.entries.toList()) { (id, t) -> Chip(t.first, id !in off) { off = if (id in off) off - id else off + id } }
@@ -55,13 +63,14 @@ fun TimelineScreen(close: () -> Unit, open: (String) -> Unit) {
         }
         items(shown) { e ->
             val link = e.optString(4)
-            Row(Modifier.fillMaxWidth().then(if (link.isNotEmpty()) Modifier.clickable(role = Role.Button) { open(link) } else Modifier)
-                .padding(horizontal = 20.dp, vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Box(Modifier.padding(top = 6.dp).size(10.dp).clip(CircleShape).background(tracks[e.optString(3)]?.second ?: p.onSurfaceVariant))
-                Column(Modifier.weight(1f)) {
-                    Text(e.optString(1), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
-                    Text(e.optString(2), style = MaterialTheme.typography.bodyLarge)
-                    if (link.isNotEmpty()) Text(Titles.of(c, link) + " →", style = MaterialTheme.typography.bodyMedium, color = p.primary)
+            val col = tracks[e.optString(3)]?.second ?: p.onSurfaceVariant
+            Row(Modifier.fillMaxWidth().height(androidx.compose.foundation.layout.IntrinsicSize.Min).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(e.optString(1), style = MaterialTheme.typography.labelLarge.copy(fontSize = 13.sp), color = p.primary, modifier = Modifier.width(72.dp).padding(top = 14.dp))
+                Box(Modifier.width(1.dp).fillMaxHeight().background(p.outlineVariant))
+                Column(Modifier.weight(1f).padding(vertical = 6.dp).clip(RoundedCornerShape(16.dp)).background(col.copy(.14f)).border(1.dp, col.copy(.55f), RoundedCornerShape(16.dp))
+                    .then(if (link.isNotEmpty()) Modifier.clickable(role = Role.Button) { open(link) } else Modifier).padding(horizontal = 14.dp, vertical = 10.dp)) {
+                    Text(e.optString(2), style = MaterialTheme.typography.bodyMedium)
+                    if (link.isNotEmpty()) Text(Titles.of(c, link) + " →", style = caption, color = p.primary, modifier = Modifier.padding(top = 4.dp))
                 }
             }
         }

@@ -443,9 +443,10 @@ private fun Verses(para: Para, tap: (Int) -> Unit) {
 /** A pill button, tonal (polish.css .btn-sm). */
 @Composable
 internal fun Pill(label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    Box(modifier.heightIn(min = 44.dp).tap(onClick = onClick).background(MaterialTheme.colorScheme.surfaceContainerHigh)
+    // the secondary button of the 2027 design: raised, a hairline rule, label type
+    Box(modifier.heightIn(min = 44.dp).tap(onClick = onClick).background(MaterialTheme.colorScheme.surfaceContainerHigh).border(1.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(999.dp))
         .padding(horizontal = 18.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
-        Text(tr(label), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold))
+        Text(tr(label), style = MaterialTheme.typography.labelLarge)
     }
 }
 
