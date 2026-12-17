@@ -131,6 +131,13 @@
 .bib-seg{border-radius:999px}
 /* the hero no longer starts the page: it must not slide up under the greeting */
 #home .pl-hello+.billboard{margin-top:0!important}
+/* wider screens: the hero is full width, so it reaches up to the top bar and the greeting sits over the picture (no bare strip above it) */
+@media (min-width:761px){
+  #home .pl-hello{position:relative;z-index:3;height:96px;box-sizing:border-box;padding-top:8px;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+  #home .pl-hello h2{color:var(--cink)}
+  #home .pl-hello p{color:var(--cmut)}
+  #home .pl-hello+.billboard{margin-top:-132px!important;padding-top:96px;min-height:calc(min(86vh,800px) + 132px)}   /* 96px greeting + the 36px gap under the top bar */
+}
 
 /* Continue chip: its own row under the hero, not over the slides */
 #home .billboard~.bb-resume{position:static;inset:auto;z-index:auto;display:flex;width:100%;max-width:none;margin:12px 0 0;padding:10px 16px 10px 10px;gap:14px;
