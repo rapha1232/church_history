@@ -35,12 +35,25 @@ class NovenaTest {
         (1..9).forEach { assertTrue(Prayers.novena(rule.activity, it)!!.startsWith("O ")) }
     }
 
+    @Test fun readings() {
+        val c = rule.activity
+        val n = { m: Int, d: Int -> Lect.novena(c, OfficeCal.day(2026, m, d)).associate { it.first to it.second.map { r -> r.second } } }
+        assertEquals("Gen 3:9–19", n(12, 15)["Maronite novena (Tes3awiye)"]!![0]); assertNull(n(12, 15)["Roman novena Mass"])
+        assertEquals(listOf("Jer 23:5–8", "Ps 72:1, 12–13, 18–19", "Mt 1:18–24"), n(12, 18)["Roman novena Mass"])
+        assertNull(n(12, 20)["Roman novena Mass"]) // a Sunday keeps the Sunday's readings
+        assertEquals(setOf("Roman novena Mass"), n(12, 24).keys); assertTrue(n(12, 25).isEmpty()); assertTrue(n(11, 18).isEmpty())
+        // every reference opens in the reader's Bible
+        listOf(2026, 2027).flatMap { y -> (15..24).flatMap { Lect.novena(c, OfficeCal.day(y, 12, it)) } }.flatMap { it.second }
+            .forEach { (_, r) -> assertTrue(r, Office.read(c, Lect.ref(r), "")?.verses?.isNotEmpty() == true) }
+    }
+
     @Test @GraphicsMode(GraphicsMode.Mode.NATIVE) fun screens() {
         val d = Prayers.novenaDay()
         if (d != null) {
             assertTrue(has("Christmas novena · Day $d of 9")); shot("novena-today")
             go("prayers"); assertTrue(has(Prayers.novena(rule.activity, d)!!.take(30))); shot("novena-pray")
         }
+        if (Lect.novena(rule.activity, OfficeCal.today()).isNotEmpty()) { go("ref-readings"); assertTrue(has("CHRISTMAS NOVENA")); shot("novena-readings") }
         go("ref-calendar"); assertTrue(has("Gaudete and Laetare Sundays")); shot("novena-calendar")
     }
 }
