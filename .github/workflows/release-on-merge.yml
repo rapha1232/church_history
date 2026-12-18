@@ -1,7 +1,13 @@
 name: Release on merge
 
-# When a change to the app (src/, site/ or android/) lands on main, tag it with the next version (v24 -> v25) and
-# build that release with the Release APK workflow. Put [skip release] in the merge commit message to skip it.
+# When a change to the app (src/, site/ or android/) lands on main, tag it with the next version and build that
+# release with the Release APK workflow. The pull request's label (or a word in the merge commit message) picks it:
+#   label "major" or [major]  -> v168.4.2 -> v169.0.0  the Play Store release: the full checks (a11y, visual, slop) run
+#                                                      on main first, and no tag is made if they fail
+#   no label                  -> v168.4.2 -> v168.5.0  an ordinary release
+#   label "patch" or [patch]  -> v168.4.2 -> v168.4.3  a small fix
+#   [skip release]            -> no release
+# To try a change on a phone before merging, use Test build (test-build.yml) instead.
 #
 # The tag is pushed with the workflow's own token, and GitHub does not start other workflows for pushes made
 # with that token. So the build is started explicitly (workflow_dispatch on the new tag), which GitHub allows.
@@ -13,14 +19,41 @@ on:
 permissions:
   contents: write
   actions: write
+  pull-requests: read
 
 concurrency:
   group: release-on-merge
   cancel-in-progress: false
 
 jobs:
-  tag:
+  kind:
     if: ${{ !contains(github.event.head_commit.message, '[skip release]') }}
+    runs-on: ubuntu-latest
+    outputs:
+      kind: ${{ steps.k.outputs.kind }}
+    steps:
+      - id: k
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          labels=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" --jq '.[].labels[].name' 2>/dev/null || true)
+          kind=minor
+          if grep -qx patch <<< "$labels" || [[ "$MSG" == *"[patch]"* ]]; then kind=patch; fi
+          if grep -qx major <<< "$labels" || [[ "$MSG" == *"[major]"* ]]; then kind=major; fi
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+          echo "Release kind: $kind" >> "$GITHUB_STEP_SUMMARY"
+
+  full-checks:
+    needs: kind
+    if: needs.kind.outputs.kind == 'major'
+    uses: ./.github/workflows/checks.yml
+    with:
+      full: true
+
+  tag:
+    needs: [kind, full-checks]
+    if: ${{ always() && needs.kind.result == 'success' && (needs.full-checks.result == 'success' || needs.full-checks.result == 'skipped') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,11 +64,11 @@ jobs:
         id: v
         run: |
           git fetch --force --tags origin
-          if git tag --points-at "$GITHUB_SHA" | grep -q '^v[0-9]'; then
+          if git tag --points-at "$GITHUB_SHA" | grep -qE '^v[0-9]+(\.[0-9]+){0,2}$'; then
             echo "This commit is already tagged ($(git tag --points-at "$GITHUB_SHA" | tr '\n' ' ')). Nothing to do."
             echo "tag=" >> "$GITHUB_OUTPUT"
           else
-            echo "tag=$(bash scripts/next_version.sh)" >> "$GITHUB_OUTPUT"
+            echo "tag=$(bash scripts/next_version.sh ${{ needs.kind.outputs.kind }})" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Tag the commit

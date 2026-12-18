@@ -41,12 +41,14 @@ object Updater {
     /** The last state sent, for the native screens (Settings → Updates, the offer on start); JSON as the page gets it. */
     val state = androidx.compose.runtime.mutableStateOf("")
 
-    /** "v19", "19.1", "v19.1.0" -> 1900, 1901: the same rule as the release workflow. */
+    /** "v19", "19.1", "v19.1.2" -> 1900000, 1900100, 1900102: the same rule as the release workflow. */
     fun codeOf(tag: String): Int {
-        val p = tag.trim().removePrefix("v").removePrefix("V").split('.')
+        // a -test.N suffix (test builds) is ignored
+        val p = tag.trim().removePrefix("v").removePrefix("V").substringBefore('-').split('.')
         val major = p.getOrNull(0)?.toIntOrNull() ?: return -1
         val minor = p.getOrNull(1)?.toIntOrNull() ?: 0
-        return major * 100 + minor
+        val patch = p.getOrNull(2)?.toIntOrNull() ?: 0
+        return major * 100000 + minor * 100 + patch
     }
 
     private fun installer(c: Context): String? = try {

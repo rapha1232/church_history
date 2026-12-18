@@ -52,7 +52,7 @@ The **Release APK** workflow builds and signs the app, runs the unit tests and a
 - `ChurchHistory-19.apk`: what phones install, and what the in-app updater downloads.
 - `ChurchHistory-19.aab`: the Android App Bundle that app stores ask for. Keep it in case you use one later.
 
-The version comes from the tag (`v19` → 19.0, `v19.1` → 19.1). Always use a higher tag than the last one.
+The version comes from the tag (`v169.2.3` → 169.2.3, version code 16900203). Always use a higher tag than the last one. Merges to `main` tag releases themselves; see *Releases* in the README for major, minor, patch and test builds.
 
 ## How the in-app updater behaves
 

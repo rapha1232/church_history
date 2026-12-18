@@ -1,0 +1,31 @@
+name: Test build
+
+# Try a change on a phone without the full release: Actions -> Test build -> Run workflow, and pick the branch.
+# It builds that branch with no tests and publishes a pre-release such as v168.4.3-test.12 with the APK.
+# Installed apps don't offer pre-releases as updates; install it by hand from the release page. Its version code is
+# the next patch's, so the next real release installs over it.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Tag and build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --force --tags origin
+          TAG="$(bash scripts/next_version.sh patch)-test.${{ github.run_number }}"
+          git tag "$TAG" "$GITHUB_SHA"
+          git push origin "refs/tags/$TAG"
+          gh workflow run release.yml --ref "$TAG" -f tag="$TAG"
+          echo "Started Release APK for $TAG (from ${{ github.ref_name }})" >> "$GITHUB_STEP_SUMMARY"
