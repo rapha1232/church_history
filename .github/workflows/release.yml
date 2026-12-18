@@ -1,7 +1,8 @@
 name: Release APK
 
-# Push a tag such as v18 or v18.1 (or publish a release for one) and this builds
-# the Android app from site/ + android/ and attaches the APK to that release.
+# Push a tag such as v169.0.0 (or publish a release for one) and this builds the Android app from site/ + android/
+# and attaches the APK and the Play bundle to that release. A test tag (v168.1.1-test.3, from test-build.yml) makes a
+# pre-release: no unit tests, and installed apps don't offer it as an update.
 on:
   push:
     tags: ['v*']
@@ -10,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag to build (e.g. v18)'
+        description: 'Release tag to build (e.g. v169.0.0)'
         required: true
 
 permissions:
@@ -42,11 +43,14 @@ jobs:
         id: v
         run: |
           TAG="${{ github.event.inputs.tag || github.event.release.tag_name || github.ref_name }}"
-          NAME="${TAG#v}"
-          MAJOR="${NAME%%.*}"; REST="${NAME#*.}"; [ "$REST" = "$NAME" ] && REST=0; MINOR="${REST%%.*}"
+          NAME="${TAG#v}"; BASE="${NAME%%-*}"
+          IFS=. read -r MA MI PA <<< "$BASE"; MA=${MA:-0}; MI=${MI:-0}; PA=${PA:-0}
+          # versionCode = MAJOR*100000 + MINOR*100 + PATCH (Updater.codeOf uses the same rule). Play needs it to grow.
+          if [ "$MI" -gt 999 ] || [ "$PA" -gt 99 ]; then echo "::error::$TAG: minor must be <= 999 and patch <= 99"; exit 1; fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
-          echo "code=$(( MAJOR * 100 + MINOR ))" >> "$GITHUB_OUTPUT"
+          echo "code=$(( MA * 100000 + MI * 100 + PA ))" >> "$GITHUB_OUTPUT"
+          [ "$NAME" != "$BASE" ] && echo "pre=true" >> "$GITHUB_OUTPUT" || echo "pre=false" >> "$GITHUB_OUTPUT"
 
       - name: Signing key
         env:
@@ -69,7 +73,8 @@ jobs:
       - name: Build APK and app bundle
         run: KEYSTORE="$RUNNER_TEMP/release.jks" bash scripts/build_apk.sh "${{ steps.v.outputs.code }}" "${{ steps.v.outputs.name }}"
 
-      - name: Unit tests, after the build (NavTest reads the assets it prepared)
+      - name: Unit tests, after the build (NavTest reads the assets it prepared; skipped for test builds)
+        if: steps.v.outputs.pre != 'true'
         run: |
           cd android && ./gradlew --no-daemon -q testDirectReleaseUnitTest || {
             # name each failure in the log (the HTML report is not kept)
@@ -85,7 +90,8 @@ jobs:
             if gh release view "$TAG" > /dev/null 2>&1; then
               gh release upload "$TAG" dist/*.apk dist/*.aab --clobber && gh release edit "$TAG" --draft=false && exit 0
             else
-              gh release create "$TAG" dist/*.apk dist/*.aab --title "Church History $TAG" \
+              PRE=""; [ "${{ steps.v.outputs.pre }}" = true ] && PRE="--prerelease"
+              gh release create "$TAG" dist/*.apk dist/*.aab $PRE --title "Church History $TAG" \
                 --notes "Android app ${{ steps.v.outputs.name }}. Already installed? The app offers this update itself. New install: download the APK below and open it on your phone (allow installs from your browser or files app if asked). The .aab file is for app stores. iPhone and iPad: open the web app at https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/ in Safari and choose Share → Add to Home Screen." && exit 0
             fi
             sleep 20

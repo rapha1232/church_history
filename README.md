@@ -53,18 +53,29 @@ The **Release APK** workflow builds the Android app from `site/` and `android/` 
 to a GitHub release. Start it in any of these ways:
 
 ```bash
-git tag v18
-git push origin v18
+git tag v169.0.0
+git push origin v169.0.0
 ```
 
-or publish a release from the GitHub website with a tag such as `v18.1`, or run the workflow by hand
-(Actions → Release APK → Run workflow). The tag sets the version: `v18` → version 18 (code 1800),
-`v18.1` → version 18.1 (code 1801).
+or publish a release from the GitHub website with such a tag, or run the workflow by hand
+(Actions → Release APK → Run workflow). Versions are `MAJOR.MINOR.PATCH`, and the tag sets both the version name
+and the Android version code, `MAJOR×100000 + MINOR×100 + PATCH` (`v169.2.3` → code 16900203; older tags such as
+`v168` count as `168.0.0`). Google Play needs that code to grow with every upload, and it does.
 
 **Automatic releases.** Merging a change to `src/`, `site/` or `android/` into `main` makes the **Release on merge**
-workflow tag that commit with the next version (the highest `vN` tag plus one, e.g. `v24` → `v25`, computed by
-`scripts/next_version.sh`) and start the Release APK build for it. Put `[skip release]` in the merge commit
-message to skip it. Tags pushed by hand still work as before.
+workflow tag that commit with the next version (`scripts/next_version.sh`) and start the Release APK build for it.
+Label the pull request to pick the kind of release:
+
+| Label (or word in the merge message) | Version | Checks |
+| --- | --- | --- |
+| `major` / `[major]`: a Play Store release | `v168.4.2` → `v169.0.0` | the full checks (a11y, visual, slop) on the pull request and again on `main` before tagging; no tag if they fail; Android unit tests |
+| none: an ordinary release | `v168.4.2` → `v168.5.0` | the quick checks (build, smoke, lazy, unit, pwa) on the pull request; Android unit tests |
+| `patch` / `[patch]`: a small fix | `v168.4.2` → `v168.4.3` | as above |
+| `[skip release]` | no release | |
+
+**Test builds.** To try a small feature on a phone before merging, run **Actions → Test build → Run workflow** on its
+branch. It builds that branch with no tests and publishes a pre-release such as `v168.4.3-test.12`. Installed apps
+don't offer pre-releases as updates, so install its APK by hand; the next real release installs over it.
 
 ### One-time setup: the signing key
 
