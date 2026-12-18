@@ -97,3 +97,28 @@ jobs:
             sleep 20
           done
           exit 1
+
+      # Test builds and major releases (vX.0.0) go to Play's internal testing track. Needs the PLAY_SERVICE_ACCOUNT_JSON
+      # secret (a Google Cloud service account with release rights on org.hcc.history in Play Console); skipped without it.
+      # While the app is still a draft in Play, set the repo variable PLAY_RELEASE_STATUS to "draft".
+      - name: Should it go to Play?
+        id: play
+        env:
+          PLAY_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          NAME="${{ steps.v.outputs.name }}"
+          if [ -z "$PLAY_JSON" ]; then echo "::notice::PLAY_SERVICE_ACCOUNT_JSON is not set: not uploading to Play."; exit 0; fi
+          if [ "${{ steps.v.outputs.pre }}" = true ] || [[ "$NAME" == *.0.0 ]]; then echo "upload=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Upload to Play internal testing
+        if: steps.play.outputs.upload == 'true'
+        # The GitHub release is already out; a Play refusal (such as a reused version code) shouldn't fail it.
+        continue-on-error: true
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: org.hcc.history
+          releaseFiles: dist/*.aab
+          releaseName: ${{ steps.v.outputs.name }}
+          track: internal
+          status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
