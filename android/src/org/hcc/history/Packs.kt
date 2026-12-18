@@ -21,6 +21,8 @@ class Packs(private val c: Context) {
     val index: Map<String, List<Pair<String, Long>>>
     private val owner = HashMap<String, String>()
     private val locks = ConcurrentHashMap<String, Any>()
+    /** Why the last download failed (an HTTP status or the exception), for Settings to show. */
+    @Volatile var lastError = ""
 
     init {
         val m = LinkedHashMap<String, List<Pair<String, Long>>>()
@@ -39,21 +41,35 @@ class Packs(private val c: Context) {
     private fun file(path: String) = File(dir, path)
     fun have(path: String) = file(path).let { it.isFile && it.length() > 0 }
 
-    /** Download one file (once, even if the page asks for it twice at the same time). */
-    fun fetch(path: String): File? {
+    /** Download one file (once, even if the page asks for it twice at the same time), reporting the bytes received so far. */
+    fun fetch(path: String, onBytes: (Long) -> Unit = {}): File? {
         val lock = locks.getOrPut(path) { Any() }
         synchronized(lock) {
             if (have(path)) return file(path)
             val out = file(path); out.parentFile?.mkdirs()
             val tmp = File(out.path + ".part")
-            return try {
-                val con = URL(BuildConfig.PACK_BASE + path).openConnection() as HttpURLConnection
-                con.connectTimeout = 15000; con.readTimeout = 60000
-                if (con.responseCode != 200) { con.disconnect(); return null }
-                con.inputStream.use { inp -> tmp.outputStream().use { inp.copyTo(it) } }
-                con.disconnect()
-                if (tmp.length() == 0L || !tmp.renameTo(out)) { tmp.delete(); null } else out
-            } catch (_: Exception) { tmp.delete(); null }
+            // a phone network drops long downloads now and then: try each file three times
+            repeat(3) { attempt ->
+                try {
+                    val con = URL(BuildConfig.PACK_BASE + path).openConnection() as HttpURLConnection
+                    con.connectTimeout = 15000; con.readTimeout = 60000
+                    con.setRequestProperty("User-Agent", "ChurchHistory/" + BuildConfig.VERSION_NAME)
+                    val code = con.responseCode
+                    if (code != 200) { con.disconnect(); lastError = "HTTP $code"; if (code in 400..499) return null }
+                    else {
+                        con.inputStream.use { inp -> tmp.outputStream().use { o ->
+                            val buf = ByteArray(64 * 1024); var got = 0L; var n: Int
+                            while (inp.read(buf).also { n = it } >= 0) { o.write(buf, 0, n); got += n; onBytes(got) }
+                        } }
+                        con.disconnect()
+                        if (tmp.length() > 0L && tmp.renameTo(out)) return out
+                        lastError = "could not save the file"
+                    }
+                } catch (e: Exception) { lastError = e.javaClass.simpleName + (e.message?.let { ": $it" } ?: "") }
+                tmp.delete()
+                if (attempt < 2) Thread.sleep(1500L * (attempt + 1))
+            }
+            return null
         }
     }
 
@@ -68,14 +84,15 @@ class Packs(private val c: Context) {
         return o.toString()
     }
 
-    /** Download every file of a pack, reporting progress as (done, total, failed). */
-    fun downloadAll(name: String, progress: (Int, Int, Int) -> Unit) {
-        val files = index[name] ?: return progress(0, 0, 0)
-        var done = 0; var failed = 0
-        for ((p, _) in files) {
-            if (!have(p) && fetch(p) == null) failed++
-            done++
-            progress(done, files.size, failed)
+    /** Download every file of a pack, reporting progress as (fraction of the bytes, files failed), while each file arrives. */
+    fun downloadAll(name: String, progress: (Float, Int) -> Unit) {
+        val files = index[name] ?: return progress(1f, 0)
+        val total = files.sumOf { it.second }.coerceAtLeast(1).toFloat()
+        var done = 0L; var failed = 0
+        for ((p, size) in files) {
+            if (!have(p) && fetch(p) { got -> progress((done + got.coerceAtMost(size)) / total, failed) } == null) failed++
+            done += size
+            progress(done / total, failed)
         }
     }
 

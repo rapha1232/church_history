@@ -221,13 +221,13 @@ private fun PackRow(packs: Packs, k: String, name: String, sub: String) {
             Column(Modifier.weight(1f)) {
                 Text(name, style = MaterialTheme.typography.bodyLarge)
                 Text("$sub · $mb MB · " + tr(when { have >= files.size -> "Downloaded"; have > 0 -> "$have of ${files.size} files"; else -> "Not downloaded" }) +
-                    if (failed > 0) " · $failed could not download; try again when online" else "", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
+                    if (failed > 0) " · $failed could not download (${packs.lastError}); try again when online" else "", style = MaterialTheme.typography.bodyMedium, color = p.onSurfaceVariant)
             }
             if (busy < 0f) {
                 if (have < files.size) Pill("Download") {
                     busy = 0f; failed = 0
                     scope.launch(kotlinx.coroutines.Dispatchers.IO) {
-                        packs.downloadAll(k) { d, t, f -> busy = if (t > 0) d.toFloat() / t else 1f; failed = f }
+                        packs.downloadAll(k) { f, n -> busy = f; failed = n }
                         have = files.count { packs.have(it.first) }; busy = -1f
                     }
                 } else Pill("Remove") { packs.remove(k); have = 0 }
