@@ -39,7 +39,7 @@ class NovenaTest {
         val d = Prayers.novenaDay()
         if (d != null) {
             assertTrue(has("Christmas novena · Day $d of 9")); shot("novena-today")
-            go("prayers"); assertTrue(has("Nine days") || has("O merciful Redeemer")); shot("novena-pray")
+            go("prayers"); assertTrue(has(Prayers.novena(rule.activity, d)!!.take(30))); shot("novena-pray")
         }
         go("ref-calendar"); assertTrue(has("Gaudete and Laetare Sundays")); shot("novena-calendar")
     }
