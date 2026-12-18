@@ -205,6 +205,29 @@ object Lect {
     }
 
     /** "Eph 2.14-22", "3 Kgs 17.8-24": the reference as the Bible reads it ("Eph 2:14-22", "1 Kings 17:8-24"), as lectRef. */
+    /** The Christmas novena's own readings for a day: the Maronite Tes3awiye (evenings of 15–23 December: a prophecy, then the day's epistle and gospel)
+     *  and the Roman novena Mass of 16–24 December (Simbang Gabi, Misa de Aguinaldo), whose weekday readings give way to the Sunday's. Empty outside the novena. */
+    fun novena(c: Context, d: Int): List<Pair<String, List<Pair<String, String>>>> {
+        val dd = OfficeCal.ymd(d).let { if (it[1] != 12) return emptyList(); it[2] }
+        val out = mutableListOf<Pair<String, List<Pair<String, String>>>>()
+        if (dd in 15..23) {
+            // the Tes3awiye booklet's prophecy (parish of Mar Antonios al-Kabir, Jdeideh); 22–23 December not yet found
+            val pro = mapOf(15 to "Gen 3:9–19", 16 to "2 Sam 7:1–16", 17 to "Is 7:10–17", 18 to "Is 11:1–10", 19 to "Jer 23:5–8", 20 to "Is 60:1–3, 18–21", 21 to "Is 63:15–19")[dd]
+            out += "Maronite novena (Tes3awiye)" to (listOfNotNull(pro?.let { L10n.tr(c, "Prophecy") to it }) + (maro(c, d)?.rows ?: emptyList()))
+        }
+        if (dd in 16..24 && OfficeCal.dow(d) != 0) {
+            val r = ROMAN_NOVENA[dd - 16]
+            out += "Roman novena Mass" to listOf("First reading" to r[0], "Psalm" to r[1], "Gospel" to r[2]).map { L10n.tr(c, it.first) to it.second }
+        }
+        return out.filter { it.second.isNotEmpty() }
+    }
+    private val ROMAN_NOVENA = listOf(
+        listOf("Is 56:1–3, 6–8", "Ps 67:2–3, 5, 7–8", "Jn 5:33–36"), listOf("Gen 49:2, 8–10", "Ps 72:3–4, 7–8, 17", "Mt 1:1–17"),
+        listOf("Jer 23:5–8", "Ps 72:1, 12–13, 18–19", "Mt 1:18–24"), listOf("Judg 13:2–7, 24–25", "Ps 71:3–6, 16–17", "Lk 1:5–25"),
+        listOf("Is 7:10–14", "Ps 24:1–6", "Lk 1:26–38"), listOf("Song 2:8–14", "Ps 33:2–3, 11–12, 20–21", "Lk 1:39–45"),
+        listOf("1 Sam 1:24–28", "1 Sam 2:1, 4–8", "Lk 1:46–56"), listOf("Mal 3:1–4, 23–24", "Ps 25:4–5, 8–10, 14", "Lk 1:57–66"),
+        listOf("2 Sam 7:1–5, 8–12, 14, 16", "Ps 89:2–5, 27, 29", "Lk 1:67–79"))
+
     fun ref(s: String) = s.replace(Regex("(\\d)\\.(\\d)"), "$1:$2").replace(Regex("^1 Kgs"), "1 Samuel").replace(Regex("^2 Kgs"), "2 Samuel")
         .replace(Regex("^3 Kgs"), "1 Kings").replace(Regex("^4 Kgs"), "2 Kings")
 
@@ -273,6 +296,17 @@ fun ReadingsScreen(close: () -> Unit, open: (String) -> Unit) {
                         Text(day.also, style = MaterialTheme.typography.bodyMedium)
                     }
                     if (day.note.isNotEmpty()) Text(tr(day.note), style = MaterialTheme.typography.bodySmall, color = p.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
+                }
+            }
+        }
+        // the Christmas novena's own readings, 15–24 December
+        val nov = Lect.novena(c, d)
+        if (nov.isNotEmpty()) item(key = "novena-$d") {
+            Card {
+                Text(tr("Christmas novena").uppercase(), style = MaterialTheme.typography.labelMedium, color = p.onSurfaceVariant)
+                nov.forEach { (t, rows) ->
+                    Text(tr(t), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
+                    rows.forEach { (label, ref) -> Reading(label, ref, open) }
                 }
             }
         }

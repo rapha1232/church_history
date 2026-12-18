@@ -272,7 +272,10 @@ private fun PrayHome(all: List<Prayers.Prayer>, themes: List<Pair<String, String
                 Column(Modifier.weight(1f).padding(start = 14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Eyebrow(tr("Christmas novena") + " · " + tr("Day") + " $d " + tr("of") + " 9", color = p.onSurfaceVariant)
                     Text(x, style = MaterialTheme.typography.bodyMedium, maxLines = 4, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
-                    Btn("Pray", icon = Icons.play, modifier = Modifier.padding(top = 6.dp)) { read("christmas-novena") }
+                    Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Btn("Pray", icon = Icons.play) { read("christmas-novena") }
+                        Btn("Readings", style = "secondary") { open("ref-readings") }
+                    }
                 }
             }
         } } }
