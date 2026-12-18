@@ -23,6 +23,8 @@
   phone awake between verses while it reads. Listen uses the phone's own text-to-speech: the text is not sent anywhere
   by this app (if you have chosen an online voice in the phone's settings, that voice's provider handles it).
   Files are accessed only when you pick one.
+- **Location** (Android, optional): only when you tap *Near me* in the places list does the app ask for your approximate
+  location. It is used once, on the phone, to sort places by distance, and is never stored or sent.
 
 Questions: open an issue on the repository.
 

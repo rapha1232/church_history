@@ -18,6 +18,7 @@ s = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="styleshe
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 assert 'fonts.googleapis' not in s
 for d in ('img', 'bible', 'l10n'): shutil.copytree(R + 'site/' + d, OUT + d)
+shutil.copy(R + 'site/privacy.html', OUT + 'privacy.html')  # the privacy policy URL Google Play asks for
 shutil.copytree(R + 'android/assets/fonts', OUT + 'fonts'); shutil.copy(R + 'android/assets/fonts.css', OUT + 'fonts.css')
 # icons
 src = Image.open(R + 'android/icon512.png').convert('RGBA')
