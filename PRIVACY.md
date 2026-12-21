@@ -1,6 +1,6 @@
 # Privacy
 
-*History of the Christian Church* collects nothing.
+*Ecclesia: Church History* collects nothing.
 
 - **No data collection.** No analytics, advertising, crash reporting, tracking or account.
 - **Your data stays on your device.** Bookmarks, notes, highlights, studies, prayers, reading progress and settings are
